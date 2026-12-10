@@ -214,4 +214,10 @@ GitHub Actions checks the public artifact and deploys the committed site/ direct
 - [Publication workflow](.github/workflows/pages.yml)
 - [Asset attribution and rights notes](ATTRIBUTIONS.md)
 
+### Publication verification records
+
+- [Anonymous live-page and served-byte checks](release/live-publication.json)
+- [Live desktop/mobile reader checks](release/live-reader-validation.json)
+- [Mathematical content and figure preservation](release/source-preservation.json)
+
 A successful deployment checks publication, not mathematical completeness. Existing bounded scientific and historical reviews retain their stated scope. No blanket open license is asserted for third-party material.

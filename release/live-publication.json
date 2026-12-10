@@ -1,0 +1,853 @@
+{
+  "result": "PASS",
+  "base": "https://az9713.github.io/quantum-physics-mathematical-history/",
+  "served_byte_matches": 165,
+  "main_chapters_served": 72,
+  "supplements_served": 23,
+  "results": [
+    {
+      "path": "404.html",
+      "status": 200,
+      "sha256": "4d8f36cb1a08a9d0071524763183b690110975558be640bee4cd085ce9732222"
+    },
+    {
+      "path": "archive-gallery.html",
+      "status": 200,
+      "sha256": "10febb3e8bc855f770275eb167fc72f2076f2e9a202eb42a04db44285ac2997b"
+    },
+    {
+      "path": "attributions.html",
+      "status": 200,
+      "sha256": "7d718af907eec8504a51d62575b96b2bc24397d26aa42c90edc1cc12e4f7b6b3"
+    },
+    {
+      "path": "bibliography.html",
+      "status": 200,
+      "sha256": "486496811329013bdf44da032c79e2d4090a1a6253a7960d3b4feb8f9752ccc5"
+    },
+    {
+      "path": "book.css",
+      "status": 200,
+      "sha256": "c0c1bcfc856a0e9cc8e606a3cfef4c80cd29f5112641214323c153aa9dbcc96d"
+    },
+    {
+      "path": "bridges/b02.html",
+      "status": 200,
+      "sha256": "1ff48c6e432065295d53de2fe68b90b75329f1041922f15e404070a16a93b6f8"
+    },
+    {
+      "path": "bridges/b03.html",
+      "status": 200,
+      "sha256": "615b4645db2335c34010278aa14d3a6d17c1694e820bafa531d24267daa9ad38"
+    },
+    {
+      "path": "bridges/b04.html",
+      "status": 200,
+      "sha256": "7f5f1981e4d60bd519856483a06446f219ca8c2da7c46266013aa53e5d107ade"
+    },
+    {
+      "path": "bridges/b06.html",
+      "status": 200,
+      "sha256": "fbd44d5782ca798b6ddcdd6a6ee6d92f404b91f5a0b81abd7873c156a84a7417"
+    },
+    {
+      "path": "bridges/b11.html",
+      "status": 200,
+      "sha256": "e33c756cc9c15afb10380765ebc112db5dad315385b91740a1e83b2891d756ab"
+    },
+    {
+      "path": "bridges/b12-cutoff-contact.html",
+      "status": 200,
+      "sha256": "6460c321d56fb8b0a31fe99ae92a67c758d9c5b5864fcec13bd4d2b467cd3ccc"
+    },
+    {
+      "path": "bridges/b12-double-bubble.html",
+      "status": 200,
+      "sha256": "4df78c64c48a399cf7c52e8948e66ca9615c779972d6ecb23e8ce288f59f6df4"
+    },
+    {
+      "path": "bridges/b12-forest-proof.html",
+      "status": 200,
+      "sha256": "cdeca89533685a833c6390754c8a4e9cd6f00c1af2a1e2c67b09e5ea1ff3acb6"
+    },
+    {
+      "path": "bridges/b12.html",
+      "status": 200,
+      "sha256": "146601d12d082f1e34a61c3a5cc7783238dc7329afcf661827d6d43ceeadc318"
+    },
+    {
+      "path": "bridges/ch61-causal-proof.html",
+      "status": 200,
+      "sha256": "a0f54fc2c15623276058dfc55de896c7f55b612939742f1948b6cdf66b912a83"
+    },
+    {
+      "path": "chapters/ch01-s01.html",
+      "status": 200,
+      "sha256": "d3cf7e0edc58ff8ac62cd69d46a184c3371f8f8d64b56e051cf0ab4faeaddb60"
+    },
+    {
+      "path": "chapters/ch01-s02.html",
+      "status": 200,
+      "sha256": "84f635853646a1350a0e0f6386e728c93a3e612019f71adb943c4b568e1e6930"
+    },
+    {
+      "path": "chapters/ch01.html",
+      "status": 200,
+      "sha256": "b007cab448caf93db3cebf0ddd816bdc238c96497623f1a150a0c476886cd23f"
+    },
+    {
+      "path": "chapters/ch02.html",
+      "status": 200,
+      "sha256": "d91e29ccd7ba32d49773aa69e6f5a73cd1e53cdf5d38e9d84e474652abbd8cc8"
+    },
+    {
+      "path": "chapters/ch03.html",
+      "status": 200,
+      "sha256": "0d597d9b746c09f7e0059da60cf75038a2ae18c19596ffe38afff5685d573557"
+    },
+    {
+      "path": "chapters/ch04.html",
+      "status": 200,
+      "sha256": "a6b91b7f266b23f79185a2d02eb38d59e350281c46f83f882f69cb75ce0343ec"
+    },
+    {
+      "path": "chapters/ch05.html",
+      "status": 200,
+      "sha256": "cf19933fbfb4111921c18fcb97a716c6526fc078691b44ce88a2ba65ce0e264c"
+    },
+    {
+      "path": "chapters/ch06-s01.html",
+      "status": 200,
+      "sha256": "c7a5cf79709b34cc77324067b78b36e6fd718ade0071dd5461f63fbbb6915672"
+    },
+    {
+      "path": "chapters/ch06.html",
+      "status": 200,
+      "sha256": "ae6fd44a7b5cf0c840fe39a16d7dd6f08d94d13ac8fa5e7c6f97ee6fd46505d7"
+    },
+    {
+      "path": "chapters/ch07-s01.html",
+      "status": 200,
+      "sha256": "bb2be8eea88cdf66250aed01fc899c92ee58fc2664b14fd544c9e742c820395b"
+    },
+    {
+      "path": "chapters/ch07.html",
+      "status": 200,
+      "sha256": "53ff9a8bf85f59a31ae8449492a3ab669ed0705f5a825b173aeb236f779d03a1"
+    },
+    {
+      "path": "chapters/ch08.html",
+      "status": 200,
+      "sha256": "5fbb3c441c06ebded69df38a5b174e660dc96aa6ec31956e05fafd257569e795"
+    },
+    {
+      "path": "chapters/ch09.html",
+      "status": 200,
+      "sha256": "323e228c8f10c9c0bb87624e0c3c1000cac5a7380757d85fbbfcb865db227946"
+    },
+    {
+      "path": "chapters/ch10.html",
+      "status": 200,
+      "sha256": "1a0afdba3fd151aee1aa2c1483e51563a8124dda5357c4cb708b810b1a9a8cd9"
+    },
+    {
+      "path": "chapters/ch11-s01.html",
+      "status": 200,
+      "sha256": "afbf5ae93eddad0bbd4cab843d7156306ed6e1cebbf6eb66b5e49ca0f7880f81"
+    },
+    {
+      "path": "chapters/ch11-s02.html",
+      "status": 200,
+      "sha256": "f944ba131da96ae70acb92c7cfa8f3a1c53b997ed414c4eb9205ce706a6469b8"
+    },
+    {
+      "path": "chapters/ch11.html",
+      "status": 200,
+      "sha256": "23c5e4b1eae8deb32c8aec4ee713bacfe95605754234d35ed81f4d1d88fe494f"
+    },
+    {
+      "path": "chapters/ch12.html",
+      "status": 200,
+      "sha256": "6a30527998fef78090b30da5c41503937ae7a91ae3279cba05a54160811b7fb1"
+    },
+    {
+      "path": "chapters/ch13.html",
+      "status": 200,
+      "sha256": "6bffe2b1ee52c26e8f20170045277d35cefb618fb8734c87a7a01ce501fe9b69"
+    },
+    {
+      "path": "chapters/ch14.html",
+      "status": 200,
+      "sha256": "8317e1a89630888d3b391ac3b1958a4324c61ab409503f58fdc2ca31fa521aef"
+    },
+    {
+      "path": "chapters/ch15-s01.html",
+      "status": 200,
+      "sha256": "b48e7197b25fa091c5d633cb7d20ec542912fb59b49ed5f8d5f84825104e519b"
+    },
+    {
+      "path": "chapters/ch15.html",
+      "status": 200,
+      "sha256": "a5036a693ad3ea35a2991a3e911a22cddc708968ec752a6b964aeefd819ee93d"
+    },
+    {
+      "path": "chapters/ch16.html",
+      "status": 200,
+      "sha256": "4d17b531e583d06c5a6b25a0f969e4d50363bce2fe06c4e78b0c5209396d5a4e"
+    },
+    {
+      "path": "chapters/ch17.html",
+      "status": 200,
+      "sha256": "7c0c4ec37aec3dc355dbae20d583d5a0204cadbfc442bd2e79b698bb6283db02"
+    },
+    {
+      "path": "chapters/ch18.html",
+      "status": 200,
+      "sha256": "54f5178116d9f836785e98235fd1b8c99113d5099e6d0ce33ec49b04950170fe"
+    },
+    {
+      "path": "chapters/ch19.html",
+      "status": 200,
+      "sha256": "61ebdb1f50838c2eab34eaf1d0f41fe447be574ef1f2452236c99078d35fa328"
+    },
+    {
+      "path": "chapters/ch20.html",
+      "status": 200,
+      "sha256": "c88ad804c5a05e569a8ece037a7cf42046f3d2beab8eb6d2fdaae530e078847d"
+    },
+    {
+      "path": "chapters/ch21.html",
+      "status": 200,
+      "sha256": "34e6ad60913bcbc2c64ce562451503d3fdfbd8e8025e251c5c02abbb46c70060"
+    },
+    {
+      "path": "chapters/ch22.html",
+      "status": 200,
+      "sha256": "422e19cbfa2846046e51c6044d314ddfb0cff69a4a0c5148805cf578480376db"
+    },
+    {
+      "path": "chapters/ch23.html",
+      "status": 200,
+      "sha256": "06bfc2ffeeb93bc1a9b381f6f2a11325dbe7be9b94b8ea9535bd3171206ff4d8"
+    },
+    {
+      "path": "chapters/ch24-s01.html",
+      "status": 200,
+      "sha256": "5d5b33b1b4917d362b30ab956a53e36bbbb31906076a2b8c83c53ab4bdab14a3"
+    },
+    {
+      "path": "chapters/ch24.html",
+      "status": 200,
+      "sha256": "a1f1add84bd9bcaeca45484128f43300e99f72220efcd44d4ed6a04aa02dd453"
+    },
+    {
+      "path": "chapters/ch25.html",
+      "status": 200,
+      "sha256": "ce39a1d7de8ad3f586ae29489a52b0f9a42e9cbda286942cda27dc61a017a8ed"
+    },
+    {
+      "path": "chapters/ch26.html",
+      "status": 200,
+      "sha256": "67435bda8b3e46dc6dc73efccfd1a23e2f5dabea29f5740ccd4af96d480cea96"
+    },
+    {
+      "path": "chapters/ch27.html",
+      "status": 200,
+      "sha256": "d769d3573ba05d81a0f21070252e5bcfa5349d311e4df4d2dc865466ad84d5c7"
+    },
+    {
+      "path": "chapters/ch28.html",
+      "status": 200,
+      "sha256": "834cc6796e4ff2c2b847099bcc455a41dfdb9e81b2cfe1cf42e9bddfb21dfb2e"
+    },
+    {
+      "path": "chapters/ch29.html",
+      "status": 200,
+      "sha256": "57144853826510ed97504367dd844cff4c5617f4c949d90b3211baa3bea9ef55"
+    },
+    {
+      "path": "chapters/ch30.html",
+      "status": 200,
+      "sha256": "c21bb106225332717be03e3b63e6112b17a5f935c00ec42cd6c9e338c3a579d2"
+    },
+    {
+      "path": "chapters/ch31.html",
+      "status": 200,
+      "sha256": "95986f3189cc7633b19cbb6763a19d368fd2a61d1e76c4cfb091c6551865f2bc"
+    },
+    {
+      "path": "chapters/ch32.html",
+      "status": 200,
+      "sha256": "511959778dc41f6967f830bf7b4e1407d82e736e15afe97d3e5e665a5331cbb0"
+    },
+    {
+      "path": "chapters/ch33.html",
+      "status": 200,
+      "sha256": "44723c8d6e2101d299e65a43aa3b052303ff2a3648976e71e875091dae258ce2"
+    },
+    {
+      "path": "chapters/ch34.html",
+      "status": 200,
+      "sha256": "06e54f85e5dba601c8c034876f9a4b7a60489eeaa868437633c916c78e660972"
+    },
+    {
+      "path": "chapters/ch35.html",
+      "status": 200,
+      "sha256": "b5aa16271530a90bbf45fb61e7d5bac4da93b08cc0556625d4ecfef29d90e156"
+    },
+    {
+      "path": "chapters/ch36.html",
+      "status": 200,
+      "sha256": "44b18f213bbcd32d6cf45ab3ed4a6f6bf7b53f956a7b844d96f9d639eb00644c"
+    },
+    {
+      "path": "chapters/ch37.html",
+      "status": 200,
+      "sha256": "2f79170ebbc2bdc63b830056a8e5fdd4ae8dc16c47eb7738b02baa0957120f21"
+    },
+    {
+      "path": "chapters/ch38.html",
+      "status": 200,
+      "sha256": "d7d89c5ff38d54a875be34edc5bc7450c3805d4282ac8944b52b311b69b16765"
+    },
+    {
+      "path": "chapters/ch39.html",
+      "status": 200,
+      "sha256": "d6d0feb1163b77e726e38cfc74bc430d7881b5d49ac221512577d82f8c408881"
+    },
+    {
+      "path": "chapters/ch40.html",
+      "status": 200,
+      "sha256": "a2f233c015527a5360774a6f2f6c7da55372584a889e0cd9e39cadc6b58deb28"
+    },
+    {
+      "path": "chapters/ch41.html",
+      "status": 200,
+      "sha256": "daf3ad9b6a087dc75ea12711526f17780250fd6a0f5083235730c0fa11286d7e"
+    },
+    {
+      "path": "chapters/ch42.html",
+      "status": 200,
+      "sha256": "2822381225908ecbe67a8b4aac8a8bc1418c0e4eeebf7eecbdd2030e400ad18e"
+    },
+    {
+      "path": "chapters/ch43.html",
+      "status": 200,
+      "sha256": "6f2484266427a10279105280e2b6a538baa5472bcea5eb00fadacb4de9da84e7"
+    },
+    {
+      "path": "chapters/ch44.html",
+      "status": 200,
+      "sha256": "1306d13f5ed3fc3e03a86dc6f003e67c1dd926f3b6bd5432f780370af6ee2a6f"
+    },
+    {
+      "path": "chapters/ch45-s01.html",
+      "status": 200,
+      "sha256": "2e50d14451b070c89af97f348c12fc114ee1896db8dfba0c071020573c15451f"
+    },
+    {
+      "path": "chapters/ch45.html",
+      "status": 200,
+      "sha256": "75f51946dfeef3ade6d5d60f4d22d50b1307bfc882db4908fb4609353c4674fa"
+    },
+    {
+      "path": "chapters/ch46.html",
+      "status": 200,
+      "sha256": "0575183f1e4cee494f02d474112ae615a637a622dd442d83c984d9c7d14fd1d3"
+    },
+    {
+      "path": "chapters/ch47-s01.html",
+      "status": 200,
+      "sha256": "1653b7063286d68f70b22b97af8c380388472e24d5bec4a0dabb5fca11f11464"
+    },
+    {
+      "path": "chapters/ch47.html",
+      "status": 200,
+      "sha256": "ae7ed42f25f3c8cbf4699a6104a25d55929bf99f0e229f7571728c002d6b8331"
+    },
+    {
+      "path": "chapters/ch48.html",
+      "status": 200,
+      "sha256": "51b7d9b13155900070df79a2553e1fb5c3bab608649102fad2d9fb49805e815c"
+    },
+    {
+      "path": "chapters/ch49.html",
+      "status": 200,
+      "sha256": "d436329594866d559b7cf23553f136de984f48e445f45304e38efa845c975be6"
+    },
+    {
+      "path": "chapters/ch50.html",
+      "status": 200,
+      "sha256": "b51fa0c8364404777a9b4830205ab592a7497414a5b382e370fc5e3af32581ba"
+    },
+    {
+      "path": "chapters/ch51.html",
+      "status": 200,
+      "sha256": "2ff7aa5796a66eaa5e93db43d924fe54c250405a4a8da4f77be488cc808c41d9"
+    },
+    {
+      "path": "chapters/ch52.html",
+      "status": 200,
+      "sha256": "bc32449db87d8cb7091e07ff50c6a35b09e88839f5aa08cd49a655ecbacb17ac"
+    },
+    {
+      "path": "chapters/ch53.html",
+      "status": 200,
+      "sha256": "4812d82ec61730cf24aba313c150495663ccd6d284cc8ae56bc0fae8e1400e2d"
+    },
+    {
+      "path": "chapters/ch54-s01.html",
+      "status": 200,
+      "sha256": "9ddbb79e7d88b7328aa56ae3df05a42c3dbf088cc1801a1c9feaf4fc26a88f9e"
+    },
+    {
+      "path": "chapters/ch54-s02.html",
+      "status": 200,
+      "sha256": "9705610e74204d0a7c1ed5d435e223f92a908f1b529d569bed6176b4d710c8eb"
+    },
+    {
+      "path": "chapters/ch54.html",
+      "status": 200,
+      "sha256": "760884cdc246e1a38e66df0deb8b85f195ce1f0e2d1c405905a2bc45f6f27cc0"
+    },
+    {
+      "path": "chapters/ch55.html",
+      "status": 200,
+      "sha256": "384eea7574b422ae8444639999998d3473902fabed9e3568ac3b52cc3b4c1892"
+    },
+    {
+      "path": "chapters/ch56.html",
+      "status": 200,
+      "sha256": "d8a29ea60d8e627224abdb6fa0cd18fdb6eddfd23cdbf81ed5017fe33a4c5d5d"
+    },
+    {
+      "path": "chapters/ch57-s01.html",
+      "status": 200,
+      "sha256": "75aec720ff3faf119ce65cc99e26aa6ec7ad70d582aafab34446c6ddb35f8166"
+    },
+    {
+      "path": "chapters/ch57.html",
+      "status": 200,
+      "sha256": "a1303b31c27def040327ec7fe778a810b1f7228b5cac9002f28c0c61c4bdf2a7"
+    },
+    {
+      "path": "chapters/ch58.html",
+      "status": 200,
+      "sha256": "d37e083c5bdf429accddc8e18fb11d79b77791d33e35bcb4ffd5cfbad3ca7867"
+    },
+    {
+      "path": "chapters/ch59.html",
+      "status": 200,
+      "sha256": "04617fc7c432f74ee6291dd538af3deb5eaa78cc267046d1ad13e7a400e82617"
+    },
+    {
+      "path": "chapters/ch60.html",
+      "status": 200,
+      "sha256": "e085882c73396266c330bb458873ba62e683d7c8113940b10e9d0e5a8fae6fe9"
+    },
+    {
+      "path": "chapters/ch61.html",
+      "status": 200,
+      "sha256": "32f75fb87e46e52180759a41bd867ade8e0ee55c879e9cc659da6d214d0feb37"
+    },
+    {
+      "path": "chapters/ch62-s01.html",
+      "status": 200,
+      "sha256": "1a89e501de3f9b931644eb034682b4c9e44763864cf8c481e1fbcbd35afae488"
+    },
+    {
+      "path": "chapters/ch62-s02.html",
+      "status": 200,
+      "sha256": "5cce3ea75a03e3c12e1e26cd498831e8acf0e59ce131fcbb048715f969d64c2c"
+    },
+    {
+      "path": "chapters/ch62.html",
+      "status": 200,
+      "sha256": "cd2f12f87ed0d4042449a61402cd8c78001194a9670cd2edf7fe13748426fd9e"
+    },
+    {
+      "path": "chapters/ch63.html",
+      "status": 200,
+      "sha256": "14fdf9012197d21ca7cedd803f3c1016c2e2b66aebf68a44a130daf74d90f9af"
+    },
+    {
+      "path": "chapters/ch64.html",
+      "status": 200,
+      "sha256": "df7c11e58fc0539261736e402df7e64c94d5285b4777ef71ddd977e243cc042a"
+    },
+    {
+      "path": "chapters/ch65-s01.html",
+      "status": 200,
+      "sha256": "8c15d16a292f2ea72224aa755e5c8b928ec0e352a29c267ec5caf1e3270f6fda"
+    },
+    {
+      "path": "chapters/ch65-s02.html",
+      "status": 200,
+      "sha256": "b560ad9e8c7c7edfd64b2bf6662e25c591e2d2e56149c4f4a5042db93e9deb9f"
+    },
+    {
+      "path": "chapters/ch65.html",
+      "status": 200,
+      "sha256": "18838a66a94edc078f7e84da4e904b0ff93f7eda6ce37acc810a7bcafbf73bb8"
+    },
+    {
+      "path": "chapters/ch66-s01.html",
+      "status": 200,
+      "sha256": "ca5988b052d5015af1c46b1195168167c42b965954d2472729b9c4f9531ea97a"
+    },
+    {
+      "path": "chapters/ch66.html",
+      "status": 200,
+      "sha256": "5810bd9e2a7382296c47659a78d13623b26ddbb10514232a059d01b664ed2fb6"
+    },
+    {
+      "path": "chapters/ch67-s01.html",
+      "status": 200,
+      "sha256": "8d71e264b4147cccc28279d771bebd0806e3dccff89dcbebff1bb79b68a441cf"
+    },
+    {
+      "path": "chapters/ch67.html",
+      "status": 200,
+      "sha256": "19197cad9a01cd90eb19d87adb5d695c98af4f40c10b24a691c975fafd46f4d9"
+    },
+    {
+      "path": "chapters/ch68-s01.html",
+      "status": 200,
+      "sha256": "68a77456cffdaabf74826166c3a9fafb7688bea408f2d04f0893171d59cfbac3"
+    },
+    {
+      "path": "chapters/ch68.html",
+      "status": 200,
+      "sha256": "f1e1d063bb573a20286885671731cbfe261df41c3e47f7339a6d21bf01f43157"
+    },
+    {
+      "path": "chapters/ch69.html",
+      "status": 200,
+      "sha256": "7fb88b2fdb4c7b5a62387cb5e6255d660c7b9c56d11a92120774f17bed0e81be"
+    },
+    {
+      "path": "chapters/ch70-s01.html",
+      "status": 200,
+      "sha256": "d457ad7bc753f717bfe34f5283bc858225e0ad002f32d4c46bb892cddc614a17"
+    },
+    {
+      "path": "chapters/ch70-s02.html",
+      "status": 200,
+      "sha256": "dfaecc646cb84554cd2d3da19bc001cdfb0558cde837cd6e81d92deb396b049e"
+    },
+    {
+      "path": "chapters/ch70-s03.html",
+      "status": 200,
+      "sha256": "9f4b1f3905d4d6357ed096bf3c9a1d48b41e6d1d7601b471e652ee0c0970e58f"
+    },
+    {
+      "path": "chapters/ch70.html",
+      "status": 200,
+      "sha256": "31deb25d56e46f56ab3effd6a6b549018eac3b2691c34e2b68238a892106e0f1"
+    },
+    {
+      "path": "chapters/ch71.html",
+      "status": 200,
+      "sha256": "717b8de87400c550811282177f2fe1f7f9b519b0853fce1240513aef34aef79e"
+    },
+    {
+      "path": "chapters/ch72.html",
+      "status": 200,
+      "sha256": "6e079bac635a03d4268d0f1c439e6e575e25a8e44f293448e8ae27490450e8eb"
+    },
+    {
+      "path": "contents.html",
+      "status": 200,
+      "sha256": "5a684654404e3eb9b6df88fd14b0de908ea719d15bcde791538766c2629f6f8b"
+    },
+    {
+      "path": "figures/ch01-spectrum.png",
+      "status": 200,
+      "sha256": "12628a77797647122b2b1bec0f06af5074d2fbfec94084c61c91cb9bf22404df"
+    },
+    {
+      "path": "figures/ch61-scalar-cancellation.png",
+      "status": 200,
+      "sha256": "a7f29c91cd32ca03a355a7bee07bea34d7441bc22d516c6305f97ccbb9d28f2d"
+    },
+    {
+      "path": "historical-narrative.html",
+      "status": 200,
+      "sha256": "a721bfaaef65ab3a9fd01faade10e54178c6c0a648ac08b626f5e90dd7d6aead"
+    },
+    {
+      "path": "history.html",
+      "status": 200,
+      "sha256": "bf976a9e4653ea9f4dc54636f6da3af6514bc6ab37c8aafbf4dab5dcee9fe932"
+    },
+    {
+      "path": "incomplete-work.html",
+      "status": 200,
+      "sha256": "2a55af532da69c68ec6a64ee4ab458c7bfe31093970c12e4a50d233e9a337d24"
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "sha256": "f632d732a62f803d8b261cd8cc0acfb9d7294fc7748128d156474add815b9569"
+    },
+    {
+      "path": "lives/bohr.html",
+      "status": 200,
+      "sha256": "03e436018e1163e1ca349297835c8503c1409b27ee22e0b35edbd454f689e78f"
+    },
+    {
+      "path": "lives/born.html",
+      "status": 200,
+      "sha256": "561a9f0133075ccbf5aa37fbd3dfb998f6df1df7590710a53c1309104870c163"
+    },
+    {
+      "path": "lives/bose.html",
+      "status": 200,
+      "sha256": "bdad16f2e281020d66e80bec7d7032e415ad0bb356695572efc757c6c4c402b3"
+    },
+    {
+      "path": "lives/brout.html",
+      "status": 200,
+      "sha256": "94a916aac8ed7580db17a120226759033a90fc356a09f9dcc9323f8801a170d3"
+    },
+    {
+      "path": "lives/carl_anderson.html",
+      "status": 200,
+      "sha256": "cbc6efb0a57978675e420a3b19f3d738a28d42e339377519ffd1ab37bfdcd663"
+    },
+    {
+      "path": "lives/de_broglie.html",
+      "status": 200,
+      "sha256": "68feda22646bcf3d9e67fe0aeefa639b94d1a87ba71fc55b0668cce899da9de1"
+    },
+    {
+      "path": "lives/dirac.html",
+      "status": 200,
+      "sha256": "657fcdad7478e51574279bac573f98d48a5dc2047884d312073ab360b6a538af"
+    },
+    {
+      "path": "lives/einstein.html",
+      "status": 200,
+      "sha256": "11937f4071db9914e2367434a5a73f33a4809f209d144914fd1b5aca5149a37b"
+    },
+    {
+      "path": "lives/englert.html",
+      "status": 200,
+      "sha256": "d691d9d0e5661675511b51df2cd5ccfcdd5dba6d01c64f86bfd6f9c96d771533"
+    },
+    {
+      "path": "lives/fermi.html",
+      "status": 200,
+      "sha256": "8a135373075e16e90cdea693c6e623007dcf8c5b2f6aa21bab3ff9208c9472b2"
+    },
+    {
+      "path": "lives/gell_mann.html",
+      "status": 200,
+      "sha256": "a6ea5ecf3f1c9c0082c38a520f583818b94d5d4b473725f9a07fd9d1f1e87d07"
+    },
+    {
+      "path": "lives/goldstone.html",
+      "status": 200,
+      "sha256": "96bb3086b946737d0c188138e271d0c7bded120a70634b100ec8bf3da05d3a29"
+    },
+    {
+      "path": "lives/gross.html",
+      "status": 200,
+      "sha256": "ce97191da132a2c65285837e53b9649f25d47c08720b89470a638e807b5757cc"
+    },
+    {
+      "path": "lives/grossmann.html",
+      "status": 200,
+      "sha256": "babeb198459a5093cb02b67fee273ea1190e6df0f08ab2f8bc491d8363dedfc9"
+    },
+    {
+      "path": "lives/heisenberg.html",
+      "status": 200,
+      "sha256": "3516da79bbdb0f4adb3a9c5ee50c6acbca6b72759fd8701e6b34e4107e6491d2"
+    },
+    {
+      "path": "lives/higgs.html",
+      "status": 200,
+      "sha256": "00438cfad9874ac290c8d331d643768d113ba6fc184ae2157452c52945029c2e"
+    },
+    {
+      "path": "lives/jordan.html",
+      "status": 200,
+      "sha256": "2102759c767a87e2c1f551e0afafbc010c959f1144ecdedeec7760553c5db45d"
+    },
+    {
+      "path": "lives/lee.html",
+      "status": 200,
+      "sha256": "eee5d4dd90a42ba6b81f7b47c30d79bfc23b62337710326643d7c89f2f7dd968"
+    },
+    {
+      "path": "lives/mills.html",
+      "status": 200,
+      "sha256": "501c657867991c824564202c16cdce81d5914e8607030b68da5403e5de7b436a"
+    },
+    {
+      "path": "lives/minkowski.html",
+      "status": 200,
+      "sha256": "134504c82731f20f78c12cb8e910155f6f507540b3593161f8cf16d2615d848b"
+    },
+    {
+      "path": "lives/nambu.html",
+      "status": 200,
+      "sha256": "75484b51ca9b2003243e941d9ab209574b2012050f7cc735b8ce22152fd415d7"
+    },
+    {
+      "path": "lives/pauli.html",
+      "status": 200,
+      "sha256": "b07f83529fa61c19d7d4c0a97a7d9487da54de86e4ee8782f151a7a4c7151b64"
+    },
+    {
+      "path": "lives/philip_anderson.html",
+      "status": 200,
+      "sha256": "1daeeac5f23f1f3bc2ff16621b051be0e2844c77bdd3b1040fb1a4c24389cd2d"
+    },
+    {
+      "path": "lives/planck.html",
+      "status": 200,
+      "sha256": "e943076271bb5a47793b886c2ed49284b52c45863bbde1ef466dc8e91b5170f7"
+    },
+    {
+      "path": "lives/politzer.html",
+      "status": 200,
+      "sha256": "7b13a5b90f063b96580d755bbc7de19d05436e514a2096f94e3aa7b17b6f2039"
+    },
+    {
+      "path": "lives/rutherford.html",
+      "status": 200,
+      "sha256": "d5044b0106566cf470d37250b4f8dba43b3a8cdc8c00ee45f86554b33332dfef"
+    },
+    {
+      "path": "lives/salam.html",
+      "status": 200,
+      "sha256": "2d877aa90ac94f81f224fd4bce0b77822534b5af3fe21bb8e314465beaceef15"
+    },
+    {
+      "path": "lives/schrodinger.html",
+      "status": 200,
+      "sha256": "a62d91b6261e25db632f58394a0f09e55af837754079954eb6121f78fd236172"
+    },
+    {
+      "path": "lives/schwarzschild.html",
+      "status": 200,
+      "sha256": "ad74694380dafad03c9b7090d067f6884af74fcd6bee814a601f0122a3b337d5"
+    },
+    {
+      "path": "lives/weinberg.html",
+      "status": 200,
+      "sha256": "f79401a6c54351682925ff1f93f7b915122bd86d6a78d7357d6cae48f6a752ba"
+    },
+    {
+      "path": "lives/wilczek.html",
+      "status": 200,
+      "sha256": "62e2f7b13af995c3bccd34e641a3e4080c004cf37ae4042b577d94dc91c33d1a"
+    },
+    {
+      "path": "lives/wu.html",
+      "status": 200,
+      "sha256": "43f73242c9a82140c738833ae9872f906f8b7f6180207b851f400ac5facc068f"
+    },
+    {
+      "path": "lives/yang.html",
+      "status": 200,
+      "sha256": "b6adfa041c98f8fe2f8953f3733bfa79dfa87f59da271fb1ca7ca84a6077b973"
+    },
+    {
+      "path": "lives/zweig.html",
+      "status": 200,
+      "sha256": "0b9442f84a1fdad385d904c5325179aa0ecf1e53f3184c69f0c43542b99f3aeb"
+    },
+    {
+      "path": "plan-reader.js",
+      "status": 200,
+      "sha256": "db249721afd738ecbddc11f97618c2429ad1b5d9ccc0c7cdf230e4c42b40effa"
+    },
+    {
+      "path": "plan.html",
+      "status": 200,
+      "sha256": "04e13df390813de3c6a26bc3caa000d4fc8b84d9c7bf217a6986574c6457bc99"
+    },
+    {
+      "path": "prologue.html",
+      "status": 200,
+      "sha256": "a19694da24a8ef413efccb6815f3be6add21e50cb9924143b6dc91356fc36bb5"
+    },
+    {
+      "path": "publication-export.json",
+      "status": 200,
+      "sha256": "1d1e8fe309e7a9c44dcc3a4bb6fb10ef946282ca088b2be6dcac844bdf806013"
+    },
+    {
+      "path": "publication-notes.html",
+      "status": 200,
+      "sha256": "c63abd9721970fbb12d5ca2245323d843ee6849140583611fe6ae488a2d483db"
+    },
+    {
+      "path": "reader.js",
+      "status": 200,
+      "sha256": "dc64466b1208323f8c7f63a4a823a86cbf5bc29ccc1bc137dc4bdb6ec02bf8dd"
+    },
+    {
+      "path": "research/book-incomplete-work.json",
+      "status": 200,
+      "sha256": "67800719c86d2e65884ef918758e5068bd4916140580fc0c09dba245153ce9a8"
+    },
+    {
+      "path": "research/ch61-direct-ch61-causal-proof.pdf",
+      "status": 200,
+      "sha256": "27173d7d863a91281c87bba2996403ec014fd7b3f9ba023501c20ee161ed554f"
+    },
+    {
+      "path": "research/contribution-inventory.js",
+      "status": 200,
+      "sha256": "7592f4720f536e0411b19db854f61cac8ad5c3f6b375713a956b84dd731c21dc"
+    },
+    {
+      "path": "scientist-relationships.html",
+      "status": 200,
+      "sha256": "1b5ef8c1cb5949ecd10d30d0088a6da4fef1c376d32a555930d63929fc8e5edf"
+    },
+    {
+      "path": "sources/images/planck-bredig-1933-letter.jpg",
+      "status": 200,
+      "sha256": "7c5f0b3f5988b58e24510166a347e88c9db20562e861a955f743199603bbe210"
+    },
+    {
+      "path": "vendor/MathJax-LICENSE.txt",
+      "status": 200,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "vendor/input/tex/extensions/boldsymbol.js",
+      "status": 200,
+      "sha256": "d6771fee0772db2657796c8d0e20e1878bb3237f6d3ed1e828e1834a4ff743ca"
+    },
+    {
+      "path": "vendor/mathjax-3.2.2-tex-mml-svg.js",
+      "status": 200,
+      "sha256": "1f17a7ed95ff4a4b27d16bf0fb5f80b915686ee8673e82983a2876ecf8cb9fae"
+    }
+  ],
+  "excluded_material_probes": [
+    {
+      "path": "transcript.txt",
+      "status": 404
+    },
+    {
+      "path": "HANDOFF.md",
+      "status": 404
+    },
+    {
+      "path": ".codex/config.toml",
+      "status": 404
+    },
+    {
+      "path": "sources/primary/private-packet.pdf",
+      "status": 404
+    }
+  ],
+  "scope": "Anonymous HTTP and byte comparisons; the five refused chapter readers are not rendered."
+}

@@ -65,6 +65,10 @@ rows.extend(['','</details>','',
  '- [Unfinished-work report]('+base+'incomplete-work.html)',
  '- [Publication workflow](.github/workflows/pages.yml)',
  '- [Asset attribution and rights notes](ATTRIBUTIONS.md)','',
+ '### Publication verification records','',
+ '- [Anonymous live-page and served-byte checks](release/live-publication.json)',
+ '- [Live desktop/mobile reader checks](release/live-reader-validation.json)',
+ '- [Mathematical content and figure preservation](release/source-preservation.json)','',
  'A successful deployment checks publication, not mathematical completeness. Existing bounded scientific and historical reviews retain their stated scope. No blanket open license is asserted for third-party material.',''])
 (R/'README.md').write_text('\n'.join(rows),encoding='utf-8')
 print('Built README with live Pages links to all 72 chapters and 23 supplements.')

@@ -1,0 +1,54 @@
+{
+  "chapter": "C66",
+  "title": "Wilczek: anyons and quantum topology",
+  "author": "Luna",
+  "status": "author_candidate_frozen_for_independent_review_not_accepted",
+  "updated": "2026-12-09",
+  "candidate": {
+    "path": "book/chapters/ch66.html",
+    "sha256": "6acad01ba7a758bcd83651fbf1c5ebcc1ce3b0e205bfd5cfc5b7348201c98f15",
+    "prior_held_candidate": "657e2d9a978170bba9f80aa7a3c09e0f8073aa14fa8bf9e113d709557fe4fda9",
+    "freeze_note": "Successor candidate after reviewer findings: removed an accidental visible literal newline escape and shifted the figure right-axis label inward. Prior frozen hash 657e2d9a978170bba9f80aa7a3c09e0f8073aa14fa8bf9e113d709557fe4fda9 is retained as version history."
+  },
+  "coverage": {
+    "main_sections": 10,
+    "numbered_equations": 18,
+    "complete_solutions": 5,
+    "quantitative_figures": 1,
+    "source_records": 12
+  },
+  "derived_or_bounded_results": [
+    "two-particle planar configuration quotient and its fundamental group",
+    "scalar U(1) character classification conditional on the stated Artin presentation",
+    "exchange boundary condition and angular spectrum on the universal cover",
+    "radial endpoint integrability and a one-channel contact-domain family",
+    "ideal charge-flux Aharonov-Bohm phases with explicit SI conventions",
+    "conditional thermodynamic Laughlin Berry phase from the stated screened norm and derivative limit",
+    "full-braid versus exchange-angle modulo-pi ambiguity"
+  ],
+  "open_obligations": [
+    "prove the full Artin braid presentation, including general-position and move-classification arguments",
+    "prove or source the relative general-position lemma used in the three-dimensional comparison",
+    "derive the screened two-quasihole norm from a specified plasma and boundary model and prove derivative/integrated-connection control of its remainder",
+    "inspect original technical pages for Leinaas-Myrheim, Laughlin, and Arovas-Schrieffer-Wilczek if lawful access becomes available; no access restriction may be bypassed",
+    "complete original-page and priority audit of the pre-1982 trail cited by Wilczek",
+    "inspect full experimental methods and reconstruct detector/systematic inference for the 2020-2025 interferometer papers"
+  ],
+  "evidence": {
+    "source_ledger": "book/research/ch66-source-ledger.md",
+    "result_ledger": "book/research/ch66-result-ledger.md",
+    "equation_ledger": "book/research/ch66-equation-ledger.json",
+    "figure_manifest": "book/research/ch66-figure-manifest.json",
+    "browser_check": "book/research/ch66-browser-check.json",
+    "author_checks": "book/research/ch66-author-checks.md",
+    "restart_checkpoint": "book/research/ch66-restart-checkpoint.md",
+    "static_check": "book/research/ch66-author-verify.py",
+    "print_pdf": "book/reviews/ch66-author-print.pdf"
+  },
+  "independent_review": {
+    "reviewer": "Terra36",
+    "status": "candidate hash requested; bounded review pending",
+    "scope": "mathematics, historical/source claims, raw math, geometry, desktop/mobile layout, links, and print"
+  },
+  "review_boundary": "The frozen candidate has bounded rendered/print checks. This status is not full historical source acceptance and does not close the proof obligations above. Do not change the chapter bytes without sending Terra36 and root the successor SHA-256 and delta."
+}

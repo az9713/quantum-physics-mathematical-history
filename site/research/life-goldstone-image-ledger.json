@@ -1,0 +1,34 @@
+{
+  "subject": "Jeffrey Goldstone",
+  "embedded_images": [],
+  "decision": "No image is embedded. MIT’s memorial portrait is credited to the Department of Physics but no reuse permission was found. Linked scans are original scientific documents retained as evidence, not embedded in the portrait.",
+  "candidates": [
+    {
+      "id": "mit-memorial-portrait",
+      "description": "Portrait accompanying MIT News memorial.",
+      "source_url": "https://news.mit.edu/2026/physicist-jeffrey-goldstone-dies-1110",
+      "identity_status": "Caption identifies Jeffrey Goldstone.",
+      "provenance_status": "Credited courtesy of MIT Department of Physics; underlying original not identified.",
+      "rights_status": "Reuse permission not established.",
+      "action": "Do not embed; link to memorial only."
+    },
+    {
+      "id": "brueckner-paper-scan",
+      "description": "1957 scientific paper page images.",
+      "source_url": "https://doi.org/10.1098/rspa.1957.0037",
+      "identity_status": "Title and author verified on original page image.",
+      "provenance_status": "Independent public scan; publisher record linked.",
+      "rights_status": "Reuse permission not established.",
+      "action": "Link to local scan/page images only."
+    },
+    {
+      "id": "broken-symmetries-scan",
+      "description": "1962 journal paper page images.",
+      "source_url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.127.965",
+      "identity_status": "Byline and title verified on first page.",
+      "provenance_status": "Independent public scan; publisher record linked.",
+      "rights_status": "Reuse permission not established.",
+      "action": "Link only; not embedded."
+    }
+  ]
+}

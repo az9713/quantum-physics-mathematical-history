@@ -1,0 +1,112 @@
+{
+  "manuscript_sha256": "58eb3a03d66145c884e7e81961aadbe8e60e9a341aae7f2aa0cd5d089ab9c2e3",
+  "static": {
+    "ids": 44,
+    "math_segments": 869,
+    "numbered_equations": 43,
+    "broken_local_links": []
+  },
+  "viewports": [
+    {
+      "width": 1440,
+      "documentWidth": 1440,
+      "overflow": false,
+      "math": 867,
+      "mathErrors": [],
+      "imagesLoaded": true,
+      "figurePrefix": "\"Fig. 41.\" counter(fig) \". \""
+    },
+    {
+      "width": 390,
+      "documentWidth": 390,
+      "overflow": false,
+      "math": 867,
+      "mathErrors": [],
+      "imagesLoaded": true,
+      "figurePrefix": "\"Fig. 41.\" counter(fig) \". \""
+    }
+  ],
+  "figures": [
+    {
+      "viewBox": [
+        0,
+        0,
+        720,
+        316.79998779296875
+      ],
+      "content": [
+        0,
+        -1,
+        720,
+        318.79998779296875
+      ],
+      "clipped": false,
+      "path": "figures\\ch41-legendre.svg"
+    },
+    {
+      "viewBox": [
+        0,
+        0,
+        561.5999755859375,
+        446.3999938964844
+      ],
+      "content": [
+        0,
+        0,
+        561.5999755859375,
+        446.3999938964844
+      ],
+      "clipped": false,
+      "path": "figures\\ch41-sphere.svg"
+    },
+    {
+      "viewBox": [
+        0,
+        0,
+        482.3999938964844,
+        360
+      ],
+      "content": [
+        0,
+        -0.4700852334499359,
+        482.3999938964844,
+        360.4700927734375
+      ],
+      "clipped": false,
+      "path": "figures\\ch41-projector.svg"
+    }
+  ],
+  "print": {
+    "before": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "during": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "after": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "all_open": true,
+    "restored": true
+  },
+  "page_errors": [],
+  "browser_version": "159.0.8154.58"
+}

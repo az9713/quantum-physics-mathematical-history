@@ -1,0 +1,114 @@
+{
+  "portrait": "Steven Weinberg",
+  "edges": [
+    {
+      "from": "Steven Weinberg",
+      "to": "Frederick Weinberg",
+      "kind": "parent-child",
+      "direction": "father of Steven",
+      "sources": [
+        "s-nobel-bio",
+        "s-aps"
+      ],
+      "basis": "Nobel autobiography and obituary; no private family correspondence used."
+    },
+    {
+      "from": "Steven Weinberg",
+      "to": "Eva Weinberg",
+      "kind": "parent-child",
+      "direction": "mother of Steven",
+      "sources": [
+        "s-nobel-bio",
+        "s-aps"
+      ],
+      "basis": "Nobel autobiography and obituary."
+    },
+    {
+      "from": "Steven Weinberg",
+      "to": "Louise Goldwasser Weinberg",
+      "kind": "spouses",
+      "direction": "married in 1954; both pursued academic careers",
+      "sources": [
+        "s-nobel-bio",
+        "s-aps",
+        "s-cern-interview"
+      ],
+      "basis": "First-person retrospective and later public accounts."
+    },
+    {
+      "from": "Steven Weinberg",
+      "to": "Elizabeth Weinberg",
+      "kind": "parent-child",
+      "direction": "daughter, born in Berkeley in 1963",
+      "sources": [
+        "s-nobel-bio",
+        "s-ut-obit"
+      ],
+      "basis": "First-person autobiography and UT obituary."
+    },
+    {
+      "from": "Steven Weinberg",
+      "to": "Sheldon Glashow",
+      "kind": "schoolmates-and-independent-scientific-contributors",
+      "direction": "met at Bronx Science; later independent electroweak work",
+      "sources": [
+        "s-aps",
+        "s-weinberg-lecture",
+        "s-nobel-award"
+      ],
+      "basis": "Sources support school relationship and distinct scientific contributions; no joint authorship claimed."
+    },
+    {
+      "from": "Steven Weinberg",
+      "to": "Sam Treiman",
+      "kind": "doctoral-advisor",
+      "direction": "Princeton PhD adviser",
+      "sources": [
+        "s-nobel-bio",
+        "s-aps"
+      ],
+      "basis": "Autobiography and obituary."
+    },
+    {
+      "from": "Steven Weinberg",
+      "to": "David Frisch",
+      "kind": "research-mentor/colleague",
+      "direction": "helped him begin research in Copenhagen",
+      "sources": [
+        "s-nobel-bio"
+      ],
+      "basis": "Weinberg's retrospective statement."
+    },
+    {
+      "from": "Steven Weinberg",
+      "to": "Gunnar Källén",
+      "kind": "research-mentor/colleague",
+      "direction": "helped him begin research in Copenhagen",
+      "sources": [
+        "s-nobel-bio"
+      ],
+      "basis": "Weinberg's retrospective statement."
+    },
+    {
+      "from": "Steven Weinberg",
+      "to": "Abdus Salam and Sheldon Glashow",
+      "kind": "shared-award-and-field-history",
+      "direction": "shared 1979 Nobel award for contributions to unified weak/electromagnetic theory",
+      "sources": [
+        "s-nobel-award",
+        "s-weinberg-lecture"
+      ],
+      "basis": "Award record and participant lecture; no claim of a single joint project."
+    },
+    {
+      "from": "Steven Weinberg",
+      "to": "Mark G. Raizen",
+      "kind": "colleague/student recollection",
+      "direction": "Raizen published a memorial account and relayed a former student's story",
+      "sources": [
+        "s-aps-pt"
+      ],
+      "basis": "Raizen's memorial, not direct testimony from the student or Weinberg."
+    }
+  ]
+}

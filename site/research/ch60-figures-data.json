@@ -1,0 +1,31 @@
+{
+  "mass_definition": "t=gprime/g; MZ/(gv/2)=sqrt(1+t^2), MW/(gv/2)=1, photon=0",
+  "current_definition": "Z/gZ: eL=-1/2+s²,eR=s²,νL=1/2",
+  "domain_and_samples": {
+    "t": [
+      0,
+      3,
+      301
+    ],
+    "s²": [
+      0,
+      1,
+      301
+    ]
+  },
+  "checks": {
+    "t1_MZ_over_MW": 1.4142135623730951,
+    "s2_quarter_eL": -0.25,
+    "s2_quarter_eR": 0.25
+  },
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.2.6",
+  "matplotlib": "3.9.3",
+  "files": {
+    "ch60-masses.svg": "94f0d87c048af7244433a445e5eafbc88482015c53bb6aa8ca3b3d957a17c754",
+    "ch60-masses.png": "2f00001af8a8fc09ab23458c136d1ad800d7bfb65b7f529549c2e6fa8cf4c2f8",
+    "ch60-currents.svg": "e815ab10363a6b93bccdbab8efca4ecd871237e7ce38b7d22874594dfc5c0907",
+    "ch60-currents.png": "8e1b58cdd6275286e725b9ddfd37fc64b0b7f993ceb1e8bdd0b87191eab847ee"
+  },
+  "scope": "tree-level algebra, not experimental measurement"
+}

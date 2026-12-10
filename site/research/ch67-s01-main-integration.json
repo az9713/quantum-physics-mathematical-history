@@ -1,0 +1,17 @@
+{
+  "purpose": "Narrow integration pointer and superseded proof-gap wording update after C67-S01 review.",
+  "predecessor": "book/research/ch67-before-s01-integration.html",
+  "predecessor_sha256": "795264657f06c3c8d2c8b2ed0bf480e088a9b844395304da909139b97abd0159",
+  "successor": "book/chapters/ch67.html",
+  "successor_sha256": "dbd0171bee5a59bffc490edac762d906a16d97a286cce39583459b7121504724",
+  "diff": "book/research/ch67-s01-main-integration.diff",
+  "changed_claims": [
+    "Removed unsupported general higher-n SU(n) pi3 classification from this SU(3) chapter argument.",
+    "Linked the reviewed SU(3) winding proof supplement.",
+    "Linked the reviewed local heat-kernel coefficient derivation supplement."
+  ],
+  "unchanged_scope": [
+    "No historical-source claims changed.",
+    "No model, anomaly coefficient, axion potential, or measured input changed."
+  ]
+}

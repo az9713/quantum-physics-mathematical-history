@@ -1,0 +1,186 @@
+{
+  "subject": "Peter Ware Higgs",
+  "events": [
+    {
+      "id": "LH01",
+      "date": "1929-05-29",
+      "event": "Born in Elswick, Newcastle upon Tyne",
+      "sources": [
+        "S01",
+        "S06"
+      ],
+      "confidence": "high",
+      "basis": "Edinburgh institutional CV and Royal Society memoir agree."
+    },
+    {
+      "id": "LH02",
+      "date": "1930s-1947",
+      "event": "Family lived in Birmingham, then Bristol; Higgs attended Halesowen, Cotham, and City of London schools",
+      "sources": [
+        "S01",
+        "S06"
+      ],
+      "confidence": "high for place/school chronology; medium for home-school details",
+      "basis": "CV provides dates/schools; Close memoir adds schooling circumstances."
+    },
+    {
+      "id": "LH03",
+      "date": "1947-1954",
+      "event": "Studied at King's College London; BSc 1950, MSc 1951, PhD 1954 in molecular vibrations",
+      "sources": [
+        "S01"
+      ],
+      "confidence": "high",
+      "basis": "Institutional CV and listed dissertation."
+    },
+    {
+      "id": "LH04",
+      "date": "1949 summer",
+      "event": "First visited Edinburgh with a school friend while hitchhiking",
+      "sources": [
+        "S05"
+      ],
+      "confidence": "high as Higgs's retrospective report",
+      "basis": "Interview printed p.8; this is recollection, not travel documentation."
+    },
+    {
+      "id": "LH05",
+      "date": "1954-1956",
+      "event": "Returned to Edinburgh as Royal Commission Senior Student and Research Fellow",
+      "sources": [
+        "S01",
+        "S05"
+      ],
+      "confidence": "high",
+      "basis": "CV dates; interview describes Kemmer/personal and professional reasons."
+    },
+    {
+      "id": "LH06",
+      "date": "1956-1960",
+      "event": "Held London research fellowships and temporary UCL mathematics lectureship",
+      "sources": [
+        "S01"
+      ],
+      "confidence": "high",
+      "basis": "Institutional CV."
+    },
+    {
+      "id": "LH07",
+      "date": "1960-10",
+      "event": "Joined Edinburgh's Tait Institute as Lecturer in Mathematical Physics",
+      "sources": [
+        "S01",
+        "S05"
+      ],
+      "confidence": "high",
+      "basis": "CV and 2012 interview."
+    },
+    {
+      "id": "LH08",
+      "date": "1964-07-24 received; 1964-09-15 published",
+      "event": "First short paper appeared in Physics Letters 12, 132-133",
+      "sources": [
+        "S03",
+        "S10"
+      ],
+      "confidence": "high",
+      "basis": "Higgs Nobel lecture says submitted 24 July and accepted; bibliographic publication metadata gives published date."
+    },
+    {
+      "id": "LH09",
+      "date": "1964-06-22 received; 1964-08-31 published",
+      "event": "Englert and Brout paper appeared before Higgs's revised PRL paper",
+      "sources": [
+        "S03",
+        "S12"
+      ],
+      "confidence": "high for published sequence",
+      "basis": "Higgs Nobel lecture reports receipt and publication relation; APS gives publication date."
+    },
+    {
+      "id": "LH10",
+      "date": "1964-08-31 received; 1964-10-19 published",
+      "event": "Revised Higgs paper appeared in Physical Review Letters 13, 508-509 and acknowledged Englert and Brout",
+      "sources": [
+        "S03",
+        "S11"
+      ],
+      "confidence": "high",
+      "basis": "Higgs's account and inspected original paper footnote."
+    },
+    {
+      "id": "LH11",
+      "date": "1964-10-12 received; 1964-11-16 published",
+      "event": "Guralnik, Hagen, and Kibble paper appeared in PRL 13, 585-587",
+      "sources": [
+        "S03",
+        "S13"
+      ],
+      "confidence": "high for publication chronology",
+      "basis": "APS metadata; Higgs's lecture says their work published a little later."
+    },
+    {
+      "id": "LH12",
+      "date": "1965-1966",
+      "event": "Sabbatical year at UNC Chapel Hill; worked further on his Abelian model",
+      "sources": [
+        "S01",
+        "S03"
+      ],
+      "confidence": "high",
+      "basis": "CV dates and first-person lecture."
+    },
+    {
+      "id": "LH13",
+      "date": "1970; 1980; 1996",
+      "event": "Promoted to Reader; appointed Personal Chair; retired and became emeritus",
+      "sources": [
+        "S01"
+      ],
+      "confidence": "high",
+      "basis": "CV."
+    },
+    {
+      "id": "LH14",
+      "date": "2012-07-04",
+      "event": "ATLAS and CMS announced discovery of a new particle consistent with the predicted boson",
+      "sources": [
+        "S02"
+      ],
+      "confidence": "high",
+      "basis": "Edinburgh obituary's institutional description; full experimental collaboration papers not surveyed in this life portrait."
+    },
+    {
+      "id": "LH15",
+      "date": "2013",
+      "event": "Shared Nobel Prize in Physics with François Englert",
+      "sources": [
+        "S01",
+        "S14"
+      ],
+      "confidence": "high",
+      "basis": "Official CV and Nobel Foundation."
+    },
+    {
+      "id": "LH16",
+      "date": "2024-04-08",
+      "event": "Died at home in Edinburgh aged 94 following short illness",
+      "sources": [
+        "S02"
+      ],
+      "confidence": "high",
+      "basis": "University statement published next day."
+    },
+    {
+      "id": "EVT17",
+      "date": "1964-03 to 1964-06",
+      "event": "Contracted hepatitis B, missed the last two scheduled lectures, and returned to work at the start of July",
+      "sources": [
+        "S06"
+      ],
+      "confidence": "medium-high",
+      "basis": "Later Royal Society memoir uses former student Richard Henderson's lecture index and Higgs's later correspondence; no medical record inspected."
+    }
+  ],
+  "date_warning": "Do not collapse received, accepted, and publication dates. Popular retellings sometimes place Higgs's first Physics Letters paper in 1964 early in the year; the official chronology is 24/27 July receipt and 15 September publication, while the 1964 PRL revision followed on 19 October."
+}

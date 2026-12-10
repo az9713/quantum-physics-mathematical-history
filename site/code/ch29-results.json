@@ -1,0 +1,1700 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.2.6",
+    "scipy": "1.16.0",
+    "matplotlib": "3.9.3"
+  },
+  "units": "hbar=1; speed=1; J=1; beta*hbar=1 for continuum",
+  "checks": [
+    {
+      "name": "L2: local number 0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L2: CAR aa 0,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L2: CAR aadag 0,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L2: CAR aa 0,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L2: CAR aadag 0,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L2: local number 1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L2: CAR aa 1,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L2: CAR aadag 1,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L2: CAR aa 1,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L2: CAR aadag 1,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L2: interior bond 0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L2: boundary parity",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: local number 0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: CAR aa 0,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: CAR aadag 0,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: CAR aa 0,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: CAR aadag 0,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: CAR aa 0,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: CAR aadag 0,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: local number 1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: CAR aa 1,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: CAR aadag 1,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: CAR aa 1,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: CAR aadag 1,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: CAR aa 1,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: CAR aadag 1,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: local number 2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: CAR aa 2,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: CAR aadag 2,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: CAR aa 2,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: CAR aadag 2,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: CAR aa 2,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: CAR aadag 2,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: interior bond 0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: interior bond 1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L3: boundary parity",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: local number 0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aa 0,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aadag 0,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aa 0,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aadag 0,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aa 0,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aadag 0,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aa 0,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aadag 0,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: local number 1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aa 1,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aadag 1,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aa 1,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aadag 1,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aa 1,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aadag 1,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aa 1,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aadag 1,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: local number 2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aa 2,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aadag 2,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aa 2,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aadag 2,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aa 2,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aadag 2,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aa 2,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aadag 2,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: local number 3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aa 3,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aadag 3,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aa 3,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aadag 3,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aa 3,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aadag 3,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aa 3,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: CAR aadag 3,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: interior bond 0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: interior bond 1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: interior bond 2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L4: boundary parity",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: local number 0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 0,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 0,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 0,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 0,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 0,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 0,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 0,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 0,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 0,4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 0,4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: local number 1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 1,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 1,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 1,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 1,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 1,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 1,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 1,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 1,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 1,4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 1,4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: local number 2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 2,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 2,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 2,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 2,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 2,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 2,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 2,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 2,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 2,4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 2,4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: local number 3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 3,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 3,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 3,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 3,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 3,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 3,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 3,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 3,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 3,4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 3,4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: local number 4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 4,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 4,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 4,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 4,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 4,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 4,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 4,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 4,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aa 4,4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: CAR aadag 4,4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: interior bond 0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: interior bond 1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: interior bond 2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: interior bond 3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L5: boundary parity",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: local number 0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 0,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 0,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 0,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 0,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 0,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 0,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 0,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 0,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 0,4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 0,4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 0,5",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 0,5",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: local number 1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 1,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 1,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 1,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 1,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 1,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 1,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 1,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 1,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 1,4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 1,4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 1,5",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 1,5",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: local number 2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 2,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 2,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 2,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 2,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 2,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 2,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 2,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 2,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 2,4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 2,4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 2,5",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 2,5",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: local number 3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 3,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 3,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 3,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 3,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 3,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 3,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 3,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 3,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 3,4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 3,4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 3,5",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 3,5",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: local number 4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 4,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 4,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 4,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 4,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 4,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 4,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 4,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 4,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 4,4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 4,4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 4,5",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 4,5",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: local number 5",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 5,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 5,0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 5,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 5,1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 5,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 5,2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 5,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 5,3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 5,4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 5,4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aa 5,5",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: CAR aadag 5,5",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: interior bond 0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: interior bond 1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: interior bond 2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: interior bond 3",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: interior bond 4",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "L6: boundary parity",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "boson CCR on protected core",
+      "residual": 7.105427357601002e-15,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "local string energy normal ordering on core",
+      "residual": 2.6645352591003757e-15,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "thermal string mean with controlled geometric cutoff",
+      "residual": 8.215650382226158e-15,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "thermal string variance with controlled geometric cutoff",
+      "residual": 7.164407955784213e-14,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "continuum quadrature a=1.0",
+      "residual": 6.70019595361282e-14,
+      "tolerance": 3e-06,
+      "passed": true
+    },
+    {
+      "name": "continuum quadrature a=2.0",
+      "residual": 5.891953591685706e-13,
+      "tolerance": 3e-06,
+      "passed": true
+    },
+    {
+      "name": "continuum quadrature a=4.0",
+      "residual": 8.380407479080532e-12,
+      "tolerance": 3e-06,
+      "passed": true
+    },
+    {
+      "name": "continuum quadrature a=8.0",
+      "residual": 1.6196732843809514e-10,
+      "tolerance": 3e-06,
+      "passed": true
+    },
+    {
+      "name": "continuum quadrature a=16.0",
+      "residual": 2.5598625441602962e-09,
+      "tolerance": 3e-06,
+      "passed": true
+    },
+    {
+      "name": "continuum quadrature a=32.0",
+      "residual": 4.083921290032322e-08,
+      "tolerance": 3e-06,
+      "passed": true
+    },
+    {
+      "name": "continuum quadrature a=64.0",
+      "residual": 6.568331016865159e-07,
+      "tolerance": 3e-06,
+      "passed": true
+    },
+    {
+      "name": "spin ring p=1 spectrum against fermion sum",
+      "residual": 1.7763568394002505e-15,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "parity sector p=1 state count",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "spin ring p=-1 spectrum against fermion sum",
+      "residual": 1.3322676295501878e-15,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "parity sector p=-1 state count",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "correlated00_11 full joint-diagonal variance",
+      "residual": 4.163336342344337e-17,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "correlated00_11 joint square factor is five",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "fixed_total20_02 full joint-diagonal variance",
+      "residual": 1.6653345369377348e-16,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "fixed_total20_02 joint square factor is five",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "ring Fourier orthonormal L3 theta0.0",
+      "residual": 4.440892098500626e-16,
+      "tolerance": 5e-14,
+      "passed": true
+    },
+    {
+      "name": "ring Fourier orthonormal L3 theta0.5",
+      "residual": 2.6572093736730185e-16,
+      "tolerance": 5e-14,
+      "passed": true
+    },
+    {
+      "name": "ring Fourier orthonormal L4 theta0.0",
+      "residual": 1.3045915666186429e-16,
+      "tolerance": 5e-14,
+      "passed": true
+    },
+    {
+      "name": "ring Fourier orthonormal L4 theta0.5",
+      "residual": 4.1673859810426385e-16,
+      "tolerance": 5e-14,
+      "passed": true
+    },
+    {
+      "name": "ring Fourier orthonormal L5 theta0.0",
+      "residual": 1.8135339856183225e-16,
+      "tolerance": 5e-14,
+      "passed": true
+    },
+    {
+      "name": "ring Fourier orthonormal L5 theta0.5",
+      "residual": 1.1567760097407056e-16,
+      "tolerance": 5e-14,
+      "passed": true
+    },
+    {
+      "name": "ring Fourier orthonormal L6 theta0.0",
+      "residual": 7.589797637411643e-16,
+      "tolerance": 5e-14,
+      "passed": true
+    },
+    {
+      "name": "ring Fourier orthonormal L6 theta0.5",
+      "residual": 7.808607788435434e-16,
+      "tolerance": 5e-14,
+      "passed": true
+    },
+    {
+      "name": "ring Fourier orthonormal L7 theta0.0",
+      "residual": 3.3306690738754696e-16,
+      "tolerance": 5e-14,
+      "passed": true
+    },
+    {
+      "name": "ring Fourier orthonormal L7 theta0.5",
+      "residual": 1.8524412125723677e-15,
+      "tolerance": 5e-14,
+      "passed": true
+    },
+    {
+      "name": "ring Fourier orthonormal L8 theta0.0",
+      "residual": 6.635797160192447e-16,
+      "tolerance": 5e-14,
+      "passed": true
+    },
+    {
+      "name": "ring Fourier orthonormal L8 theta0.5",
+      "residual": 1.963802231778371e-15,
+      "tolerance": 5e-14,
+      "passed": true
+    },
+    {
+      "name": "ring Fourier orthonormal L9 theta0.0",
+      "residual": 6.070320551524721e-16,
+      "tolerance": 5e-14,
+      "passed": true
+    },
+    {
+      "name": "ring Fourier orthonormal L9 theta0.5",
+      "residual": 1.5182103060715837e-15,
+      "tolerance": 5e-14,
+      "passed": true
+    },
+    {
+      "name": "modern two-fermion occupation coefficient",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "printed division gives norm squared one quarter",
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "fermion sine-window single ordered sum",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "same-mode fermion n(1-n) zero j0",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "same-mode fermion n(1-n) zero j1",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "same-mode fermion n(1-n) zero j2",
+      "residual": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "Dyson odd remainder Delta0.0",
+      "residual": 0.0,
+      "tolerance": 2e-14,
+      "passed": true
+    },
+    {
+      "name": "Dyson odd remainder Delta1.0",
+      "residual": 0.0,
+      "tolerance": 2e-14,
+      "passed": true
+    },
+    {
+      "name": "Dyson odd remainder Delta5.0",
+      "residual": 0.0,
+      "tolerance": 2e-14,
+      "passed": true
+    },
+    {
+      "name": "resonant exact node vs leading pi squared",
+      "residual": 1.4997597826618576e-32,
+      "tolerance": 1e-12,
+      "passed": true
+    }
+  ],
+  "check_count": 263,
+  "string_finite": {
+    "l": 7.0,
+    "a": 2.3,
+    "matrix_mean": 0.3113097482128579,
+    "formula_mean": 0.3113097482128661,
+    "matrix_variance": 0.04776586561108835,
+    "formula_variance": 0.047765865611159995,
+    "occupation_cutoff": 22,
+    "geometric_tail_bound": 4.194305000000005e-16
+  },
+  "continuum_band": [
+    1,
+    3
+  ],
+  "bulk_variance_per_length": 0.45773518282792286,
+  "continuum": [
+    {
+      "a": 1.0,
+      "variance": 0.28623188092122975,
+      "variance_per_length": 0.28623188092122975,
+      "vacuum_boundary_variance": 0.025055776506715092,
+      "quadrature_difference": 6.70019595361282e-14
+    },
+    {
+      "a": 2.0,
+      "variance": 0.7034195556537318,
+      "variance_per_length": 0.3517097778268659,
+      "vacuum_boundary_variance": 0.024905881213992787,
+      "quadrature_difference": 5.891953591685706e-13
+    },
+    {
+      "a": 4.0,
+      "variance": 1.5670159364353733,
+      "variance_per_length": 0.3917539841088433,
+      "vacuum_boundary_variance": 0.02393635125813675,
+      "quadrature_difference": 8.380407479080532e-12
+    },
+    {
+      "a": 8.0,
+      "variance": 3.349362277748962,
+      "variance_per_length": 0.4186702847186202,
+      "vacuum_boundary_variance": 0.02421909604935401,
+      "quadrature_difference": 1.6196732843809514e-10
+    },
+    {
+      "a": 16.0,
+      "variance": 6.96141197553098,
+      "variance_per_length": 0.4350882484706862,
+      "vacuum_boundary_variance": 0.024219888863474166,
+      "quadrature_difference": 2.5598625441602962e-09
+    },
+    {
+      "a": 32.0,
+      "variance": 14.2353952388147,
+      "variance_per_length": 0.4448561012129594,
+      "vacuum_boundary_variance": 0.024216910887039846,
+      "quadrature_difference": 4.083921290032322e-08
+    },
+    {
+      "a": 64.0,
+      "variance": 28.83317298694536,
+      "variance_per_length": 0.45051832792102126,
+      "vacuum_boundary_variance": 0.02421735424695113,
+      "quadrature_difference": 6.568331016865159e-07
+    }
+  ],
+  "ring_L6": {
+    "1": {
+      "momenta": [
+        0.5235987755982988,
+        1.5707963267948966,
+        2.6179938779914944,
+        3.665191429188092,
+        4.71238898038469,
+        5.759586531581287
+      ],
+      "one_particle": [
+        -1.7320508075688774,
+        -1.2246467991473532e-16,
+        1.7320508075688774,
+        1.7320508075688776,
+        3.6739403974420594e-16,
+        -1.7320508075688767
+      ],
+      "many_particle_count": 32
+    },
+    "-1": {
+      "momenta": [
+        0.0,
+        1.0471975511965976,
+        2.0943951023931953,
+        3.141592653589793,
+        4.1887902047863905,
+        5.235987755982989
+      ],
+      "one_particle": [
+        -2.0,
+        -1.0000000000000002,
+        0.9999999999999996,
+        2.0,
+        1.0000000000000009,
+        -1.0000000000000002
+      ],
+      "many_particle_count": 32
+    }
+  },
+  "figures": {
+    "ch29-kernels.svg": "f7613195d2ec8ba8db9349aeb54ff7d2208adbfc0ab67b6938fcf603e2b0b13e",
+    "ch29-ring.svg": "9d2f9a2c8d7e0f27e77b14378e9d3ecd9e8ee4f4b8b1ff6207b7a4c937e87bd7"
+  }
+}

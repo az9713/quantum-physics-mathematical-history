@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 310" role="img" aria-labelledby="title desc">
+<title id="title">Octet-operator multiplicities</title>
+<desc id="desc">Decompositions of endomorphism spaces show two octets on the octet and one on the decuplet.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#edf4fa}.title{font-size:22px;font-weight:700}.sub{font-size:15px;fill:#c7d5df}.irrep{font-size:17px;font-weight:700}.count{font-size:12px;fill:#d5e0e8}.foot{font-size:15px;fill:#b7dbea}</style>
+<rect width="100%" height="100%" rx="12" fill="#101720"/>
+<text x="34" y="62" class="title">Octet states</text>
+<text x="34" y="90" class="sub">End(8): dimension 64</text>
+<rect x="34" y="110" width="62" height="86" rx="8" fill="#202d39" stroke="#69879b" stroke-width="2"/><text x="65.0" y="140" text-anchor="middle" class="irrep">1</text><text x="65.0" y="169" text-anchor="middle" class="count">1 dim</text>
+<rect x="104" y="110" width="84" height="86" rx="8" fill="#184e63" stroke="#61c7d8" stroke-width="2"/><text x="146.0" y="140" text-anchor="middle" class="irrep">8s</text><text x="146.0" y="169" text-anchor="middle" class="count">1 copy</text>
+<rect x="196" y="110" width="84" height="86" rx="8" fill="#184e63" stroke="#61c7d8" stroke-width="2"/><text x="238.0" y="140" text-anchor="middle" class="irrep">8a</text><text x="238.0" y="169" text-anchor="middle" class="count">1 copy</text>
+<rect x="288" y="110" width="172" height="86" rx="8" fill="#202d39" stroke="#69879b" stroke-width="2"/><text x="374.0" y="140" text-anchor="middle" class="irrep">10 + 10bar</text><text x="374.0" y="169" text-anchor="middle" class="count">20 dims</text>
+<rect x="468" y="110" width="74" height="86" rx="8" fill="#202d39" stroke="#69879b" stroke-width="2"/><text x="505.0" y="140" text-anchor="middle" class="irrep">27</text><text x="505.0" y="169" text-anchor="middle" class="count">27 dims</text>
+<text x="34" y="227" class="foot">Two octets: two independent reduced matrix elements.</text>
+<text x="650" y="62" class="title">Decuplet states</text>
+<text x="650" y="90" class="sub">End(10): dimension 100</text>
+<rect x="650" y="110" width="62" height="86" rx="8" fill="#202d39" stroke="#69879b" stroke-width="2"/><text x="681.0" y="140" text-anchor="middle" class="irrep">1</text><text x="681.0" y="169" text-anchor="middle" class="count">1 dim</text>
+<rect x="720" y="110" width="84" height="86" rx="8" fill="#184e63" stroke="#61c7d8" stroke-width="2"/><text x="762.0" y="140" text-anchor="middle" class="irrep">8</text><text x="762.0" y="169" text-anchor="middle" class="count">1 copy</text>
+<rect x="812" y="110" width="84" height="86" rx="8" fill="#202d39" stroke="#69879b" stroke-width="2"/><text x="854.0" y="140" text-anchor="middle" class="irrep">27</text><text x="854.0" y="169" text-anchor="middle" class="count">27 dims</text>
+<rect x="904" y="110" width="84" height="86" rx="8" fill="#202d39" stroke="#69879b" stroke-width="2"/><text x="946.0" y="140" text-anchor="middle" class="irrep">64</text><text x="946.0" y="169" text-anchor="middle" class="count">64 dims</text>
+<text x="650" y="227" class="foot">One octet: one reduced matrix element.</text>
+</svg>

@@ -1,0 +1,55 @@
+{
+  "url": "[local-preview]/book/lives/nambu.html",
+  "http_status": 200,
+  "desktop_1440": {
+    "title": "Yoichiro Nambu — a documented life",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "documentWidth": 1440,
+    "bodyWidth": 1440,
+    "mainWidth": 920,
+    "claims": 29,
+    "images": 0,
+    "brokenFragments": []
+  },
+  "mobile_390": {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 390,
+    "bodyWidth": 390,
+    "mainWidth": 390,
+    "table": {
+      "wrapper": 354,
+      "content": 720,
+      "tabIndex": 0
+    }
+  },
+  "keyboard_table": {
+    "scroll_left_after_arrow_right": 366,
+    "available_range": 366
+  },
+  "relationship_anchor_works": true,
+  "source_anchor_works": true,
+  "print_style": {
+    "matches": true,
+    "htmlBackground": "rgb(255, 255, 255)",
+    "bodyBackground": "rgb(255, 255, 255)",
+    "colorScheme": "light",
+    "docWidth": 390,
+    "margin": "0px"
+  },
+  "pdf_bytes": 191628,
+  "console_errors": [],
+  "failed_requests": [],
+  "bad_responses": [],
+  "screenshots": [
+    "life-nambu-desktop-1440.png",
+    "life-nambu-mobile-390.png"
+  ],
+  "pdf": "life-nambu-print-letter.pdf",
+  "html_sha256": "5fa6a25f1eeb78c16a746f1f06866213028bd6a4a68a6fd7c153a1f069ae455e"
+}

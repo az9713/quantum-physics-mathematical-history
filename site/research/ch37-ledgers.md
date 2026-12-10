@@ -1,0 +1,87 @@
+# Chapter 37 author ledgers
+
+Date: 2026-12-09. Author continuation: /root/author_ch37_resume. Independent mathematics and historical/source reviews are PENDING. This record is author evidence, not acceptance. The frozen hash is in ch37-validation.json and ch37-handoff.md after final checks.
+
+## Scope and prerequisites
+
+- Manuscript: book/chapters/ch37.html, twelve numbered sections, six complete problem solutions, eight source entries, two computed figures.
+- Binding author brief/spec/protocol/editor brief and three required skills read. Actual C08 opening and premise reviewed: no relativistic proof is used here. All mathematics relies on the explicit advanced calculus/linear algebra/ODE baseline or is proved locally. No dependency on C15's disputed claims.
+- Planned C37 result: canonical Jacobian flow conserves two generators and volume. It is proved in §37.2; source and proof are distinguished from quantization proposals.
+- No shared index, CSS, plan, bibliography, production status or other chapter/life files modified.
+
+## Result and proof ledger
+
+All statuses below mean author-derived and awaiting independent review. Code support is supplementary, never the proof.
+
+| ID | Exact result / category | Hypotheses and boundary | Anchor / equations | Source relationship and support |
+|---|---|---|---|---|
+| C37-R01 | Canonical Jacobian bracket, definition; alternation/product rule, exact algebra | C-infinity real functions on oriented open R3 | bracket-definition, 37.1–2 | Nambu pp2405,2408; determinant/product proof |
+| C37-R02 | Conserved H1,H2 and det Dflow=1, local exact theorem | Smooth autonomous generators; flow remains in open set; no global completeness inferred | liouville, 37.3–4 | Nambu p2405; full derivative and flow-Jacobian proof |
+| C37-R03 | Canonical map iff det DF=1, exact theorem | Smooth diffeomorphism with smooth inverse; oriented bracket | canonical-characterization, 37.5 | Nambu pp2406–7; chain-rule determinant proof |
+| C37-R04 | Generator relabelling rescales vector field by 2-Jacobian | Smooth functions of H1,H2; determinant1 preserves time | canonical, 37.6 | Nambu p2406 eq10; cross-product expansion |
+| C37-R05 | FI and finite bracket preservation | All five smooth functions; local flow; no boundary needed | fundamental-identity, 37.7–8 | Later axiom, Takhtajan preprint8–10; determinant coefficient proof |
+| C37-R06 | Boundary integration-by-parts flux | Piecewise smooth boundary, smooth functions; compact support/periodic/no-flux removes term | canonical, 37.9 | Direct divergence theorem, no unspecified boundary deletion |
+| C37-R07 | Torque-free Euler equations in body axes | Right-handed principal axes, positive distinct moments, no external torque | top, 37.10–11 | Nambu pp2405–6; rotating-basis derivation, SI dimensions |
+| C37-R08 | Nonlinear extreme-axis stability and middle-axis instability | Fixed positive momentum sphere; distinct ordered moments | top-stability,37.12,37.20 | Energy bound and exact separatrix, not imaginary-eigenvalue inference |
+| C37-R09 | All-energy quadrature, low-energy elliptic orbit, period and limiting separatrix | Regular energy bands; signs/turning points inherited from ODE | top-quadrature/elliptic-top,37.13–20 | Modern explicit reconstruction; special functions defined and differentiated; DOP853 support |
+| C37-R10 | Subordinate bracket is Poisson with Casimir C | Smooth C; regular leaf for local reduced coordinates | subordinate-poisson | FI proof plus extension-independence integral; body-axis sign explicit |
+| C37-R11 | Stationary invariant density; limits of ensemble/ergodicity claims | Nonnegative integrable density normalized; finite Z required; boundary specified separately | poisson | Nambu p2405 motivates ensemble; continuity derivation and counterconditions local |
+| C37-R12 | Local two-generator representation; torus global obstruction | Smooth divergence-free field nonzero locally; global real single-valued generators excluded on example | poisson | Flow-box/closed2form and Stokes arguments; no global classification claimed |
+| C37-R13 | Higher-arity canonical FI and volume | Smooth functions on oriented Rn, n>=3; observable last convention | nary-result,37.21–22 | Nambu p2405; all-index antisymmetry and determinant proof |
+| C37-R14 | F times leaf-coordinate n-vector satisfies FI | Smooth F including zeros; explicit integrable coordinate distribution | arity,37.23–24 | Direct defect calculation; no necessity/singular normal-form theorem claimed |
+| C37-R15 | Sum of disjoint canonical 3-tensors can fail FI | R6, a=x1x4,b=x2,f=x3,g=x5,h=x6 | sum-counterexample,37.25 | Residual -1 proved by differentiation, exact code; Takhtajan preprint13 remark5 |
+| C37-R16 | Surface-action extremals transport loops up to relabelling | Regular periodic immersed loop surface; fixed endpoints; smooth time-independent generators | surface-action/action-components,37.26–32 | Takhtajan preprint16–19; full forms and component variation; endpoint projected-loop condition distinguished |
+| C37-R17 | Triple product has unit, Leibniz and FI failures | Full associative matrix algebra; explicit 3x3 examples, FI inputs Hermitian | operator-failures,37.33–36 | Nambu p2408–9 alternation/product experiments; exact code; FI counterexample is explicit modern reconstruction |
+| C37-R18 | Fixed Hermitian-pair derivation iff commuting joint spectra collinear | Full M_N(C), finite N, Hermitian H,G | matrix-collapse,37.37–38 | Modern finite-dimensional repair of Nambu p2409 operator-division argument; full Eij proof |
+| C37-R19 | Spin algebra central triple relation; ordinary p,q,I relation | Declared spin algebra/Casimir; compact-support invariant differential-operator domain | original-representations,37.39 | Nambu pp2409–10; algebraic hypotheses scoped, no full spin representation theorem claimed |
+| C37-R20 | Octonion associator is alternating but fails Leibniz | Explicit quaternion-pair product37.40 | cayley,37.40–41 | Nambu p2410; full alternativity/polarization proof; exact example and code |
+| C37-R21 | One explicit Cayley derivation preserves product but not its generator labels | Fixed a=e1,b=e2; arbitrary quaternion pair input | cayley,37.42 | Nambu eq62; derived delta_r formula/product proof; all64 basis products checked |
+| C37-R22 | Normalized special-Jordan derivation is [a,[b,c]]/4 | Associative underlying product, Jordan half-symmetrization | jordan,37.43 | Nambu p2411 eqs67–73; eight-term expansion; generic3x3 code |
+| C37-R23 | Weighted lattice shifts realize c=-(1+2rho) in stated convention | Finite-support algebraic vectors, ordinary right-to-left products, rho²+rho+1=0 | lattice-representation,37.44–45 | Takhtajan preprint23; six products displayed and exact reduction code; source constants distinguished |
+| C37-R24 | Determinant FI mechanism in commutative differential algebra | Commutative associative real bilinear product, 3 commuting derivations | commutative-mechanism,37.46 | Dito etal preprint20–21; direct proof over commutative algebra |
+| C37-R25 | Zariski scheme description, source-reported scoped construction | Enlarged labels, different addition, parameter not module-bilinear, Taylor derivations | deformation,37.47 | Dito etal preprint12–21; not claimed an independently reconstructed full factorization/evaluation theorem or Hilbert model |
+| C37-R26 | Single linear/quadratic Nambu pair need not generate every traceless linear field | M=[a]cross B always singular; diag(1,1,-2) counterexample | original-classical | Nambu p2406 parameter count bounded by explicit determinant argument; original Eq12 correctly contains the half in the quadratic form |
+| C37-R27 | Local sum-of-three-pairs divergencefree representation | Smooth closed2form on star-shaped patch; no global topology inference | original-classical,37.48 | Radial potential proof; Nambu pp2407–8 vector-potential proposal |
+| C37-R28 | Definite quadratic pair canonical normal form | Real symmetric A,B; A positive or negative definite; determinant1 changes | original-classical | Nambu pp2406–7; explicit normalized A^-1/2 and oriented diagonalization |
+
+## Equation ledger
+
+37.1–4 bracket, product rule, dynamics, divergence. 37.5–9 canonical maps, relabelling, FI, determinant defect, boundary flux. 37.10–20 Euler equations, invariants, stability, quadrature, elliptic functions/period/separatrix. 37.21–25 arity, weighted leaf tensor and 6D counterexample. 37.26–32 form contraction, action, characteristic surface and full variation. 37.33–39 operator triple and exact failures, finite-matrix collapse, Casimir relation. 37.40–43 octonions, explicit derivation and Jordan normalization. 37.44–47 weighted shifts and algebraic deformation mechanism. 37.48 radial homotopy. All labels unique/sequential; see executed validation for actual counts.
+
+## Source and inspection ledger
+
+Public originals/preprints saved in research/ch37-*.pdf; extracted text is navigation, images control source-critical statements. Access date2026-12-09. Nambu original public copy is INFN-hosted; other saved PDFs are arXiv original preprints, not journal facsimiles.
+
+| Source ID | Edition, original trail and stable address | Actual controlling images personally viewed during continuation | Claim/read limits |
+|---|---|---|---|
+| C37-S01 | Nambu, Generalized Hamiltonian Dynamics, PRD7(8)2405–2412(1973), DOI10.1103/PhysRevD.7.2405; received1972-12-26, published1973-04-15. https://www.to.infn.it/~mussod/PhysRevD.7.2405.pdf | ch37-nambu-page1–8.png, all8actualPDFpages; p2412 only references atop page; reviewer high-resolution n2 independently inspected during repair | Full §§I–IV source audit. Original Eq12 contains the half; an earlier author misreading is removed. Literal p2410Eq63 is opposite the associative reduction of Eq62; p2411Eq72 lacks the factor1/4 resulting from Eq71. No unseen erratum/cause/novelty claim. Next paper below p2412 excluded. |
+| C37-S02 | Sahoo/Val­sakumar, Nambu mechanics and its quantization, PRA46(7)4410–4412(1992), DOI10.1103/PhysRevA.46.4410; received1992-05-04,published1992-10-01 | No full original page inspected; official APS abstract/metadata viewed | Only chronology,fivepoint condition and stated scope; not proof/no-go details. |
+| C37-S03 | Takhtajan, On Foundation of the Generalized Nambu Mechanics, arXivhep-th/9301111v1 posted1993-01-26; CMP160(2)295–315(1994),DOI10.1007/BF02103278 | PDF/printed pages8,9,10,13,16,17,18,19,23,24,25; extracted text also first6,last6 and controlling portions | Preprint technical edition explicit. Publisher DOI inaccessible via web; institutional journal metadata says315 while arXiv says316. No journal collation. Theorem8 prints positive sqrt(-3), stated maps/order recompute negative; table proves it. |
+| C37-S04 | Chatterjee/Takhtajan, Aspects of Classical and Quantum Nambu Mechanics, arXivhep-th/9507125v1 posted1995-07-24; LMP37(4)475–482(1996), DOI10.1007/BF00312678 | PDFpages6,7,8=printed5,6,7 | File named ch37-chatterjee1995 is the JOINT Aspects paper. Eq28 identical shifts print c=rho²(rho+1), differing from both Takhtajan and recomputation. Higherarity representations reported, not their formulas promoted to proved correctness. No journal collation. |
+| C37-S05 | Dito/Flato/Sternheimer/Takhtajan, Deformation Quantization and Nambu Mechanics, arXivhep-th/9602016v2; first1996-02-05,revised1996-03-19,document1996-03-08; CMP183,1–22(1997),DOI10.1007/BF02509794 | PDFpages13–22=printed12–21, plusPDF24–25=printed23–24 | Product nonunit/non-distributivity at preliminary stage, not R[[h]]-linearity, enlarged labels and Taylor structure scoped. Full factorization/evaluation theorem is source-described; conditional determinant mechanism proved. No universal quantization claim. |
+| C37-S06 | Estabrook, Comments on Generalized Hamiltonian Dynamics, PRD8,2740–2743(1973),DOI10.1103/PhysRevD.8.2740 | No full original; publication-trail metadata verified via contemporary response records/search | Topic and citation only; no technical result relied upon. |
+| C37-S07 | Bayen/Flato, Remarks concerning Nambu's generalized mechanics, PRD11,3049–3053(1975),DOI10.1103/PhysRevD.11.3049;received1974-11-14,published1975-05-15 | Official APS metadata/abstract, fulltext requires authorization | Historical embedding topic only, not original proof. |
+| C37-S08 | Mukunda/E.C.G.Sudarshan, Relation between Nambu and Hamiltonian mechanics, PRD13,2846–2850(1976),DOI10.1103/PhysRevD.13.2846,published1976-05-15 | Official APS metadata/abstract, fulltext requires authorization | Fourdimensional embedding described only as their abstract's claim; no prerequisite. |
+
+No archival document images are embedded in the reader. Saved controlling source images are private research/review evidence, not a declaration of reader-facsimile reuse rights. No personal-story extrapolation from coauthorship. Husimi/Gürsey/Ramond acknowledgement is explicitly Nambu's retrospective testimony (p2411).
+
+## Notation ledger
+
+Complete local table at #notation. Key translations: Nambu H=our C (half squared angular momentum), G=our E; cross-product order retained. D_ab f={a,b,f}={f,a,b} in arity3; nary observable-last differs from observable-first when n even. Subordinate [f,g]_C={f,C,g} has body-fixed negative angular-momentum sign. Original bracket square brackets do not silently equal modern matrix commutators. Omega denotes volume form locally, not angular frequency. Elliptic k is modulus, SciPy m=k². varpi is elliptic frequency. rho is primitive cube root; no probability density shares it (density r). T, octonion associator, Jordan associator and their derivation maps are distinct. Jordan half-symmetrization forces factor1/4.
+
+## Computation and figure ledger
+
+- Saved executed code: book/code/ch37_checks.py. Python3.13.5,NumPy2.2.6,SciPy1.16.0,SymPy1.14.0,Matplotlib3.9.3 (actual output environment in ch37-checks.json).
+- Exact canonical polynomial FI residual0; 6D direct-sum residual-1; matrix unit bracket E12−E21; commuting-generator Leibniz residualE13; Hermitian-input operatorFI residualS23; normalizedJordan generic3x3 residual0; lattice six-products constant−2rho−1; Cayley associatorLeibniz residual4e2; fixed Cayley derivation product rule on64basis products.
+- Nondimensional top I=(1,2,3),ell²1,epsilon0.4; code uses SciPy parameter k². Amplitudes A=.316227766016838,B=.632455532033676,D=.9486832980505138;varpi=.31622776601683794;period21.932506523359628. t0–2period,1601samples. DOP853 rtol2e−12,atol2e−14. Max comparison1.8898771436681727e−12, sphere1.7763568394002505e−14, energy5.9396931817445875e−15. Gates1e−9/1e−13. These finite tests supplement proofs.
+- Fig37.1 book/figures/ch37-euler-intersection.svg: computed sphere and energy ellipsoid, two exact low-energy orbit components, contrasting short gold tangent arrows on the blue branch only. Equal box aspect AND common coordinate limits [-1.2,1.2] on every axis; true orthographic projection via set_proj_type('ortho'), view elevation22/azimuth40. Transparent complete wireframes intentionally show rear portions. Arrow shafts at samples70/220 are 1.2 times instantaneous velocity, head ratio0.6, zorder20. Data tested against both constraints. Final matching PNG viewed after regeneration.
+- Fig37.2 book/figures/ch37-euler-time.svg: exact L1,L2,L3 versus t/predictedperiod and numericalODE−elliptic discrepancy, no fitting. Final matching PNG viewed after regeneration.
+- Final SVG bounds and screenshot checks/MathJax/mobile/print reported in ch37-validation.json. Asset hashes in ch37-manifest.json. All illustrations are original quantitative constructions, not historical data.
+
+## Remaining contributions and review routing
+
+1. Root to route frozen manuscript and ledgers to separate different-model mathematical and historical reviewers. Explicit critical targets: matrixFI multiplications, finiteN collapse necessity/sufficiency, Cayley signs, Jordan factor, lattice six-products vs source constants, loop boundary conditions, algebraic product assumptions, Euler elliptic/stability and figure projection. No selfacceptance.
+2. C37-H01 historical supplement, assigned root integration queue: acquire and technically inspect full Sahoo/Valsakumar1992, Estabrook1973, Bayen/Flato1975,Mukunda/Sudarshan1976; collate final journal equations of Takhtajan1994 and Chatterjee/Takhtajan1996 against accessed preprints. Their proofs are not hidden prerequisites and are not claimed reconstructed here.
+3. C37-P01 optional later-program supplement, assigned root scope/corpus queue: full factorization/Moyal evaluation proof for Ditoetal scheme, higherarity5/7operator-formula audit, later regular/singular Nambu–Poisson classification and later brane/3algebra programs. Present chapter intentionally gives a conditional determinant mechanism and sourced bounded program description, not those broader theorems or an exhaustive post1997survey.
+4. Root's Nambu symmetry-breaking/particle/string contribution owners retain those separate book obligations. C37 does not claim full lifetime corpus or complete life portrait. No links invented to nonexistent biography.
+5. Open mathematical/physical problem locally stated: no universal completed quantization follows from these constructions; Hilbert positivity, measurement,unitarity,analytic nonzero-parameter limit and global arbitrary-manifold claims need hypotheses/proofs. Do not convert this into a universal impossibility theorem.

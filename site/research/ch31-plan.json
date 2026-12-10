@@ -1,0 +1,106 @@
+{
+  "chapter": "C31",
+  "owner": "author_ch17",
+  "status": "Full selected-scope author manuscript; independent math/history pending",
+  "sha256": "b9c49b76e68b1fcb67d806793277b2c695984577d725fea369bfca1262fbbb2e",
+  "sections": [
+    {
+      "anchor": "contents",
+      "title": "Contents"
+    },
+    {
+      "anchor": "problem",
+      "title": "31.1 A charge gap leaves a magnetic degree of freedom"
+    },
+    {
+      "anchor": "finite-fock",
+      "title": "31.2 A finite fermion model with every sign specified"
+    },
+    {
+      "anchor": "dimer",
+      "title": "31.3 The exact dimer identifies both the exchange and its error"
+    },
+    {
+      "anchor": "projection",
+      "title": "31.4 Controlled projection of a finite degenerate band"
+    },
+    {
+      "anchor": "graph",
+      "title": "31.5 A graph of local moments and an exact trimer check"
+    },
+    {
+      "anchor": "ligand",
+      "title": "31.6 A ligand changes both the order and the denominators"
+    },
+    {
+      "anchor": "channels",
+      "title": "31.7 Different orbitals and different exchange signs"
+    },
+    {
+      "anchor": "original",
+      "title": "31.8 What the original superexchange argument actually did"
+    },
+    {
+      "anchor": "bounds",
+      "title": "31.9 Ground-state energy, a classical reference and frustration"
+    },
+    {
+      "anchor": "spinwave",
+      "title": "31.10 From finite spin matrices to a quadratic approximation"
+    },
+    {
+      "anchor": "bogoliubov",
+      "title": "31.11 An exact theorem for the regulated quadratic Hamiltonian"
+    },
+    {
+      "anchor": "infrared",
+      "title": "31.12 Zero-point motion, order of limits and the singlet problem"
+    },
+    {
+      "anchor": "rvb",
+      "title": "31.13 Resonating valence bonds: an exact finite construction"
+    },
+    {
+      "anchor": "materials",
+      "title": "31.14 What a magnetic measurement can establish"
+    },
+    {
+      "anchor": "history",
+      "title": "31.15 Publications, colleagues and the unfinished broader program"
+    },
+    {
+      "anchor": "problems",
+      "title": "31.16 Problems with complete solutions"
+    },
+    {
+      "anchor": "notation",
+      "title": "31.17 Notation and the proved interfaces"
+    },
+    {
+      "anchor": "sources",
+      "title": "31.18 Original publications and source boundaries"
+    }
+  ],
+  "exact_claims": "research/ch31-ledger.json",
+  "notation": "research/ch31-notation.json",
+  "sources": "research/ch31-source-ledger.json",
+  "remaining": "research/ch31-remaining-corpus-work.json",
+  "interfaces": [
+    "projection",
+    "projection-theorem",
+    "finite-fock",
+    "graph",
+    "spinwave-cutoff",
+    "two-mode",
+    "loop-overlap"
+  ],
+  "dependencies": [
+    "C19 actualspin/antisymmetry",
+    "C22actualdeterminants",
+    "C26finiteBOminmaxproof",
+    "C13completeoscillator",
+    "C28stableexchangeconvention",
+    "C29finiteCARconvention locally reproved"
+  ],
+  "review": "Root routes separate different-model mathematics/history; no self acceptance"
+}

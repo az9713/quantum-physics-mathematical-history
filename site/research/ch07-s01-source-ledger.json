@@ -1,0 +1,129 @@
+{
+  "contribution": "C07-S01 / BOSE-O02",
+  "status": "author source inspection complete; chapter mathematical reconstruction complete; independent Terra review pending",
+  "author_model": "gpt-6-luna",
+  "paper": {
+    "original_title": "LXXI. On the Deduction of Rydberg’s Law from the Quantum Theory of Spectral Emission",
+    "original_byline": "Satyendra Nath Basu, M.Sc., University Lecturer in Physics, University College of Science, Calcutta",
+    "standardized_author": "S. N. Bose (later standard form; original byline says Basu)",
+    "journal": "The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science",
+    "series": "Sixth Series",
+    "volume": 40,
+    "issue": 239,
+    "issue_designation": "Number CCXXXIX — November 1920",
+    "pages": "619–627",
+    "doi": "10.1080/14786441108636167",
+    "publisher_record": "https://www.tandfonline.com/doi/abs/10.1080/14786441108636167",
+    "repository_item": "https://archive.org/details/londonedinburg6401920lond",
+    "full_volume_pdf": "https://archive.org/download/londonedinburg6401920lond/londonedinburg6401920lond.pdf",
+    "local_volume": "book/research/ch07-s01-philmag-v40-1920-ia.pdf",
+    "sha256": "102a0e6ec13708db7c46cfa5c0bbcd8d356ce4589ca245a915f365bae89f6c43",
+    "access": "Public-domain Internet Archive scan of the original bound journal volume; 892 PDF pages, 63 MB. The contents page is scan p. 10 and identifies issue CCXXXIX as November, article start p. 619. Printed pp. 619–627 map to scan PDF pp. 631–639. Publisher full text is gated; actual technical inspection used the public-domain bound-volume primary scan, not publisher text.",
+    "date_limit": "Original first page says ‘Communicated by the Author’ but no receipt date. No day or receipt date is asserted. Publisher’s 2009 online date is digitization metadata, not original publication date.",
+    "visual_page_images": [
+      "book/research/ch07-s01-original-pm-page-631.png (printed p. 619)",
+      "book/research/ch07-s01-original-pm-page-632.png (printed p. 620)",
+      "book/research/ch07-s01-original-pm-page-633.png (printed p. 621)",
+      "book/research/ch07-s01-original-pm-page-634.png (printed p. 622)",
+      "book/research/ch07-s01-original-pm-page-635.png (printed p. 623)",
+      "book/research/ch07-s01-original-pm-page-636.png (printed p. 624)",
+      "book/research/ch07-s01-original-pm-page-637.png (printed p. 625)",
+      "book/research/ch07-s01-original-pm-page-638.png (printed p. 626)",
+      "book/research/ch07-s01-original-pm-page-639.png (printed p. 627)"
+    ],
+    "secondary_reprint": "book/research/bose-corpus-audit-volume.pdf, reprint pp. 86–94, also visually inspected; explicitly not treated as the original journal page source."
+  },
+  "mathematical_source_map": [
+    {
+      "claim": "Action-rule premise and transition-frequency law",
+      "printed_pages": "619",
+      "scan_pages": "631",
+      "visual_status": "inspected"
+    },
+    {
+      "claim": "Valence-electron net-Coulomb plus fixed-axis dipole-core approximation",
+      "printed_pages": "620",
+      "scan_pages": "632",
+      "visual_status": "inspected"
+    },
+    {
+      "claim": "Kinetic/potential energy, first integrals, Hamilton–Jacobi separation, quantization conditions",
+      "printed_pages": "621",
+      "scan_pages": "633",
+      "visual_status": "inspected"
+    },
+    {
+      "claim": "Radial and polar action integrals, allowed angular region, small-dipole premise",
+      "printed_pages": "622",
+      "scan_pages": "634",
+      "visual_status": "inspected"
+    },
+    {
+      "claim": "Elliptic-integral reduction and stated second-order angular approximation",
+      "printed_pages": "623",
+      "scan_pages": "635",
+      "visual_status": "inspected"
+    },
+    {
+      "claim": "Quantized action equations, dimensionless shift equation and energy formula",
+      "printed_pages": "624",
+      "scan_pages": "636",
+      "visual_status": "inspected"
+    },
+    {
+      "claim": "Ionized-atom variant, series labels and Rydberg/Ritz comparison",
+      "printed_pages": "625",
+      "scan_pages": "637",
+      "visual_status": "inspected"
+    },
+    {
+      "claim": "Azimuthal assignments, qualitative status, limitations, Landé footnote says 1919",
+      "printed_pages": "626",
+      "scan_pages": "638",
+      "visual_status": "inspected"
+    },
+    {
+      "claim": "Author summary and conjecture about L varying with radial quantum",
+      "printed_pages": "627",
+      "scan_pages": "639",
+      "visual_status": "inspected"
+    }
+  ],
+  "historical_relations": [
+    "First page cites Bohr, Phil. Mag. July 1913, and Sommerfeld, Annalen der Physik 51 (1916).",
+    "Original p. 625 cites Sommerfeld, Verhandlungen der Deutschen Physikalischen Gesellschaft, May 1919; p. 626 footnote reads Landé, Physikalische Zeitschrift 1919 (not 1909 as the shared secondary audit transcribes).",
+    "Original p. 625 distinguishes Rydberg’s N/(m+f)^2 from Ritz’s N/(m+f+phi/m^2)^2 and compares spectral terms; it makes no personal relationship or influence claim.",
+    "No personal letters or laboratory records were inspected; no claim about Bose’s motives, friendship, mentorship, or direct influence is made.",
+    "Bose p. 625 cites Sommerfeld alone; the Sommerfeld bibliography lists the 1919 series-spectrum paper as Sommerfeld and W. Kossel, Verhandlungen der Deutschen Physikalischen Gesellschaft 21 (1919), 240–259. This is bibliographic reconciliation only; that original paper was not technically inspected."
+  ],
+  "gaps": [
+    "Issue is identified as November from the original volume contents; no exact issue day or article receipt date is claimed.",
+    "No independent empirical spectral dataset or raw line table is reconstructed; the chapter’s derivation is a conditional old-quantum model result, not an empirical fit.",
+    "Historical technical inspection is complete for the article pages in this primary scan; broader correspondence and later reception are outside this supplement."
+  ],
+  "metadata_checks": {
+    "sommerfeld_bibliography_url": "https://sommerfeld.userweb.mwn.de/WWW/AS_Bib1.html",
+    "specific_entry": "Sommerfeld, Arnold; Kossel, W.: Auswahlprinzip und Verschiebungssatz bei Serienspektren; Verhandlungen der Deutschen Physikalischen Gesellschaft, vol. 21 (1919), pp. 240–259.",
+    "access_status": "HTML bibliography entry inspected; underlying 1919 paper not inspected.",
+    "publisher_doi_record": "https://www.tandfonline.com/doi/abs/10.1080/14786441108636167",
+    "publisher_record_access": "Publisher page retrieval was unavailable during this review; article metadata and technical claims are taken from the original bound-volume scan. Internet Archive metadata/scan provided the local primary source."
+  },
+  "page_image_sha256": {
+    "book/research/ch07-s01-volume-toc-issue239.png": "e25e9450e9149774989fbff6acd1cb78f1f3764a393f96d71a4d653fcc4302ea",
+    "book/research/ch07-s01-original-pm-page-631.png": "72447dcdfc727392dc3a5081dc5f3cfb8eaa66e3e6479fcaf3b512d7a622e998",
+    "book/research/ch07-s01-original-pm-page-632.png": "fcb1a98923205274d7643037eb2721292deaaca7de6bad6b77dab3c461d99935",
+    "book/research/ch07-s01-original-pm-page-633.png": "566bf7a8212a4f8a16ee033feb3488803a0bfe8c630d90dd2df2c13fa4cf1f70",
+    "book/research/ch07-s01-original-pm-page-634.png": "3a1b55d9e078cdbc682aa49592bf8742f2b4a1d7bfa8e1bcff92ffb0e3633343",
+    "book/research/ch07-s01-original-pm-page-635.png": "5ac3a2ca26b4bcdd5b0fb200787dc6b23f73cd1e5fcea4884560f0ab3974d8a3",
+    "book/research/ch07-s01-original-pm-page-636.png": "385b7dc1d006b801cfbf6f0058a9da11c8200c87dd3cfe9c478fb7109e793e3a",
+    "book/research/ch07-s01-original-pm-page-637.png": "2eeb8eb51fa47f6f3a24f9e65ea8ec9c88d3e23e22abd81cb525d44117743de1",
+    "book/research/ch07-s01-original-pm-page-638.png": "fa81e68062bfe3c666a85808e2e23f58056730d1cdb5e5db70f51814a592d791",
+    "book/research/ch07-s01-original-pm-page-639.png": "e7e9fa59e6248b656cb9e13064d8d121d13ba9f7c347a9227ebd39fe250864d7"
+  },
+  "access_limits": {
+    "technical_primary_source": "Public-domain Internet Archive scan of original bound journal volume; local PDF SHA-256 is recorded under paper.sha256.",
+    "publisher_site": "Publisher metadata is linked for citation; full-text retrieval is gated/unavailable in this review; no technical statement is sourced to its web text.",
+    "ocr": "The volume OCR exists for search only; technical and historical claims for the 1920 article were checked against visually inspected original page images.",
+    "secondary_reprint": "Collected scientific papers reprint pp. 86–94 visually cross-checked, explicitly treated as secondary."
+  }
+}

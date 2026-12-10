@@ -1,0 +1,7 @@
+{
+  "L2_eigenvalue": "3/4",
+  "Lminus": "-cos(theta)/sqrt(sin(theta))*exp(-i phi/2)",
+  "domain": "0<theta<pi, with an antiperiodic azimuthal branch",
+  "pole_behavior": "input bounded; output unbounded but square integrable with spherical measure",
+  "sympy": "1.14.0"
+}

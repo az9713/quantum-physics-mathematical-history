@@ -1,0 +1,936 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.2.6",
+    "scipy": "1.16.0",
+    "matplotlib": "3.9.3"
+  },
+  "checks": [
+    {
+      "name": "overlap spectrum q0.0",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "optimal binary effect q0.0",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "overlap spectrum q0.2",
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "optimal binary effect q0.2",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "overlap spectrum q0.6",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "optimal binary effect q0.6",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "overlap spectrum q0.99",
+      "residual": 2.6020852139652106e-18,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "optimal binary effect q0.99",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "overlap spectrum q1.0",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "optimal binary effect q1.0",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "finite time window delta0.2",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "finite time window delta1.0",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "finite time window delta7.0",
+      "residual": 1.249000902703301e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "cycle canonical sigma1 N1",
+      "residual": 4.440892098500626e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "cycle canonical sigma1 N2",
+      "residual": 8.881784197001252e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "cycle canonical sigma1 N3",
+      "residual": 1.7763568394002505e-15,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "cycle canonical sigma1 N4",
+      "residual": 3.552713678800501e-15,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "cycle canonical sigma-1 N1",
+      "residual": 4.440892098500626e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "cycle canonical sigma-1 N2",
+      "residual": 8.881784197001252e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "cycle canonical sigma-1 N3",
+      "residual": 1.1102230246251565e-15,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "cycle canonical sigma-1 N4",
+      "residual": 3.885780586188048e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "canonical boson covariance row sum",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "canonical boson covariance -2/3",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "Gaussian window mean",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "Gaussian interference wave variance",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "relative number-state interference x0.2 y0.7",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "relative number-state interference x1.0 y1.2",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "relative number-state interference x0.0 y1.5707963267948966",
+      "residual": 1.4997597826618576e-32,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "line detailed balance sigma1",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "line fluctuation response sigma1",
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "comoving detailed balance sigma1",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "line detailed balance sigma-1",
+      "residual": 6.938893903907228e-18,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "line fluctuation response sigma-1",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "comoving detailed balance sigma-1",
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "Fermi Fourier sphere x0.0",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "Fermi Fourier sphere x0.1",
+      "residual": 2.5979218776228663e-14,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "Fermi Fourier sphere x1.0",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "Fermi Fourier sphere x3.0",
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "Fermi cap overlap Q0.0",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "Fermi cap overlap Q0.2",
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "Fermi cap overlap Q1.0",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "Fermi cap overlap Q1.9",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "Fermi cap overlap Q2.0",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "Fermi cap overlap Q3.0",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "positive lattice constant and explicit bracket",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "canonical normalization probability L1.0",
+      "residual": 0.0,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "Gaussian omitted occupation L1.0",
+      "residual": 4.58758368065235e-28,
+      "tolerance": 1e-22,
+      "passed": true
+    },
+    {
+      "name": "canonical normalization probability L2.0",
+      "residual": 0.0,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "Gaussian omitted occupation L2.0",
+      "residual": 2.465672998090129e-27,
+      "tolerance": 1e-22,
+      "passed": true
+    },
+    {
+      "name": "canonical normalization probability L3.0",
+      "residual": 0.0,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "Gaussian omitted occupation L3.0",
+      "residual": 7.14575411755012e-27,
+      "tolerance": 1e-22,
+      "passed": true
+    },
+    {
+      "name": "canonical normalization probability L4.0",
+      "residual": 0.0,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "name": "Gaussian omitted occupation L4.0",
+      "residual": 1.562401195392064e-26,
+      "tolerance": 1e-22,
+      "passed": true
+    },
+    {
+      "name": "finite contact norm bound N16",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "finite contact norm bound N32",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "finite contact norm bound N64",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "finite contact norm bound N128",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "canonical hyperbolic A2.0 B1.0",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "pair coefficient zero A2.0 B1.0",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "pair energy A2.0 B1.0",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "pair constant A2.0 B1.0",
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "canonical hyperbolic A2.0 B-1.0",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "pair coefficient zero A2.0 B-1.0",
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "pair energy A2.0 B-1.0",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "pair constant A2.0 B-1.0",
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "canonical hyperbolic A1.0 B0.0",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "pair coefficient zero A1.0 B0.0",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "pair energy A1.0 B0.0",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "pair constant A1.0 B0.0",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "canonical hyperbolic A1.01 B1.0",
+      "residual": 1.3322676295501878e-15,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "pair coefficient zero A1.01 B1.0",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "pair energy A1.01 B1.0",
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "pair constant A1.01 B1.0",
+      "residual": 3.3306690738754696e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "energy cutoff asymptotic radial coefficient",
+      "residual": 5.066059100000686e-10,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "physical Fourier perturbation Hermitian",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "same-q momentum-transfer expectation zero",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "Hermitian finite-gas response vs selected Kubo channel",
+      "residual": 1.241488493103597e-13,
+      "tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "name": "real PV approximate identity eta0.2",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "real PV approximate identity eta0.05",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "real PV approximate identity eta0.01",
+      "residual": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "later printed rounded dilute coefficient",
+      "residual": 2.3304703363119517e-05,
+      "tolerance": 5e-05,
+      "passed": true
+    },
+    {
+      "name": "bounded core flux normalization K1.0",
+      "residual": 4.440892098500626e-16,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "bounded core flux normalization K4.0",
+      "residual": 1.7763568394002505e-15,
+      "tolerance": 2e-12,
+      "passed": true
+    },
+    {
+      "name": "bounded core flux normalization K25.0",
+      "residual": 3.552713678800501e-15,
+      "tolerance": 2e-12,
+      "passed": true
+    }
+  ],
+  "check_count": 84,
+  "source_coefficient_crosswalk": {
+    "first1924_printed": 0.0318,
+    "later1925_rounded": 0.1768,
+    "modern_exact": 0.1767766952966369,
+    "later_approximate_linear_fit": 0.186,
+    "qualification": "First conflicts; later inversion agrees after rounding; linear fit distinct; no historical cause inferred"
+  },
+  "units": "figure captions; canonical beta*alpha=1; Bogoliubov m=kappa=hbar=1",
+  "lattice_constant": {
+    "cube_radius": 80,
+    "lower": 16.402566352172546,
+    "upper": 16.70256765425588,
+    "tail_bound": 0.3000013020833343
+  },
+  "canonical": [
+    {
+      "L": 1.0,
+      "N": 24,
+      "reference_mean": 6.132994189528039,
+      "reference_variance": 8.484454329324478,
+      "canonical_excited_mean": 6.132852144242944,
+      "canonical_ground_mean": 17.867147855757057,
+      "canonical_ground_variance": 8.481704618325073,
+      "discarded_probability": 7.206276373628029e-06,
+      "cube_nmax": 8,
+      "omitted_number_bound": 4.58758368065235e-28,
+      "grand_ground_variance_same_mean": 337.1021203552411
+    },
+    {
+      "L": 2.0,
+      "N": 196,
+      "reference_mean": 81.21797063747503,
+      "reference_variance": 199.54652547721412,
+      "canonical_excited_mean": 81.21796982621748,
+      "canonical_ground_mean": 114.78203017378252,
+      "canonical_ground_variance": 199.54642920898573,
+      "discarded_probability": 6.752813086485787e-09,
+      "cube_nmax": 16,
+      "omitted_number_bound": 2.465672998090129e-27,
+      "grand_ground_variance_same_mean": 13289.696480988903
+    },
+    {
+      "L": 3.0,
+      "N": 662,
+      "reference_mean": 313.0344991343301,
+      "reference_variance": 1119.6441378630218,
+      "canonical_excited_mean": 313.03449913346867,
+      "canonical_ground_mean": 348.96550086653133,
+      "canonical_ground_variance": 1119.6441375554932,
+      "discarded_probability": 2.3860913245243864e-12,
+      "cube_nmax": 24,
+      "omitted_number_bound": 7.14575411755012e-27,
+      "grand_ground_variance_same_mean": 122125.88629589562
+    },
+    {
+      "L": 4.0,
+      "N": 1570,
+      "reference_mean": 788.8618920270155,
+      "reference_variance": 3711.925313643276,
+      "canonical_excited_mean": 788.8618920270144,
+      "canonical_ground_mean": 781.1381079729856,
+      "canonical_ground_variance": 3711.925313642968,
+      "discarded_probability": 6.461498003318411e-14,
+      "cube_nmax": 32,
+      "omitted_number_bound": 1.562401195392064e-26,
+      "grand_ground_variance_same_mean": 610957.8818355887
+    }
+  ],
+  "contact": [
+    {
+      "N": 16,
+      "norm_error": 1.1187753664725513,
+      "bound": 360000.0,
+      "scaled_error": 4.475101465890205
+    },
+    {
+      "N": 32,
+      "norm_error": 0.790723269556326,
+      "bound": 254558.4412271571,
+      "scaled_error": 4.473006287562212
+    },
+    {
+      "N": 64,
+      "norm_error": 0.5590544817545361,
+      "bound": 180000.0,
+      "scaled_error": 4.472435854036289
+    },
+    {
+      "N": 128,
+      "norm_error": 0.39529514230252105,
+      "bound": 127279.22061357855,
+      "scaled_error": 4.472254011075423
+    }
+  ],
+  "contact_model": {
+    "momenta": [
+      0,
+      -2,
+      -1,
+      1,
+      2
+    ],
+    "M": 2,
+    "kappa": 1.0,
+    "input_dim": 15,
+    "output_dim": 70
+  },
+  "bogoliubov_integrals": {
+    "cutoffs": [
+      0.1,
+      0.10623886793066824,
+      0.11286697059189969,
+      0.11990859182447447,
+      0.1273895305059275,
+      0.13533719507169065,
+      0.14378070393328427,
+      0.15275099216146698,
+      0.1622809248252063,
+      0.17240541740171794,
+      0.18316156369872846,
+      0.19458877175763892,
+      0.2067289082355074,
+      0.21962645179483306,
+      0.23332865606312544,
+      0.24788572275930698,
+      0.26335098562124254,
+      0.279781105808265,
+      0.29723627949460585,
+      0.3157804584143062,
+      0.3354815841656335,
+      0.356411837133441,
+      0.3786479009414648,
+      0.4022712434034503,
+      0.42736841500244843,
+      0.45403136599184135,
+      0.48235778327988127,
+      0.5124514483320121,
+      0.5444226174022428,
+      0.578388425486656,
+      0.6144733154790399,
+      0.6528094941009757,
+      0.6935374162767991,
+      0.7368062997280774,
+      0.7827746716729558,
+      0.8316109496333534,
+      0.8834940584779543,
+      0.9386140859616947,
+      0.9971729791634937,
+      1.059385284373814,
+      1.1254789331428305,
+      1.1956960773691057,
+      1.2702939764883447,
+      1.3495459400126866,
+      1.4337423288737734,
+      1.523191619238295,
+      1.6182215326935794,
+      1.7191802369439673,
+      1.82643762141705,
+      1.940386652453298,
+      2.0614448130441736,
+      2.1900556323936105,
+      2.3266903109068093,
+      2.4718494465599394,
+      2.6260648689757677,
+      2.789901587924842,
+      2.963959863391089,
+      3.1488774047860737,
+      3.3453317073693305,
+      3.554042534434872,
+      3.775774554358038,
+      4.011340142164213,
+      4.261602355883718,
+      4.52747809859755,
+      4.809941477758981,
+      5.110027374098796,
+      5.428835233189814,
+      5.767533093562112,
+      6.127361866127036,
+      6.509639880588831,
+      6.915767715500878,
+      7.34723332966277,
+      7.805617513658469,
+      8.292599681508731,
+      8.809964023657075,
+      9.359606043832427,
+      9.943539503737975,
+      10.563903801010007,
+      11.222971807477869,
+      11.923158196442536,
+      12.66702828948324,
+      13.457307455204475,
+      14.296891094358662,
+      15.18885524792716,
+      16.136467867025715,
+      17.14320078592416,
+      18.212742442047258,
+      19.349011389559337,
+      20.55617065604391,
+      21.838642994877258,
+      23.201127089177795,
+      24.648614766698078,
+      26.186409288731575,
+      27.820144780039765,
+      29.555806870987155,
+      31.399754627511395,
+      33.358743849275704,
+      35.43995182136195,
+      37.65100361018916,
+      40.0
+    ],
+    "depletion": [
+      0.00011844535441220662,
+      0.00013312556490453179,
+      0.00014958572989460077,
+      0.00016803388774935474,
+      0.00018870085791378394,
+      0.0002118424303590582,
+      0.00023774170314610512,
+      0.00026671156434992404,
+      0.0002990973105712396,
+      0.00033527938928487377,
+      0.00037567624619349715,
+      0.00042074725141910533,
+      0.00047099566961812905,
+      0.0005269716287995518,
+      0.0005892750306232016,
+      0.0006585583311498249,
+      0.0007355291053435386,
+      0.0008209522910973598,
+      0.0009156519892676718,
+      0.0010205126754005813,
+      0.0011364796569240266,
+      0.0012645585872000458,
+      0.0014058138258956521,
+      0.0015613654148873355,
+      0.001732384422003342,
+      0.0019200863934080623,
+      0.002125722651890673,
+      0.0023505691857483575,
+      0.0025959128947807544,
+      0.002863034999859033,
+      0.003153191484401707,
+      0.003467590523429959,
+      0.0038073669715177278,
+      0.004173554126395735,
+      0.0045670531596413615,
+      0.004988600806317289,
+      0.005438736124418638,
+      0.005917767360954455,
+      0.006425740178075164,
+      0.006962408678969463,
+      0.0075272108048583825,
+      0.00811924972531415,
+      0.008737282789768734,
+      0.00937971942920722,
+      0.010044629084042182,
+      0.010729759791070367,
+      0.011432567509731975,
+      0.012150255643260886,
+      0.0128798235662254,
+      0.0136181223683629,
+      0.014361915528872915,
+      0.015107941900820324,
+      0.015852978250423033,
+      0.016593898675644345,
+      0.017327728511408604,
+      0.018051690779437652,
+      0.01876324380561043,
+      0.01946010924410807,
+      0.020140290353107278,
+      0.020802080908058546,
+      0.02144406557709268,
+      0.022065112897696276,
+      0.022664362180184316,
+      0.023241205731255,
+      0.023795267759249165,
+      0.024326381215905697,
+      0.024834563672707723,
+      0.025319993146621127,
+      0.025782984599516307,
+      0.026223967652470412,
+      0.026643465890356405,
+      0.027042077989286567,
+      0.027420460781869802,
+      0.027779314282590072,
+      0.028119368626037977,
+      0.028441372821323235,
+      0.028746085193541958,
+      0.02903426536429927,
+      0.029306667615017948,
+      0.02956403547629126,
+      0.02980709739167752,
+      0.030036563313180147,
+      0.030253122096734635,
+      0.030457439578328215,
+      0.030650157223961482,
+      0.030831891259088157,
+      0.031003232194914417,
+      0.03116474467995821,
+      0.03131696761525066,
+      0.0314604144804857,
+      0.03159557382649482,
+      0.031722909896364226,
+      0.03184286334366447,
+      0.03195585202154118,
+      0.03206227182091932,
+      0.03216249754002519,
+      0.03225688377066121,
+      0.03234576578948533,
+      0.03242946044498776,
+      0.032508267032521354
+    ],
+    "minus_energy": [
+      7.83497740096178e-06,
+      9.35121971255595e-06,
+      1.115767503952913e-05,
+      1.3309030710327233e-05,
+      1.587005003676601e-05,
+      1.891736801786762e-05,
+      2.2541591037692336e-05,
+      2.6849747805942806e-05,
+      3.196814502298308e-05,
+      3.8045688006749803e-05,
+      4.5257733753781446e-05,
+      5.381055154182155e-05,
+      6.394647409490686e-05,
+      7.594983034656004e-05,
+      9.015375870881907e-05,
+      0.00010694800716041788,
+      0.0001267878329887653,
+      0.00015020412013260937,
+      0.00017781483513166295,
+      0.0002103379429249056,
+      0.0002486059002496071,
+      0.0002935818361531056,
+      0.00034637751500827234,
+      0.0004082731562205757,
+      0.0004807391553162344,
+      0.0005654597121653595,
+      0.0006643583227672423,
+      0.0007796250306919457,
+      0.0009137452628432434,
+      0.0010695299923366309,
+      0.0012501468806094566,
+      0.001459151954260532,
+      0.0017005212738561656,
+      0.0019786819579276967,
+      0.0022985418431241363,
+      0.0026655169999319633,
+      0.0030855562925528354,
+      0.0035651621818312135,
+      0.004111407031309453,
+      0.004731944296395147,
+      0.005435014159674062,
+      0.006229443421066632,
+      0.007124639753022835,
+      0.008130580774437393,
+      0.009257798761568445,
+      0.010517362173142218,
+      0.011920855489531,
+      0.013480359121541288,
+      0.01520843130568776,
+      0.017118093950225236,
+      0.01922282432098249,
+      0.02153655426236459,
+      0.024073678353802676,
+      0.02684907203331666,
+      0.029878120312706737,
+      0.03317675730054127,
+      0.036761516374358025,
+      0.040649590530462534,
+      0.04485890220712083,
+      0.04940818173313836,
+      0.054317053497363536,
+      0.059606128956240775,
+      0.0652971056815552,
+      0.07141287178177638,
+      0.07797761519059287,
+      0.08501693748968785,
+      0.09255797210673028,
+      0.10062950689445951,
+      0.10926211124644473,
+      0.11848826803634116,
+      0.12834251077933886,
+      0.13886156650781406,
+      0.15008450492992137,
+      0.16205289450254862,
+      0.17481096610156965,
+      0.18840578501542793,
+      0.20288743202536952,
+      0.21830919436939444,
+      0.23472776741914328,
+      0.2522034679310795,
+      0.27080045976675937,
+      0.2905869930126891,
+      0.3116356574690887,
+      0.33402365151934116,
+      0.3578330674385997,
+      0.38315119425114624,
+      0.4100708393021437,
+      0.43869066977045656,
+      0.46911557541580495,
+      0.5014570539238696,
+      0.5358336202958562,
+      0.5723712418020591,
+      0.6112038001218836,
+      0.6524735823784671,
+      0.6963318028843011,
+      0.7429391575227396,
+      0.7924664128080047,
+      0.8450950317914575,
+      0.9010178391154581,
+      0.9604397276582367
+    ]
+  },
+  "figures": {
+    "ch30-distinguishability.svg": "d08ed77d79e533ed6bd1e65b9134e17b231aa447c5a6c3db21d2d298c8deb122",
+    "ch30-correlations.svg": "c9cdeb7ef555e6ee84766fde2b402dd011c38844780717b3fe20f85730fc78cf",
+    "ch30-condensate.svg": "0ec8080c1bb6ebd1a5697e233be81b57aac5478fc1d9bf24b350088d8a578fed",
+    "ch30-bogoliubov.svg": "290a1878294d9d0837ffeb2c33ca8a4f31e3246a64c81661ae786b2f6483e5d2"
+  }
+}

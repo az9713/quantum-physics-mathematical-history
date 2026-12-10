@@ -1,0 +1,94 @@
+{
+  "html_sha256": "4df78c64c48a399cf7c52e8948e66ca9615c779972d6ecb23e8ce288f59f6df4",
+  "viewports": [
+    {
+      "doc": 1440,
+      "body": 1440,
+      "math": 92,
+      "mathErrors": 0,
+      "failedImages": [],
+      "scrolls": [
+        {
+          "cw": 864,
+          "sw": 864,
+          "left": 0,
+          "tab": 0,
+          "role": "region"
+        },
+        {
+          "cw": 864,
+          "sw": 864,
+          "left": 0,
+          "tab": 0,
+          "role": "region"
+        }
+      ],
+      "details": [
+        false,
+        false
+      ],
+      "width": 1440,
+      "pageErrors": []
+    },
+    {
+      "doc": 390,
+      "body": 390,
+      "math": 92,
+      "mathErrors": 0,
+      "failedImages": [],
+      "scrolls": [
+        {
+          "cw": 354,
+          "sw": 800,
+          "left": 0,
+          "tab": 0,
+          "role": "region"
+        },
+        {
+          "cw": 354,
+          "sw": 800,
+          "left": 0,
+          "tab": 0,
+          "role": "region"
+        }
+      ],
+      "details": [
+        false,
+        false
+      ],
+      "keyboard": [
+        {
+          "left": 5,
+          "focused": true
+        },
+        {
+          "left": 7,
+          "focused": true
+        }
+      ],
+      "width": 390,
+      "pageErrors": []
+    }
+  ],
+  "print": {
+    "pages": 5,
+    "texts": [
+      "B12 · INDEPENDENTLY REVIEWED WORKED GRAPH\nTwo logarithmic bubbles and one\nshared vertex\nA subtraction scheme must remove subdivergences before it can justify taking a\nregulator away. In this example all loop integrations can be reduced to one finite\nfunction. The calculation also exposes why a condition on the subgraph family is\nindispensable in the general forest proof.\nWork in four-dimensional Euclidean momentum space, with \n and \n. We calculate a normalized\ngraph integral, suppressing its coupling, symmetry factor and channel permutations; it is not the complete\nphysical four-point amplitude. All original line proper times have a common lower cutoff \n. Proper time\nhas inverse-mass-squared units. The momentum  flows through both bubbles, and \n.\n1. The graph and its proper forests\nThere are three quartic vertices \n, two parallel lines between \n, and two between \n. Two external\nlegs attach at  and two at \n. Thus \n; the four-point graph has superficial\ndegree \n. Removing any one internal line leaves the graph connected, so it is one-particle\nirreducible.\nThe momentum labels are one possible left-to-right routing. Each of \n contains its two endpoint vertices. They\nshare \n, so they cannot occur together in a proper forest under the book's strongly disjoint convention. This is an\nexact graph schematic, not experimental data.\n",
+      "Each bubble has \n and four boundary half-edges, hence degree zero. These are the only\nproper loop-bearing 1PI parts: an edge set containing lines on both sides is bridgeless only if it contains both\nparallel pairs, which is the whole graph. Since the two proper parts share a vertex, the allowed proper forests\nare \n. The pair is excluded even though the two edge sets do not intersect.\nDefine \n as the one-bubble kernel with its two proper-time cutoffs. The two loop variables are independent\nat fixed , so on the full product proper-time domain the graph integral is \n. A degree-zero subgraph\nTaylor operation replaces its entire boundary kernel by its value at zero; it leaves the exterior bubble\nuntouched. Consequently\nThe overall degree-zero Taylor operation evaluates the remaining external momenta at zero. Therefore\nThe last square is an algebraic result after the overall subtraction. It does not license putting the forbidden pair\ninto the proper forest. Equations (DB.1)–(DB.2) also hold before proper-time integration: replace the two\nbubble factors by their kernels at their separate fixed original proper times and expand the product. In a single\nordered sector those proper times remain coupled by its indicator; the product of independently integrated\nbubble factors is used here only on the full product domain.\n2. A regulated bubble and its finite difference\nPut a proper-time cutoff on each of the two propagators:\nThis integral is absolutely convergent at fixed . Completing the square gives\n. The four-dimensional Gaussian integral is\n; division by \n therefore gives the factor \n. With \n, \n, the Jacobian is\n, and the exact cutoff domain is \n, \n. Hence\nFor \n, \n. Since \n, the absolute integrand in (DB.4), including its \n,\nis at most \n. This is integrable on \n, uniformly for  in any fixed compact set. The\ncutoff domain tends pointwise to that whole region. Dominated convergence therefore gives a genuine finite\nlimit.\n",
+      "Evaluate its remaining integral without assuming a logarithm formula. For \n, define\n. The same bound proves existence. Differentiating on a bounded  interval is\njustified by \n, and yields \n. Since \n, integration gives\n. Thus\nThe interchange of \n for the difference is justified by the proved absolute majorant. For \n, the logarithm\nis positive for \n, so \n. At \n, it is zero, in agreement with the subtraction normalization. No\nfinite value has been assigned separately to the divergent quantities \n or \n.\n3. Why subtracting only the whole graph fails\nThe separate reference bubble really diverges. If \n, restrict its proper-time representation to\n, \n. This rectangle is within its cutoff domain, and \n. Positivity gives\nIf the two proper bubbles are omitted from the subtraction family, the overall operation alone gives\nFor any fixed \n, (DB.5) gives \n, while (DB.6) makes the bracket diverge to positive\ninfinity. Thus (DB.7) tends to negative infinity. This is a concrete failure of an insufficient subtraction family.\nThe corrected induction in the general proof requires coverage of the proper 1PI blocks visible at every ordered\nscale; closure conditions must not be read in a way that admits the empty family here.\n4. The finite function at small momentum\nLet \n, \n. The exact identity \n follows by\ndifferentiating both sides and setting \n. For \n its remainder lies between zero and \n. Direct\npolynomial integration gives \n, \n, and \n. Substitution into (DB.5)\nyields\n",
+      "Thus the graph remainder starts at \n. This is a statement about this graph and its\nzero-momentum normalization, not every two-loop contribution. Smooth convergence of all fixed-order\nexternal derivatives follows directly from (DB.4): a differentiated exponential is a finite polynomial in \ntimes the same exponential; each nonzero derivative supplies at least one , while the undifferentiated\ndifference already has that factor. The \n is therefore harmless near zero. On compact momentum sets,\npositive \n controls every polynomial at large . Dominated differentiation and the product rule prove the\ncorresponding smooth regulator limit for \n.\nExact model functions \n and \n, plotted by numerical quadrature of the already-derived\nfinite integral. Both axes and functions are dimensionless. The plot illustrates the analytic result; it is not evidence\nfor the regulator-limit theorem and is not a measured amplitude.\n5. Fully solved checks\nProblem 1. Can the forbidden double subtraction be inserted without consequence?\nAt the level of the complete final graph in this particular example, adding the extra constant \n to\n(DB.1) would be annihilated by the subsequent \n, so the final answer happens to agree. It changes\nthe proper forest operator, however. Agreement here follows because that extra term is momentum\nindependent; it does not prove equality of forest prescriptions on arbitrary graphs. The general proof\nuses its exact stated convention rather than extrapolating this accidental cancellation.\n",
+      "Problem 2. Why does a positive mass matter to this subtraction point?\nThe majorant after the difference is \n, with integral \n in . It is finite only for \n.\nIf \n, the unregularized zero-momentum bubble would instead contain \n; its large-  end has\nan infrared divergence. The present proof therefore does not justify massless zero-momentum\nsubtraction. A different infrared prescription and a new estimate would be required; taking \ninside the massive majorant is invalid.\nSources and proof scope\nThis is a modern worked calculation in the same complete-boundary, inside-first convention as the general\nscalar forest proof. See B12's original Hepp/Zimmermann references and exact access limits for the historical\nroute; no claim is made that this particular derivation is transcribed from their originals. The original papers\nare cited there even where their full technical pages remain uninspected. Independent Terra and Luna reviews\ncover the stated mathematical model and source limits. The corrected desktop, mobile and print presentation\nhas a separate bounded review; none of these checks certifies a different forest convention or a general gauge-\ntheory theorem.\nThe two graph figures and numerical values are reproducible from their calculation, data and provenance\nrecord. This example proves its own finite and divergent limits and illustrates the forest hypotheses; it does not\nreplace the general graph induction, prove a gauge-theory QAP, or establish an experimentally realized scalar\nfield theory.\n"
+    ],
+    "problem_pages": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [
+        "Problem 1."
+      ],
+      "5": [
+        "Problem 2."
+      ]
+    }
+  }
+}

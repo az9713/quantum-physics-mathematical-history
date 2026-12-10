@@ -1,0 +1,79 @@
+{
+  "model": "Classical oscillator, mu=1kg,I0=1Js,q0=0; omega(t)=1/s+(0.2/s^2)epsilon t",
+  "interpretation": "Numerical samples illustrate but do not prove the uniform theorem.",
+  "S_seconds": 5.0,
+  "epsilon0": 0.1,
+  "omega_min_per_second": 1.0,
+  "omega_max_per_second": 2.0,
+  "A1_per_second": 0.2,
+  "A2_per_second_squared": 0.04000000000000001,
+  "d_per_second": 0.99,
+  "L_per_second": 2.01,
+  "B_per_second_squared": 0.604,
+  "C_dimensionless": 0.6111621263136415,
+  "records": [
+    {
+      "epsilon": 0.1,
+      "sample_count": 10001,
+      "largest_sampled_abs_log_action_ratio": 0.009839912355827657,
+      "proved_uniform_log_bound": 0.06111621263136416,
+      "final_energy_ratio": 2.0032698329310663,
+      "final_action_ratio": 1.0016349164655332,
+      "action_refinement_difference": 4.657607632907457e-12
+    },
+    {
+      "epsilon": 0.05,
+      "sample_count": 10001,
+      "largest_sampled_abs_log_action_ratio": 0.0049594773628620845,
+      "proved_uniform_log_bound": 0.03055810631568208,
+      "final_energy_ratio": 2.002425969212613,
+      "final_action_ratio": 1.0012129846063065,
+      "action_refinement_difference": 4.9893422726654535e-12
+    },
+    {
+      "epsilon": 0.025,
+      "sample_count": 10001,
+      "largest_sampled_abs_log_action_ratio": 0.002489770655357516,
+      "proved_uniform_log_bound": 0.01527905315784104,
+      "final_energy_ratio": 1.999927391773532,
+      "final_action_ratio": 0.999963695886766,
+      "action_refinement_difference": 5.5921933750369135e-12
+    }
+  ],
+  "environment": {
+    "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "numpy": "2.2.6",
+    "scipy": "1.16.0",
+    "matplotlib": "3.9.3"
+  },
+  "integrator": "DOP853; rtol3e-14,atol3e-15,maxstep0.05s; compared with second run",
+  "coincidence_model": {
+    "null": "Independent Poisson streams; all AB pairs counted",
+    "displayed_band_delta_over_T": 0.15,
+    "band_area_fraction": 0.27749999999999997,
+    "half_record_gate_examples": [
+      {
+        "expected_singles_each": 1,
+        "gate_delta_over_T": 0.5,
+        "mean_coincidences": 0.75,
+        "variance_coincidences": 1.9166666666666667,
+        "fano_factor": 2.555555555555556
+      },
+      {
+        "expected_singles_each": 10,
+        "gate_delta_over_T": 0.5,
+        "mean_coincidences": 75.0,
+        "variance_coincidences": 1241.6666666666667,
+        "fano_factor": 16.555555555555557
+      },
+      {
+        "expected_singles_each": 100,
+        "gate_delta_over_T": 0.5,
+        "mean_coincidences": 7500.0,
+        "variance_coincidences": 1174166.6666666667,
+        "fano_factor": 156.55555555555557
+      }
+    ],
+    "interpretation": "Teaching geometry and exact null moments, not historical detector data"
+  }
+}

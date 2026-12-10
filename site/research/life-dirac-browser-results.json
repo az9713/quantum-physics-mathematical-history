@@ -1,0 +1,92 @@
+{
+  "url": "[local-preview]/book/lives/dirac.html",
+  "browser": "Playwright Chromium headless",
+  "page_errors": [],
+  "failed_requests": [],
+  "http_status": 200,
+  "desktop_1440": {
+    "viewport": 1440,
+    "document": 1440,
+    "body": 1440,
+    "paragraphs": 57,
+    "imageElements": 0,
+    "title": "Paul Dirac — a documented life",
+    "brokenFragments": [],
+    "localTargets": [
+      "../index.html",
+      "../chapters/ch20.html",
+      "../chapters/ch17.html",
+      "../chapters/ch20.html",
+      "../chapters/ch42.html",
+      "../chapters/ch43.html",
+      "../chapters/ch44.html",
+      "../chapters/ch47.html"
+    ]
+  },
+  "desktop_no_horizontal_overflow": true,
+  "desktop_local_link_responses": [
+    {
+      "url": "[local-preview]/book/index.html",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "[local-preview]/book/chapters/ch20.html",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "[local-preview]/book/chapters/ch17.html",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "[local-preview]/book/chapters/ch42.html",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "[local-preview]/book/chapters/ch43.html",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "[local-preview]/book/chapters/ch44.html",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "[local-preview]/book/chapters/ch47.html",
+      "status": 200,
+      "ok": true
+    }
+  ],
+  "sources_nav_hash": "#sources",
+  "mobile_390": {
+    "viewport": 390,
+    "document": 390,
+    "body": 390,
+    "tableScrollerWidth": 354,
+    "tableScrollWidth": 760,
+    "tableScrollsInternally": true,
+    "imageElements": 0
+  },
+  "mobile_no_page_overflow": true,
+  "print_styles": {
+    "rootColorScheme": "light",
+    "rootBackground": "rgb(255, 255, 255)",
+    "bodyBackground": "rgb(255, 255, 255)",
+    "bodyColor": "rgb(17, 17, 17)"
+  },
+  "print": {
+    "format": "Letter",
+    "pages": 16,
+    "text_chars": 43685
+  },
+  "print_review_pages": {
+    "life-dirac-check-print-family-claim.png": 2,
+    "life-dirac-check-print-war-claim.png": 9
+  },
+  "print_first_page_text": "A DOCUMENTED LIFE · 1902–1984\nPaul Dirac\nPaul Dirac's life crossed an industrial school in Bristol, a university education twice\nredirected by money, Cambridge's small theoretical-physics community,\ninternational visits, a marriage that made a larger household, technical work for\nBritain during the Second World War, repeated journeys to the United ",
+  "print_last_page_text": "linked science chapters, which separately inspect original\ntechnical papers and edited reprints. This portrait does not claim a complete bibliography or a complete\naudit of Dirac's quantum-relevant contributions.\nHistorical portrait. Source access limits and claim status are tracked in the life-dirac ledgers and author handoff.\nReturn to contents.\n"
+}

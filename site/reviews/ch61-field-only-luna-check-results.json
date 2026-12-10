@@ -1,0 +1,143 @@
+{
+  "freeze": {
+    "manifest_sha256": "80f75dd46e63fb9020cc28810e6cb73c690bc6120082b480ed3762af04bd3c9c",
+    "artifact_count": 97,
+    "scope": "bounded field/ghost polynomial calculations only; excludes full source-extended cohomology, QAP and all-orders claims"
+  },
+  "checks": {
+    "mixed_degree2": {
+      "gamma0_rank": 8,
+      "div0_rank": 7,
+      "div1_rank": 11,
+      "relative_H0_kernel_dim": 8,
+      "H0_denominator_rank": 7,
+      "kinetic_independent": true,
+      "H1_gamma1_rank": 28,
+      "H1_div2_rank": 12,
+      "H1_combined_rank": 32,
+      "H1_projected_kernel_dim": 16,
+      "H1_explicit_primitives": 16,
+      "H1_quotient_dim": 0
+    },
+    "pure_gauge": {
+      "strict_gamma_rank": 8,
+      "H0_relative_combined_rank": 15,
+      "F2_representative_independent": true,
+      "theta_is_divergence": true,
+      "H1_gamma1_rank": 12,
+      "H1_D2_rank": 19,
+      "H1_combined_rank": 24,
+      "H1_projected_kernel_dim": 15,
+      "H1_denominator_rank": 15,
+      "H1_explicit_primitives": 21,
+      "H1_quotient_dim": 0
+    },
+    "scalar_CE": [
+      {
+        "degree": 0,
+        "invariants": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "differential_ranks": [
+          0,
+          0,
+          0
+        ],
+        "cohomology": [
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "degree": 1,
+        "invariants": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "differential_ranks": [
+          0,
+          0,
+          0
+        ],
+        "cohomology": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "degree": 2,
+        "invariants": [
+          1,
+          3,
+          3,
+          1
+        ],
+        "differential_ranks": [
+          0,
+          3,
+          0
+        ],
+        "cohomology": [
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "degree": 3,
+        "invariants": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "differential_ranks": [
+          0,
+          0,
+          0
+        ],
+        "cohomology": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "degree": 4,
+        "invariants": [
+          1,
+          3,
+          3,
+          1
+        ],
+        "differential_ranks": [
+          0,
+          3,
+          0
+        ],
+        "cohomology": [
+          1,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "SO3_rank5_invariants": {
+      "epsilon_delta_candidates": 10,
+      "independent_rank": 6,
+      "spin_addition_singlet_multiplicity": 6
+    }
+  }
+}

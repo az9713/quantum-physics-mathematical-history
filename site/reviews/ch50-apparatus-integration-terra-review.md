@@ -1,0 +1,5 @@
+# C50 apparatus integration: independent successor review
+
+Bounded PASS for the apparatus integration into `book/chapters/ch50.html`, SHA-256 `3f68983cdce0fa23af9c2da9c26cacea863699ba2c6bb85f4eaa881f7c3afcc1`. The earlier whole-chapter review remains separately bounded. I checked the new source transcription against personally inspected Wu–Shaknov original p.136, conditional A±B contrast inversion, and the new constructive pair of normalized positive distinct angular densities: c_n integration, moment n/(n+1), positivity bounds, and B/A=1/3 all check. These are mathematical non-identifiability examples, not recovered apparatus distributions. The actual finite-geometry source integral remains open.
+
+Independent Chromium 1440/390: 294 MathJax containers, no MathJax/page errors, broken assets or document overflow; 22 IDs, no duplicate IDs or broken local links. A4 12/10 mm generated 17 pages without extracted off-page content; I inspected actual proof pages 9–10, with white margins and visible numbered displays. Separate print with mixed eight disclosure states restored them and included all eight solutions (16 pages under that print configuration).

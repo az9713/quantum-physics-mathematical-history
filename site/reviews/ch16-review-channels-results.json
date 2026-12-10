@@ -1,0 +1,16 @@
+{
+  "model": "27 positions; 3 channels; k=.8,1.3,.6i; equal cell weight .064;20x40 angular quadrature; discrete algebra only",
+  "results": [
+    {
+      "complex_Hermitian": false,
+      "discrete_operator_row_norm": 0.027352009843471522,
+      "channel_optical_residual": 2.168404344971009e-19,
+      "real_symmetric_reciprocity_residual": 7.453889935837843e-20
+    },
+    {
+      "complex_Hermitian": true,
+      "discrete_operator_row_norm": 0.03134428750626145,
+      "channel_optical_residual": 1.0842021724855044e-19
+    }
+  ]
+}

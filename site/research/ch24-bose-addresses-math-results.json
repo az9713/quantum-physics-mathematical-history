@@ -1,0 +1,6 @@
+{
+  "momentum": "2*M*m*v/(M + m)",
+  "energy_fraction": "4*M*m/(M + m)**2",
+  "barrier_inverse_transmission": "cosh(x)**2 + (K**2 - k**2)**2*sinh(x)**2/(4*K**2*k**2)",
+  "checks": "all passed"
+}

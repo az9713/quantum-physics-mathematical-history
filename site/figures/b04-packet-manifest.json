@@ -1,0 +1,9 @@
+{
+  "rows": 3003,
+  "formula": "exp(-X^2/(1+tau^2))/sqrt(pi*(1+tau^2))",
+  "normalization": "analytic integral over all real X equals one; finite plot is not used to assert it",
+  "hashes": {
+    "b04-packet.svg": "b91b2fbf45233e7cc31c8b6c0e266e677c965945e68d13cf44c644c0d4ee9bd6",
+    "b04-packet.csv": "c95c4bbdccd75d44b3e75f254e5893966154cb5fdb0fbaf68956483c60e06ffe"
+  }
+}

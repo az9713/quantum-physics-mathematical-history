@@ -1,0 +1,124 @@
+{
+  "status": "Explicit unfinished crosswalk; not an exhaustive lifetime bibliography audit",
+  "chapter_scope": "Transformation theory and concrete representation equivalence; complete general uniqueness theorem deliberately not asserted",
+  "covered_here": [
+    "Dirac1925 commutator/Poisson mechanism with modern polynomial obstruction and finite inner-derivation reconstruction",
+    "Dirac1926 canonical q-number conditions and cancellation boundary, selected original pages",
+    "Jordan1926 canonical similarities/ordered exponential with exact ladder realization and domain/invertibility counterexamples",
+    "Dirac1927 kernels, composition, differential substitution, average postulate and probability interpretation",
+    "Jordan Göttingen note and1927I/II statistical postulates, supplementary amplitudes, representation shift and explicit proof limits"
+  ],
+  "obligations": [
+    {
+      "id": "C13-O04-C17",
+      "task": "General spectral/domain representation equivalence",
+      "status": "Definite unitary transport theorem and explicit Fourier/oscillator/mixed/point models independently mathematically reviewed PASS at 4004debaac5ab4d32223952495082d0afc290cfd11f748c2f8309a498381ad42; general Weyl uniqueness remains separate and unproved here",
+      "boundary": "Does not imply arbitrary formal canonical transformations are unitarily implementable"
+    },
+    {
+      "id": "C17-O01",
+      "task": "Full finite-degree regular irreducible Weyl-representation uniqueness theorem with complete proof",
+      "destination": "Expanded mathematical bridge or C17 supplement before any theorem-level use",
+      "status": "Not asserted, not discharged; selected scope is explicit models"
+    },
+    {
+      "id": "C17-O02",
+      "task": "Complete line-by-line collation of Jordan1927I including corrected second-stage matrices, relativistic Klein-Fock passages and generalized jump kernel",
+      "sources": [
+        "J27a pp816-838",
+        "J27b p1 correction"
+      ],
+      "destination": "C17 supplement; relativistic passages C20; measurement interpretation C23/C24",
+      "status": "Original acquired; selected controlling pages inspected; full formula collation unfinished"
+    },
+    {
+      "id": "C17-O03",
+      "task": "Jordan1927II all mixed-spectrum canonical amplitudes and full physical spin derivation",
+      "sources": [
+        "J27b pp4-15,19-25"
+      ],
+      "destination": "C17 supplement and C19 spin",
+      "status": "Selected original pages inspected; finite kernel/clock model proved here; physical spin representation assigned to C19"
+    },
+    {
+      "id": "C17-O04",
+      "task": "Dirac On Quantum Algebra, Proceedings Cambridge Philosophical Society23(1926)412-418",
+      "doi": "10.1017/S0305004100015231",
+      "destination": "C17 algebra supplement",
+      "status": "Bibliographic/abstract trail verified; original full-page inspection and reconstruction unfinished"
+    },
+    {
+      "id": "DIRAC-HYDROGEN",
+      "task": "Full original Dirac1926 hydrogen derivation, conserved quantities and exact spectrum limitations",
+      "doi": "10.1098/rspa.1926.0034",
+      "destination": "C15 supplement",
+      "status": "Original complete article acquired; C17 inspected only opening canonical/algebra pages"
+    },
+    {
+      "id": "DIRAC-STATISTICS",
+      "task": "On the Theory of Quantum Mechanics, PRSA112(1926)661-677, identical-particle/statistical and transition discussion",
+      "doi": "10.1098/rspa.1926.0133",
+      "destination": "C30/C17 supplement as appropriate",
+      "status": "Original full article acquired, first/final pages inspected; many-particle/statistics/radiation reconstruction remains separate"
+    },
+    {
+      "id": "DIRAC-RADIATION",
+      "task": "1927 emission/absorption and dispersion, later field/relativistic developments",
+      "sources": [
+        "The Quantum Theory of the Emission and Absorption of Radiation, PRSA114(1927)243-265, DOI10.1098/rspa.1927.0039",
+        "The Quantum Theory of Dispersion, PRSA114(1927)710-728"
+      ],
+      "destination": "C29 and relevant QED chapters",
+      "status": "Separate corpus obligations; not replaced by transformation theorem"
+    },
+    {
+      "id": "JORDAN-PRECURSOR",
+      "task": "Über quantenmechanische Darstellung von Quantensprüngen, ZPhys40(1927)661-666; Anmerkung zur statistischen Deutung der Quantenmechanik, ZPhys41(1927)797-800; Kausalität und Statistik in der modernen Physik and separate Oppenheimer English translation",
+      "sources": [
+        "DOI10.1007/BF01451860",
+        "DOI10.1007/BF01395485",
+        "Naturwissenschaften15(1927)105-110; Nature119(1927)566-569"
+      ],
+      "destination": "C17 supplement/C23/C24 historical interpretation",
+      "status": "Bibliographic trail identified; originals not yet fully collated"
+    },
+    {
+      "id": "JORDAN-FIELDS",
+      "task": "Gas degeneracy and many-body field quantization, electromagnetic and fermion follow-ups preserving coauthors",
+      "sources": [
+        "P.Jordan, Zur Quantenmechanik der Gasentartung, ZPhys44(1927)473-480, DOI10.1007/BF01397395",
+        "P.Jordan and O.Klein, Zum Mehrkörperproblem der Quantentheorie, ZPhys45(1927)751-765",
+        "P.Jordan and W.Pauli, Zur Quantenelektrodynamik ladungsfreier Felder, ZPhys47(1928)151-173",
+        "P.Jordan and E.Wigner, Über das Paulische Äquivalenzverbot, ZPhys47(1928)631-651"
+      ],
+      "destination": "C29 and fermion/statistics/field chapters",
+      "status": "Broad source trail retained; ZPhys44 master shared with C29 author; C17 does not claim coverage"
+    },
+    {
+      "id": "JORDAN-ALGEBRAS",
+      "task": "1932/1933 nonassociative-algebra program and Jordan-von Neumann-Wigner1934 classification, with exact theorem scope",
+      "sources": [
+        "P.Jordan, Über eine Klasse nichtassociativer hyperkomplexer Algebren, Göttingen1932,569-575",
+        "P.Jordan,J.von Neumann,E.Wigner, On an Algebraic Generalization of the Quantum Mechanical Formalism, Annals of Mathematics35(1934)29-64"
+      ],
+      "destination": "Expanded operator-algebra bridge/late contribution dossier",
+      "status": "Explicit later obligation; not represented by a finite Born-rule example"
+    },
+    {
+      "id": "LONDON-TRANSFORMATIONS",
+      "task": "London1926 Jacobian and undulatory transformation originals and precise relation to Jordan/Dirac",
+      "sources": [
+        "Über die Jacobischen Transformationen der Quantenmechanik, ZPhys37(1926)915-925",
+        "Winkelvariable und kanonische Transformationen in der Undulationsmechanik, ZPhys40(1926)193-210"
+      ],
+      "destination": "C17 source supplement",
+      "status": "Jordan original acknowledgment and institutional bibliography inspected; London full original argument not reconstructed"
+    },
+    {
+      "id": "DIRAC-JORDAN-LIVES",
+      "task": "Substantial full life portraits and source-audited broader quantum contribution inventories",
+      "destination": "Scientist life dossiers",
+      "status": "Not replaced by C17 institutional/support episodes"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "contribution": "C07-S01 / BOSE-O02",
+  "status": "author repair candidate; independent Terra recheck pending",
+  "open_items": [
+    {
+      "id": "R1",
+      "item": "Independent Terra mathematics and history review and repair-response pass.",
+      "status": "OPEN",
+      "scope": "No acceptance or PASS is claimed by the author freeze."
+    },
+    {
+      "id": "R2",
+      "item": "The small-D remainder bound defines a finite derivative supremum but gives no numeric constant Cρ,η₀.",
+      "status": "BOUNDED",
+      "scope": "Uniform only for fixed ρ∈(0,1) on a compact nondegenerate branch; not near degenerate turning points."
+    },
+    {
+      "id": "R3",
+      "item": "No empirical line dataset, independent fitted L_d, or validated atomic core is supplied.",
+      "status": "LIMITATION",
+      "scope": "All energy shifts are conditional model consequences, not measured term values."
+    },
+    {
+      "id": "R4",
+      "item": "Bose cites Bohr 1913, Sommerfeld 1916, Sommerfeld/Kossel 1919, and Landé 1919; underlying papers were not technically collated here.",
+      "status": "OPEN SOURCE TRAIL",
+      "scope": "Sommerfeld/Kossel metadata reconciled from bibliography only; Landé item cannot be uniquely identified from Bose’s abbreviated footnote."
+    },
+    {
+      "id": "R5",
+      "item": "The source packet contains no Bose correspondence, laboratory records, or evidence of private scientific relationships.",
+      "status": "LIMITATION",
+      "scope": "No personal contact, mentorship, friendship or influence claim is made."
+    },
+    {
+      "id": "R6",
+      "item": "The Bose corpus audit remains broader than this C07-S01 contribution.",
+      "status": "OPEN",
+      "scope": "Other independent papers, translations, addresses, later reception and uncollected records remain outside scope."
+    },
+    {
+      "id": "R7",
+      "item": "Publisher page retrieval is unavailable in this review; technical source access is the public-domain original bound-volume scan.",
+      "status": "LIMITATION",
+      "scope": "Publisher metadata are not used as a substitute for visually inspected original pages."
+    }
+  ],
+  "primary_pages_visually_inspected": [
+    "Original bound journal volume contents scan p. 10",
+    "Bose original printed pp. 619–627 (local scan PDF pp. 631–639)"
+  ],
+  "secondary_pages_visually_inspected": [
+    "Collected scientific papers reprint pp. 86–94; cross-check only, not treated as original publication"
+  ],
+  "metadata_only": [
+    "DOI/publisher record",
+    "Sommerfeld bibliography entry for Sommerfeld and Kossel 1919 paper"
+  ],
+  "not_inspected": [
+    "Underlying Bohr 1913, Sommerfeld 1916, Sommerfeld/Kossel 1919 and Landé item",
+    "Bose correspondence and laboratory records",
+    "Independent empirical spectral data"
+  ],
+  "browser_results": {
+    "1440px": {
+      "title": "7.S1 · Bose’s 1920 dipole-core model of spectral terms",
+      "h1Count": 1,
+      "mainCount": 1,
+      "headings": [
+        "Bose’s 1920 dipole-core model of spectral terms",
+        "7.S1.1 The 1920 question and its evidence",
+        "7.S1.2 From a screened core to a dipole potential",
+        "7.S1.3 Hamilton–Jacobi separation and three actions",
+        "7.S1.4 All turning points and allowed branches",
+        "7.S1.5 Exact radial action",
+        "7.S1.6 Exact angular action in elliptic integrals",
+        "7.S1.7 Coulomb limit and the old action prescription",
+        "7.S1.8 Controlled small-dipole action and term shift",
+        "7.S1.9 What the model captures, and what it misses",
+        "7.S1.10 Worked problems",
+        "7.S1.11 Notation and source record"
+      ],
+      "width": 1440,
+      "docWidth": 1440,
+      "bodyWidth": 1440,
+      "displayMath": 31,
+      "typesetContainers": 352,
+      "rawMathDelimiters": 0,
+      "mathMLerrors": 0,
+      "svgErrors": 0,
+      "mjxErrors": 0,
+      "mathErrorText": [],
+      "brokenImages": [],
+      "brokenFragments": [],
+      "consoleErrors": [],
+      "missingLocalFiles": []
+    },
+    "390px": {
+      "title": "7.S1 · Bose’s 1920 dipole-core model of spectral terms",
+      "h1Count": 1,
+      "mainCount": 1,
+      "headings": [
+        "Bose’s 1920 dipole-core model of spectral terms",
+        "7.S1.1 The 1920 question and its evidence",
+        "7.S1.2 From a screened core to a dipole potential",
+        "7.S1.3 Hamilton–Jacobi separation and three actions",
+        "7.S1.4 All turning points and allowed branches",
+        "7.S1.5 Exact radial action",
+        "7.S1.6 Exact angular action in elliptic integrals",
+        "7.S1.7 Coulomb limit and the old action prescription",
+        "7.S1.8 Controlled small-dipole action and term shift",
+        "7.S1.9 What the model captures, and what it misses",
+        "7.S1.10 Worked problems",
+        "7.S1.11 Notation and source record"
+      ],
+      "width": 390,
+      "docWidth": 390,
+      "bodyWidth": 390,
+      "displayMath": 31,
+      "typesetContainers": 352,
+      "rawMathDelimiters": 0,
+      "mathMLerrors": 0,
+      "svgErrors": 0,
+      "mjxErrors": 0,
+      "mathErrorText": [],
+      "brokenImages": [],
+      "brokenFragments": [],
+      "consoleErrors": [],
+      "missingLocalFiles": []
+    },
+    "print": {
+      "format": "A4",
+      "pages": 13,
+      "visual_pages_inspected": [
+        1,
+        7,
+        9,
+        13
+      ],
+      "pdf_sha256": "52e4402c1af0bbbbfba0dcd0d3add7ca509211816886b39682d3e96823c714e6",
+      "text_bounds_points": [
+        28.5,
+        35.16,
+        567.68,
+        802.66
+      ],
+      "all_text_within_page": true
+    }
+  },
+  "repairs_completed": [
+    "§7.S1.8 now states Bose’s quadrature → D-derivative → K/E reduction → expansion sequence, checked against the visually inspected original pp. 622–623.",
+    "Equations (7.S1.30–31) now explicitly apply only to the nondegenerate perturbative branch nφ>0 and nθ>0; zero-action boundary branches require separate limits.",
+    "Chapter-local print CSS sets A4 page margins and a white print background; Chromium A4 output was regenerated, page text bounds checked, and pages 1, 7, 9 and 13 visually inspected."
+  ]
+}

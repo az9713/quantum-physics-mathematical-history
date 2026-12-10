@@ -1,0 +1,232 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>4. Einstein: Radiation as a Kinetic Process</title><link rel="stylesheet" href="../book.css"><script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],tags:'ams'},svg:{fontCache:'global'}};</script><script defer src="../vendor/mathjax-3.2.2-tex-mml-svg.js"></script>
+<!-- CHAPTER-NAV:head:BEGIN -->
+<link rel="stylesheet" href="../chapter-navigation.css">
+<!-- CHAPTER-NAV:head:END -->
+</head><body data-chapter="4"><main>
+<!-- CHAPTER-NAV:top:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, beginning"><a rel="prev" href="ch03.html">Previous · Chapter 3: Atoms made countable: Brownian motion and quantum specific heats</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-next" rel="next" href="ch05.html">Next · Chapter 5: Rutherford: transformations, scattering, and the nuclear atom</a></nav>
+<!-- CHAPTER-NAV:top:END -->
+
+<div class="eyebrow">Part I · Chapter 4 · 1916–1917</div><h1>Einstein: radiation as a kinetic process</h1>
+<p class="lead">An equilibrium spectrum is not yet a theory of how matter and radiation exchange energy. Einstein made individual transitions the subject—and then asked whether the same events could give molecules the correct thermal motion.</p>
+<nav><a href="../index.html">Book home</a><a href="../plan.html#C04">Plan and dependencies</a><a href="#contents">Contents</a><a href="#sources">Sources</a></nav>
+<p class="small">Complete chapter draft under independent review. Rate coefficients, thermodynamic prescriptions, relativistic kinematics and the small-recoil approximation are stated separately. The Markov and diffusion constructions are modern reconstructions, not claims that Einstein supplied a later quantum-field theory.</p>
+<div class="toc" id="contents"><strong>Contents</strong><ol><li><a href="#transition-problem">The transition problem</a></li><li><a href="#canonical-populations">Canonical populations and statistical weights</a></li><li><a href="#coefficients">Deriving the coefficient relations</a></li><li><a href="#markov">The exact two-state dynamics</a></li><li><a href="#kinematics">The first-order relativistic bridge</a></li><li><a href="#drag">Radiation drag</a></li><li><a href="#fluctuations">Fluctuations and the direction of spontaneous emission</a></li><li><a href="#diffusion">The diffusion reconstruction and exact recoil limit</a></li><li><a href="#problems">Problems and complete solutions</a></li></ol></div>
+
+<h2 id="transition-problem">4.1 The transition problem</h2>
+<p>Einstein’s radiation argument appeared in 1916 and was republished in <em>Physikalische Zeitschrift</em> in 1917. The paper opened by returning to Wien, Planck and the relationship between the distribution of radiation and the distribution of molecular states. Its central objects were no longer only resonators with an average energy. They were possible molecular states and probabilities for individual transitions between them. The paper deliberately did not require a detailed theory of those states. <a href="#ref-einstein">[1, printed pp. 63–66]</a> <a href="#ref-bibliography">[2]</a></p>
+<p>That choice connected several contributions without identifying them as the same achievement. Planck supplied the thermal spectrum. Boltzmann’s statistical framework supplied equilibrium state weights. Bohr’s frequency condition related state differences to radiation. Einstein asked what transition mechanisms could be compatible with all of them. His discussion explicitly acknowledged Bohr and the extensions by Sommerfeld and Epstein. These are documented scientific connections in the paper, not reconstructed private advice. <a href="#ref-einstein">[1, pp. 68–69]</a></p>
+<p>A second demand made the argument more restrictive. If radiation can change molecular energy, it can also change molecular momentum. A gas already at the radiation temperature must not be driven to a different translational temperature by the proposed events. Einstein therefore tested internal-state equilibrium and motion together. His original motion calculation established the required second-moment balance; he explicitly did not attempt there to prove the entire Maxwell velocity distribution. We will retain that distinction and then derive a modern diffusion model under additional assumptions. <a href="#ref-einstein">[1, pp. 64, 69–70]</a></p>
+
+<h3>The model and its domain</h3>
+<p>Consider two internal energy levels \(E_1&lt;E_2\), with positive integer degeneracies \(g_1,g_2\). Write \(\Delta=E_2-E_1&gt;0\). A level comprises its magnetic or other substates; the effective scalar coefficients below assume those substates are mixed or averaged in the manner appropriate to isotropic, unpolarized radiation. An oriented atom driven coherently is a different problem.</p>
+<p>Let \(p_1,p_2\) be level probabilities, so \(p_1+p_2=1\). Let \(\rho=\rho_\nu(\nu,T)\) be radiation energy density per unit ordinary frequency, with units \(\mathrm{J\,m^{-3}\,Hz^{-1}}\), evaluated at the transition frequency \(\nu&gt;0\). We use the narrow-line idealization: the density and its frequency derivative vary little across the line. A finite line profile would replace the point evaluation by a frequency integral.</p>
+<p>Einstein’s three elementary rates, conditional on the appropriate initial level, are</p>
+\[1\to2:\ B_{12}\rho,\qquad
+2\to1:\ A_{21}+B_{21}\rho.\tag{4.1}\]
+<p>Here \(A_{21}&gt;0\) is the spontaneous-emission probability per unit time and has units \(\mathrm{s^{-1}}\). Each \(B\) has units \(\mathrm{s^{-1}}/(\mathrm{J\,m^{-3}\,Hz^{-1}})\). The rate law assumes incoherent, memoryless transitions on the coarse-grained time scale, a prescribed radiation bath, negligible transition duration compared with residence times, and fixed coefficients within the temperature range and environment of the model. These are physical hypotheses, not conclusions of the eventual balance equation. Einstein stated his probability laws before deriving the spectrum. <a href="#ref-einstein">[1, pp. 66–68]</a></p>
+
+<h2 id="canonical-populations">4.2 Canonical populations and statistical weights</h2>
+<p>Define \(\beta=1/(k_BT)\), where \(T&gt;0\) is the bath temperature and \(k_B\) the Boltzmann constant. We adopt the discrete-state Gibbs entropy for populations uniform within each degenerate level:</p>
+\[S(p)=-k_B\sum_{i=1}^2p_i\ln\frac{p_i}{g_i}.\tag{4.2}\]
+<p>This prescription counts level degeneracy in the entropy. It is not the entropy of a coherent superposition or an arbitrary density operator. The free-energy functional is \(F(p)=\sum_i p_iE_i-TS(p)\). Its equilibrium minimizer can be derived completely in this finite model.</p>
+<div class="prop" id="free-energy"><strong>Proposition 4.1.</strong> Let
+\[Z=g_1e^{-\beta E_1}+g_2e^{-\beta E_2},\qquad
+\pi_i=\frac{g_ie^{-\beta E_i}}Z.\tag{4.3}\]
+For every probability vector \(p\), with \(0\ln0=0\),
+\[F(p)-F(\pi)=k_BT\,D(p\Vert\pi),\qquad
+D(p\Vert\pi)=\sum_i p_i\ln\frac{p_i}{\pi_i}\ge0.\tag{4.4}\]
+Equality holds exactly at \(p=\pi\).</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>Since \(\ln(\pi_i/g_i)=-\beta E_i-\ln Z\), substitution gives</p>
+\[F(p)=k_BT\sum_i p_i\ln\frac{p_i}{\pi_i}-k_BT\ln Z.\]
+<p>The same identity at \(p=\pi\) gives \(F(\pi)=-k_BT\ln Z\). To prove nonnegativity, first assume \(p_i&gt;0\). The elementary inequality \(\ln z\le z-1\) for \(z&gt;0\) follows by minimizing \(z-1-\ln z\): its derivative is \(1-1/z\), negative below one and positive above one. Apply it to \(z=\pi_i/p_i\), multiply by \(p_i\), and sum. Then \(-D(p\Vert\pi)\le\sum_i(\pi_i-p_i)=0\). Equality requires \(\pi_i/p_i=1\) for every component. Boundary probabilities follow by continuity of \(p\ln p\) at zero; because \(\pi_i&gt;0\), an omitted component also prevents equality. <span class="qed">∎</span></p></div>
+<p>Consequently the equilibrium population ratio is</p>
+\[\frac{\pi_2}{\pi_1}=\frac{g_2}{g_1}e^{-\beta\Delta}.\tag{4.5}\]
+<p>Einstein’s notation used temperature-independent statistical weights for the states rather than requiring their microscopic derivation. The modern degeneracies \(g_i\) are a concrete realization of those weights. Equation (4.5) does not determine the transition coefficients; it is the equilibrium distribution they must preserve. <a href="#ref-einstein">[1, p. 65, eq. (5)]</a></p>
+
+<h2 id="coefficients">4.3 Deriving the coefficient relations</h2>
+<p>At equilibrium, the mean number of upward events equals the total number of downward events:</p>
+\[\pi_1B_{12}\rho=\pi_2(A_{21}+B_{21}\rho).\tag{4.6}\]
+<p>Substitute (4.5) and solve for \(\rho\). No assumption equating the two \(B\) coefficients is necessary:</p>
+\[\rho(T)=\frac{A_{21}}{(g_1/g_2)B_{12}e^{\beta\Delta}-B_{21}}.\tag{4.7}\]
+<p>The coefficients are fixed properties of this transition in the chosen environment. If the density is to have the unbounded high-temperature behavior of the Planck spectrum, the denominator must tend to zero as \(\beta\downarrow0\). This requires</p>
+\[g_1B_{12}=g_2B_{21}.\tag{4.8}\]
+<p>For equal degeneracies the coefficients are equal. With different degeneracies, their equality would be an error. Using (4.8), the equilibrium density becomes \(\rho=C/(e^{\beta\Delta}-1)\), where \(C=A_{21}/B_{21}&gt;0\).</p>
+<div class="prop" id="einstein-relations"><strong>Proposition 4.2 — coefficient and frequency relations.</strong> If (4.7) agrees with the Planck spectrum at the transition frequency for every positive temperature, then
+\[\boxed{\Delta=h\nu,\qquad
+\frac{A_{21}}{B_{21}}=\frac{8\pi h\nu^3}{c^3},\qquad
+g_1B_{12}=g_2B_{21}.}\tag{4.9}\]
+This is a conditional consistency result for the rate and equilibrium premises, not a calculation of an individual atom’s lifetime.</div>
+<div class="proof"><p class="proof-title">Proof of the remaining two relations.</p><p>Write \(\epsilon_\gamma=h\nu\) and \(G_\nu=8\pi h\nu^3/c^3\). Equality of the two spectra implies
+\[C(e^{\beta\epsilon_\gamma}-1)=G_\nu(e^{\beta\Delta}-1)\qquad(\beta&gt;0).\]
+<p>The two sides are analytic at zero. Their first and second right derivatives there give \(C\epsilon_\gamma=G_\nu\Delta\) and \(C\epsilon_\gamma^2=G_\nu\Delta^2\). All constants are positive, so dividing the second equality by the first yields \(\epsilon_\gamma=\Delta\); substitution gives \(C=G_\nu\). Relation (4.8) was already required by the high-temperature limit. <span class="qed">∎</span></p></div>
+<p>Einstein’s original presentation used displacement scaling to identify the frequency and energy relation after deriving the denominator, and used the classical high-temperature limit to fix the spectrum’s overall constant. Our comparison with the already derived Planck law exposes every algebraic step. It should not be misread as saying the original paper simply assumed all three final relations at the outset. <a href="#ref-einstein">[1, pp. 68–69, eqs. (6)–(9)]</a></p>
+
+<h3 id="density-conventions">The coefficient depends on the density convention</h3>
+<p>Suppose instead that rates are written using isotropic spectral radiance \(J_\nu=c\rho_\nu/(4\pi)\). If the coefficient multiplying it is \(B^{(J)}\), equality of the physical rates requires \(B^{(J)}=(4\pi/c)B^{(\rho)}\). Hence</p>
+\[\frac{A_{21}}{B_{21}^{(J)}}=\frac{2h\nu^3}{c^2}.\tag{4.10}\]
+<p>Both commonly printed prefactors are correct in their own conventions. Likewise \(\rho_\omega=\rho_\nu/(2\pi)\), so \(B^{(\omega)}=2\pi B^{(\nu)}\). A numerical \(B\) coefficient without a specified density convention is incomplete information.</p>
+<p>Define the dimensionless mean-occupation parameter \(\bar n=\rho/G_\nu\). At thermal equilibrium it is \(1/(e^{\beta h\nu}-1)\). The rates take the revealing form</p>
+\[B_{12}\rho=\frac{g_2}{g_1}A_{21}\bar n,\qquad
+A_{21}+B_{21}\rho=A_{21}(1+\bar n).\tag{4.11}\]
+<p>The extra one in the downward rate is the spontaneous term. These relations anticipate the occupation factors of later field quantization, but no creation-operator algebra or phase coherence has been derived by this calculation. In particular, a rate model alone does not describe a coherent laser field.</p>
+
+<h2 id="markov">4.4 The exact two-state dynamics</h2>
+<p>A balance condition specifies a stationary distribution; it does not by itself demonstrate how that distribution is reached. A modern continuous-time Markov model makes the transition hypothesis dynamical. Keep the radiation density fixed and set \(u=B_{12}\rho&gt;0\), \(d=A_{21}+B_{21}\rho&gt;0\), and \(\kappa=u+d\). All three have units inverse time. For the upper-level probability \(q(t)=p_2(t)\), conservation of probability gives</p>
+\[\dot q=u(1-q)-dq=u-\kappa q.\tag{4.12}\]
+<p>Multiply by \(e^{\kappa t}\) and integrate from zero to \(t\). The exact solution is</p>
+\[q(t)=q_*+[q(0)-q_*]e^{-\kappa t},\qquad q_*={u\over\kappa}.\tag{4.13}\]
+<p>The solution is a convex combination of \(q(0)\) and \(q_*\), so it preserves \([0,1]\); it is strictly inside that interval for \(t&gt;0\). The stationary probability is unique, and every initial probability converges to it exponentially. This is a proof about the specified stochastic process, not a derivation of its memoryless premise from an underlying atom–field Hamiltonian.</p>
+<p>At the Planck density, \(q_*=\pi_2\). Continue at that thermal bath for the following free-energy argument, and write the net upward probability current as \(j=up_1-dp_2\). Since \(u\pi_1=d\pi_2\), the relative entropy from (4.4) obeys</p>
+\[\begin{aligned}
+\frac{d}{dt}D(p\Vert\pi)
+&=j\ln\frac{p_2/\pi_2}{p_1/\pi_1}\\
+&=-u\pi_1(a-b)\ln\frac ab\le0,
+\quad a=\frac{p_1}{\pi_1},\quad b=\frac{p_2}{\pi_2}.
+\end{aligned}\tag{4.14}\]
+<p>For \(t&gt;0\), both ratios are positive. The logarithm is increasing, so \((a-b)\ln(a/b)\ge0\); equality requires \(a=b\). Normalization then makes both equal to one. This proves monotonic free-energy relaxation in the finite thermal model. For an arbitrary fixed nonthermal density, the same Markov relative-entropy calculation uses its stationary probabilities \(\pi^*=(d/\kappa,u/\kappa)\), rather than assuming those equal the bath-temperature Gibbs probabilities. At a boundary initial state the derivative can be handled at positive time and continuity supplies the initial limit. The \(a,b\) in this proof are dimensionless ratios, unrelated to Chapter 1’s local entropy-curvature constants.</p>
+
+<figure id="fig-populations"><img src="../figures/ch04-populations.svg" alt="Two computed two-state population trajectories approach their common thermal value, while relative entropy decreases to zero."><figcaption>Modern Markov reconstruction, not historical data. Choose \(h\nu/(k_BT)=1\), \(g_1=1\), \(g_2=3\), and use \(A_{21}^{-1}\) as the time unit. Left: populations from \(q(0)=0.05\) and \(0.95\) approach \(q_*=0.524633114\). Right: the corresponding relative entropies decrease; the vertical scale is logarithmic. The horizontal variable is \(\tau=\kappa t\), so curves have already been nondimensionalized by their relaxation rate.</figcaption></figure>
+<p>The example in Figure <a href="#fig-populations">4.1</a> is also a useful trap for interpretation. The upper level contains more than half the atoms, but has three times the degeneracy. Its population per substate is \(0.174877705\), below the lower level’s \(0.475366886\). A total upper fraction above one half is not automatically population inversion.</p>
+
+<h3 id="inversion">Why a single incoherently driven transition cannot invert itself</h3>
+<p>The net stimulated contribution adds energy to the field when \(p_2B_{21}&gt;p_1B_{12}\), equivalently \(p_2/g_2&gt;p_1/g_1\). This is the relevant inversion condition for the averaged transition. Its stationary upper fraction is</p>
+\[q_*(\rho)=\frac{B_{12}\rho}{A_{21}+(B_{12}+B_{21})\rho}
+&lt;\frac{B_{12}}{B_{12}+B_{21}}=\frac{g_2}{g_1+g_2}.\tag{4.15}\]
+<p>The strict inequality follows from \(A_{21}&gt;0\) for every finite nonnegative density; the equality on the right uses (4.8). Thus this isolated two-level rate model cannot maintain inversion by driving its only transition. The statement does not prohibit multilevel pumping, coherent transient dynamics or a different environment. It identifies the limitation of the model we have actually solved.</p>
+
+<h2 id="kinematics">4.5 The first-order relativistic bridge</h2>
+<p>Internal equilibrium is only half of Einstein’s test. To compute radiation drag, view the bath from the instantaneous rest frame of a molecule moving at small speed \(v\) along the laboratory \(x\)-axis. We need the field’s first-order anisotropy there. The following derivation supplies the particular relativistic ingredients instead of assuming that a reader unfamiliar with relativity can import them silently. The full boost geometry and exact wave relations are developed in <a href="ch08.html#waves">Chapter 8</a>.</p>
+<p>Write coordinates as \(X=(ct,x,y,z)\), use the metric \(\eta=\operatorname{diag}(1,-1,-1,-1)\), and define \(b=v/c\). The physical kinematic premise is that boosts preserve \(X^T\eta X\) and act linearly on inertial coordinates. For a boost continuous from the identity, let \(\Lambda=I+bK+O(b^2)\). Preservation of the interval gives \(K^T\eta+\eta K=0\). The primed origin travels along \(x=vt\), so \(K^1{}_0=-1\). The matrix condition then gives \(K^0{}_1=-1\) and zero diagonal entries in the time–\(x\) block. Transverse coordinates are unchanged for this standard boost. Therefore</p>
+\[ct'=ct-bx+O(b^2),\qquad x'=x-bct+O(b^2).\tag{4.16}\]
+<p>The error notation here denotes the expansion of the linear transformation matrix; coordinates multiplying that matrix retain their units. Time orientation and the chosen moving origin fix the signs.</p>
+<p>For a wave with phase \(\boldsymbol k\cdot\boldsymbol r-\omega t\), invariance of phase and the inverse of (4.16) give \(\omega'=\omega-vk_x+O(b^2\omega)\) and \(k_x'=k_x-v\omega/c^2+O(b^2|\boldsymbol k|)\). Let \(\mu=\cos\theta=ck_x/\omega\) be the direction cosine to the velocity. The vacuum dispersion relation yields</p>
+\[\nu'=\nu(1-b\mu)+O(b^2\nu),\qquad
+\mu'=\mu-b(1-\mu^2)+O(b^2).\tag{4.17}\]
+<p>Inverting the first-order expressions gives \(\nu=\nu'(1+b\mu')+O(b^2\nu')\) and \(\mu=\mu'+b(1-\mu'^2)+O(b^2)\). Since azimuth is unchanged, the solid-angle Jacobian is \(d\Omega/d\Omega'=1-2b\mu'+O(b^2)\), while \(d\nu/d\nu'=1+b\mu'+O(b^2)\).</p>
+
+<h3 id="field-transform">Transforming the energy in a directional wave bundle</h3>
+<p>Classical relativistic electrodynamics packages the electric and magnetic fields in the antisymmetric tensor \(F^{0i}=-E_i/c\), \(F^{ij}=-\epsilon_{ijk}B_k\), with transformation law \(F'=\Lambda F\Lambda^T\). This covariance is a physical premise for the electromagnetic field, separate from the statistical transition laws. Multiplying the matrices in (4.16) gives, to first order, \(\boldsymbol E'=\boldsymbol E+\boldsymbol v\times\boldsymbol B\) and \(\boldsymbol B'=\boldsymbol B-\boldsymbol v\times\boldsymbol E/c^2\). For example \(F'^{02}=F^{02}-bF^{12}=-E_y/c+bB_z\), hence \(E'_y=E_y-vB_z\), as the cross-product formula requires.</p>
+<p>For a plane wave along the unit vector \(\boldsymbol n\), \(\boldsymbol B=\boldsymbol n\times\boldsymbol E/c\) and \(\boldsymbol E\cdot\boldsymbol n=0\). Thus \(\boldsymbol E\times\boldsymbol B=\boldsymbol n|\boldsymbol E|^2/c\). Its energy density is \(u_{\rm wave}=\epsilon_0(|\boldsymbol E|^2+c^2|\boldsymbol B|^2)/2\), with \(\epsilon_0\) vacuum permittivity. Substituting the transformed fields gives</p>
+\[|\boldsymbol E'|^2=|\boldsymbol E|^2(1-2b\mu)+O(b^2),\qquad
+u'_{\rm wave}=u_{\rm wave}(1-2b\mu)+O(b^2).\tag{4.18}\]
+<p>For the magnetic part the same factor follows from \(c^2|\boldsymbol B'|^2=c^2|\boldsymbol B|^2-2\boldsymbol B\cdot(\boldsymbol v\times\boldsymbol E)+O(b^2)\). The scalar triple product equals \(\boldsymbol v\cdot(\boldsymbol E\times\boldsymbol B)\), so its correction is also \(-2b\mu|\boldsymbol E|^2\). All amplitudes may be understood as real instantaneous fields or consistently time-averaged quadratic fields.</p>
+
+<p>In the laboratory bath, a solid angle \(d\Omega\) carries density \(\rho(\nu)d\nu\,d\Omega/(4\pi)\). Define \(\rho'(\nu',\mu')\) so that the corresponding primed density is \(\rho'(\nu',\mu')d\nu'\,d\Omega'/(4\pi)\). Combining the energy factor with both Jacobians gives</p>
+\[\begin{aligned}
+\rho'(\nu',\mu')
+&=\rho(\nu)\frac{d\nu}{d\nu'}\frac{d\Omega}{d\Omega'}(1-2b\mu)+O(b^2)\\
+&=\rho(\nu')(1-3b\mu')+b\mu'\nu'\frac{d\rho}{d\nu}(\nu')+O(b^2)\\
+&=\rho(\nu')+b\mu'\left[\nu'\frac{d\rho}{d\nu}(\nu')-3\rho(\nu')\right]+O(b^2).
+\end{aligned}\tag{4.19}\]
+<p>The derivative is of the unprimed isotropic spectrum with respect to its frequency argument. The derivation has used classical field covariance, not an assumed light-quantum momentum. It therefore does not smuggle the desired recoil conclusion into its kinematics. Einstein displayed the corresponding Doppler, aberration and density transformations before calculating the force. <a href="#ref-einstein">[1, pp. 71–73]</a></p>
+
+<h2 id="drag">4.6 Radiation drag</h2>
+<p>Let the molecule have a common leading-order translational mass \(M\); the correction due to its internal energy is neglected in the regime \(\Delta/(Mc^2)\ll1\). Let \(p_\gamma=\Delta/c\). Directed absorption transfers momentum \(+p_\gamma\boldsymbol n\) to the molecule; stimulated emission into the same beam transfers \(-p_\gamma\boldsymbol n\). This momentum-to-energy ratio already exists for a classical traveling wave: its Poynting flux is \(\boldsymbol S=cu_{\rm wave}\boldsymbol n\), its momentum density is \(\boldsymbol S/c^2\), and therefore its momentum per energy is \(\boldsymbol n/c\). The unresolved question is the recoil of an elementary spontaneous event.</p>
+<p>To first order in velocity the internal populations remain \(\pi_1,\pi_2\): the anisotropic correction in (4.19) integrates to zero, because \(\int\mu'\,d\Omega'=0\). Define the positive population-weighted response coefficient</p>
+\[C=\pi_1B_{12}-\pi_2B_{21}
+=\pi_1B_{12}(1-e^{-x}),\qquad x={h\nu\over k_BT}.\tag{4.20}\]
+<p>The last equality uses (4.5), (4.8) and \(\Delta=h\nu\). An isotropic spontaneous contribution has zero mean momentum in the instantaneous rest frame. Absorption and stimulated emission give the mean force</p>
+\[F'_x={\Delta\over c}C\int\mu'\rho'(\nu,\mu')\,{d\Omega'\over4\pi}.\tag{4.21}\]
+<p>At the transition we now write the primed-frame frequency argument simply as \(\nu\). Integrate the anisotropy (4.19). The zeroth-order term vanishes. Since \(d\Omega'=d\varphi'\,d\mu'\),</p>
+\[\int\mu'^2{d\Omega'\over4\pi}
+={1\over2}\int_{-1}^{1}\mu'^2d\mu'={1\over3}.\]
+<p>Thus \(F'_x=-Rv+O(v^2/c^2)\), with the linear friction coefficient</p>
+\[R={\Delta\over c^2}C\left(\rho-{\nu\over3}{d\rho\over d\nu}\right).\tag{4.22}\]
+<p>Here and below the error is understood at fixed spectrum and molecular parameters; the leading force coefficient carries its force units. The derivative is at fixed bath temperature. Mean internal power vanishes by (4.6). Therefore transforming the mean energy–momentum transfer back to the laboratory adds no first-order term proportional to a nonzero rest-frame power, and rest/laboratory time differences enter only at second order. This is why the same linear coefficient describes the mean laboratory drag in the present equilibrium calculation.</p>
+<p>For the Planck spectrum, \(\rho=G_\nu/(e^x-1)\) with \(G_\nu\propto\nu^3\). Logarithmic differentiation gives</p>
+\[{\nu\over\rho}{d\rho\over d\nu}=3-{xe^x\over e^x-1},\qquad
+\rho-{\nu\over3}{d\rho\over d\nu}={\rho x\over3(1-e^{-x})}.\tag{4.23}\]
+<p>Define the equilibrium absorption activity \(w=\pi_1B_{12}\rho\), the mean number of upward events per molecule per unit time. Substituting (4.20) and (4.23) into (4.22) cancels \(1-e^{-x}\), yielding</p>
+\[\boxed{R={w\Delta^2\over3c^2k_BT}={w p_\gamma^2\over3k_BT}.}\tag{4.24}\]
+<p>The units are mass per time, so \(-Rv\) is a force. The result is positive: the bath damps the motion. Einstein obtained the corresponding spectral-derivative expression before imposing the Planck law. The cancellation with the thermal fluctuation calculation was his consistency test, not an assumed friction formula. <a href="#ref-einstein">[1, pp. 71–75, especially eq. (21)]</a></p>
+
+<h2 id="fluctuations">4.7 Fluctuations and the direction of spontaneous emission</h2>
+<p>The total downward activity equals \(w\). Its stimulated and spontaneous parts are, separately,</p>
+\[w_{\rm st}=\pi_2B_{21}\rho=we^{-x},\qquad
+w_{\rm sp}=\pi_2A_{21}=w(1-e^{-x}).\tag{4.25}\]
+<p>These relations are event counts per unit time, not conditional rates per upper-state molecule. Confusing those two normalizations would spoil the fluctuation argument.</p>
+<p>At zero velocity the orientation-averaged ensemble is isotropic. A directed absorption or stimulated-emission kick has zero mean component along a chosen axis and second moment \(p_\gamma^2/3\). Let \(s^2\) denote the mean squared magnitude of the spontaneous recoil. Isotropy gives its mean squared component as \(s^2/3\). This allows the alternatives to be compared without assuming the answer for spontaneous radiation.</p>
+<div class="prop" id="momentum-noise"><strong>Proposition 4.3 — momentum variance production in the event model.</strong> Assume that distinct event directions have zero cross-correlation conditional on their event histories, and that the stationary activities are (4.25). Then, to leading order in the coarse-graining interval \(\tau\), the random momentum increment \(\Xi\) satisfies
+\[{\mathbb E\Xi^2\over\tau}
+={w\over3}\left[(1+e^{-x})p_\gamma^2+(1-e^{-x})s^2\right].\tag{4.26}\]
+The time process need not be a single Poisson process with a state-independent rate.</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>For a given sequence of events, write \(\Xi=\sum_j\xi_j\), where \(\xi_j\) is the axial kick. The assumed zero means and zero cross-correlations give \(\mathbb E\Xi^2=\mathbb E\sum_j\xi_j^2\). The expected absorption count in stationarity is \(w\tau\), the stimulated count \(we^{-x}\tau\), and the spontaneous count \(w(1-e^{-x})\tau\). Multiply each count by its conditional second moment, add, and divide by \(\tau\). This proves (4.26). Internal-state residence times may be correlated; the stated angular condition, not an unnecessary assumption about independent waiting times, removes the cross terms. <span class="qed">∎</span></p></div>
+<p>What variance is required by a thermal gas? At short times on the translational relaxation scale, \(p(t+\tau)=p(t)-R p(t)\tau/M+\Xi\). Assume \(\mathbb E[\Xi\mid p(t)]=0\) to the retained order. Squaring and averaging gives</p>
+\[\mathbb E[p(t+\tau)^2]-\mathbb E[p(t)^2]
+=-{2R\tau\over M}\mathbb E[p(t)^2]+\mathbb E\Xi^2+o(\tau).\tag{4.27}\]
+<p>For a canonical nonrelativistic translational degree of freedom, \(\mathbb E p^2=Mk_BT\), as follows from the Gaussian moments in <a href="ch03.html#gaussian-integral">Chapter 3</a>. At equilibrium the left side vanishes. Thus the necessary balance is</p>
+\[{\mathbb E\Xi^2\over\tau}=2Rk_BT={2w p_\gamma^2\over3}.\tag{4.28}\]
+<p>Compare (4.26) and (4.28). For positive \(T,\nu,w\), the factor \(1-e^{-x}\) is nonzero, so</p>
+\[\boxed{s^2=p_\gamma^2.}\tag{4.29}\]
+<p>The first conclusion fixes a second moment of spontaneous recoil. It does not by itself prove a deterministic kick magnitude or specify the full emitted quantum state. That distinction is important: a variance equation contains less information than an event-by-event dynamics.</p>
+
+<h3 id="directionality">From the second moment to a directed elementary event</h3>
+<p>One additional kinematic bound sharpens the conclusion. Suppose the energy \(\Delta\) of an elementary emission can be resolved into nonnegative directed radiation energies \(e_a\), with \(\sum_a e_a=\Delta\), unit directions \(\boldsymbol n_a\), and total radiated momentum \(\boldsymbol P=c^{-1}\sum_a e_a\boldsymbol n_a\). Then</p>
+\[\Delta^2-c^2|\boldsymbol P|^2
+=\sum_{a,b}e_ae_b(1-\boldsymbol n_a\cdot\boldsymbol n_b)\ge0.\tag{4.30}\]
+<p>Every summand is nonnegative. Thus \(|\boldsymbol P|^2\le p_\gamma^2\) event by event. If its expectation attains \(p_\gamma^2\), as (4.29) requires, the nonnegative difference has zero expectation and therefore vanishes almost surely. For any two nonzero-energy components this forces \(\boldsymbol n_a\cdot\boldsymbol n_b=1\); all their directions coincide. A continuous angular distribution has the same conclusion, with sums replaced by integrals and the nonnegative-integrand argument retained.</p>
+<p>The exact almost-sure conclusion here belongs to the idealized heavy-molecule model with exact second-moment saturation. At finite mass or with only approximate saturation, these equalities carry corrections and permit a small angular spread; they do not imply exact collinearity. Under the idealized elementary energy-transfer model, the thermal second moment therefore requires directed emission, even though the orientation-averaged mean recoil is zero. An event that radiates symmetrically in all directions and leaves no recoil would have \(s=0\) and fail the test. Equation (4.30) states the extra premise that makes the stronger event-level inference possible. It does not derive a unique wavepacket, emission time or quantum interpretation.</p>
+<figure id="fig-recoil"><img src="../figures/ch04-recoil-balance.svg" alt="In the controlled recoil-diffusion model, directed spontaneous recoil preserves the bath temperature while a hypothetical zero-recoil spontaneous event predicts a lower momentum temperature."><figcaption>Consistency test in the heavy-molecule, small-kick regime. With the same drag, a hypothetical \(s=0\) model predicts a stationary momentum temperature ratio \((1+e^{-x})/2\), whereas the required recoil gives one. The plotted range is \(0&lt;x\le10\); the small-recoil limit is taken so that the diffusion approximation remains controlled across that range. This is a comparison of event models, not measured data or a universal extrapolation to zero temperature at fixed molecular mass.</figcaption></figure>
+<p>For example, the hypothetical zero-recoil ratio is \(0.683939721\) at \(x=1\) and \(0.503368973\) at \(x=5\). The error is thermodynamic, not merely a missing detail in a visual picture. This returns us to Einstein’s reason for treating momentum on the same footing as energy. His conclusion stressed that a satisfactory transition theory had to survive both tests, while acknowledging that the connection to wave theory and the timing/direction of individual events remained unresolved. <a href="#ref-einstein">[1, pp. 75–77]</a></p>
+
+<h2 id="diffusion">4.8 The diffusion reconstruction and the recoil limit</h2>
+<p>The event argument fixes the leading drag and variance. To obtain a continuous stochastic dynamics, add a scale separation: the momentum kick is small compared with a typical thermal momentum, \(p_\gamma/\sqrt{Mk_BT}\ll1\), the molecular speed is nonrelativistic, and internal mixing is fast on the translational relaxation scale. For a smooth test function \(f(p)\), Taylor expansion of the jump generator gives a first-moment term and a half-second-moment term. If its third derivative is bounded, the omitted contribution is bounded by one sixth of that bound times the total rate-weighted third absolute kick moment. The approximation is therefore a small-kick expansion for the stated class of tests, not an exact equality between a discrete process and a diffusion at finite recoil.</p>
+<p>For \(s=p_\gamma\), set</p>
+\[D_p={w p_\gamma^2\over3},\qquad \gamma={R\over M},\qquad
+D_p=\gamma Mk_BT.\tag{4.31}\]
+<p>The momentum diffusion coefficient \(D_p\) has units momentum squared per time. The corresponding forward equation for the density \(f(p,t)\) is</p>
+\[\partial_t f=\gamma\,\partial_p(pf)+D_p\partial_p^2f.\tag{4.32}\]
+<p>This is a modern Ornstein–Uhlenbeck reconstruction of the leading kinetic model. Einstein’s original derivation checked its required second-moment relation, not this complete probability evolution.</p>
+
+<h3 id="ou-kernel">Solving the model rather than assuming its equilibrium</h3>
+<p>Put \(y=e^{\gamma t}p\), \(s=(e^{2\gamma t}-1)/(2\gamma)\), and write \(f(p,t)=e^{\gamma t}v(y,s)\). Direct differentiation gives \(\partial_t f=\gamma f+\gamma e^{\gamma t}y\partial_yv+e^{3\gamma t}\partial_sv\). The drift term on the right of (4.32) supplies the first two terms, while \(\partial_p^2 f=e^{3\gamma t}\partial_y^2v\). Thus \(\partial_sv=D_p\partial_y^2v\). The normalized heat kernel proved in <a href="ch03.html#heat-kernel">Chapter 3</a> yields, for initial momentum \(p_0\),</p>
+\[f(p,t\mid p_0)=\frac{1}{\sqrt{2\pi\sigma_t^2}}
+\exp\left[-\frac{(p-p_0e^{-\gamma t})^2}{2\sigma_t^2}\right],\qquad
+\sigma_t^2=\frac{D_p}{\gamma}(1-e^{-2\gamma t}).\tag{4.33}\]
+<p>The mean is \(p_0e^{-\gamma t}\) and the variance is \(\sigma_t^2\), by the same Gaussian-moment calculation. The limiting normalized density is</p>
+\[f_{\rm eq}(p)=\frac1{\sqrt{2\pi Mk_BT}}
+\exp\left[-\frac{p^2}{2Mk_BT}\right].\tag{4.34}\]
+<p>This is the one-component Maxwell momentum distribution, obtained only after adopting the diffusion closure and the fluctuation relation. The convergence is more than pointwise: the nonnegative normalized Gaussian densities converge pointwise, and \(\min(f_t,f_{\rm eq})\le f_{\rm eq}\). Dominated convergence therefore gives \(\int\min(f_t,f_{\rm eq})dp\to1\), so \(\int|f_t-f_{\rm eq}|dp=2-2\int\min(f_t,f_{\rm eq})dp\to0\). An arbitrary initial probability measure is a mixture of the point-initial kernels; the same result follows by averaging the bounded-by-two norm difference and using dominated convergence again.</p>
+<p>The finite-state free-energy argument also has a continuous counterpart. For smooth positive densities with vanishing boundary terms, let \(\chi=f/f_{\rm eq}\). Since \(D_p\partial_pf_{\rm eq}=-\gamma p f_{\rm eq}\), equation (4.32) is \(\partial_tf=D_p\partial_p(f_{\rm eq}\partial_p\chi)\). Differentiating relative entropy and integrating by parts gives</p>
+\[\frac d{dt}\int f\ln\frac f{f_{\rm eq}}dp
+=-D_p\int f\left(\partial_p\ln\frac f{f_{\rm eq}}\right)^2dp\le0.\tag{4.35}\]
+<p>The boundary, smoothness and integrability conditions are part of this identity. No unproved general entropy-convergence rate is asserted. The explicit kernel already supplies convergence for the diffusion model.</p>
+
+<h3 id="exact-recoil">What the heavy-molecule approximation omits</h3>
+<p>The equality between an internal rest-energy gap and a photon energy neglects recoil. A precise relativistic correction can be derived without a radiation-dynamics hypothesis. For a free body of rest mass \(m\), adopt the invariant proper-time action with laboratory Lagrangian \(L=-mc^2\sqrt{1-v^2/c^2}\). Differentiation gives \(\boldsymbol p=m\boldsymbol v/\sqrt{1-v^2/c^2}\) and \(E=\boldsymbol p\cdot\boldsymbol v-L=mc^2/\sqrt{1-v^2/c^2}\), hence \(E^2-c^2|\boldsymbol p|^2=m^2c^4\). This states the relativistic free-particle premise and proves the algebraic mass shell used below; the broader geometric derivation is in <a href="ch08.html#fourmomentum">Chapter 8</a>.</p>
+<p>Let the upper and lower internal levels have rest masses \(M_2&gt;M_1&gt;0\) and rest gap \(\Delta=(M_2-M_1)c^2\). For emission from an upper molecule initially at rest, conservation and a single directed radiation quantum of energy \(\epsilon\) give</p>
+\[M_2c^2=\epsilon+\sqrt{M_1^2c^4+\epsilon^2}.
+\]
+<p>Move \(\epsilon\) to the left and square. The \(\epsilon^2\) terms cancel, so</p>
+\[\epsilon_{\rm em}={ (M_2^2-M_1^2)c^2\over2M_2}
+=\Delta\left(1-\frac{\Delta}{2M_2c^2}\right).\tag{4.36}\]
+<p>For absorption by a lower molecule initially at rest, the incoming four-momentum has squared invariant \(M_1^2c^4+2M_1c^2\epsilon\). Setting that equal to \(M_2^2c^4\) gives</p>
+\[\epsilon_{\rm abs}={ (M_2^2-M_1^2)c^2\over2M_1}
+=\Delta\left(1+\frac{\Delta}{2M_1c^2}\right).\tag{4.37}\]
+<p>With \(\delta=\Delta/(M_2c^2)\), the emission ratio is \(1-\delta/2\) and the absorption ratio \(1+\delta/[2(1-\delta)]\). At the illustrative \(\delta=0.01\), they are \(0.995\) and \(1.005050505\). These are dimensionless teaching values, not an estimate for a specified atom. The original narrow-line thermal argument takes the heavy-molecule limit in which this difference can be neglected. At very low temperature the small-kick condition can fail even for a small mass defect; one must then retain recoil-resolved transition kernels rather than extrapolate the diffusion equation beyond its derivation.</p>
+
+<h2 id="problems">4.9 Problems with complete solutions</h2>
+<p>The main text contains all arguments required by its conclusions. These problems test conventions, inference and the boundaries of the model.</p>
+<div class="problem"><strong>Problem 1 — stimulated emission removed.</strong><p>Set \(B_{21}=0\) but keep spontaneous emission and absorption. Derive the equilibrium density and identify the missing part of the Planck spectrum.</p><details><summary>Solution</summary><p>Equation (4.6) reduces to \(\pi_1B_{12}\rho=\pi_2A_{21}\), so \(\rho=(g_2A_{21}/g_1B_{12})e^{-\beta\Delta}\). This is a pure exponential in inverse temperature. There is no \(-1\) in a denominator and no finite coefficient choice can make its high-temperature limit grow linearly with \(T\). It can model a Wien-type dilute limit but not the full Planck density. The mathematical failure follows directly from the missing density-dependent downward channel, without a claim that historical Wien theory itself used this two-level process model.</p></details></div>
+<div class="problem"><strong>Problem 2 — degeneracy and a false inversion diagnosis.</strong><p>For the computed example \(g_1=1\), \(g_2=3\), \(h\nu/(k_BT)=1\), show exactly why the equilibrium upper fraction can exceed one half without gain.</p><details><summary>Solution</summary><p>Equation (4.5) gives \(\pi_2=3/(e+3)\) and \(\pi_1=e/(e+3)\). Since \(e&lt;3\), \(\pi_2&gt;1/2\); the printed value is \(0.524633114\). But \(\pi_2/g_2=1/(e+3)&lt;e/(e+3)=\pi_1/g_1\). Using (4.8), the net stimulated contribution is absorptive, not amplifying. Counting substates is essential.</p></details></div>
+<div class="problem"><strong>Problem 3 — the noise required by a known drag.</strong><p>In the diffusion model, suppose the friction coefficient is correct but spontaneous recoil is zero. Find the stationary momentum temperature relative to the bath, and explain why the error is not visible in the internal equilibrium ratio.</p><details><summary>Solution</summary><p>With \(s=0\), (4.26) gives \(D_p^{(0)}=w(1+e^{-x})p_\gamma^2/6\). Equation (4.24) leaves \(R=w p_\gamma^2/(3k_BT)\). The stationary variance is \(M D_p^{(0)}/R\), hence \(T_{\rm mom}/T=(1+e^{-x})/2\). The internal balance equation contains energy rates but no directional recoil variance; it can still have the correct \(\pi_2/\pi_1\). Motion supplies an independent consistency requirement. The diffusion result retains its small-kick and nonrelativistic hypotheses.</p></details></div>
+<div class="problem"><strong>Problem 4 — frequency versus angular-frequency coefficients.</strong><p>Express \(A_{21}/B_{21}\) when the rate multiplies energy density per unit angular frequency. Derive every conversion factor.</p><details><summary>Solution</summary><p>Since \(d\omega=2\pi d\nu\), equality of energy intervals gives \(\rho_\omega=\rho_\nu/(2\pi)\). Equality of rates gives \(B^{(\omega)}\rho_\omega=B^{(\nu)}\rho_\nu\), so \(B^{(\omega)}=2\pi B^{(\nu)}\). Thus</p>\[\frac{A_{21}}{B_{21}^{(\omega)}}=\frac{4h\nu^3}{c^3}
+=\frac{\hbar\omega^3}{\pi^2c^3},\qquad \hbar=\frac h{2\pi}.\]<p>The coefficient itself changes with the density convention; the measured transition probability does not.</p></details></div>
+<div class="problem"><strong>Problem 5 — free-energy production.</strong><p>Show from (4.14) that a positive two-state rate model has no nontrivial periodic population trajectory. Do not appeal only to a plot.</p><details><summary>Solution</summary><p>If a positive trajectory were periodic with period \(\mathcal T&gt;0\), the relative entropy at the endpoints would be equal. Integrating its nonpositive derivative over a period would give zero. The continuous nonnegative function \(u\pi_1(a-b)\ln(a/b)\) must therefore vanish at every time. Thus \(a=b\) throughout; normalization gives \(p=\pi\). Every periodic trajectory is stationary. This is also consistent with the exact exponential solution, but the entropy proof makes the dissipative mechanism explicit.</p></details></div>
+
+<h2 id="sources">Source notes and the continuing argument</h2>
+<p>Einstein’s paper did not stop at a formal spectrum. It tested whether the same transition rules could maintain the kinetic equilibrium of matter. That additional demand distinguished a directed elementary event from a spherically distributed loss with zero recoil. The derivation was conditional and incomplete as a general radiation dynamics, but it identified precisely which missing information mattered: momentum, timing and direction, in addition to energy.</p>
+<p>The mathematical treatment here reconstructs his balance and first-order motion calculation, then adds an explicit finite Markov process, its free-energy contraction, a controlled diffusion interpretation and a finite-mass correction. None of those additions should be attributed automatically to the original text. Later quantum mechanics will determine transition amplitudes, and quantum field theory will relate spontaneous and stimulated processes through field operators. Those subsequent discoveries address questions that the coefficients alone leave open.</p>
+<ol class="references"><li id="ref-einstein">Albert Einstein, <em>Zur Quantentheorie der Strahlung</em>, first published in <em>Mitteilungen der Physikalischen Gesellschaft Zürich</em>, no. 18 (1916), 47–62; republished in <em>Physikalische Zeitschrift</em> 18 (1917), 121–128. <a href="../publication-notes.html?artifact=sources%2Fprimary%2Feinstein1917_radiation_translation.pdf">Local English edition</a>, printed pp. 63–77; <a href="https://www.rle.mit.edu/cua_pub/8.421_S16/Papers/Einstein%201917.pdf">MIT-hosted scan</a>. Original equations (5)–(9) give the population/spectral argument; (10)–(12) the second-moment requirement; (13)–(25) the kinematic, drag and fluctuation calculations. The edition’s page numbers are distinct from the original journal pagination.</li>
+<li id="ref-earlier-1916">Albert Einstein, <em>Strahlungs-Emission und -Absorption nach der Quantentheorie</em>, <em>Verhandlungen der Deutschen Physikalischen Gesellschaft</em> 18, 318–323 (1916). Received 17 July; published 30 July 1916 according to the <a href="https://assets.press.princeton.edu/books/einstein11/e_biblio.pdf">Collected Papers bibliographical register, Einstein 1916j</a>. This is a distinct earlier publication, not another edition of <em>Zur Quantentheorie der Strahlung</em>. It belongs to the original publication trail. Its full six-page original has not yet been collated for this chapter; the mathematical reconstruction above is controlled by the separately identified 1916/1917 paper and its inspected translation.</li>
+<li id="ref-bibliography"><em>The Collected Papers of Albert Einstein</em>, bibliographical register, entries for the 1916 radiation papers and the 1917 republication. <a href="https://assets.press.princeton.edu/books/einstein11/e_biblio.pdf">Princeton bibliography</a>. Used for publication relationships, not as a substitute for reading the paper’s mathematics.</li>
+<li id="ref-archive">Swiss National Library, Einstein archive, record SSLB-A-1-05, <em>Zur Quantentheorie der Strahlung</em>. <a href="https://ead.nb.admin.ch/html/einstein_SSLB-A.html">Archival catalogue</a>. An archive catalogue locates a historical item; it does not independently verify its derivation.</li></ol>
+<p class="source-note">All quantitative figures are teaching models generated by <a href="../figures/ch04_figures.py">the saved executable script</a>; <a href="../code/ch04-results.json">actual outputs</a> record their parameters. No calculated curve is represented as a historical measurement. All comparisons use the explicitly specified ordinary-frequency energy-density convention.</p>
+<p class="footer"><a href="../index.html">Return to the book</a> · <a href="../plan.html#C04">Contribution and dependency record</a></p>
+<script>const solutionStates=new Map();window.addEventListener('beforeprint',()=>{document.querySelectorAll('.problem details').forEach(d=>{solutionStates.set(d,d.open);d.open=true;});});window.addEventListener('afterprint',()=>{for(const[d,open]of solutionStates)d.open=open;solutionStates.clear();});</script>
+
+<!-- CHAPTER-NAV:bottom:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, end"><a rel="prev" href="ch03.html">Previous · Chapter 3: Atoms made countable: Brownian motion and quantum specific heats</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-next" rel="next" href="ch05.html">Next · Chapter 5: Rutherford: transformations, scattering, and the nuclear atom</a></nav>
+<!-- CHAPTER-NAV:bottom:END -->
+</main></body></html>

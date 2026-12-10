@@ -1,0 +1,48 @@
+[
+  {
+    "id": "pauli1940",
+    "url": "https://www.fisicafundamental.net/relicario/doc/Pauli_spin_statistics_1940.pdf",
+    "images_viewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "status": 200,
+    "bytes": 1021253,
+    "final_url": "https://www.fisicafundamental.net/relicario/doc/Pauli_spin_statistics_1940.pdf",
+    "pages": 7,
+    "sha256": "abe370500619954e5e8a25ada614c00971c489239ce04058139daa9d3a8c6d26",
+    "path": "book\\research\\ch43-source-pauli1940.pdf",
+    "printed_original_pages_viewed": [
+      716,
+      717,
+      718,
+      719,
+      720,
+      721,
+      722
+    ]
+  },
+  {
+    "id": "fierz1939",
+    "url": "https://www.e-periodica.ch/download/hpa-001:1939:12::3/pdf?bot=1",
+    "images_viewed": [],
+    "status": 200,
+    "bytes": 396707,
+    "final_url": "https://www.e-periodica.ch/download/hpa-001:1939:12::3/pdf?bot=1",
+    "pages": 2,
+    "sha256": "0f8d7d94d94716778be87b14d93fb95437e7fd649f17941441c25fca18c70122",
+    "path": "book\\research\\ch43-source-fierz1939.pdf",
+    "identity_status": "EXCLUDED guessedterminal3candidate,2pages; renamedexcluded. ActualFierz36page acquiredusingDOIadvertisedterminal630 inretry2."
+  },
+  {
+    "id": "pauli1940http",
+    "url": "http://dydaktyka.fizyka.umk.pl/elementarne/Pauli_pr_58_716_40.pdf",
+    "images_viewed": [],
+    "failure": "HTTPConnectionPool(host='dydaktyka.fizyka.umk.pl', port=80): Max retries exceeded with url: /elementarne/Pauli_pr_58_716_40.pdf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001ED8B47F230>, 'Connection to dydaktyka.fizyka.umk.pl timed out. (connect timeout=25)'))"
+  }
+]

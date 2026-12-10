@@ -1,0 +1,214 @@
+{
+  "updated_utc": "2026-12-10T07:41:55.405828+00:00",
+  "initial_main_chapters": 72,
+  "main_chapters_completed_current_bounded_draft_review_cycle": 66,
+  "main_chapters_remaining_in_that_pipeline": 6,
+  "reviewed_main_chapter_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23",
+    "C24",
+    "C25",
+    "C26",
+    "C27",
+    "C28",
+    "C29",
+    "C30",
+    "C31",
+    "C32",
+    "C33",
+    "C34",
+    "C35",
+    "C36",
+    "C37",
+    "C38",
+    "C39",
+    "C40",
+    "C41",
+    "C42",
+    "C45",
+    "C47",
+    "C48",
+    "C49",
+    "C50",
+    "C51",
+    "C52",
+    "C53",
+    "C54",
+    "C56",
+    "C57",
+    "C58",
+    "C59",
+    "C62",
+    "C63",
+    "C64",
+    "C65",
+    "C66",
+    "C67",
+    "C68",
+    "C69",
+    "C70",
+    "C71",
+    "C72"
+  ],
+  "author_manuscripts": 72,
+  "reviewed_mathematical_supplements": 18,
+  "foundation_manuscripts_with_selected_independent_reviews": 6,
+  "life_portraits_with_bounded_review_checkpoints": 34,
+  "full_current_version_life_reconciliation_pending": [],
+  "partial_current_version_life_binding": [],
+  "completion_definition": "A current chapter draft and its bounded mathematics/history review records, plus available required presentation checks. This does not certify the complete scientist publication corpus, every stronger proof obligation, user acceptance, or final book integrity.",
+  "whole_book_complete": false,
+  "user_accepted_benchmark": [
+    "C01"
+  ],
+  "explicitly_preview_blocked_chapters": [
+    "C43",
+    "C44",
+    "C46",
+    "C55",
+    "C60"
+  ],
+  "examples_of_reviewed_chapters_with_original_source_coverage_open": [
+    "C53",
+    "C54",
+    "C62",
+    "C64",
+    "C65",
+    "C68",
+    "C69",
+    "C70"
+  ],
+  "continuous_work_queue": {
+    "author_ch39_luna": {
+      "model": "gpt-6-luna",
+      "role": "author",
+      "jobs": [
+        "C61 xi=1 gauge-graph reduction to proved massive scalar forest estimates",
+        "Retain reviewed C50 gamma/M3 and C51/tree repairs"
+      ]
+    },
+    "author_ch40_luna": {
+      "model": "gpt-6-luna",
+      "role": "author and corpus auditor",
+      "jobs": [
+        "C01-S01 remaining1912 electrodynamic/1916 phase-space/1917 boundary proofs",
+        "C01-S02 historical review and retained Planck corpus"
+      ]
+    },
+    "author_ch43_terra": {
+      "model": "gpt-6.1-terra",
+      "role": "author",
+      "jobs": [
+        "C06-S01 original Bohr inter-ring stability and asymmetric molecular configurations",
+        "Retain C53 spectral-measure/B11 and C43/C55/C60 repairs"
+      ]
+    },
+    "author_ch44_terra": {
+      "model": "gpt-6.1-terra",
+      "role": "author",
+      "jobs": [
+        "B12 final typeset proof transfer and general insertion/QAP review",
+        "Retain C44/C46/C65/C70 repairs"
+      ]
+    },
+    "author_ch45_luna": {
+      "model": "gpt-6-luna",
+      "role": "author",
+      "jobs": [
+        "C70-S01 no-ghost/BRST companion author",
+        "C67/C57/C62/C72 retained repairs"
+      ]
+    },
+    "author_ch48_terra": {
+      "model": "gpt-6.1-terra",
+      "role": "author and corpus auditor",
+      "jobs": [
+        "Politzer and supporting-relativity independent life reviews",
+        "Early-obligation reconciliation audit",
+        "Retain reviewed C54-S02 and Bose/Nambu/source repairs"
+      ]
+    },
+    "history_ch36_luna": {
+      "model": "gpt-6-luna",
+      "role": "independent reviewer and biography author",
+      "jobs": [
+        "Minkowski/Grossmann/Schwarzschild named-support life portraits",
+        "Retain Politzer and other life/source repairs",
+        "C54/C63/C68/Yang retained repairs"
+      ]
+    },
+    "history_s02_luna": {
+      "model": "gpt-6-luna",
+      "role": "independent reviewer",
+      "jobs": [
+        "B12 final typeset forest proof independent transfer",
+        "General local-polynomial insertion and field-variation QAP proof",
+        "C55 static-only and retained transfers"
+      ]
+    },
+    "life_fermi_luna": {
+      "model": "gpt-6-luna",
+      "role": "biography author",
+      "jobs": [
+        "C61 full source-extended local BRST cohomology proof",
+        "Retain Nambu/Goldstone/Wu/Mills/Lee/C45 repairs"
+      ]
+    },
+    "math_ch36_terra": {
+      "model": "gpt-6.1-terra",
+      "role": "independent reviewer",
+      "jobs": [
+        "Planck supplement and C50 independent reviews",
+        "C61 model-specific BRST/cohomology research component author"
+      ]
+    },
+    "math_ch39_ch40_terra": {
+      "model": "gpt-6.1-terra",
+      "role": "independent reviewer",
+      "jobs": [
+        "C65-S01 pion-loop proof companion author",
+        "C67/C57/C62/Mills retained reviews"
+      ]
+    },
+    "math_s02_luna": {
+      "model": "gpt-6-luna",
+      "role": "reviewer and supplement author",
+      "jobs": [
+        "C65-S01 independent pion-loop proof review",
+        "B11 field-first spectral support review",
+        "C61/Gell-Mann/Zweig/B03 retained reviews"
+      ]
+    },
+    "policy": "Superseded by latest user instruction: root only for the six chapters; no subagent launches or reassignment.",
+    "worker_records_scope": "Historical assignments, not verified live activity."
+  },
+  "latest_direct_continuation": {
+    "client_date": "2026-12-10",
+    "report": "SIX-CHAPTER-DIRECT-CONTINUATION.md",
+    "audit": "../reviews/six-chapters-direct-completion-audit.json",
+    "subagents_launched": 0,
+    "all_six_complete": false,
+    "main_review_checkpoint_unchanged": true
+  }
+}

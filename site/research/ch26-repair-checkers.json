@@ -1,0 +1,162 @@
+{
+  "manuscript_sha256": "5a46c81bf7662dfd37beac7ba1bde5a1cccacdc3b57f617b64b6d37f79fdb9e2",
+  "scope": "Author legacy checks after substantive repair. Dollar-only static math checkers and inline-SVG-only tools have their stated limits; custom ch26_check.py and ch26_validate_figures.py cover actual content.",
+  "checks": [
+    {
+      "script": "checktex.py",
+      "result": {
+        "status": "fulfilled",
+        "value": {
+          "chunk_id": "2b3a3f",
+          "wall_time_seconds": 1.3248938,
+          "exit_code": 0,
+          "original_token_count": 17,
+          "output": "[checktex] book/chapters/ch26.html: 0 math segment(s), 0 issue(s)\r\n"
+        }
+      }
+    },
+    {
+      "script": "checklt.py",
+      "result": {
+        "status": "fulfilled",
+        "value": {
+          "chunk_id": "e3823b",
+          "wall_time_seconds": 3.1568004,
+          "exit_code": 0,
+          "original_token_count": 18,
+          "output": "[checklt] book/chapters/ch26.html: 0 math segment(s) with raw < or >\r\n"
+        }
+      }
+    },
+    {
+      "script": "check_links.py",
+      "result": {
+        "status": "fulfilled",
+        "value": {
+          "chunk_id": "10dddc",
+          "wall_time_seconds": 1.6462374,
+          "exit_code": 0,
+          "original_token_count": 25,
+          "output": "[check_links] book/chapters/ch26.html: 31 internal link(s), 0 broken; 0 unlinked section ref(s)\r\n"
+        }
+      }
+    },
+    {
+      "script": "check_svg.py",
+      "result": {
+        "status": "fulfilled",
+        "value": {
+          "chunk_id": "44be44",
+          "wall_time_seconds": 1.5969983,
+          "exit_code": 0,
+          "original_token_count": 17,
+          "output": "[check_svg] book/chapters/ch26.html: 0 hard issue(s), 0 advisory\r\n"
+        }
+      }
+    },
+    {
+      "script": "check_overlap.py",
+      "result": {
+        "status": "fulfilled",
+        "value": {
+          "chunk_id": "a76be2",
+          "wall_time_seconds": 4.5386647,
+          "exit_code": 0,
+          "original_token_count": 10,
+          "output": "[check_overlap] 0 label/curve overlaps\r\n"
+        }
+      }
+    },
+    {
+      "script": "check_frame.py",
+      "result": {
+        "status": "fulfilled",
+        "value": {
+          "chunk_id": "a02191",
+          "wall_time_seconds": 4.5912306,
+          "exit_code": 0,
+          "original_token_count": 16,
+          "output": "[check_frame] 0 figures clipped or with wasted margin (>20%)\r\n"
+        }
+      }
+    },
+    {
+      "script": "check_prose.py",
+      "result": {
+        "status": "fulfilled",
+        "value": {
+          "chunk_id": "99968f",
+          "wall_time_seconds": 1.7246187,
+          "exit_code": 0,
+          "original_token_count": 40,
+          "output": "[check_prose] book/chapters/ch26.html: 0 advisory prose flag(s)\r\n  (advisory � verify each; then read every paragraph aloud, generator-script prose included)\r\n"
+        }
+      }
+    },
+    {
+      "script": "check_proofs.py",
+      "result": {
+        "status": "fulfilled",
+        "value": {
+          "chunk_id": "931218",
+          "wall_time_seconds": 1.6301591,
+          "exit_code": 0,
+          "original_token_count": 60,
+          "output": "[check_proofs] book/chapters/ch26.html: 0 asserted proposition(s) (no adjacent .proof)\r\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings � an unproved sibling law is a judgement call this can't see.)\r\n"
+        }
+      }
+    },
+    {
+      "script": "check_code.py",
+      "result": {
+        "status": "fulfilled",
+        "value": {
+          "chunk_id": "69551e",
+          "wall_time_seconds": 1.6684778,
+          "exit_code": 0,
+          "original_token_count": 25,
+          "output": "[check_code] book/chapters/ch26.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\r\n"
+        }
+      }
+    },
+    {
+      "script": "check_probfig.py",
+      "result": {
+        "status": "fulfilled",
+        "value": {
+          "chunk_id": "ef5d3e",
+          "wall_time_seconds": 1.9957348000000001,
+          "exit_code": 0,
+          "original_token_count": 28,
+          "output": "[check_probfig] book/chapters/ch26.html: 0 problem figure(s); each is a recognizable entity or a real plot.\r\n"
+        }
+      }
+    },
+    {
+      "script": "check_bodyprop.py",
+      "result": {
+        "status": "fulfilled",
+        "value": {
+          "chunk_id": "87060a",
+          "wall_time_seconds": 4.5874595,
+          "exit_code": 0,
+          "original_token_count": 28,
+          "output": "[check_bodyprop] ch26.html: every body figure's limbs are template-thick (aspect >= 0.18, >= 0.55 x head r)\r\n"
+        }
+      }
+    },
+    {
+      "script": "verify_dom.py",
+      "result": {
+        "status": "fulfilled",
+        "value": {
+          "chunk_id": "ccd695",
+          "wall_time_seconds": 5.9067736,
+          "exit_code": 0,
+          "original_token_count": 70,
+          "output": "[verify_dom] workspace/book/chapters/ch26.html\r\n  mjx-merror nodes : 0\r\n  stray '$' in DOM : 0  (advisory; should be ~0 once typeset)\r\n  links 11450 / broken 0 []\r\n  swallowed-prose  : 0  (advisory; inline $...$ that ate a sentence)\r\n"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>7 · Actions, correspondence and the limits of the old quantum theory</title><link rel="stylesheet" href="../book.css"><script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'},options:{enableMenu:false}};</script><script defer src="../vendor/mathjax-3.2.2-tex-mml-svg.js"></script>
+<!-- CHAPTER-NAV:head:BEGIN -->
+<link rel="stylesheet" href="../chapter-navigation.css">
+<!-- CHAPTER-NAV:head:END -->
+</head><body data-chapter="7"><main>
+<!-- CHAPTER-NAV:top:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, beginning"><a rel="prev" href="ch06.html">Previous · Chapter 6: Bohr’s atom: a successful model with incompatible premises</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-next" rel="next" href="ch08.html">Next · Chapter 8: Relativity for quantum physics: Einstein and Minkowski</a><div class="chapter-nav-supplements"><a href="ch07-s01.html">Supplement · 7.S1 · Bose’s 1920 dipole-core model of spectral terms</a></div></nav>
+<!-- CHAPTER-NAV:top:END -->
+
+<div class="eyebrow">Part I · Chapter 7 · Reviewed manuscript</div><h1>Actions and the limits of the old quantum theory</h1>
+<p class="lead">A rule that selects a few classical motions can predict discrete energies without yet explaining why those motions are privileged. The next problem was to formulate a selection rule that survives a change of coordinates, a slow change of apparatus, and comparison with radiation.</p>
+<nav><a href="../index.html">Book</a><a href="../plan.html#C07">Chapter plan</a><a href="../bibliography.html">Source library</a></nav>
+<div class="notice">This chapter has passed separate bounded mathematical and historical reviews. The mathematical check covers all 60 numbered equations, eight complete solutions and two scientific figures. The original-publication and biographical source work is recorded in its <a href="../research/ch07-plan.json">research ledger</a>.</div>
+<p>Sommerfeld’s 1916 account makes the circulation of the new rules unusually visible. On p. 9 he acknowledged Wilson’s earlier formulation after someone had drawn it to his attention; on p. 10 he mentioned an apparently related paper by Ishiwara that he had not been able to obtain. Later, on p. 44, he compared the work of Epstein and Schwarzschild. These are contemporary statements about what Sommerfeld knew and credited, not a complete adjudication of priority. They help identify the original publications that a history of the action rules must examine. <a href="#ref-sommerfeld">[1, pp. 9–10, 44]</a></p>
+
+<h2 id="actions">7.1 The action of a periodic motion</h2>
+<p>The word <dfn>action</dfn> names several related quantities. A variational action integrates a Lagrangian over time. Here the relevant quantity is the integral of canonical momentum over a closed cycle in phase space. These are distinct integrals with the same physical dimensions. Let a one-dimensional system have a real position \(q\), conjugate momentum \(p\), and Hamiltonian \(H(q,p)\). A regular periodic orbit is an oriented closed curve \(\Gamma\) traversed according to Hamilton’s equations. Its unnormalized action and normalized action are defined by</p>
+\[J=\oint_\Gamma p\,dq,\qquad I=\frac{J}{2\pi}.\tag{7.1}\]
+<p>The orientation matters: it is the orientation of the actual Hamiltonian motion, rather than an independently chosen sign convention for drawing a curve. With \(q\) measured in meters and \(p\) in kilogram-meters per second, both \(J\) and \(I\) have units joule-seconds. An oscillator can instead describe an electrical or elastic normal coordinate; then the canonical variables have different individual units, while \(p\,dq\) still has units of action.</p>
+<div class="def"><strong>Quantization prescription, not a theorem of classical mechanics.</strong> The old action rule selects cycles satisfying \(J=nh\), where \(h&gt;0\) is Planck’s constant and \(n\) is an allowed integer. Choosing the allowed integers, deciding which independent cycles to quantize, and deciding when classical motion itself is an adequate model are additional tasks. A classical phase-space integral does not prove this prescription.</div>
+<p>For one explicit example take a harmonic oscillator of mass parameter \(\mu&gt;0\) and fixed angular frequency \(\omega&gt;0\). Its Hamiltonian and equations are</p>
+\[H=\frac{p^2}{2\mu}+\frac{\mu\omega^2q^2}{2},\qquad
+\dot q=\frac p\mu,\qquad \dot p=-\mu\omega^2q.\tag{7.2}\]
+<div class="prop" id="oscillator-action"><strong>Proposition 7.1 — exact action of the classical oscillator.</strong> At energy \(E&gt;0\), the period is \(\mathcal T=2\pi/\omega\), the ordinary frequency is \(\nu=1/\mathcal T\), and
+\[J=\frac{2\pi E}{\omega}=\frac E\nu,\qquad I=\frac E\omega.\tag{7.3}\]
+Consequently the additional rule \(J=nh\) gives \(E=nh\nu=n\hbar\omega\), with \(\hbar=h/(2\pi)\).</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>Parametrize the energy ellipse by a real phase \(\theta\):</p>
+\[q=\sqrt{\frac{2E}{\mu\omega^2}}\sin\theta,\qquad
+p=\sqrt{2\mu E}\cos\theta.\tag{7.4}\]
+<p>Substitution in the Hamiltonian gives \(E(\sin^2\theta+\cos^2\theta)=E\). Substitution in either Hamilton equation, and continuity at the isolated zeros of the divided sine or cosine, gives \(\dot\theta=\omega\). A full orbit increases \(\theta\) by \(2\pi\), so its period is \(2\pi/\omega\). Along the orbit,</p>
+\[p\,dq=\frac{2E}{\omega}\cos^2\theta\,d\theta,\qquad
+J=\frac{2E}{\omega}\int_0^{2\pi}\frac{1+\cos2\theta}{2}\,d\theta
+=\frac{2\pi E}{\omega}.\tag{7.5}\]
+<p>The integral of \(\cos2\theta\) vanishes because its antiderivative is \(\tfrac12\sin2\theta\), with equal endpoint values. Dividing by \(2\pi\) proves the formula for \(I\); replacing \(\omega\) by \(2\pi\nu\) proves the ordinary-frequency expression. Substitution of the separate action rule gives the selected energies. <span class="qed">∎</span></p></div>
+<p>The zero-energy point has \(q=p=0\). It is a stationary point, not a regular periodic ellipse; its enclosed area is zero by a limiting convention. Nothing in the preceding classical calculation supplies a quantum zero-point energy. Nor does it determine a Hilbert space, probabilities of transitions, or the stability of a selected motion against radiation. Those are separate physical questions.</p>
+<h3 id="canonical-cycle">What a change of canonical coordinates must preserve</h3>
+<p>A useful invariance statement can be proved without assuming that every Hamiltonian system has global action-angle coordinates. Suppose a smooth single-valued change from \((q,p)\) to \((Q,P)\), on a neighborhood of a closed cycle, satisfies</p>
+\[p\,dq-P\,dQ=dF\tag{7.6}\]
+<p>for a differentiable <em>single-valued</em> function \(F\) on that neighborhood. This is the exact canonical condition used here. Parameterize the cycle by \(s\in[0,1]\), with the same phase-space point at its two ends. Integrating gives</p>
+\[\oint p\,dq-\oint P\,dQ
+=\int_0^1\frac{d}{ds}F(q(s),p(s))\,ds
+=F(\Gamma(1))-F(\Gamma(0))=0.\tag{7.7}\]
+<p>Thus the action is unchanged under the stated condition. Single-valuedness is essential to this proof: a locally defined angular expression can have a nonzero increment after a complete circuit. We have established this selected invariance theorem, not asserted that local preservation of the symplectic form automatically resolves every global cycle choice. For several independent cycles there is an additional lattice of cycle choices to analyze.</p>
+
+<h2 id="slow-oscillator">7.2 A slow deformation: what can actually be proved</h2>
+<p>Suppose the spring is changed gradually. Energy need not be conserved, because the apparatus performs work. A different question is whether the enclosed phase-space area changes little. We prove a precise result for the classical oscillator. Its time interval grows as the inverse deformation rate; a pointwise statement that a derivative is small would not by itself control such a long interval.</p>
+<p>Let \(S&gt;0\) be a fixed slow-time duration, and let \(\Omega:[0,S]\to(0,\infty)\) be twice continuously differentiable. For a dimensionless \(\varepsilon&gt;0\), define \(\omega(t)=\Omega(\varepsilon t)\) for \(0\le t\le S/\varepsilon\). Consider a nonzero solution of</p>
+\[\dot q=p/\mu,\qquad \dot p=-\mu\omega(t)^2q,\qquad
+E(t)=\frac{p^2}{2\mu}+\frac{\mu\omega(t)^2q^2}{2},\qquad
+I(t)=\frac{E(t)}{\omega(t)}.\tag{7.8}\]
+<p>The parameter \(\mu\) is fixed. A prime on \(\Omega\) denotes differentiation with respect to its slow-time argument, and a dot denotes differentiation with respect to physical time. No quantum equation of motion is assumed.</p>
+<div class="prop" id="adiabatic-bound"><strong>Proposition 7.2 — an explicit classical adiabatic bound.</strong> Define the finite constants
+\[\begin{gathered}
+\omega_-=\min\Omega&gt;0,\quad \omega_+=\max\Omega,\quad
+K_1=\max|\Omega'|,\quad K_2=\max|\Omega''|,\\
+A_1=K_1/\omega_-,\qquad
+A_2=K_2/\omega_-+K_1^2/\omega_-^2.
+\end{gathered}\tag{7.9}\]
+Choose \(\varepsilon_0&gt;0\) such that \(d=\omega_--\varepsilon_0A_1/2&gt;0\), and set
+\[\begin{gathered}
+L=\omega_++\varepsilon_0A_1/2,\qquad
+B=K_1+\varepsilon_0A_2/2+A_1L,\\
+C=\frac{A_1}{d}+S\left(\frac{A_2}{2d}+\frac{A_1B}{2d^2}\right).
+\end{gathered}\tag{7.10}\]
+Then, for \(0&lt;\varepsilon\le\varepsilon_0\) and the whole interval \(0\le t\le S/\varepsilon\),
+\[\left|\ln\frac{I(t)}{I(0)}\right|\le C\varepsilon,
+\qquad
+\left|\frac{I(t)}{I(0)}-1\right|\le e^{C\varepsilon}-1.\tag{7.11}\]
+The constants are independent of \(\varepsilon\) and of the initial oscillator phase.</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>Set \(a(t)=\dot\omega(t)/\omega(t)\). The chain and quotient rules give</p>
+\[|a|\le\varepsilon A_1,\qquad
+|\dot a|=\varepsilon^2\left|\frac{\Omega''}{\Omega}-\frac{(\Omega')^2}{\Omega^2}\right|
+\le\varepsilon^2A_2.\tag{7.12}\]
+<p>Use a complex variable to track the oscillator phase without dividing by a vanishing sine or cosine. With \(i^2=-1\), define</p>
+\[z=\frac p{\sqrt{\mu\omega}}+i\sqrt{\mu\omega}\,q,
+\qquad |z|^2=2I,\qquad
+\dot z=i\omega z-\frac a2\overline z.\tag{7.13}\]
+<p>For the last identity, differentiating the first real term gives \(-\sqrt{\mu}\,\omega^{3/2}q-(a/2)p/\sqrt{\mu\omega}\). Differentiating the imaginary term gives \(i\sqrt{\omega/\mu}\,p+i(a/2)\sqrt{\mu\omega}\,q\). Collecting these four terms gives the stated equation.</p>
+<p>A nonzero solution cannot reach \(q=p=0\): uniqueness of the linear classical evolution would then make it the identically zero solution. Choose a continuous unwrapped phase along the time interval and write \(z=\sqrt{2I}e^{i\theta}\). Such a phase is obtained by continuous local arguments patched along an interval; additions of integer multiples of \(2\pi\) do not change the identities below. Dividing (7.13) by \(z\) and equating real and imaginary parts gives</p>
+\[\frac{\dot I}{I}=-a\cos2\theta,
+\qquad
+\dot\theta=\omega+\frac a2\sin2\theta.\tag{7.14}\]
+<p>It follows from (7.9), (7.12), and \(\varepsilon\le\varepsilon_0\) that \(d\le\dot\theta\le L\). In particular, the phase never stops. Differentiate its equation:</p>
+\[\ddot\theta=\dot\omega+\frac{\dot a}{2}\sin2\theta
++a\dot\theta\cos2\theta,
+\qquad |\ddot\theta|\le\varepsilon B.\tag{7.15}\]
+<p>Here \(|\dot\omega|\le\varepsilon K_1\), the second term is bounded by \(\varepsilon^2A_2/2\), and the third by \(\varepsilon A_1L\). The definition of \(B\) therefore bounds all three terms.</p>
+<p>Integrating the first equation in (7.14) gives \(\ln[I(t)/I(0)]=-\int_0^t a\cos2\theta\,du\). Rapid oscillation, rather than just small \(a\), controls this integral. Since \((\sin2\theta)'=2\dot\theta\cos2\theta\), integration by parts gives</p>
+\[\int_0^t a\cos2\theta\,du
+=\left[\frac{a\sin2\theta}{2\dot\theta}\right]_0^t
+-\int_0^t\frac{d}{du}\left(\frac a{2\dot\theta}\right)\sin2\theta\,du.\tag{7.16}\]
+<p>The two endpoint terms together have absolute value at most \(\varepsilon A_1/d\). The derivative in the remaining integral satisfies</p>
+\[\left|\frac{d}{du}\frac a{2\dot\theta}\right|
+\le\frac{|\dot a|}{2d}+\frac{|a|\,|\ddot\theta|}{2d^2}
+\le\varepsilon^2\left(\frac{A_2}{2d}+\frac{A_1B}{2d^2}\right).\tag{7.17}\]
+<p>Multiplication by the integration length \(t\le S/\varepsilon\) proves the logarithmic bound in (7.11). Exponentiating places \(I(t)/I(0)\) between \(e^{-C\varepsilon}\) and \(e^{C\varepsilon}\). The upper deviation is \(e^{C\varepsilon}-1\); the lower is \(1-e^{-C\varepsilon}\), which is no larger because \(e^x+e^{-x}\ge2\) for real \(x\). This proves the relative bound. <span class="qed">∎</span></p></div>
+<p>The result controls a family of arbitrarily long physical-time intervals as \(\varepsilon\to0\), provided the slow-time profile and its bounds stay fixed. It is not uniform when the frequency approaches zero. Indeed, \(\omega_-\) enters the constants and the condition \(d&gt;0\); a deformation through zero frequency can destroy the periodic orbit on which the action was based. It is also a classical theorem. The further assertion that a discrete quantum label remains unchanged under a slow deformation requires an additional quantum principle and its own hypotheses.</p>
+
+<h3 id="adiabatic-example">A computed deformation with changing energy</h3>
+<p>For a teaching example choose \(\mu=1\,\mathrm{kg}\), \(I(0)=1\,\mathrm{J\,s}\), \(q(0)=0\), and \(p(0)=\sqrt2\,\mathrm{kg\,m\,s^{-1}}\). Let the frequency profile be \(\Omega(s)=1\,\mathrm{s^{-1}}+(0.2\,\mathrm{s^{-2}})s\) on \(0\le s\le5\,\mathrm s\), and choose \(\varepsilon_0=0.1\). Substituting these parameters into (7.9)–(7.10) gives \(C=0.6111621263\). The frequency doubles over the slow-time interval. Energy therefore changes substantially even while the normalized action stays close to its initial value.</p>
+<figure id="adiabatic-figure"><img src="../figures/ch07-adiabatic.svg" alt="Computed oscillator energy nearly follows the increasing frequency, while the scaled logarithmic action variation oscillates inside the two analytic bound lines."><figcaption>Classical slow deformation for the three stated rates, with common initial phase. Left: normalized energy and frequency. Right: \(\ln[I(t)/I(0)]/\varepsilon\), with the proved bounds \(\pm C\) shown as dashed lines. These are computed teaching trajectories, not historical observations. The curves sample the solution; the proof controls every time in the interval.</figcaption></figure>
+<div class="table-scroll"><table><thead><tr><th>Rate \(\varepsilon\)</th><th>Largest sampled \(|\ln[I/I(0)]|\)</th><th>Proved uniform bound \(C\varepsilon\)</th></tr></thead><tbody><tr><td>0.1</td><td>0.0098399124</td><td>0.0611162126</td></tr><tr><td>0.05</td><td>0.0049594774</td><td>0.0305581063</td></tr><tr><td>0.025</td><td>0.0024897707</td><td>0.0152790532</td></tr></tbody></table></div>
+<p class="source-note">Each trajectory has 10,001 equally spaced slow-time samples. A second integration with tighter tolerances and smaller maximum step changed the sampled action ratios by less than \(6\times10^{-12}\). This refinement comparison is a numerical consistency check, not a certified error bound for the integrator. The <a href="../figures/ch07_figures.py">executed generator</a> and <a href="../code/ch07-results.json">saved results</a> specify the solver and tolerances.</p>
+
+<h2 id="kepler-actions">7.3 Two actions for a Coulomb ellipse</h2>
+<p>The oscillator has a single closed phase-space cycle. A central-force problem has both a radial cycle and a cycle around the center. We can compute the two periods of the canonical one-form explicitly, without assuming a general theorem that arbitrary interacting systems admit such cycles.</p>
+<p>Use the relative coordinate of a two-body Coulomb problem, as derived in <a href="ch06.html#reduced-mass">§6.2</a>. Let \(\mu&gt;0\) be its reduced mass, \(\kappa&gt;0\) its attractive coupling with units joule-meters, \(r&gt;0\) the separation and \(\phi\) the planar polar angle. For an electron and a nucleus of charge \(Ze\), \(\kappa=Ze^2/(4\pi\epsilon_0)\) in SI. The relative kinetic energy is \(\tfrac12\mu(\dot r^2+r^2\dot\phi^2)\), so the canonical momenta are \(p_r=\mu\dot r\) and \(p_\phi=\mu r^2\dot\phi\). Choose the orientation so that \(p_\phi=L&gt;0\). The Hamiltonian is</p>
+\[H=\frac{p_r^2}{2\mu}+\frac{L^2}{2\mu r^2}-\frac\kappa r.
+\tag{7.18}\]
+<p>There is no radiation reaction in this Hamiltonian. Its use for a stationary atom is already a model choice, not a consequence of classical electrodynamics. For a noncircular bound motion take \(E&lt;0\) and define</p>
+\[a=-\frac\kappa{2E}&gt;0,\qquad
+\epsilon_{\mathrm{orb}}^2=1+\frac{2EL^2}{\mu\kappa^2},\qquad 0&lt;\epsilon_{\mathrm{orb}}&lt;1.
+\tag{7.19}\]
+<p>The orbital eccentricity \(\epsilon_{\mathrm{orb}}\) is the \(\epsilon\) of §6.2. Its subscript distinguishes it from the slow-deformation parameter \(\varepsilon\) in §7.2. The turning radii follow directly by setting \(p_r=0\) in (7.18): \(r_-=a(1-\epsilon_{\mathrm{orb}})\) and \(r_+=a(1+\epsilon_{\mathrm{orb}})\). The relation \(L^2=\mu\kappa a(1-\epsilon_{\mathrm{orb}}^2)\) follows by substituting \(E=-\kappa/(2a)\) into (7.19).</p>
+<div class="prop" id="kepler-integral"><strong>Proposition 7.3 — exact radial and angular actions.</strong> On this family of bound motions,
+\[\begin{aligned}
+J_r&=2\int_{r_-}^{r_+}\sqrt{2\mu(E+\kappa/r)-L^2/r^2}\,dr\\
+&=2\pi\left(\frac{\mu\kappa}{\sqrt{-2\mu E}}-L\right),\\
+J_\phi&=\int_0^{2\pi}L\,d\phi=2\pi L.
+\end{aligned}\tag{7.20}\]
+Thus the energy depends on their sum:
+\[E=-\frac{2\pi^2\mu\kappa^2}{(J_r+J_\phi)^2}.
+\tag{7.21}\]</div>
+<div class="proof"><p class="proof-title">Proof, including the nontrivial radial integral.</p><p>Introduce a parameter \(u\) around the radial phase-space loop by \(r=a(1-\epsilon_{\mathrm{orb}}\cos u)\), with \(0\le u\le2\pi\). Substitution into the square of the radial momentum gives</p>
+\[\begin{aligned}
+p_r^2
+&=\frac{\mu\kappa}{a}
+\left[-1+\frac2{1-\epsilon_{\mathrm{orb}}\cos u}-\frac{1-\epsilon_{\mathrm{orb}}^2}{(1-\epsilon_{\mathrm{orb}}\cos u)^2}\right]\\
+&=\frac{\mu\kappa}{a}\frac{\epsilon_{\mathrm{orb}}^2\sin^2u}{(1-\epsilon_{\mathrm{orb}}\cos u)^2}.
+\end{aligned}\tag{7.22}\]
+<p>The first half of the loop has increasing radius and positive momentum; the second has decreasing radius and negative momentum. Hence the signed momentum throughout the oriented loop is \(p_r=\sqrt{\mu\kappa/a}\,\epsilon_{\mathrm{orb}}\sin u/(1-\epsilon_{\mathrm{orb}}\cos u)\). Since \(dr=a\epsilon_{\mathrm{orb}}\sin u\,du\),</p>
+\[J_r=\sqrt{\mu\kappa a}
+\int_0^{2\pi}\frac{\epsilon_{\mathrm{orb}}^2\sin^2u}{1-\epsilon_{\mathrm{orb}}\cos u}\,du.
+\tag{7.23}\]
+<p>The algebraic identity</p>
+\[\frac{\epsilon_{\mathrm{orb}}^2\sin^2u}{1-\epsilon_{\mathrm{orb}}\cos u}
+=1+\epsilon_{\mathrm{orb}}\cos u-\frac{1-\epsilon_{\mathrm{orb}}^2}{1-\epsilon_{\mathrm{orb}}\cos u}
+\tag{7.24}\]
+<p>is checked by multiplying by \(1-\epsilon_{\mathrm{orb}}\cos u\): the right-hand numerator becomes \(1-\epsilon_{\mathrm{orb}}^2\cos^2u-(1-\epsilon_{\mathrm{orb}}^2)=\epsilon_{\mathrm{orb}}^2\sin^2u\). To evaluate the remaining reciprocal integral, use \(t=\tan(u/2)\) separately on the two half intervals. The substitutions \(\cos u=(1-t^2)/(1+t^2)\) and \(du=2dt/(1+t^2)\) yield</p>
+\[\begin{aligned}
+\int_0^{2\pi}\frac{du}{1-\epsilon_{\mathrm{orb}}\cos u}
+&=\int_{-\infty}^{\infty}\frac{2\,dt}{(1-\epsilon_{\mathrm{orb}})+(1+\epsilon_{\mathrm{orb}})t^2}\\
+&=\frac2{\sqrt{1-\epsilon_{\mathrm{orb}}^2}}
+\left[\arctan\!\left(t\sqrt{\frac{1+\epsilon_{\mathrm{orb}}}{1-\epsilon_{\mathrm{orb}}}}\right)\right]_{-\infty}^{\infty}
+=\frac{2\pi}{\sqrt{1-\epsilon_{\mathrm{orb}}^2}}.
+\end{aligned}\tag{7.25}\]
+<p>Both denominator coefficients are positive because \(\epsilon_{\mathrm{orb}}&lt;1\); the improper integral converges. The integral of \(\epsilon_{\mathrm{orb}}\cos u\) over a full cycle vanishes. Equations (7.23)–(7.25) therefore give \(J_r=2\pi\sqrt{\mu\kappa a}[1-\sqrt{1-\epsilon_{\mathrm{orb}}^2}]\). Use \(\sqrt{\mu\kappa a}\sqrt{1-\epsilon_{\mathrm{orb}}^2}=L\) and \(\sqrt{\mu\kappa a}=\mu\kappa/\sqrt{-2\mu E}\) to obtain (7.20). The angular integral follows from constant \(L\). Their sum is \(2\pi\mu\kappa/\sqrt{-2\mu E}\); squaring and solving for \(E\) gives (7.21). <span class="qed">∎</span></p></div>
+<p>These are periods around two independent cycles of the invariant set at fixed \(E,L\). The radial phase-space loop can be traversed while \(\phi\) is held fixed; the angular cycle changes \(\phi\) by \(2\pi\) at a fixed radial phase-space point. They need not individually be the physical time trajectory in the full four-dimensional phase space. Confusing an independent cycle with one complete physical orbit would discard the distinction that the two-action prescription introduces.</p>
+<h3 id="kepler-period">Why the physical orbit closes, and which frequency corresponds</h3>
+<p>The same parameter computes the physical time. On the outward half-orbit, \(dt=\mu\,dr/p_r\). The identity extends continuously across turning points and onto the inward half, giving</p>
+\[\frac{dt}{du}=\sqrt{\frac{\mu a^3}{\kappa}}(1-\epsilon_{\mathrm{orb}}\cos u),\qquad
+\mathcal T=2\pi\sqrt{\frac{\mu a^3}{\kappa}}.
+\tag{7.26}\]
+<p>Meanwhile \(\dot\phi=L/(\mu r^2)\), so \(d\phi/du=\sqrt{1-\epsilon_{\mathrm{orb}}^2}/(1-\epsilon_{\mathrm{orb}}\cos u)\). Equation (7.25) shows that a radial cycle advances the angle by exactly \(2\pi\). The physical orbit is closed even though the invariant set has two cycle directions. With \(I_r=J_r/(2\pi)\) and \(I_\phi=J_\phi/(2\pi)=L\), direct differentiation of the energy expression gives</p>
+\[E=-\frac{\mu\kappa^2}{2(I_r+I_\phi)^2},\qquad
+\frac{\partial E}{\partial I_r}
+=\frac{\partial E}{\partial I_\phi}
+=\frac{\mu\kappa^2}{(I_r+I_\phi)^3}
+=\frac{2\pi}{\mathcal T}.
+\tag{7.27}\]
+<p>For the last equality insert \(I_r+I_\phi=\sqrt{\mu\kappa a}\) and compare (7.26). Equal fundamental frequencies express the special degeneracy of this Coulomb model; they do not establish a corresponding degeneracy for an arbitrary central potential.</p>
+<div class="prop" id="old-kepler-spectrum"><strong>Corollary 7.4 — consequences of two specified old action rules.</strong> Adopt \(J_r=n_rh\) and \(J_\phi=\ell h\), with integers \(n_r\ge0\), \(\ell\ge1\). Define \(n=n_r+\ell\). Then
+\[E_n=-\frac{\mu\kappa^2}{2\hbar^2n^2},\qquad
+L=\ell\hbar,\qquad
+\epsilon_{\mathrm{orb}}=\sqrt{1-\frac{\ell^2}{n^2}}.
+\tag{7.28}\]</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>The sum of the two actions is \(nh=2\pi n\hbar\); substituting this in (7.21) gives \(E_n\). The angular action in (7.20) gives \(L=\ell\hbar\). Finally, \(I_r+I_\phi=n\hbar=\sqrt{\mu\kappa a}\), while \(L^2=\mu\kappa a(1-\epsilon_{\mathrm{orb}}^2)\), so \(1-\epsilon_{\mathrm{orb}}^2=\ell^2/n^2\). The eccentricity is nonnegative by definition. <span class="qed">∎</span></p></div>
+<p>The circular family is the limit \(\epsilon_{\mathrm{orb}}\to0\), \(J_r\to0\), giving \(n_r=0\) and \(\ell=n\). The collision limit \(L\to0\) is different: \(r_-\to0\), and the orbit encounters the singular Coulomb center. The chosen classical-cycle model excludes that singular motion. This exclusion must not be confused with a theorem forbidding zero orbital angular momentum in quantum mechanics. The symbol \(\ell\) in this old prescription is also not silently identified with the angular-momentum label of the later wave theory.</p>
+<p>At fixed \(n\), different \(\ell\) select different ellipses with the same energy. The action rules select possible motions; they do not specify the rate of jumping between them, the polarization or intensity of a line, or the relative statistical weights of the degenerate states. Supplying energies is a substantial success with a precise remaining boundary.</p>
+
+<h2 id="relativistic-coulomb">7.4 A relativistic Coulomb model and the splitting of a degeneracy</h2>
+<p>Sommerfeld’s second part treated the electron moving around a fixed nucleus with relativistic mechanics. His discussion made the fixed-center assumption explicit and later warned about its failure near the limiting angular momentum. We now reconstruct the model in modern constant-rest-mass notation. <a href="#ref-sommerfeld">[1, Part II, pp. 45–51]</a> The exact spacetime interpretation and derivation of the free relativistic kinetic model are developed in <a href="ch08.html#fourmomentum">Chapter 8</a>; readers may take that standalone bridge before this section. Here the kinetic law is an explicit physical input, and its mathematical consequences are derived locally.</p>
+<p>Let \(m&gt;0\) be the electron’s rest mass. The nucleus is an externally fixed point source. In its frame, adopt the Lagrangian</p>
+\[\mathcal L=-mc^2\sqrt{1-\frac{\dot r^2+r^2\dot\phi^2}{c^2}}+\frac\kappa r,
+\qquad \dot r^2+r^2\dot\phi^2&lt;c^2.\tag{7.29}\]
+<p>This is not the fully relativistic two-body problem. In particular, replacing \(m\) by the nonrelativistic reduced mass does not make it one. Radiation reaction, nuclear size and spin are absent. Define \(v^2=\dot r^2+r^2\dot\phi^2\) and \(\gamma_v=(1-v^2/c^2)^{-1/2}\). Differentiation gives \(p_r=m\gamma_v\dot r\) and \(L=\partial\mathcal L/\partial\dot\phi=m\gamma_vr^2\dot\phi\). The Legendre transform is</p>
+\[\begin{aligned}
+\mathcal E&=p_r\dot r+L\dot\phi-\mathcal L
+=m\gamma_vv^2+\frac{mc^2}{\gamma_v}-\frac\kappa r
+=m\gamma_vc^2-\frac\kappa r,\\
+H(r,p_r,L)&=\sqrt{m^2c^4+c^2(p_r^2+L^2/r^2)}-\frac\kappa r.
+\end{aligned}\tag{7.30}\]
+<p>For the first line, use \(\gamma_vv^2+c^2/\gamma_v=\gamma_vc^2\). For the second, \(p_r^2+L^2/r^2=m^2\gamma_v^2v^2\), so the positive square root equals \(mc^2\sqrt{1+\gamma_v^2v^2/c^2}=m\gamma_vc^2\). The energy \(\mathcal E\) here includes rest energy. Its reference differs from the negative nonrelativistic \(E\) of §7.3.</p>
+<p>For a bound noncolliding orbit assume \(0&lt;\mathcal E&lt;mc^2\), \(L&gt;\kappa/c\), and positive radial discriminant as specified below. Squaring \(\mathcal E+\kappa/r&gt;0\) in (7.30) gives</p>
+\[p_r^2=-A+\frac{2B_r}{r}-\frac{C_r}{r^2},\qquad
+A=m^2c^2-\frac{\mathcal E^2}{c^2}&gt;0,\quad
+B_r=\frac{\mathcal E\kappa}{c^2}&gt;0,\quad
+C_r=L^2-\frac{\kappa^2}{c^2}&gt;0.
+\tag{7.31}\]
+<p>The condition \(B_r^2-AC_r&gt;0\) gives two positive radial turning points. Define \(a_r=B_r/A\) and \(\epsilon_r=\sqrt{1-AC_r/B_r^2}\in(0,1)\); those points are \(a_r(1\mp\epsilon_r)\). The parameter \(\epsilon_r\) describes radial turning points. The relativistic spatial orbit precesses and is generally not a single closed ellipse.</p>
+<div class="prop" id="sommerfeld-action"><strong>Proposition 7.5 — action and energy in the specified fixed-center model.</strong> The radial and angular actions are
+\[J_r=2\pi\left(\frac{B_r}{\sqrt A}-\sqrt{C_r}\right),\qquad
+J_\phi=2\pi L.\tag{7.32}\]
+If their old quantization values are \(n_rh\) and \(\ell h\), define
+\[\alpha_\kappa=\frac\kappa{\hbar c},\qquad
+D=n_r+\sqrt{\ell^2-\alpha_\kappa^2},\qquad
+n_r\ge0,\quad\ell&gt;\alpha_\kappa.
+\tag{7.33}\]
+Then the positive total energy is
+\[\mathcal E_{n_r,\ell}=mc^2\left(1+\frac{\alpha_\kappa^2}{D^2}\right)^{-1/2}.
+\tag{7.34}\]</div>
+<p class="source-note">Sommerfeld’s original radial actions and energy are on pp. 52–53, eqs. (13)–(17). His \(n\) corresponds to our \(\ell\), his \(n'\) to \(n_r\), and his binding-reference energy \(W\) to \(\mathcal E-mc^2\). The independent source review collated those original page images. <a href="#ref-sommerfeld">[1]</a></p>
+<div class="proof"><p class="proof-title">Proof.</p><p>With \(r=a_r(1-\epsilon_r\cos u)\), (7.31) becomes \(p_r^2=A\epsilon_r^2\sin^2u/(1-\epsilon_r\cos u)^2\). Choose the signed momentum as in the previous radial cycle. Therefore</p>
+\[J_r=a_r\sqrt A\int_0^{2\pi}\frac{\epsilon_r^2\sin^2u}{1-\epsilon_r\cos u}\,du
+=2\pi\frac{B_r}{\sqrt A}(1-\sqrt{1-\epsilon_r^2})
+=2\pi\left(\frac{B_r}{\sqrt A}-\sqrt{C_r}\right).
+\tag{7.35}\]
+<p>The integral is exactly (7.24)–(7.25) with \(\epsilon_r\) substituted for orbital eccentricity; \(\sqrt{1-\epsilon_r^2}=\sqrt{AC_r}/B_r\). The angular action has constant momentum \(L\). Quantizing it gives \(L=\ell\hbar\); quantizing the radial action gives</p>
+\[n_r\hbar+\sqrt{L^2-\kappa^2/c^2}
+=\frac{\mathcal E\kappa}{c\sqrt{m^2c^4-\mathcal E^2}},\qquad
+D=\frac{\alpha_\kappa\mathcal E}{\sqrt{m^2c^4-\mathcal E^2}}.
+\tag{7.36}\]
+<p>All quantities in the last equation are positive. Squaring and rearranging gives \(D^2m^2c^4=(D^2+\alpha_\kappa^2)\mathcal E^2\). Taking the positive root yields (7.34), with no extra negative-energy root admitted. The circular case \(n_r=0\) is obtained by continuity when the two radial turning points merge. <span class="qed">∎</span></p></div>
+<p>For the electrostatic nuclear coupling, \(\alpha_\kappa=Z\alpha\), where \(\alpha=e^2/(4\pi\epsilon_0\hbar c)\) is the fine-structure constant. No numerical value for that measured dimensionless constant is needed for the derivation. At fixed principal label \(n=n_r+\ell\), the separate dependence on \(\ell\) in (7.34) removes the nonrelativistic Coulomb degeneracy.</p>
+<h3 id="fine-expansion">The weak-coupling expansion with a remainder</h3>
+<p>Fix the integers \(n_r,\ell\), and put \(u=\alpha_\kappa^2\), \(n=n_r+\ell\). On \(0\le u\le u_0&lt;\ell^2\), define</p>
+\[D(u)=n_r+\sqrt{\ell^2-u},\quad
+g(u)=\frac{u}{D(u)^2},\quad
+f(u)=[1+g(u)]^{-1/2}.
+\tag{7.37}\]
+<p>All denominators and square roots stay strictly positive on this compact interval. Thus \(f\) is three times continuously differentiable there, and \(M_3=\max_{[0,u_0]}|f'''(u)|\) is finite. Its derivatives at zero are computed without differentiating an uncontrolled asymptotic series:</p>
+\[\begin{gathered}
+D(0)=n,\quad D'(0)=-\frac1{2\ell},\quad
+g(0)=0,\quad g'(0)=\frac1{n^2},\quad g''(0)=\frac2{\ell n^3},\\
+f'(0)=-\frac1{2n^2},\qquad
+f''(0)=\frac3{4n^4}-\frac1{\ell n^3}.
+\end{gathered}\tag{7.38}\]
+<p>For example \(g'=D^{-2}-2uD^{-3}D'\), and differentiating again at zero gives \(g''(0)=-4D(0)^{-3}D'(0)\). The chain rule gives \(f''=\tfrac34(1+g)^{-5/2}(g')^2-\tfrac12(1+g)^{-3/2}g''\), proving the final coefficient. Taylor’s theorem with its Lagrange remainder now yields</p>
+\[\begin{aligned}
+\mathcal E-mc^2
+&=-\frac{mc^2\alpha_\kappa^2}{2n^2}
+-\frac{mc^2\alpha_\kappa^4}{2n^4}\left(\frac n\ell-\frac34\right)
++R,\\
+|R|&\le\frac{mc^2M_3}{6}\alpha_\kappa^6.
+\end{aligned}\tag{7.39}\]
+<p>The leading term is \(-m\kappa^2/(2\hbar^2n^2)\), the fixed-nucleus nonrelativistic binding energy. The next term splits states with different \(\ell\). The remainder is controlled for the fixed labels and fixed compact coupling interval just specified; the bound is not asserted uniform as \(\alpha_\kappa\) approaches \(\ell\).</p>
+<p class="source-note">The original expansion and splitting comparison are pp. 54–55, eqs. (19)–(21). The explicit compact-interval remainder above is a modern addition. <a href="#ref-sommerfeld">[1]</a></p>
+<h3 id="precessing-orbit">The orbit also changes, not just its energy</h3>
+<p>Hamilton’s equations for (7.30) give \(\dot r=c^2p_r/(\mathcal E+\kappa/r)\) and \(\dot\phi=c^2L/[r^2(\mathcal E+\kappa/r)]\). With \(w=1/r\), their ratio gives \(dw/d\phi=-p_r/L\). Equation (7.31) consequently becomes</p>
+\[L^2(w')^2=-A+2B_rw-C_rw^2,\qquad
+w''+b^2w=\frac{B_r}{L^2},\qquad
+b=\sqrt{1-\frac{\kappa^2}{c^2L^2}}.
+\tag{7.40}\]
+<p>A prime in this paragraph means differentiation with respect to \(\phi\). Differentiating the first identity gives the second wherever \(w'\ne0\); smoothness of the noncolliding Hamiltonian orbit extends it through turning points. Its solution with a periapsis at \(\phi_0\) is</p>
+\[w(\phi)=\frac{B_r}{C_r}\left[1+\epsilon_r\cos b(\phi-\phi_0)\right],\qquad
+\Delta\phi=\frac{2\pi}{b}.
+\tag{7.41}\]
+<p>Substitution verifies both the differential equation and its first integral, using \(\epsilon_r^2=1-AC_r/B_r^2\). Successive periapses are separated by \(\Delta\phi&gt;2\pi\); their excess advance is \(2\pi(b^{-1}-1)\). A circular orbit has no distinguished periapsis, so the interpretation applies to a noncircular orbit or its small-eccentricity limit.</p>
+<p>The lower-angular-momentum boundary is a boundary of this chosen point-source model. As \(L\) approaches \(\kappa/c\), the positive centrifugal coefficient \(C_r\) vanishes. The periodic noncolliding radial-cycle construction used above then loses its hypotheses. This is not a proof that real atoms cannot exist beyond a proposed charge value. The ideal point nucleus, fixed center and omitted degrees of freedom must be reconsidered before such an inference. Sommerfeld himself warned that sufficiently large electron inertia undermined the fixed-nucleus approximation in the limiting trajectories he discussed. <a href="#ref-sommerfeld">[1, pp. 50–51]</a></p>
+<p>Equation (7.34) is a precisely derived result of specified classical dynamics and quantization rules. It contains no spin variable, spin states or magnetic-moment law. Agreement with a spectral splitting therefore cannot supply those missing structures. The later Dirac treatment will permit a direct comparison of energy formulas, allowed labels and states; none of that later structure has been smuggled into the present orbital integer \(\ell\).</p>
+
+<h2 id="correspondence">7.5 What correspondence connects—and what it does not determine</h2>
+<p>A periodic orbit has harmonics, while the quantum prescription has transitions between states. These are different mathematical objects. To compare them we need both a controlled frequency limit and a precise account of the classical harmonic amplitudes. The calculation below establishes those mathematical ingredients. A rule associating a transition probability with a classical radiated power remains an additional physical hypothesis.</p>
+<h3 id="fourier-reconstruction">The harmonic decomposition, with its convergence proved</h3>
+<p>Let \(\boldsymbol d(\theta)\in\mathbb R^3\) be an electric dipole moment, four times continuously differentiable and \(2\pi\)-periodic in a dimensionless phase \(\theta\). Each component has units coulomb-meters. Define its complex Fourier coefficients by</p>
+\[\boldsymbol d_k=\frac1{2\pi}\int_0^{2\pi}\boldsymbol d(\theta)e^{-ik\theta}\,d\theta,
+\qquad k\in\mathbb Z.\tag{7.42}\]
+<div class="prop"><strong>Proposition 7.6 — harmonic reconstruction and dipole power.</strong> Under these hypotheses, the Fourier series reconstructs \(\boldsymbol d\), and its first two derivatives may be taken term by term with uniform convergence. For constant \(\theta(t)=\theta_0+\omega t\), \(\omega&gt;0\), the electric-dipole radiation model gives
+\[\left\langle P\right\rangle
+=\frac{\omega^4}{6\pi\epsilon_0c^3}\sum_{k\in\mathbb Z}k^4|\boldsymbol d_k|^2
+=\sum_{k=1}^{\infty}\mathcal P_k,
+\qquad
+\mathcal P_k=\frac{\omega^4k^4|\boldsymbol d_k|^2}{3\pi\epsilon_0c^3}.
+\tag{7.43}\]
+Here \(|\cdot|\) is the Euclidean norm for a real vector and its Hermitian extension for a complex vector. The angle brackets denote a time average over one period.</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>First establish that the series is the stated function, rather than merely a uniformly convergent series with computed coefficients. Four integrations by parts in (7.42) produce no boundary terms because the function and its first three derivatives are periodic. Thus, for \(k\ne0\),</p>
+\[\boldsymbol d_k=\frac1{(ik)^4}\frac1{2\pi}
+\int_0^{2\pi}\boldsymbol d^{(4)}(\theta)e^{-ik\theta}\,d\theta,
+\qquad
+|\boldsymbol d_k|\le\frac{M_4}{|k|^4},\quad M_4=\max|\boldsymbol d^{(4)}|.
+\tag{7.44}\]
+<p>In particular the Fourier partial sums \(S_N(\theta)=\sum_{|k|\le N}\boldsymbol d_ke^{ik\theta}\) converge uniformly to a continuous function: the uniform tail is bounded by a constant times \(\sum_{k&gt;N}k^{-4}\), and that positive tail tends to zero by comparison with \(\int_N^\infty x^{-4}dx\).</p>
+<p>To identify the limit, average the first \(N+1\) partial sums. Finite rearrangement of the terms gives</p>
+\[\begin{aligned}
+\sigma_N(\theta)&=\frac1{N+1}\sum_{j=0}^{N}S_j(\theta)
+=\frac1{2\pi}\int_{-\pi}^{\pi}\boldsymbol d(\theta-\varphi)F_N(\varphi)\,d\varphi,\\
+F_N(\varphi)&=\frac1{N+1}\left|\sum_{j=0}^{N}e^{ij\varphi}\right|^2
+=\frac1{N+1}\frac{\sin^2[(N+1)\varphi/2]}{\sin^2(\varphi/2)}.
+\end{aligned}\tag{7.45}\]
+<p>At multiples of \(2\pi\) the last expression is defined by continuity. To verify the identity, expand the squared finite sum: for each difference \(k=j-\ell\) there are \(N+1-|k|\) pairs. Its coefficient is therefore \(1-|k|/(N+1)\), precisely the weight with which the coefficient \(\boldsymbol d_k\) occurs in the averaged partial sums. The sine expression follows from the finite geometric sum. Also \(F_N\ge0\), and \((2\pi)^{-1}\int_{-\pi}^{\pi}F_N=1\), because every nonconstant exponential has zero integral and the constant coefficient is one.</p>
+<p>Let \(0&lt;\delta&lt;\pi\). Denote by \(\omega_d(\delta)\) the maximum of \(|\boldsymbol d(\theta-\varphi)-\boldsymbol d(\theta)|\) for \(|\varphi|\le\delta\), with phases understood periodically. Continuity on the compact circle implies \(\omega_d(\delta)\to0\). For \(\delta\le|\varphi|\le\pi\), \(F_N\le[(N+1)\sin^2(\delta/2)]^{-1}\). Subtract \(\boldsymbol d(\theta)\) in the convolution and split its integral at \(\delta\). Positivity, unit mass and the outer bound give</p>
+\[\sup_\theta|\sigma_N(\theta)-\boldsymbol d(\theta)|
+\le\omega_d(\delta)+\frac{2\|\boldsymbol d\|_\infty}{(N+1)\sin^2(\delta/2)}.
+\tag{7.46}\]
+<p>Given any tolerance, first choose \(\delta\) to make the first term small, then choose \(N\) to make the second small. Thus \(\sigma_N\to\boldsymbol d\) uniformly. If \(S_N\to\boldsymbol g\) uniformly, their averages tend to the same \(\boldsymbol g\): separate finitely many initial terms of the average, whose contribution divided by \(N+1\) tends to zero, from the remaining terms, each uniformly close to \(\boldsymbol g\). Consequently \(\boldsymbol g=\boldsymbol d\).</p>
+<p>Equation (7.44) also makes the first and second differentiated series uniformly convergent, since their tails are bounded by sums of \(k^{-3}\) and \(k^{-2}\). To justify differentiation, write \(S_N'(\theta)=S_N'(0)+\int_0^\theta S_N''(u)du\). The right side converges uniformly; then apply the same identity once more to \(S_N\). The fundamental theorem of calculus identifies the two limit functions as the first and second derivatives of \(\boldsymbol d\). This proves termwise differentiation without assuming an inversion or differentiation theorem for arbitrary Fourier series.</p>
+<p>For a finite partial sum, orthogonality \((2\pi)^{-1}\int_0^{2\pi}e^{i(k-\ell)\theta}d\theta=0\) for \(k\ne\ell\), and one for \(k=\ell\), gives the average squared second time derivative as \(\omega^4\sum_{|k|\le N}k^4|\boldsymbol d_k|^2\). Uniform convergence of the second derivatives allows passage to the average of the squared norm: \(|a|^2-|b|^2\) in absolute value is at most \((|a|+|b|)|a-b|\), and the sequence is uniformly bounded. Adopt the electric-dipole radiation law \(P=|\ddot{\boldsymbol d}|^2/(6\pi\epsilon_0c^3)\), the same far-field approximation integrated in <a href="ch06.html#larmor">§6.3</a>. Finally reality gives \(\boldsymbol d_{-k}=\overline{\boldsymbol d_k}\); the positive and negative harmonics have equal squared norms, producing the factor two in (7.43). <span class="qed">∎</span></p></div>
+<p>The radiation law is a physical approximation here; the Fourier identities and convergence statements are exact under their stated regularity. Application to an extended source requires the electric-dipole regime for the harmonics being used. Higher multipoles and relativistic corrections are not bounded by the Fourier proof.</p>
+<h3 id="frequency-comparison">From an energy difference to a classical frequency</h3>
+<p>Suppose a periodic family has an energy function \(\mathcal H(I)\) of its normalized action, and its classical angular frequency is \(\omega=\mathcal H'(I)&gt;0\). This identity was explicitly verified for the oscillator and the Coulomb family above. More generally it is conditional on having canonical action-angle coordinates with Hamiltonian \(\mathcal H(I)\); no global existence theorem for such coordinates is assumed here. Select \(I=n\hbar\), and consider a downward transition by a fixed positive integer \(k\), with the whole interval \([I-k\hbar,I]\) in the family’s domain.</p>
+<div class="prop"><strong>Proposition 7.7 — a controlled frequency comparison.</strong> If \(\mathcal H\) is twice continuously differentiable on that interval, the energy-frequency postulate gives
+\[\nu_{n,k}=\frac{\mathcal H(I)-\mathcal H(I-k\hbar)}h,
+\qquad
+\left|\nu_{n,k}-\frac{k\omega}{2\pi}\right|
+\le\frac{k^2\hbar}{4\pi}\max_{[I-k\hbar,I]}|\mathcal H''|.
+\tag{7.47}\]</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>Taylor’s theorem at the upper endpoint, with \(\Delta=k\hbar\), gives \(\mathcal H(I-\Delta)=\mathcal H(I)-\Delta\mathcal H'(I)+(\Delta^2/2)\mathcal H''(\xi)\) for a point \(\xi\) in the interval. Subtract this expression from \(\mathcal H(I)\) and divide by \(h=2\pi\hbar\). The first term is \(k\omega/(2\pi)\); the absolute remainder is bounded by the right side of (7.47). <span class="qed">∎</span></p></div>
+<p>The relevant smallness condition is the stated curvature error relative to the leading frequency. A phrase such as “large quantum number” does not by itself control every family or every jump size. In the Coulomb case the exact large-number comparison was derived in <a href="ch06.html#correspondence">§6.6</a>. The oscillator has \(\mathcal H''=0\), so its frequency comparison is exact within the selected energy rule.</p>
+<h3 id="rate-correspondence">The further hypothesis about intensities</h3>
+<p>A classical harmonic of frequency \(k\omega/(2\pi)\) and a quantum transition of nearly that frequency can now be compared. If spontaneous transitions occur at a rate \(A_{n,n-k}\), each carrying energy \(h\nu_{n,k}\), their mean emitted power in that line is \(A_{n,n-k}h\nu_{n,k}\). The correspondence proposal associates this with the classical harmonic power in a suitable limiting regime:</p>
+\[A_{n,n-k}h\nu_{n,k}\ \simeq\ \mathcal P_k,
+\qquad
+A_{n,n-k}\ \simeq\ \frac{\omega^3k^3|\boldsymbol d_k|^2}{3\pi\epsilon_0\hbar c^3}.
+\tag{7.48}\]
+<p>The second relation also uses \(\nu_{n,k}\simeq k\omega/(2\pi)\). The approximation symbols denote an additional physical correspondence prescription; the Fourier proof and the frequency bound alone do not prove either rate relation.</p>
+<p>For a one-dimensional charge \(q_e\) on the oscillator orbit, \(d(\theta)=q_e\sqrt{2I/(\mu\omega)}\sin\theta\). Only \(k=\pm1\) occur, and \(|d_1|^2=q_e^2I/(2\mu\omega)\). Substitution into the correspondence rate expression, with the old rule \(I=n\hbar\), gives</p>
+\[A_{n,n-1}\ \simeq\ \frac{q_e^2\omega^2}{6\pi\epsilon_0\mu c^3}\,n.
+\tag{7.49}\]
+<p>The proportionality to excitation number and its dimensions are concrete consequences of the proposed correspondence. Its time unit follows from \(q_e^2/(\epsilon_0\mu c^3)\) having units of time. The right side does not establish a spontaneous-emission mechanism, a vacuum field state, or a probability law for finite quantum number. Nor may a later zero-point shift simply be added to the classical orbit energy and assumed to preserve this argument. Those questions require the subsequent mechanics and radiation theory.</p>
+
+<h2 id="cycle-lattice">7.6 Cycle choices and the obstruction of interacting motions</h2>
+<p>The single-valued generating-function argument of §7.1 answers one invariance question. Several degrees of freedom introduce another: which closed cycles are being quantized? We can answer that question exactly on a specified torus, without claiming that every Hamiltonian system possesses such a torus.</p>
+<p>Assume canonical phases \(\theta_j\), each defined modulo \(2\pi\), and constant normalized actions \(I_j\), with canonical one-form \(\sum_j I_jd\theta_j\) on the invariant torus. A closed cycle has integer windings \(m_j\): along a continuous lift of its phases, \(\theta_j(1)-\theta_j(0)=2\pi m_j\). Its action is therefore</p>
+\[J_{\boldsymbol m}=\oint\sum_{j=1}^d I_jd\theta_j
+=2\pi\sum_{j=1}^d m_jI_j=\sum_{j=1}^d m_jJ_j.
+\tag{7.50}\]
+<p>A continuous lift can be constructed by subdividing the parameter interval into overlapping phase charts and adding multiples of \(2\pi\) to match successive charts. The endpoint differences must be integer multiples of \(2\pi\) because the original phases close. No choice of local phase origin changes (7.50).</p>
+<div class="prop"><strong>Proposition 7.8 — the integer cycle lattice.</strong> Replacing a full cycle basis by \(J'_a=\sum_jM_{aj}J_j\) preserves the equivalence of all action rules \(J_j/h\in\mathbb Z\) exactly when the change is an invertible integer basis change, \(M\in\mathrm{GL}(d,\mathbb Z)\), with \(\det M=\pm1\).</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>A full change of basis has integer coefficients in both directions, since every new and old cycle is an integer combination of the other basis cycles. Thus \(M\) and \(M^{-1}\) have integer entries. Their determinants are integers whose product is one, so \(\det M=\pm1\). Conversely an integer matrix with determinant \(\pm1\) has integer inverse by the cofactor formula \(M^{-1}=\operatorname{adj}(M)/\det M\). Integer old action values give integer new values by multiplication by \(M\), and the inverse proves the converse. <span class="qed">∎</span></p></div>
+<p>For example, replacing a single cycle by two circuits of itself gives \(J'=2J\). The condition \(J'/h\in\mathbb Z\) would allow \(J=h/2\), whereas the original rule would not. This is a change to a sublattice, not an alternative primitive cycle basis. Arbitrary real linear combinations are even less suitable: they generally do not describe closed cycles at all.</p>
+<p>The torus assumption is substantial. Even elementary electron interactions obstruct a naive separation into independent coordinates. On the collinear region \(q_1&gt;q_2&gt;0\), the electron pair term is \(\kappa_e/(q_1-q_2)\), \(\kappa_e=e^2/(4\pi\epsilon_0)&gt;0\), and</p>
+\[\frac{\partial^2}{\partial q_1\partial q_2}
+\frac{\kappa_e}{q_1-q_2}
+=-\frac{2\kappa_e}{(q_1-q_2)^3}\ne0.
+\tag{7.51}\]
+<p>An additively separated potential \(V_1(q_1)+V_2(q_2)\) has zero mixed derivative. Thus this interaction precludes that particular Cartesian separation. This calculation does not prove that no other canonical coordinates or conserved quantities exist. It identifies a concrete failure of the elementary separation strategy; a general nonintegrability theorem would require a different statement and proof.</p>
+<p>Sommerfeld’s paper addressed coordinate choices through the work of Epstein and Schwarzschild, and discussed the difficulties of assigning statistical weights to the selected motions. Bohr’s 1918 introduction and general discussion also distinguished the successful energy calculations from the unsettled intensities and state weights. These were outstanding problems within the program, rather than consequences already supplied by writing down several integers. <a href="#ref-sommerfeld">[1, Part I, §10, pp. 37–44]</a> <a href="#ref-bohr">[4, introduction and Part I]</a></p>
+
+<h2 id="bks">7.7 Radiation, collaboration and a test of individual events</h2>
+<p>In 1924 Bohr, Kramers and Slater proposed relating continuous radiation fields to discontinuous atomic transitions through virtual oscillators. Their introduction records a change within the collaboration: Slater’s original idea coupled emission and absorption in pairs; Kramers argued for a greater independence of distant transitions. The paper credits both contributions. Slater’s separate <em>Nature</em> note identifies him as a Harvard Sheldon Fellow working in Copenhagen. These contemporary documents establish participation and disagreement without establishing private motives. <a href="#ref-bks">[5, pp. 785–786]</a> <a href="#ref-slater">[6]</a></p>
+<p>The proposed independence reduced energy and momentum conservation in distant radiative exchanges to statistical laws. Close collisions were treated separately and retained conservation. The theory therefore made a particular change to the association between radiative events, while preserving other mechanical structures. Its scattering discussion combined a continuous field with finite stochastic electron recoils. <a href="#ref-bks">[5, pp. 792–793, 799–800]</a></p>
+<h3 id="statistical-balance">Mean balance does not specify individual exchanges</h3>
+<p>A simple modern example isolates the logical distinction. Let \(N_e\) and \(N_a\) be independent Poisson counts, each of mean \(rT\), and let every counted emission or absorption have energy \(\epsilon_\gamma=h\nu&gt;0\). Define the imbalance \(D_T=\epsilon_\gamma(N_e-N_a)\). The moments proved in <a href="ch05.html#count-statistics">§5.8</a> give</p>
+\[\mathbb E D_T=0,\qquad
+\operatorname{Var}D_T=2\epsilon_\gamma^2rT.
+\tag{7.52}\]
+<p>The variance follows because independent counts have zero covariance and each variance is \(rT\). For \(rT&gt;0\), \(D_T\) cannot vanish with probability one. Yet its root-mean-square size divided by the mean energy in either direction is \(\sqrt{2/(rT)}\), which tends to zero over a long observation. Mean balance and small relative long-time fluctuations can coexist with unpaired events. This is an illustrative counterexample to an inference from averages; it is not a claim that the full BKS theory specified these two independent Poisson processes.</p>
+<p>The example compares two selected event counts. A complete physical energy balance would also include energy remaining in a radiation field and any other unobserved channels. The counting example by itself does not test that complete balance.</p>
+<h3 id="paired-process">A finite-window model of paired detections</h3>
+<p>Let an observation last \(T&gt;0\). Model a homogeneous source by a Poisson count \(N_c\) of mean \(r_cT\), with \(r_c\ge0\), followed, conditional on that count, by independent event times uniform on \([0,T]\). This defines a finite-window point process without invoking an unproved infinite-time construction. At each source event, let \(U,V\in\{0,1\}\) indicate detection in counters A and B. Specify</p>
+\[\Pr(U=1)=\eta_A,\quad \Pr(V=1)=\eta_B,\quad
+\Pr(U=V=1)=\chi,\qquad
+\max(0,\eta_A+\eta_B-1)\le\chi\le\min(\eta_A,\eta_B).
+\tag{7.53}\]
+<p>The inequalities make the four probabilities \(\chi,\eta_A-\chi,\eta_B-\chi,1-\eta_A-\eta_B+\chi\) nonnegative. The joint acceptance \(\chi\) can include correlated geometry; it need not equal \(\eta_A\eta_B\). Marks are independent between distinct events and independent of their times. Add independent Poisson background streams with rates \(r_A^0,r_B^0\ge0\). All rates have units inverse seconds. Put \(\lambda_A=r_c\eta_A+r_A^0\), \(\lambda_B=r_c\eta_B+r_B^0\).</p>
+<div class="prop" id="paired-counts"><strong>Proposition 7.9 — joint count law.</strong> If \(C_A,C_B\) are the total detector counts, their probability-generating function is
+\[\mathbb E[z_A^{C_A}z_B^{C_B}]
+=\exp\!\left\{T\left[\lambda_A(z_A-1)+\lambda_B(z_B-1)
++r_c\chi(z_A-1)(z_B-1)\right]\right\}.
+\tag{7.54}\]
+In particular, \(\mathbb E C_A=\operatorname{Var}C_A=\lambda_AT\), similarly for B, and \(\operatorname{Cov}(C_A,C_B)=r_c\chi T\).</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>The generating polynomial of one marked source event is \(G=1+\eta_A(z_A-1)+\eta_B(z_B-1)+\chi(z_A-1)(z_B-1)\), obtained by summing its four outcomes. Given \(N_c=n\), independence gives \(G^n\). The absolutely convergent Poisson series sums to \(e^{-r_cT}\sum_n(r_cTG)^n/n!=\exp[r_cT(G-1)]\). Multiplication by the two independent background generating functions proves (7.54). Setting either argument to one leaves a Poisson generating function for the other count. Differentiating at \(z_A=z_B=1\) gives the means; the mixed derivative gives \(\mathbb E[C_AC_B]=\lambda_A\lambda_BT^2+r_c\chi T\). Subtraction of the product of the means proves the covariance. All derivatives are justified by the entire exponential formula. <span class="qed">∎</span></p></div>
+<p>The means alone do not reveal \(r_c\chi\): independent backgrounds can produce the same two mean counts. The covariance contains extra information. A shared disturbance or electronic cross-talk can also produce covariance, so the experimental controls must establish what common cause is being tested.</p>
+<h3 id="coincidence-gate">The gate width, accidental coincidences and their variance</h3>
+<p>First assume ideal time tags: detections from one common event have the same recorded time. For \(0&lt;\delta&lt;T\), count <em>all ordered detector pairs</em> satisfying the gate condition:</p>
+\[C_\delta=\sum_{i\in A}\sum_{j\in B}
+\mathbf1\{|t_j-t_i|\le\delta\},\qquad
+H_\delta=2\delta T-\delta^2.
+\tag{7.55}\]
+<p>Counting all pairs is a stated rule. A circuit that keeps only the first partner or merges pulses has a different response when multiple detections fall in one gate.</p>
+<div class="prop" id="coincidence-theorem"><strong>Proposition 7.10 — exact finite-window coincidence means.</strong> Independent Poisson streams of rates \(\lambda_A,\lambda_B\) have \(\mathbb E_0C_\delta=\lambda_A\lambda_BH_\delta\). The paired source model has
+\[\mathbb E C_\delta
+=\lambda_A\lambda_BH_\delta+r_c\chi T.
+\tag{7.56}\]
+For the independent null, if \(0&lt;\delta\le T/2\),
+\[\operatorname{Var}_0C_\delta
+=\lambda_A\lambda_BH_\delta
++\lambda_A\lambda_B(\lambda_A+\lambda_B)Q_\delta,
+\qquad Q_\delta=4T\delta^2-\frac{10}{3}\delta^3.
+\tag{7.57}\]</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>Let \(h(t,s)=\mathbf1\{|s-t|\le\delta\}\) on the square \([0,T]^2\). Its area is \(H_\delta\): the two excluded corner triangles together have area \((T-\delta)^2\). Conditional on independent counts \(n_A,n_B\), each pair has probability \(H_\delta/T^2\); averaging \(n_An_B\) gives \(\lambda_A\lambda_BH_\delta\).</p>
+<p>In the paired model, detections originating from different source events or independent background events have the same uniform-time calculation. The needed source factorial moment is \(\mathbb E[N_c(N_c-1)]=(r_cT)^2\), proved from the Poisson series in §5.8. Summing the four distinct-origin rate products gives \((r_c\eta_A+r_A^0)(r_c\eta_B+r_B^0)=\lambda_A\lambda_B\). Detections from the <em>same</em> marked event are additional: their mean number is \(\mathbb E N_c\,\chi=r_c\chi T\), and every such pair passes an ideal positive-width gate. This proves (7.56).</p>
+<p>For the null variance, expand \(C_\delta^2\) and classify the two A indices and two B indices. If both index pairs coincide, the contribution is \(\lambda_A\lambda_B\int h^2=\lambda_A\lambda_BH_\delta\). If only the A indices coincide, it is \(\lambda_A\lambda_B^2\int_0^T[\int_0^T h(t,s)ds]^2dt\). If only the B indices coincide, the coefficient is \(\lambda_A^2\lambda_B\) times the same integral. If neither pair coincides, the contribution is \(\lambda_A^2\lambda_B^2H_\delta^2\), which cancels \((\mathbb EC_\delta)^2\). These terms follow by conditioning on the two Poisson counts, using their first and second factorial moments, and integrating the independent uniform times.</p>
+<p>For \(\delta\le T/2\), the inner acceptance length is \(t+\delta\) on \([0,\delta]\), \(2\delta\) on \([\delta,T-\delta]\), and \(T-t+\delta\) on \([T-\delta,T]\). Its squared integral is</p>
+\[2\int_0^\delta(t+\delta)^2dt+(T-2\delta)(2\delta)^2
+=\frac{14}{3}\delta^3+4T\delta^2-8\delta^3=Q_\delta.
+\tag{7.58}\]
+<p>Adding the surviving three index cases proves (7.57). <span class="qed">∎</span></p></div>
+<p>The all-pairs coincidence count is therefore generally <em>not</em> Poisson, even when the two independent incident streams are Poisson. Shared A or B detections create the two extra variance terms. When \(\delta/T\) and \(\delta(\lambda_A+\lambda_B)\) are small, the variance correction is small relative to the mean; that observation alone is not a proof of a full distributional Poisson approximation.</p>
+<figure id="coincidence-figure"><img src="../figures/ch07-coincidences.svg" alt="A shaded diagonal band shows accepted pairs of independent detection times. The second panel shows the coincidence variance-to-mean ratio increasing with gate width and with the number of singles."><figcaption>Left: the accepted band in the unit time square for \(\delta/T=0.15\), with area fraction \(0.2775\). Right: the exact null variance divided by its mean, for equal expected singles counts \(1,10,100\) in each detector. A ratio above one arises from reusing detections in several counted pairs, even though the input streams are independent. These are mathematical teaching examples, not the Bothe–Geiger data.</figcaption></figure>
+<p>An exact conservative null bound follows without such an approximation. For a threshold \(c_*&gt;\mu_0=\mathbb E_0C_\delta\), the event \(C_\delta\ge c_*\) implies \((C_\delta-\mu_0)^2\ge(c_*-\mu_0)^2\). Averaging that nonnegative square therefore gives</p>
+\[\Pr_0(C_\delta\ge c_*)
+\le\frac{\operatorname{Var}_0C_\delta}{(c_*-\mu_0)^2}.
+\tag{7.59}\]
+<p>This bound is deliberately conservative and conditional on the null response model. Actual significance requires the detector’s counting rule, timing response, background stationarity and trial-selection procedure.</p>
+<h3 id="timing-response">Timing response is part of the physical test</h3>
+<p>Real counters have delays. If the recorded lag of a genuine pair has normalized density \(K(u)\), independent of whether the pair is detected, then a gate captures the fraction \(p_\delta=\int_{-\delta}^{\delta}K(u)du\). With adequate guard intervals or an explicitly corrected boundary response, the genuine-pair contribution is \(r_c\chi Tp_\delta\). For an illustrative Gaussian lag of standard deviation \(\sigma_t&gt;0\), substitution \(v=u/(\sqrt2\sigma_t)\) gives</p>
+\[p_\delta=\operatorname{erf}\!\left(\frac{\delta}{\sqrt2\sigma_t}\right),\qquad
+\operatorname{erf}(x)=\frac2{\sqrt\pi}\int_0^x e^{-v^2}dv.
+\tag{7.60}\]
+<p>The Gaussian normalization was proved in <a href="ch03.html#gaussian-integral">§3.3</a>. This density is a teaching choice, not a reconstruction of the historical counter delays. The finite-window variance (7.57) belongs to the earlier ideal-tag counting model; it is not silently asserted unchanged for every delayed or dead-time-limited instrument.</p>
+<p>Bothe and Geiger’s original published summary reports that about every eleventh detected X-ray pulse coincided with an electron-counter pulse. That is a fraction of <em>detected pulses</em>, not a fraction of all scattering events that had an associated electron. In the ideal paired model, the genuine conditional rate ratio is \(r_c\chi/\lambda_B\), which can be small because of geometry, efficiency and background. Their summary also identifies variable counter delays as an early obstacle, followed by changes that allowed the time resolution to reach \(10^{-4}\,\mathrm s\). <a href="#ref-bothe">[7, original abstract]</a></p>
+<p>Compton and Simon tested a related directional association with cloud-chamber photographs. Their original abstract reports projected-angle measurements, 38 photographs with both kinds of track in a selected set of 850, and 18 directions within \(20^\circ\) of the quantum prediction. The full selection and stray-background analysis matters to the quoted probability; those integers alone do not define a unique binomial null. Compton’s later Solvay report describes both experimental programs. The observations tested associations between individual events that a mean radiation intensity or an equilibrium spectrum leaves unspecified. <a href="#ref-compton-simon">[8, original abstract]</a> <a href="#ref-compton-solvay">[9, pp. 80–82]</a></p>
+
+<h2 id="problems">7.8 Problems with complete solutions</h2>
+<p>These problems extend and test the arguments. The main text already contains the proofs needed for its conclusions.</p>
+<div class="problem"><strong>Problem 1 — a primitive cycle basis.</strong><p>For two actions use \(M=\begin{pmatrix}1&amp;1\\1&amp;2\end{pmatrix}\). Show explicitly that integer quantization of the transformed actions is equivalent to integer quantization of the originals. Compare with \(M=\operatorname{diag}(2,1)\).</p><details><summary>Solution</summary><p>The determinant of the first matrix is \(2-1=1\), and its inverse is \(\begin{pmatrix}2&amp;-1\\-1&amp;1\end{pmatrix}\). Multiplication in either order gives the identity. Thus \(J'_1=J_1+J_2\), \(J'_2=J_1+2J_2\), while \(J_1=2J'_1-J'_2\) and \(J_2=-J'_1+J'_2\). Every coefficient is an integer, proving both directions. The diagonal matrix has inverse \(\operatorname{diag}(1/2,1)\); \(J_1=h/2,J_2=0\) gives integer transformed actions but a noninteger first original action. Its first proposed cycle winds twice and is not a replacement primitive basis cycle.</p></details></div>
+<div class="problem"><strong>Problem 2 — a frequency approaching zero.</strong><p>Explain concretely why Proposition 7.2 requires a positive frequency minimum. Consider a linear frequency decreasing to zero at a finite time \(t_*\), and a solution with \(p(t_*)\ne0\).</p><details><summary>Solution</summary><p>Let \(\omega(t)=a_*(t_*-t)\) for \(t&lt;t_*\), with \(a_*&gt;0\) of units \(\mathrm{s^{-2}}\). The linear equation of motion itself remains regular at \(t_*\), since its coefficient \(\omega^2\) remains continuous. With the specified nonzero endpoint momentum, continuity gives \(E(t)\to p(t_*)^2/(2\mu)&gt;0\). Consequently \(I(t)=E(t)/\omega(t)\to\infty\) as \(t\to t_*^-\). The family of instantaneous periodic ellipses degenerates at zero frequency. This example violates \(\omega_-&gt;0\), so it is outside the theorem, not a counterexample to its stated result. Making the slope small does not restore the missing positive minimum.</p></details></div>
+<div class="problem"><strong>Problem 3 — several ellipses at one selected energy.</strong><p>List the old planar Coulomb actions and eccentricities for \(n=3\), and explain what the common energy does not determine.</p><details><summary>Solution</summary><p>The possibilities are \((n_r,\ell)=(2,1),(1,2),(0,3)\). Their radial actions are \(2h,h,0\); angular momenta are \(\hbar,2\hbar,3\hbar\); and orbital eccentricities are respectively \(\sqrt8/3,\sqrt5/3,0\). All have \(E=-\mu\kappa^2/(18\hbar^2)\), by (7.28). That common energy does not select a unique shape, statistical weight, transition probability or polarization. The last member is the circular limiting orbit, not a regular nonzero radial cycle. These are old orbital labels, not the allowed angular-momentum labels of the later wave theory.</p></details></div>
+<div class="problem"><strong>Problem 4 — the relativistic circular limit.</strong><p>Set \(n_r=0\) in the fixed-center spectrum, then independently find the circular radius and speed at angular momentum \(L&gt;\kappa/c\).</p><details><summary>Solution</summary><p>With \(D^2=\ell^2-\alpha_\kappa^2\), (7.34) reduces to \(\mathcal E=mc^2\sqrt{1-\alpha_\kappa^2/\ell^2}\). For a circular orbit \(p_r=0\), differentiate the Hamiltonian with respect to \(r\). Stationarity gives \(\kappa r\sqrt{m^2c^4+c^2L^2/r^2}=c^2L^2\). Squaring yields \(\kappa^2m^2c^4r^2+\kappa^2c^2L^2=c^4L^4\). Taking its positive root gives</p>\[r=\frac{L^2}{m\kappa}\sqrt{1-\frac{\kappa^2}{c^2L^2}}.\]<p>Hamilton’s angular equation gives \(v=r\dot\phi=c^2L/[r\sqrt{m^2c^4+c^2L^2/r^2}]=\kappa/L\), after using the stationarity relation. Thus \(v&lt;c\). The free-particle total energy, including rest energy, is \(m\gamma_vc^2\); subtracting \(\kappa/r\) gives \(mc^2\sqrt{1-\kappa^2/(c^2L^2)}\), agreeing with the action formula when \(L=\ell\hbar\). The result retains the fixed-nucleus and omitted-radiation assumptions.</p></details></div>
+<div class="problem"><strong>Problem 5 — identical singles, different joint observations.</strong><p>Let \(r_c=2r\), \(\eta_A=\eta_B=1/2\), with no backgrounds. Compare \(\chi=0\) and \(\chi=1/2\).</p><details><summary>Solution</summary><p>Both cases have \(\lambda_A=\lambda_B=r\), so each counter separately has a Poisson count of mean and variance \(rT\). For \(\chi=0\), each parent is recorded in A or B but never both; (7.54) becomes \(\exp[rT(z_A-1)+rT(z_B-1)]\), so the counts are independent. For \(\chi=1/2\), a parent is recorded in both or neither. The generating function becomes \(\exp[rT(z_Az_B-1)]\): the two counts are equal on every realization, and their covariance is \(rT\). The ideal coincidence means differ by \(rT\), despite identical singles distributions. Singles data alone cannot settle this distinction.</p></details></div>
+<div class="problem"><strong>Problem 6 — a wide coincidence gate.</strong><p>For independent equal-rate streams \(\lambda_A=\lambda_B=\lambda\), evaluate the mean and variance at \(\delta=T/2\). Is the all-pairs count Poisson?</p><details><summary>Solution</summary><p>The band area is \(H=2(T/2)T-(T/2)^2=3T^2/4\), and \(Q=4T(T/2)^2-(10/3)(T/2)^3=7T^3/12\). Hence</p>\[\mu_0=\frac34\lambda^2T^2,\qquad
+\operatorname{Var}_0C_\delta=\frac34\lambda^2T^2+\frac76\lambda^3T^3.\]<p>For \(\lambda&gt;0\) the variance exceeds the mean, so the count cannot be Poisson. Their relative difference is \((14/9)\lambda T\), which is large for a long dense record. This agrees with the failed small-gate condition: one pulse can pair with many pulses in the other counter.</p></details></div>
+<div class="problem"><strong>Problem 7 — an exact efficiency nonidentifiability.</strong><p>Suppose the rates and joint detection probabilities of the paired model are unknown. Show that multiplying the source rate by \(q\ge1\) and dividing \(\eta_A,\eta_B,\chi\) by \(q\) preserves the observed joint count law, if backgrounds are unchanged.</p><details><summary>Solution</summary><p>The products \(r_c\eta_A,r_c\eta_B,r_c\chi\) remain unchanged. They are the only source combinations in (7.54), so its full joint generating function is unchanged. The rescaled mark probabilities remain valid: the three nonempty outcomes have their original probabilities divided by \(q\), while the empty outcome becomes \(1-(\eta_A+\eta_B-\chi)/q\ge0\). Thus this is a genuine alternative source/detector model, not an algebraic transformation to negative probabilities. More undetected source events cannot be distinguished from the original model by these observations alone. Absolute source activity requires an independently calibrated efficiency or another measurement.</p></details></div>
+<div class="problem"><strong>Problem 8 — a constant spectral shift and a false radiation inference.</strong><p>Suppose oscillator levels are shifted to \(E_n=(n+\eta)\hbar\omega\), \(n\ge0\), with a constant \(\eta&gt;0\). What changes in transition frequencies? What goes wrong if every \(E_n\), including \(E_0\), is assigned directly to a radiating classical orbit?</p><details><summary>Solution</summary><p>The difference \(E_n-E_{n-k}=k\hbar\omega\) is independent of \(\eta\); the energy-frequency postulate therefore gives the same line frequencies. A classical orbit with energy \((n+\eta)\hbar\omega\) has squared dipole coefficient proportional to \(n+\eta\), rather than \(n\). Applying the classical power prescription at \(n=0\) would predict positive radiated power even though the assumed state list contains no lower energy state. This contradiction exposes the extrapolation of a limiting classical intensity prescription to the lowest state. It is not a derivation or refutation of a quantum zero-point energy, whose origin and radiation properties need the later theory.</p></details></div>
+
+<h2 id="references">Original publications and source notes</h2>
+<ol class="references">
+<li id="ref-sommerfeld">Arnold Sommerfeld, <em>Zur Quantentheorie der Spektrallinien</em>, <em>Annalen der Physik</em>, fourth series 51, 1–94 and 125–167 (1916). The first installment contains Parts I and II; the continuation beginning p. 125 is Part III on X-ray spectra. DOI: <a href="https://doi.org/10.1002/andp.19163561702">10.1002/andp.19163561702</a> and <a href="https://doi.org/10.1002/andp.19163561802">10.1002/andp.19163561802</a>. <a href="../publication-notes.html?artifact=sources%2Fprimary%2Fsommerfeld1916_spectra_I_II_de.pdf">Local original first installment</a>; <a href="https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/sommerfeld_AnnPhys_356_1_1916.pdf">source scan</a>; <a href="https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/sommerfeld_AnnPhys_356_125_1916.pdf">continuation scan</a>. Source text layers were inspected for pp. 9–11, 44–46 and 49–51. The independent mathematical reviewer additionally collated original page images 9, 44–46 and 49–55, including the selected relativistic result. This is not a claim to inspect every page of the 94-page installment; OCR errors elsewhere are not silently accepted. The detailed modern integrals and uniform error bound above are this chapter’s reconstructions, not a transcription of Sommerfeld’s proof.</li>
+<li id="ref-wilson">William Wilson, <em>The quantum-theory of radiation and line spectra</em>, <em>Philosophical Magazine</em>, sixth series 29, 795–802 (1915), DOI <a href="https://doi.org/10.1080/14786440608635362">10.1080/14786440608635362</a>. Title, author and publication metadata checked against the publisher record; full original still to be collated. The independent source review confirms that Sommerfeld’s original p. 9 prints the initial “A.” The author identification here follows the publisher record for William Wilson.</li>
+<li id="ref-ehrenfest">Paul Ehrenfest, <em>On adiabatic changes of a system in connection with the quantum theory</em>, <em>Proceedings of the Royal Netherlands Academy of Arts and Sciences</em> 19, 576–597 (1917 in the KNAW catalogue), communicated at the meeting of 24 June 1916. <a href="../publication-notes.html?artifact=sources%2Fprimary%2Fehrenfest1916_17_adiabatic_en.pdf">Local English publication</a>; <a href="https://dwc.knaw.nl/DL/publications/PU00012386.pdf">KNAW scan</a>. Original printed pp. 576–579, accessed through the scan’s text layer, distinguish the adiabatic hypothesis, mechanical invariants, and difficulties at singular motions. Related German publication: <em>Adiabatische Invarianten und Quantentheorie</em>, <em>Annalen der Physik</em>, fourth series 51, 327–352 (1916), DOI <a href="https://doi.org/10.1002/andp.19163561905">10.1002/andp.19163561905</a>. The German publication’s metadata is verified; its full text is not yet collated here. Proposition 7.2 is an explicitly finite-rate, one-oscillator theorem and is not attributed verbatim to either publication.</li>
+<li id="ref-bohr">Niels Bohr, <em>On the Quantum Theory of Line-Spectra</em>, Part I (1918), original pp. 1–36 in the Danish Academy memoir. <a href="../publication-notes.html?artifact=sources%2Fprimary%2Fbohr1918_linespectra_retypeset.pdf">Local retypesetting</a>; <a href="https://www.ub.edu/hcub/hfq/sites/default/files/Bohr_1918.pdf">University of Barcelona copy</a>. The introduction, signed Copenhagen, November 1917, cites Sommerfeld, Epstein, Schwarzschild, Einstein and Ehrenfest. This edition adds an editorial note and has visible transcription problems; its PDF pagination must not be mistaken for an untouched original facsimile. <a href="https://www.gutenberg.org/ebooks/47167">Project Gutenberg’s separately prepared Parts I and II</a> provide another edition, not an independently verified original-page collation.</li>
+<li id="ref-bks">Niels Bohr, Hendrik A. Kramers and John C. Slater, <em>The Quantum Theory of Radiation</em>, <em>Philosophical Magazine</em>, sixth series 47, no. 281, 785–802 (May 1924), DOI <a href="https://doi.org/10.1080/14786442408565262">10.1080/14786442408565262</a>. <a href="https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/bks_PhilMag_47_785_1924.pdf">Original English journal scan</a>. Independently inspected original images: p. 786, attribution and disagreement; pp. 792–793, distant transitions and collisions; p. 799, scattering and recoil; the accompanying text of pp. 799–800 was also checked. German publication: <em>Über die Quantentheorie der Strahlung</em>, <em>Zeitschrift für Physik</em> 24, 69–87 (1924). <a href="https://neo-classical-physics.info/uploads/3/4/3/6/34363841/bohr_kramers_slater_-_radiation.pdf">D. H. Delphenich’s later English translation of the German version</a>, especially PDF pp. 1–2, 5–6, 11. Translation and original English publication have distinct pagination. The finite-window counting models in §7.7 are modern constructions, not equations claimed to have been specified in this paper.</li>
+<li id="ref-slater">John C. Slater, <em>Radiation and Atoms</em>, <em>Nature</em> 113, 307–308 (1 March 1924), DOI <a href="https://doi.org/10.1038/113307b0">10.1038/113307b0</a>. The publisher record and original abstract identify the conceptual problem and the author’s Harvard fellowship/Copenhagen affiliation. The full separate note is access-restricted and has not been collated here. Its existence and its relationship to the joint paper are also documented in the latter’s introduction.</li>
+<li id="ref-bothe">Walther Bothe and Hans Geiger, <em>Über das Wesen des Comptoneffekts; ein experimenteller Beitrag zur Theorie der Strahlung</em>, <em>Zeitschrift für Physik</em> 32, 639–663 (1925), received 25 April, DOI <a href="https://doi.org/10.1007/BF01331702">10.1007/BF01331702</a>. The <a href="https://link.springer.com/article/10.1007/BF01331702">original author abstract reproduced by the publisher</a> supplies the detected-pulse ratio and timing statements used above; the full 1925 article and underlying counter records were not accessed. Preliminary publication: <em>Experimentelles zur Theorie von Bohr, Kramers und Slater</em>, <em>Die Naturwissenschaften</em> 13, 440–441 (1925). <a href="https://doi.org/10.1007/BF01558823">Publisher’s grouped correspondence record</a> spans pp. 440–443 and includes other contributions; the Bothe–Geiger item is identified by its own authors, title and pp. 440–441. It is not an article in <em>Nature</em>. Conflicting digital month fields are retained in the <a href="../research/ch07-historical-source-notes.md">source audit</a> rather than converted into an unverified exact publication date.</li>
+<li id="ref-compton-simon">Arthur H. Compton and Alfred W. Simon, <em>Directed Quanta of Scattered X-Rays</em>, <em>Physical Review</em> 26, 289–299 (1 September 1925), received 23 June, DOI <a href="https://doi.org/10.1103/PhysRev.26.289">10.1103/PhysRev.26.289</a>. The <a href="https://journals.aps.org/pr/abstract/10.1103/PhysRev.26.289">original abstract</a> gives the photographic counts, projected angular comparison, and interpretation of stray backgrounds. This chapter does not claim a new fit to the photographic plates or a reconstruction of the full original likelihood. Earlier contemporary report: Compton, <em>On the Mechanism of X-Ray Scattering</em>, <em>Proceedings of the National Academy of Sciences</em> 11, 303–306 (1925), DOI <a href="https://doi.org/10.1073/pnas.11.6.303">10.1073/pnas.11.6.303</a>; its bibliographic identity is verified, but the full original was not read here.</li>
+<li id="ref-compton-solvay">Arthur H. Compton, <em>Théorie électromagnétique du rayonnement</em>, in <em>Électrons et photons</em>, proceedings of the 1927 Solvay conference, published 1928, report pp. 55–104; experimental discussion pp. 80–82. <a href="https://solvayinstitutes.be/wp-content/uploads/2025/10/Proceedings-Physics-1927.pdf#page=93">Institutional facsimile, experimental discussion</a>. This is an experimenter’s subsequent account, including his description of Bothe–Geiger, not an independent reading of their raw 1925 records. Conference year and publication year are distinguished.</li>
+</ol>
+<p class="footer">The complete chapter has passed separate bounded <a href="../reviews/ch07-mathematics.md">mathematical</a> and <a href="../reviews/ch07-history.md">historical</a> reviews. Original-publication access limits and remaining corpus work are recorded in the <a href="../research/ch07-plan.json">chapter ledger</a> and <a href="../research/ch07-historical-source-notes.md">historical source audit</a>.</p>
+<script>const solutionStates=new Map();window.addEventListener('beforeprint',()=>{document.querySelectorAll('.problem details').forEach(d=>{solutionStates.set(d,d.open);d.open=true;});});window.addEventListener('afterprint',()=>{for(const[d,open]of solutionStates)d.open=open;solutionStates.clear();});</script>
+
+<!-- CHAPTER-NAV:bottom:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, end"><a rel="prev" href="ch06.html">Previous · Chapter 6: Bohr’s atom: a successful model with incompatible premises</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-next" rel="next" href="ch08.html">Next · Chapter 8: Relativity for quantum physics: Einstein and Minkowski</a><div class="chapter-nav-supplements"><a href="ch07-s01.html">Supplement · 7.S1 · Bose’s 1920 dipole-core model of spectral terms</a></div></nav>
+<!-- CHAPTER-NAV:bottom:END -->
+</main></body></html>

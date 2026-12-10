@@ -1,0 +1,636 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>13. Schrödinger's wave equation: a variational route to spectra</title><link rel="stylesheet" href="../book.css">
+<script>window.MathJax={loader:{load:['[tex]/boldsymbol']},tex:{packages:{'[+]':['boldsymbol']},inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],tags:'ams'},svg:{fontCache:'global'}};</script><script defer src="../vendor/mathjax-3.2.2-tex-mml-svg.js"></script>
+<!-- CHAPTER-NAV:head:BEGIN -->
+<link rel="stylesheet" href="../chapter-navigation.css">
+<!-- CHAPTER-NAV:head:END -->
+</head><body data-chapter="13"><main>
+<!-- CHAPTER-NAV:top:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, beginning"><a rel="prev" href="ch12.html">Previous · Chapter 12: Born and Jordan: canonical mechanics becomes an algebra</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-next" rel="next" href="ch14.html">Next · Chapter 14: States, observables and spectra: the mathematical bridge</a></nav>
+<!-- CHAPTER-NAV:top:END -->
+
+<div class="eyebrow">Part II · Wave mechanics and quantum states · Chapter 13</div>
+<h1>Schrödinger's wave equation: a variational route to spectra</h1>
+<p class="lead">A classical oscillator can have any amplitude and any nonnegative energy. A wave constrained by a boundary can have only certain standing patterns. Schrödinger proposed that atomic energies should be selected by an analogous boundary-value problem. The proposal changes the mathematical question: find an admissible function, not a permitted classical orbit.</p>
+<nav><a href="../index.html">Book home</a><a href="../plan.html">Plan and dependencies</a><a href="#contents">Contents</a><a href="#references">Original sources</a></nav>
+<p class="small" id="review-status">Complete author draft, frozen for independent mathematical and historical review. Original-source inspection, proofs, executed computations, rendering checks, and independent acceptance have separate records in the <a href="../research/ch13-plan.json">chapter ledger</a>. Author checks do not constitute independent verification.</p>
+<div class="toc" id="contents"><strong>Contents</strong><ol><li><a href="#documents">A sequence of papers, not a single substitution</a></li><li><a href="#motivation">What the classical analogy supplies</a></li><li><a href="#variation">A stationary energy functional</a></li><li><a href="#boundaries">Boundary conditions are part of the model</a></li><li><a href="#completion">A concrete space of waves</a></li><li><a href="#box">The interval spectrum and completeness</a></li><li><a href="#operator">The interval operator and its domain</a></li><li><a href="#oscillator">The oscillator's energy ladder</a></li><li><a href="#hermite">Why the oscillator modes are complete</a></li><li><a href="#evolution">Time evolution built from modes</a></li><li><a href="#current">Local conservation and probability</a></li><li><a href="#perturbation">A controlled stationary perturbation</a></li><li><a href="#driving">Driving, finite-time transitions, and resonance</a></li><li><a href="#gauge">Charged waves and gauge changes</a></li><li><a href="#matrices">A precise wave–matrix correspondence</a></li><li><a href="#scope">What remains of the original program</a></li><li><a href="#problems">Problems with complete solutions</a></li><li><a href="#references">Sources and documentary notes</a></li></ol></div>
+
+<h2 id="documents">13.1 A sequence of papers, not a single substitution</h2>
+<p>The four <i>Quantisierung als Eigenwertproblem</i> papers developed different parts of a program during 1926. The first proposed a variational eigenvalue problem and treated hydrogen. The second expanded the optical–mechanical analogy and examined the oscillator and rotator. The third constructed perturbation methods and applied them to the Stark effect. The fourth developed time-dependent equations, driven systems, and a physical interpretation of the wave field. They should not be collapsed into one modern equation attributed unchanged to the opening paper. <a href="#ref-i">[1]</a> <a href="#ref-ii">[2]</a> <a href="#ref-iii">[3]</a> <a href="#ref-iv">[4]</a></p>
+<p>A separate paper, received on 18 March 1926, compared wave mechanics with the algebra of Heisenberg, Born, and Jordan. Its footnote credited de Broglie and Einstein as sources of inspiration and distinguished that route from Schrödinger's knowledge of Heisenberg's theory. That is a contemporary statement by the author about intellectual connections. It is stronger evidence than inferring influence merely because later formulas look alike. It does not establish that the two developing theories had identical mathematical foundations in every domain. <a href="#ref-equivalence">[5, p. 735, footnote 2; receipt p. 756]</a></p>
+<p>Mathematical help appears in the papers too. Schrödinger thanked Hermann Weyl for guidance on the first paper's differential equation. He later acknowledged Weyl's instruction on continuous spectra. These are documented contributions to difficult work, not evidence that every step was already settled or that a modern spectral theorem had been supplied. We will prove the particular completeness and domain statements needed here. <a href="#ref-i">[1, p. 363, footnote]</a> <a href="#ref-iv">[4, p. 124, footnote]</a></p>
+<p>The chronology also contains an explicit correction of viewpoint. Part II warned that the first paper's logarithmic substitution should not be understood as an actual relation between a wave function and the action of a particular classical motion. The variational equation remained important; the provisional route to it was not an exact change of variables turning classical trajectories into quantum mechanics. That distinction will guide our reconstruction. <a href="#ref-ii">[2, p. 489, footnote 2]</a></p>
+<p>The mainline calculation uses two elementary settings: an interval with reflecting walls and a one-dimensional harmonic potential. We establish their modes, completeness, operator domains, and evolution rather than invoking a general spectral theorem. The later hydrogen and scattering problems need additional analysis; their destinations and the remaining original-paper obligations are made explicit in <a href="#scope">§13.16</a>.</p>
+
+<h2 id="motivation">13.2 What the classical analogy supplies</h2>
+<p>Let a nonrelativistic particle have positive mass \(m\), position \(\boldsymbol x\in\mathbb R^d\), momentum \(\boldsymbol p\), and a real, time-independent potential energy \(V(\boldsymbol x)\). Coordinates have units meters, momenta \(\mathrm{kg\,m\,s^{-1}}\), and energies joules. Its classical Hamiltonian is \(H_{\mathrm{cl}}=|\boldsymbol p|^2/(2m)+V\). A time-independent Hamilton–Jacobi function \(S\), with units action, satisfies</p>
+\[\frac{|\boldsymbol\nabla S|^2}{2m}+V=E.\tag{13.1}\]
+<p>Here \(E\) is a fixed classical energy. Locally setting \(S=K\log u\), with \(u&gt;0\) dimensionless and \(K\) a constant with units action, changes this equation into</p>
+\[\frac{K^2}{2m}|\boldsymbol\nabla u|^2+(V-E)u^2=0.\tag{13.2}\]
+<p>The result is still a nonlinear first-order equation. No Laplacian has appeared. Schrödinger's new proposal was to make the integral of a corresponding quadratic expression stationary under variations of \(u\). That operation is a physical hypothesis about which mathematical problem should determine energies. It is not an algebraic equivalence with (13.2). In the original Coulomb calculation the spectral comparison selected \(K=h/(2\pi)=\hbar\). <a href="#ref-i">[1, pp. 361–362]</a></p>
+<p>A second route explains why this coefficient is compatible with matter-wave kinematics. <a href="ch09.html#slow">Chapter 9</a> factored out the rest-energy phase and obtained the nonrelativistic dispersion relation \(E=p^2/(2m)\), with \(E=\hbar\omega\), \(p=\hbar k\). For a complex plane wave \(\psi=Ae^{i(\boldsymbol k\cdot\boldsymbol x-\omega t)}\), direct differentiation gives</p>
+\[i\hbar\partial_t\psi=\hbar\omega\psi,
+\qquad -\frac{\hbar^2}{2m}\Delta\psi
+=\frac{\hbar^2|\boldsymbol k|^2}{2m}\psi.\tag{13.3}\]
+<p>Thus every such free mode satisfies the free Schrödinger equation. Superpositions do too when derivatives pass through the sum or integral; finite sums require no convergence theorem. Choosing a local linear equation with a potential term \(V\psi\) extends this free relation to a particular interacting model. Dispersion alone does not force that extension, exclude nonlinear equations, or assign a measurement interpretation to \(\psi\).</p>
+<div class="def"><strong>Model 13.1 — scalar nonrelativistic wave mechanics.</strong> For a specified real potential and specified boundary conditions, the wave evolves by
+\[i\hbar\partial_t\psi=\left(-\frac{\hbar^2}{2m}\Delta+V\right)\psi.
+\tag{13.4}\]
+The model neglects spin, relativistic corrections, radiation as an independent quantum field, and particle creation. A domain and a meaning for the derivatives still have to be supplied. This equation is a postulate; results deduced from it below are conditional on that model.</div>
+<p>A single energy mode has the form \(\psi(\boldsymbol x,t)=u(\boldsymbol x)e^{-iEt/\hbar}\). Substitution, with \(u\) independent of time, gives the stationary equation</p>
+\[ -\frac{\hbar^2}{2m}\Delta u+Vu=Eu.\tag{13.5}\]
+<p>The converse holds for each sufficiently regular solution of (13.5): multiplication by the stated phase gives a solution of (13.4). A general time-dependent solution need not have this separated form. Part IV explicitly identified the inadequacy of using an energy-parameter equation for a general driven system and introduced the first-order complex time equation. Its sign alternatives correspond to conjugate conventions; we consistently use \(e^{-iEt/\hbar}\). <a href="#ref-iv">[4, pp. 109–112]</a></p>
+
+<h2 id="variation">13.3 A stationary energy functional</h2>
+<p>Begin on a finite interval \(0&lt;x&lt;L\), where \(L&gt;0\) has units meters. Put \(\alpha=\hbar^2/(2m)&gt;0\), with units \(\mathrm{J\,m^2}\), and let \(V\) be a real continuous function on \([0,L]\). For the first variation, take complex \(C^2\) functions \(u\) with \(u(0)=u(L)=0\). Define norm, inner product, and energy functional by</p>
+\[\langle u,v\rangle=\int_0^L u(x)^*v(x)\,dx,
+\quad \|u\|^2=\langle u,u\rangle,
+\quad \mathcal Q[u]=\int_0^L\bigl(\alpha|u'|^2+V|u|^2\bigr)\,dx.
+\tag{13.6}\]
+<p>The star denotes complex conjugation; the inner product is linear in its second argument. A normalized wave has \(\|u\|=1\) and units \(\mathrm{m^{-1/2}}\), making \(\mathcal Q\) an energy. Normalization is initially a mathematical convention selecting one representative of a homogeneous eigenfunction. Calling its squared amplitude a probability density will require an additional physical postulate.</p>
+<div class="prop" id="variational-proposition"><strong>Proposition 13.1 — the constrained stationary equation.</strong> A nonzero \(C^2\) function obeying the stated endpoint conditions is stationary for the quotient
+\[\mathcal R[u]=\frac{\mathcal Q[u]}{\|u\|^2}\tag{13.7}\]
+under every complex \(C^2\) variation with zero endpoint values if and only if
+\[-\alpha u''+Vu=Eu,\qquad E=\mathcal R[u]\in\mathbb R.\tag{13.8}\]
+Stationary does not mean minimal: excited eigenfunctions can also be stationary.</div>
+<div class="proof"><p class="proof-title">Differentiate before introducing an operator.</p>
+<p>For a real parameter \(s\), replace \(u\) by \(u+s\eta\). Expansion of the squares yields \(d\mathcal Q/ds|_0=2\operatorname{Re}\int(\alpha u'^*\eta'+Vu^*\eta)dx\) and \(d\|u+s\eta\|^2/ds|_0=2\operatorname{Re}\langle u,\eta\rangle\). The quotient rule gives</p>
+\[\left.\frac{d\mathcal R[u+s\eta]}{ds}\right|_{s=0}
+=\frac{2}{\|u\|^2}\operatorname{Re}\int_0^L
+\bigl(\alpha u'^*\eta'+(V-E)u^*\eta\bigr)dx.\tag{13.9}\]
+<p>Integrating the derivative term by parts removes its endpoint contribution because \(\eta(0)=\eta(L)=0\). Put \(F=-\alpha u''+(V-E)u\). Stationarity is \(\operatorname{Re}\int F^*\eta=0\). Using both \(\eta\) and \(i\eta\) shows that its real and imaginary parts vanish separately, so \(\int F^*\eta=0\) for every permitted variation.</p>
+<p>This implies \(F=0\) pointwise. To see the local argument, if a real component of the continuous function \(F\) were nonzero at an interior point, it would keep one sign in a small interval. A nonnegative smooth bump supported there would give a nonzero integral, a contradiction. Apply the same argument to the imaginary component. Thus (13.8) follows. Conversely, (13.8) makes (13.9) vanish for every variation. Multiplying the equation by \(u^*\), integrating, and using the endpoint conditions recovers \(E\|u\|^2=\mathcal Q[u]\). The quotient is real because \(V\) is real. ∎</p></div>
+<p>The proof establishes an equivalence between a specified variational problem and a specified differential equation. It does not show that an arbitrary potential has a complete set of discrete modes, or that every stationary value is the least one. Those are additional questions. The first paper's correction note gave a normalized variational formulation; our complex function, SI coefficient, and explicitly chosen finite-interval domain are a modern reconstruction of that structure. <a href="#ref-i">[1, p. 376, equations (23)–(24), correction dated 28 February 1926]</a></p>
+
+<h2 id="boundaries">13.4 Boundary conditions are part of the model</h2>
+<p>The same differential expression can describe different spectra when its endpoint conditions change. This is already visible for \(V=0\). With \(u(0)=u(L)=0\), the nonzero solutions are sines. With \(u'(0)=u'(L)=0\), a constant solution of energy zero is allowed. The classical equation between the endpoints did not choose between those models.</p>
+<p>Our reflecting-wall model uses Dirichlet conditions, meaning that the wave vanishes at both endpoints. This is an ideal boundary model, rather than a function \(V(x)\) that literally takes an infinite real value. We will solve its spectrum and construct its domain. Neumann and real Robin conditions illustrate what changes if endpoint values are allowed to vary.</p>
+<p>Let \(\kappa_0,\kappa_L\) be real constants with units \(\mathrm{m^{-1}}\). Add endpoint terms to the quadratic functional:</p>
+\[\mathcal Q_\kappa[u]=\mathcal Q[u]
++\alpha\bigl(\kappa_0|u(0)|^2+\kappa_L|u(L)|^2\bigr).
+\tag{13.10}\]
+<p>Repeating (13.9) without requiring \(\eta\) to vanish at the endpoints leaves the boundary variation</p>
+\[2\alpha\operatorname{Re}\left[
+\bigl(u'(L)^*+\kappa_Lu(L)^*\bigr)\eta(L)
++\bigl(-u'(0)^*+\kappa_0u(0)^*\bigr)\eta(0)\right].\tag{13.11}\]
+<p>The two endpoint values of a variation can be chosen independently: a linear function attains any prescribed pair. Choosing real and imaginary endpoint variations therefore gives</p>
+\[u'(0)=\kappa_0u(0),\qquad u'(L)=-\kappa_Lu(L).
+\tag{13.12}\]
+<p>These are real Robin conditions; setting both coefficients to zero gives Neumann conditions. The signs in (13.12) reflect the opposite outward directions at the two ends. This calculation derives the boundary conditions of the modified variational problem, without claiming a complete spectral theory for all Robin problems.</p>
+<p>Boundary terms also determine whether the differential expression is symmetric. For two sufficiently regular functions, two integrations by parts give the exact identity</p>
+\[\langle u,(-\alpha v''+Vv)\rangle
+-\langle(-\alpha u''+Vu),v\rangle
+=\alpha\bigl[u'^*v-u^*v'\bigr]_{0}^{L}.\tag{13.13}\]
+<p>Dirichlet, Neumann, and the same real Robin conditions on both functions make the right-hand side zero. That proves symmetry on each such domain. Symmetry alone is not the full assertion of self-adjointness, which also concerns the possible domain of the adjoint. We establish that stronger statement for the Dirichlet interval in <a href="#operator">§13.7</a> instead of inferring it from a vanished boundary term.</p>
+
+<h2 id="completion">13.5 A concrete space of waves</h2>
+<p>A finite sum of standing modes is easy to differentiate. An infinite sum requires a norm, a notion of limit, and control of the differentiated sum. We build the required space before using it. Ordinary real and complex analysis, including Lebesgue integration, dominated convergence, and integration by parts for absolutely continuous functions, form the mathematical baseline in this section. Completeness of modes and facts about unbounded quantum operators do not.</p>
+<p>For an open interval \(I\), finite or infinite, let \(C_c(I)\) denote the complex continuous functions that vanish outside a compact subset of \(I\). Give them the inner product \(\langle f,g\rangle=\int_I f^*g\,dx\) and norm \(\|f\|=(\int_I|f|^2dx)^{1/2}\). The Cauchy–Schwarz bound follows from positivity: if \(g\ne0\), expand \(\|f-zg\|^2\ge0\) and choose \(z=\langle g,f\rangle/\|g\|^2\). The result is</p>
+\[|\langle f,g\rangle|\le\|f\|\|g\|.
+\tag{13.14}\]
+<p>Expanding \(\|f+g\|^2\) and applying this bound gives \(\|f+g\|\le\|f\|+\|g\|\). These estimates allow us to complete the space. A Cauchy sequence is a sequence for which \(\|f_n-f_m\|\to0\) as both indices tend to infinity. Identify two such sequences when their difference tends to zero in norm. Denote the resulting completion by \(\mathcal H(I)\).</p>
+<p>The norm and inner product of two classes are the limits of their representatives' norms and inner products. These limits exist: for example,</p>
+\[|\langle f_n,g_n\rangle-\langle f_m,g_m\rangle|
+\le\|f_n-f_m\|\|g_n\|+\|f_m\|\|g_n-g_m\|.\tag{13.15}\]
+<p>Cauchy sequences have bounded norms, so the right-hand side tends to zero. The same inequality proves independence of representative. To check that the new space is complete, take a Cauchy sequence \(F_j\) of classes and choose \(v_j\in C_c(I)\) within \(2^{-j}\) of \(F_j\). Then \(v_j\) is Cauchy by the triangle inequality. Its class \(F\) is a limit of the \(F_j\), again by the triangle inequality. Thus \(\mathcal H(I)\) is a Hilbert space: a complete complex inner-product space.</p>
+<p>The classes can be treated as square-integrable wave functions, with functions equal almost everywhere identified. Here is why the completion produces actual functions. From any Cauchy sequence select a subsequence with successive norm differences at most \(2^{-j}\). On every finite subinterval \(J\subset I\), (13.14) gives \(\int_J|f_{j+1}-f_j|\le |J|^{1/2}2^{-j}\). The sum of those integrals is finite. By integration of the nonnegative series, the sum of the absolute differences is finite almost everywhere on \(J\). Exhausting \(I\) by countably many such intervals gives an almost-everywhere limit \(f\). Fatou's inequality applied to squared differences and the triangle inequality give</p>
+\[\|f-f_j\|\le\sum_{k=j}^{\infty}2^{-k},\tag{13.16}\]
+<p>so convergence also holds in norm, and the entire original Cauchy sequence has the same limit. Conversely, two representatives with zero norm difference agree except on a set of measure zero. We will use this concrete completion, without needing an abstract spectral theorem.</p>
+<p>A normalized element of \(\mathcal H(I)\) need not have pointwise boundary values or derivatives. Those properties will belong to a smaller operator domain. This distinction is essential: finite norm is enough to specify an initial state for the evolution constructed below, but it is not enough to justify applying a second derivative to that state as an ordinary function.</p>
+
+<h2 id="box">13.6 The interval spectrum and completeness</h2>
+<p>Take \(I=(0,L)\) and \(V=0\), retaining Dirichlet endpoints. The stationary equation is \(-\alpha u''=Eu\). We first determine all its nonzero classical solutions, then prove that the resulting functions span the completed space.</p>
+<p>If \(E=0\), the solution \(u=Ax+B\) vanishes at both ends only when \(A=B=0\). If \(E&lt;0\), put \(\gamma=\sqrt{-E/\alpha}&gt;0\). The condition at zero turns the exponential solution into \(A\sinh(\gamma x)\); its value at \(L\) forces \(A=0\). If \(E&gt;0\), put \(k=\sqrt{E/\alpha}\). The first endpoint eliminates the cosine term, and the second gives \(\sin(kL)=0\). Thus</p>
+\[u_n(x)=\sqrt{\frac2L}\sin\frac{n\pi x}{L},\qquad
+E_n=\alpha\left(\frac{n\pi}{L}\right)^2,
+\qquad n=1,2,\ldots.\tag{13.17}\]
+<p>Only positive indices are needed because a negative index changes the sine's sign. Normalization follows from \(\sin^2 a=(1-\cos2a)/2\). For different indices, \(2\sin a\sin b=\cos(a-b)-\cos(a+b)\); integrating each integer cosine over \((0,L)\) gives zero. Consequently \(\langle u_n,u_m\rangle=\delta_{nm}\), where \(\delta_{nm}\) is one for equal indices and zero otherwise. Each sine belongs to \(\mathcal H(I)\): cutting it off continuously in intervals of length \(\varepsilon\) near the endpoints changes its squared norm by at most \(4\varepsilon/L\).</p>
+<div class="prop" id="sine-completeness"><strong>Proposition 13.2 — completeness of the interval modes.</strong> Every \(f\in\mathcal H(0,L)\) has a unique expansion
+\[f=\sum_{n=1}^{\infty}c_nu_n,\qquad
+c_n=\langle u_n,f\rangle,\qquad
+\|f\|^2=\sum_{n=1}^{\infty}|c_n|^2.
+\tag{13.18}\]
+The series converges in the square-integral norm. No pointwise convergence is asserted for arbitrary \(f\).</div>
+<div class="proof"><p class="proof-title">Positive trigonometric averages establish density.</p>
+<p>Begin with \(g\in C_c(0,L)\). Set \(\theta=\pi x/L\), extend \(g(L\theta/\pi)\) oddly to \((-\pi,\pi)\), and then periodically with period \(2\pi\). Call this continuous periodic function \(G\). Its continuity at zero and at the periodic seam follows because \(g\) vanishes near both endpoints.</p>
+<p>For integer \(N\ge0\), define the nonnegative trigonometric polynomial</p>
+\[K_N(s)=\frac1{N+1}\left|\sum_{j=0}^{N}e^{ijs}\right|^2
+=\sum_{k=-N}^{N}\left(1-\frac{|k|}{N+1}\right)e^{iks}.
+\tag{13.19}\]
+<p>To verify the second equality, expand the square: for a fixed difference \(k=j-\ell\), there are \(N+1-|k|\) pairs. The constant coefficient is one, hence \(\int_{-\pi}^{\pi}K_N(s)ds=2\pi\). The finite geometric sum also yields</p>
+\[K_N(s)=\frac1{N+1}
+\frac{\sin^2((N+1)s/2)}{\sin^2(s/2)}
+\le\frac1{(N+1)\sin^2(\delta/2)}
+\quad(\delta\le|s|\le\pi),\tag{13.20}\]
+<p>for any \(0&lt;\delta&lt;\pi\). At zero the finite-sum definition is used. Average translates of \(G\) against this kernel:</p>
+\[G_N(\theta)=\frac1{2\pi}\int_{-\pi}^{\pi}
+K_N(s)G(\theta-s)ds.\tag{13.21}\]
+<p>Substituting the finite polynomial (13.19) proves that \(G_N\) is a trigonometric polynomial of degree at most \(N\). Since \(K_N\) is even and \(G\) odd, changing \(s\) to \(-s\) shows \(G_N\) is odd. Its constant and cosine terms therefore vanish: it is a finite sine sum.</p>
+<p>Let \(\omega_G(\delta)=\sup_{\theta,|s|\le\delta}|G(\theta-s)-G(\theta)|\). Uniform continuity gives \(\omega_G(\delta)\to0\). Positivity, unit normalized integral, and (13.20) bound the averaging error by</p>
+\[\sup_\theta|G_N(\theta)-G(\theta)|
+\le\omega_G(\delta)+
+\frac{2\|G\|_\infty}{(N+1)\sin^2(\delta/2)}.\tag{13.22}\]
+<p>First choose \(\delta\) to make the first term small, then \(N\) for the second. Thus sine polynomials approximate \(g\) uniformly after the coordinate change, and in norm because \(\|g-g_N\|\le\sqrt L\|g-g_N\|_\infty\). Since \(C_c(0,L)\) is dense by the construction of \(\mathcal H\), the span of the \(u_n\) is dense too.</p>
+<p>For arbitrary \(f\), define \(P_Nf=\sum_{n=1}^N\langle u_n,f\rangle u_n\). Orthogonality gives \(f-P_Nf\) perpendicular to every vector in this finite span. Expanding the squared norm gives</p>
+\[\|f-P_Nf\|^2=\|f\|^2-\sum_{n=1}^N|c_n|^2.
+\tag{13.23}\]
+<p>If \(v\) is any combination of the first \(N\) modes, the orthogonal decomposition \(f-v=(f-P_Nf)+(P_Nf-v)\) shows \(\|f-P_Nf\|\le\|f-v\|\). Density makes this error tend to zero. Taking the limit in (13.23) proves the norm identity, and taking inner products with each \(u_n\) proves uniqueness. ∎</p></div>
+<p>The converse construction is just as useful. Define \(\ell^2\) as the sequences \((c_n)\) with \(\sum|c_n|^2&lt;\infty\). Their finite sine sums are Cauchy because the squared norm of a tail is the sum of its squared coefficients. Completeness of \(\mathcal H\) supplies a limit with precisely those coefficients. Thus the coefficient map \(f\mapsto(c_n)\) is a bijective inner-product-preserving linear map between \(\mathcal H(0,L)\) and \(\ell^2\). We have proved the particular representation needed for interval dynamics.</p>
+<p>The lowest energy also has a variational meaning that can be checked independently. For a smooth Dirichlet function, integration by parts gives the cosine coefficient of its derivative as \((n\pi/L)c_n\). The derivative's constant coefficient is zero. The same positive-kernel argument applied to an even extension, or the corresponding projection inequality, gives \(\int|u'|^2\ge\sum_{n=1}^N(n\pi/L)^2|c_n|^2\). In particular, taking \(N\to\infty\) and using (13.18),</p>
+\[\mathcal Q[u]=\alpha\int_0^L|u'|^2dx
+\ge E_1\|u\|^2.\tag{13.24}\]
+<p>For clarity, that projection inequality needs only finite orthonormality of \(\sqrt{2/L}\cos(n\pi x/L)\): subtract the finite projection of \(u'\) and use the nonnegativity of its squared norm. No cosine completeness theorem is needed for the inequality. Equality is attained by \(u_1\). The absence of a zero-energy Dirichlet mode is therefore also an energy lower bound, rather than merely a list of solutions to an ordinary differential equation.</p>
+
+<h2 id="operator">13.7 The interval operator and its domain</h2>
+<p>A differential expression is not yet an operator on all waves. The second derivative amplifies short wavelengths: mode \(n\) receives a factor proportional to \(n^2\). We use the proved coefficient representation to specify exactly when the result remains in \(\mathcal H(0,L)\).</p>
+<div class="def"><strong>Definition 13.2 — the Dirichlet Hamiltonian.</strong> With \(u_n,E_n\) from (13.17), define
+\[\begin{split}
+D(H_0)&=\left\{f=\sum c_nu_n:\sum E_n^2|c_n|^2&lt;\infty\right\},\\
+H_0f&=\sum_{n=1}^{\infty}E_nc_nu_n.
+\end{split}\tag{13.25}\]
+Both sums defining functions are norm limits. The domain is dense because it contains all finite mode sums.</div>
+<div class="prop" id="box-domain-proposition"><strong>Proposition 13.3 — self-adjointness and the actual boundary domain.</strong> The operator \(H_0\) is closed and self-adjoint. Its domain consists precisely of the functions with a representative satisfying
+\[f\in C^1[0,L],\quad f'\text{ absolutely continuous},\quad
+f''\in\mathcal H(0,L),\quad f(0)=f(L)=0.\tag{13.26}\]
+On this domain \(H_0f=-\alpha f''\) almost everywhere.</div>
+<div class="proof"><p class="proof-title">Coefficient conditions first, differential conditions second.</p>
+<p>If \(f_j\to f\) and \(H_0f_j\to g\) in norm, taking the continuous inner product with \(u_n\) gives \(\langle u_n,g\rangle=E_n\langle u_n,f\rangle\). The coefficients of \(g\) are square summable by (13.18), so \(f\in D(H_0)\) and \(H_0f=g\). This proves closedness: the graph of the operator is closed under simultaneous norm limits.</p>
+<p>For \(f,g\in D(H_0)\), their coefficient sums give \(\langle g,H_0f\rangle=\langle H_0g,f\rangle\); convergence follows from Cauchy–Schwarz. To compute the adjoint domain, a vector \(g\) belongs to \(D(H_0^*)\) precisely when there is an \(h\in\mathcal H\) such that \(\langle g,H_0f\rangle=\langle h,f\rangle\) for every \(f\in D(H_0)\). Testing \(f=u_n\) forces \(h_n=E_ng_n\). Such an \(h\) exists exactly when \(\sum E_n^2|g_n|^2&lt;\infty\). In that case the coefficient identity proves the required equality for every \(f\). Hence the adjoint has exactly the domain and action of \(H_0\). This is self-adjointness, not merely symmetry.</p>
+<p>Now write \(k_n=n\pi/L\). If \(f\in D(H_0)\), then \(\sum k_n^4|c_n|^2&lt;\infty\), and</p>
+\[\sum k_n|c_n|
+\le\left(\sum k_n^4|c_n|^2\right)^{1/2}
+\left(\sum k_n^{-2}\right)^{1/2}&lt;\infty.\tag{13.27}\]
+<p>The last series converges because \(\sum_{n\ge1}n^{-2}\le1+\int_1^\infty x^{-2}dx=2\). The series \(\sum|c_n|\) converges as well, since \(k_n\ge\pi/L\). The sine series and its once differentiated cosine series therefore converge uniformly. The elementary termwise-differentiation conclusion can be obtained by integrating the uniformly convergent derivative series and fixing the value at zero. Thus \(f\) has a \(C^1\) representative and vanishes at the endpoints.</p>
+<p>The second derivatives of its finite sums converge in norm to \(g=-H_0f/\alpha\). For these finite sums the fundamental theorem of calculus gives \(f_N'(x)-f_N'(0)=\int_0^xg_N(s)ds\). The integrals converge uniformly because</p>
+\[\sup_{0\le x\le L}\left|\int_0^x(g_N-g)(s)ds\right|
+\le\sqrt L\|g_N-g\|.\tag{13.28}\]
+<p>Taking the limit proves \(f'(x)=f'(0)+\int_0^xg(s)ds\), so \(f'\) is absolutely continuous and \(f''=g\) almost everywhere. Conversely, for a function satisfying (13.26), two integrations by parts give</p>
+\[\langle u_n,f''\rangle=-k_n^2\langle u_n,f\rangle.
+\tag{13.29}\]
+<p>The first boundary term vanishes since \(u_n=0\) at both ends; the second vanishes since \(f=0\) there. Apply (13.18) to \(f''\). It gives \(\sum k_n^4|c_n|^2=\|f''\|^2&lt;\infty\). This is precisely (13.25), with \(H_0f=-\alpha f''\). ∎</p></div>
+<p>The domain condition distinguishes finite mean energy from an ordinary Hamiltonian action. Define the nonnegative energy form on the larger domain</p>
+\[D(\mathfrak q_0)=\left\{f=\sum c_nu_n:\sum E_n|c_n|^2&lt;\infty\right\},
+\qquad \mathfrak q_0[f]=\sum E_n|c_n|^2.\tag{13.30}\]
+<p>For \(f\in D(H_0)\), integration by parts and the coefficient identity show \(\mathfrak q_0[f]=\langle f,H_0f\rangle=\alpha\int|f'|^2dx\). But the normalized coefficients \(c_n=Cn^{-2}\), where \(C=(\sum n^{-4})^{-1/2}\), have finite (13.30) and fail (13.25). Indeed, the first sum is proportional to \(\sum n^{-2}\), whereas the second contains a constant term for every index and diverges. Finite energy alone is therefore insufficient for a norm-valued second derivative.</p>
+<div class="prop" id="bounded-potential-proposition"><strong>Proposition 13.4 — adding a bounded real potential.</strong> Let \(W\) be multiplication by a real continuous function on \([0,L]\), with \(M=\max|W|\), so \(\|Wf\|\le M\|f\|\). Then
+\[H=H_0+W,\qquad D(H)=D(H_0),\tag{13.31}\]
+is self-adjoint and bounded below by \(E_1-M\): \(\langle f,Hf\rangle\ge(E_1-M)\|f\|^2\). This statement does not assert a complete eigenbasis for every such \(W\).</div>
+<div class="proof"><p class="proof-title">Subtract the bounded part in the adjoint identity.</p>
+<p>Multiplication by \(W\) is bounded on the completion by the displayed norm estimate and is symmetric because \(W\) is real. If \(g\in D(H^*)\), there is an \(h\) with \(\langle g,(H_0+W)f\rangle=\langle h,f\rangle\). Subtract \(\langle Wg,f\rangle\). The result puts \(g\) in \(D(H_0^*)=D(H_0)\), with \(H_0g=h-Wg\). The converse follows by substituting any \(g\in D(H_0)\). Thus the adjoint domain and action coincide with (13.31). Finally, \(\langle f,H_0f\rangle=\sum E_n|c_n|^2\ge E_1\|f\|^2\), and \(|\langle f,Wf\rangle|\le M\|f\|^2\), proving the lower bound. ∎</p></div>
+<p>This proof also explains why a complex absorbing potential lies outside the theorem. Reality was used in moving \(W\) between the two slots of the inner product. If \(\operatorname{Im}W&lt;0\), the evolution can lose norm; the conservation calculation in <a href="#current">§13.11</a> will exhibit the corresponding source term explicitly.</p>
+
+<h2 id="oscillator">13.8 The oscillator's energy ladder</h2>
+<p>The interval confines a particle by endpoints. A harmonic potential confines it energetically, on the entire real line. Fix \(\omega&gt;0\), in \(\mathrm{s^{-1}}\), and \(V(x)=m\omega^2x^2/2\), with the minimum of potential energy set to zero. Introduce a length and a dimensionless position:</p>
+\[\ell=\sqrt{\frac{\hbar}{m\omega}},\quad \xi=\frac{x}{\ell},
+\quad u(x)=\ell^{-1/2}\phi(\xi),\quad
+H_{\mathrm{osc}}=\hbar\omega\,\mathsf h,
+\quad \mathsf h=\frac12\left(-\frac{d^2}{d\xi^2}+\xi^2\right).
+\tag{13.32}\]
+<p>The rescaling preserves normalization: \(\int|u|^2dx=\int|\phi|^2d\xi\). Work initially on the functions \(p(\xi)e^{-\xi^2/2}\), where \(p\) is a complex polynomial. Products and derivatives of these functions decay fast enough for every following integration by parts; their span will be proved dense, not presumed so.</p>
+<p>Define lowering and raising expressions</p>
+\[a=\frac1{\sqrt2}\left(\xi+\frac{d}{d\xi}\right),
+\qquad a^\dagger=\frac1{\sqrt2}\left(\xi-\frac{d}{d\xi}\right).
+\tag{13.33}\]
+<p>On the stated functions, integration by parts gives \(\langle f,ag\rangle=\langle a^\dagger f,g\rangle\). The dagger in this calculation denotes the adjoint expression on this common domain; it does not yet describe a maximal adjoint domain. Applying the product rule \((\xi f)'=f+\xi f'\) gives \([a,a^\dagger]f=f\), where \([A,B]=AB-BA\), and</p>
+\[\mathsf h=a^\dagger a+\frac12,
+\qquad \phi_0(\xi)=\pi^{-1/4}e^{-\xi^2/2},
+\qquad a\phi_0=0.\tag{13.34}\]
+<p>The Gaussian normalization follows without a table of integrals: squaring \(\int e^{-\xi^2}d\xi\) gives a two-dimensional Gaussian integral; polar coordinates give \(2\pi\int_0^\infty re^{-r^2}dr=\pi\). Positivity selects the square root \(\sqrt\pi\). Multiplying a Gaussian by a polynomial still gives an element of \(\mathcal H(\mathbb R)\), since continuous compact cutoffs converge in norm by its integrable Gaussian tail.</p>
+<div class="prop" id="oscillator-ladder"><strong>Proposition 13.5 — normalized oscillator modes.</strong> For \(n=0,1,2,\ldots\), define
+\[\phi_n=\frac{(a^\dagger)^n}{\sqrt{n!}}\phi_0.
+\quad\text{Then}\quad
+\mathsf h\phi_n=\left(n+\frac12\right)\phi_n,
+\quad \langle\phi_n,\phi_m\rangle=\delta_{nm}.
+\tag{13.35}\]
+The indices now start at zero; the interval indices in (13.17) start at one.</div>
+<div class="proof"><p class="proof-title">The commutator fixes each step and its norm.</p>
+<p>Use \([A,BC]=[A,B]C+B[A,C]\), verified by expanding the four products. Induction with \([a,a^\dagger]=1\) gives \([a,(a^\dagger)^n]=n(a^\dagger)^{n-1}\). Acting on \(\phi_0\), which \(a\) annihilates, therefore gives \(a\phi_n=\sqrt n\phi_{n-1}\) for \(n\ge1\); the definition gives \(a^\dagger\phi_{n-1}=\sqrt n\phi_n\). Substitute these into \(\mathsf h=a^\dagger a+1/2\) to obtain the eigenvalue relation.</p>
+<p>Normalization follows by induction as well. The adjoint identity on the common domain gives \(\|a^\dagger\phi_{n-1}\|^2=\langle\phi_{n-1},aa^\dagger\phi_{n-1}\rangle=n\|\phi_{n-1}\|^2\), because \(aa^\dagger=\mathsf h+1/2\). Hence \(\|\phi_n\|=\|\phi_{n-1}\|=1\). The differential expression \(\mathsf h\) is symmetric on these rapidly decaying functions. Thus \((n-m)\langle\phi_m,\phi_n\rangle=0\), proving orthogonality for distinct indices. ∎</p></div>
+<p>The functions can be displayed explicitly. Acting with the raising expression on \(p e^{-\xi^2/2}\) replaces \(p\) by \((2\xi p-p')/\sqrt2\). Consequently</p>
+\[\phi_n(\xi)=\frac{H_n(\xi)e^{-\xi^2/2}}
+{\pi^{1/4}\sqrt{2^nn!}},\qquad
+H_{n+1}=2\xi H_n-H_n',\quad H_0=1.
+\tag{13.36}\]
+<p>These equations define the Hermite polynomials used here. Induction shows their degree is \(n\), their leading coefficient \(2^n\), and their parity \(H_n(-\xi)=(-1)^nH_n(\xi)\). The first four are</p>
+\[H_0=1,\quad H_1=2\xi,\quad H_2=4\xi^2-2,
+\quad H_3=8\xi^3-12\xi.\tag{13.37}\]
+<p>The source's derivative formula follows from the same recurrence. If \(R_n=(-1)^ne^{\xi^2}(d^n/d\xi^n)e^{-\xi^2}\), differentiating gives \(R_n'=2\xi R_n-R_{n+1}\). Since \(R_0=1\), it obeys exactly the defining recurrence of \(H_n\) and therefore equals it. Part II prints both the Hermite functions and the energies \((n+1/2)h\nu_0\); our \(\omega=2\pi\nu_0\) and explicit oscillator length translate its conventions. <a href="#ref-ii">[2, pp. 515–516, equations (25)–(28)]</a></p>
+<p>Schrödinger credited Erwin Fues with recognizing the Hermite-polynomial equation after he had solved the oscillator by another route. The contemporary footnote distinguishes mathematical recognition from the original solution method. <a href="#ref-ii">[2, p. 518, footnote]</a></p>
+<p>These functions have exactly \(n\) distinct real zeros. Here the orthogonality supplies a proof. The polynomials of degree less than \(n\) are spanned by \(H_0,\ldots,H_{n-1}\), since their leading degrees differ. Thus \(\int e^{-\xi^2}H_n p\,d\xi=0\) for every such polynomial \(p\). If \(H_n\) had only \(k&lt;n\) real zeros at which it changes sign, multiply it by the product of the \(k\) factors \((\xi-r_j)\) at those zeros. The product has one constant nonzero sign except at its zeros: both factors change sign together, while any other real zero has even multiplicity. Its integral against the positive Gaussian weight cannot vanish. This contradicts orthogonality. A degree-\(n\) polynomial cannot have more than \(n\) roots, so all \(n\) roots must be real, distinct, and sign-changing.</p>
+<p>For comparison with classical motion at the same energy, a turning point solves \(m\omega^2x^2/2=\hbar\omega(n+1/2)\), hence \(|\xi|=\sqrt{2n+1}\). It is not a boundary condition on the wave. The computed densities below extend beyond it, as their polynomial times Gaussian formulas require. This statement concerns the wave model; an orbit or a trajectory cannot be read from a stationary density drawing.</p>
+<figure><a href="../figures/ch13-oscillator-tails.svg"><img src="../figures/ch13-oscillator-tails.svg" alt="Normalized Hermite squared amplitudes for indices zero, one, and two, with dashed classical turning points and shaded nonzero tails outside them."></a><figcaption>The first three oscillator modes, computed from (13.36). The horizontal coordinate is \(\xi=x/\ell\), \(\ell=\sqrt{\hbar/(m\omega)}\); the vertical density is \(|\phi_n(\xi)|^2=\ell|u_n(x)|^2\), so its integral over \(d\xi\) is one. Dashed lines mark \(\xi=\pm\sqrt{2n+1}\). Numerical quadrature over the entire real line gives exterior weights 0.1572992071, 0.1116102251, and 0.0950694349 for \(n=0,1,2\). Shading on the displayed range \([-4.5,4.5]\) illustrates these tails; the quoted weights include the still smaller portions beyond the plotting range. No measurement interpretation is used to obtain the integrals. <a href="../figures/ch13-oscillator-tails.svg">Enlarge the computed figure</a>.</figcaption></figure>
+<p>The construction has produced a ladder of candidate energies and no proof yet that the ladder is exhaustive. That missing assertion matters. Repeatedly raising one state could in principle miss a whole orthogonal family. The next section closes precisely that gap.</p>
+
+<h2 id="hermite">13.9 Why the oscillator modes are complete</h2>
+<div class="prop" id="hermite-completeness"><strong>Proposition 13.6 — Hermite completeness.</strong> The modes \(\phi_n\) form a complete orthonormal basis of \(\mathcal H(\mathbb R)\). Every wave has a unique norm-convergent Hermite expansion, with the squared norm equal to the sum of squared coefficients.</div>
+<div class="proof"><p class="proof-title">A missing mode would have a vanishing Gaussian-weighted Fourier transform.</p>
+<p>Suppose \(f\in\mathcal H(\mathbb R)\) is perpendicular to every \(\phi_n\). Since the Hermite polynomials span all polynomials, \(\int f(\xi)e^{-\xi^2/2}\xi^k d\xi=0\) for every nonnegative integer \(k\). Define, for any complex number \(z\),</p>
+\[F(z)=\int_{\mathbb R}f(\xi)e^{-\xi^2/2}e^{z\xi}d\xi.
+\tag{13.38}\]
+<p>The integral is absolutely convergent. Cauchy–Schwarz bounds it by \(\|f\|(\int e^{-\xi^2+2\operatorname{Re}(z)\xi}d\xi)^{1/2}\), and completing the square makes the latter Gaussian integral finite. More generally, \(|f|e^{-\xi^2/2}e^{|z||\xi|}\) is integrable by the same estimate on the two half-lines. It dominates the sum of absolute values of the power series for \(e^{z\xi}\). Integration term by term is therefore justified, and every coefficient is a vanishing moment. Thus \(F(z)=0\) for every \(z\).</p>
+<p>Set \(g(\xi)=f(\xi)e^{-\xi^2/2}\). It is integrable, and its Fourier integral \(\widehat g(k)=\int g(\xi)e^{-ik\xi}d\xi=F(-ik)\) vanishes. We now prove the uniqueness implication needed here, rather than invoke it. For \(s&gt;0\), use the Gaussian kernel</p>
+\[\gamma_s(x)=\frac{e^{-x^2/(4s)}}{\sqrt{4\pi s}}
+=\frac1{2\pi}\int_{\mathbb R}e^{-sk^2}e^{ikx}dk.
+\tag{13.39}\]
+<p>To verify the Fourier representation, differentiate its unnormalized integral \(I(x)\). Integration by parts in \(k\), with vanishing Gaussian endpoints, gives \(I'(x)=-xI(x)/(2s)\). The Gaussian value at zero is \(I(0)=\sqrt{\pi/s}\); solving this first-order equation gives the stated expression. Absolute integrability of \(|g(y)|e^{-sk^2}\) justifies interchanging its two integrals, so</p>
+\[(g*\gamma_s)(x)
+=\frac1{2\pi}\int e^{-sk^2}e^{ikx}\widehat g(k)dk=0.
+\tag{13.40}\]
+<p>The star here is convolution: \((g*\gamma_s)(x)=\int g(x-y)\gamma_s(y)dy\), not complex conjugation. These kernels approximate the identity in the integral norm. For this \(g\), translation continuity can be checked from the definition of \(\mathcal H\): approximate \(f\) by \(f_j\in C_c\); then \(g_j=f_je^{-\xi^2/2}\) approaches \(g\) in the integral norm by Cauchy–Schwarz. Translates of a continuous compactly supported \(g_j\) approach it in that norm by uniform continuity on a fixed compact interval. The triangle inequality transfers this property to \(g\).</p>
+<p>Consequently \(\|g*\gamma_s-g\|_1\le\int\gamma_s(y)\|g(\cdot-y)-g\|_1dy\to0\). To see the limit, first choose \(\delta\) so that translations with \(|y|&lt;\delta\) have small norm difference. On the complement use the bound \(2\|g\|_1\) and \(\int_{|y|\ge\delta}\gamma_s(y)dy\to0\), which follows on setting \(y=2\sqrt s\,v\). Equation (13.40) then forces \(g=0\) almost everywhere. The Gaussian factor is everywhere positive, so \(f=0\) almost everywhere as well.</p>
+<p>Finally, orthogonality gives the finite projection identity (13.23) with the Hermite modes in place of sines. The squared coefficients have a finite sum, so their partial mode sums are Cauchy and have a limit in \(\mathcal H\). The difference between \(f\) and that limit is perpendicular to every mode, hence zero by the argument just proved. This supplies expansion, norm identity, and uniqueness without appealing to an unproved projection or spectral theorem. ∎</p></div>
+<p>We can now define the oscillator Hamiltonian as rigorously as the interval Hamiltonian. In dimensionless coordinates put</p>
+\[D(\mathsf h)=\left\{\phi=\sum_{n=0}^{\infty}c_n\phi_n:
+\sum_{n=0}^{\infty}(n+\tfrac12)^2|c_n|^2&lt;\infty\right\},
+\quad \mathsf h\phi=\sum_{n=0}^{\infty}(n+\tfrac12)c_n\phi_n.
+\tag{13.41}\]
+<p>The proof of Proposition 13.3 applies to this diagonal realization: limits of coefficients show it is closed; testing the adjoint identity on each \(\phi_n\) forces the same weighted square sum, hence exactly the same adjoint domain. Its finite-mode sums approximate both \(\phi\) and \(\mathsf h\phi\), so this is the closed extension determined by that finite-mode domain.</p>
+<p>It still represents the advertised differential expression. For a smooth compactly supported test function \(\eta\), integrate the finite Hermite sums by parts. Norm convergence of those sums and their Hamiltonian images gives</p>
+\[\langle\eta,\mathsf h\phi\rangle
+=\left\langle\frac{-\eta''+\xi^2\eta}{2},\phi\right\rangle.
+\tag{13.42}\]
+<p>The test function on the right belongs to \(\mathcal H\), so the limit is justified by (13.14). Equation (13.42) means \(\mathsf h\phi=(-\phi''+\xi^2\phi)/2\) as a distribution: derivatives are defined by their integrated action on test functions. We have not silently declared that every normalizable initial wave has two pointwise derivatives.</p>
+<p>For both constructed Hamiltonians the listed eigenvalues exhaust the spectrum. Here spectrum means the complex numbers \(z\) for which \(H-z\) fails to have an everywhere-defined bounded inverse. If \(z\) is outside the listed energies \(\mathcal E_n\), their divergence to infinity implies a positive distance \(d_z=\inf_n|\mathcal E_n-z|&gt;0\). Define</p>
+\[(H-z)^{-1}f=\sum_n\frac{c_n}{\mathcal E_n-z}v_n,
+\qquad \|(H-z)^{-1}\|\le d_z^{-1}.\tag{13.43}\]
+<p>Here \(v_n\) is the appropriate sine or physical oscillator mode. Its image belongs to the operator domain because \(|\mathcal E_n/(\mathcal E_n-z)|\le1+|z|/d_z\). Multiplication of the coefficients verifies both inverse identities. At a listed energy the corresponding mode is a nonzero kernel vector, so no inverse exists. This proves the stated spectral exhaustion in our specified realizations.</p>
+<p>The oscillator's physical energies are therefore \(E_n=\hbar\omega(n+1/2)\). The ground level is positive relative to the chosen potential minimum. Its positivity is not a thermal population effect: \(\langle\phi,\mathsf h\phi\rangle=\|a\phi\|^2+\|\phi\|^2/2\ge\|\phi\|^2/2\) on finite modes, and the coefficient sum extends the bound to the operator domain. Adding a constant to every energy would change an overall time phase; it would not remove the oscillator's level spacing or the reference specified in (13.32).</p>
+<h3 id="separable-oscillators">Several independent coordinates</h3>
+<p>For \(d\) independent Cartesian harmonic coordinates with positive masses \(m_j\) and frequencies \(\omega_j\), use \(\ell_j=\sqrt{\hbar/(m_j\omega_j)}\). Products of the one-coordinate modes give</p>
+\[u_{\boldsymbol n}(\boldsymbol x)=\prod_{j=1}^d
+\ell_j^{-1/2}\phi_{n_j}(x_j/\ell_j),\qquad
+E_{\boldsymbol n}=\sum_{j=1}^d\hbar\omega_j(n_j+\tfrac12),
+\quad n_j\ge0.\tag{13.44}\]
+<p>Differentiation of the finite product proves the energy equation, and Fubini's theorem proves orthonormality. Completeness follows inductively. If a square-integrable function is orthogonal to every product, integrate it against a fixed set of modes in coordinates \(2,\ldots,d\). Cauchy–Schwarz in those coordinates makes the result square integrable in coordinate 1. Its inner products with every \(\phi_{n_1}\) vanish, so it is zero. There are countably many choices of the remaining indices, hence one may discard a single null set of coordinate-1 values. For each remaining value, the induction hypothesis in \(d-1\) coordinates makes that section of the function zero. Fubini then gives zero norm for the original function. The finite-projection argument from Proposition 13.6 supplies the full expansion.</p>
+<p>The sections in that induction really do belong to the lower-dimensional completed spaces. To check this without identifying every abstract completion with all measurable square-integrable functions, approximate \(f\) by \(f_j\in C_c(\mathbb R^d)\) with \(\sum_j\|f_j-f\|^2&lt;\infty\). Fubini makes \(\sum_j\|f_j(x_1,\cdot)-f(x_1,\cdot)\|_{d-1}^2\) finite for almost every \(x_1\). Hence those compactly supported continuous sections converge in the lower-dimensional norm. Likewise, contraction against a fixed product mode is bounded by Cauchy–Schwarz; on \(C_c(\mathbb R^d)\) it produces a continuous compactly supported function of \(x_1\), by dominated convergence. It therefore extends into \(\mathcal H(\mathbb R)\). These observations justify both uses of the induction hypothesis.</p>
+<p>The diagonal domain \(\sum E_{\boldsymbol n}^2|c_{\boldsymbol n}|^2&lt;\infty\) now defines the same concrete self-adjoint construction. For equal frequencies the energy depends only on \(N=\sum n_j\). Its multiplicity is</p>
+\[g_d(N)=\binom{N+d-1}{d-1}.\tag{13.45}\]
+<p>To count it, arrange \(N\) identical marks and \(d-1\) separators in a line; the numbers of marks in successive groups are exactly the nonnegative \(n_j\), and choosing the separator positions gives the binomial coefficient. This is a degeneracy of independent coordinates. It neither imposes nor derives permutation statistics for identical particles. Part II's multidimensional oscillator discussion already separated equal-frequency degeneracy from unequal-frequency motion. <a href="#ref-ii">[2, pp. 518–519]</a></p>
+
+<h2 id="evolution">13.10 Time evolution built from modes</h2>
+<p>We have established the spectral input for particular Hamiltonians. We can now construct evolution directly. In this section let \(v_n\) be either the interval modes or the physical oscillator modes, and \(\mathcal E_n\) their proved real energies. For \(f=\sum c_nv_n\), define</p>
+\[U_0(t)f=\sum_n c_ne^{-i\mathcal E_nt/\hbar}v_n,
+\qquad t\in\mathbb R.\tag{13.46}\]
+<p>The series converges in norm because the squared coefficients remain summable. For the multidimensional oscillator an enumeration of the mode labels gives the same construction.</p>
+<div class="prop" id="evolution-proposition"><strong>Proposition 13.7 — exact evolution in the established spectral setting.</strong> The maps \(U_0(t)\) are unitary: they preserve inner products and have inverse \(U_0(-t)\). They satisfy \(U_0(t+s)=U_0(t)U_0(s)\) and are strongly continuous, meaning \(\|U_0(t)f-U_0(s)f\|\to0\) as \(t\to s\) for every \(f\). The derivative exists in norm exactly when \(f\in D(H_0)\), or the corresponding oscillator domain. In that case
+\[i\hbar\frac{d}{dt}U_0(t)f=H_0U_0(t)f,
+\quad U_0(0)f=f.\tag{13.47}\]
+For the oscillator, \(H_0\) here means its already constructed Hamiltonian, not the interval operator.</div>
+<div class="proof"><p class="proof-title">Every assertion reduces to a controlled coefficient limit.</p>
+<p>The phases have modulus one, so (13.18) gives preservation of norm and inner product. Multiplication of phases gives the composition rule and inverse. For continuity,</p>
+\[\|U_0(t)f-U_0(s)f\|^2
+=\sum_n|e^{-i\mathcal E_n(t-s)/\hbar}-1|^2|c_n|^2.
+\tag{13.48}\]
+<p>A tail is bounded by \(4\sum_{n&gt;N}|c_n|^2\), independently of \(t,s\). Choose the tail small, then use continuity of the finitely many remaining phases. This proves strong continuity without any differentiability assumption on \(f\).</p>
+<p>For \(f\) in the operator domain, differentiate the finite sums. The inequality \(|e^{-iy}-1|\le|y|\), obtained by integrating \(d(e^{-iy})/dy\), bounds each difference quotient by \(|\mathcal E_n|/\hbar\). The error from its proposed limit is bounded in squared modulus by \(4\mathcal E_n^2|c_n|^2/\hbar^2\), a summable series. Splitting into finite part and tail as above proves norm differentiation and (13.47). The weighted square sum remains unchanged by phases, so the domain is invariant.</p>
+<p>Conversely, if the norm derivative at zero is a vector \(g\), its coefficient in mode \(n\) must be \(-i\mathcal E_nc_n/\hbar\), because each inner product is a continuous linear functional. The norm identity for \(g\) then forces \(\sum\mathcal E_n^2|c_n|^2&lt;\infty\). This is exactly the operator domain. Finally, any norm-differentiable solution in that domain has coefficients solving \(i\hbar\dot c_n=\mathcal E_nc_n\). Multiplication by \(e^{i\mathcal E_nt/\hbar}\) makes their derivative zero, proving uniqueness. ∎</p></div>
+<p>For an arbitrary finite-norm initial state the series (13.46) still defines evolution, even when the Hamiltonian cannot act on it as a norm-valued vector. Such a solution is called a mild solution here: it is the norm limit of the evolving finite sums. That terminology records a precise construction, not a claim that every formal derivative exists. The mean-energy form (13.30), when finite, is conserved because its weighted coefficient magnitudes do not change.</p>
+<p>A single mode has a time-independent squared amplitude. Two different energies give interference at their difference frequency. For example, in the interval choose \(\psi(x,0)=(u_1+u_2)/\sqrt2\), and introduce \(\xi=x/L\), \(\tau=E_1t/\hbar\). Then</p>
+\[L|\psi(x,t)|^2=
+\sin^2(\pi\xi)+\sin^2(2\pi\xi)
++2\sin(\pi\xi)\sin(2\pi\xi)\cos(3\tau).
+\tag{13.49}\]
+<p>The factor 3 is \((E_2-E_1)/E_1=4-1\). The left-half squared norm can be integrated exactly:</p>
+\[\int_0^{L/2}|\psi(x,t)|^2dx
+=\frac12+\frac4{3\pi}\cos(3\tau).
+\tag{13.50}\]
+<p>The cross integral is \(\int_0^{1/2}\sin(\pi\xi)\sin(2\pi\xi)d\xi=2/(3\pi)\), using the product-to-sum identity. Each of the two squared sines integrates to \(1/4\). These beats reproduce an energy-difference frequency in a quadratic field expression. They are not by themselves a calculation of spontaneous photon emission or a transition rate.</p>
+
+<h2 id="current">13.11 Local conservation and probability</h2>
+<p>Norm conservation can be sharpened to a local balance law when the wave is sufficiently regular. Initially suppose \(\psi\) is continuously differentiable in time and twice continuously differentiable in space, and obeys (13.4) with real \(V\). In \(d\) dimensions define</p>
+\[\rho=|\psi|^2,\qquad
+\boldsymbol j=\frac{\hbar}{m}\operatorname{Im}
+(\psi^*\boldsymbol\nabla\psi).
+\tag{13.51}\]
+<p>For normalization by \(\int\rho\,d^dx=1\), the units are \(\rho:\mathrm{m^{-d}}\) and \(\boldsymbol j:\mathrm{m^{1-d}s^{-1}}\). In one dimension the current has units \(\mathrm{s^{-1}}\), since it is the amount crossing one endpoint per unit time.</p>
+<div class="prop" id="continuity-proposition"><strong>Proposition 13.8 — local conservation.</strong> Under the stated regularity and real-potential hypotheses,
+\[\partial_t\rho+\boldsymbol\nabla\cdot\boldsymbol j=0.
+\tag{13.52}\]
+For a bounded region, its integrated squared norm changes by the negative outward current flux.</div>
+<div class="proof"><p class="proof-title">Subtract the conjugate equations.</p>
+<p>The wave equation gives \(\partial_t\psi=i\alpha\Delta\psi/\hbar-iV\psi/\hbar\). Its conjugate has the opposite signs. Therefore</p>
+\[\partial_t|\psi|^2
+=\frac{i\alpha}{\hbar}(\psi^*\Delta\psi-\psi\Delta\psi^*)
+=-\frac{2\alpha}{\hbar}\operatorname{Im}(\psi^*\Delta\psi).
+\tag{13.53}\]
+<p>The potential terms cancel precisely because \(V\) is real. On differentiating the current, \(\boldsymbol\nabla\psi^*\cdot\boldsymbol\nabla\psi\) is real, so \(\boldsymbol\nabla\cdot\boldsymbol j=(2\alpha/\hbar)\operatorname{Im}(\psi^*\Delta\psi)\). This proves (13.52). Integrating over a region and using the divergence theorem gives the flux statement. In an interval it is just \(d\int_a^b\rho dx/dt=j(a)-j(b)\). ∎</p></div>
+<p>Dirichlet endpoints have zero current because \(\psi=0\). The real Robin conditions (13.12) also give zero current at each end because \(\psi^*\psi'\) is real there. If instead the potential has an imaginary part, the same algebra leaves</p>
+\[\partial_t\rho+\boldsymbol\nabla\cdot\boldsymbol j
+=\frac{2}{\hbar}\operatorname{Im}V\,\rho.\tag{13.54}\]
+<p>A negative imaginary part removes squared norm locally. It is therefore inappropriate to infer unitary closed-system evolution merely from the appearance of a Schrödinger-type differential equation.</p>
+<p>The interval law also holds in an integrated weak sense for every state in the domain (13.25), even when second derivatives are only square integrable. Approximate by finite sine sums. The proof of Proposition 13.3 gives uniform convergence of each wave and its first spatial derivative. Equation (13.47) gives norm convergence of its time derivative. Products in (13.53) then converge in the integral norm by Cauchy–Schwarz. Multiplying the finite-sum continuity equation by a smooth compactly supported test function and integrating permits passage to the limit. This proves the distributional balance law; the uniformly convergent currents also retain zero endpoint flux. Arbitrary initial states outside this regularity class retain the proved total norm conservation, without a pointwise current being presumed.</p>
+<p>For the two-mode example, the dimensionless current \(J=\hbar j/E_1\) is</p>
+\[J(\xi,\tau)=\frac2{\pi^2}
+\left[\sin(2\pi\xi)\,\pi\cos(\pi\xi)
+-\sin(\pi\xi)\,2\pi\cos(2\pi\xi)\right]\sin(3\tau).
+\tag{13.55}\]
+<p>At the midpoint, \(J(1/2,\tau)=4\sin(3\tau)/\pi\), exactly the negative \(\tau\)-derivative of (13.50). This is a quantitative local check on the flow between the two halves, not just a constant total norm.</p>
+<div class="def" id="born-postulate"><strong>Additional physical postulate — position probability.</strong> For a normalized one-particle wave, assign the probability of a position result in a measurable region \(B\) by
+\[\mathbb P(X\in B)=\int_B|\psi(\boldsymbol x,t)|^2d^dx.
+\tag{13.56}\]
+Positivity and normalization make this a probability measure. Its identification with position outcomes is an extra empirical interpretation, not a consequence of the continuity equation alone.</div>
+<p>Schrödinger's Part IV derived a continuity equation for a configuration-space weight and connected its marginals with charge densities. For several particles the configuration space has several position coordinates; it is not ordinary three-dimensional space with a single classical charge fluid. The modern position rule and Born's scattering interpretation must be distinguished from this original discussion. <a href="#ref-iv">[4, pp. 137–139]</a> The original Born papers and the measurement argument belong to <a href="../plan.html">Chapter 16's plan</a>.</p>
+<p>The balance law specifies a divergence, not an automatically unique current: adding a divergence-free field leaves (13.52) unchanged. Schrödinger explicitly noted this freedom in his discussion of charge current. Equation (13.51) is the current supplied by our scalar kinetic model; coupling to electromagnetic potentials will provide an additional check on its form. <a href="#ref-iv">[4, p. 138]</a></p>
+<figure><a href="../figures/ch13-box-current.svg"><img src="../figures/ch13-box-current.svg" alt="Three calculated panels: normalized two-mode squared amplitude changes from a left peak to a right peak; current is positive inside the interval at the intermediate time and zero at both walls; left-half weight falls then returns over one beat period."></a><figcaption>Two Dirichlet modes with equal normalized amplitudes, computed from (13.49) and (13.55). All axes are dimensionless: \(\xi=x/L\), \(\tau=E_1t/\hbar\), \(R=L|\psi|^2\), \(J=\hbar j/E_1\). At \(\tau=0,\pi/6,\pi/3\), the left-half weights are respectively 0.924413, 0.500000, and 0.075587; total weight stays one. The midpoint current reaches \(4/\pi=1.273240\) at \(\tau=\pi/6\), equal to the negative derivative of the left-half weight. Interpreting these weights as position probabilities uses the additional postulate (13.56). <a href="../figures/ch13-box-current.svg">Enlarge the computed figure</a>.</figcaption></figure>
+
+<h2 id="perturbation">13.12 A controlled stationary perturbation</h2>
+<p>Exact solutions are insufficient if a small change in potential makes the method unusable. Part III addressed this problem, first for simple eigenvalues and then for degeneracies, with the Stark effect as a substantive application. Its expansion formulas rely on spectral assumptions. We have already proved those assumptions for the interval, so we can construct one actual nearby eigenstate and bound the neglected terms. The hydrogen-specific degenerate calculation remains a separate obligation. <a href="#ref-iii">[3, pp. 437–441 and following perturbation sections]</a></p>
+<p>Return to the Dirichlet interval. Let \(W(x)\) be real continuous with \(M=\max|W(x)|&gt;0\), measured in joules, and let \(\varepsilon\in\mathbb R\) be dimensionless. The Hamiltonian is \(H_\varepsilon=H_0+\varepsilon W\) on \(D(H_0)\). Its unperturbed ground mode is \(u=u_1\), with gap \(\Delta=E_2-E_1=3E_1\). Define the projection \(Qf=f-u\langle u,f\rangle\), and on its range define</p>
+\[R_0f=\sum_{n\ge2}\frac{\langle u_n,f\rangle}{E_n-E_1}u_n,
+\qquad \|R_0f\|\le\frac{\|f\|}{\Delta}.
+\tag{13.57}\]
+<p>The map takes \(Q\mathcal H\) into \(D(H_0)\): \(E_n/(E_n-E_1)\) is bounded for \(n\ge2\). Its units are inverse energy. The projection is an orthogonal contraction because the norm decomposes into the squared norm of the ground coefficient and its remainder.</p>
+<div class="prop" id="perturbation-proposition"><strong>Proposition 13.9 — an eigenstate with an explicit error bound.</strong> If
+\[a=\frac{|\varepsilon|M}{\Delta}\le\frac18,\tag{13.58}\]
+there is a unique eigenvector in the form \(u+\eta\), with \(Q\eta=\eta\), \(\|\eta\|\le1/2\), and coefficient of \(u\) equal to one. Its energy is real and
+\[E(\varepsilon)=E_1+\varepsilon W_{11}
+-\varepsilon^2\sum_{n\ge2}\frac{|W_{n1}|^2}{E_n-E_1}
++\mathcal R_3,\qquad
+|\mathcal R_3|\le\frac{5|\varepsilon|^3M^3}{\Delta^2},
+\tag{13.59}\]
+where \(W_{n1}=\langle u_n,Wu\rangle\). The normalized eigenvector is \((u+\eta)/\sqrt{1+\|\eta\|^2}\), and
+\[\|\eta\|\le2a,\qquad
+\|\eta+\varepsilon R_0QWu\|\le5a^2.
+\tag{13.60}\]
+This eigenstate is the unique ground state of the specified model.</div>
+<div class="proof"><p class="proof-title">Solve the projected equation by a convergent iteration.</p>
+<p>Write the energy as \(E_1+d\). Projection of the eigenvalue equation onto \(u\) and onto its orthogonal complement gives, respectively,</p>
+\[d=\varepsilon\langle u,W(u+\eta)\rangle,
+\qquad \eta=R_0\bigl[d\eta-\varepsilon QW(u+\eta)\bigr].
+\tag{13.61}\]
+<p>For any \(\eta\in Q\mathcal H\), denote the first expression by \(d(\eta)\), and substitute it into the second to obtain a map \(F(\eta)\). On the closed ball \(\|\eta\|\le r=1/2\), one has \(|d(\eta)|\le|\varepsilon|M(1+r)\) and \(|d(\eta)-d(\zeta)|\le|\varepsilon|M\|\eta-\zeta\|\). It follows that</p>
+\[\|F(\eta)\|\le a(1+r)^2\le\frac9{32}&lt;\frac12,
+\qquad
+\|F(\eta)-F(\zeta)\|\le a(2+2r)\|\eta-\zeta\|
+\le\frac38\|\eta-\zeta\|.
+\tag{13.62}\]
+<p>For the second estimate, expand \(d(\eta)\eta-d(\zeta)\zeta=d(\eta)(\eta-\zeta)+[d(\eta)-d(\zeta)]\zeta\); the remaining potential term contributes one further \(a\). Start with \(\eta_0=0\) and iterate \(\eta_{j+1}=F(\eta_j)\). Every iterate stays in the ball. Successive differences are bounded by \((3/8)^j\|F(0)\|\), whose sum converges. The ball is complete: a norm limit preserves the condition \(\langle u,\eta\rangle=0\). Thus the iterates converge to a fixed point. A pair of fixed points would have difference at most \(3/8\) times itself, proving uniqueness in the ball.</p>
+<p>The same geometric bound gives \(\|\eta\|\le a/(1-3/8)\le2a\). Since \(R_0\) maps into the operator domain, the fixed point belongs to it. Equations (13.61) therefore reconstruct an actual eigenvector of \(H_\varepsilon\), not only a formal series. Self-adjointness from Proposition 13.4 makes its energy real: take its inner product with the nonzero eigenvector and divide by its squared norm.</p>
+<p>Subtract the leading correction from the second equation in (13.61). Using \(|d|\le3|\varepsilon|M/2\), \(\|\eta\|\le2a\), and \(\|R_0\|\le1/\Delta\), one obtains
+\(\|\eta+\varepsilon R_0QWu\|\le[(3/2)+1]a(2a)=5a^2\).
+Insert this in the first equation. The second-order term is \(-\varepsilon^2\langle u,WR_0QWu\rangle\), and the remainder is bounded by \(5|\varepsilon|Ma^2\), giving (13.59). Expanding \(R_0\) proves the displayed sum; its absolute convergence follows from \(\sum_{n\ge2}|W_{n1}|^2\le\|Wu\|^2\le M^2\) and the denominator bound \(\Delta\).</p>
+<p>It remains to prove the ground-state assertion. If \(f\) is perpendicular to \(u+\eta\), write \(f=b u+w\) with \(Qw=w\). Orthogonality gives \(b=-\langle\eta,w\rangle\), so \(|b|\le\|w\|/2\) and \(\|w\|^2\ge(4/5)\|f\|^2\ge(3/4)\|f\|^2\). Consequently</p>
+\[\langle f,H_\varepsilon f\rangle
+\ge\left(E_1+\frac34\Delta-|\varepsilon|M\right)\|f\|^2
+\ge\left(E_1+\frac58\Delta\right)\|f\|^2.
+\tag{13.63}\]
+<p>The constructed eigenvalue is at most \(E_1+3\Delta/16\), since \(|d|\le3|\varepsilon|M/2\). Its orthogonal complement therefore has energy at least \(7\Delta/16\) above it. For arbitrary \(f\in D(H_0)\), decompose into its component along the normalized eigenvector and an orthogonal vector. Self-adjointness and the eigenvalue equation cancel the cross terms. The energy is minimized uniquely on that one-dimensional ground eigenspace. ∎</p></div>
+<h3 id="box-perturbation">A worked change of the confining potential</h3>
+<p>Choose \(W(x)=W_0\cos(2\pi x/L)\), with \(W_0&gt;0\). The identity \(\cos2\theta\sin\theta=(\sin3\theta-\sin\theta)/2\) gives \(W_{11}=-W_0/2\), \(W_{31}=W_0/2\), and all other \(W_{n1}=0\). Therefore</p>
+\[\begin{split}
+\frac{E(\varepsilon)}{E_1}
+&=1-\frac g2-\frac{g^2}{32}+r_3,
+\qquad g=\frac{\varepsilon W_0}{E_1},\\
+|r_3|&\le\frac59|g|^3,\qquad |g|\le\frac38,
+\qquad
+\eta=-\frac g{16}u_3+\text{a norm error at most }\frac59g^2.
+\end{split}\tag{13.64}\]
+<p>The energy denominator is \(E_3-E_1=8E_1\), not the nearest gap \(3E_1\): this potential couples the ground mode to mode 3 at first order. The nearest gap still controls the general existence and error estimates. The first energy correction is also the direct average of the potential in \(u_1\), so the sign can be checked without diagonalizing any matrix.</p>
+<h3 id="residual-bound">What a finite matrix can certify</h3>
+<p>A numerical diagonalization uses finitely many interval modes. Its lowest normalized vector \(f_N\) is still a valid trial function for the infinite problem. Let \(\mu=\langle f_N,H_\varepsilon f_N\rangle\) and \(r=\|(H_\varepsilon-\mu)f_N\|\), with the residual computed in the full space, including the omitted modes. Write \(B=E_1+5\Delta/8\). When \(\mu&lt;B\),</p>
+\[\mu-\frac{r^2}{B-\mu}\le E(\varepsilon)\le\mu.
+\tag{13.65}\]
+<p>Here is the bound's proof. Decompose \(f_N\) into the true ground vector and an orthogonal part \(v\). On the latter, (13.63) gives \(\langle v,(H_\varepsilon-B)v\rangle\ge0\). With \(E=E(\varepsilon)&lt;B\), the expression</p>
+\[\|(H_\varepsilon-B)v\|^2
++(B-E)\langle v,(H_\varepsilon-B)v\rangle\ge0\tag{13.66}\]
+<p>expands to \(\|H_\varepsilon v\|^2-(E+B)\langle v,H_\varepsilon v\rangle+EB\|v\|^2\). The corresponding ground-vector expression is zero; cross terms vanish. Hence \(\|H_\varepsilon f_N\|^2\ge(E+B)\mu-EB\). Since \(r^2=\|H_\varepsilon f_N\|^2-\mu^2\), this yields \(r^2\ge(\mu-E)(B-\mu)\). The upper bound is the ground-state variational inequality already proved. Dividing by the positive denominator gives (13.65).</p>
+<p>For the cosine perturbation, multiplying any retained mode only connects indices differing by two, together with the ground diagonal term. A full residual is therefore accessible without approximating an infinite sum: it includes the amplitudes generated in the first two omitted modes. The saved computation uses that fact. Floating-point evaluation of this analytic inequality is a numerical estimate; it is distinguished from a formally rounded interval certificate.</p>
+<figure><a href="../figures/ch13-perturbation.svg"><img src="../figures/ch13-perturbation.svg" alt="Ground energy versus dimensionless cosine coupling and a logarithmic comparison of the computed second-order error with its proved cubic upper bound."></a><figcaption>The cosine-perturbed Dirichlet interval, with \(g=\varepsilon W_0/E_1\) from −0.3 to 0.3, within the proved range \(|g|\le3/8\). Energies and errors are divided by \(E_1=\hbar^2\pi^2/(2mL^2)\). The upper panel compares an 18-mode ground eigenvalue with \(1-g/2-g^2/32\); the lower compares their absolute difference with \(5|g|^3/9\). At \(g=0\) both errors are zero and are omitted from the logarithmic panel. Separate 70-decimal-digit, 12-mode checks at \(g=\pm0.1,\pm0.3\) evaluate the full omitted-mode residual and (13.65); details are retained in the executed results. These are numerical evaluations of an analytic estimate, without a claim of outward-rounded certification. <a href="../figures/ch13-perturbation.svg">Enlarge the computed figure</a>.</figcaption></figure>
+
+<h2 id="driving">13.13 Driving, finite-time transitions, and resonance</h2>
+<p>A time-dependent force cannot generally be described by attaching one exponential to one stationary eigenfunction. Part IV treated a harmonic perturbing potential associated with a prescribed electric field and extended the treatment beyond that case. We will construct evolution for bounded, regular interval potentials, then derive a finite-pulse transition amplitude with a controlled remainder. No assumption of an infinitely long exposure is needed. <a href="#ref-iv">[4, pp. 112–113 and §§2–5]</a></p>
+<p>Let \(0\le t\le T\) and \(W(x,t)\) be real, twice continuously differentiable in \(x\), with \(W\), \(\partial_xW\), and \(\partial_x^2W\) continuous in time in their uniform norms. Write \(M_j=\sup_{x,t}|\partial_x^jW|\) for \(j=0,1,2\). The driven equation is \(i\hbar\dot\psi=(H_0+\varepsilon W(t))\psi\), where \(\varepsilon\) is real and dimensionless. Use the unperturbed interval evolution to define an interaction variable \(b(t)=U_0(-t)\psi(t)\). Its equation will be</p>
+\[i\hbar\dot b(t)=\varepsilon B(t)b(t),\qquad
+B(t)=U_0(-t)W(t)U_0(t),\qquad \|B(t)\|\le M_0.
+\tag{13.67}\]
+<p>Each \(B(t)\) is self-adjoint because \(U_0\) is unitary and \(W(t)\) real. It is strongly continuous: apply the triangle inequality to the changes of its three factors on a fixed vector, using strong continuity of \(U_0\), norm continuity of \(W(t)\), and their uniform bounds. A norm-continuous operator function is not required for \(U_0(t)\) itself.</p>
+<div class="prop" id="driven-evolution"><strong>Proposition 13.10 — driven evolution with a convergent expansion.</strong> The equation (13.67) has a unique strongly differentiable solution for every \(b(0)\in\mathcal H\). Its evolution is unitary and given by the ordered integral series
+\[\begin{split}
+X(t)&=I+\sum_{n=1}^{\infty}K_n(t),\\
+K_n(t)&=\left(-\frac{i\varepsilon}{\hbar}\right)^n
+\int_{0&lt;s_n&lt;\cdots&lt;s_1&lt;t}
+B(s_1)\cdots B(s_n)\,ds_n\cdots ds_1,\\
+\|K_n(t)\|&\le\frac{r(t)^n}{n!},\qquad
+r(t)=\frac{|\varepsilon|M_0t}{\hbar}.
+\end{split}\tag{13.68}\]
+The remainder after the first-order term has norm at most \(e^{r(t)}-1-r(t)\). For initial data in \(D(H_0)\), \(\psi(t)=U_0(t)X(t)\psi(0)\) is the unique norm-differentiable solution of the original driven equation on that domain.</div>
+<div class="proof"><p class="proof-title">Ordered integration supplies the factorial and the domain control.</p>
+<p>For a vector, strong continuity makes each time integral a limit of Riemann sums in the complete normed space. Iterating the integral equation \(b(t)=b(0)-(i\varepsilon/\hbar)\int_0^tB(s)b(s)ds\) gives exactly (13.68). The norm of an integrand is at most \(M_0^n\|b(0)\|\). The ordered integration region has volume \(t^n/n!\): its scalar integral obeys \(V_n(t)=\int_0^tV_{n-1}(s)ds\), starting with \(V_0=1\). This proves the bound.</p>
+<p>The sum converges uniformly in operator norm on the finite time interval, so it satisfies the integral equation after summing under the integral. Continuity of the integrand gives the norm derivative (13.67). If two solutions have the same initial value, their difference obeys the homogeneous integral bound. Iterating that bound \(n\) times makes it at most a fixed finite supremum times \((|\varepsilon|M_0T/\hbar)^n/n!\), which tends to zero. Thus the solution is unique. Summing the bounds for \(n\ge2\) gives the stated remainder.</p>
+<p>For two initial vectors, differentiate \(\langle X(t)f,X(t)g\rangle\). The two terms cancel by self-adjointness of \(B(t)\). Hence inner products are preserved. To prove surjectivity, the same convergent construction works from any initial time \(s\), also with integrals running backward. Uniqueness implies \(X(t,s)X(s,r)=X(t,r)\). In particular \(X(t,s)^{-1}=X(s,t)\), so the isometries are unitary.</p>
+<p>The remaining issue is the unbounded part of the original equation. Give its domain the graph norm \(\|f\|_D=\|f\|+\|H_0f\|/E_1\). Closedness from Proposition 13.3 makes this norm complete. Integration by parts gives \(\|f'\|^2\le\|f\|\|H_0f\|/\alpha\), hence</p>
+\[\|f'\|\le\frac{\pi}{2L}\|f\|_D,
+\qquad
+\|W(t)f\|_D\le
+\left(M_0+\frac L\pi M_1+\frac{L^2}{\pi^2}M_2\right)\|f\|_D.
+\tag{13.69}\]
+<p>For the first estimate use \(E_1/\alpha=\pi^2/L^2\) and \(2\sqrt{ab}\le a+b\). For the second, multiplication preserves zero endpoint values and
+\(H_0(Wf)=W H_0f-2\alpha W'f'-\alpha W''f\).
+Insert the first estimate and \(\alpha/E_1=L^2/\pi^2\). The conditions (13.26) show that this product belongs to the domain.</p>
+<p>The maps \(U_0(t)\) preserve the graph norm and are strongly continuous in it, by the coefficient argument applied to both \(f\) and \(H_0f\). Equation (13.69) makes the ordered series converge in graph norm too. Thus \(X(t)\) preserves the domain, with its derivative there governed by (13.67). Differentiating \(U_0(t)X(t)f\) in \(\mathcal H\), using Proposition 13.7, now gives \(i\hbar\dot\psi=(H_0+\varepsilon W(t))\psi\). Conversely, the same product rule sends any such original solution to (13.67), whose uniqueness has been proved. ∎</p></div>
+<p>The order of the factors in (13.68) matters: later times stand to the left. Replacing this series by the exponential of \(\int B(t)dt\) is generally incorrect when operators at different times do not commute. The proof did not make that replacement. For arbitrary initial data in \(\mathcal H\), the same formula still constructs unitary mild evolution of the original problem, with the integral equation as its meaning.</p>
+<h3 id="dipole-pulse">A finite electric pulse in the interval</h3>
+<p>Take a spatially uniform prescribed electric field \(\varepsilon\mathcal E_0\cos(\Omega t)\) during \(0\le t\le T\), where \(\mathcal E_0&gt;0\) is measured in \(\mathrm{V\,m^{-1}}\), \(\Omega&gt;0\) in \(\mathrm{s^{-1}}\), and \(q\) is the signed particle charge in coulombs. In a gauge with zero vector potential, choose the scalar potential zero at the midpoint. Then</p>
+\[W(x,t)=w(x)\cos(\Omega t),\qquad
+w(x)=-q\mathcal E_0(x-L/2),\qquad
+M_0=\frac{|q|\mathcal E_0L}{2}.
+\tag{13.70}\]
+<p>The field is externally prescribed: we do not include its quantum fluctuations, depletion, or radiation reaction. Abrupt switching at the ends of the time interval is handled by solving on each piece and matching the continuous state. The smooth interior interval satisfies Proposition 13.10.</p>
+<p>Start in \(u_1\). For \(n\ne1\), the first-order interaction amplitude is obtained by applying \(K_1\) and taking its inner product with \(u_n\):</p>
+\[A_{n1}^{(1)}(t)=-\frac{i\varepsilon w_{n1}}{\hbar}
+\int_0^t e^{i\omega_{n1}s}\cos(\Omega s)ds,
+\quad \omega_{n1}=\frac{E_n-E_1}{\hbar},\quad
+w_{n1}=\langle u_n,w u_1\rangle.
+\tag{13.71}\]
+<p>The overall factor \(e^{-iE_nt/\hbar}\) in the physical amplitude has modulus one and is suppressed here. Expanding the cosine into its two exponentials gives the exact first-order expression</p>
+\[\begin{split}
+A_{n1}^{(1)}(t)&=-\frac{i\varepsilon w_{n1}}{2\hbar}
+\bigl[F_t(\omega_{n1}+\Omega)+F_t(\omega_{n1}-\Omega)\bigr],\\
+F_t(\delta)&=\int_0^t e^{i\delta s}ds
+=t\,e^{i\delta t/2}\operatorname{sinc}(\delta t/2),
+\end{split}\tag{13.72}\]
+<p>where \(\operatorname{sinc}z=\sin z/z\) for nonzero real \(z\), with value one at zero. Direct integration gives the formula for nonzero \(\delta\); continuity or the integral itself gives \(F_t(0)=t\). Both frequency terms have been retained. There is no rotating-wave approximation in (13.72).</p>
+<p>The error in the exact interaction amplitude is at most \(R=e^{r(t)}-1-r(t)\), because its magnitude is bounded by the norm remainder in Proposition 13.10. Squaring gives an explicit bound for the modal weight:</p>
+\[\left||A_{n1}(t)|^2-|A_{n1}^{(1)}(t)|^2\right|
+\le2|A_{n1}^{(1)}(t)|R+R^2.
+\tag{13.73}\]
+<p>This follows by writing the exact amplitude as the first-order amplitude plus an error and expanding the squared modulus. To interpret the modal weights as probabilities of energy outcomes, we add the spectral probability postulate in this established discrete basis: the probability of energy \(E_n\) is \(|\langle u_n,\psi\rangle|^2\). Its positivity and normalization follow from completeness; its identification with measured energies is a physical postulate, just as (13.56) is for positions. The general formulation belongs to Chapter 14's <a href="../plan.html">mathematical bridge</a>.</p>
+<p>For the first transition, product-to-sum and direct integration give</p>
+\[\langle u_2,xu_1\rangle
+=\frac1L\int_0^L x\left[\cos\frac{\pi x}{L}-\cos\frac{3\pi x}{L}\right]dx
+=-\frac{16L}{9\pi^2},
+\qquad w_{21}=\frac{16q\mathcal E_0L}{9\pi^2}.
+\tag{13.74}\]
+<p>To verify the integral, an antiderivative of \(x\cos(kx)\) is \(x\sin(kx)/k+\cos(kx)/k^2\). The two endpoint differences are \(-2/k^2\) for \(k=\pi/L,3\pi/L\), giving the stated result. The midpoint subtraction in (13.70) contributes zero between orthogonal modes.</p>
+<p>At \(\Omega=\omega_{21}=3E_1/\hbar\), one term in (13.72) is \(t\), while the other remains oscillatory. There is no infinite finite-time amplitude. The apparent resonant growth is a statement of first-order perturbation theory; it is useful only while the remainder bound remains small. Extending its squared linear growth until it exceeds one would violate the exact unitarity already proved. Strong resonant population transfer requires retaining further orders or solving an appropriate reduced model, as in <a href="#problem-rabi">Problem 13.5</a>.</p>
+<figure><a href="../figures/ch13-pulse.svg"><img src="../figures/ch13-pulse.svg" alt="Finite-pulse second-mode weight peaks near the dimensionless drive frequency three. A shaded rigorous perturbation error band surrounds the first-order curve, and finite-mode numerical checks are marked at three frequencies."></a><figcaption>A real cosine dipole pulse on the Dirichlet interval, evaluated at \(\tau=E_1t/\hbar=12\), with \(g=\varepsilon q\mathcal E_0L/E_1=0.01\) and horizontal frequency \(\Omega_* =\hbar\Omega/E_1\). This signed field parameter is distinct from the cosine-potential parameter in the preceding figure. The curve is the squared first-order amplitude with both terms of (13.72); shading gives \([\max(0,|A^{(1)}|^2-D),|A^{(1)}|^2+D]\), \(D=2|A^{(1)}|R+R^2\). Here \(r=|g|\tau/2=0.06\), \(R=e^r-1-r=0.0018365465\), so the band is a bound for the full bounded-potential model. At \(\Omega_*=3\), the first-order weight is 0.0001177162600; a 24-mode evolution gives 0.0001177115902. Crosses at 2.5, 3, and 3.5 are numerical checks, with 12/24-mode agreement and solver tolerances recorded separately; they are not exact full-system solutions. Interpreting modal weights as measurement probabilities uses the stated energy-measurement postulate. <a href="../figures/ch13-pulse.svg">Enlarge the computed figure</a>.</figcaption></figure>
+
+<h2 id="gauge">13.14 Charged waves and gauge changes</h2>
+<p>The electrostatic term used above is part of a broader interacting model. Let \(\boldsymbol A(\boldsymbol x,t)\) and \(\varphi(\boldsymbol x,t)\) be real electromagnetic vector and scalar potentials, and let \(V_0\) be an additional real potential energy. Use SI units: \(\varphi\) is in volts, \(\boldsymbol A\) in \(\mathrm{V\,s\,m^{-1}}\), and the signed charge \(q\) is in coulombs. Define kinetic momentum and postulate minimal coupling:</p>
+\[\boldsymbol\pi=-i\hbar\boldsymbol\nabla-q\boldsymbol A,
+\qquad
+i\hbar\partial_t\psi=
+\left(\frac{\boldsymbol\pi^2}{2m}+q\varphi+V_0\right)\psi.
+\tag{13.75}\]
+<p>The square means \(\sum_j\pi_j\pi_j\), with the indicated differential operators acting in order; it is not multiplication by an ordinary squared vector. Equation (13.75) is an additional electromagnetic coupling assumption. For the following local calculation, take the potentials and gauge function to be real \(C^\infty\) functions on an open spatial region times a time interval, and a wave continuously differentiable in time and twice continuously differentiable in space. These explicit hypotheses suffice for every product rule below. We do not invoke an unproved existence theorem for arbitrary magnetic fields or singular potentials.</p>
+<div class="prop" id="gauge-proposition"><strong>Proposition 13.11 — electromagnetic gauge covariance.</strong> Under the stated regularity assumptions, for a real gauge function \(\chi\), with units \(\mathrm{J\,s\,C^{-1}}\), set
+\[\boldsymbol A'=\boldsymbol A+\boldsymbol\nabla\chi,
+\quad \varphi'=\varphi-\partial_t\chi,
+\quad \psi'=e^{iq\chi/\hbar}\psi.
+\tag{13.76}\]
+If \(\psi\) solves (13.75), the transformed wave solves the same equation with the primed potentials. Its squared amplitude and the current
+\[\boldsymbol j_A=\frac1m\operatorname{Re}(\psi^*\boldsymbol\pi\psi)
+=\frac{\hbar}{m}\operatorname{Im}(\psi^*\boldsymbol\nabla\psi)
+-\frac qm\boldsymbol A|\psi|^2
+\tag{13.77}\]
+are unchanged. They satisfy \(\partial_t|\psi|^2+\boldsymbol\nabla\cdot\boldsymbol j_A=0\).</div>
+<div class="proof"><p class="proof-title">Differentiate the phase, retaining the potential terms.</p>
+<p>The product rule gives
+\(\boldsymbol\pi'\psi'=e^{iq\chi/\hbar}\boldsymbol\pi\psi\): the derivative of the phase contributes \(+q\boldsymbol\nabla\chi\), which cancels the added vector potential. Applying the identity a second time to each component gives \((\boldsymbol\pi')^2\psi'=e^{iq\chi/\hbar}\boldsymbol\pi^2\psi\). Meanwhile</p>
+\[i\hbar\partial_t\psi'
+=e^{iq\chi/\hbar}\bigl(i\hbar\partial_t\psi-q\partial_t\chi\,\psi\bigr).
+\tag{13.78}\]
+<p>The last term is supplied by \(q\varphi'=q\varphi-q\partial_t\chi\). This proves covariance. Multiplication by a unit-modulus phase preserves \(|\psi|^2\), and the momentum identity proves invariance of (13.77).</p>
+<p>For continuity, expand the ordered square:</p>
+\[\boldsymbol\pi^2\psi=-\hbar^2\Delta\psi
++iq\hbar\bigl((\boldsymbol\nabla\cdot\boldsymbol A)\psi
++2\boldsymbol A\cdot\boldsymbol\nabla\psi\bigr)
++q^2|\boldsymbol A|^2\psi.
+\tag{13.79}\]
+<p>The real multiplication terms cancel between the equation and its conjugate. The Laplacian supplies the divergence from Proposition 13.8. The displayed first-derivative terms contribute \((q/m)[(\boldsymbol\nabla\cdot\boldsymbol A)|\psi|^2+\boldsymbol A\cdot\boldsymbol\nabla|\psi|^2]=(q/m)\boldsymbol\nabla\cdot(\boldsymbol A|\psi|^2)\). This is exactly the correction required to replace \(\boldsymbol j\) by \(\boldsymbol j_A\). ∎</p></div>
+<p>There is also a fully established existence example. Take a previously constructed finite sine-mode Dirichlet solution with zero electromagnetic potentials, so that the solution has the time and space derivatives required by this local calculation, and choose smooth \(\chi(x,t)\) with bounded derivatives on a finite interval of space and time. Multiplying the solution by \(e^{iq\chi/\hbar}\) produces an exact solution with \(A'=\partial_x\chi\), \(\varphi'=-\partial_t\chi\). Dirichlet endpoints are preserved, and multiplication by this smooth phase preserves (13.26). The electric field \(-\partial_x\varphi'-\partial_tA'\) is zero. Thus nonzero potentials can describe the same free physical field and the same measurable density. This is a derived redundancy of the chosen coupling, not a new force.</p>
+<p>For the pulse (13.70), the choice \(\chi=-\mathcal E_0(x-L/2)\sin(\Omega t)/\Omega\), including the factor \(\varepsilon\) when describing the full applied field, changes the scalar potential into zero and gives \(A'=-\mathcal E_0\sin(\Omega t)/\Omega\). Its electric field remains \(\mathcal E_0\cos(\Omega t)\). The gauge phase changes the wave function, so a calculation that changes only the potentials and retains the old wave has changed the problem. Part IV's relativistic-magnetic extension is historically related but not identical to this modern SI reconstruction; its full relativistic context is reserved for <a href="../plan.html">Chapter 20's plan</a>. <a href="#ref-iv">[4, §6]</a></p>
+
+<h2 id="matrices">13.15 A precise wave–matrix correspondence</h2>
+<p>The oscillator lets us reconstruct a concrete part of Schrödinger's equivalence argument without assuming that all infinite matrices may be multiplied freely. Let \(\mathcal F\) be the finite linear combinations of physical oscillator modes. Multiplication by \(x\) and differentiation preserve this space, by the ladder identities. The coordinate and momentum expressions on it are</p>
+\[Q=\frac{\ell}{\sqrt2}(a+a^\dagger),\qquad
+P=\frac{i\hbar}{\sqrt2\ell}(a^\dagger-a).
+\tag{13.80}\]
+<p>Both are symmetric on \(\mathcal F\), by the previously justified integration by parts. We do not need their maximal self-adjoint domains to prove the following common-domain algebra. The complete oscillator basis supplies a unitary coefficient map from wave functions to sequences.</p>
+<div class="prop" id="matrix-correspondence"><strong>Proposition 13.12 — wave and matrix algebra on an invariant domain.</strong> On \(\mathcal F\), the matrices of \(Q,P\) are
+\[\begin{split}
+Q_{mn}&=\frac{\ell}{\sqrt2}
+\bigl(\sqrt n\,\delta_{m,n-1}+\sqrt{n+1}\,\delta_{m,n+1}\bigr),\\
+P_{mn}&=\frac{i\hbar}{\sqrt2\ell}
+\bigl(\sqrt{n+1}\,\delta_{m,n+1}-\sqrt n\,\delta_{m,n-1}\bigr).
+\end{split}\tag{13.81}\]
+They obey \([Q,P]=i\hbar I\) there. Every finite ordered polynomial in \(Q,P\) acts identically in the wave representation and in this matrix representation.</div>
+<div class="proof"><p class="proof-title">Invariance makes each product finite on a finite-mode vector.</p>
+<p>Apply (13.80) to the \(n\)th mode and use \(a\phi_n=\sqrt n\phi_{n-1}\), \(a^\dagger\phi_n=\sqrt{n+1}\phi_{n+1}\). Taking inner products gives (13.81). Expanding their commutator in terms of the ladder expressions gives \([Q,P]=i\hbar[a,a^\dagger]=i\hbar I\). Every vector in \(\mathcal F\) has finitely many coefficients, and either expression changes the index by at most one. A product of finitely many expressions therefore still has finitely many coefficients. Inserting the expansion between two factors gives exactly matrix multiplication, with finite sums on that vector. Induction over the number of factors proves the statement for ordered polynomials. Addition and scalar multiplication are immediate consequences of the coefficient map's linearity. ∎</p></div>
+<p>Ordering remains part of the specification. The symbols \(QP\) and \(PQ\) differ by \(i\hbar I\); an unqualified classical product \(xp\) does not decide which operator is meant. Schrödinger's original paper explicitly discussed ordered function symbols, assumed a complete orthonormal system, and imposed decay for the integrations by parts. Our oscillator proof supplies an actual system and invariant domain where those operations are justified. It does not prove uniqueness of every possible canonical representation. <a href="#ref-equivalence">[5, pp. 737–739]</a></p>
+<p>The corresponding evolution of a coordinate matrix is equally explicit. On the invariant finite-mode space define \(Q_H(t)=U_0(-t)QU_0(t)\), and similarly \(P_H(t)\). Then</p>
+\[(Q_H(t))_{mn}=e^{i(E_m-E_n)t/\hbar}Q_{mn},
+\qquad \dot Q_H=\frac{i}{\hbar}[H_{\mathrm{osc}},Q_H]=\frac{P_H}{m},
+\qquad \dot P_H=-m\omega^2Q_H.
+\tag{13.82}\]
+<p>The phase follows by applying each operator to a mode. Differentiating its finite coefficients gives the commutator equation. To evaluate it, use \([P^2,Q]=P[P,Q]+[P,Q]P=-2i\hbar P\) and \([Q^2,P]=2i\hbar Q\). The oscillator Hamiltonian is \(P^2/(2m)+m\omega^2Q^2/2\) on this space, so (13.82) follows. These are operator relations whose matrix entries carry energy-difference frequencies; they do not describe a prescribed electron orbit.</p>
+<h3 id="truncation">A finite truncation cannot satisfy the same commutator</h3>
+<p>Retain only \(N\) modes, indexed \(0\) through \(N-1\), and delete any component raised beyond the last mode. Call the resulting ladder matrices \(a_N,a_N^\dagger\). Direct action on the retained basis gives</p>
+\[[a_N,a_N^\dagger]=I_N-N\Pi_{N-1},
+\qquad [Q_N,P_N]=i\hbar(I_N-N\Pi_{N-1}),
+\tag{13.83}\]
+<p>where \(\Pi_{N-1}\) projects onto the last retained mode. For \(n&lt;N-1\), raising then lowering contributes \(n+1\), while lowering then raising contributes \(n\). On the last mode the first operation contributes zero and the second \(N-1\), giving \(1-N\). This proves (13.83). Taking a trace checks the result: the trace of any finite matrix commutator is zero because \(\operatorname{tr}(AB)=\sum_{jk}A_{jk}B_{kj}=\operatorname{tr}(BA)\). The putative equation \([Q_N,P_N]=i\hbar I_N\) would instead have trace \(i\hbar N\ne0\).</p>
+<p>Finite matrices remain useful approximations, as the perturbation computation demonstrates. Their truncation error must be controlled for the quantities studied. In particular, compressing a product and multiplying compressed factors are different operations at the cutoff. The defect is a mathematical reason to specify domains and projections, rather than a failure of numerical linear algebra.</p>
+
+<h2 id="scope">13.16 What remains of the original program</h2>
+<p>The reconstruction has deliberately separated a tractable mathematical setting from the full ambition of the papers. We have proved a complete spectral construction for the Dirichlet interval and harmonic oscillator, including domains and evolution. We have also proved bounded-perturbation results with explicit restrictions. This does not establish a spectral decomposition for every potential, justify every formal perturbation series, or derive a universal measurement theory. The distinction matters particularly for continuous spectra, where the discrete sums used here no longer suffice.</p>
+<div class="table-scroll"><table><thead><tr><th>Original contribution</th><th>What this chapter establishes</th><th>Remaining obligation in the book</th></tr></thead><tbody>
+<tr><td>Part I: stationary variational equation and Coulomb spectrum</td><td>The new variational hypothesis, its first variation, boundary terms, and an explicitly solved interval spectrum.</td><td>The full Coulomb radial and angular problem, and comparison with the original singular-endpoint calculation, belong to the hydrogen extension of <a href="../plan.html">Chapter 15 in the plan</a>.</td></tr>
+<tr><td>Part II: optical–mechanical analogy, oscillator, and rotator</td><td>The analogy's limited logical force; normalized oscillator modes, their completeness and nodes; separable multidimensional oscillators and degeneracy.</td><td>The complete rotator and angular-momentum construction belong to Chapter 15. The historical analogy does not replace either proof.</td></tr>
+<tr><td>Part III: stationary perturbations and the Stark effect</td><td>A nondegenerate ground-state construction for a bounded perturbation, a convergent fixed-point argument, a third-order error bound, and a residual estimate.</td><td>Degenerate hydrogen perturbation theory, the detailed Stark splitting and line intensities remain explicit Chapter 15 obligations. The two-dimensional example below illustrates degeneracy without pretending to settle that atomic calculation.</td></tr>
+<tr><td>Part IV: time dependence, radiation-driven transitions, and interpretation</td><td>Exact discrete-mode evolution; bounded driven evolution; a finite-time first-order transition formula with a remainder; current and nonrelativistic gauge covariance.</td><td>Continuous-spectrum evolution and scattering need the Chapter 14 and 16 bridges; the relativistic and magnetic generalization needs the Chapter 20 supporting analysis. Those are planned destinations, not results silently imported here.</td></tr>
+<tr><td>The equivalence paper: wave and matrix mechanics</td><td>An exact correspondence for ordered polynomials on a specified invariant oscillator domain, and the obstruction introduced by finite truncation.</td><td>General representation questions and unbounded-operator domains belong to Chapters 14 and 17. No universal representation-uniqueness theorem has been assumed.</td></tr>
+</tbody></table></div>
+<p>This is also a documentary boundary. The 1926 bibliography includes the separate paper on the transition from micro- to macromechanics and the English <i>An Undulatory Theory of the Mechanics of Atoms and Molecules</i>; the 1927 bibliography contains papers on the Compton effect, energy–momentum of matter waves, and energy exchange. An account of the four numbered installments is therefore not an audit of Schrödinger's entire contribution. These additional papers are recorded in the research ledger as further corpus obligations, with source work still required. <a href="#ref-bibliography">[6, entries A58–A59 and A62–A64]</a></p>
+<p>Several scientific relationships survive this more careful division of labor. De Broglie's phase relations and Einstein's work supplied a route into the problem; the first and fourth papers acknowledge Weyl's mathematical assistance; the equivalence paper engaged the work of Heisenberg, Born, and Jordan while preserving a distinct path to it. Those contemporary acknowledgments establish specific intellectual ties. They do not require an invented conversation, an undocumented friendship, or a retrospective story in which one person already possessed the later theory.</p>
+<h3 id="glossary">Working vocabulary</h3>
+<dl>
+<dt>Stationary state</dt><dd>A fixed spatial eigenfunction multiplied by \(e^{-iEt/\hbar}\). Its squared amplitude is independent of time; a superposition of distinct energies generally has beats.</dd>
+<dt>Completeness</dt><dd>Finite linear combinations of the stated modes are dense in the specified norm. It is the assertion that legitimizes a full modal expansion, not a consequence of having found many eigenfunctions.</dd>
+<dt>Operator domain</dt><dd>The specified subspace on which an operator takes values in the state space. For our Dirichlet Hamiltonian it is the weighted square-sum condition (13.25), equivalently the proved boundary and regularity conditions (13.26).</dd>
+<dt>Self-adjointness</dt><dd>Equality of an operator and its adjoint, including their domains. A vanished boundary form proves symmetry first; the coefficient test above establishes equality of domains in the models used here.</dd>
+<dt>Strong derivative</dt><dd>A derivative whose difference quotient converges in the state-space norm. Scalar mode derivatives can exist while the whole vector has no such derivative.</dd>
+<dt>Mild evolution</dt><dd>The norm-continuous evolution defined by the convergent mode or interaction integral construction, including states for which the differential equation has no norm derivative.</dd>
+<dt>Gauge transformation</dt><dd>A simultaneous change of electromagnetic potentials and wave phase according to (13.76). It preserves the electric and magnetic fields, squared amplitude, and covariant current under the stated smoothness conditions.</dd>
+<dt>Controlled approximation</dt><dd>An approximation accompanied by an explicit remainder in a stated regime, such as (13.59) or (13.73). A first-order formula without that regime is not an all-time prediction.</dd>
+</dl>
+
+<h2 id="problems">13.17 Problems with complete solutions</h2>
+<p>These problems extend the established constructions. No proof in the main text depends on leaving one of them unsolved.</p>
+
+<div class="exercise" id="problem-neumann"><strong>Problem 13.1 — a different reflecting wall.</strong> On the same interval, impose \(u'(0)=u'(L)=0\) instead of Dirichlet conditions. Find and normalize the free stationary modes, show their completeness, and explain the change in ground energy.</div>
+<details class="solution" open><summary>Solution</summary>
+<p>For \(E&lt;0\), write \(u=A\cosh\kappa x+B\sinh\kappa x\), \(\kappa=\sqrt{-E/\alpha}&gt;0\). The left derivative forces \(B=0\); the right forces \(A\sinh\kappa L=0\), hence \(A=0\). At \(E=0\), \(u=A+Bx\), and both derivatives vanish exactly when \(B=0\). The normalized constant is \(v_0=L^{-1/2}\). For \(E&gt;0\), the left derivative removes the sine term and the right requires \(\sin kL=0\). Consequently</p>
+\[v_0=L^{-1/2},\qquad v_n=\sqrt{2/L}\cos(n\pi x/L),\quad
+E_n=\alpha(n\pi/L)^2\quad(n\ge1),\qquad E_0=0.
+\tag{13.84}\]
+<p>The constant–cosine integrals vanish, and product-to-sum gives \(\int_0^L\cos(n\pi x/L)\cos(m\pi x/L)dx=(L/2)\delta_{nm}\) for positive indices. For completeness, start with a continuous compactly supported function on \((0,L)\), extend it evenly to \((-L,L)\), then periodically. Its endpoint values are zero, so the extension is continuous. Convolution with the positive kernel in (13.20) converges uniformly by the already proved near/far estimate. Evenness removes every sine coefficient; the approximants are a constant plus finitely many cosines. Restriction to \((0,L)\) gives norm approximation. Since the starting compactly supported functions define a dense subspace, the modes are complete in the same completed space.</p>
+<p>The boundary form vanishes for these endpoint conditions, and \(j=0\) at the walls for a differentiable evolving wave. Reflection alone does not specify whether the value or derivative vanishes. Neumann walls admit a spatially constant wave with zero kinetic energy; Dirichlet walls exclude it. Adding the same constant \(V_c\) to either model shifts every energy by \(V_c\) and multiplies every evolving state by \(e^{-iV_ct/\hbar}\), leaving all position weights and currents unchanged.</p>
+</details>
+
+<div class="exercise" id="problem-domains"><strong>Problem 13.2 — normalizable is not differentiable in time.</strong> For real \(p\), consider Dirichlet coefficients \(c_n=C_p n^{-p}\), with \(C_p&gt;0\) chosen to normalize them when possible. Determine the thresholds for a state, finite mean energy, a strong Schrödinger derivative, and a second strong time derivative.</div>
+<details class="solution" open><summary>Solution</summary>
+<p>For \(s&gt;0\), the decreasing function \(x^{-s}\) satisfies \(\int_1^{N+1}x^{-s}dx\le\sum_{n=1}^N n^{-s}\le1+\int_1^N x^{-s}dx\). The integrals stay bounded as \(N\to\infty\) exactly when \(s&gt;1\); at \(s=1\) they grow logarithmically. For \(s\le0\), the summands do not approach zero. Thus a series \(\sum n^{-s}\) converges exactly when \(s&gt;1\).</p>
+<p>Normalization requires \(\sum n^{-2p}&lt;\infty\), hence \(p&gt;1/2\), with \(C_p=(\sum n^{-2p})^{-1/2}\). Since \(E_n=E_1n^2\), finite energy requires \(\sum E_n|c_n|^2=E_1C_p^2\sum n^{2-2p}&lt;\infty\), or \(p&gt;3/2\). The operator domain, and therefore existence of a strong derivative by Proposition 13.7, requires \(\sum E_n^2|c_n|^2&lt;\infty\), or \(p&gt;5/2\).</p>
+<p>A second strong derivative exists exactly when \(\sum E_n^4|c_n|^2&lt;\infty\), or \(p&gt;9/2\). Sufficiency follows by applying the same dominated coefficient proof to \(H_0f\); necessity follows by taking two derivatives of every scalar mode coefficient and requiring the resulting coefficients to be square summable. At each threshold equality the relevant sum diverges. Every normalized case nevertheless has the norm-continuous unitary evolution (13.46); the phases cannot repair the divergent weighted sums because they have modulus one.</p>
+</details>
+
+<div class="exercise" id="problem-degenerate"><strong>Problem 13.3 — a degeneracy resolved exactly.</strong> In two dimensions let
+\(H=(p_x^2+p_y^2)/(2m)+m\omega^2(x^2+y^2)/2+\epsilon m\omega^2xy\), with real dimensionless \(|\epsilon|&lt;1\). Determine the exact spectrum and the splitting of the first excited doublet. Compare it with the perturbation restricted to that doublet.</div>
+<details class="solution" open><summary>Solution</summary>
+<p>The orthogonal coordinates \(X=(x+y)/\sqrt2\), \(Y=(x-y)/\sqrt2\) have unit absolute Jacobian, preserve \(\partial_x^2+\partial_y^2=\partial_X^2+\partial_Y^2\), and satisfy \(xy=(X^2-Y^2)/2\). The Hamiltonian is therefore the sum of independent oscillators of frequencies \(\omega_+=\omega\sqrt{1+\epsilon}\), \(\omega_-=\omega\sqrt{1-\epsilon}\), both positive. Changing coordinates is a norm-preserving onto map (its inverse is the same transformation). The product-mode completeness proved above transfers through it. Thus</p>
+\[E_{r,s}=\hbar\omega\left[(r+\tfrac12)\sqrt{1+\epsilon}
++(s+\tfrac12)\sqrt{1-\epsilon}\right],\qquad r,s=0,1,\ldots .
+\tag{13.85}\]
+<p>The states \((r,s)=(1,0),(0,1)\) have mean energy \(\hbar\omega(\sqrt{1+\epsilon}+\sqrt{1-\epsilon})\) and signed difference \(\hbar\omega(\sqrt{1+\epsilon}-\sqrt{1-\epsilon})\). At zero coupling their common energy is \(2\hbar\omega\). Differentiating \(\sqrt{1\pm\epsilon}\) at zero gives first-order shifts \(\pm\epsilon\hbar\omega/2\).</p>
+<p>In the uncoupled basis \(|1,0\rangle,|0,1\rangle\), parity makes each diagonal matrix element of \(xy\) zero. The ladder identities give \(\langle1|x|0\rangle=\ell/\sqrt2\), hence the off-diagonal element of \(\epsilon m\omega^2xy\) is \(\epsilon m\omega^2\ell^2/2=\epsilon\hbar\omega/2\). The restricted matrix is \((\epsilon\hbar\omega/2)\begin{pmatrix}0&1\\1&0\end{pmatrix}\). Its normalized eigenvectors are the sum and difference divided by \(\sqrt2\), with precisely those first-order shifts. Computing a diagonal expectation in either old basis state alone would incorrectly give zero splitting. The full perturbation also connects other energy subspaces, so the two-by-two matrix gives the first-order splitting, while (13.85) gives the exact answer.</p>
+</details>
+
+<div class="exercise" id="problem-gauge"><strong>Problem 13.4 — a varying phase need not produce a physical field.</strong> A free Dirichlet mode \(\psi_0=u_n(x)e^{-iE_nt/\hbar}\) has zero current. For nonzero charge \(q\), take \(\chi(x,t)=b(t)x\), where \(b\) is real and twice continuously differentiable, and transform from zero electromagnetic potentials. Find the new potentials, wave, field, and current. Explain the error in evaluating the ordinary free current of the transformed wave.</div>
+<details class="solution" open><summary>Solution</summary>
+<p>The gauge rules give \(A'=b(t)\), \(\phi'=-\dot b(t)x\), and \(\psi'=e^{iqb(t)x/\hbar}\psi_0\). Here \(b\) has the units of vector potential and \(\chi\) the units of action per charge. The one-dimensional electric field is \(-\partial_x\phi'-\partial_tA'=\dot b-\dot b=0\); a spatially uniform one-dimensional vector potential has zero magnetic curl when embedded along a fixed Cartesian axis. The phase preserves the zero endpoint values, normalization, and—in this smooth case—the operator domain.</p>
+<p>Direct differentiation gives \(\operatorname{Im}(\psi'^*\partial_x\psi')=(qb/\hbar)|\psi_0|^2\), since \(u_n\) is real. The ordinary expression \(j_0[\psi']=(qb/m)|\psi_0|^2\) would be nonzero. But the charged-wave current is \(j_{A'}=j_0[\psi']-(qA'/m)|\psi'|^2=0\). Using a transformed wave with the old current formula mixes two different models. Proposition 13.11 also verifies the transformed time equation, including the scalar term \(-q\dot b x\); omitting that term would fail when \(b\) varies in time.</p>
+</details>
+
+<div class="exercise" id="problem-rabi"><strong>Problem 13.5 — exact resonant transfer in a defined two-level model.</strong> Let a two-component state obey \(i\hbar\dot a=H(t)a\), with
+\[H(t)=\begin{pmatrix}E_1&v e^{i\Omega t}\\v e^{-i\Omega t}&E_2\end{pmatrix},\qquad v&gt;0,\]
+and initial state \((1,0)^{\mathsf T}\). Derive its exact second-state weight. Explain the relation and the limit of this example relative to the real cosine-driven interval in §13.13.</div>
+<details class="solution" open><summary>Solution</summary>
+<p>Write \(a_1=e^{-iE_1t/\hbar}c_1\), \(a_2=e^{-i(E_1/\hbar+\Omega)t}c_2\). Substitution cancels the oscillating off-diagonal phases and gives
+\(i\hbar\dot c=Gc\), where \(G=\begin{pmatrix}0&v\\v&\hbar\delta\end{pmatrix}\), \(\delta=(E_2-E_1)/\hbar-\Omega\). Both changes of phase preserve component magnitudes. Separate \(G=(\hbar\delta/2)I+K\), where \(K=\begin{pmatrix}-\hbar\delta/2&v\\v&\hbar\delta/2\end{pmatrix}\). Multiplication shows \(K^2=\kappa^2 I\), \(\kappa=\sqrt{v^2+(\hbar\delta/2)^2}\). The absolutely convergent exponential power series therefore separates into even and odd powers:</p>
+\[c(t)=e^{-i\delta t/2}\left[I\cos\frac{\kappa t}{\hbar}
+-i\frac K\kappa\sin\frac{\kappa t}{\hbar}\right]\binom10,
+\qquad |a_2(t)|^2=\frac{v^2}{v^2+(\hbar\delta/2)^2}
+\sin^2\!\left(\frac{t}{\hbar}\sqrt{v^2+(\hbar\delta/2)^2}\right).
+\tag{13.86}\]
+<p>At resonance \(\delta=0\), this is \(\sin^2(vt/\hbar)\): complete transfer occurs at \(t=\pi\hbar/(2v)\), followed by return. Expanding for \(vt/\hbar\ll1\) gives \((vt/\hbar)^2+O((vt/\hbar)^4)\), explaining the initial secular term and why it cannot be extrapolated indefinitely. Off resonance, the maximum weight is bounded by \(v^2/[v^2+(\hbar\delta/2)^2]\).</p>
+<p>This is the exact solution of the stated two-level Hamiltonian with one complex exponential in each off-diagonal entry. The real cosine-driven box has two frequency terms and infinitely many modes. Replacing it by this matrix requires estimates for omitted modes and for the discarded frequency term; no such replacement was made in (13.72). The controlled first-order interval formula remains valid under its explicit remainder bound, while (13.86) exhibits one precisely defined mechanism for bounded resonant transfer.</p>
+</details>
+
+<div class="exercise" id="problem-cutoff"><strong>Problem 13.6 — locate the missing commutator contribution.</strong> For two retained oscillator modes, compute \(Q_2,P_2\), their commutator, and the difference between \(Q_2^2\) and the compression of \(Q^2\) to those modes.</div>
+<details class="solution" open><summary>Solution</summary>
+<p>In the order \(\phi_0,\phi_1\), the matrices are
+\(Q_2=(\ell/\sqrt2)\begin{pmatrix}0&1\\1&0\end{pmatrix}\),
+\(P_2=(\hbar/(\sqrt2\ell))\begin{pmatrix}0&-i\\i&0\end{pmatrix}\).
+Their products give \([Q_2,P_2]=i\hbar\operatorname{diag}(1,-1)\), in agreement with \(i\hbar(I_2-2\Pi_1)\). In contrast \(Q_2^2=(\ell^2/2)I_2\). The full ladder action gives \(\langle\phi_n,Q^2\phi_n\rangle=\ell^2(n+1/2)\); its off-diagonal entry between indices zero and one vanishes by parity. Thus the compression is \(\operatorname{diag}(\ell^2/2,3\ell^2/2)\), and its difference from \(Q_2^2\) is \(\ell^2\Pi_1\). The missing term is the path \(\phi_1\to\phi_2\to\phi_1\), removed by inserting a projection between the two factors. No small numerical rounding error can restore that deliberately deleted path.</p>
+</details>
+
+<h2 id="references">Sources and documentary notes</h2>
+<p>The following are original papers, not reconstructed quotations from later textbooks. Page numbers refer to the printed journals. The archival PDFs used for inspection are retained locally with checksums in the <a href="../research/ch13-source-masters.json">source-master ledger</a>. Selected original page images were inspected to check formulas, footnotes, and receipt dates; no claim is made that every page was transcribed or independently collated. Our proofs of completeness, domains, and convergent perturbation estimates are modern reconstructions with the exact scope stated in the text.</p>
+<ol class="references">
+<li id="ref-i">Erwin Schrödinger, “Quantisierung als Eigenwertproblem. Erste Mitteilung,” <i>Annalen der Physik</i>, fourth series <b>79</b> (1926), 361–376; modern cumulative volume 384. <a href="https://doi.org/10.1002/andp.19263840404">Publisher record</a>; <a href="../publication-notes.html?artifact=sources%2Fprimary%2Fch13_schrodinger1926_i.pdf">original German PDF</a>. Opening variational argument pp. 361–362; Weyl acknowledgment p. 363; received 27 January 1926, with a distinct later note dated 28 February on p. 376.</li>
+<li id="ref-ii">Schrödinger, “Quantisierung als Eigenwertproblem. Zweite Mitteilung,” <i>Annalen der Physik</i>, fourth series <b>79</b> (1926), 489–527; cumulative volume 384. <a href="https://doi.org/10.1002/andp.19263840602">Publisher record</a>; <a href="../publication-notes.html?artifact=sources%2Fprimary%2Fch13_schrodinger1926_ii.pdf">original German PDF</a>. Qualification of the first paper's substitution p. 489, footnote 2; oscillator formulas pp. 515–516; received 23 February 1926, p. 527.</li>
+<li id="ref-iii">Schrödinger, “Quantisierung als Eigenwertproblem. Dritte Mitteilung. Störungstheorie, mit Anwendung auf den Starkeffekt der Balmerlinien,” <i>Annalen der Physik</i>, fourth series <b>80</b> (1926), 437–490; cumulative volume 385. <a href="https://doi.org/10.1002/andp.19263851302">Publisher record</a>; <a href="../publication-notes.html?artifact=sources%2Fprimary%2Fch13_schrodinger1926_iii.pdf">original German PDF</a>. Formal perturbation setting pp. 440–442, with a complete system assumed and continuous spectra excluded from that discussion; degenerate starting basis pp. 448–449; received 10 May 1926, p. 490.</li>
+<li id="ref-iv">Schrödinger, “Quantisierung als Eigenwertproblem. Vierte Mitteilung,” <i>Annalen der Physik</i>, fourth series <b>81</b> (1926), 109–139; cumulative volume 386. <a href="https://doi.org/10.1002/andp.19263861802">Publisher record</a>; <a href="../publication-notes.html?artifact=sources%2Fprimary%2Fch13_schrodinger1926_iv.pdf">original German PDF</a>. Complex time equation pp. 112–113; continuous spectra and Weyl acknowledgment p. 124; weight, continuity, charge interpretation, and current ambiguity pp. 137–139; received 21 June 1926, p. 139.</li>
+<li id="ref-equivalence">Schrödinger, “Über das Verhältnis der Heisenberg-Born-Jordanschen Quantenmechanik zu der meinen,” <i>Annalen der Physik</i>, fourth series <b>79</b> (1926), 734–756; cumulative volume 384. <a href="https://doi.org/10.1002/andp.19263840804">Publisher record</a>; <a href="../publication-notes.html?artifact=sources%2Fprimary%2Fch13_schrodinger1926_equivalence.pdf">original German PDF</a>. Intellectual-source note p. 735; ordered expressions, completeness assumption, and matrix elements pp. 737–739; received 18 March 1926, p. 756.</li>
+<li id="ref-bibliography">Auguste Dick, Gabriele Kerber, Wolfgang Kerber, and Karl von Meyenn, <a href="https://zbphysik.univie.ac.at/ausstellung/schroedinger/ebibliographie/publications.htm">Schrödinger publication bibliography</a>, University of Vienna exhibition. Entries A52–A57 identify the five papers above; A58–A59 and A62–A64 show why they do not exhaust the surrounding wave-mechanics corpus. Used for bibliography and scope, not as a substitute for inspecting original arguments.</li>
+<li id="ref-archive"><a href="https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/material.html">University of Tübingen, historical quantum-mechanics source collection</a>, links to the original five German papers. A 1928 English collection translated by J. F. Shearer and W. M. Deans was acquired as a separate image-only PDF; it was not treated as a read or searchable transcription. The original German pages control the specific claims made here.</li>
+</ol>
+<p class="small">Reproduction and checks: <a href="../code/ch13_compute.py">calculation code</a>, <a href="../code/ch13-results.json">executed numerical results</a>, and <a href="../research/ch13-plan.json">proof, source, notation, and scope ledger</a>. Original document images were used for source inspection; none is presented as a newly licensed facsimile in this chapter. The scientific diagrams are computed from the stated models.</p>
+<nav><a href="ch09.html">Matter waves</a><a href="../plan.html">Next dependencies and unwritten destinations</a><a href="../index.html">Book home</a></nav>
+
+<!-- CHAPTER-NAV:bottom:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, end"><a rel="prev" href="ch12.html">Previous · Chapter 12: Born and Jordan: canonical mechanics becomes an algebra</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-next" rel="next" href="ch14.html">Next · Chapter 14: States, observables and spectra: the mathematical bridge</a></nav>
+<!-- CHAPTER-NAV:bottom:END -->
+</main></body></html>

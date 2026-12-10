@@ -1,0 +1,51 @@
+[
+  {
+    "url": "http://chimera.roma1.infn.it/ENZO/SISDIS/PAPERS/sherrington_kirkpatrick_prl_35_1975_1792.pdf",
+    "error": "HTTPConnectionPool(host='chimera.roma1.infn.it', port=80): Max retries exceeded with url: /ENZO/SISDIS/PAPERS/sherrington_kirkpatrick_prl_35_1975_1792.pdf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001E03FE95010>, 'Connection to chimera.roma1.infn.it timed out. (connect timeout=16)'))"
+  },
+  {
+    "url": "https://chimera.roma1.infn.it/ENZO/SISDIS/PAPERS/sherrington_kirkpatrick_prl_35_1975_1792.pdf",
+    "error": "HTTPSConnectionPool(host='chimera.roma1.infn.it', port=443): Max retries exceeded with url: /ENZO/SISDIS/PAPERS/sherrington_kirkpatrick_prl_35_1975_1792.pdf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001E03FED1310>, 'Connection to chimera.roma1.infn.it timed out. (connect timeout=16)'))"
+  },
+  {
+    "url": "http://www.roma1.infn.it/ENZO/SISDIS/PAPERS/sherrington_kirkpatrick_prl_35_1975_1792.pdf",
+    "error": "HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /ENZO/SISDIS/PAPERS/sherrington_kirkpatrick_prl_35_1975_1792.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))"
+  },
+  {
+    "url": "https://www.roma1.infn.it/ENZO/SISDIS/PAPERS/sherrington_kirkpatrick_prl_35_1975_1792.pdf",
+    "error": "HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /ENZO/SISDIS/PAPERS/sherrington_kirkpatrick_prl_35_1975_1792.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))"
+  },
+  {
+    "url": "http://chimera.roma1.infn.it/ENZO/SISDIS/PAPERS/sherrington_kirkpatrick_prb_17_1978_4384.pdf",
+    "error": "HTTPConnectionPool(host='chimera.roma1.infn.it', port=80): Max retries exceeded with url: /ENZO/SISDIS/PAPERS/sherrington_kirkpatrick_prb_17_1978_4384.pdf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001E03FED1BD0>, 'Connection to chimera.roma1.infn.it timed out. (connect timeout=16)'))"
+  },
+  {
+    "url": "https://chimera.roma1.infn.it/ENZO/SISDIS/PAPERS/sherrington_kirkpatrick_prb_17_1978_4384.pdf",
+    "error": "HTTPSConnectionPool(host='chimera.roma1.infn.it', port=443): Max retries exceeded with url: /ENZO/SISDIS/PAPERS/sherrington_kirkpatrick_prb_17_1978_4384.pdf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001E03FED1950>, 'Connection to chimera.roma1.infn.it timed out. (connect timeout=16)'))"
+  },
+  {
+    "url": "http://www.roma1.infn.it/ENZO/SISDIS/PAPERS/sherrington_kirkpatrick_prb_17_1978_4384.pdf",
+    "error": "HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /ENZO/SISDIS/PAPERS/sherrington_kirkpatrick_prb_17_1978_4384.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))"
+  },
+  {
+    "url": "https://www.roma1.infn.it/ENZO/SISDIS/PAPERS/sherrington_kirkpatrick_prb_17_1978_4384.pdf",
+    "error": "HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /ENZO/SISDIS/PAPERS/sherrington_kirkpatrick_prb_17_1978_4384.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))"
+  },
+  {
+    "name": "ea75openalex",
+    "url": "https://content.openalex.org/works/W1967084746.pdf",
+    "status": 401,
+    "size": 121,
+    "oa": null,
+    "pdf": [],
+    "urls": []
+  },
+  {
+    "name": "and",
+    "url": "https://www.nobelprize.org/uploads/2018/06/anderson-lecture.pdf",
+    "status": 403,
+    "size": 4574,
+    "title": "<title>Attention Required! | Cloudflare</title>",
+    "links": []
+  }
+]

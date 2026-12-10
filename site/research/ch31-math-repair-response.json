@@ -1,0 +1,69 @@
+{
+  "chapter": "C31",
+  "previous_history_pass_hash": "831819f39b1672faacec351d5180f3fb8e405af5d7a3172a5ae66aab6b603692",
+  "revised_html_sha256": "b9c49b76e68b1fcb67d806793277b2c695984577d725fea369bfca1262fbbb2e",
+  "status": "Author repairs executed; sent for actual independent substantive recheck; no self acceptance",
+  "repairs": [
+    [
+      "projection-theorem",
+      "Assumed H0 Hermitian explicitly, showed PH0=0, specified all compressed inverses on QH. Verified reviewer non-Hermitian counterexample has both positive eigenvalues."
+    ],
+    [
+      "graph/channels/problems",
+      "Qualified strict positive exchange by nonzero hopping; fourth-order term distinguished from its coefficient; t=0 degeneracy handled without undefined dimer ratio."
+    ],
+    [
+      "channels",
+      "Derived both distinct-ligand hopping matrix entries and relative signs from ordered (L,px) tensor (R,py) one-hole sectors; disjoint even CAR transfers commute; explicit intermediate states and no cancellation."
+    ],
+    [
+      "direct exchange",
+      "W Hermitian plus slot-interchange symmetry; D±K are expectations/restricted one-dimensional compression energies, not full W eigenvalues."
+    ],
+    [
+      "anderson-bound",
+      "Complete cyclic unitary su2 algebra and explicit tensor weight multiplicity count with allowed lattice; highest-weight subtraction proves addition rule."
+    ],
+    [
+      "spinwave-cutoff",
+      "JS scaling applies to excitation coefficients after subtracting extensive classical reference; absolute bound gives no relative control at zero modes."
+    ],
+    [
+      "bogoliubov",
+      "A subgroup versus B coset; arbitrary representative set need not be negation closed; extended a(k+Q)=a(k), b(k+Q)=-b(k), signed negation permutation, all self-inverse classes and zero anomalous coefficient covered."
+    ],
+    [
+      "two-mode",
+      "Differentiated series only locally uniformly q≤q0<1; two vanishing restoring coefficients, one for each rotated coordinate, stated."
+    ],
+    [
+      "collective",
+      "Maximal sublattice permutation invariance proved by lowering its unique fully polarized highest vector."
+    ],
+    [
+      "rvb",
+      "Exact finite triangular energy comparison requires periodic z6 lattice, both periods multiples six, explicit perfect matching and compatible three-colouring."
+    ],
+    [
+      "materials",
+      "Nonzero q and complete ON eigenbasis specified. Hubbard dressed-singlet neutron matrix element includes 1/sqrt(1+r²); opposite phases and transverse polarization stated. Ideal spin-pair thermal partition function distinguished from full Hubbard thermal ensemble; suppression assumes J>0."
+    ],
+    [
+      "original",
+      "Actual source A50pp353–354 reread. Closed literal displayed (17)/(17′) contractions, conversion sigma dot sigma=4s dot s, reverse-direction equality condition, finite-denominator PT+x²PS weighted operator, non-idempotence and x=1 cancellation. Do not infer source signs from conflicting earlier V definitions."
+    ],
+    [
+      "figures",
+      "Fixed actual mojibake metal–ligand and q/π using Unicode escapes, regenerated all SVGs; dimer gap uses rationalized formula and exchange error=gap² exactly for U1."
+    ]
+  ],
+  "checks": {
+    "focused": "code/ch31_repair_checks.py -> research/ch31-math-repair-checks.json",
+    "regression": "code/ch31_extended_checks.py all asserted 15stateCAR spectrum,20projection,25HP cases passed",
+    "full_models": "code/ch31_compute.py rerun with exact symbolics and all three deterministic SVGs",
+    "browser": "code/ch31_check.py;807mathcontainers,37tags,67links;1440/390zero matherrors/overflow/failedimages/requests/pageerrors",
+    "print": "28pages,all6solutions forced open with mixed priorstate restored; actual print source-algebra/HP/MBZ/solution pages inspected",
+    "visual": "All3desktop figures and changed mobile panels actually viewed; corrected glyphs legible, no data-occluding legends"
+  },
+  "remaining": "All14original-source/later-corpus obligations retained;1959fullPDF and1973fulloriginal access gaps remain"
+}

@@ -1,0 +1,52 @@
+{
+  "url": "workspace/book/lives/yang.html",
+  "checks": [
+    {
+      "mode": "desktop",
+      "innerWidth": 1440,
+      "docWidth": 1440,
+      "bodyWidth": 1440,
+      "height": 10150,
+      "title": "Chen Ning Yang — a documented life",
+      "missingAnchors": []
+    },
+    {
+      "mode": "mobile",
+      "innerWidth": 390,
+      "docWidth": 390,
+      "bodyWidth": 390,
+      "height": 19762,
+      "title": "Chen Ning Yang — a documented life",
+      "missingAnchors": []
+    }
+  ],
+  "title": "Chen Ning Yang — a documented life",
+  "local_links": [
+    {
+      "href": "../index.html",
+      "exists": true,
+      "target": "workspace\\book\\index.html"
+    },
+    {
+      "href": "fermi.html",
+      "exists": true,
+      "target": "workspace\\book\\lives\\fermi.html"
+    },
+    {
+      "href": "lee.html",
+      "exists": true,
+      "target": "workspace\\book\\lives\\lee.html"
+    },
+    {
+      "href": "philip_anderson.html",
+      "exists": true,
+      "target": "workspace\\book\\lives\\philip_anderson.html"
+    },
+    {
+      "href": "../research/life-yang-source-ledger.json",
+      "exists": true,
+      "target": "workspace\\book\\research\\life-yang-source-ledger.json"
+    }
+  ],
+  "page_errors": []
+}

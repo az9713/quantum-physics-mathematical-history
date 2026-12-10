@@ -1,0 +1,269 @@
+{
+  "environment": {
+    "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.2.6",
+    "matplotlib": "3.9.3"
+  },
+  "random_sampling": false,
+  "constants": {
+    "c_m_s": 299792458.0,
+    "electron_rest_energy_MeV": 0.51099895069,
+    "electron_reference": "2022 CODATA"
+  },
+  "checks": {
+    "analytic_Lorentz_force": {
+      "max_abs_error": 0.0,
+      "atol": 1e-10,
+      "rtol": 1e-10
+    },
+    "transverse_radius": {
+      "max_abs_error": 1.3877787807814457e-17,
+      "atol": 1e-10,
+      "rtol": 1e-10
+    },
+    "constant_p_squared": {
+      "max_abs_error": 6.938893903907228e-18,
+      "atol": 1e-10,
+      "rtol": 1e-10
+    },
+    "projected_circle_singular_values": {
+      "max_abs_error": 2.220446049250313e-16,
+      "atol": 1e-10,
+      "rtol": 1e-10
+    },
+    "sagitta_radius_inverse": {
+      "max_abs_error": 1.1102230246251565e-16,
+      "atol": 1e-10,
+      "rtol": 1e-10
+    },
+    "momentum_Jacobian_central_difference": {
+      "max_abs_error": 3.3048054319806397e-06,
+      "atol": 0.0002,
+      "rtol": 2e-08
+    },
+    "bounded_sign_input_population_covariance": {
+      "max_abs_error": 2.0328790734103208e-19,
+      "atol": 1e-16,
+      "rtol": 1e-12
+    },
+    "deposit_inverse_mass_0.01": {
+      "max_abs_error": 3.5361154976376596e-11,
+      "atol": 5e-07,
+      "rtol": 1e-08
+    },
+    "deposit_inverse_mass_1.0": {
+      "max_abs_error": 0.0,
+      "atol": 5e-07,
+      "rtol": 1e-08
+    },
+    "deposit_inverse_mass_100.0": {
+      "max_abs_error": 5.684341886080802e-14,
+      "atol": 5e-07,
+      "rtol": 1e-08
+    },
+    "deposit_inverse_mass_1000.0": {
+      "max_abs_error": 2.2737367544323206e-12,
+      "atol": 5e-07,
+      "rtol": 1e-08
+    },
+    "mass_from_speed": {
+      "max_abs_error": 0.0,
+      "atol": 1e-10,
+      "rtol": 1e-10
+    },
+    "sagitta_kick_variance_n100": {
+      "max_abs_error": 1.0666666666690056e-09,
+      "atol": 1.0773333333333335e-09,
+      "rtol": 1e-12
+    },
+    "sagitta_kick_variance_n1000": {
+      "max_abs_error": 1.0666666666961106e-11,
+      "atol": 1.0773333333333335e-11,
+      "rtol": 1e-12
+    },
+    "sagitta_kick_variance_n10000": {
+      "max_abs_error": 1.0666666761828796e-13,
+      "atol": 1.0773333333333336e-13,
+      "rtol": 1e-12
+    },
+    "plate_circle_R0.14": {
+      "max_abs_error": 6.938893903907228e-18,
+      "atol": 1e-10,
+      "rtol": 1e-10
+    },
+    "plate_circle_R0.05": {
+      "max_abs_error": 8.673617379884035e-19,
+      "atol": 1e-10,
+      "rtol": 1e-10
+    },
+    "helix_projection_pitch0.02": {
+      "max_abs_error": 1.3877787807814457e-17,
+      "atol": 1e-10,
+      "rtol": 1e-10
+    },
+    "helix_projection_pitch0.05": {
+      "max_abs_error": 1.3877787807814457e-17,
+      "atol": 1e-10,
+      "rtol": 1e-10
+    }
+  },
+  "synthetic_uncertainty": {
+    "distribution": "a+chol(cov) epsilon; four independent equiprobable signs",
+    "inputs_B_T_L_m_s_m_alpha_rad": [
+      1.5,
+      0.08,
+      0.005835921350012624,
+      1.3
+    ],
+    "sigma_inputs": [
+      0.01,
+      0.0005,
+      0.0002,
+      0.01
+    ],
+    "corr_L_s": 0.2,
+    "support_lower": [
+      1.49,
+      0.0795,
+      0.005599962170589969,
+      1.29
+    ],
+    "support_upper": [
+      1.51,
+      0.0805,
+      0.006071880529435279,
+      1.31
+    ],
+    "p_MeV_c": 65.33743071544936,
+    "J": [
+      43.5582871436329,
+      1599.3907583445123,
+      -10729.039374729795,
+      -18.13869307140544
+    ],
+    "linear_variance": 4.780240735297845,
+    "linear_sd": 2.186376165095532,
+    "finite_population_variance": 4.791384771469026,
+    "finite_to_linear_variance": 1.002331270910457,
+    "enumerated_states": 16,
+    "Hessian_entrywise_majorant": [
+      [
+        0.0,
+        1121.3021506914952,
+        8215.419853343716,
+        13.290144056532114
+      ],
+      [
+        1121.3021506914952,
+        21033.121087505064,
+        302353.1581045982,
+        488.3374156659961
+      ],
+      [
+        8215.419853343716,
+        302353.1581045982,
+        4346356.00848281,
+        3577.89102368072
+      ],
+      [
+        13.290144056532114,
+        488.3374156659961,
+        3577.89102368072,
+        81.15625082482613
+      ]
+    ],
+    "uniform_Taylor_remainder_bound_MeV_c": 0.20055852047361086,
+    "population_variance_absolute_error_bound": 0.9172164578752179,
+    "rms_Taylor_remainder_bound_MeV_c": 0.16325084754563607,
+    "rms_population_variance_absolute_error_bound": 0.7405063632352148,
+    "historical_measurement": false
+  },
+  "numbers": {
+    "plate_rigidity_Tm": [
+      0.21,
+      0.075
+    ],
+    "plate_radii_m": [
+      0.14,
+      0.05
+    ],
+    "plate_transverse_pc_MeV": [
+      62.95641618,
+      22.48443435
+    ],
+    "lowest_penetrating_pc_MeV": 134.9066061,
+    "street_pc_MeV": 28.780075968000002,
+    "street_inverse_square_mass_over_me": 125.93803994148877,
+    "ideal_thick_plate_mean_fraction": 0.020617311105826465,
+    "ideal_Markov_bound_retaining_half": 0.04123462221165293,
+    "synthetic_beta_P150_M100": 0.8320502943378437,
+    "synthetic_deposit_P150_P100_M100": 38.85620753588995
+  },
+  "historical_table_III": [
+    {
+      "field_G": 7900,
+      "E_MeV": [
+        31,
+        75,
+        123,
+        177,
+        272
+      ],
+      "N": [
+        29,
+        65,
+        18,
+        13,
+        21
+      ],
+      "observed_MeV_cm": [
+        42,
+        82,
+        178,
+        191,
+        358
+      ],
+      "theory_MeV_cm": [
+        50,
+        110,
+        175,
+        248,
+        378
+      ]
+    },
+    {
+      "field_G": 4500,
+      "E_MeV": [
+        26,
+        71,
+        117,
+        170
+      ],
+      "N": [
+        22,
+        28,
+        15,
+        16
+      ],
+      "observed_MeV_cm": [
+        37,
+        84,
+        124,
+        207
+      ],
+      "theory_MeV_cm": [
+        43,
+        105,
+        167,
+        240
+      ]
+    }
+  ],
+  "figures": {
+    "ch21-helix.svg": "e9bd7fcc252e0b822e2c3a24fdd317b916e8c8ec566f84caac063516273500c4",
+    "ch21-loss.svg": "c4da86c49fd81ca14a2ab10c31b9639e25fceb6b8ee3272f5bf8a078561a5077",
+    "ch21-mass.svg": "43e324f81e577e0acb936e4d47356e9bf9ea7f589627092d4088dd2b8e232f90",
+    "ch21-plate.svg": "7819ba7876dffb053f019909ef88158f8e4e940889d0b0add7d17f2b659b6d01"
+  }
+}

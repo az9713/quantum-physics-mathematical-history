@@ -1,0 +1,685 @@
+{
+  "schema": "sorted even/odd jets; jet=[species, component tuple, sorted derivative tuple]; rational coefficient",
+  "basis_polynomials": [
+    [
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              3
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              3
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              0
+            ],
+            []
+          ]
+        ],
+        "coefficient": "1"
+      },
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              2
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              3
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              1
+            ],
+            []
+          ]
+        ],
+        "coefficient": "-2"
+      },
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              2
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              2
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              0
+            ],
+            []
+          ]
+        ],
+        "coefficient": "-1"
+      },
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              1
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              3
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              2
+            ],
+            []
+          ]
+        ],
+        "coefficient": "2"
+      },
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              1
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              1
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              0
+            ],
+            []
+          ]
+        ],
+        "coefficient": "-1"
+      },
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              0
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              2
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              2
+            ],
+            []
+          ]
+        ],
+        "coefficient": "-2"
+      },
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              0
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              1
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              1
+            ],
+            []
+          ]
+        ],
+        "coefficient": "-2"
+      },
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              0
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              0
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              0
+            ],
+            []
+          ]
+        ],
+        "coefficient": "1"
+      }
+    ],
+    [
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              3
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              3
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              1
+            ],
+            []
+          ]
+        ],
+        "coefficient": "-1"
+      },
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              2
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              3
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              0
+            ],
+            []
+          ]
+        ],
+        "coefficient": "-2"
+      },
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              2
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              2
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              1
+            ],
+            []
+          ]
+        ],
+        "coefficient": "1"
+      },
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              1
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              2
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              2
+            ],
+            []
+          ]
+        ],
+        "coefficient": "-2"
+      },
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              1
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              1
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              1
+            ],
+            []
+          ]
+        ],
+        "coefficient": "-1"
+      },
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              0
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              3
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              2
+            ],
+            []
+          ]
+        ],
+        "coefficient": "-2"
+      },
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              0
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              1
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              0
+            ],
+            []
+          ]
+        ],
+        "coefficient": "2"
+      },
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              0
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              0
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              1
+            ],
+            []
+          ]
+        ],
+        "coefficient": "1"
+      }
+    ],
+    [
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              3
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              3
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              2
+            ],
+            []
+          ]
+        ],
+        "coefficient": "-1"
+      },
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              2
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              2
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              2
+            ],
+            []
+          ]
+        ],
+        "coefficient": "-1"
+      },
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              1
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              3
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              0
+            ],
+            []
+          ]
+        ],
+        "coefficient": "2"
+      },
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              1
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              2
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              1
+            ],
+            []
+          ]
+        ],
+        "coefficient": "-2"
+      },
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              1
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              1
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              2
+            ],
+            []
+          ]
+        ],
+        "coefficient": "1"
+      },
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              0
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              3
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              1
+            ],
+            []
+          ]
+        ],
+        "coefficient": "2"
+      },
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              0
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              2
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              0
+            ],
+            []
+          ]
+        ],
+        "coefficient": "2"
+      },
+      {
+        "even_jets": [
+          [
+            "phi",
+            [
+              0
+            ],
+            []
+          ],
+          [
+            "phi",
+            [
+              0
+            ],
+            []
+          ]
+        ],
+        "odd_jets": [
+          [
+            "c",
+            [
+              2
+            ],
+            []
+          ]
+        ],
+        "coefficient": "1"
+      }
+    ]
+  ],
+  "exact_basis_rank": 3,
+  "component_keys": 24
+}

@@ -1,0 +1,37 @@
+{
+  "m": 1.0,
+  "Q_squared": 4.0,
+  "mu_squared": 1.0,
+  "limit": -0.002158497455222723,
+  "integrator": "scipy.integrate.quad",
+  "epsabs": 1e-13,
+  "epsrel": 1e-13,
+  "python": "3.13.5",
+  "scipy": "1.16.0",
+  "rows": [
+    {
+      "Lambda": 5.0,
+      "difference": -0.0019262630431194291,
+      "absolute_error": 0.00023223441210329376,
+      "bound": 0.002026423672846755
+    },
+    {
+      "Lambda": 10.0,
+      "difference": -0.002096567974326207,
+      "absolute_error": 6.192948089651582e-05,
+      "bound": 0.0005066059182116888
+    },
+    {
+      "Lambda": 20.0,
+      "difference": -0.0021427546191635435,
+      "absolute_error": 1.5742836059179366e-05,
+      "bound": 0.0001266514795529222
+    },
+    {
+      "Lambda": 50.0,
+      "difference": -0.0021559667034954516,
+      "absolute_error": 2.5307517272712965e-06,
+      "bound": 2.0264236728467556e-05
+    }
+  ]
+}

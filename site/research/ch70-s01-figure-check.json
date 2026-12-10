@@ -1,0 +1,30 @@
+{
+  "output": "book\\figures\\ch70-s01-quartet.svg",
+  "sha256": "5aaa39e675cb14cead1063e57ceec111b54b851e4e227f2421061ada4bf77bf9",
+  "viewBox": [
+    0,
+    0,
+    980,
+    420
+  ],
+  "rows": [
+    {
+      "source": "xₙ = α⁺₋ₙ/n",
+      "target": "c₋ₙ",
+      "coefficient": "+α₀⁺"
+    },
+    {
+      "source": "b₋ₙ",
+      "target": "yₙ = α⁻₋ₙ",
+      "coefficient": "−α₀⁺"
+    }
+  ],
+  "checks": {
+    "two_quartet_pairs": true,
+    "source_action_signs": [
+      "+alpha0+",
+      "-alpha0+"
+    ],
+    "transverse_families": 24
+  }
+}

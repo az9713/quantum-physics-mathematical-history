@@ -1,0 +1,5 @@
+# Planck 1927 fluctuation reconstruction: independent mathematics review
+
+Bounded PASS for `book/research/corpus-planck-luna-1927-fluctuation-reconstruction.md`, SHA-256 `FA87AB65889F14F107AB0FAB3CF7C848C88291ABC105D7EEC1C23D85A7BCF64D`.
+
+Independently derived the canonical identity, band integral and leading narrow-band density, Planck spectrum derivative, coefficients in the linear/quadratic split, geometric-mode variance, both asymptotic ratios, and the entropy-curvature saddle formula. The successor correctly uses factorizing partition functions, controls the frequency/temperature differentiation and limit order, and distinguishes exact canonical variance from an approximate Gaussian saddle. These conclusions use the manuscript's stated canonical and smoothness assumptions. No claim of a full original-source review: Planck 1927 page images and Einstein 1909 original pages were not personally collated in this pass. The reconstruction is modern, and microscopic correlation mechanisms and historical source-chain collation remain open.

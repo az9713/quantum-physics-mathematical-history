@@ -1,0 +1,186 @@
+{
+  "chapter": "C50",
+  "status": "author draft source audit complete for the two read primary letters; independent review and explicitly assigned calibration/geometry/source-page gaps remain",
+  "records": [
+    {
+      "id": "WS50",
+      "citation": "C. S. Wu and I. Shaknov, “The Angular Correlation of Scattered Annihilation Radiation,” Physical Review 77, no. 1 (1 Jan 1950), 136; DOI 10.1103/PhysRev.77.136. Received 21 Nov 1949.",
+      "source": "ch50-physical-review-77-1-original-issue.pdf (Internet Archive microfilm issue scan; PDF page 140 is original printed p.136); exact page extract and image saved separately.",
+      "inspected": [
+        "original p.136 image and all text",
+        "instrument/source geometry, measurement azimuths and ratios, uncertainty statement, acknowledgments/references; inspected full single printed page",
+        "page reports maximum ideal prediction 2.85 at 82 degrees and source-specific geometry prediction 2.00",
+        "paper cites Wheeler 1946, Pryce-Ward 1947, Snyder-Pasternack-Hornbostel 1948, Bleuler-Bradt 1948, and Hanna 1948; those cited works were not individually read"
+      ],
+      "status": "primary single-page letter visually read; apparatus, original comparison citations, ratio, uncertainty wording and four-azimuth procedure transcribed; singlet/Compton model derived; exact finite-source geometry integral remains un-recomputed",
+      "limitations": "The experiment page was read from an Internet Archive full-issue microfilm-derived scan, not the APS publisher PDF. The source-specific finite geometry calculation is not independently reconstructed. The maximum ideal point model was independently recalculated as 2.835309 at 82 degrees.",
+      "sha256": "d08e705600faec9a20b6210520a1912e8ba0458888f29661ef12a7c33a95da83"
+    },
+    {
+      "id": "WU57",
+      "citation": "C. S. Wu, E. Ambler, R. W. Hayward, D. D. Hoppes, R. P. Hudson, “Experimental Test of Parity Conservation in Beta Decay,” Physical Review 105, no. 4 (15 Feb 1957), opening page 1413 [APS metadata gives start only; issue scan places Wu text on pp. 1413–1414]. DOI 10.1103/PhysRev.105.1413. Received 15 Jan 1957.",
+      "source": "ch50-wu-parity-original.pdf (three consecutive issue pages 1413–1415, obtained from university mirror of Physical Review scan).",
+      "inspected": [
+        "original pp. 1413–1414 contain the Wu et al. main text, figures, measurements, estimates, controls and acknowledgments",
+        "original p. 1415 begins with continuation of Wu et al. footnote 4; the Garwin–Lederman–Weinrich heading follows below",
+        "all three original page images 1413–1415 visually inspected at full scale",
+        "apparatus drawing and text on printed p. 1413",
+        "gamma anisotropy and beta-asymmetry Fig. 2, controls, signed alpha and beta-asymmetry relation on printed p. 1414",
+        "footnote 2 cites Ambler et al. 1953; original scan author list omits Lemmer, publisher metadata lists Lemmer"
+      ],
+      "status": "primary pages 1413–1415 visually read; Wu main text occupies pp. 1413–1414 and footnote 4 continues at the top of p. 1415 before the adjacent article; apparatus, field reversal, warm-up, controls, signed asymmetry, reported polarization and author caveat recorded; exact gamma-to-spin calibration not independently reconstructed",
+      "limitations": "APS metadata identifies opening page 1413 but supplies no ending page. The inspected issue scan supports the cited span 1413–1415 when the continued footnote is included. Gamma calibration inversion and graph digitization are not independently reproduced.",
+      "sha256": "9c60475c26871854c4a22cf81ff22c92dc68b62c07b5a547727b5d9825cb1fef"
+    },
+    {
+      "id": "AMB57-FURTHER",
+      "citation": "E. Ambler, R. W. Hayward, D. D. Hoppes, R. P. Hudson, and C. S. Wu, “Further Experiments on β Decay of Polarized Nuclei,” Physical Review 106, no. 6 (15 Jun 1957), 1361–1363, DOI 10.1103/PhysRev.106.1361. Received 29 Apr 1957.",
+      "source": "APS metadata and DOI page checked; original article pages not yet acquired/visually read.",
+      "inspected": [
+        "APS article metadata, authors, issue date, received date, DOI"
+      ],
+      "status": "APS metadata verified; original primary pages sought but APS harvest returned 401 and PDF endpoint 403; no technical result asserted",
+      "limitations": "APS PDF endpoint returned 403 in this environment.",
+      "sha256": null
+    },
+    {
+      "id": "AMB57-CO",
+      "citation": "E. Ambler, R. W. Hayward, D. D. Hoppes, R. P. Hudson, “Absence of Interference Effects in the β Decay of Polarized 56Co and 58Co Nuclei,” Physical Review 108, no. 2 (15 Oct 1957), 503 ff., DOI 10.1103/PhysRev.108.503. Received 19 Aug 1957.",
+      "source": "APS metadata/DOI page checked; the listed authors do not include Wu; original pages not acquired.",
+      "inspected": [
+        "APS metadata and author list"
+      ],
+      "status": "APS metadata/author list verified; APS harvest returned 401 and PDF endpoint 403; no technical result asserted",
+      "limitations": "Not attributed to Wu; include only where useful for the control/interpretation trail.",
+      "sha256": null
+    },
+    {
+      "id": "LY56",
+      "citation": "T. D. Lee and C. N. Yang, “Question of Parity Conservation in Weak Interactions,” Physical Review 104, no. 1 (1 Oct 1956), 254–258, DOI 10.1103/PhysRev.104.254. Received 22 Jun 1956.",
+      "source": "APS record and original article metadata; original pages not yet visually read.",
+      "inspected": [
+        "title/authors/page start/DOI/receipt date on APS primary record"
+      ],
+      "status": "prerequisite proposal source; original-page read outstanding",
+      "limitations": "Original pages not visually read in C50; cited bibliographically and detailed proposal argument is handled in C49. No additional technical proposition is attributed here.",
+      "sha256": null
+    },
+    {
+      "id": "GAW57",
+      "citation": "R. L. Garwin, L. M. Lederman, M. Weinrich, “Observations of the Failure of Conservation of Parity and Charge Conjugation in Meson Decays: the Magnetic Moment of the Free Muon,” Physical Review 105, 1415 ff. (15 Feb 1957), DOI 10.1103/PhysRev.105.1415.",
+      "source": "Neighboring article visible on the inspected p.1415 scan; APS record exists.",
+      "inspected": [
+        "printed page 1415 heading and first page, used only to identify adjacent independent experiment"
+      ],
+      "status": "original issue page 1415 opening/heading visually read; full technical paper not acquired or read; only its identity as the adjacent independent letter is stated",
+      "limitations": "No claim of causal influence or priority beyond contemporaneous publication.",
+      "sha256": null
+    },
+    {
+      "id": "AMB53",
+      "citation": "E. Ambler, M. A. Grace, H. Halban, N. Kurti, H. Durand, C. E. Johnson, and H. R. Lemmer, “Nuclear polarization of cobalt 60,” Philosophical Magazine 44 (1953), 216–218, DOI 10.1080/14786440208520296; received 2 Jan 1953.",
+      "source": "Publisher bibliographic record checked; cited as footnote 2 on WU57 p.1413. The WU57 footnote list omits Lemmer, while publisher metadata lists seven authors.",
+      "inspected": [
+        "publisher record metadata",
+        "WU57 original p.1413 footnote citation"
+      ],
+      "status": "metadata/source-trail only; original pages not acquired or read",
+      "limitations": "Do not use as a technical derivation or claim that all authors appear in Wu et al. footnote.",
+      "sha256": null
+    },
+    {
+      "id": "ENSDF-60",
+      "citation": "NNDC NuDat/ENSDF, 60Co beta-minus decay (dataset 1925.28 d), evaluated record, NDS 2013 evaluation; dataset cutoff 31 December 2012.",
+      "source": "https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?dsid=60co+bM+decay+%281925.28+d%29&nucleus=60NI",
+      "inspected": [
+        "accessible evaluated-data record and displayed level/branch/gamma lines; not a 1957 source",
+        "5+ parent; 99.88(3)% main branch to 2505.748-keV 4+ level",
+        "1173.228-keV 4+ to 2+ line E2(+M3), mixing ratio -0.0025(22); 1332.492-keV 2+ to 0+ line E2",
+        "same evaluated scheme lists a weak 347.14-keV competing gamma (0.0075(4)%) and nonzero internal conversion; both omitted from the selected dominant-cascade model"
+      ],
+      "status": "modern evaluated source record directly inspected for level scheme and transition data; full cascade calculation below is the chapter author’s explicit pure-E2/allowed-GT model, not the source’s result",
+      "limitations": "The model selects the dominant 1173→1332-keV cascade and omits the 347.14-keV competing branch and internal conversion, as well as the 1173-keV M3 admixture; it does not reconstruct the 1957 calibration.",
+      "sha256": null
+    }
+  ],
+  "unclosed": [
+    "source-specific gamma anisotropy-to-spin-polarization inversion remains open: the new note derives the I=5 Gibbs orientation/alignment moments and a detector-response forward map, but the 1953 cobalt-orientation source pages, cascade coefficients and polar/equatorial acceptance calibration are still needed; P≈0.6 remains the 1957 team's reported estimate, not independently recalculated",
+    "full source-specific Wu–Shaknov finite-volume/source/attenuation integral remains unreconstructed. The new apparatus note derives the symmetric-acceptance inversion and shows the reported 2.00 fixes B/A=1/3, but p.136 does not provide enough geometry/response data to determine the integral uniquely; ideal point-scatter curve is a distinct model",
+    "obtain original full pages for Ambler et al. Phys. Rev. 106, 1361 (1957), if an accessible scan is found; current APS harvest is 401 and APS PDF is 403",
+    "obtain original full pages for Ambler et al. Phys. Rev. 108, 503 (1957), if an accessible scan is found; current APS harvest is 401 and APS PDF is 403",
+    "original Lee–Yang pages are outside this chapter’s inspected source set and remain linked to C49 rather than restated as read",
+    "the original Wu graph was viewed but not point-digitized; retaining it as a source observation is deliberate because the available scan does not support justified numerical extraction"
+  ],
+  "apparatus_reconstruction": {
+    "note": "ch50-apparatus-reconstruction.md",
+    "script": "ch50-apparatus-check.py",
+    "result": "ch50-apparatus-check.json",
+    "conclusion": "For equal unpolarized acceptance, R=2.00 implies B/A=1/3. Two explicit distinct strictly positive normalized angular response densities give that same moment, proving that this single contrast does not identify an acceptance distribution. The apparatus-specific integral cannot be uniquely recomputed from the single inspected page because position distributions, attenuation paths, response functions and detailed acceptance are not tabulated.",
+    "scope": "Exact forward functional under stated symmetry, exact contrast inversion, and constructive non-identifiability proof; no fit to the original apparatus and no claim to reproduce the authors' integration."
+  },
+  "gamma_calibration_model": {
+    "note": "ch50-gamma-calibration.md",
+    "script": "ch50-gamma-calibration-check.py",
+    "result": "ch50-gamma-calibration-check.json",
+    "conclusion": "For the finite I=5 Gibbs ensemble, vector orientation is odd under x reversal while the explicit even spin moments q2 and q4 are even. A parity-conserving, azimuth-averaged gamma response therefore leaves the orientation sign ambiguous; detector and cascade coefficients are required to infer magnitude.",
+    "scope": "Finite-spin identities, detector-response model, and a separate executed modern-source pure-E2 cascade illustration; no historical polarization recalibration asserted."
+  },
+  "review_status": "Prior ED525 cascade model passed bounded Terra36 review; separately reviewed M3 trace-distance theorem is integrated at successor 55927ECE. Current exact-hash author checks pass; integrated successor re-review pending. Historical gamma calibration, detector acceptance and other omitted physical channels stay open.",
+  "candidate_html": {
+    "path": "book/chapters/ch50.html",
+    "sha256": "55927ece138603fc8022e0af2533229fb0e1f93f0cb7076da5077b547147ea89",
+    "bytes": 59608
+  },
+  "integration_record": {
+    "predecessor_html_sha256": "82ea283f6de5d49417cd0c6181ebfab53b0f3835c3c98f3ca0caf5bec778d871",
+    "successor_html_sha256": "3f68983cdce0fa23af9c2da9c26cacea863699ba2c6bb85f4eaa881f7c3afcc1",
+    "exact_unified_diff": "ch50-apparatus-integration.diff",
+    "predecessor_snapshot": "ch50-apparatus-integration-predecessor.html",
+    "scope": "Integrated forward-acceptance functional and constructive non-identifiability proof; did not reconstruct the original apparatus integral.",
+    "review_status": "Awaiting independent Terra math/source and reader/print checks."
+  },
+  "gamma_cascade_model": {
+    "source_record": "ENSDF-60",
+    "proof": "ch50-gamma-cascade-proof.md",
+    "script": "ch50-gamma-cascade.py",
+    "computed_data": "ch50-gamma-cascade.csv",
+    "check": "ch50-gamma-cascade-check.json",
+    "figure": "ch50-figure-gamma-cascade.svg",
+    "conclusion": "Explicit finite-spin allowed-GT then E2-dominant 4→2→0 cascade trace. The two ideal pure-E2 line distributions agree and equal the derived rank-2/rank-4 expression. This is a forward model under stated approximations, not a reconstruction of P≈0.6 or the 1957 detector calibration.",
+    "scope": "Modern ENSDF level scheme; selected dominant cascade only; omitted 0.12% beta branch, 347.14-keV competing gamma, internal conversion and small 1173-keV M3 component; ideal point-direction ratio; detector acceptance and historical calibration remain open.",
+    "outputs": {
+      "ch50-gamma-cascade.py": {
+        "sha256": "10eea1222dfb43087746c20c4b844ab368e21f7369a2143e81e994c3fc70170b",
+        "bytes": 10127
+      },
+      "ch50-gamma-cascade.csv": {
+        "sha256": "3d2bc9136a6821e3af60d02622d5320171e85938d8d30b699302c6c5c878d6df",
+        "bytes": 11777
+      },
+      "ch50-figure-gamma-cascade.svg": {
+        "sha256": "711283b89d33d263f9622b46ecd245a39e531606d6f3b703132d318ff5f3026f",
+        "bytes": 72050
+      },
+      "ch50-figure-gamma-cascade.png": {
+        "sha256": "8f774b0f9d6e0ef129a90ba1c1f22d34bcc7478b1a51e820d408b3a96c495c42",
+        "bytes": 149979
+      }
+    },
+    "chapter_html_sha256": "55927ece138603fc8022e0af2533229fb0e1f93f0cb7076da5077b547147ea89",
+    "integration_diff": "ch50-gamma-cascade-integration.diff",
+    "predecessor_html": "ch50-gamma-response-predecessor.html",
+    "multipole_mixing_bound": "ch50-gamma-m3-bound.md; standalone proof passed Terra36. Conditional on δ=A(M3)/A(E2) and normalized orthogonal multipole isometries; event-probability trace-distance bound only, finite-aperture ratios require a lower denominator bound. Integrated proof now appears in the C50 HTML successor.",
+    "multipole_mixing_bound_note": "ch50-gamma-m3-bound.md",
+    "m3_integration_diff": "ch50-gamma-m3-integration.diff",
+    "m3_predecessor_html": "ch50-gamma-cascade-predecessor-ed525.html"
+  },
+  "gamma_cascade_integration": {
+    "predecessor_sha256": "3f68983cdce0fa23af9c2da9c26cacea863699ba2c6bb85f4eaa881f7c3afcc1",
+    "successor_sha256": "55927ece138603fc8022e0af2533229fb0e1f93f0cb7076da5077b547147ea89",
+    "diff": "ch50-gamma-cascade-integration.diff",
+    "diff_sha256": "bb01e29a58c578fc244cf106816c0415d621bcc50658ef3cd21839e5b9e071be",
+    "scope": "Stepwise selected dominant cascade forward model from modern evaluated data; pure-E2 approximation; no historical calibration or detector integral reconstruction.",
+    "m3_bound_predecessor_sha256": "ed525313a9e396a3de70088e00c9679c15096e87be0c6934e1b5c31b800229d4",
+    "m3_bound_diff_sha256": "33ca14cf2f8175f3d64ac35e1f2fe6d8e6daf2ddda3956d154afd71abeea7f60"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "scope": "Local reference/fragment validity, rendered math, document fit, images, print state; no independent science claim",
+  "documents": [
+    {
+      "document": "chapters/ch61.html",
+      "sha256": "32f75fb87e46e52180759a41bd867ade8e0ee55c879e9cc659da6d214d0feb37",
+      "broken_local_links": [],
+      "duplicate_ids": [],
+      "viewports": [
+        {
+          "documentWidth": 1440,
+          "mathCount": 788,
+          "mathErrors": [],
+          "redMathNodes": [],
+          "failedImages": [],
+          "viewport": 1440,
+          "pageErrors": [],
+          "printState": {
+            "count": 0
+          }
+        },
+        {
+          "documentWidth": 390,
+          "mathCount": 788,
+          "mathErrors": [],
+          "redMathNodes": [],
+          "failedImages": [],
+          "viewport": 390,
+          "pageErrors": [],
+          "printState": {
+            "count": 0
+          }
+        }
+      ]
+    },
+    {
+      "document": "bridges/ch61-causal-proof.html",
+      "sha256": "a0f54fc2c15623276058dfc55de896c7f55b612939742f1948b6cdf66b912a83",
+      "broken_local_links": [],
+      "duplicate_ids": [],
+      "viewports": [
+        {
+          "documentWidth": 1440,
+          "mathCount": 0,
+          "mathErrors": [],
+          "redMathNodes": [],
+          "failedImages": [],
+          "viewport": 1440,
+          "pageErrors": [],
+          "printState": {
+            "count": 0
+          }
+        },
+        {
+          "documentWidth": 390,
+          "mathCount": 0,
+          "mathErrors": [],
+          "redMathNodes": [],
+          "failedImages": [],
+          "viewport": 390,
+          "pageErrors": [],
+          "printState": {
+            "count": 0
+          }
+        }
+      ]
+    }
+  ]
+}

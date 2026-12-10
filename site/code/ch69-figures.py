@@ -1,0 +1,7 @@
+import numpy as np, matplotlib, matplotlib.pyplot as plt, json,hashlib,platform
+from pathlib import Path
+b=Path(__file__).resolve().parents[1]; x=np.linspace(1.001,5,600); f=1-1/x; k=12/x**6; pot=f/x**3
+plt.style.use('dark_background');fig,ax=plt.subplots(1,2,figsize=(10.8,4));ax[0].plot(x,f,label=r'$f=1-1/x$',color='#75d1eb');ax[0].plot(x,k/12,label=r'$K r_s^4/12=x^{-6}$',color='#f4bc70');ax[0].set(xlabel=r'areal radius $x=r/r_s$',ylabel='dimensionless value',title='Metric factor and invariant curvature');ax[0].legend();ax[1].plot(x,pot,color='#75d1eb');ax[1].scatter([4/3],[27/256],color='#f4bc70',label=r'maximum: $x=4/3$');ax[1].set(xlabel=r'areal radius $x=r/r_s$',ylabel=r'$r_s^2 V_0$',title='Massless scalar, $\ell=0$');ax[1].legend();fig.tight_layout();files=[]
+for ext in ('svg','png'):
+ p=b/'figures'/('ch69-geometry.'+ext);fig.savefig(p,dpi=160);files.append({'name':p.name,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})
+out={'domain':'1.001 <= r/r_s <= 5, 600 samples','definitions':['f=1-1/x','K r_s^4=12/x^6','r_s^2 V0=(1-1/x)/x^3'],'analytic_max':{'x':4/3,'value':27/256},'numerical_grid_max':{'x':float(x[np.argmax(pot)]),'value':float(max(pot))},'model':'Schwarzschild exterior, c=hbar=1; not observational data','python':platform.python_version(),'numpy':np.__version__,'matplotlib':matplotlib.__version__,'files':files};(b/'research'/'ch69-figure-data.json').write_text(json.dumps(out,indent=2));print(json.dumps(out,indent=2))

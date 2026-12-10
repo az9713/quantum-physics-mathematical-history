@@ -1,0 +1,51 @@
+{
+  "id": "C35",
+  "number": 35,
+  "part": "III",
+  "title": "Lee and Yang: zeros, phase transitions and exact magnetization",
+  "era": "1952 onward",
+  "scientists": [
+    "lee",
+    "yang"
+  ],
+  "prerequisites": [
+    "C10",
+    "C22",
+    "C28"
+  ],
+  "status": "authoring_in_parallel",
+  "purpose": "Lee and Yang: zeros, phase transitions and exact magnetization",
+  "sections": [
+    {
+      "id": "35.1",
+      "title": "Finite partition functions",
+      "task": "Locate zeros and distinguish finite analyticity."
+    },
+    {
+      "id": "35.2",
+      "title": "Lee–Yang results",
+      "task": "State and prove the chosen circle-theorem version."
+    },
+    {
+      "id": "35.3",
+      "title": "Thermodynamic singularity",
+      "task": "Derive the limiting mechanism."
+    },
+    {
+      "id": "35.4",
+      "title": "Yang's Ising result",
+      "task": "Reconstruct the exact magnetization argument and its prerequisites."
+    }
+  ],
+  "result_target": "For a finite Ising graph with nonnegative pair couplings J_ij≥0 and a uniform complex magnetic-field variable z=exp(-2βh), the zeros of the field polynomial lie on |z|=1; prove the selected finite-graph circle theorem. Separately reconstruct Yang's zero-field spontaneous magnetization for the infinite square-lattice nearest-neighbor model.",
+  "result_status": "planned_proof_or_explicit_status_reconstruction_not_yet_verified",
+  "historical_source_task": "Separate joint zero theory from Yang's single-author calculation and audit original priority.",
+  "source_status": "primary_source_audit_required_before_drafting",
+  "visual_task": "Select exact diagrams or computed plots exposing the result's mechanism; define quantities and source data before generation.",
+  "exercise_policy": "All additional exercises have full worked solutions; no core proof delegated.",
+  "length_budget": "Unbounded; follows proof obligations.",
+  "bridge_prerequisites": [
+    "B02",
+    "B07"
+  ]
+}

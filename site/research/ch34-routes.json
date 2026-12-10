@@ -1,0 +1,163 @@
+[
+  {
+    "url": "https://chimera.roma1.infn.it/ENZO/SISDIS/PAPERS/",
+    "error": "HTTPSConnectionPool(host='chimera.roma1.infn.it', port=443): Max retries exceeded with url: /ENZO/SISDIS/PAPERS/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000018B3E934690>, 'Connection to chimera.roma1.infn.it timed out. (connect timeout=16)'))"
+  },
+  {
+    "url": "https://chimera.roma1.infn.it/ENZO/SISDIS/",
+    "error": "HTTPSConnectionPool(host='chimera.roma1.infn.it', port=443): Max retries exceeded with url: /ENZO/SISDIS/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000018B3E935F90>, 'Connection to chimera.roma1.infn.it timed out. (connect timeout=16)'))"
+  },
+  {
+    "name": "skacademia",
+    "url": "https://www.academia.edu/13059496/Solvable_Model_of_a_Spin_Glass",
+    "status": 403,
+    "size": 5208,
+    "title": "<title>Just a moment...</title>",
+    "links": []
+  },
+  {
+    "name": "iop",
+    "url": "https://iopscience.iop.org/article/10.1088/0305-4608/5/5/017",
+    "status": 403,
+    "size": 5216,
+    "title": "<title>Just a moment...</title>",
+    "links": []
+  },
+  {
+    "name": "eden",
+    "url": "https://www.tcm.phy.cam.ac.uk/~mw141/Edwards_pubs_08.pdf",
+    "status": 404,
+    "size": 12994,
+    "title": "<title>Page not Found</title>",
+    "links": []
+  },
+  {
+    "name": "ea75view",
+    "url": "https://www.scribd.com/document/962490056/Edwards-1975",
+    "status": 200,
+    "size": 1189812,
+    "title": "<title>Spin Glass Theory Explained | PDF | Ferromagnetism | Physics</title>",
+    "links": [
+      "mailto:?subject=Read Edwards 1975 on Scribd&body=I’m reading Edwards 1975 on Scribd: https%3A%2F%2Fwww.scribd.com%2Fdocument%2F962490056%2FEdwards-1975"
+    ]
+  },
+  {
+    "url": "https://chimera.roma1.infn.it/ENZO/SISDIS/PAPERS/sherrington_kirkpatrick_prb_17_1978_4384.pdf",
+    "error": "HTTPSConnectionPool(host='chimera.roma1.infn.it', port=443): Max retries exceeded with url: /ENZO/SISDIS/PAPERS/sherrington_kirkpatrick_prb_17_1978_4384.pdf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000018B3E936D50>, 'Connection to chimera.roma1.infn.it timed out. (connect timeout=16)'))"
+  },
+  {
+    "name": "ea75i",
+    "url": "https://archive.org/metadata/sim_journal-of-physics-f-metal-physics_1975-05_5_5",
+    "status": 200,
+    "size": 2,
+    "oa": null,
+    "pdf": [],
+    "urls": []
+  },
+  {
+    "name": "sk75i",
+    "url": "https://archive.org/metadata/sim_physical-review-letters_1975-12-29_35_26",
+    "status": 200,
+    "size": 2,
+    "oa": null,
+    "pdf": [],
+    "urls": []
+  },
+  {
+    "name": "ea76i",
+    "url": "https://archive.org/metadata/sim_journal-of-physics-f-metal-physics_1976-10_6_10",
+    "status": 200,
+    "size": 2,
+    "oa": null,
+    "pdf": [],
+    "urls": []
+  },
+  {
+    "name": "ea75o",
+    "url": "https://api.openalex.org/works/https://doi.org/10.1088/0305-4608/5/5/017",
+    "status": 200,
+    "size": 13945,
+    "oa": {
+      "is_oa": true,
+      "oa_status": "bronze",
+      "oa_url": "https://iopscience.iop.org/article/10.1088/0305-4608/5/5/017/pdf",
+      "any_repository_has_fulltext": false
+    },
+    "pdf": [],
+    "urls": [
+      "https://iopscience.iop.org/article/10.1088/0305-4608/5/5/017/pdf"
+    ]
+  },
+  {
+    "name": "ea76o",
+    "url": "https://api.openalex.org/works/https://doi.org/10.1088/0305-4608/6/10/022",
+    "status": 200,
+    "size": 11767,
+    "oa": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+    },
+    "pdf": [],
+    "urls": [
+      null
+    ]
+  },
+  {
+    "name": "sk75aps",
+    "url": "https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.35.1792",
+    "status": 403,
+    "size": 173689,
+    "title": "<title>Checking your browser | American Physical Society</title>",
+    "links": []
+  },
+  {
+    "name": "ks78aps",
+    "url": "https://journals.aps.org/prb/pdf/10.1103/PhysRevB.17.4384",
+    "status": 403,
+    "size": 173681,
+    "title": "<title>Checking your browser | American Physical Society</title>",
+    "links": []
+  },
+  {
+    "name": "ap78aps",
+    "url": "https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.40.903",
+    "status": 403,
+    "size": 173690,
+    "title": "<title>Checking your browser | American Physical Society</title>",
+    "links": []
+  },
+  {
+    "name": "gaugeaps",
+    "url": "https://journals.aps.org/prb/pdf/10.1103/PhysRevB.18.4875",
+    "status": 403,
+    "size": 173680,
+    "title": "<title>Checking your browser | American Physical Society</title>",
+    "links": []
+  },
+  {
+    "name": "pari79aps",
+    "url": "https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.43.1754",
+    "status": 403,
+    "size": 173695,
+    "title": "<title>Checking your browser | American Physical Society</title>",
+    "links": []
+  },
+  {
+    "name": "pari83aps",
+    "url": "https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.50.1946",
+    "status": 403,
+    "size": 173695,
+    "title": "<title>Checking your browser | American Physical Society</title>",
+    "links": []
+  },
+  {
+    "name": "pari84aps",
+    "url": "https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.52.1156",
+    "status": 403,
+    "size": 173697,
+    "title": "<title>Checking your browser | American Physical Society</title>",
+    "links": []
+  }
+]

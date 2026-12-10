@@ -1,0 +1,91 @@
+{
+  "url": "[local-preview]/book/lives/jordan.html",
+  "browser": "Playwright Chromium headless",
+  "page_errors": [],
+  "failed_requests": [],
+  "http_status": 200,
+  "desktop_1440": {
+    "viewport": 1440,
+    "document": 1440,
+    "body": 1440,
+    "paragraphs": 43,
+    "imageElements": 0,
+    "title": "Pascual Jordan — a documented life",
+    "brokenFragments": [],
+    "localTargets": [
+      "../index.html",
+      "../chapters/ch11.html",
+      "../chapters/ch12.html",
+      "../chapters/ch12.html",
+      "../chapters/ch29.html",
+      "../chapters/ch42.html",
+      "../chapters/ch29.html",
+      "../chapters/ch45.html",
+      "../chapters/ch11.html",
+      "../chapters/ch12.html",
+      "../chapters/ch29.html",
+      "../chapters/ch42.html",
+      "../chapters/ch45.html"
+    ]
+  },
+  "desktop_no_horizontal_overflow": true,
+  "desktop_local_link_responses": [
+    {
+      "url": "[local-preview]/book/index.html",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "[local-preview]/book/chapters/ch11.html",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "[local-preview]/book/chapters/ch12.html",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "[local-preview]/book/chapters/ch29.html",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "[local-preview]/book/chapters/ch42.html",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "url": "[local-preview]/book/chapters/ch45.html",
+      "status": 200,
+      "ok": true
+    }
+  ],
+  "sources_nav_hash": "#sources",
+  "mobile_390": {
+    "viewport": 390,
+    "document": 390,
+    "body": 390,
+    "tableScrollerWidth": 354,
+    "tableScrollWidth": 760,
+    "tableScrollsInternally": true,
+    "imageElements": 0
+  },
+  "mobile_no_page_overflow": true,
+  "print_styles": {
+    "rootColorScheme": "light",
+    "rootBackground": "rgb(255, 255, 255)",
+    "bodyBackground": "rgb(255, 255, 255)",
+    "bodyColor": "rgb(17, 17, 17)"
+  },
+  "print": {
+    "format": "Letter",
+    "pages": 14,
+    "text_chars": 38292
+  },
+  "print_review_pages": {
+    "life-jordan-check-print-family-claim.png": 11
+  },
+  "print_first_page_text": "A DOCUMENTED LIFE · 1902–1980\nPascual Jordan\nPascual Jordan helped turn Heisenberg’s difficult new quantum rules into matrix\nmechanics, then spent years trying to persuade a Nazi government to fund science by\nshowing how it could serve war. The same physicist whose papers were attacked by\nracial ideologues joined the Nazi Party, served in the SA, w",
+  "print_last_page_text": "list: Bundestag member index.\n16. German Bundestag, plenary session 31, 13 June 1958, official protocol PDF, printed p. 1729. The cited\npassage is spoken by another member about Jordan’s published position. It is not attributed to Jordan as\nhis own speech.\nChapter 11 — C11 · Chapter 12 — C12 · Chapter 29 — C29 · Chapter 42 — C42 · Chapter 45 — C45\n"
+}

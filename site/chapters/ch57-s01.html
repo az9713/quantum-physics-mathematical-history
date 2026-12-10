@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>57.S01. First-order flavor mass operators: completeness and limits</title>
+<link rel="stylesheet" href="../book.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],tags:'ams'},svg:{fontCache:'global'}};</script>
+<script defer src="../vendor/mathjax-3.2.2-tex-mml-svg.js"></script>
+<style>
+@page{size:A4;margin:14mm}
+@media print{:root{color-scheme:light}html,body{background:#fff!important;color:#111!important;height:auto!important;min-height:0!important}main{margin:0!important;height:auto!important;min-height:0!important}figure,.prop,.proof{break-inside:avoid} details{break-inside:auto!important;page-break-inside:auto!important}}
+figure img{display:block;width:100%;height:auto;min-width:0}
+figure{margin:1.4rem 0}
+figcaption:before{content:none}
+.equation{max-width:100%;overflow-x:auto;overflow-y:hidden}
+.table-scroll{max-width:100%;overflow-x:auto}
+figcaption{line-height:1.55}
+</style>
+
+<!-- CHAPTER-NAV:head:BEGIN -->
+<link rel="stylesheet" href="../chapter-navigation.css">
+<!-- CHAPTER-NAV:head:END -->
+</head>
+<body><main>
+<!-- CHAPTER-NAV:top:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, beginning"><a rel="prev" href="ch57.html">Previous · Chapter 57: Gell-Mann: strangeness, flavor symmetry and the Eightfold Way</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-index" href="ch57.html">Parent: chapter 57</a><a class="chapter-nav-next" rel="next" href="ch58.html">Next · Chapter 58: Zweig and Gell-Mann: constituents before a complete dynamical theory</a></nav>
+<!-- CHAPTER-NAV:top:END -->
+
+<div class="eyebrow">Part VII · Quarks, electroweak theory and QCD · Chapter 57 supplement</div>
+<h1>When are first-order flavor mass formulas complete?</h1>
+<p class="lead">A mass relation can fit a symmetry-breaking ansatz without exhausting the allowed operators. Here we count every first-order \(SU(3)\) octet operator on the baryon octet and decuplet, prove the multiplicities, and derive exactly which mass relations follow. We then separate strong isospin limits from electromagnetic corrections and neutral-state mixing.</p>
+<nav><a href="../index.html">Book home</a><a href="ch57.html">Chapter 57</a><a href="#contents">Contents</a><a href="#sources">Sources</a></nav>
+<p class="small">This is a separate mathematical supplement to the held C57 manuscript. It does not change that chapter. Historical page access and notation boundaries are listed at the end.</p>
+<div class="toc" id="contents"><strong>Contents</strong><ol>
+<li><a href="#question">The completeness question</a></li>
+<li><a href="#tensor">A trace-free tensor decomposition</a></li>
+<li><a href="#multiplicities">Wigner–Eckart multiplicities</a></li>
+<li><a href="#strong">Complete strong first-order mass patterns</a></li>
+<li><a href="#breaking">Electromagnetism, isospin breaking and mixing</a></li>
+<li><a href="#mesons">The distinct pseudoscalar mass-squared model</a></li>
+<li><a href="#problems">Worked checks with complete solutions</a></li>
+<li><a href="#sources">Sources and scope limits</a></li>
+</ol></div>
+
+<h2 id="question">57.S01.1 The completeness question</h2>
+<p>Chapter 57 derives the baryon-octet Gell-Mann–Okubo (GMO) relation from two displayed covariant maps and derives decuplet equal spacing from a one-body summed-generator model. Those arguments are correct within their stated ansätze. The question here is stronger: if the only first-order flavor-breaking source is an \(SU(3)\) octet, are those maps and that decuplet pattern the entire allowed operator space?</p>
+<p>We answer that question for the finite-dimensional representations used in Chapter 57. Let \(G=SU(3)\), \(V=\mathbb C^3\) be its defining representation, \(\bar V\) its conjugate, \(8\cong\mathfrak{sl}_3(\mathbb C)\) its adjoint representation, and \(10=\operatorname{Sym}^3V\). The strong first-order source is an abstract spurion \(X\in8\): it is first allowed to transform under \(G\), which classifies covariant couplings, and is then fixed to its physical value. In the isospin-symmetric strong model that value is proportional to
+\[
+X_8=\lambda_8=\frac1{\sqrt3}\operatorname{diag}(1,1,-2),
+\qquad I_3(X_8)=0,\quad Y(X_8)=0.
+\tag{57.S01.1}
+\]</p>
+<p>Use C57's additive convention \(S(s)=-1\), \(S(\bar s)=+1\), \(Y=B+S\), and \(Q/e=I_3+Y/2\). This is modern notation for the model; the 1961 source's historical “unitary spin” wording is quoted separately below. For baryons the operator is a mass matrix, with coefficients of mass dimension one. For pseudoscalar mesons it is a mass-squared matrix, with coefficients of mass dimension two. These are separate model statements. We assume finite-dimensional complex \(SU(3)\) representations, linear order in the selected spurion, and no electromagnetic insertion until <a href="#breaking">§57.S01.5</a>. Higher powers of \(X\), additional source representations, and measured mass fits are not part of the theorem.</p>
+<div class="notice"><strong>Historical source and modern proof.</strong> On printed p.22 of the 1961 CTSL-20 report, Gell-Mann assumes that baryon mass differences transform like the eighth unitary-spin component, names the two matrices \(F_8,D_8\), writes Eq. \(4.8\), and cautions that there is no particular reason to expect the analogous meson sum rule. The representation proof below is a modern reconstruction of the completeness implicit in the two octet couplings; it is not a proof attributed to that page. See the inspected page in the <a href="../research/ch57-s01-source-ledger.md">source ledger</a>.</div>
+
+<h2 id="tensor">57.S01.2 A trace-free tensor decomposition</h2>
+<p>We need two endomorphism decompositions. The first is \(8\otimes8=\operatorname{End}(8)\); the second is \(\bar{10}\otimes10=\operatorname{End}(10)\). Rather than guess the number of octet couplings from a physical ansatz, we construct these spaces and count their irreducible components.</p>
+<h3>Lemma: trace-free symmetric tensors</h3>
+<p>Represent \(\operatorname{Sym}^pV\otimes\operatorname{Sym}^q\bar V\) by polynomials homogeneous of degree \(p\) in \(x_1,x_2,x_3\) and degree \(q\) in \(y_1,y_2,y_3\). The invariant contraction is
+\[
+C=\sum_{i=1}^3\frac{\partial^2}{\partial x_i\partial y_i},
+\qquad r=\sum_{i=1}^3x_i y_i.
+\tag{57.S01.2}
+\]
+In the Fischer inner product, \(C^*\) is multiplication by \(r\). A polynomial ring has no zero divisors, so \(f\mapsto rf\) is injective. In finite dimensions, the adjoint of an injective map is onto; therefore \(C\) is onto. Its kernel \(\mathcal H_{p,q}=\ker C\) has dimension
+\[
+\begin{aligned}
+\dim\mathcal H_{p,q}
+&=\binom{p+2}{2}\binom{q+2}{2}-\binom{p+1}{2}\binom{q+1}{2}\\
+&=\frac{(p+1)(q+1)(p+q+2)}2.
+\end{aligned}
+\tag{57.S01.3}
+\]</p>
+<p>For \(p=0\) or \(q=0\), the target bidegree of \(C\) is defined as zero; when \(p,q\ge1\), the adjoint-injectivity argument proves surjectivity onto bidegree \((p-1,q-1)\). We prove irreducibility of \(\mathcal H_{p,q}\) directly. On the polynomial representation, the positive-root generators act as \(E_{12}=x_1\partial_{x_2}-y_2\partial_{y_1}\), \(E_{13}=x_1\partial_{x_3}-y_3\partial_{y_1}\), and \(E_{23}=x_2\partial_{x_3}-y_3\partial_{y_2}\). Each \(E_{ij}\) is nilpotent on a fixed bidegree, so its exponential is a finite sum; being killed by all three operators is equivalent to invariance under these three flows. They preserve \(r=\sum_i x_i y_i\), \(x_1\), and \(y_3\). On the dense open set \(x_1y_3\ne0\), first flow along \(E_{12}\) to set \(x_2=0\), then along \(E_{13}\) to set \(x_3=0\), then along \(E_{23}\) to set \(y_2=0\); the last step leaves \(x_3\) unchanged because \(x_2=0\). The remaining coordinates are \((x_1,0,0;r/x_1,0,y_3)\), since \(r\) is preserved. On this slice \(x_1,y_3\) can be any nonzero values and \(r\) is arbitrary, so these three invariants are algebraically independent. Every highest polynomial is therefore determined on the dense open set by a Laurent polynomial in \(x_1\) and polynomial in \(y_3,r\).</p>
+<p>If such a polynomial is homogeneous of bidegree \((p,q)\), that expression has the form \(f=\sum_{k=0}^{q}c_kx_1^{p-k}y_3^{q-k}r^k\): each factor \(r\) contributes one degree in each set of variables, and the exponents of \(y_3\) cannot be negative because the canonical restriction of the original polynomial is polynomial in \(y_3\). If the largest index with \(c_k\ne0\) were \(k>p\), multiply by \(x_1^{k-p}\) and set \(x_1=0\). Since \(f\) is a polynomial, the result must vanish there; terms with smaller index also vanish, while the largest term gives \(c_k y_3^{q-k}(x_2y_2+x_3y_3)^k\), a nonzero polynomial. Contradiction. Thus \(0\le k\le\min(p,q)\), and these monomials form the full highest-vector space in bidegree \((p,q)\).</p>
+<p>For any bihomogeneous \(f\) of degrees \((a,b)\), expand the product derivatives and use Euler's identities to obtain \(C(rf)=(3+a+b)f+rCf\). For \(g=x_1^a y_3^b\), direct differentiation gives \(Cg=0\). Applying the product identity successively to \(r^{j-1}g\), whose bidegree is \((a+j-1,b+j-1)\), contributes the coefficient \(3+a+b+2(j-1)\) at step \(j\). Summing these coefficients for \(j=1,\ldots,k\) gives
+\[
+C(r^k g)=k(3+a+b+k-1)r^{k-1}g.
+\]
+Set \(a=p-k\), \(b=q-k\). For \(h_k=x_1^{p-k}y_3^{q-k}r^k\), this becomes
+\[
+Ch_k=k(p+q-k+2)x_1^{p-k}y_3^{q-k}r^{k-1}.
+\tag{57.S01.4}
+\]
+Every coefficient for \(k\ge1\) is nonzero, so the only highest vector in \(\ker C\) is \(h_0=x_1^p y_3^q\), of Dynkin labels \((p,q)\).</p>
+<p>Average a Hermitian inner product over compact \(SU(3)\); then the orthogonal complement of any invariant subspace is invariant, and \(\mathcal H_{p,q}\) decomposes as an orthogonal sum of irreducibles. In any nonzero summand, decompose into Cartan weights and choose an eigenvector of maximal eigenvalue for \(H=\operatorname{diag}(1,0,-1)\). Since \([H,E_{12}]=E_{12}\) and \([H,E_{23}]=E_{23}\), both simple raising operators must annihilate it; so does \(E_{13}=[E_{12},E_{23}]\). Each irreducible summand would therefore contribute a line among the highest vectors just computed. The harmonic kernel has only the line \(h_0=x_1^p y_3^q\), so it cannot contain two irreducible summands. Thus \(\mathcal H_{p,q}\) is irreducible, with highest weight \((p,q)\).</p>
+<p>Since \(C^*\) is multiplication by \(r\), its image is the orthogonal complement of \(\ker C\). The irreducibility just proved and rank formula (57.S01.3) give the direct sum
+\[
+\operatorname{Sym}^pV\otimes\operatorname{Sym}^q\bar V
+=\mathcal H_{p,q}\oplus r\bigl(\operatorname{Sym}^{p-1}V\otimes\operatorname{Sym}^{q-1}\bar V\bigr).
+\tag{57.S01.5}
+\]</p>
+<p>For \(p=q=n\), this recursion gives one copy each of highest weights \((n,n),(n-1,n-1),\ldots,(0,0)\). Their dimensions are \((n+1)^3,n^3,\ldots,1\). In particular, because \(8\cong\mathcal H_{1,1}\),
+\[
+\begin{aligned}
+6\otimes\bar6
+&=\operatorname{Sym}^2V\otimes\operatorname{Sym}^2\bar V\\
+&=\mathcal H_{2,2}\oplus\mathcal H_{1,1}\oplus\mathcal H_{0,0}
+=27\oplus8\oplus1,
+\end{aligned}
+\tag{57.S01.6}
+\]
+and, since \(10=\operatorname{Sym}^3V\),
+\[
+\bar{10}\otimes10
+=\operatorname{Sym}^3\bar V\otimes\operatorname{Sym}^3V
+=64\oplus27\oplus8\oplus1.
+\tag{57.S01.7}
+\]</p>
+<p>The dimensions check independently: \(36=27+8+1\) and \(100=64+27+8+1\). This trace construction proves the single-octet multiplicity inside \(\bar{10}\otimes10\); it is not merely a dimension guess.</p>
+
+<h3>Decomposing \(8\otimes8\)</h3>
+<p>We derive the adjoint square from tensor regrouping. The exchange operator on \(V\otimes V\) gives
+\[
+V\otimes V=\operatorname{Sym}^2V\oplus\Lambda^2V=6\oplus\bar3.
+\tag{57.S01.8}
+\]
+The epsilon map identifies \(\Lambda^2V\) with \(\bar V\). By the trace-free tensor lemma, \(\operatorname{Sym}^2V=\mathcal H_{2,0}\) is the irreducible \((2,0)\), of dimension six. The symmetric subspace \(V\otimes6\) can be isolated inside \(V^{\otimes3}\): the antisymmetric-first-pair subspace is \(\Lambda^2V\otimes V\cong\bar3\otimes3=1\oplus8\), while the already-proved C57 decomposition is \(V^{\otimes3}=10\oplus8\oplus8\oplus1\). Complete reducibility lets us cancel those common direct summands, leaving
+\[
+6\otimes3=V\otimes6=10\oplus8,
+\qquad
+\bar3\otimes\bar6=\bar{10}\oplus8.
+\tag{57.S01.9}
+\]</p>
+<p>Now group the four factors of \((V\otimes\bar V)\otimes(V\otimes\bar V)\) in two ways. Chapter 57 proved \(V\otimes\bar V=1\oplus8\). First grouping gives
+\[
+(1\oplus8)\otimes(1\oplus8)
+=(1\oplus8)\oplus(1\oplus8)\oplus(8\otimes8).
+\tag{57.S01.10}
+\]
+The alternate grouping uses \(V\otimes V=6\oplus\bar3\) and its conjugate:
+\[
+\begin{aligned}
+(6\oplus\bar3)\otimes(\bar6\oplus3)
+&=(6\otimes\bar6)\oplus(6\otimes3)\\
+&\quad\oplus(\bar3\otimes\bar6)\oplus(\bar3\otimes3)\\
+&=(27\oplus8\oplus1)\oplus(10\oplus8)\\
+&\quad\oplus(\bar{10}\oplus8)\oplus(1\oplus8).
+\end{aligned}
+\tag{57.S01.11}
+\]</p>
+<p>Both lines are decompositions of the same representation. Since finite-dimensional \(SU(3)\) representations are completely reducible, their irreducible multiplicities are unique: applying \(\operatorname{Hom}(U,\cdot)\) to an irreducible \(U\) counts its copies by Schur's lemma (proved in §57.S01.3). Cancel the common \(1\oplus2\cdot8\) summands in (57.S01.10)–(57.S01.11). The result is
+\[
+8\otimes8=1\oplus8_s\oplus8_a\oplus10\oplus\bar{10}\oplus27.
+\tag{57.S01.12}
+\]</p>
+<p>The exchange labels follow from explicit maps and dimensions. The trace pairing \(\operatorname{tr}(AB)\) places the unique singlet in \(\operatorname{Sym}^2 8\). The maps \(D_X(B)\) and \(F_X(B)\) below are symmetric and antisymmetric under swapping their two octet inputs, respectively, so one octet copy lies in each sector. The symmetric and exterior dimensions are 36 and 28. After the exterior octet, its remaining dimension is 20; of the irreducibles left in (57.S01.12), only \(10\oplus\bar{10}\) has that dimension. Thus both decuplets lie in \(\Lambda^2 8\), and the remaining 27 lies in \(\operatorname{Sym}^2 8\): \(\operatorname{Sym}^2 8=1\oplus8_s\oplus27\), \(\Lambda^2 8=8_a\oplus10\oplus\bar{10}\).</p>
+
+<h2 id="multiplicities">57.S01.3 Wigner–Eckart multiplicities</h2>
+<p>Let \(R\) be one of \(1,8,10\), and let \(X\in8\) be an octet perturbation. A covariant operator-valued linear function of \(X\) is an intertwiner \(8\to\operatorname{End}(R)\), so its space is
+\[
+\mathcal I_R^{(8)}=\operatorname{Hom}_{SU(3)}(8,R\otimes\bar R).
+\tag{57.S01.13}
+\]</p>
+<p>Because \(8\cong\bar8\), tensor adjunction identifies this with
+\[
+\operatorname{Hom}_{SU(3)}(8,R\otimes\bar R)
+\cong\operatorname{Hom}_{SU(3)}(R,8\otimes R).
+\tag{57.S01.14}
+\]</p>
+<p>To see the count, decompose \(8\otimes R=\bigoplus_\lambda m_\lambda V_\lambda\) into irreducibles. An intertwiner \(R\to8\otimes R\) has zero projection into every \(V_\lambda\not\cong R\). Into each copy of \(R\), Schur's lemma gives one scalar multiple of the identity. Hence the dimension of the intertwiner space is exactly the number \(m_R\) of copies of \(R\), which is the Wigner–Eckart count of independent reduced matrix elements.</p>
+<p>For \(R=8\), equation (57.S01.12) contains two copies of 8. For \(R=10\), equation (57.S01.7) contains one copy of 8. The singlet contains none because \(\operatorname{End}(1)=1\) has no octet. The singlet–octet transition has one reduced element because \(8\otimes8\) contains one singlet.</p>
+<p>The multiplicity upper bounds are attained. Represent the baryon octet by traceless matrices \(B\in\mathfrak{sl}_3(\mathbb C)\). For traceless \(X,B\), define
+\[
+D_X(B)=XB+BX-\frac23\operatorname{tr}(XB)I,
+\qquad
+F_X(B)=[X,B].
+\tag{57.S01.15}
+\]</p>
+<p>Both maps are equivariant under simultaneous conjugation. \(D_X(B)\) is symmetric and \(F_X(B)\) antisymmetric when the two octet inputs are exchanged. For \(X=\operatorname{diag}(1,-1,0)\) and \(B=E_{12}\), \(XB+BX=0\) while \([X,B]=2E_{12}\). For \(B=X\), \([X,X]=0\) but
+\[
+D_X(X)=2\operatorname{diag}(1,1,0)-\frac43 I=\frac23\operatorname{diag}(1,1,-2)\ne0.
+\]
+Thus the maps are independent and, since (57.S01.14) gives an upper bound of two, they span every octet operator on the baryon octet. With the Hilbert–Schmidt inner product \(\langle B,C\rangle=\operatorname{tr}(B^\dagger C)\), \(F_X=L_X-R_X\) is self-adjoint for Hermitian \(X\); the projected anticommutator \(D_X=P(L_X+R_X)\) is likewise self-adjoint on the traceless subspace, where \(P(Z)=Z-\frac13\operatorname{tr}(Z)I\) is orthogonal projection. Hence a Hermitian mass operator uses real coefficients in this basis.</p>
+<p>The two couplings in C57's displayed mass ansatz are therefore not an arbitrary truncation once the single-octet-spurion hypothesis is adopted: they form the complete first-order basis.</p>
+<p>For \(10=\operatorname{Sym}^3V\), the Lie algebra action
+\[
+\rho_{10}(X)=X^{(1)}+X^{(2)}+X^{(3)}\quad\text{restricted to }\operatorname{Sym}^3V
+\tag{57.S01.16}
+\]
+is a nonzero equivariant octet map into \(\operatorname{End}(10)\). Nonzero follows, for example, by applying a traceless diagonal \(X\) to \(e_1^{\otimes3}\). Since (57.S01.7) permits exactly one such copy, this action spans every first-order octet operator on the decuplet.</p>
+
+<figure><picture><source media="(max-width:650px)" srcset="../research/ch57-s01-operator-counts-mobile.svg"><img src="../research/ch57-s01-operator-counts.svg" alt="Endomorphism decompositions: the octet contains two highlighted octet channels and the decuplet one highlighted octet channel"></picture><figcaption>The highlighted boxes are the irreducible octet channels selected by a first-order octet spurion. Their multiplicities, not the dimensions of the full endomorphism spaces, count reduced matrix elements. The box widths are schematic and do not encode dimension.</figcaption></figure>
+
+<h2 id="strong">57.S01.4 Complete strong first-order mass patterns</h2>
+<h3>Baryon octet: the unique centroid relation</h3>
+<p>Switch off electromagnetism and take \(X=X_8\), which is an isoscalar. \(SU(2)\) isospin then remains exact, so members of each isospin multiplet are degenerate. Let \(Y=B+S\) and \(I\) denote a hadron's hypercharge and isospin. The baryon-octet multiplets have \((Y,I)=(1,\tfrac12),(0,0),(0,1),(-1,\tfrac12)\), namely \(N,\Lambda,\Sigma,\Xi\). Define the weight invariant
+\[
+C=I(I+1)-\frac{Y^2}{4}.
+\tag{57.S01.17}
+\]</p>
+<p>To exhibit the three independent columns from the actual covariants, use the conventional baryon matrix
+\[
+B=\begin{pmatrix}\Sigma^0/\sqrt2+\Lambda/\sqrt6&\Sigma^+&p\\
+\Sigma^-&-\Sigma^0/\sqrt2+\Lambda/\sqrt6&n\\
+\Xi^-&\Xi^0&-2\Lambda/\sqrt6\end{pmatrix},
+\]</p>
+<p>With \(X_8=\operatorname{diag}(1,1,-2)/\sqrt3\), acting with \(F_X(B)=[X,B]\) on off-diagonal entries gives eigenvalues \(\sqrt3Y\); acting with \(D_X(B)=XB+BX-\frac23\operatorname{tr}(XB)I\) gives the diagonal pattern below. Thus, including the singlet mass, the basis is exactly \(1,Y,C\):</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Octet covariant eigenvalues"><table><thead><tr><th>Multiplet</th><th>\(Y\)</th><th>\(C\)</th><th>\(F_{X_8}\)</th><th>\(D_{X_8}\)</th></tr></thead><tbody>
+<tr><td>\(N\)</td><td>1</td><td>1/2</td><td>\(\sqrt3\)</td><td>\(-1/\sqrt3\)</td></tr>
+<tr><td>\(\Lambda\)</td><td>0</td><td>0</td><td>0</td><td>\(-2/\sqrt3\)</td></tr>
+<tr><td>\(\Sigma\)</td><td>0</td><td>2</td><td>0</td><td>\(2/\sqrt3\)</td></tr>
+<tr><td>\(\Xi\)</td><td>-1</td><td>1/2</td><td>\(-\sqrt3\)</td><td>\(-1/\sqrt3\)</td></tr>
+</tbody></table></div>
+<p>Indeed, \(F_{X_8}=\sqrt3Y\) and \(D_{X_8}=\frac2{\sqrt3}(C-1)\) on these centroids. Their three columns with the identity are therefore an invertible change of basis from \(1,Y,C\).</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Baryon octet complete mass pattern"><table><thead><tr><th>Multiplet</th><th>\(Y\)</th><th>\(I\)</th><th>\(C\)</th><th>Complete first-order centroid</th></tr></thead><tbody>
+<tr><td>\(N\)</td><td>1</td><td>\(1/2\)</td><td>\(1/2\)</td><td>\(A+B+C_0/2\)</td></tr>
+<tr><td>\(\Lambda\)</td><td>0</td><td>0</td><td>0</td><td>\(A\)</td></tr>
+<tr><td>\(\Sigma\)</td><td>0</td><td>1</td><td>2</td><td>\(A+2C_0\)</td></tr>
+<tr><td>\(\Xi\)</td><td>-1</td><td>\(1/2\)</td><td>\(1/2\)</td><td>\(A-B+C_0/2\)</td></tr>
+</tbody></table></div>
+<p>Here \(A,B,C_0\) are independent reduced combinations; \(C_0\) is a coefficient, distinct from the weight function \(C\). For example, using C57's normalization \(X_8=\lambda_8=\operatorname{diag}(1,1,-2)/\sqrt3\) and maps \(aD+bF\), one has \(A=M_0-2a/\sqrt3, B=\sqrt3b, C_0=2a/\sqrt3\).</p>
+<p>The matrix of the three basis columns \(1,Y,C\) has rank three: the rows \(\Lambda,\Sigma,N\) contain the minor
+\[
+\det\begin{pmatrix}1&0&0\\1&0&2\\1&1&1/2\end{pmatrix}=-2\ne0.
+\tag{57.S01.18}
+\]</p>
+<p>There are four centroids and a rank-three allowed space, so exactly one independent linear relation must hold. The coefficient vector \((2,-3,-1,2)\) annihilates each column \(1,Y,C\), giving
+\[
+2M_N+2M_\Xi-3M_\Lambda-M_\Sigma=0,
+\qquad
+\frac{M_N+M_\Xi}{2}=\frac{3M_\Lambda+M_\Sigma}{4}.
+\tag{57.S01.19}
+\]</p>
+<p>This proves both the relation and its uniqueness at this order under this source hypothesis. It does not claim an exact QCD identity or equality of unaveraged charge states when isospin or electromagnetism is broken.</p>
+
+<h3>Decuplet: two equal-spacing relations</h3>
+<p>The decuplet contains a single octet channel. Therefore its first-order mass operator is proportional to the representation action (57.S01.16). On a symmetric tensor \(T^{ijk}\), choose the physical hypercharge generator \(Y_1=\operatorname{diag}(1,1,-2)/3\) on each fundamental index. Its sum over the three indices has eigenvalue equal to total \(Y\). Absorb the normalization between \(Y_1\) and \(\lambda_8=\sqrt3Y_1\) into the coefficient. The complete centroid pattern is
+\[
+M(Y)=M_0+cY,\qquad Y=1,0,-1,-2
+\tag{57.S01.20}
+\]
+for \(\Delta,\Sigma^*,\Xi^*,\Omega\), respectively. The four rows have only two independent columns \(1,Y\), of rank two. Thus the two independent left-null relations can be taken as
+\[
+M_\Delta-2M_{\Sigma^*}+M_{\Xi^*}=0,
+\qquad
+M_{\Sigma^*}-2M_{\Xi^*}+M_\Omega=0.
+\tag{57.S01.21}
+\]</p>
+<p>Subtracting adjacent rows in (57.S01.20) gives
+\[
+M_\Delta-M_{\Sigma^*}
+=M_{\Sigma^*}-M_{\Xi^*}
+=M_{\Xi^*}-M_\Omega=c.
+\tag{57.S01.22}
+\]</p>
+<p>Conversely, the two independent second-difference equations (57.S01.21) force the three adjacent gaps to be equal. Hence equal spacing is the complete linear relation content of a single isoscalar octet insertion on this decuplet. Higher-order flavor tensors can change it.</p>
+
+<h2 id="breaking">57.S01.5 Electromagnetism, isospin breaking and mixing</h2>
+<h3>Electromagnetic source count</h3>
+<p>The dimensionless quark-charge matrix \(Q=\operatorname{diag}(2/3,-1/3,-1/3)\) is traceless, hence an octet vector. An order-\(e^2\) electromagnetic insertion has two identical charge sources and lies in the symmetric square
+\[
+\operatorname{Sym}^2 8=1\oplus8_s\oplus27.
+\tag{57.S01.23}
+\]</p>
+<p>The endomorphism decompositions already proved give the maximum independent reduced elements for a general covariant electromagnetic mass operator: on the baryon octet, \(1+2+1=4\) from \(1,8,27\); on the decuplet, \(1+1+1=3\). These are operator counts, not mass relations for arbitrary spurion values. They explain why one cannot apply the strong \(8\)-spurion GMO or equal-spacing formula to measured electromagnetic masses without separately controlling the \(1\), \(8\), and \(27\) contributions.</p>
+<h3>A charge relation from the specific electromagnetic source</h3>
+<p>At the order considered, evaluate the electromagnetic perturbation on the SU(3)-symmetric octet states; products of this \(e^2\) insertion with a strong-breaking spurion are higher order here. The physical source gives an additional symmetry: the \(d\) and \(s\) entries of \(Q\) are equal. Therefore \(Q\) commutes with U-spin, the \(SU(2)\) subgroup rotating \((d,s)\), and so does any covariant order-\(e^2\) insertion built only from \(Q\otimes Q\). Under U-spin, \((p,\Sigma^+)\) form one doublet, \((n,\Sigma^0,\Xi^0)\) one triplet, and \((\Sigma^-,\Xi^-)\) another doublet. A scalar operator acts as a multiple of the identity within each irreducible multiplet (Schur's lemma), so in particular
+\[
+\delta M_p=\delta M_{\Sigma^+},\qquad
+\delta M_n=\delta M_{\Xi^0},\qquad
+\delta M_{\Sigma^-}=\delta M_{\Xi^-}
+\tag{57.S01.24}
+\]
+implies the Coleman–Glashow combination
+\[
+\delta M_p-\delta M_n
+-\delta M_{\Sigma^+}+\delta M_{\Sigma^-}
++\delta M_{\Xi^0}-\delta M_{\Xi^-}=0.
+\tag{57.S01.25}
+\]</p>
+<p>This conclusion uses U-spin invariance of this particular \(Q\otimes Q\) source. It is not a consequence of an arbitrary \(1\oplus8\oplus27\) operator with unrelated spurion components.</p>
+<h3>Strong isospin breaking and the neutral pair</h3>
+<p>A diagonal strong-quark-mass spurion can also have an isovector component \(X_3=\operatorname{diag}(1,-1,0)\). It breaks exact isospin. In the complete octet basis write its two reduced coefficients as \(a_3,b_3\), so that its action is \(a_3D_{X_3}+b_3F_{X_3}\). Directly applying \(D_X(B)=XB+BX-\frac23\operatorname{tr}(XB)I\) and \(F_X(B)=[X,B]\) gives the following charge-state shifts per coefficient:
+\[
+\begin{array}{c|rrrrrr}
+&p&n&\Sigma^+&\Sigma^-&\Xi^0&\Xi^-\\\hline
+D_{X_3}&1&-1&0&0&-1&1\\
+F_{X_3}&1&-1&2&-2&1&-1
+\end{array}
+\tag{57.S01.26}
+\]</p>
+<p>For each row, the coefficient pattern \((1,-1,-1,1,1,-1)\) in (57.S01.25) has dot product zero. Thus a single strong isovector octet insertion also cancels in that charged relation. If an independent isovector source or higher-order term is admitted, its operator basis must be included rather than assumed to cancel.</p>
+<p>The same isovector source can mix the neutral octet states. In the normalized matrix basis
+\[
+B_\Lambda=\frac{\operatorname{diag}(1,1,-2)}{\sqrt6},
+\qquad
+B_{\Sigma^0}=\frac{\operatorname{diag}(1,-1,0)}{\sqrt2},
+\tag{57.S01.27}
+\]</p>
+<p>the commutator vanishes because both matrices are diagonal. The projected anticommutator gives \(D_{X_3}(B_\Lambda)=\frac2{\sqrt3}B_{\Sigma^0}\). Hence the neutral mass matrix contains an off-diagonal element \(\delta=2a_3/\sqrt3\) in this normalization. With unperturbed diagonal masses \(M_\Lambda,M_{\Sigma^0}\), set \(\Delta=M_{\Sigma^0}-M_\Lambda\). The exact eigenvalues of the \(2\times2\) block are
+\[
+M_\pm=\frac{M_\Lambda+M_{\Sigma^0}}2
+\pm\sqrt{\left(\frac\Delta2\right)^2+|\delta|^2}.
+\tag{57.S01.28}
+\]</p>
+<p>If \(\Delta\ne0\) and \(|\delta|\ll|\Delta|\), the mixing angle satisfies \(\tan(2\theta)=2|\delta|/|\Delta|\) up to a phase convention, and the eigenvalue shifts from this off-diagonal entry begin at order \(\delta^2/\Delta\). If \(\Delta=0\), degenerate perturbation theory gives first-order eigenvalues \(M_0\pm|\delta|\); the labels \(\Lambda,\Sigma^0\) are then not mass eigenstates. Any centroid formula must say which case it uses.</p>
+<p>For an isospin multiplet, the diagonal expectation of a first-order \(I=1,I_3=0\) operator is proportional to \(I_3\), so its trace over \(I_3=-I,\ldots,I\) is zero. Isospin averaging therefore removes these diagonal strong shifts at first order. It does not remove the isoscalar electromagnetic component; electromagnetic corrections must still be subtracted or modeled separately before applying (57.S01.19) or (57.S01.22).</p>
+
+<h2 id="mesons">57.S01.6 The distinct pseudoscalar mass-squared model</h2>
+<p>The meson octet is the same \(SU(3)\) representation \(8\), so a general octet-valued operator has two Wigner–Eckart channels. A pseudoscalar mass term, however, is a symmetric quadratic form in real octet fields \(\Phi=\Phi^aT^a\). Its mass matrix is \(\mathcal M^2\), not the baryon mass matrix. For \(X=X_8\), the antisymmetric map contributes zero to the quadratic action:
+\[
+\operatorname{tr}\!\left(\Phi[X,\Phi]\right)
+=\operatorname{tr}(\Phi X\Phi-\Phi^2X)
+=\operatorname{tr}(X\Phi^2)-\operatorname{tr}(X\Phi^2)=0.
+\tag{57.S01.29}
+\]</p>
+<p>Under the extra model assumption of a real, symmetric, first-order octet mass-squared perturbation, only the symmetric octet channel remains. The meson-octet multiplets have \(C=2,1/2,0\) for \(\pi,K,\eta_8\). Thus \(m_\pi^2=A+2g, m_K^2=A+g/2, m_{\eta_8}^2=A\), and eliminating \(A,g\) yields
+\[
+m_\pi^2+3m_{\eta_8}^2=4m_K^2.
+\tag{57.S01.30}
+\]</p>
+<p>This is a conditional modern mass-squared model, not a conclusion from the meson representation alone. Singlet–octet mixing has one allowed reduced element because \(8\otimes8\) contains one singlet; if the singlet is not decoupled, the physical neutral eigenstates need not be pure \(\eta_8\), and (57.S01.30) cannot be applied to a physical \(\eta\) without a mixing model. This distinction is consistent with Gell-Mann's explicit warning on CTSL-20 p.22 against presuming a meson analogue from his baryon assumption.</p>
+
+<h2 id="problems">57.S01.7 Worked checks with complete solutions</h2>
+<details><summary>Problem 1 — Verify the baryon GMO relation and its uniqueness</summary><div class="solution"><p>Use the four rows of (57.S01.17). Their values for the basis columns are \(1=(1,1,1,1)\), \(Y=(1,0,0,-1)\), and \(C=(1/2,0,2,1/2)\). Apply coefficients \((2,-3,-1,2)\): the three dot products are \(2-3-1+2=0\), \(2-2=0\), and \(1+1-2=0\). Thus \(2M_N-3M_\Lambda-M_\Sigma+2M_\Xi=0\). To show uniqueness, the \(\Lambda,\Sigma,N\) submatrix has determinant \(-2\), so the allowed space has rank three. Four centroids minus rank three leaves exactly one independent relation.</p></div></details>
+<details><summary>Problem 2 — Derive both decuplet relations from the rank</summary><div class="solution"><p>The rows are \(1=(1,1,1,1)\) and \(Y=(1,0,-1,-2)\); they are independent, so the allowed centroid space has rank two. The vectors \((1,-2,1,0)\) and \((0,1,-2,1)\) annihilate both columns, and they are independent. Therefore the two equations in (57.S01.21) form the complete relation space. The first says \(M_\Delta-M_{\Sigma^*}=M_{\Sigma^*}-M_{\Xi^*}\); the second says \(M_{\Sigma^*}-M_{\Xi^*}=M_{\Xi^*}-M_\Omega\).</p></div></details>
+<details><summary>Problem 3 — Count the octet and decuplet electromagnetic couplings</summary><div class="solution"><p>The symmetric product of two octets has exactly the source irreps \(1,8_s,27\). On an octet state, \(\operatorname{End}(8)\) has one singlet, two octets and one 27, so the three source sectors contribute \(1+2+1=4\) reduced coefficients. On a decuplet, \(\operatorname{End}(10)\) has one singlet, one octet, one 27 and a 64; the 64 is absent from the source, leaving \(1+1+1=3\). These counts concern a covariant order-\(e^2\) operator and do not, by themselves, state an empirical mass formula.</p></div></details>
+<details><summary>Problem 4 — Check the charged-octet relation for strong isospin breaking</summary><div class="solution"><p>From (57.S01.26), the D row gives \(p-n=2\), \(\Sigma^+-\Sigma^-=0\), and \(\Xi^0-\Xi^-=-2\); their combination \(2-0-2=0\). The F row gives \(2\), \(4\), and \(2\); the combination \(2-4+2=0\). Since the relation is linear in the two independent reduced coefficients, it holds for their arbitrary linear combination. This calculation excludes the neutral \(\Lambda-\Sigma^0\) off-diagonal element from the charged relation; using physical neutral eigenstates still requires the nondegenerate mixing condition stated in the text.</p></div></details>
+<details><summary>Problem 5 — Distinguish the meson mass-squared relation from a baryon mass relation</summary><div class="solution"><p>The model gives \(m_\pi^2=A+2g\), \(m_K^2=A+g/2\), and \(m_{\eta_8}^2=A\). Then \(m_\pi^2+3m_{\eta_8}^2=(A+2g)+3A=4A+2g=4(A+g/2)=4m_K^2\). The squared masses are essential: the operator is a quadratic form in the meson fields. This result also assumes that the neutral state is the octet \(\eta_8\), not a singlet-mixed physical eigenstate.</p></div></details>
+
+<details><summary>Problem 6 — Derive the electromagnetic Coleman–Glashow cancellation from U-spin</summary><div class="solution"><p>In the SU(3)-symmetric octet, the \(Q\otimes Q\) insertion commutes with U-spin because \(Q_d=Q_s\). Schur's lemma makes its diagonal shift equal within each irreducible U-spin multiplet, so \(\delta M_p=\delta M_{\Sigma^+}\), \(\delta M_n=\delta M_{\Xi^0}\), and \(\delta M_{\Sigma^-}=\delta M_{\Xi^-}\). Substitute these equalities into the six-state combination:</p>
+\[
+\begin{aligned}
+C={}&(\delta M_p-\delta M_{\Sigma^+})
+ +(\delta M_{\Sigma^-}-\delta M_{\Xi^-})\\
+ &-(\delta M_n-\delta M_{\Xi^0})\\
+ ={}&0+0-0=0.
+\end{aligned}
+\]
+<p>The result is restricted to this leading electromagnetic insertion evaluated on the SU(3)-symmetric states. Terms of mixed order \(e^2X_8\), arbitrary independent 1, 8 and 27 sources, and unmodeled neutral mixing are outside the argument.</p></div></details>
+<details><summary>Problem 7 — Expand the neutral mixing eigenvalues</summary><div class="solution"><p>After a phase redefinition, take the off-diagonal element to be \(|\delta|\). The characteristic equation of the neutral block is \((M_{\Lambda}-\lambda)(M_{\Sigma^0}-\lambda)-|\delta|^2=0\); completing the square gives (57.S01.28). If \(|\delta|\ll|\Delta|\), factor out \(|\Delta|/2\) under the square root and use \(\sqrt{1+u}=1+u/2+O(u^2)\):</p>
+\[
+\sqrt{(\Delta/2)^2+|\delta|^2}
+=\frac{|\Delta|}{2}+\frac{|\delta|^2}{|\Delta|}+O\!\left(\frac{|\delta|^4}{|\Delta|^3}\right).
+\]
+<p>Thus the off-diagonal interaction changes each nondegenerate level only at second order, by a magnitude \(|\delta|^2/|\Delta|\), with opposite signs for the upper and lower levels. For \(\Delta=0\), the exact eigenvalues are \(M_0\pm|\delta|\), a first-order split; nondegenerate perturbation theory cannot be used.</p></div></details>
+
+<h2 id="sources">57.S01.8 Sources and proof boundaries</h2>
+<ol>
+<li>M. Gell-Mann, <i>The Eightfold Way: A Theory of Strong Interaction Symmetry</i>, Caltech Report CTSL-20 (15 March 1961), printed p.22, Eq. (4.8). The local original scan page was inspected; its statement and the supplement's modern proof are distinguished in the <a href="../research/ch57-s01-source-ledger.md">C57-S01 source ledger</a>.</li>
+<li>The main C57 chapter's proved decompositions and source status are linked at <a href="ch57.html#representations">§57.2</a> and <a href="../research/ch57-proof-result-ledger.json">its proof/result ledger</a>. The held main chapter is not modified by this supplement.</li>
+<li>S. Okubo, “Note on Unitary Symmetry in Strong Interactions,” <i>Progress of Theoretical Physics</i> 27 (1962), 949–966, DOI <a href="https://doi.org/10.1143/PTP.27.949">10.1143/PTP.27.949</a>. The C57 source ledger records searchable-text access and blocked original-page images; this supplement does not claim to reconstruct or page-verify Okubo's historical derivation.</li>
+</ol>
+<p>See the <a href="../research/ch57-s01-proof-ledger.md">proof ledger</a>, <a href="../research/ch57-s01-claim-ledger.json">claim ledger</a>, <a href="../research/ch57-s01-source-ledger.md">source ledger</a>, <a href="../research/ch57-s01-computation.json">exact check output</a>, <a href="../research/ch57-s01-equation-ledger.md">equation ledger</a>, <a href="../research/ch57-s01-figure-manifest.json">figure manifest</a>, and <a href="../research/ch57-s01-restart-checkpoint.md">restart checkpoint</a>. Independent review remains pending until it is recorded against a fixed HTML hash.</p>
+
+<!-- CHAPTER-NAV:bottom:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, end"><a rel="prev" href="ch57.html">Previous · Chapter 57: Gell-Mann: strangeness, flavor symmetry and the Eightfold Way</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-index" href="ch57.html">Parent: chapter 57</a><a class="chapter-nav-next" rel="next" href="ch58.html">Next · Chapter 58: Zweig and Gell-Mann: constituents before a complete dynamical theory</a></nav>
+<!-- CHAPTER-NAV:bottom:END -->
+</main>
+<script>
+(function(){
+ let before=null;
+ window.addEventListener("beforeprint",function(){
+   const ds=[...document.querySelectorAll("details")];
+   if(before===null) before=ds.map(d=>d.open);
+   ds.forEach(d=>d.open=true);
+ });
+ window.addEventListener("afterprint",function(){
+   if(before!==null){
+     document.querySelectorAll("details").forEach((d,i)=>{d.open=!!before[i];});
+     before=null;
+   }
+ });
+})();
+</script>
+</body></html>

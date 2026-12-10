@@ -1,0 +1,186 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.2.6",
+    "scipy": "1.16.0",
+    "matplotlib": "3.9.3"
+  },
+  "units": "dimensionless; no external physical constants",
+  "quadrature": {
+    "epsabs": 2e-12,
+    "epsrel": 2e-12,
+    "root_xtol": 2e-13
+  },
+  "figures": [
+    {
+      "path": "figures\\ch22-occupation.svg",
+      "definition": "Equations22.4-22.5; fixed positive mu",
+      "sha256": "ac571a10d67324413f4d742a843025952e5d032ffd012e39796a4df830de1dd6",
+      "inspection": "Actual generated PNG companion visually inspected; axes, legends, limits and curves checked. SVG is same matplotlib figure."
+    },
+    {
+      "path": "figures\\ch22-trap.svg",
+      "definition": "Exact harmonic oscillator integer state counts; one internal state",
+      "sha256": "6a932bc0d2276cc33bfc963f57c87971f92cf6985748055c7043d2e55086a334",
+      "inspection": "Actual generated PNG companion visually inspected; axes, legends, limits and curves checked. SVG is same matplotlib figure."
+    },
+    {
+      "path": "figures\\ch22-eos.svg",
+      "definition": "Quadrature and unique number-equation roots; fixed density; theta .02..2",
+      "sha256": "12fe9100a752419e6d9e8dedc485cfa9e69c7c8857d1a727a58466928321e2d5",
+      "inspection": "Actual generated PNG companion visually inspected; axes, legends, limits and curves checked. SVG is same matplotlib figure."
+    },
+    {
+      "path": "figures\\ch22-virial.svg",
+      "definition": "Both statistics; x .005..1/8; series99-term tail below1e-60",
+      "sha256": "7cd4b2877019d3f5a17499300f7f763bf80c9c706cebc593e8034db5307dc89b",
+      "inspection": "Actual generated PNG companion visually inspected; axes, legends, limits and curves checked. SVG is same matplotlib figure."
+    }
+  ],
+  "checks": {
+    "finite_energies": [
+      0.0,
+      0.7,
+      1.4,
+      2.5,
+      3.1
+    ],
+    "finite_beta": 0.8,
+    "finite_z": 2.3,
+    "finite_trace_product_absolute_error": 3.552713678800501e-15,
+    "canonical_recurrence_max_absolute_error": 1.1102230246251565e-15,
+    "root_samples": [
+      {
+        "theta": 0.02,
+        "mu_over_EF": 0.999670817776935,
+        "energy_over_nEF": 0.6009863747192569,
+        "pressure_over_nEF": 0.4006575831461712,
+        "number_residual": 2.220446049250313e-16,
+        "mu4_error": 5.91513282799383e-10,
+        "mu4_bound": 5.9315940411211064e-08
+      },
+      {
+        "theta": 0.05,
+        "mu_over_EF": 0.9979360702660385,
+        "energy_over_nEF": 0.6061453488741236,
+        "pressure_over_nEF": 0.4040968992494158,
+        "number_residual": 8.881784197001252e-16,
+        "mu4_error": 1.5206516412735738e-07,
+        "mu4_bound": 7.09387934732308e-05
+      },
+      {
+        "theta": 0.1,
+        "mu_over_EF": 0.9916412363704543,
+        "energy_over_nEF": 0.624283106150757,
+        "pressure_over_nEF": 0.416188737433838,
+        "number_residual": 2.220446049250313e-16,
+        "mu4_error": 1.2331931512066241e-05,
+        "mu4_bound": 0.01895852105612658
+      },
+      {
+        "theta": 0.5,
+        "mu_over_EF": 0.7431120842589131,
+        "energy_over_nEF": 1.0216423367904812,
+        "pressure_over_nEF": 0.6810948911936542,
+        "number_residual": 0.0,
+        "mu4_error": 0.02482969498525578,
+        "mu4_bound": null
+      },
+      {
+        "theta": 1.0,
+        "mu_over_EF": -0.02146075498692293,
+        "energy_over_nEF": 1.6967393537684847,
+        "pressure_over_nEF": 1.1311595691789897,
+        "number_residual": 4.440892098500626e-16,
+        "mu4_error": 1.0186199163622205,
+        "mu4_bound": null
+      },
+      {
+        "theta": 2.0,
+        "mu_over_EF": -2.4614388434314307,
+        "energy_over_nEF": 3.1403533296673967,
+        "pressure_over_nEF": 2.093568886444931,
+        "number_residual": 4.440892098500626e-16,
+        "mu4_error": 19.310247497065504,
+        "mu4_bound": null
+      }
+    ],
+    "virial": [
+      {
+        "statistics": "Fermi",
+        "max_z": 0.13063809346038516,
+        "max_error_to_bound": 0.00012359654775081033
+      },
+      {
+        "statistics": "Bose",
+        "max_z": 0.11958673541047325,
+        "max_error_to_bound": 0.00014086251420443704
+      }
+    ],
+    "mu_bound_max_error_ratio": 0.009983275676161325,
+    "second_virial_coefficient": 0.1767766952966369,
+    "third_virial_coefficient": -0.003300059819916823,
+    "sommerfeld_numerical_bounds": [
+      {
+        "alpha": 0.5,
+        "t": 0.02,
+        "absolute_error": 4.181578416861953e-10,
+        "bound": 9.504584081965096e-09
+      },
+      {
+        "alpha": 0.5,
+        "t": 0.05,
+        "absolute_error": 1.0839541098039973e-07,
+        "bound": 1.1346480473843144e-05
+      },
+      {
+        "alpha": 0.5,
+        "t": 0.1,
+        "absolute_error": 9.089220636138151e-06,
+        "bound": 0.0029780932663151178
+      },
+      {
+        "alpha": 0.5,
+        "t": 0.2,
+        "absolute_error": 0.0003481034058984145,
+        "bound": 0.08642331522463718
+      },
+      {
+        "alpha": 0.5,
+        "t": 0.5,
+        "absolute_error": 0.031923139703881054,
+        "bound": 3.515802309575547
+      },
+      {
+        "alpha": 1.5,
+        "t": 0.02,
+        "absolute_error": 1.785455672198566e-10,
+        "bound": 2.037825341867544e-09
+      },
+      {
+        "alpha": 1.5,
+        "t": 0.05,
+        "absolute_error": 4.522391716665908e-08,
+        "bound": 1.2020466940533241e-05
+      },
+      {
+        "alpha": 1.5,
+        "t": 0.1,
+        "absolute_error": 3.4562618392297573e-06,
+        "bound": 0.0036699742873095927
+      },
+      {
+        "alpha": 1.5,
+        "t": 0.2,
+        "absolute_error": 0.00021432718193553635,
+        "bound": 0.1019400672299989
+      },
+      {
+        "alpha": 1.5,
+        "t": 0.5,
+        "absolute_error": 0.0063992945017314895,
+        "bound": 2.0606720805004213
+      }
+    ]
+  }
+}

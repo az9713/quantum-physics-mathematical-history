@@ -1,0 +1,13 @@
+{
+  "scope": "Theoretical dimensionless illustration, not experimental data or proof by numerics",
+  "method": "SciPy adaptive quadrature in split positive-u intervals; independent closed E1 expression compared",
+  "closed_expression_max_absolute_discrepancy": 5.773159728050814e-15,
+  "rows": 161,
+  "profile_points": 301,
+  "assets": {
+    "b12-cutoff-contact.py": "259116f687a1d0aead4c41779ef572fb281640e5568d728755911e72308396d0",
+    "b12-cutoff-contact.svg": "08b6de20870a112b6662bdc3e5cae3a66349f60e199d9e8cca525d9622ce1285",
+    "b12-cutoff-contact.png": "f21a173db6e67b842640acf15669f27252f5959cb2aa42a503d953b2daa86448",
+    "b12-cutoff-contact-data.json": "ae9e6dec5423e5b81f88af05f503d44f273e962cdfc616673c4a6fabcb8f550f"
+  }
+}

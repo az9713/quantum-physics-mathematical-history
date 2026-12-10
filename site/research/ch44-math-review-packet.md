@@ -1,0 +1,32 @@
+# C44 mathematical review packet — pre-freeze draft
+
+Current working HTML SHA256 `2e70936e995e46fdd2f5c8f77965b51638af83b35fd52847903dd3b8b73de05c`; a byte-identical bounded review snapshot is preserved as `ch44-math-snapshot.html`; it is not a complete-chapter freeze or a request to declare acceptance. For browser rendering use the original chapter location, since the research copy has different relative paths. Review must use a subsequently confirmed exact frozen hash. Author GPT-6.1 Terra; prior Luna historical/source observations are bounded source checks, not a mathematics review. Chapter source and result statuses: `ch44-source-ledger.md`, `ch44-equation-ledger.md`, `ch44-working-ledger.md`.
+
+## Independently reconstruct, do not merely endorse
+
+1. Exact finite-mode model, occupation cap, norm Dyson series, occupation-tail factor and unitary strong limit (44.1–44.9, Theorems 44.1–44.2). Verify coefficients, photon-sector support, uniformity, backward inverse and graph-domain argument; distinguish fixed finite cutoffs from continuum claims.
+2. Wick recursion and finite-domain assumptions, time-order signs, determinant/closed-loop factor, connected exponential combinatorics and orbit stabilizers (44.10, 44.10a). Check parity/source bookkeeping, normal-order exclusions and conventions independently.
+3. Dirac 1927 source reconstruction and modern algebra (44.D1–D10, D4a/b). Check physical time vs s=ct and SI vs Gaussian; derive the two finite-time perturbation integrals and velocity–length sum rules for elastic and inelastic channels, including operator domains, completeness and resonance exclusions. Check p.720 direct A² vertex / box-density / flux factors and negligible-recoil scope. Derive resonance integral coefficient π/2 and O(t log t) interference bound under stated bounded-window/weak-coupling assumptions, including the order of limits. Confirm original p.718 logarithmic tail and distinguish source expectation from modern proof.
+4. Starting independently from the two order-g² attachments, derive the propagator prescription, both Ward replacements, initial-state average, each of Tss,Tuu,Tsu,Tus, and (44.12a)/(44.12). Verify that the 1/2 Dyson factor is not double-counted and the trace interference sign comes from denominators. Derive phase-space flux and Jacobian, angular/total formulas and asymptotic estimates. Specifically compare original Nature energy intensity to photon-count cross section via y; source collaborator found the original-paper mapping correct, not the general computation.
+5. Audit the step from finite momentum sums and finite pulse to the continuum coefficient and FGR. It is stated conditionally: identify every missing uniformity or hidden assumption, especially soft/collinear boundaries, packet normalization, changes in limit order, and the divergence of Dirac's dipole integral. Do not upgrade this to a proof of the full interacting S-matrix or constructed 4D QED.
+6. Inspect the conditional Dirac packet current identity (44.18), Z-normalization, asymptotic limits, time-order contacts and infraparticle caveat. Derive Dyson-source superficial power-count topology 44.18a/b, distinguish simultaneous scaling from subgraph convergence, and check Euclidean 44.19 independently; no unproved Minkowski Wick rotation. Check four fully solved problems and cutoff certificate (44.20).
+7. Check figures and all cited labels: schematic q=p+k, r=p−k′ with correct vertex orientations; angular/total Klein–Nishina curves, x=0 Thomson limit, dimensionless parameter definitions; finite-time resolution normalized over the whole line, displayed-window tails. Inspect source geometry/data and 390px/1440px/print, not just rendering.
+
+## Executed author checks, not independent proofs
+
+- `ch44-trace-check.py`: 25 on-shell kinematics, maximum scaled error 1.10226850104158e-14 (tol 1e-11).
+- `ch44-cross-trace-check.py`: 30 seeded arbitrary quadruples, maximum scaled error 1.6990984151635435e-15.
+- `ch44-ward-check.py`: 16 kinematics and two photon replacements, maximum sandwiched-matrix norm 2.093633956678664e-14 (tol 1e-11).
+- `ch44-trace-recombine-check.py`, `ch44-nature-intensity-check.py`, `ch44-nature-total-check.py`, `ch44-high-energy-check.py`, `ch44-dirac-algebra-check.py`: SymPy 1.14.0 exact differences zero.
+- `ch44-power-count-check.py`: symbolic graph-counting identity difference zero, not a convergence proof.
+- `ch44-dirac-time-check.py`: four nested-integral cases, maximum absolute difference 1.6546763959013333e-12 (tol 1e-10).
+- `ch44-total-check.py`: 60-digit angular quadrature vs antiderivative at five energies, maximum observed difference 6.067e-54; code and outputs saved.
+- Latest working browser checks and figure code/data/hashes are logged in `ch44-continuation-checkpoint.md`; rerun on final freeze. No numerical check proves the universal identities or convergence.
+
+Exact 1929 German Klein–Nishina pp.854–868 remain uninspected; p.853 only separately checked by historical collaborator. Full Schwinger, Tomonaga Japanese original, Dyson and Feynman installment/erratum trails are incomplete as detailed in source ledger. The user-accepted benchmark requires these gaps to remain visible and prevents a blanket completion claim.
+
+## Superseding correction and current source access
+The archived 2e70936e snapshot contains an erroneous Eq. (44.14) lacking outgoing momentum -k' in the four-dimensional delta; independent reviewer identified it and the live chapter has corrected it. Do not treat that snapshot as a final review object. The latest live chapter is SHA256 59fe2fad0177361b0e21b9dd5eefa264dc106fd71759bc1652fb4dc79348c26d; verify its hash before review. A source reviewer has displayed 1929 Klein–Nishina pp. 853–868; complete technical reconstruction remains open. Earlier statements in this packet that these pages were inaccessible or that the archived mathematical snapshot is current are superseded.
+
+## Author freeze superseding earlier snapshots
+Review chapter SHA256 b75b46c2cb6ec4bef386690d25e3aa0647900f931e29fa0730e1896e1c657ee8; byte-identical ch44-author-freeze.html. New work includes K1–K6/K1a/K3a, the printed-source factor anomaly, the packet-coordinate Jacobian argument, 44.17b lattice estimate, and L1 conditional LSZ tail. Independent reader/print access was denied by browser policy; no workaround. Full reviews and source anomaly remain open.

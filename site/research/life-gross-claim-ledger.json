@@ -1,0 +1,185 @@
+{
+  "artifact": "David J. Gross claim ledger",
+  "ledger_version": 1,
+  "status": "author draft; independent historical review pending",
+  "html": "book/lives/gross.html",
+  "claims": [
+    {
+      "id": "DG01",
+      "section": "origins",
+      "claim": "Birth, parents and family size; Lindau profile reports parents encouraged intellectual interests.",
+      "sources": [
+        "lindau"
+      ],
+      "grade": "later institutional/scholarly account"
+    },
+    {
+      "id": "DG02",
+      "section": "origins",
+      "claim": "1953 move to Israel for father's advisory work; father later joined Hebrew University.",
+      "sources": [
+        "lindau",
+        "kitp"
+      ],
+      "grade": "institutional retrospective"
+    },
+    {
+      "id": "DG03",
+      "section": "origins",
+      "claim": "Hebrew University study and 1962 bachelor's degree; Gross's retrospective of the field's climate.",
+      "sources": [
+        "lindau",
+        "kitp",
+        "grosslecture"
+      ],
+      "grade": "institutional chronology plus first-person retrospective"
+    },
+    {
+      "id": "DG04",
+      "section": "training",
+      "claim": "Berkeley Ph.D. under Chew, dissertation topic, initial S-matrix program.",
+      "sources": [
+        "kitp",
+        "lindau"
+      ],
+      "grade": "institutional and scholarly retrospective"
+    },
+    {
+      "id": "DG05",
+      "section": "training",
+      "claim": "Research transition away from bootstrap program; predictive-power and current-algebra context.",
+      "sources": [
+        "lindau",
+        "grosslecture"
+      ],
+      "grade": "retrospective scholarly synthesis and participant recollection; no private motive established"
+    },
+    {
+      "id": "DG06",
+      "section": "training",
+      "claim": "Harvard fellowship, colleagues and Princeton appointments.",
+      "sources": [
+        "ias",
+        "kitp",
+        "lindau"
+      ],
+      "grade": "institutional chronology plus scholarly summary"
+    },
+    {
+      "id": "DG07",
+      "section": "princeton",
+      "claim": "Gross-Wilczek student/advisor relationship and coauthorship; no friendship claim.",
+      "sources": [
+        "aps",
+        "prl-gw",
+        "lindau"
+      ],
+      "grade": "institutional retrospective and original byline"
+    },
+    {
+      "id": "DG08",
+      "section": "princeton",
+      "claim": "Scaling/free-quark problem and unexpected direction of result, attributed to later reconstruction.",
+      "sources": [
+        "grosslecture"
+      ],
+      "grade": "first-person retrospective; not a complete archival history"
+    },
+    {
+      "id": "DG09",
+      "section": "freedom",
+      "claim": "1973 PRL publication order, titles, bylines, receipt dates and abstracts; independent Politzer paper.",
+      "sources": [
+        "prl-gw",
+        "prl-p"
+      ],
+      "grade": "original publication records; searchable text/first page only"
+    },
+    {
+      "id": "DG10",
+      "section": "freedom",
+      "claim": "Gross-Wilczek two-installment development of gauge-theory and phenomenological implications.",
+      "sources": [
+        "prd-gw1",
+        "prd-gw2"
+      ],
+      "grade": "original publisher metadata and abstracts; not full technical collation"
+    },
+    {
+      "id": "DG11",
+      "section": "freedom",
+      "claim": "Joint 2004 Nobel rationale; independent Politzer route; broad community context.",
+      "sources": [
+        "nobel",
+        "grosslecture",
+        "pollecture"
+      ],
+      "grade": "official award record plus two participant retrospectives"
+    },
+    {
+      "id": "DG12",
+      "section": "after",
+      "claim": "Post-QCD difficulties, turn back to strings, 1984 heterotic work with three coauthors; construction not experimental validation.",
+      "sources": [
+        "ias",
+        "heterotic"
+      ],
+      "grade": "quoted Nobel biography and original first page"
+    },
+    {
+      "id": "DG13",
+      "section": "after",
+      "claim": "UCSB/KITP move and directorship, present affiliation, APS presidency and honors.",
+      "sources": [
+        "kitp"
+      ],
+      "grade": "current official institutional profile read 2026-12-09"
+    },
+    {
+      "id": "DG14",
+      "section": "after",
+      "claim": "Institution building and international institute development are interview topics, not independently sourced first-person particulars.",
+      "sources": [
+        "aip",
+        "kitp"
+      ],
+      "grade": "AIP catalogue summary / institutional role"
+    },
+    {
+      "id": "DG15",
+      "section": "people",
+      "claim": "Later interview recollection of family intellectual environment and Lindau report of childhood proofreading job.",
+      "sources": [
+        "head",
+        "lindau_cv"
+      ],
+      "grade": "first-person retrospective and institutional adapted biography"
+    },
+    {
+      "id": "DG16",
+      "section": "people",
+      "claim": "Documented scientific relationships and explicit limit on uninspected AIP interview.",
+      "sources": [
+        "aip",
+        "prl-gw",
+        "prl-p",
+        "lindau"
+      ],
+      "grade": "catalogue scope, publication bylines and scholarly account; no friendship inferred"
+    },
+    {
+      "id": "DG17",
+      "section": "limits",
+      "claim": "Original-source inspection and archival limitations for this portrait.",
+      "sources": [
+        "prl-gw",
+        "prl-p",
+        "prd-gw1",
+        "prd-gw2",
+        "heterotic",
+        "aip"
+      ],
+      "grade": "author's access record; must be independently audited"
+    }
+  ]
+}

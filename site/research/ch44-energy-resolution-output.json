@@ -1,0 +1,27 @@
+{
+  "definition": "K_T(Δ)=T/(2π) sinc²(ΔT/2); u=Δτ, v=T/τ; area in u is 1 over the whole line",
+  "inputs": "u in [-5,5], v in {2,5,10}, 5001 points",
+  "Python": "3.13.5",
+  "numpy": "2.2.6",
+  "scipy": "1.16.0",
+  "matplotlib": "3.9.3",
+  "quad": "epsabs=epsrel=1e-12, limit=500",
+  "results": {
+    "2": {
+      "visible_window_area": 0.9386579381171106,
+      "quadrature_error_estimate": 1.0421196592538676e-14,
+      "peak": 0.3183098861837907
+    },
+    "5": {
+      "visible_window_area": 0.9747480544461602,
+      "quadrature_error_estimate": 8.456630307043106e-13,
+      "peak": 0.7957747154594768
+    },
+    "10": {
+      "visible_window_area": 0.9873440411083199,
+      "quadrature_error_estimate": 8.459682780263651e-13,
+      "peak": 1.5915494309189535
+    }
+  },
+  "svg_sha256": "fb3fe37ee869bf015d7741462200563c6def55de9f946a8d905d42fbf3970935"
+}

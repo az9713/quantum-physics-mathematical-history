@@ -1,0 +1,168 @@
+{
+  "html_sha256": "5df922e90797fe0fd8b328d06f414f3772991eb50f64086be45eaea5d4c515b7",
+  "status": "independent checks; not chapter acceptance",
+  "checks": {
+    "fierz_f4_r4_source_literal_result": "-x**4/4 - x**2*y**2/2 - x**2*z**2/2 - y**4/4 - y**2*z**2/2 - z**4/4",
+    "fierz_f4_laplacian": "-5*x**2 - 5*y**2 - 5*z**2",
+    "fierz_f4_restricted_stf_input_is_identity": true,
+    "fierz_source_context": {
+      "inspected_images": [
+        "ch43-source-fierz1939-pdf5.png",
+        "ch43-source-fierz1939-pdf13.png",
+        "ch43-source-fierz1939-pdf14.png",
+        "ch43-source-fierz1939-pdf15.png"
+      ],
+      "printed_pages": [
+        6,
+        14,
+        15,
+        16
+      ],
+      "physical_domain": "Eq. (1.2) on printed p. 6 imposes trace-free fields before §4",
+      "interpretation": "r^4 is an off-domain test of the unrestricted extension, not a physical polarization"
+    },
+    "stf_f4_r4_result": "0",
+    "STF_rank_0_to_8": {
+      "0": {
+        "dimension": 1,
+        "harmonic": true,
+        "idempotent": true
+      },
+      "1": {
+        "dimension": 3,
+        "harmonic": true,
+        "idempotent": true
+      },
+      "2": {
+        "dimension": 5,
+        "harmonic": true,
+        "idempotent": true
+      },
+      "3": {
+        "dimension": 7,
+        "harmonic": true,
+        "idempotent": true
+      },
+      "4": {
+        "dimension": 9,
+        "harmonic": true,
+        "idempotent": true
+      },
+      "5": {
+        "dimension": 11,
+        "harmonic": true,
+        "idempotent": true
+      },
+      "6": {
+        "dimension": 13,
+        "harmonic": true,
+        "idempotent": true
+      },
+      "7": {
+        "dimension": 15,
+        "harmonic": true,
+        "idempotent": true
+      },
+      "8": {
+        "dimension": 17,
+        "harmonic": true,
+        "idempotent": true
+      }
+    },
+    "coulomb_fourier_with_abel_regulator": "4*pi*Z*e/(eps**2 + q**2)",
+    "coulomb_fourier_eps_to_zero": "4*pi*Z*e/q^2 for q>0",
+    "uv_log_coefficient": "q2/(12*pi**2)",
+    "pw_scalar_integrated_bracket": {
+      "log": "16/9",
+      "constant": "-104/27"
+    },
+    "pw_fermion_integrated_bracket": {
+      "log": "28/9",
+      "constant": "-218/27"
+    },
+    "bfk_scalar_bracket_is_quarter_of_pw_printed_bracket": true,
+    "small_transfer_model_normalization": {
+      "full_d2a_d2b_prefactor": "Qs**2*qe**4*x*(1 - x)/(32*pi**5)",
+      "d_sigma_dx_without_log": "8*Z**2*alpha**3*x*(1 - x)/(3*m**2)",
+      "formal_full_x_integral_without_log": "4*Z**2*alpha**3/(9*m**2)",
+      "scope": "fixed x away from endpoints; small transfer only; no full-region matching"
+    },
+    "indefinite_metric_one_mode": {
+      "eta_eigenvalues": "(-1)^n",
+      "b_sharp": "-b_dagger",
+      "commutator": "[b,b_sharp]=-I on the oscillator domain",
+      "H_spectrum": "omega*n for n=0,1,...; nonnegative when omega>0",
+      "H_krein_selfadjoint_and_evolution_metric_preserving": true,
+      "levels_checked": [
+        {
+          "n": 0,
+          "signed_norm": 1,
+          "commutator": -1
+        },
+        {
+          "n": 1,
+          "signed_norm": -1,
+          "commutator": -1
+        },
+        {
+          "n": 2,
+          "signed_norm": 1,
+          "commutator": -1
+        },
+        {
+          "n": 3,
+          "signed_norm": -1,
+          "commutator": -1
+        },
+        {
+          "n": 4,
+          "signed_norm": 1,
+          "commutator": -1
+        },
+        {
+          "n": 5,
+          "signed_norm": -1,
+          "commutator": -1
+        },
+        {
+          "n": 6,
+          "signed_norm": 1,
+          "commutator": -1
+        },
+        {
+          "n": 7,
+          "signed_norm": -1,
+          "commutator": -1
+        }
+      ]
+    },
+    "chapter_literal_q4_claim_present": true,
+    "fierz_claim_present": true,
+    "local_links_and_assets": {
+      "checked": 33,
+      "broken": [],
+      "result": "PASS"
+    },
+    "independent_figure_calibration": {
+      "spacelike_tail": {
+        "svg_sha256_matches_data": true,
+        "sampled_points_checked": 25,
+        "max_schwinger_bessel_relative_error": 2.4152793197954064e-51,
+        "zero_mass_formula": "all 180 samples pass"
+      },
+      "stf_dimensions": {
+        "svg_sha256_matches_data": true,
+        "ranks_checked": 9
+      },
+      "pair_asymptotic": {
+        "svg_sha256_matches_data": true,
+        "points_checked": 200,
+        "max_displayed_quarter_ratio_error": 0.0,
+        "limits": [
+          0.5714285714285714,
+          0.14285714285714285
+        ]
+      }
+    }
+  }
+}

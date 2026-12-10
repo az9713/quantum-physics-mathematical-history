@@ -1,0 +1,252 @@
+{
+  "chapter_sha256": "87dfbd1ff2218bca07be52b68bf5eeeb2cb5e7f90f602e692d7aaeb24ca8a36d",
+  "svg_sha256": "0fa091c91ee82aef1e9bbad54fe9a58557c2bcb18fe5677c1485991865b553ba",
+  "desktop": {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "formulaCount": 288,
+    "mathErrors": 0,
+    "imageComplete": true,
+    "selectedFigure": "workspace/book/research/ch62-asymptotic-freedom.svg",
+    "brokenLocalLinks": [],
+    "details": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "rawMath": false
+  },
+  "mobile": {
+    "width": 390,
+    "scrollWidth": 390,
+    "formulaCount": 288,
+    "mathErrors": 0,
+    "imageComplete": true,
+    "selectedFigure": "workspace/book/research/ch62-asymptotic-freedom-mobile.svg",
+    "overwideMath": [
+      {
+        "width": 354,
+        "scrollWidth": 469,
+        "clientWidth": 354,
+        "overflow": "auto",
+        "text": "(62.2)trF(TaTb)=12δab,[Ta,Tb]=ifabcTc."
+      },
+      {
+        "width": 354,
+        "scrollWidth": 499,
+        "clientWidth": 354,
+        "overflow": "auto",
+        "text": "(62.3)Dμ=∂μ−igAμaTa,[Dμ,Dν]=−igFμνaTa,"
+      },
+      {
+        "width": 354,
+        "scrollWidth": 405,
+        "clientWidth": 354,
+        "overflow": "auto",
+        "text": "(62.4)L=−14FμνaFaμν+∑i=1nfψ¯iiγμDμψi."
+      },
+      {
+        "width": 339,
+        "scrollWidth": 456,
+        "clientWidth": 339,
+        "overflow": "auto",
+        "text": "(62.5)∑a(Ta)ij(Ta)kl=12(δilδjk−1Ncδijδkl)."
+      },
+      {
+        "width": 339,
+        "scrollWidth": 423,
+        "clientWidth": 339,
+        "overflow": "auto",
+        "text": "(62.6)∑aTaTa=CFI,CF=Nc2−12Nc."
+      },
+      {
+        "width": 339,
+        "scrollWidth": 517,
+        "clientWidth": 339,
+        "overflow": "auto",
+        "text": "(62.7)∑a[Ta,[Ta,X]]=2CFX−2∑aTaXTa=NcX."
+      },
+      {
+        "width": 354,
+        "scrollWidth": 497,
+        "clientWidth": 354,
+        "overflow": "auto",
+        "text": "(62.8)Fμν(A¯+a)=F¯μν+D¯μaν−D¯νaμ−ig[aμ,aν]."
+      },
+      {
+        "width": 354,
+        "scrollWidth": 597,
+        "clientWidth": 354,
+        "overflow": "auto",
+        "text": "(62.9)SYM(2)=12∫ddxaμa[−(D¯2)abδμν+(D¯μD¯ν)ab−2(Ωμν)ab]aνb."
+      },
+      {
+        "width": 354,
+        "scrollWidth": 405,
+        "clientWidth": 354,
+        "overflow": "auto",
+        "text": "(62.10)Sgf(2)=−12∫ddxaμa(D¯μD¯ν)abaνb."
+      },
+      {
+        "width": 354,
+        "scrollWidth": 477,
+        "clientWidth": 354,
+        "overflow": "auto",
+        "text": "(62.11)Δ1,μν=−D¯2δμν−2Ωμν,Δgh=−D¯2."
+      },
+      {
+        "width": 354,
+        "scrollWidth": 577,
+        "clientWidth": 354,
+        "overflow": "auto",
+        "text": "(62.12)⧸D¯2=γμγνD¯μD¯ν=D¯2+12γμνΩμν,ΔD=−⧸D¯2."
+      },
+      {
+        "width": 354,
+        "scrollWidth": 712,
+        "clientWidth": 354,
+        "overflow": "auto",
+        "text": "(62.13)Tre−sΔ=1(4πs)d/2∫ddxtr[I+sE+s2(12E2+112ΩμνΩμν)+O(s3)]."
+      },
+      {
+        "width": 339,
+        "scrollWidth": 387,
+        "clientWidth": 339,
+        "overflow": "auto",
+        "text": "(62.14)Hw=−d2dx12+(p2−qwBx1)2."
+      },
+      {
+        "width": 339,
+        "scrollWidth": 656,
+        "clientWidth": 339,
+        "overflow": "auto",
+        "text": "(62.15)|qwB|2π∑n=0∞e−s(2n+1)|qwB|=|qwB|4πsinh⁡(s|qwB|)=14πss|qwB|sinh⁡(s|qwB|)."
+      },
+      {
+        "width": 339,
+        "scrollWidth": 452,
+        "clientWidth": 339,
+        "overflow": "auto",
+        "text": "(62.16)1(4πs)2[1−s2qw26(B12+B22)+O(s4)]."
+      },
+      {
+        "width": 339,
+        "scrollWidth": 418,
+        "clientWidth": 339,
+        "overflow": "auto",
+        "text": "(62.17)trspin(γμνγρσ)=4(δμσδνρ−δμρδνσ)"
+      },
+      {
+        "width": 354,
+        "scrollWidth": 711,
+        "clientWidth": 354,
+        "overflow": "auto",
+        "text": "(62.18)A4=g2F2(1112CA−13TFnf)=g2β04F2,β0=113CA−43TFnf."
+      },
+      {
+        "width": 354,
+        "scrollWidth": 518,
+        "clientWidth": 354,
+        "overflow": "auto",
+        "text": "(62.19)Γdiv(1)=−116π2ϵ∫d4xA4=−β0g264π2ϵ∫d4xF2."
+      },
+      {
+        "width": 354,
+        "scrollWidth": 387,
+        "clientWidth": 354,
+        "overflow": "auto",
+        "text": "(62.21)g0ZA¯1/2=μϵg,ZgZA¯1/2=1."
+      },
+      {
+        "width": 339,
+        "scrollWidth": 373,
+        "clientWidth": 339,
+        "overflow": "auto",
+        "text": "(62.22)0=ϵ+β(g)g+β(g)∂gln⁡Zg."
+      },
+      {
+        "width": 339,
+        "scrollWidth": 589,
+        "clientWidth": 339,
+        "overflow": "auto",
+        "text": "(62.23)β(g)=μdgdμ|g0=−g316π2(113CA−43TFnf)+O(g5)."
+      },
+      {
+        "width": 354,
+        "scrollWidth": 573,
+        "clientWidth": 354,
+        "overflow": "auto",
+        "text": "(62.24)dgg3=−β016π2dln⁡μ,1g2(Q)=1g2(μ0)+β08π2ln⁡Qμ0."
+      },
+      {
+        "width": 354,
+        "scrollWidth": 393,
+        "clientWidth": 354,
+        "overflow": "auto",
+        "text": "(62.25)αs(Q)=αs(μ0)1+β0αs(μ0)2πln⁡(Q/μ0)."
+      },
+      {
+        "width": 354,
+        "scrollWidth": 596,
+        "clientWidth": 354,
+        "overflow": "auto",
+        "text": "(62.26)Λnf=μ0exp[−2πβ0αs(μ0)],αs(Q)=2πβ0ln⁡(Q/Λnf)."
+      },
+      {
+        "width": 339,
+        "scrollWidth": 470,
+        "clientWidth": 339,
+        "overflow": "auto",
+        "text": "(62.27)∫0tγ(g(s))ds=γ02β0ln(1+β0g2(μ0)8π2t)."
+      },
+      {
+        "width": 354,
+        "scrollWidth": 434,
+        "clientWidth": 354,
+        "overflow": "auto",
+        "text": "(62.28)32(133−α)−(176−3α2)=113."
+      },
+      {
+        "width": 314,
+        "scrollWidth": 510,
+        "clientWidth": 314,
+        "overflow": "auto",
+        "text": "(176−3α2)−32(133−α)=176−396−3α2+3α2=−113."
+      }
+    ]
+  },
+  "page_errors": [],
+  "failed_requests": [],
+  "beforeprint": {
+    "allOpen": true,
+    "saved": true,
+    "initial": [
+      true,
+      false,
+      true,
+      false,
+      true,
+      false
+    ]
+  },
+  "print_restore": {
+    "restored": true,
+    "states": [
+      true,
+      false,
+      true,
+      false,
+      true,
+      false
+    ]
+  },
+  "print_figure": "workspace/book/research/ch62-asymptotic-freedom-mobile.svg",
+  "pdf": "workspace\\book\\research\\ch62-print-check.pdf",
+  "screenshots": [
+    "workspace\\book\\research\\ch62-browser-1440.png",
+    "workspace\\book\\research\\ch62-browser-390.png"
+  ]
+}

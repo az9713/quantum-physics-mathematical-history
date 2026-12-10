@@ -1,0 +1,116 @@
+{
+  "files": [
+    {
+      "file": "sources/primary/ch20_anderson1933-retypeset.pdf",
+      "bytes": 3236056,
+      "sha256": "7eb0a68fd5d031984b7ed49100e579781d4f9cd096280c8b81b07694cb5f0144",
+      "inspection": "See ch20-ledger.json for edition and exact pages actually viewed; acquisition alone is not inspection."
+    },
+    {
+      "file": "sources/primary/ch20_anderson1933.pdf",
+      "bytes": 2407504,
+      "sha256": "b22d25be65ca0600d58572ef8573cc7933a9f1d4e4eba56ffc84fc9dafda359f",
+      "inspection": "See ch20-ledger.json for edition and exact pages actually viewed; acquisition alone is not inspection."
+    },
+    {
+      "file": "sources/primary/ch20_dirac1928a.pdf",
+      "bytes": 525658,
+      "sha256": "194ae40dc8c88900fad59573960e0b94b16470260fea7f54a6ba0dbcd68b08d3",
+      "inspection": "See ch20-ledger.json for edition and exact pages actually viewed; acquisition alone is not inspection."
+    },
+    {
+      "file": "sources/primary/ch20_dirac1928b.pdf",
+      "bytes": 1120022,
+      "sha256": "c6dce9288e4e4588dad0ffb5007c7b5b9c8e4b0b93a3a41d0066b2ed772b3ac3",
+      "inspection": "See ch20-ledger.json for edition and exact pages actually viewed; acquisition alone is not inspection."
+    },
+    {
+      "file": "sources/primary/ch20_dirac1930.pdf",
+      "bytes": 1825376,
+      "sha256": "0ef761f007a1d6743038a9de3480754c86377e41a297866c3f392780391d9499",
+      "inspection": "See ch20-ledger.json for edition and exact pages actually viewed; acquisition alone is not inspection."
+    },
+    {
+      "file": "sources/primary/ch20_dirac1931.pdf",
+      "bytes": 182889,
+      "sha256": "b378b6a2fc4838949c9fc9293a78f96eea0c02cbb3e03f4eda3633ab2537a02f",
+      "inspection": "See ch20-ledger.json for edition and exact pages actually viewed; acquisition alone is not inspection."
+    },
+    {
+      "file": "sources/primary/ch20_gordon1926-original.pdf",
+      "bytes": 668464,
+      "sha256": "783887d1bc70b4af6c1a7f1d6a724ed2bb8ab6a0420221c5e14c18d9581f5718",
+      "inspection": "See ch20-ledger.json for edition and exact pages actually viewed; acquisition alone is not inspection."
+    },
+    {
+      "file": "sources/primary/ch20_klein1926-original.pdf",
+      "bytes": 522542,
+      "sha256": "0b9757b32f1dda32acc299dc0b933ec228a44ff59c461964424dcb3f08440147",
+      "inspection": "See ch20-ledger.json for edition and exact pages actually viewed; acquisition alone is not inspection."
+    },
+    {
+      "file": "sources/primary/ch20_klein1926.pdf",
+      "bytes": 2478664,
+      "sha256": "f7a15dfa8a3850a2963f76fe3f1a06852ac4f24227553cda3327e016413ccee1",
+      "inspection": "See ch20-ledger.json for edition and exact pages actually viewed; acquisition alone is not inspection."
+    },
+    {
+      "file": "sources/primary/ch20_oppenheimer1930.pdf",
+      "bytes": 306560,
+      "sha256": "0e306ce1a5a6d2c99a634f562e1945f0f22c9ab917c1101e162543b76943cc6e",
+      "inspection": "See ch20-ledger.json for edition and exact pages actually viewed; acquisition alone is not inspection."
+    }
+  ],
+  "initial_acquisition_log": [
+    {
+      "id": "dirac1928a",
+      "url": "https://strangepaths.com/wp-content/uploads/2008/01/dirac1928a.pdf",
+      "path": "book\\sources\\primary\\ch20_dirac1928a.pdf",
+      "pages": 15,
+      "sha256": "194ae40dc8c88900fad59573960e0b94b16470260fea7f54a6ba0dbcd68b08d3",
+      "status": "downloaded; page inspection separate"
+    },
+    {
+      "id": "dirac1928b",
+      "url": "https://www.astro.puc.cl/~rparra/tools/PAPERS/dirac_1928_II.pdf",
+      "path": "book\\sources\\primary\\ch20_dirac1928b.pdf",
+      "pages": 11,
+      "sha256": "c6dce9288e4e4588dad0ffb5007c7b5b9c8e4b0b93a3a41d0066b2ed772b3ac3",
+      "status": "downloaded; page inspection separate"
+    },
+    {
+      "id": "dirac1930",
+      "url": "https://www.uni-muenster.de/Physik.TP/archive/fileadmin/lehre/vorlesungen/friedrich/QT1213/Dirac-1930.pdf",
+      "path": "book\\sources\\primary\\ch20_dirac1930.pdf",
+      "pages": 7,
+      "sha256": "0ef761f007a1d6743038a9de3480754c86377e41a297866c3f392780391d9499",
+      "status": "downloaded; page inspection separate"
+    },
+    {
+      "id": "dirac1931",
+      "url": "https://wucj.lab.westlake.edu.cn/teach/CNYang/Lec7_dirac1931.pdf",
+      "error": "403 Client Error: Forbidden for url: https://wucj.lab.westlake.edu.cn/teach/CNYang/Lec7_dirac1931.pdf"
+    },
+    {
+      "id": "klein1926",
+      "url": "https://edition-open-sources.org/media/sources/10/10/sources10chap8.pdf",
+      "path": "book\\sources\\primary\\ch20_klein1926.pdf",
+      "pages": 14,
+      "sha256": "f7a15dfa8a3850a2963f76fe3f1a06852ac4f24227553cda3327e016413ccee1",
+      "status": "downloaded; page inspection separate"
+    },
+    {
+      "id": "oppenheimer1930",
+      "url": "https://authors.library.caltech.edu/records/x2723-ks397/files/OPPpr30a.pdf",
+      "path": "book\\sources\\primary\\ch20_oppenheimer1930.pdf",
+      "pages": 2,
+      "sha256": "0e306ce1a5a6d2c99a634f562e1945f0f22c9ab917c1101e162543b76943cc6e",
+      "status": "downloaded; page inspection separate"
+    }
+  ],
+  "additional_acquisition_logs": [
+    "ch20-scalar-originals.json",
+    "ch20-followup-sources.json"
+  ],
+  "note": "Off-by-one leaf map corrected in scalar originals before freeze; metadata leafNum is one-based and PyMuPDF index zero-based. Retypeset and original editions remain separately named."
+}

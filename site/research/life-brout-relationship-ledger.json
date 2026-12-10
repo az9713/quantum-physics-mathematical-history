@@ -1,0 +1,78 @@
+{
+  "edges": [
+    {
+      "from": "Robert Brout",
+      "to": "François Englert",
+      "type": "coauthorship",
+      "direction": "both",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence": "Original paper byline, pp.321-323."
+    },
+    {
+      "from": "Robert Brout",
+      "to": "François Englert",
+      "type": "scientific collaboration",
+      "direction": "both",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "evidence": "First-person colleague obituary and later scholarly memoir."
+    },
+    {
+      "from": "Robert Brout",
+      "to": "François Englert",
+      "type": "friendship",
+      "direction": "both",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "evidence": "Explicitly reported by Englert and later memoir; not inferred from coauthorship."
+    },
+    {
+      "from": "Robert Brout",
+      "to": "Ilya Prigogine",
+      "type": "research collaboration and academic setting",
+      "direction": "both",
+      "source_ids": [
+        "S03"
+      ],
+      "evidence": "Later memoir describes Brout's 1954-56 work in Prigogine's department and joint research."
+    },
+    {
+      "from": "Robert Brout",
+      "to": "Yoichiro Nambu",
+      "type": "documented intellectual influence",
+      "direction": "Brout and Englert report influence",
+      "source_ids": [
+        "S02",
+        "S04"
+      ],
+      "evidence": "Englert's accounts identify Nambu's 1960 work as an intellectual stimulus."
+    },
+    {
+      "from": "Robert Brout",
+      "to": "Martine Feist Brout",
+      "type": "marriage and family",
+      "direction": "both",
+      "source_ids": [
+        "S03"
+      ],
+      "evidence": "Retrospective memoir, not civil record."
+    },
+    {
+      "from": "Robert Brout",
+      "to": "Katherine Graham",
+      "type": "marriage and end-of-life care",
+      "direction": "both",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "evidence": "Englert obituary and later memoir; no medical or private records."
+    }
+  ]
+}

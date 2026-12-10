@@ -1,0 +1,1785 @@
+{
+  "lande1921": [
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            11
+          ]
+        ],
+        "date-time": "2026-11-11T15:02:36Z",
+        "timestamp": 1794409356192,
+        "version": "4.9.0"
+      },
+      "publisher-location": "Dordrecht",
+      "reference-count": 0,
+      "publisher": "Springer Netherlands",
+      "isbn-type": [
+        {
+          "value": "9789401082662",
+          "type": "print"
+        },
+        {
+          "value": "9789400939813",
+          "type": "electronic"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1988
+          ]
+        ]
+      },
+      "DOI": "10.1007/978-94-009-3981-3_23",
+      "type": "book-chapter",
+      "created": {
+        "date-parts": [
+          [
+            2012,
+            1,
+            18
+          ]
+        ],
+        "date-time": "2012-01-18T09:51:53Z",
+        "timestamp": 1326880313000
+      },
+      "page": "156-158",
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Über den anomalen Zeemaneffekt"
+      ],
+      "prefix": "10.1007",
+      "author": [
+        {
+          "given": "A.",
+          "family": "Landé",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "297",
+      "container-title": [
+        "Selected Scientific Papers of Alfred Landé"
+      ],
+      "language": "en",
+      "link": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/978-94-009-3981-3_23",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2014,
+            7,
+            17
+          ]
+        ],
+        "date-time": "2014-07-17T18:12:58Z",
+        "timestamp": 1405620778000
+      },
+      "score": 53.40618,
+      "resource": {
+        "primary": {
+          "URL": "http://link.springer.com/10.1007/978-94-009-3981-3_23"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            1988
+          ]
+        ]
+      },
+      "ISBN": [
+        "9789401082662",
+        "9789400939813"
+      ],
+      "references-count": 0,
+      "URL": "https://doi.org/10.1007/978-94-009-3981-3_23",
+      "relation": {
+        "is-part-of": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1007/978-94-009-3981-3",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "published": {
+        "date-parts": [
+          [
+            1988
+          ]
+        ]
+      }
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            11
+          ]
+        ],
+        "date-time": "2026-11-11T15:03:33Z",
+        "timestamp": 1794409413825,
+        "version": "4.9.0"
+      },
+      "publisher-location": "Dordrecht",
+      "reference-count": 2,
+      "publisher": "Springer Netherlands",
+      "isbn-type": [
+        {
+          "value": "9789401082662",
+          "type": "print"
+        },
+        {
+          "value": "9789400939813",
+          "type": "electronic"
+        }
+      ],
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1988,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1988-01-01T00:00:00Z",
+            "timestamp": 567993600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1988,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1988-01-01T00:00:00Z",
+            "timestamp": 567993600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1988
+          ]
+        ]
+      },
+      "DOI": "10.1007/978-94-009-3981-3_20",
+      "type": "book-chapter",
+      "created": {
+        "date-parts": [
+          [
+            2012,
+            1,
+            18
+          ]
+        ],
+        "date-time": "2012-01-18T09:51:53Z",
+        "timestamp": 1326880313000
+      },
+      "page": "131-141",
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Über den anomalen Zeemaneffekt (Teil I)"
+      ],
+      "prefix": "10.1007",
+      "author": [
+        {
+          "given": "A.",
+          "family": "Landé",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "297",
+      "reference": [
+        {
+          "key": "20_CR1",
+          "doi-asserted-by": "publisher",
+          "first-page": "221",
+          "DOI": "10.1002/andp.19203681903",
+          "volume": "63",
+          "author": "A Sommerfeld",
+          "year": "1920",
+          "unstructured": "A. Sommerfeld, Ann. d. Phys. 63, 221, 1920. Atombau u. Spektral-linien. 2. Aufl. S. 541.",
+          "journal-title": "Ann. d. Phys."
+        },
+        {
+          "key": "20_CR2",
+          "doi-asserted-by": "publisher",
+          "first-page": "199",
+          "DOI": "10.1007/BF01486053",
+          "volume": "9",
+          "author": "E Back",
+          "year": "1921",
+          "unstructured": "E. Back, Die Naturwissenschaften 9, 199, 1921.",
+          "journal-title": "Die Naturwissenschaften"
+        }
+      ],
+      "container-title": [
+        "Selected Scientific Papers of Alfred Landé"
+      ],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/978-94-009-3981-3_20",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2023,
+            2,
+            11
+          ]
+        ],
+        "date-time": "2023-02-11T09:18:18Z",
+        "timestamp": 1676107098000
+      },
+      "score": 50.407585,
+      "resource": {
+        "primary": {
+          "URL": "https://link.springer.com/10.1007/978-94-009-3981-3_20"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            1988
+          ]
+        ]
+      },
+      "ISBN": [
+        "9789401082662",
+        "9789400939813"
+      ],
+      "references-count": 2,
+      "URL": "https://doi.org/10.1007/978-94-009-3981-3_20",
+      "relation": {
+        "is-part-of": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1007/978-94-009-3981-3",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "published": {
+        "date-parts": [
+          [
+            1988
+          ]
+        ]
+      }
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            11
+          ]
+        ],
+        "date-time": "2026-11-11T15:03:03Z",
+        "timestamp": 1794409383358,
+        "version": "4.9.0"
+      },
+      "publisher-location": "Dordrecht",
+      "reference-count": 8,
+      "publisher": "Springer Netherlands",
+      "isbn-type": [
+        {
+          "value": "9789401082662",
+          "type": "print"
+        },
+        {
+          "value": "9789400939813",
+          "type": "electronic"
+        }
+      ],
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1988,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1988-01-01T00:00:00Z",
+            "timestamp": 567993600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1988,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1988-01-01T00:00:00Z",
+            "timestamp": 567993600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1988
+          ]
+        ]
+      },
+      "DOI": "10.1007/978-94-009-3981-3_21",
+      "type": "book-chapter",
+      "created": {
+        "date-parts": [
+          [
+            2012,
+            1,
+            18
+          ]
+        ],
+        "date-time": "2012-01-18T09:51:53Z",
+        "timestamp": 1326880313000
+      },
+      "page": "142-149",
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Über den anomalen Zeemaneffekt (II. Teil)"
+      ],
+      "prefix": "10.1007",
+      "author": [
+        {
+          "given": "A.",
+          "family": "Landé",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "297",
+      "reference": [
+        {
+          "key": "21_CR1",
+          "doi-asserted-by": "publisher",
+          "first-page": "221",
+          "DOI": "10.1002/andp.19203681903",
+          "volume": "63",
+          "author": "A Sommerfeld",
+          "year": "1920",
+          "unstructured": "A. Sommerfeld, Ann. d. Phys. 63, 221, 1920. Atombau und Spektrallinien, 2. Aufl., S. 541.",
+          "journal-title": "Ann. d. Phys."
+        },
+        {
+          "key": "21_CR2",
+          "first-page": "417",
+          "volume": "22",
+          "author": "A Landé",
+          "year": "1921",
+          "unstructured": "A. Landé, Phys. ZS.22, 417, 1921.",
+          "journal-title": "Phys. ZS"
+        },
+        {
+          "key": "21_CR3",
+          "doi-asserted-by": "publisher",
+          "first-page": "23",
+          "DOI": "10.1086/142521",
+          "volume": "51",
+          "author": "FA Saunders",
+          "year": "1920",
+          "unstructured": "F. A. Saunders, Astropbys. Journ. 51, 23, 1920.",
+          "journal-title": "Astropbys. Journ"
+        },
+        {
+          "key": "21_CR4",
+          "doi-asserted-by": "publisher",
+          "first-page": "378",
+          "DOI": "10.1002/andp.19213701206",
+          "volume": "65",
+          "author": "KW Meissner",
+          "year": "1921",
+          "unstructured": "K. W. Meissner, Ann: d. Phys. 65, 378, 1921.",
+          "journal-title": "Ann: d. Phys"
+        },
+        {
+          "key": "21_CR5",
+          "doi-asserted-by": "publisher",
+          "first-page": "239",
+          "DOI": "10.1103/PhysRev.6.239",
+          "volume": "6",
+          "author": "SJ Barnett",
+          "year": "1915",
+          "unstructured": "S. J. Barnett, Phys. Rev. 6, 239, 1915; 10, 7, 1917.",
+          "journal-title": "Phys. Rev"
+        },
+        {
+          "key": "21_CR6",
+          "doi-asserted-by": "publisher",
+          "first-page": "100",
+          "DOI": "10.1103/PhysRev.11.100",
+          "volume": "11",
+          "author": "JG Stewart",
+          "year": "1918",
+          "unstructured": "J. G. Stewart, Phys. Rev. 11, 100, 1918.",
+          "journal-title": "Phys. Rev"
+        },
+        {
+          "key": "21_CR7",
+          "first-page": "152",
+          "volume": "17",
+          "author": "H de Einstein",
+          "year": "1915",
+          "unstructured": "Einstein und de Haas, Verh. d. D. Phys. Ges. 17, 152, 1915.",
+          "journal-title": "Verh. d. D. Phys. Ges"
+        },
+        {
+          "key": "21_CR8",
+          "doi-asserted-by": "publisher",
+          "first-page": "109",
+          "DOI": "10.1002/andp.19193651802",
+          "volume": "60",
+          "author": "E Beck",
+          "year": "1919",
+          "unstructured": "E. Beck, Ann. d. Phys. 60, 109, 1919.",
+          "journal-title": "Ann. d. Phys"
+        }
+      ],
+      "container-title": [
+        "Selected Scientific Papers of Alfred Landé"
+      ],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/978-94-009-3981-3_21",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2023,
+            2,
+            10
+          ]
+        ],
+        "date-time": "2023-02-10T17:36:25Z",
+        "timestamp": 1676050585000
+      },
+      "score": 49.55742,
+      "resource": {
+        "primary": {
+          "URL": "https://link.springer.com/10.1007/978-94-009-3981-3_21"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            1988
+          ]
+        ]
+      },
+      "ISBN": [
+        "9789401082662",
+        "9789400939813"
+      ],
+      "references-count": 8,
+      "URL": "https://doi.org/10.1007/978-94-009-3981-3_21",
+      "relation": {
+        "is-part-of": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1007/978-94-009-3981-3",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "published": {
+        "date-parts": [
+          [
+            1988
+          ]
+        ]
+      }
+    }
+  ],
+  "p24": [
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            6
+          ]
+        ],
+        "date-time": "2026-10-06T05:15:38Z",
+        "timestamp": 1791263738224,
+        "version": "4.1.0"
+      },
+      "reference-count": 11,
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1925,
+                2,
+                1
+              ]
+            ],
+            "date-time": "1925-02-01T00:00:00Z",
+            "timestamp": -1417392000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "Z. Physik"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            1925,
+            2
+          ]
+        ]
+      },
+      "DOI": "10.1007/bf02980592",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2008,
+            11,
+            26
+          ]
+        ],
+        "date-time": "2008-11-26T16:38:03Z",
+        "timestamp": 1227717483000
+      },
+      "page": "373-385",
+      "source": "Crossref",
+      "is-referenced-by-count": 125,
+      "title": [
+        "Über den Einfluß der Geschwindigkeitsabhängigkeit der Elektronenmasse auf den Zeemaneffekt"
+      ],
+      "prefix": "10.1007",
+      "volume": "31",
+      "author": [
+        {
+          "given": "W.",
+          "family": "Pauli",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "297",
+      "reference": [
+        {
+          "key": "BF02980592_CR1",
+          "first-page": "491",
+          "volume": "17",
+          "author": "A. Sommerfeld",
+          "year": "1916",
+          "unstructured": "A. Sommerfeld. Phys. ZS.17, 491, 1916.",
+          "journal-title": "Phys. ZS."
+        },
+        {
+          "key": "BF02980592_CR2",
+          "first-page": "502",
+          "volume": "17",
+          "author": "A. Sommerfeld",
+          "year": "1916",
+          "unstructured": "A. Sommerfeld, Phys. ZS.17, l. c., S. 502, Gl. (5), 1916.",
+          "journal-title": "Phys. ZS."
+        },
+        {
+          "key": "BF02980592_CR3",
+          "unstructured": "Vgl. z. B. A. Sommerfeld, Atombau und Spektrallinien, 4. Aufl., 1924, 6. Kap. S. 417. Formel (27)."
+        },
+        {
+          "key": "BF02980592_CR4",
+          "unstructured": "Vgl. z. B. die Arbeit des Verfassers in ZS. f. Phys.20, 371, 1924. Daselbst auch ältere Literatur."
+        },
+        {
+          "key": "BF02980592_CR5",
+          "unstructured": "A. Sommerfeld, Atombau und Spektrallinien, 4. Aufl., 1924, 8. Kap., S. 587."
+        },
+        {
+          "key": "BF02980592_CR6",
+          "doi-asserted-by": "crossref",
+          "first-page": "291",
+          "DOI": "10.1007/BF01327336",
+          "volume": "26",
+          "author": "W. Heisenberg",
+          "year": "1924",
+          "unstructured": "Zwar hat W. Heisenberg, (ZS. f. Phys.26, 291, 1924) versucht, die Verhältnisse bei sukzessiver Anlagerung der Elektronen im Atom sowie die erstgenannten Modifikationen der klassischen Mechanik formal einheitlich zu erfassen.",
+          "journal-title": "(ZS. f. Phys."
+        },
+        {
+          "key": "BF02980592_CR7",
+          "unstructured": "Vgl. eine frühere Arbeit des Verfassers in ZS. f. Phys.16 155, 1923."
+        },
+        {
+          "key": "BF02980592_CR8",
+          "unstructured": "Vgl. Atombau und Spektrallinien, l. c. ZS. f. Phys.16. S. 622, Gl. (13);"
+        },
+        {
+          "key": "BF02980592_CR9",
+          "doi-asserted-by": "crossref",
+          "first-page": "726",
+          "DOI": "10.1007/BF01551031",
+          "volume": "11",
+          "author": "A. Landé",
+          "year": "1923",
+          "unstructured": "Vgl. A. Landé, Naturw.11, 726, 1923; Anmerkung 2) auf S. 375 der oben zitierten Arbeit des Verfassers in ZS. f. Phys.20, 1924.",
+          "journal-title": "Naturw."
+        },
+        {
+          "key": "BF02980592_CR10",
+          "doi-asserted-by": "crossref",
+          "first-page": "209",
+          "DOI": "10.1103/PhysRev.24.223",
+          "volume": "24",
+          "author": "R. A. Millikan",
+          "year": "1924",
+          "unstructured": "R. A. Millikan und J. S. Bowen, Phys. Rev.24, 209 und 223, 1924.",
+          "journal-title": "Phys. Rev."
+        },
+        {
+          "key": "BF02980592_CR11",
+          "doi-asserted-by": "crossref",
+          "first-page": "88",
+          "DOI": "10.1007/BF01327236",
+          "volume": "24",
+          "author": "A. Landé",
+          "year": "1924",
+          "unstructured": "A. Landé, ZS. f. Phys.24, 88 und25, 46, 1924.",
+          "journal-title": "ZS. f. Phys."
+        }
+      ],
+      "container-title": [
+        "Zeitschrift für Physik"
+      ],
+      "language": "de",
+      "link": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF02980592.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://link.springer.com/article/10.1007/BF02980592/fulltext.html",
+          "content-type": "text/html",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF02980592",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2019,
+            5,
+            21
+          ]
+        ],
+        "date-time": "2019-05-21T17:44:52Z",
+        "timestamp": 1558460692000
+      },
+      "score": 100.166695,
+      "resource": {
+        "primary": {
+          "URL": "http://link.springer.com/10.1007/BF02980592"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            1925,
+            2
+          ]
+        ]
+      },
+      "references-count": 11,
+      "journal-issue": {
+        "issue": "1",
+        "published-print": {
+          "date-parts": [
+            [
+              1925,
+              2
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "BF02980592"
+      ],
+      "URL": "https://doi.org/10.1007/bf02980592",
+      "ISSN": [
+        "0044-3328"
+      ],
+      "issn-type": [
+        {
+          "value": "0044-3328",
+          "type": "print"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1925,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2025,
+            10,
+            19
+          ]
+        ],
+        "date-time": "2025-10-19T21:10:51Z",
+        "timestamp": 1760908251781
+      },
+      "reference-count": 0,
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "2",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1910,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1910-06-01T00:00:00Z",
+            "timestamp": -1880409600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "Archiv für Entwicklungsmechanik der Organismen"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            1910,
+            6
+          ]
+        ]
+      },
+      "DOI": "10.1007/bf02263810",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2005,
+            11,
+            23
+          ]
+        ],
+        "date-time": "2005-11-23T03:02:08Z",
+        "timestamp": 1132714928000
+      },
+      "page": "236-253",
+      "source": "Crossref",
+      "is-referenced-by-count": 31,
+      "title": [
+        "Über den Einfluß der Kastration auf den Organismus"
+      ],
+      "prefix": "10.1007",
+      "volume": "30",
+      "author": [
+        {
+          "given": "Julius",
+          "family": "Tandler",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Siegfried",
+          "family": "Grosz",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "member": "297",
+      "container-title": [
+        "Archiv für Entwicklungsmechanik der Organismen"
+      ],
+      "language": "de",
+      "link": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF02263810.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://link.springer.com/article/10.1007/BF02263810/fulltext.html",
+          "content-type": "text/html",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF02263810",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2019,
+            5,
+            16
+          ]
+        ],
+        "date-time": "2019-05-16T15:17:01Z",
+        "timestamp": 1558019821000
+      },
+      "score": 54.563995,
+      "resource": {
+        "primary": {
+          "URL": "http://link.springer.com/10.1007/BF02263810"
+        }
+      },
+      "subtitle": [
+        "II. Die Skopzen"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1910,
+            6
+          ]
+        ]
+      },
+      "references-count": 0,
+      "journal-issue": {
+        "issue": "2",
+        "published-print": {
+          "date-parts": [
+            [
+              1910,
+              6
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "BF02263810"
+      ],
+      "URL": "https://doi.org/10.1007/bf02263810",
+      "ISSN": [
+        "0365-6039",
+        "1432-041X"
+      ],
+      "issn-type": [
+        {
+          "value": "0365-6039",
+          "type": "print"
+        },
+        {
+          "value": "1432-041X",
+          "type": "electronic"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1910,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2023,
+            8,
+            18
+          ]
+        ],
+        "date-time": "2023-08-18T19:14:10Z",
+        "timestamp": 1692386050603
+      },
+      "reference-count": 0,
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "10",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1906,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1906-10-01T00:00:00Z",
+            "timestamp": -1996099200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "Österr. botan. Zeitschrift"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            1906,
+            10
+          ]
+        ]
+      },
+      "DOI": "10.1007/bf01797836",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2005,
+            6,
+            20
+          ]
+        ],
+        "date-time": "2005-06-20T20:18:17Z",
+        "timestamp": 1119298697000
+      },
+      "page": "400-406",
+      "source": "Crossref",
+      "is-referenced-by-count": 1,
+      "title": [
+        "Über den Einfluß der Kohlensäure auf den Laubfall"
+      ],
+      "prefix": "10.1007",
+      "volume": "56",
+      "author": [
+        {
+          "given": "Johannes",
+          "family": "Furlani",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "member": "297",
+      "container-title": [
+        "Österreichische Botanische Zeitschrift"
+      ],
+      "language": "de",
+      "link": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF01797836.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://link.springer.com/article/10.1007/BF01797836/fulltext.html",
+          "content-type": "text/html",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF01797836",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2019,
+            5,
+            10
+          ]
+        ],
+        "date-time": "2019-05-10T13:30:03Z",
+        "timestamp": 1557495003000
+      },
+      "score": 54.50574,
+      "resource": {
+        "primary": {
+          "URL": "http://link.springer.com/10.1007/BF01797836"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            1906,
+            10
+          ]
+        ]
+      },
+      "references-count": 0,
+      "journal-issue": {
+        "issue": "10",
+        "published-print": {
+          "date-parts": [
+            [
+              1906,
+              10
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "BF01797836"
+      ],
+      "URL": "https://doi.org/10.1007/bf01797836",
+      "ISSN": [
+        "0378-2697",
+        "1615-6110"
+      ],
+      "issn-type": [
+        {
+          "value": "0378-2697",
+          "type": "print"
+        },
+        {
+          "value": "1615-6110",
+          "type": "electronic"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1906,
+            10
+          ]
+        ]
+      }
+    }
+  ],
+  "ug26": [
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            27
+          ]
+        ],
+        "date-time": "2026-09-27T14:19:33Z",
+        "timestamp": 1790518773132,
+        "version": "4.1.0"
+      },
+      "reference-count": 0,
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "2938",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1926,
+                2,
+                20
+              ]
+            ],
+            "date-time": "1926-02-20T00:00:00Z",
+            "timestamp": -1384214400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1926,
+                2,
+                20
+              ]
+            ],
+            "date-time": "1926-02-20T00:00:00Z",
+            "timestamp": -1384214400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "Nature"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            1926,
+            2,
+            20
+          ]
+        ]
+      },
+      "DOI": "10.1038/117265a0",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2008,
+            1,
+            2
+          ]
+        ],
+        "date-time": "2008-01-02T22:26:02Z",
+        "timestamp": 1199312762000
+      },
+      "page": "265-265",
+      "source": "Crossref",
+      "is-referenced-by-count": 8,
+      "title": [
+        "Spinning Electrons and the Structure of Spectra"
+      ],
+      "prefix": "10.1038",
+      "volume": "117",
+      "author": [
+        {
+          "given": "N.",
+          "family": "BOHR",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "297",
+      "container-title": [
+        "Nature"
+      ],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://www.nature.com/articles/117265a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/117265a0",
+          "content-type": "text/html",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/117265a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2025,
+            4,
+            10
+          ]
+        ],
+        "date-time": "2025-04-10T09:25:21Z",
+        "timestamp": 1744277121000
+      },
+      "score": 33.698982,
+      "resource": {
+        "primary": {
+          "URL": "https://www.nature.com/articles/117265a0"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            1926,
+            2,
+            20
+          ]
+        ]
+      },
+      "references-count": 0,
+      "journal-issue": {
+        "issue": "2938",
+        "published-print": {
+          "date-parts": [
+            [
+              1926,
+              2,
+              20
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "BF117265a0"
+      ],
+      "URL": "https://doi.org/10.1038/117265a0",
+      "ISSN": [
+        "0028-0836",
+        "1476-4687"
+      ],
+      "issn-type": [
+        {
+          "value": "0028-0836",
+          "type": "print"
+        },
+        {
+          "value": "1476-4687",
+          "type": "electronic"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1926,
+            2,
+            20
+          ]
+        ]
+      }
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            21
+          ]
+        ],
+        "date-time": "2026-11-21T01:29:14Z",
+        "timestamp": 1795224554284,
+        "version": "4.10.3"
+      },
+      "reference-count": 0,
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "2938",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1926,
+                2,
+                1
+              ]
+            ],
+            "date-time": "1926-02-01T00:00:00Z",
+            "timestamp": -1385856000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "Nature"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            1926,
+            2
+          ]
+        ]
+      },
+      "DOI": "10.1038/117264a0",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2008,
+            1,
+            2
+          ]
+        ],
+        "date-time": "2008-01-02T17:26:02Z",
+        "timestamp": 1199294762000
+      },
+      "page": "264-265",
+      "source": "Crossref",
+      "is-referenced-by-count": 348,
+      "title": [
+        "Spinning Electrons and the Structure of Spectra"
+      ],
+      "prefix": "10.1038",
+      "volume": "117",
+      "author": [
+        {
+          "given": "G. E.",
+          "family": "UHLENBECK",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "S.",
+          "family": "GOUDSMIT",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "297",
+      "container-title": [
+        "Nature"
+      ],
+      "language": "en",
+      "link": [
+        {
+          "URL": "http://www.nature.com/articles/117264a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/117264a0",
+          "content-type": "text/html",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/117264a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2021,
+            12,
+            1
+          ]
+        ],
+        "date-time": "2021-12-01T18:42:02Z",
+        "timestamp": 1638384122000
+      },
+      "score": 33.698982,
+      "resource": {
+        "primary": {
+          "URL": "https://www.nature.com/articles/117264a0"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            1926,
+            2
+          ]
+        ]
+      },
+      "references-count": 0,
+      "journal-issue": {
+        "issue": "2938",
+        "published-print": {
+          "date-parts": [
+            [
+              1926,
+              2
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "BF117264a0"
+      ],
+      "URL": "https://doi.org/10.1038/117264a0",
+      "ISSN": [
+        "0028-0836",
+        "1476-4687"
+      ],
+      "issn-type": [
+        {
+          "value": "0028-0836",
+          "type": "print"
+        },
+        {
+          "value": "1476-4687",
+          "type": "electronic"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1926,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            13
+          ]
+        ],
+        "date-time": "2025-06-13T15:26:15Z",
+        "timestamp": 1749828375548,
+        "version": "3.40.4"
+      },
+      "reference-count": 0,
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "2947",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1926,
+                4,
+                1
+              ]
+            ],
+            "date-time": "1926-04-01T00:00:00Z",
+            "timestamp": -1380758400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1926,
+                4,
+                1
+              ]
+            ],
+            "date-time": "1926-04-01T00:00:00Z",
+            "timestamp": -1380758400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "link.springer.com"
+        ],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "Nature"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            1926,
+            4,
+            24
+          ]
+        ]
+      },
+      "DOI": "10.1038/117587a0",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2008,
+            1,
+            2
+          ]
+        ],
+        "date-time": "2008-01-02T18:37:33Z",
+        "timestamp": 1199299053000
+      },
+      "page": "587-587",
+      "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 7,
+      "title": [
+        "Spinning Electrons and the Structure of Spectra"
+      ],
+      "prefix": "10.1038",
+      "volume": "117",
+      "author": [
+        {
+          "given": "J. C.",
+          "family": "SLATER",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "member": "297",
+      "published-online": {
+        "date-parts": [
+          [
+            1926,
+            4,
+            1
+          ]
+        ]
+      },
+      "container-title": [
+        "Nature"
+      ],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://www.nature.com/articles/117587a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/117587a0",
+          "content-type": "text/html",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/117587a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2025,
+            4,
+            11
+          ]
+        ],
+        "date-time": "2025-04-11T06:06:01Z",
+        "timestamp": 1744351561000
+      },
+      "score": 33.6945,
+      "resource": {
+        "primary": {
+          "URL": "https://www.nature.com/articles/117587a0"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            1926,
+            4,
+            1
+          ]
+        ]
+      },
+      "references-count": 0,
+      "journal-issue": {
+        "issue": "2947",
+        "published-print": {
+          "date-parts": [
+            [
+              1926,
+              4,
+              24
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "BF117587a0"
+      ],
+      "URL": "https://doi.org/10.1038/117587a0",
+      "ISSN": [
+        "0028-0836",
+        "1476-4687"
+      ],
+      "issn-type": [
+        {
+          "type": "print",
+          "value": "0028-0836"
+        },
+        {
+          "type": "electronic",
+          "value": "1476-4687"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1926,
+            4,
+            1
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "1 April 1926",
+          "order": 1,
+          "name": "first_online",
+          "label": "First Online",
+          "group": {
+            "name": "ArticleHistory",
+            "label": "Article History"
+          }
+        }
+      ]
+    }
+  ]
+}

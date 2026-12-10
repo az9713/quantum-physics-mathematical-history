@@ -1,0 +1,53 @@
+{
+  "purpose": "Show the parity transformation of an axial spin direction and a polar momentum.",
+  "inputs": {
+    "J": [
+      0,
+      0,
+      1
+    ],
+    "p": [
+      3,
+      0,
+      2
+    ],
+    "parity_J": [
+      0,
+      0,
+      1
+    ],
+    "parity_p": [
+      -3,
+      0,
+      -2
+    ]
+  },
+  "exact_dot_products": {
+    "J_dot_p": 2,
+    "P_J_dot_P_p": -2
+  },
+  "normalized_cosines": {
+    "initial": 0.5547001962252291,
+    "parity_image": -0.5547001962252291
+  },
+  "projection_pixels": {
+    "scale_px_per_coordinate_unit": 38,
+    "p_x_z_projection": [
+      114,
+      -76
+    ],
+    "parity_p_projection": [
+      -114,
+      76
+    ]
+  },
+  "precision": "Python binary64 for square roots; exact integer vectors and dot products.",
+  "tolerance": 1e-15,
+  "assertions": "parity leaves J unchanged and negates p; dot products are exact negatives.",
+  "svg": "book/figures/ch49-parity.svg",
+  "svg_sha256": "c81a68e9d3f9637e3b68b6f0a23c5e149b8a708ee96176225f561530c71c3f47",
+  "mobile_svg": "book/figures/ch49-parity-mobile.svg",
+  "mobile_svg_sha256": "38ef9c5bfcfb064e849a299a724cbe56215c0aa926dc7330b27e7afae90c5a4b",
+  "mobile_projection_assertion": "The stacked SVG uses the exact projected offsets (114,-76) and (-114,76) verified above.",
+  "environment": "Python 3, standard library only"
+}

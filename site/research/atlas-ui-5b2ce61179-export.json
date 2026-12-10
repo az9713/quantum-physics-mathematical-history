@@ -1,0 +1,2381 @@
+{
+  "schema_version": "1.0",
+  "scope": "41-name historical index; edges are documented relationship claims, not an exhaustive network",
+  "nodes": [
+    {
+      "id": "planck",
+      "name": "Max Planck",
+      "short": "Planck",
+      "group": "quantum",
+      "role": "Quantum energy and radiation",
+      "chapter_links": [
+        "chapters/ch01.html"
+      ],
+      "portrait_link": "lives/planck.html"
+    },
+    {
+      "id": "einstein",
+      "name": "Albert Einstein",
+      "short": "Einstein",
+      "group": "quantum",
+      "role": "Relativity, light quanta and statistical physics",
+      "chapter_links": [
+        "chapters/ch02.html",
+        "chapters/ch03.html",
+        "chapters/ch04.html",
+        "chapters/ch08.html",
+        "chapters/ch10.html"
+      ],
+      "portrait_link": "lives/einstein.html"
+    },
+    {
+      "id": "rutherford",
+      "name": "Ernest Rutherford",
+      "short": "Rutherford",
+      "group": "quantum",
+      "role": "Nuclear structure and radioactive decay",
+      "chapter_links": [
+        "chapters/ch05.html"
+      ],
+      "portrait_link": "lives/rutherford.html"
+    },
+    {
+      "id": "bohr",
+      "name": "Niels Bohr",
+      "short": "Bohr",
+      "group": "quantum",
+      "role": "Atomic structure and quantum theory",
+      "chapter_links": [
+        "chapters/ch06.html",
+        "chapters/ch07.html",
+        "chapters/ch18.html"
+      ],
+      "portrait_link": "lives/bohr.html"
+    },
+    {
+      "id": "de-broglie",
+      "name": "Louis de Broglie",
+      "short": "Broglie",
+      "group": "quantum",
+      "role": "Matter waves",
+      "chapter_links": [
+        "chapters/ch09.html"
+      ]
+    },
+    {
+      "id": "heisenberg",
+      "name": "Werner Heisenberg",
+      "short": "Heisenberg",
+      "group": "quantum",
+      "role": "Matrix mechanics and quantum uncertainty",
+      "chapter_links": [
+        "chapters/ch11.html",
+        "chapters/ch12.html",
+        "chapters/ch18.html"
+      ],
+      "portrait_link": "lives/heisenberg.html"
+    },
+    {
+      "id": "born",
+      "name": "Max Born",
+      "short": "Born",
+      "group": "quantum",
+      "role": "Quantum probability and matrix mechanics",
+      "chapter_links": [
+        "chapters/ch12.html",
+        "chapters/ch14.html",
+        "chapters/ch16.html",
+        "chapters/ch25.html",
+        "chapters/ch26.html"
+      ],
+      "portrait_link": "lives/born.html"
+    },
+    {
+      "id": "jordan",
+      "name": "Pascual Jordan",
+      "short": "Jordan",
+      "group": "quantum",
+      "role": "Matrix mechanics and quantum fields",
+      "chapter_links": [
+        "chapters/ch12.html",
+        "chapters/ch14.html",
+        "chapters/ch17.html",
+        "chapters/ch29.html"
+      ],
+      "portrait_link": "lives/jordan.html"
+    },
+    {
+      "id": "schrodinger",
+      "name": "Erwin Schrödinger",
+      "short": "Schrödinger",
+      "group": "quantum",
+      "role": "Wave mechanics",
+      "chapter_links": [
+        "chapters/ch13.html",
+        "chapters/ch14.html",
+        "chapters/ch15.html"
+      ],
+      "portrait_link": "lives/schrodinger.html"
+    },
+    {
+      "id": "pauli",
+      "name": "Wolfgang Pauli",
+      "short": "Pauli",
+      "group": "quantum",
+      "role": "Exclusion principle and quantum field theory",
+      "chapter_links": [
+        "chapters/ch15.html",
+        "chapters/ch19.html",
+        "chapters/ch22.html"
+      ],
+      "portrait_link": "lives/pauli.html"
+    },
+    {
+      "id": "dirac",
+      "name": "Paul Dirac",
+      "short": "Dirac",
+      "group": "quantum",
+      "role": "Relativistic electron theory and quantum radiation",
+      "chapter_links": [
+        "chapters/ch14.html",
+        "chapters/ch17.html",
+        "chapters/ch20.html",
+        "chapters/ch22.html",
+        "chapters/ch29.html"
+      ],
+      "portrait_link": "lives/dirac.html"
+    },
+    {
+      "id": "carl-anderson",
+      "name": "Carl David Anderson",
+      "short": "C. Anderson",
+      "group": "quantum",
+      "role": "Experimental discovery of the positron",
+      "chapter_links": []
+    },
+    {
+      "id": "fermi",
+      "name": "Enrico Fermi",
+      "short": "Fermi",
+      "group": "quantum",
+      "role": "Quantum statistics and nuclear physics",
+      "chapter_links": [
+        "chapters/ch22.html"
+      ],
+      "portrait_link": "lives/fermi.html"
+    },
+    {
+      "id": "bose",
+      "name": "Satyendra Nath Bose",
+      "short": "Bose",
+      "group": "quantum",
+      "role": "Quantum statistics of radiation",
+      "chapter_links": [
+        "chapters/ch10.html"
+      ],
+      "portrait_link": "lives/bose.html"
+    },
+    {
+      "id": "yang",
+      "name": "Chen Ning Yang",
+      "short": "Yang",
+      "group": "quantum",
+      "role": "Non-Abelian gauge theory and parity",
+      "chapter_links": []
+    },
+    {
+      "id": "mills",
+      "name": "Robert L. Mills",
+      "short": "Mills",
+      "group": "quantum",
+      "role": "Non-Abelian gauge theory",
+      "chapter_links": []
+    },
+    {
+      "id": "lee",
+      "name": "Tsung-Dao Lee",
+      "short": "Lee",
+      "group": "quantum",
+      "role": "Weak-interaction parity and particle theory",
+      "chapter_links": []
+    },
+    {
+      "id": "wu",
+      "name": "Chien-Shiung Wu",
+      "short": "Wu",
+      "group": "quantum",
+      "role": "Experimental tests of parity in beta decay",
+      "chapter_links": []
+    },
+    {
+      "id": "higgs",
+      "name": "Peter Higgs",
+      "short": "Higgs",
+      "group": "quantum",
+      "role": "Gauge-boson mass mechanism",
+      "chapter_links": []
+    },
+    {
+      "id": "englert",
+      "name": "François Englert",
+      "short": "Englert",
+      "group": "quantum",
+      "role": "Spontaneous symmetry breaking and gauge-boson mass",
+      "chapter_links": []
+    },
+    {
+      "id": "brout",
+      "name": "Robert Brout",
+      "short": "Brout",
+      "group": "quantum",
+      "role": "Spontaneous symmetry breaking and gauge-boson mass",
+      "chapter_links": []
+    },
+    {
+      "id": "philip-anderson",
+      "name": "Philip W. Anderson",
+      "short": "P. Anderson",
+      "group": "quantum",
+      "role": "Condensed matter and broken symmetry",
+      "chapter_links": []
+    },
+    {
+      "id": "goldstone",
+      "name": "Jeffrey Goldstone",
+      "short": "Goldstone",
+      "group": "quantum",
+      "role": "Broken-symmetry theorem",
+      "chapter_links": []
+    },
+    {
+      "id": "nambu",
+      "name": "Yoichiro Nambu",
+      "short": "Nambu",
+      "group": "quantum",
+      "role": "Spontaneous symmetry breaking in particle physics",
+      "chapter_links": [
+        "chapters/ch37.html"
+      ]
+    },
+    {
+      "id": "weinberg",
+      "name": "Steven Weinberg",
+      "short": "Weinberg",
+      "group": "quantum",
+      "role": "Quantum field theory and electroweak unification",
+      "chapter_links": []
+    },
+    {
+      "id": "salam",
+      "name": "Abdus Salam",
+      "short": "Salam",
+      "group": "quantum",
+      "role": "Quantum field theory and electroweak unification",
+      "chapter_links": []
+    },
+    {
+      "id": "wilczek",
+      "name": "Frank Wilczek",
+      "short": "Wilczek",
+      "group": "quantum",
+      "role": "Asymptotic freedom in gauge theory",
+      "chapter_links": []
+    },
+    {
+      "id": "gross",
+      "name": "David J. Gross",
+      "short": "Gross",
+      "group": "quantum",
+      "role": "Asymptotic freedom in gauge theory",
+      "chapter_links": []
+    },
+    {
+      "id": "politzer",
+      "name": "H. David Politzer",
+      "short": "Politzer",
+      "group": "quantum",
+      "role": "Asymptotic freedom in gauge theory",
+      "chapter_links": []
+    },
+    {
+      "id": "gell-mann",
+      "name": "Murray Gell-Mann",
+      "short": "Gell-Mann",
+      "group": "quantum",
+      "role": "Quark model and particle classification",
+      "chapter_links": []
+    },
+    {
+      "id": "zweig",
+      "name": "George Zweig",
+      "short": "Zweig",
+      "group": "quantum",
+      "role": "Ace model of hadrons",
+      "chapter_links": []
+    },
+    {
+      "id": "minkowski",
+      "name": "Hermann Minkowski",
+      "short": "Minkowski",
+      "group": "relativity",
+      "role": "Spacetime geometry",
+      "chapter_links": [
+        "chapters/ch08.html"
+      ]
+    },
+    {
+      "id": "grossmann",
+      "name": "Marcel Grossmann",
+      "short": "Grossmann",
+      "group": "relativity",
+      "role": "Differential geometry and gravitation",
+      "chapter_links": []
+    },
+    {
+      "id": "schwarzschild",
+      "name": "Karl Schwarzschild",
+      "short": "Schwarzschild",
+      "group": "relativity",
+      "role": "Exact solution of Einstein’s field equations",
+      "chapter_links": []
+    },
+    {
+      "id": "newton",
+      "name": "Isaac Newton",
+      "short": "Newton",
+      "group": "classical",
+      "role": "Classical mechanics and gravitation",
+      "chapter_links": [
+        "prologue.html"
+      ]
+    },
+    {
+      "id": "galileo",
+      "name": "Galileo Galilei",
+      "short": "Galilei",
+      "group": "classical",
+      "role": "Motion and astronomical observation",
+      "chapter_links": [
+        "prologue.html"
+      ]
+    },
+    {
+      "id": "kepler",
+      "name": "Johannes Kepler",
+      "short": "Kepler",
+      "group": "classical",
+      "role": "Planetary motion",
+      "chapter_links": [
+        "prologue.html"
+      ]
+    },
+    {
+      "id": "huygens",
+      "name": "Christiaan Huygens",
+      "short": "Huygens",
+      "group": "classical",
+      "role": "Optics and mechanics",
+      "chapter_links": [
+        "prologue.html"
+      ]
+    },
+    {
+      "id": "hooke",
+      "name": "Robert Hooke",
+      "short": "Hooke",
+      "group": "classical",
+      "role": "Mechanics and planetary dynamics",
+      "chapter_links": [
+        "prologue.html"
+      ]
+    },
+    {
+      "id": "wren",
+      "name": "Christopher Wren",
+      "short": "Wren",
+      "group": "classical",
+      "role": "Astronomy and scientific instrument design",
+      "chapter_links": [
+        "prologue.html"
+      ]
+    },
+    {
+      "id": "halley",
+      "name": "Edmond Halley",
+      "short": "Halley",
+      "group": "classical",
+      "role": "Astronomy and orbital motion",
+      "chapter_links": [
+        "prologue.html"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "born-heisenberg-coauthorship-1925-26-matrix-mechanics",
+      "source": "born",
+      "target": "heisenberg",
+      "type": "coauthorship",
+      "label": "1925–26 matrix mechanics",
+      "year_start": 1925,
+      "year_end": 1926,
+      "description": "They are coauthors of the three-author sequel received in 1925 and published in 1926.",
+      "evidence": [
+        {
+          "title": "Born, Heisenberg and Jordan, Zur Quantenmechanik II",
+          "url": "https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/born_jordan_heisenberg_ZPhys_35_557_1926.pdf",
+          "locator": "Opening page and three-author byline; received 16 Nov 1925",
+          "source_kind": "original paper scan"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "Opening page and three-author byline; received 16 Nov 1925",
+      "chapter_links": [
+        "chapters/ch12.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "born-jordan-coauthorship-1925-26-matrix-mechanics",
+      "source": "born",
+      "target": "jordan",
+      "type": "coauthorship",
+      "label": "1925–26 matrix mechanics",
+      "year_start": 1925,
+      "year_end": 1926,
+      "description": "They are coauthors of the three-author sequel received in 1925 and published in 1926.",
+      "evidence": [
+        {
+          "title": "Born, Heisenberg and Jordan, Zur Quantenmechanik II",
+          "url": "https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/born_jordan_heisenberg_ZPhys_35_557_1926.pdf",
+          "locator": "Opening page and three-author byline; received 16 Nov 1925",
+          "source_kind": "original paper scan"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "Opening page and three-author byline; received 16 Nov 1925",
+      "chapter_links": [
+        "chapters/ch12.html",
+        "chapters/ch14.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "heisenberg-jordan-coauthorship-1925-26-matrix-mechanics",
+      "source": "heisenberg",
+      "target": "jordan",
+      "type": "coauthorship",
+      "label": "1925–26 matrix mechanics",
+      "year_start": 1925,
+      "year_end": 1926,
+      "description": "They are coauthors of the three-author sequel received in 1925 and published in 1926.",
+      "evidence": [
+        {
+          "title": "Born, Heisenberg and Jordan, Zur Quantenmechanik II",
+          "url": "https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/born_jordan_heisenberg_ZPhys_35_557_1926.pdf",
+          "locator": "Opening page and three-author byline; received 16 Nov 1925",
+          "source_kind": "original paper scan"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "Opening page and three-author byline; received 16 Nov 1925",
+      "chapter_links": [
+        "chapters/ch12.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "born-jordan-coauthorship-born-jordan-paper",
+      "source": "born",
+      "target": "jordan",
+      "type": "coauthorship",
+      "label": "Born–Jordan paper",
+      "year_start": 1925,
+      "year_end": null,
+      "description": "Born and Jordan published the earlier two-author matrix-mechanics paper.",
+      "evidence": [
+        {
+          "title": "Born and Jordan, Zur Quantenmechanik",
+          "url": "https://doi.org/10.1007/BF01328531",
+          "locator": "1925 paper and author list",
+          "source_kind": "original paper / publisher metadata"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1925 paper and author list",
+      "chapter_links": [
+        "chapters/ch12.html",
+        "chapters/ch14.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "heisenberg-pauli-coauthorship-quantum-field-theory",
+      "source": "heisenberg",
+      "target": "pauli",
+      "type": "coauthorship",
+      "label": "Quantum field theory",
+      "year_start": 1929,
+      "year_end": null,
+      "description": "They coauthored a paper on the quantum dynamics of wave fields.",
+      "evidence": [
+        {
+          "title": "Heisenberg and Pauli, Zur Quantendynamik der Wellenfelder",
+          "url": "https://doi.org/10.1007/BF01340129",
+          "locator": "1929 paper and author list",
+          "source_kind": "original paper / bibliographic record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1929 paper and author list",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "fermi-yang-coauthorship-composite-meson-model",
+      "source": "fermi",
+      "target": "yang",
+      "type": "coauthorship",
+      "label": "Composite meson model",
+      "year_start": 1949,
+      "year_end": null,
+      "description": "They proposed a nucleon–antinucleon composite model for mesons.",
+      "evidence": [
+        {
+          "title": "Fermi and Yang, Are Mesons Elementary Particles?",
+          "url": "https://doi.org/10.1103/PhysRev.76.1739",
+          "locator": "1949 article byline and nucleon–antinucleon model",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1949 article byline and nucleon–antinucleon model",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "yang-mills-coauthorship-isotopic-gauge-theory",
+      "source": "yang",
+      "target": "mills",
+      "type": "coauthorship",
+      "label": "Isotopic gauge theory",
+      "year_start": 1954,
+      "year_end": null,
+      "description": "Their joint paper developed a local isotopic gauge principle.",
+      "evidence": [
+        {
+          "title": "Yang and Mills, Conservation of Isotopic Spin and Isotopic Gauge Invariance",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.96.191",
+          "locator": "1954 byline and references 1, 6, 9 and 10",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1954 byline and references 1, 6, 9 and 10",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "lee-yang-coauthorship-parity-proposal",
+      "source": "lee",
+      "target": "yang",
+      "type": "coauthorship",
+      "label": "Parity proposal",
+      "year_start": 1956,
+      "year_end": null,
+      "description": "They jointly examined whether parity conservation held in weak interactions.",
+      "evidence": [
+        {
+          "title": "Lee and Yang, Question of Parity Conservation in Weak Interactions",
+          "url": "https://doi.org/10.1103/PhysRev.104.254",
+          "locator": "1956 proposal and byline",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1956 proposal and byline",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "lee-wu-scientific-response-parity-test",
+      "source": "lee",
+      "target": "wu",
+      "type": "scientific-response",
+      "label": "Parity test",
+      "year_start": 1957,
+      "year_end": null,
+      "description": "Wu and collaborators tested beta-decay parity and cited the Lee–Yang proposal; this is a theory–experiment link, not an assertion of a private exchange.",
+      "evidence": [
+        {
+          "title": "Lee and Yang, Question of Parity Conservation in Weak Interactions",
+          "url": "https://doi.org/10.1103/PhysRev.104.254",
+          "locator": "1956 proposal and byline",
+          "source_kind": "original paper / publisher record"
+        },
+        {
+          "title": "Wu et al., Experimental Test of Parity Conservation in Beta Decay",
+          "url": "https://journals.aps.org/pr/pdf/10.1103/PhysRev.105.1413",
+          "locator": "1957 opening, authors and citation to Lee and Yang",
+          "source_kind": "original paper scan"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1956 proposal and byline; 1957 opening, authors and citation to Lee and Yang",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "yang-wu-scientific-response-parity-test",
+      "source": "yang",
+      "target": "wu",
+      "type": "scientific-response",
+      "label": "Parity test",
+      "year_start": 1957,
+      "year_end": null,
+      "description": "Wu and collaborators tested beta-decay parity and cited the Lee–Yang proposal; this is a theory–experiment link, not an assertion of a private exchange.",
+      "evidence": [
+        {
+          "title": "Lee and Yang, Question of Parity Conservation in Weak Interactions",
+          "url": "https://doi.org/10.1103/PhysRev.104.254",
+          "locator": "1956 proposal and byline",
+          "source_kind": "original paper / publisher record"
+        },
+        {
+          "title": "Wu et al., Experimental Test of Parity Conservation in Beta Decay",
+          "url": "https://journals.aps.org/pr/pdf/10.1103/PhysRev.105.1413",
+          "locator": "1957 opening, authors and citation to Lee and Yang",
+          "source_kind": "original paper scan"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1956 proposal and byline; 1957 opening, authors and citation to Lee and Yang",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "goldstone-salam-coauthorship-broken-symmetries",
+      "source": "goldstone",
+      "target": "salam",
+      "type": "coauthorship",
+      "label": "Broken symmetries",
+      "year_start": 1962,
+      "year_end": null,
+      "description": "They coauthored the 1962 paper proving forms of Goldstone’s conjecture.",
+      "evidence": [
+        {
+          "title": "Goldstone, Salam and Weinberg, Broken Symmetries",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.127.965",
+          "locator": "1962 byline and theorem",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1962 byline and theorem",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "goldstone-weinberg-coauthorship-broken-symmetries",
+      "source": "goldstone",
+      "target": "weinberg",
+      "type": "coauthorship",
+      "label": "Broken symmetries",
+      "year_start": 1962,
+      "year_end": null,
+      "description": "They coauthored the 1962 paper proving forms of Goldstone’s conjecture.",
+      "evidence": [
+        {
+          "title": "Goldstone, Salam and Weinberg, Broken Symmetries",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.127.965",
+          "locator": "1962 byline and theorem",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1962 byline and theorem",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "salam-weinberg-coauthorship-broken-symmetries",
+      "source": "salam",
+      "target": "weinberg",
+      "type": "coauthorship",
+      "label": "Broken symmetries",
+      "year_start": 1962,
+      "year_end": null,
+      "description": "They coauthored the 1962 paper proving forms of Goldstone’s conjecture.",
+      "evidence": [
+        {
+          "title": "Goldstone, Salam and Weinberg, Broken Symmetries",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.127.965",
+          "locator": "1962 byline and theorem",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1962 byline and theorem",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "englert-brout-coauthorship-gauge-boson-mass",
+      "source": "englert",
+      "target": "brout",
+      "type": "coauthorship",
+      "label": "Gauge-boson mass",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "They jointly published their gauge-vector-meson mass paper.",
+      "evidence": [
+        {
+          "title": "Englert and Brout, Broken Symmetry and the Mass of Gauge Vector Mesons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.321",
+          "locator": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+          "source_kind": "original paper / publisher reference list"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "englert-higgs-parallel-work-1964-gauge-mass-papers",
+      "source": "englert",
+      "target": "higgs",
+      "type": "parallel-work",
+      "label": "1964 gauge-mass papers",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "Their 1964 papers are separate author groups; this link does not claim an unverified private exchange or specific priority judgment.",
+      "evidence": [
+        {
+          "title": "Englert and Brout, Broken Symmetry and the Mass of Gauge Vector Mesons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.321",
+          "locator": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+          "source_kind": "original paper / publisher reference list"
+        },
+        {
+          "title": "Higgs, Broken Symmetries and the Masses of Gauge Bosons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.508",
+          "locator": "1964 byline and references to Goldstone",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg); 1964 byline and references to Goldstone",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "englert-nambu-publication-citation-nambu-s-symmetry-work",
+      "source": "nambu",
+      "target": "englert",
+      "type": "publication-citation",
+      "label": "Nambu’s symmetry work",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "The Englert–Brout paper explicitly cites Nambu’s 1960 and Nambu–Jona-Lasinio 1961 papers.",
+      "evidence": [
+        {
+          "title": "Englert and Brout, Broken Symmetry and the Mass of Gauge Vector Mesons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.321",
+          "locator": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+          "source_kind": "original paper / publisher reference list"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "englert-goldstone-publication-citation-cited-broken-symmetry-theorem",
+      "source": "goldstone",
+      "target": "englert",
+      "type": "publication-citation",
+      "label": "Cited broken-symmetry theorem",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "The Englert–Brout paper explicitly refers to the theorem of Goldstone, Salam and Weinberg.",
+      "evidence": [
+        {
+          "title": "Englert and Brout, Broken Symmetry and the Mass of Gauge Vector Mesons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.321",
+          "locator": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+          "source_kind": "original paper / publisher reference list"
+        },
+        {
+          "title": "Goldstone, Salam and Weinberg, Broken Symmetries",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.127.965",
+          "locator": "1962 byline and theorem",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg); 1962 byline and theorem",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "englert-salam-publication-citation-cited-broken-symmetry-theorem",
+      "source": "salam",
+      "target": "englert",
+      "type": "publication-citation",
+      "label": "Cited broken-symmetry theorem",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "The Englert–Brout paper explicitly refers to the theorem of Goldstone, Salam and Weinberg.",
+      "evidence": [
+        {
+          "title": "Englert and Brout, Broken Symmetry and the Mass of Gauge Vector Mesons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.321",
+          "locator": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+          "source_kind": "original paper / publisher reference list"
+        },
+        {
+          "title": "Goldstone, Salam and Weinberg, Broken Symmetries",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.127.965",
+          "locator": "1962 byline and theorem",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg); 1962 byline and theorem",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "englert-weinberg-publication-citation-cited-broken-symmetry-theorem",
+      "source": "weinberg",
+      "target": "englert",
+      "type": "publication-citation",
+      "label": "Cited broken-symmetry theorem",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "The Englert–Brout paper explicitly refers to the theorem of Goldstone, Salam and Weinberg.",
+      "evidence": [
+        {
+          "title": "Englert and Brout, Broken Symmetry and the Mass of Gauge Vector Mesons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.321",
+          "locator": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+          "source_kind": "original paper / publisher reference list"
+        },
+        {
+          "title": "Goldstone, Salam and Weinberg, Broken Symmetries",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.127.965",
+          "locator": "1962 byline and theorem",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg); 1962 byline and theorem",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "brout-higgs-parallel-work-1964-gauge-mass-papers",
+      "source": "brout",
+      "target": "higgs",
+      "type": "parallel-work",
+      "label": "1964 gauge-mass papers",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "Their 1964 papers are separate author groups; this link does not claim an unverified private exchange or specific priority judgment.",
+      "evidence": [
+        {
+          "title": "Englert and Brout, Broken Symmetry and the Mass of Gauge Vector Mesons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.321",
+          "locator": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+          "source_kind": "original paper / publisher reference list"
+        },
+        {
+          "title": "Higgs, Broken Symmetries and the Masses of Gauge Bosons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.508",
+          "locator": "1964 byline and references to Goldstone",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg); 1964 byline and references to Goldstone",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "brout-nambu-publication-citation-nambu-s-symmetry-work",
+      "source": "nambu",
+      "target": "brout",
+      "type": "publication-citation",
+      "label": "Nambu’s symmetry work",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "The Englert–Brout paper explicitly cites Nambu’s 1960 and Nambu–Jona-Lasinio 1961 papers.",
+      "evidence": [
+        {
+          "title": "Englert and Brout, Broken Symmetry and the Mass of Gauge Vector Mesons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.321",
+          "locator": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+          "source_kind": "original paper / publisher reference list"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "brout-goldstone-publication-citation-cited-broken-symmetry-theorem",
+      "source": "goldstone",
+      "target": "brout",
+      "type": "publication-citation",
+      "label": "Cited broken-symmetry theorem",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "The Englert–Brout paper explicitly refers to the theorem of Goldstone, Salam and Weinberg.",
+      "evidence": [
+        {
+          "title": "Englert and Brout, Broken Symmetry and the Mass of Gauge Vector Mesons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.321",
+          "locator": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+          "source_kind": "original paper / publisher reference list"
+        },
+        {
+          "title": "Goldstone, Salam and Weinberg, Broken Symmetries",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.127.965",
+          "locator": "1962 byline and theorem",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg); 1962 byline and theorem",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "brout-salam-publication-citation-cited-broken-symmetry-theorem",
+      "source": "salam",
+      "target": "brout",
+      "type": "publication-citation",
+      "label": "Cited broken-symmetry theorem",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "The Englert–Brout paper explicitly refers to the theorem of Goldstone, Salam and Weinberg.",
+      "evidence": [
+        {
+          "title": "Englert and Brout, Broken Symmetry and the Mass of Gauge Vector Mesons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.321",
+          "locator": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+          "source_kind": "original paper / publisher reference list"
+        },
+        {
+          "title": "Goldstone, Salam and Weinberg, Broken Symmetries",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.127.965",
+          "locator": "1962 byline and theorem",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg); 1962 byline and theorem",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "brout-weinberg-publication-citation-cited-broken-symmetry-theorem",
+      "source": "weinberg",
+      "target": "brout",
+      "type": "publication-citation",
+      "label": "Cited broken-symmetry theorem",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "The Englert–Brout paper explicitly refers to the theorem of Goldstone, Salam and Weinberg.",
+      "evidence": [
+        {
+          "title": "Englert and Brout, Broken Symmetry and the Mass of Gauge Vector Mesons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.321",
+          "locator": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+          "source_kind": "original paper / publisher reference list"
+        },
+        {
+          "title": "Goldstone, Salam and Weinberg, Broken Symmetries",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.127.965",
+          "locator": "1962 byline and theorem",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg); 1962 byline and theorem",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "higgs-goldstone-publication-citation-goldstone-model",
+      "source": "goldstone",
+      "target": "higgs",
+      "type": "publication-citation",
+      "label": "Goldstone model",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "Higgs’s gauge-boson paper explicitly references Goldstone’s model.",
+      "evidence": [
+        {
+          "title": "Higgs, Broken Symmetries and the Masses of Gauge Bosons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.508",
+          "locator": "1964 byline and references to Goldstone",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references to Goldstone",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "higgs-englert-publication-citation-1966-retrospective-citation",
+      "source": "englert",
+      "target": "higgs",
+      "type": "publication-citation",
+      "label": "1966 retrospective citation",
+      "year_start": 1966,
+      "year_end": null,
+      "description": "Higgs’s later paper explicitly cites Englert and Brout alongside his own earlier work.",
+      "evidence": [
+        {
+          "title": "Higgs, Spontaneous Symmetry Breakdown without Massless Bosons",
+          "url": "https://journals.aps.org/pr/pdf/10.1103/PhysRev.145.1156",
+          "locator": "1966 discussion explicitly citing Englert and Brout",
+          "source_kind": "original paper scan"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1966 discussion explicitly citing Englert and Brout",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "higgs-brout-publication-citation-1966-retrospective-citation",
+      "source": "brout",
+      "target": "higgs",
+      "type": "publication-citation",
+      "label": "1966 retrospective citation",
+      "year_start": 1966,
+      "year_end": null,
+      "description": "Higgs’s later paper explicitly cites Englert and Brout alongside his own earlier work.",
+      "evidence": [
+        {
+          "title": "Higgs, Spontaneous Symmetry Breakdown without Massless Bosons",
+          "url": "https://journals.aps.org/pr/pdf/10.1103/PhysRev.145.1156",
+          "locator": "1966 discussion explicitly citing Englert and Brout",
+          "source_kind": "original paper scan"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1966 discussion explicitly citing Englert and Brout",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "philip-anderson-yang-publication-citation-yang-mills-context",
+      "source": "yang",
+      "target": "philip-anderson",
+      "type": "publication-citation",
+      "label": "Yang–Mills context",
+      "year_start": 1963,
+      "year_end": null,
+      "description": "Anderson’s plasmons paper explicitly discusses Yang–Mills vector bosons.",
+      "evidence": [
+        {
+          "title": "P. W. Anderson, Plasmons, Gauge Invariance, and Mass",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.130.439",
+          "locator": "1963 abstract explicitly invokes Yang–Mills vector bosons",
+          "source_kind": "original paper / publisher record"
+        },
+        {
+          "title": "Yang and Mills, Conservation of Isotopic Spin and Isotopic Gauge Invariance",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.96.191",
+          "locator": "1954 article title and Yang–Mills byline",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1963 abstract names Yang–Mills vector bosons; 1954 article title and byline identify the authors",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "philip-anderson-mills-publication-citation-yang-mills-context",
+      "source": "mills",
+      "target": "philip-anderson",
+      "type": "publication-citation",
+      "label": "Yang–Mills context",
+      "year_start": 1963,
+      "year_end": null,
+      "description": "Anderson’s plasmons paper explicitly discusses Yang–Mills vector bosons.",
+      "evidence": [
+        {
+          "title": "P. W. Anderson, Plasmons, Gauge Invariance, and Mass",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.130.439",
+          "locator": "1963 abstract explicitly invokes Yang–Mills vector bosons",
+          "source_kind": "original paper / publisher record"
+        },
+        {
+          "title": "Yang and Mills, Conservation of Isotopic Spin and Isotopic Gauge Invariance",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.96.191",
+          "locator": "1954 article title and Yang–Mills byline",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1963 abstract names Yang–Mills vector bosons; 1954 article title and byline identify the authors",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "gross-wilczek-coauthorship-asymptotic-freedom",
+      "source": "gross",
+      "target": "wilczek",
+      "type": "coauthorship",
+      "label": "Asymptotic freedom",
+      "year_start": 1973,
+      "year_end": null,
+      "description": "They jointly published one of the 1973 non-Abelian gauge-theory papers.",
+      "evidence": [
+        {
+          "title": "Gross and Wilczek, Ultraviolet Behavior of Non-Abelian Gauge Theories",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.30.1343",
+          "locator": "1973 coauthored paper",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1973 coauthored paper",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "politzer-gross-parallel-independent-asymptotic-freedom",
+      "source": "politzer",
+      "target": "gross",
+      "type": "parallel-independent",
+      "label": "Asymptotic freedom",
+      "year_start": 1973,
+      "year_end": null,
+      "description": "Politzer’s separate paper and the Gross–Wilczek paper appeared in the same issue; the cited historical account identifies independent calculations.",
+      "evidence": [
+        {
+          "title": "Politzer, Reliable Perturbative Results for Strong Interactions?",
+          "url": "https://doi.org/10.1103/PhysRevLett.30.1346",
+          "locator": "1973 independent paper",
+          "source_kind": "original paper / publisher metadata"
+        },
+        {
+          "title": "Gross and Wilczek, Ultraviolet Behavior of Non-Abelian Gauge Theories",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.30.1343",
+          "locator": "1973 coauthored paper",
+          "source_kind": "original paper / publisher record"
+        },
+        {
+          "title": "Physics Today, 2004 Nobel and asymptotic freedom",
+          "url": "https://physicstoday.aip.org/news/physics-nobel-prize-goes-to-gross-politzer-and-wilczek-for-their-discovery-of-asymptotic-freedom",
+          "locator": "Accounts of the two 25 June 1973 papers",
+          "source_kind": "scholarly historical reporting"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "1973 independent paper; 1973 coauthored paper; Accounts of the two 25 June 1973 papers",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "politzer-wilczek-parallel-independent-asymptotic-freedom",
+      "source": "politzer",
+      "target": "wilczek",
+      "type": "parallel-independent",
+      "label": "Asymptotic freedom",
+      "year_start": 1973,
+      "year_end": null,
+      "description": "Politzer’s separate paper and the Gross–Wilczek paper appeared in the same issue; the cited historical account identifies independent calculations.",
+      "evidence": [
+        {
+          "title": "Politzer, Reliable Perturbative Results for Strong Interactions?",
+          "url": "https://doi.org/10.1103/PhysRevLett.30.1346",
+          "locator": "1973 independent paper",
+          "source_kind": "original paper / publisher metadata"
+        },
+        {
+          "title": "Gross and Wilczek, Ultraviolet Behavior of Non-Abelian Gauge Theories",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.30.1343",
+          "locator": "1973 coauthored paper",
+          "source_kind": "original paper / publisher record"
+        },
+        {
+          "title": "Physics Today, 2004 Nobel and asymptotic freedom",
+          "url": "https://physicstoday.aip.org/news/physics-nobel-prize-goes-to-gross-politzer-and-wilczek-for-their-discovery-of-asymptotic-freedom",
+          "locator": "Accounts of the two 25 June 1973 papers",
+          "source_kind": "scholarly historical reporting"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "1973 independent paper; 1973 coauthored paper; Accounts of the two 25 June 1973 papers",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "gell-mann-zweig-parallel-work-quark-and-ace-models",
+      "source": "gell-mann",
+      "target": "zweig",
+      "type": "parallel-work",
+      "label": "Quark and ace models",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "They put forward separate quark and ace schemes; this does not claim personal collaboration.",
+      "evidence": [
+        {
+          "title": "Gell-Mann, A Schematic Model of Baryons and Mesons",
+          "url": "https://doi.org/10.1016/S0031-9163(64)92001-3",
+          "locator": "1964 quark-model article",
+          "source_kind": "original paper / publisher metadata"
+        },
+        {
+          "title": "Zweig, An SU(3) Model for Strong Interaction Symmetry",
+          "url": "https://cds.cern.ch/record/352337",
+          "locator": "1964 CERN report, ace model",
+          "source_kind": "original report / CERN record"
+        },
+        {
+          "title": "Who invented quarks? CERN",
+          "url": "https://home.cern/who-invented-quarks/",
+          "locator": "Separate Gell-Mann paper and Zweig report and their dates",
+          "source_kind": "institutional historical summary"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "1964 quark-model article; 1964 CERN report, ace model; Separate Gell-Mann paper and Zweig report and their dates",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "yang-heisenberg-publication-citation-1954-references",
+      "source": "heisenberg",
+      "target": "yang",
+      "type": "publication-citation",
+      "label": "1954 references",
+      "year_start": 1954,
+      "year_end": null,
+      "description": "The joint Yang–Mills paper explicitly cites Heisenberg; citation alone does not establish a private relationship.",
+      "evidence": [
+        {
+          "title": "Yang and Mills, Conservation of Isotopic Spin and Isotopic Gauge Invariance",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.96.191",
+          "locator": "Printed p. 191, footnote 1; p. 194, footnote 9",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "Publisher reference list and original PDF OCR: Printed p. 191, footnote 1; p. 194, footnote 9",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "yang-pauli-publication-citation-1954-references",
+      "source": "pauli",
+      "target": "yang",
+      "type": "publication-citation",
+      "label": "1954 references",
+      "year_start": 1954,
+      "year_end": null,
+      "description": "The joint Yang–Mills paper explicitly cites Pauli; citation alone does not establish a private relationship.",
+      "evidence": [
+        {
+          "title": "Yang and Mills, Conservation of Isotopic Spin and Isotopic Gauge Invariance",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.96.191",
+          "locator": "Printed p. 192, footnote 6; p. 194, footnote 9",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "Publisher reference list and original PDF OCR: Printed p. 192, footnote 6; p. 194, footnote 9",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "yang-gell-mann-publication-citation-1954-references",
+      "source": "gell-mann",
+      "target": "yang",
+      "type": "publication-citation",
+      "label": "1954 references",
+      "year_start": 1954,
+      "year_end": null,
+      "description": "The joint Yang–Mills paper explicitly cites Gell-Mann; citation alone does not establish a private relationship.",
+      "evidence": [
+        {
+          "title": "Yang and Mills, Conservation of Isotopic Spin and Isotopic Gauge Invariance",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.96.191",
+          "locator": "Printed p. 195, footnote 10",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "Publisher reference list and original PDF OCR: Printed p. 195, footnote 10",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "mills-heisenberg-publication-citation-1954-references",
+      "source": "heisenberg",
+      "target": "mills",
+      "type": "publication-citation",
+      "label": "1954 references",
+      "year_start": 1954,
+      "year_end": null,
+      "description": "The joint Yang–Mills paper explicitly cites Heisenberg; citation alone does not establish a private relationship.",
+      "evidence": [
+        {
+          "title": "Yang and Mills, Conservation of Isotopic Spin and Isotopic Gauge Invariance",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.96.191",
+          "locator": "Printed p. 191, footnote 1; p. 194, footnote 9",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "Publisher reference list and original PDF OCR: Printed p. 191, footnote 1; p. 194, footnote 9",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "mills-pauli-publication-citation-1954-references",
+      "source": "pauli",
+      "target": "mills",
+      "type": "publication-citation",
+      "label": "1954 references",
+      "year_start": 1954,
+      "year_end": null,
+      "description": "The joint Yang–Mills paper explicitly cites Pauli; citation alone does not establish a private relationship.",
+      "evidence": [
+        {
+          "title": "Yang and Mills, Conservation of Isotopic Spin and Isotopic Gauge Invariance",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.96.191",
+          "locator": "Printed p. 192, footnote 6; p. 194, footnote 9",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "Publisher reference list and original PDF OCR: Printed p. 192, footnote 6; p. 194, footnote 9",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "mills-gell-mann-publication-citation-1954-references",
+      "source": "gell-mann",
+      "target": "mills",
+      "type": "publication-citation",
+      "label": "1954 references",
+      "year_start": 1954,
+      "year_end": null,
+      "description": "The joint Yang–Mills paper explicitly cites Gell-Mann; citation alone does not establish a private relationship.",
+      "evidence": [
+        {
+          "title": "Yang and Mills, Conservation of Isotopic Spin and Isotopic Gauge Invariance",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.96.191",
+          "locator": "Printed p. 195, footnote 10",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "Publisher reference list and original PDF OCR: Printed p. 195, footnote 10",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "dirac-bohr-correspondence-archive-correspondence",
+      "source": "dirac",
+      "target": "bohr",
+      "type": "correspondence",
+      "label": "Archive correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Dirac papers catalogue names this scientist among correspondents; individual letters and exact dates were not inspected.",
+      "evidence": [
+        {
+          "title": "P. A. M. Dirac papers, AIP archive catalogue",
+          "url": "https://history.aip.org/history/catalog/icos/1383.html",
+          "locator": "Collection description and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Collection description and named correspondents; individual letters not examined",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "dirac-born-correspondence-archive-correspondence",
+      "source": "dirac",
+      "target": "born",
+      "type": "correspondence",
+      "label": "Archive correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Dirac papers catalogue names this scientist among correspondents; individual letters and exact dates were not inspected.",
+      "evidence": [
+        {
+          "title": "P. A. M. Dirac papers, AIP archive catalogue",
+          "url": "https://history.aip.org/history/catalog/icos/1383.html",
+          "locator": "Collection description and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Collection description and named correspondents; individual letters not examined",
+      "chapter_links": [
+        "chapters/ch14.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "dirac-schrodinger-correspondence-archive-correspondence",
+      "source": "dirac",
+      "target": "schrodinger",
+      "type": "correspondence",
+      "label": "Archive correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Dirac papers catalogue names this scientist among correspondents; individual letters and exact dates were not inspected.",
+      "evidence": [
+        {
+          "title": "P. A. M. Dirac papers, AIP archive catalogue",
+          "url": "https://history.aip.org/history/catalog/icos/1383.html",
+          "locator": "Collection description and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Collection description and named correspondents; individual letters not examined",
+      "chapter_links": [
+        "chapters/ch14.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "dirac-heisenberg-correspondence-archive-correspondence",
+      "source": "dirac",
+      "target": "heisenberg",
+      "type": "correspondence",
+      "label": "Archive correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Dirac papers catalogue names this scientist among correspondents; individual letters and exact dates were not inspected.",
+      "evidence": [
+        {
+          "title": "P. A. M. Dirac papers, AIP archive catalogue",
+          "url": "https://history.aip.org/history/catalog/icos/1383.html",
+          "locator": "Collection description and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Collection description and named correspondents; individual letters not examined",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "dirac-pauli-correspondence-archive-correspondence",
+      "source": "dirac",
+      "target": "pauli",
+      "type": "correspondence",
+      "label": "Archive correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Dirac papers catalogue names this scientist among correspondents; individual letters and exact dates were not inspected.",
+      "evidence": [
+        {
+          "title": "P. A. M. Dirac papers, AIP archive catalogue",
+          "url": "https://history.aip.org/history/catalog/icos/1383.html",
+          "locator": "Collection description and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Collection description and named correspondents; individual letters not examined",
+      "chapter_links": [
+        "chapters/ch22.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "schrodinger-einstein-correspondence-archive-correspondence",
+      "source": "schrodinger",
+      "target": "einstein",
+      "type": "correspondence",
+      "label": "Archive correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Schrödinger correspondence catalogue names this scientist; individual letters and exact dates were not inspected.",
+      "evidence": [
+        {
+          "title": "Erwin Schrödinger selected correspondence, AIP archive catalogue",
+          "url": "https://history.aip.org/history/catalog/icos/5852.html",
+          "locator": "Collection description and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Collection description and named correspondents; individual letters not examined",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "schrodinger-born-correspondence-archive-correspondence",
+      "source": "schrodinger",
+      "target": "born",
+      "type": "correspondence",
+      "label": "Archive correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Schrödinger correspondence catalogue names this scientist; individual letters and exact dates were not inspected.",
+      "evidence": [
+        {
+          "title": "Erwin Schrödinger selected correspondence, AIP archive catalogue",
+          "url": "https://history.aip.org/history/catalog/icos/5852.html",
+          "locator": "Collection description and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Collection description and named correspondents; individual letters not examined",
+      "chapter_links": [
+        "chapters/ch14.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "schrodinger-pauli-correspondence-archive-correspondence",
+      "source": "schrodinger",
+      "target": "pauli",
+      "type": "correspondence",
+      "label": "Archive correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Schrödinger correspondence catalogue names this scientist; individual letters and exact dates were not inspected.",
+      "evidence": [
+        {
+          "title": "Erwin Schrödinger selected correspondence, AIP archive catalogue",
+          "url": "https://history.aip.org/history/catalog/icos/5852.html",
+          "locator": "Collection description and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Collection description and named correspondents; individual letters not examined",
+      "chapter_links": [
+        "chapters/ch15.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "schrodinger-planck-correspondence-archive-correspondence",
+      "source": "schrodinger",
+      "target": "planck",
+      "type": "correspondence",
+      "label": "Archive correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Schrödinger correspondence catalogue names this scientist; individual letters and exact dates were not inspected.",
+      "evidence": [
+        {
+          "title": "Erwin Schrödinger selected correspondence, AIP archive catalogue",
+          "url": "https://history.aip.org/history/catalog/icos/5852.html",
+          "locator": "Collection description and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Collection description and named correspondents; individual letters not examined",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "bohr-einstein-correspondence-bohr-correspondence",
+      "source": "bohr",
+      "target": "einstein",
+      "type": "correspondence",
+      "label": "Bohr correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Bohr archive supplement lists this scientist among correspondents; individual letters and their dates were not inspected for this edge.",
+      "evidence": [
+        {
+          "title": "Niels Bohr scientific correspondence, AIP archive catalogue",
+          "url": "https://history.aip.org/catalog/icos/3834.html",
+          "locator": "Supplement collection and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Supplement collection and named correspondents; individual letters not examined",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "bohr-heisenberg-correspondence-bohr-correspondence",
+      "source": "bohr",
+      "target": "heisenberg",
+      "type": "correspondence",
+      "label": "Bohr correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Bohr archive supplement lists this scientist among correspondents; individual letters and their dates were not inspected for this edge.",
+      "evidence": [
+        {
+          "title": "Niels Bohr scientific correspondence, AIP archive catalogue",
+          "url": "https://history.aip.org/catalog/icos/3834.html",
+          "locator": "Supplement collection and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Supplement collection and named correspondents; individual letters not examined",
+      "chapter_links": [
+        "chapters/ch18.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "bohr-pauli-correspondence-bohr-correspondence",
+      "source": "bohr",
+      "target": "pauli",
+      "type": "correspondence",
+      "label": "Bohr correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Bohr archive supplement lists this scientist among correspondents; individual letters and their dates were not inspected for this edge.",
+      "evidence": [
+        {
+          "title": "Niels Bohr scientific correspondence, AIP archive catalogue",
+          "url": "https://history.aip.org/catalog/icos/3834.html",
+          "locator": "Supplement collection and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Supplement collection and named correspondents; individual letters not examined",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "bohr-dirac-correspondence-bohr-correspondence",
+      "source": "bohr",
+      "target": "dirac",
+      "type": "correspondence",
+      "label": "Bohr correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Bohr archive supplement lists this scientist among correspondents; individual letters and their dates were not inspected for this edge.",
+      "evidence": [
+        {
+          "title": "Niels Bohr scientific correspondence, AIP archive catalogue",
+          "url": "https://history.aip.org/catalog/icos/3834.html",
+          "locator": "Supplement collection and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Supplement collection and named correspondents; individual letters not examined",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "bohr-pauli-correspondence-record-1922-1956-letters",
+      "source": "bohr",
+      "target": "pauli",
+      "type": "correspondence-record",
+      "label": "1922–1956 letters",
+      "year_start": 1922,
+      "year_end": 1956,
+      "description": "A separate archival catalogue specifically identifies Pauli–Bohr correspondence.",
+      "evidence": [
+        {
+          "title": "Wolfgang Pauli correspondence with Niels Bohr",
+          "url": "https://history.aip.org/history/catalog/icos/1490.html",
+          "locator": "Catalogue description, 1922–1956",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Catalogue description, 1922–1956",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "planck-einstein-correspondence-einstein-archive",
+      "source": "planck",
+      "target": "einstein",
+      "type": "correspondence",
+      "label": "Einstein archive",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Einstein collection identifies Planck among correspondents; individual letters and exact dates were not inspected.",
+      "evidence": [
+        {
+          "title": "Albert Einstein collection, AIP archive catalogue",
+          "url": "https://history.aip.org/catalog/icos/1394.html",
+          "locator": "Collection description: Planck is a correspondent",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Collection description: Planck is a correspondent",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "born-einstein-correspondence-born-einstein-correspondence",
+      "source": "born",
+      "target": "einstein",
+      "type": "correspondence",
+      "label": "Born–Einstein correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Born archive contains scientific and family correspondence, including Einstein.",
+      "evidence": [
+        {
+          "title": "Max Born correspondence with Albert Einstein",
+          "url": "https://history.aip.org/history/catalog/icos/1356.html",
+          "locator": "Archive catalogue, circa 1916–1954; individual letters not inspected",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Archive catalogue, circa 1916–1954; individual letters not inspected",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "einstein-bohr-friendship-affection-in-letters",
+      "source": "einstein",
+      "target": "bohr",
+      "type": "friendship",
+      "label": "Affection in letters",
+      "year_start": 1922,
+      "year_end": 1923,
+      "description": "Their published 1922–23 letters express mutual affection and admiration; the claim is bounded to those letters.",
+      "evidence": [
+        {
+          "title": "Einstein and Bohr: letters of 1922 and 1923",
+          "url": "https://www.einstein.caltech.edu/documents/27041/nobel-ae-bohr.pdf",
+          "locator": "11 November 1922 and 10 January 1923, facsimiles and translations",
+          "source_kind": "contemporary letters in edited collection"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "11 November 1922 and 10 January 1923, facsimiles and translations",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "einstein-bohr-scientific-debate-epr-and-bohr-s-reply",
+      "source": "einstein",
+      "target": "bohr",
+      "type": "scientific-debate",
+      "label": "EPR and Bohr’s reply",
+      "year_start": 1935,
+      "year_end": null,
+      "description": "Einstein, Podolsky and Rosen argued about completeness; Bohr replied to that paper.",
+      "evidence": [
+        {
+          "title": "Einstein, Podolsky and Rosen, Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?",
+          "url": "https://doi.org/10.1103/PhysRev.47.777",
+          "locator": "1935 article and author list",
+          "source_kind": "original paper / publisher record"
+        },
+        {
+          "title": "Bohr, Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?",
+          "url": "https://doi.org/10.1103/PhysRev.48.696",
+          "locator": "1935 reply to EPR",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1935 article and author list; 1935 reply to EPR",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "einstein-grossmann-coauthorship-entwurf-theory",
+      "source": "einstein",
+      "target": "grossmann",
+      "type": "coauthorship",
+      "label": "Entwurf theory",
+      "year_start": 1913,
+      "year_end": null,
+      "description": "Their joint Entwurf assigns physical and mathematical parts to Einstein and Grossmann.",
+      "evidence": [
+        {
+          "title": "Einstein and Grossmann, Entwurf einer verallgemeinerten Relativitätstheorie",
+          "url": "https://zenodo.org/records/7092832",
+          "locator": "1913 work: physical and mathematical parts and credited authors",
+          "source_kind": "archival publication record"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "1913 work: physical and mathematical parts and credited authors",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "einstein-grossmann-friendship-dissertation-dedication",
+      "source": "einstein",
+      "target": "grossmann",
+      "type": "friendship",
+      "label": "Friendship in quoted documents",
+      "year_start": 1901,
+      "year_end": 1905,
+      "description": "A tertiary biography quotes Einstein calling Grossmann a friend in an 1901 letter and dedicating his 1905 dissertation to him.",
+      "evidence": [
+        {
+          "title": "Marcel Grossmann biography and correspondence",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Grossmann/",
+          "locator": "Biography paragraphs quoting the 1901 Einstein–Grossmann exchange and 1905 dissertation dedication",
+          "source_kind": "tertiary biography quoting documents"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Biography transcription of the 1901 exchange and 1905 dedication; original manuscripts not independently inspected",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "minkowski-einstein-teaching-eth-teacher",
+      "source": "minkowski",
+      "target": "einstein",
+      "type": "teaching",
+      "label": "ETH teacher",
+      "year_start": null,
+      "year_end": null,
+      "description": "The ETH archive identifies Minkowski as Einstein’s former teacher; no private dialogue is reconstructed.",
+      "evidence": [
+        {
+          "title": "Hermann Minkowski, ETH library and university archive",
+          "url": "https://library.ethz.ch/sammlungen-und-archive/kurzportraets/hermann-minkowski-1864-1909.html",
+          "locator": "Einstein student record and spacetime work",
+          "source_kind": "university archive"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Einstein student record and spacetime work",
+      "chapter_links": [
+        "chapters/ch08.html"
+      ],
+      "directed": true
+    },
+    {
+      "id": "einstein-schwarzschild-correspondence-1916-gravitation-letter",
+      "source": "einstein",
+      "target": "schwarzschild",
+      "type": "correspondence",
+      "label": "1916 gravitation letter",
+      "year_start": 1916,
+      "year_end": null,
+      "description": "Einstein’s 9 January letter discusses Schwarzschild’s solution and its presentation; the cited scholarly edition quotes it.",
+      "evidence": [
+        {
+          "title": "The First Solutions and the Challenge of Their Interpretation",
+          "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781400888689-008/html",
+          "locator": "Scholarly edition quotes Einstein to Schwarzschild, 9 January 1916",
+          "source_kind": "scholarly edition quoting contemporary letter"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Scholarly edition quotes Einstein to Schwarzschild, 9 January 1916",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "bose-einstein-publication-facilitation-translation-and-submission",
+      "source": "bose",
+      "target": "einstein",
+      "type": "publication-facilitation",
+      "label": "Translation and submission",
+      "year_start": 1924,
+      "year_end": null,
+      "description": "Einstein translated Bose’s paper and arranged its submission, as recorded in the cited postcard and historical study.",
+      "evidence": [
+        {
+          "title": "Bose, Einstein and the origins of quantum statistics",
+          "url": "https://doi.org/10.1063/1.2387088",
+          "locator": "1924 Einstein postcard, translation and publication; historical account",
+          "source_kind": "scholarly history quoting correspondence"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "1924 Einstein postcard, translation and publication; historical account",
+      "chapter_links": [
+        "chapters/ch10.html"
+      ],
+      "directed": true
+    },
+    {
+      "id": "bose-einstein-scientific-development-quantum-statistics",
+      "source": "bose",
+      "target": "einstein",
+      "type": "scientific-development",
+      "label": "Quantum statistics",
+      "year_start": 1924,
+      "year_end": null,
+      "description": "Einstein extended Bose’s radiation counting to material gases; the cited source distinguishes their contributions.",
+      "evidence": [
+        {
+          "title": "Bose, Einstein and the origins of quantum statistics",
+          "url": "https://doi.org/10.1063/1.2387088",
+          "locator": "1924 Einstein postcard, translation and publication; historical account",
+          "source_kind": "scholarly history quoting correspondence"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "1924 Einstein postcard, translation and publication; historical account",
+      "chapter_links": [
+        "chapters/ch10.html"
+      ],
+      "directed": true
+    },
+    {
+      "id": "de-broglie-einstein-intellectual-citation-matter-waves-and-gases",
+      "source": "de-broglie",
+      "target": "einstein",
+      "type": "intellectual-citation",
+      "label": "Matter waves and gases",
+      "year_start": 1925,
+      "year_end": null,
+      "description": "The Einstein Papers introduction documents Einstein’s use of de Broglie’s matter-wave ideas in the gas work.",
+      "evidence": [
+        {
+          "title": "Collected Papers of Albert Einstein, Volume 15 introduction",
+          "url": "https://assets.press.princeton.edu/chapters/i11327.pdf",
+          "locator": "Introduction, matter-wave and ideal-gas discussion",
+          "source_kind": "scholarly edition introduction"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Introduction, matter-wave and ideal-gas discussion",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "einstein-schrodinger-scientific-discussion-gas-statistics-and-wave-mechanics",
+      "source": "einstein",
+      "target": "schrodinger",
+      "type": "scientific-discussion",
+      "label": "Gas statistics and wave mechanics",
+      "year_start": 1925,
+      "year_end": 1926,
+      "description": "The scholarly edition discusses Einstein–Schrödinger exchanges about statistics and matter waves, cautiously as partial inspiration.",
+      "evidence": [
+        {
+          "title": "Collected Papers of Albert Einstein, Volume 15 introduction",
+          "url": "https://assets.press.princeton.edu/chapters/i11327.pdf",
+          "locator": "Introduction, matter-wave and ideal-gas discussion",
+          "source_kind": "scholarly edition introduction"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Introduction, matter-wave and ideal-gas discussion",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "rutherford-bohr-scientific-association-manchester-work",
+      "source": "rutherford",
+      "target": "bohr",
+      "type": "scientific-association",
+      "label": "Manchester work",
+      "year_start": 1912,
+      "year_end": null,
+      "description": "Bohr worked with Rutherford at Manchester; the cited institutional history dates the association.",
+      "evidence": [
+        {
+          "title": "Rutherford’s Nuclear World, AIP",
+          "url": "https://history.aip.org/exhibits/rutherford/sections/alpha-particles-atom.html",
+          "locator": "Bohr first worked with Rutherford in Manchester in 1912",
+          "source_kind": "institutional history"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Bohr first worked with Rutherford in Manchester in 1912",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "schrodinger-heisenberg-scientific-response-equivalence-of-mechanics",
+      "source": "heisenberg",
+      "target": "schrodinger",
+      "type": "scientific-response",
+      "label": "Equivalence of mechanics",
+      "year_start": 1926,
+      "year_end": null,
+      "description": "Schrödinger’s paper explicitly compares his wave mechanics with the Heisenberg–Born–Jordan formulation.",
+      "evidence": [
+        {
+          "title": "Schrödinger, On the Relation of Heisenberg-Born-Jordan Quantum Mechanics to Mine",
+          "url": "https://strangepaths.com/wp-content/uploads/2008/01/schrodinger1926c.pdf",
+          "locator": "1926 original paper, title and first page",
+          "source_kind": "original paper scan"
+        },
+        {
+          "title": "Born, Heisenberg and Jordan, Zur Quantenmechanik II",
+          "url": "https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/born_jordan_heisenberg_ZPhys_35_557_1926.pdf",
+          "locator": "Opening page and three-author byline; received 16 Nov 1925",
+          "source_kind": "original paper scan"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1926 original paper, title and first page; Opening page and three-author byline; received 16 Nov 1925",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "schrodinger-born-scientific-response-equivalence-of-mechanics",
+      "source": "born",
+      "target": "schrodinger",
+      "type": "scientific-response",
+      "label": "Equivalence of mechanics",
+      "year_start": 1926,
+      "year_end": null,
+      "description": "Schrödinger’s paper explicitly compares his wave mechanics with the Heisenberg–Born–Jordan formulation.",
+      "evidence": [
+        {
+          "title": "Schrödinger, On the Relation of Heisenberg-Born-Jordan Quantum Mechanics to Mine",
+          "url": "https://strangepaths.com/wp-content/uploads/2008/01/schrodinger1926c.pdf",
+          "locator": "1926 original paper, title and first page",
+          "source_kind": "original paper scan"
+        },
+        {
+          "title": "Born, Heisenberg and Jordan, Zur Quantenmechanik II",
+          "url": "https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/born_jordan_heisenberg_ZPhys_35_557_1926.pdf",
+          "locator": "Opening page and three-author byline; received 16 Nov 1925",
+          "source_kind": "original paper scan"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1926 original paper, title and first page; Opening page and three-author byline; received 16 Nov 1925",
+      "chapter_links": [
+        "chapters/ch14.html"
+      ],
+      "directed": true
+    },
+    {
+      "id": "schrodinger-jordan-scientific-response-equivalence-of-mechanics",
+      "source": "jordan",
+      "target": "schrodinger",
+      "type": "scientific-response",
+      "label": "Equivalence of mechanics",
+      "year_start": 1926,
+      "year_end": null,
+      "description": "Schrödinger’s paper explicitly compares his wave mechanics with the Heisenberg–Born–Jordan formulation.",
+      "evidence": [
+        {
+          "title": "Schrödinger, On the Relation of Heisenberg-Born-Jordan Quantum Mechanics to Mine",
+          "url": "https://strangepaths.com/wp-content/uploads/2008/01/schrodinger1926c.pdf",
+          "locator": "1926 original paper, title and first page",
+          "source_kind": "original paper scan"
+        },
+        {
+          "title": "Born, Heisenberg and Jordan, Zur Quantenmechanik II",
+          "url": "https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/born_jordan_heisenberg_ZPhys_35_557_1926.pdf",
+          "locator": "Opening page and three-author byline; received 16 Nov 1925",
+          "source_kind": "original paper scan"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1926 original paper, title and first page; Opening page and three-author byline; received 16 Nov 1925",
+      "chapter_links": [
+        "chapters/ch14.html"
+      ],
+      "directed": true
+    },
+    {
+      "id": "fermi-dirac-parallel-independent-quantum-statistics",
+      "source": "fermi",
+      "target": "dirac",
+      "type": "parallel-independent",
+      "label": "Quantum statistics",
+      "year_start": 1926,
+      "year_end": null,
+      "description": "Fermi and Dirac reached related exclusion-based statistics by distinct routes; the two original publications and historical analysis are cited.",
+      "evidence": [
+        {
+          "title": "Fermi, Zur Quantelung des idealen einatomigen Gases",
+          "url": "https://doi.org/10.1007/BF01400221",
+          "locator": "1926 quantum-gas paper, Zeitschrift für Physik 36, 902–912",
+          "source_kind": "original paper / publisher metadata"
+        },
+        {
+          "title": "Dirac, On the Theory of Quantum Mechanics",
+          "url": "https://ethw-images.s3.us-east-va.perf.cloud.ovh.us/ethw/0/06/P2_Proc._R._Soc._Lond._A-1926-Dirac-661-77.pdf",
+          "locator": "1926 paper, identical-particle symmetry treatment",
+          "source_kind": "original paper scan"
+        },
+        {
+          "title": "Fermi–Dirac statistics and their independent routes",
+          "url": "https://link.springer.com/article/10.1140/epjh/s13129-021-00033-6",
+          "locator": "Historical analysis of 1926 papers and Pauli correspondence",
+          "source_kind": "scholarly historical analysis"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "1926 quantum-gas paper, Zeitschrift für Physik 36, 902–912; 1926 paper, identical-particle symmetry treatment; Historical analysis of 1926 papers and Pauli correspondence",
+      "chapter_links": [
+        "chapters/ch22.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "dirac-carl-anderson-theory-experiment-positron-history",
+      "source": "dirac",
+      "target": "carl-anderson",
+      "type": "theory-experiment",
+      "label": "Positron history",
+      "year_start": 1931,
+      "year_end": 1933,
+      "description": "Dirac’s theory and Anderson’s later positive-electron observations are distinct contributions; the participant lecture discusses their connection.",
+      "evidence": [
+        {
+          "title": "Dirac, Quantised Singularities in the Electromagnetic Field",
+          "url": "https://www.physics.mcgill.ca/~keshav/551III/dirac1931.pdf",
+          "locator": "1931 paper, prediction of an antielectron",
+          "source_kind": "original paper / publisher record"
+        },
+        {
+          "title": "Anderson, The Positive Electron",
+          "url": "https://doi.org/10.1103/PhysRev.43.491",
+          "locator": "1933 experimental paper, positron observations",
+          "source_kind": "original paper / publisher record"
+        },
+        {
+          "title": "Carl Anderson Nobel lecture",
+          "url": "https://www.nobelprize.org/uploads/2018/06/anderson-lecture.pdf",
+          "locator": "Experimental positive-electron account and theoretical context",
+          "source_kind": "participant lecture"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "1931 paper, prediction of an antielectron; 1933 experimental paper, positron observations; Experimental positive-electron account and theoretical context",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "galileo-kepler-correspondence-1597-book-exchange",
+      "source": "galileo",
+      "target": "kepler",
+      "type": "correspondence",
+      "label": "1597 book exchange",
+      "year_start": 1597,
+      "year_end": null,
+      "description": "The Museo Galileo archive records Galileo’s letter acknowledging Kepler’s book.",
+      "evidence": [
+        {
+          "title": "Galileo archive chronology, 1597",
+          "url": "https://galileoteca.museogalileo.it/GTArchivi/QCrono?anno=1597&lang=it",
+          "locator": "4 August 1597 Galileo letter acknowledges Kepler’s book",
+          "source_kind": "museum archive chronology"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "4 August 1597 Galileo letter acknowledges Kepler’s book",
+      "chapter_links": [
+        "prologue.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "kepler-newton-scientific-development-planetary-motion",
+      "source": "kepler",
+      "target": "newton",
+      "type": "scientific-development",
+      "label": "Planetary motion",
+      "year_start": 1687,
+      "year_end": null,
+      "description": "Newton’s Principia treated the astronomical rules associated with Kepler; the cited history discusses their approximate status.",
+      "evidence": [
+        {
+          "title": "Newton’s Principia and Kepler’s planetary findings",
+          "url": "https://plato.stanford.edu/archives/win2019/entries/newton-principia/",
+          "locator": "Historical discussion of the Principia and Keplerian rules",
+          "source_kind": "scholarly reference"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Historical discussion of the Principia and Keplerian rules",
+      "chapter_links": [
+        "prologue.html"
+      ],
+      "directed": true
+    },
+    {
+      "id": "newton-huygens-scientific-debate-1673-scientific-response",
+      "source": "newton",
+      "target": "huygens",
+      "type": "scientific-debate",
+      "label": "1673 scientific response",
+      "year_start": 1673,
+      "year_end": null,
+      "description": "The Royal Society catalogue describes Newton responding to Huygens on optical and dynamical questions through Oldenburg.",
+      "evidence": [
+        {
+          "title": "Newton to Oldenburg, 23 June 1673",
+          "url": "https://catalogues.royalsociety.org/calmview/Record.aspx?id=EL%2FN1%2F47&src=CalmView.Catalog",
+          "locator": "Catalogue describes Newton response to Huygens on optics and motion",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Catalogue describes Newton response to Huygens on optics and motion",
+      "chapter_links": [
+        "prologue.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "newton-halley-publication-facilitation-principia-publication",
+      "source": "halley",
+      "target": "newton",
+      "type": "publication-facilitation",
+      "label": "Principia publication",
+      "year_start": 1686,
+      "year_end": 1687,
+      "description": "Newton’s letters discuss corrections and thank Halley for helping move the printing forward.",
+      "evidence": [
+        {
+          "title": "Newton to Halley, 20 June 1686",
+          "url": "https://newtonproject.ox.ac.uk/view/texts/normalized/NATP00325",
+          "locator": "Letter discusses Hooke, Wren and priority; Newton is one witness",
+          "source_kind": "contemporary letter / edited archive"
+        },
+        {
+          "title": "Newton to Halley, corrections to Principia",
+          "url": "https://www.newtonproject.ox.ac.uk/view/texts/diplomatic/NATP00329",
+          "locator": "13 February 1686/7 letter on printing and corrections",
+          "source_kind": "contemporary letter / edited archive"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "Letter discusses Hooke, Wren and priority; Newton is one witness; 13 February 1686/7 letter on printing and corrections",
+      "chapter_links": [
+        "prologue.html"
+      ],
+      "directed": true
+    },
+    {
+      "id": "newton-hooke-priority-dispute-inverse-square-priority",
+      "source": "newton",
+      "target": "hooke",
+      "type": "priority-dispute",
+      "label": "Inverse-square priority",
+      "year_start": 1686,
+      "year_end": null,
+      "description": "Newton’s letter disputes Hooke’s priority claims; it is Newton’s account and must not be treated as an impartial verdict.",
+      "evidence": [
+        {
+          "title": "Newton to Halley, 20 June 1686",
+          "url": "https://newtonproject.ox.ac.uk/view/texts/normalized/NATP00325",
+          "locator": "Letter discusses Hooke, Wren and priority; Newton is one witness",
+          "source_kind": "contemporary letter / edited archive"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "Letter discusses Hooke, Wren and priority; Newton is one witness",
+      "chapter_links": [
+        "prologue.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "halley-hooke-scientific-discussion-orbital-dynamics-discussion",
+      "source": "halley",
+      "target": "hooke",
+      "type": "scientific-discussion",
+      "label": "Orbital dynamics discussion",
+      "year_start": 1684,
+      "year_end": null,
+      "description": "The Newton Project introduction records their discussion of orbital dynamics in early 1684.",
+      "evidence": [
+        {
+          "title": "Newton Project, introduction to texts",
+          "url": "https://www.newtonproject.ox.ac.uk/texts/introduction",
+          "locator": "1684 Halley–Hooke–Wren discussion and 1686 disagreement",
+          "source_kind": "scholarly archive introduction"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "1684 Halley–Hooke–Wren discussion and 1686 disagreement",
+      "chapter_links": [
+        "prologue.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "halley-wren-scientific-discussion-orbital-dynamics-discussion",
+      "source": "halley",
+      "target": "wren",
+      "type": "scientific-discussion",
+      "label": "Orbital dynamics discussion",
+      "year_start": 1684,
+      "year_end": null,
+      "description": "The Newton Project introduction records their discussion of orbital dynamics in early 1684.",
+      "evidence": [
+        {
+          "title": "Newton Project, introduction to texts",
+          "url": "https://www.newtonproject.ox.ac.uk/texts/introduction",
+          "locator": "1684 Halley–Hooke–Wren discussion and 1686 disagreement",
+          "source_kind": "scholarly archive introduction"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "1684 Halley–Hooke–Wren discussion and 1686 disagreement",
+      "chapter_links": [
+        "prologue.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "hooke-wren-scientific-discussion-orbital-dynamics-discussion",
+      "source": "hooke",
+      "target": "wren",
+      "type": "scientific-discussion",
+      "label": "Orbital dynamics discussion",
+      "year_start": 1684,
+      "year_end": null,
+      "description": "The Newton Project introduction records their discussion of orbital dynamics in early 1684.",
+      "evidence": [
+        {
+          "title": "Newton Project, introduction to texts",
+          "url": "https://www.newtonproject.ox.ac.uk/texts/introduction",
+          "locator": "1684 Halley–Hooke–Wren discussion and 1686 disagreement",
+          "source_kind": "scholarly archive introduction"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "1684 Halley–Hooke–Wren discussion and 1686 disagreement",
+      "chapter_links": [
+        "prologue.html"
+      ],
+      "directed": false
+    }
+  ],
+  "coverage": {
+    "node_count": 41,
+    "edge_count": 79,
+    "unconnected_nodes": [],
+    "group_counts": {
+      "quantum": 31,
+      "relativity": 3,
+      "classical": 7
+    }
+  },
+  "notes": [
+    "These selected relationships are not a complete account of the scientists’ lives or connections.",
+    "An archival catalogue naming correspondents does not by itself reveal the contents of their letters.",
+    "A directed arrow identifies the documented direction of a citation, scientific response, teaching, publication assistance, or historical development; it does not imply a private relationship.",
+    "Parallel work and coauthorship do not by themselves establish friendship; absent edges do not imply lack of a relationship."
+  ]
+}

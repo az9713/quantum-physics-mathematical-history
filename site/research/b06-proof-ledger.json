@@ -1,0 +1,50 @@
+{
+  "html_sha256": "fbd44d5782ca798b6ddcdd6a6ee6d92f404b91f5a0b81abd7873c156a84a7417",
+  "author": "root, exact underlying model identifier unavailable to this agent; Terra and Luna independent reviews requested",
+  "mathematical_baseline": [
+    "complex linear algebra and SVD",
+    "separable Hilbert spaces and completions",
+    "compact positive-operator spectral theorem",
+    "trace-class ideal completeness, positive trace criterion and duality"
+  ],
+  "results": [
+    {
+      "id": "B06.1",
+      "result": "density convex extreme points and purity",
+      "status": "bounded independent Terra and Luna proof PASS; exact final successor transfers recorded"
+    },
+    {
+      "id": "B06.2",
+      "result": "finite purification/isometry freedom",
+      "status": "bounded independent Terra and Luna proof PASS; exact final successor transfers recorded"
+    },
+    {
+      "id": "B06.3",
+      "result": "finite complete positivity/Choi/Kraus/dilation and minimum rank",
+      "status": "bounded independent Terra and Luna proof PASS; exact final successor transfers recorded"
+    },
+    {
+      "id": "B06.4",
+      "result": "positive trace-class partial trace and trace-norm contraction on separable spaces",
+      "status": "bounded independent Terra and Luna proof PASS; exact final successor transfers recorded"
+    }
+  ],
+  "numerical_record": "research/b06-computation.json",
+  "reader_record": "research/b06-reader-results.json",
+  "source_scope": {
+    "Stinespring1955": "metadata and indexed p212 passage only; original page images uninspected; direct public publisher PDF403 respected",
+    "Choi1975": "metadata checked; original pages uninspected"
+  },
+  "scope_exclusions": [
+    "general C*-algebra Stinespring representation theorem",
+    "general infinite-dimensional normal channels or Choi matrices",
+    "measurement-problem resolution",
+    "microscopic derivation of an exponential decay law"
+  ],
+  "successor_note": "Final fbd44 successor only removes stale draft-status eyebrow; both independent exact-byte transfers recorded. Author reader results rerun at final hash.",
+  "predecessor_html_sha256": "4b8eb2dd0806e1956163b0297f39ade9a836a6c7139664da133bd493321826a6",
+  "reports": [
+    "reviews/b06-terra-mathematics.md",
+    "reviews/b06-luna-proof-sources.md"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.2.6",
+    "sympy": "1.14.0",
+    "matplotlib": "3.9.3"
+  },
+  "units": "Dimensionless plots; energies scaled by ħω0, frequencies by ω0; algebra checks ħ=1.",
+  "tolerances": {
+    "normal_order": "exact SymPy rational Gaussian coefficients",
+    "matrix_diagonal": 3e-14,
+    "window_formula": 3e-12,
+    "thermal_variance": 2e-14
+  },
+  "assertions_passed": 2453,
+  "normal_order_words_through_length": 8,
+  "born_jordan_exponents_through": 6,
+  "cutoffs": {
+    "4": {
+      "last_entry": -2.9999999999999996,
+      "trace": 0.0
+    },
+    "8": {
+      "last_entry": -7.000000000000001,
+      "trace": 4.440892098500626e-16
+    },
+    "16": {
+      "last_entry": -15.000000000000002,
+      "trace": 0.0
+    },
+    "32": {
+      "last_entry": -30.999999999999996,
+      "trace": 0.0
+    },
+    "64": {
+      "last_entry": -63.00000000000001,
+      "trace": 3.552713678800501e-15
+    }
+  },
+  "spatial_windows": {
+    "2,0.1": {
+      "trace_gamma2": 0.03935062418550158,
+      "ratio": 0.19675312092750788,
+      "deficit_bound": 0.6079271018540267
+    },
+    "4,0.1": {
+      "trace_gamma2": 0.14779427514628501,
+      "ratio": 0.3694856878657125,
+      "deficit_bound": 0.6954575852346507
+    },
+    "8,0.1": {
+      "trace_gamma2": 0.4771848188956643,
+      "ratio": 0.5964810236195803,
+      "deficit_bound": 0.8285574833092921
+    },
+    "16,0.1": {
+      "trace_gamma2": 1.207076996669143,
+      "ratio": 0.7544231229182143,
+      "deficit_bound": 0.9675599291987564
+    },
+    "32,0.1": {
+      "trace_gamma2": 2.7379125789,
+      "ratio": 0.85559768090625,
+      "deficit_bound": 1.1076928814690765
+    },
+    "64,0.1": {
+      "trace_gamma2": 5.867518344129197,
+      "ratio": 0.9167997412701869,
+      "deficit_bound": 1.248075909017133
+    },
+    "128,0.1": {
+      "trace_gamma2": 12.197341880868827,
+      "ratio": 0.9529173344428771,
+      "deficit_bound": 1.3885178825303932
+    },
+    "2,0.25": {
+      "trace_gamma2": 0.22632118364233783,
+      "ratio": 0.45264236728467566,
+      "deficit_bound": 0.6079271018540267
+    },
+    "4,0.25": {
+      "trace_gamma2": 0.6665426438629444,
+      "ratio": 0.6665426438629444,
+      "deficit_bound": 0.6954575852346507
+    },
+    "8,0.25": {
+      "trace_gamma2": 1.594985613480024,
+      "ratio": 0.797492806740012,
+      "deficit_bound": 0.8285574833092921
+    },
+    "16,0.25": {
+      "trace_gamma2": 3.5243179575438273,
+      "ratio": 0.8810794893859568,
+      "deficit_bound": 0.9675599291987564
+    },
+    "32,0.25": {
+      "trace_gamma2": 7.453967875639773,
+      "ratio": 0.9317459844549716,
+      "deficit_bound": 1.1076928814690765
+    },
+    "64,0.25": {
+      "trace_gamma2": 15.383706727966253,
+      "ratio": 0.9614816704978908,
+      "deficit_bound": 1.248075909017133
+    },
+    "128,0.25": {
+      "trace_gamma2": 31.31346852178679,
+      "ratio": 0.9785458913058371,
+      "deficit_bound": 1.3885178825303932
+    },
+    "2,0.5": {
+      "trace_gamma2": 0.7026423672846756,
+      "ratio": 0.7026423672846756,
+      "deficit_bound": 0.6079271018540267
+    },
+    "4,0.5": {
+      "trace_gamma2": 1.630442920441213,
+      "ratio": 0.8152214602206065,
+      "deficit_bound": 0.6954575852346507
+    },
+    "8,0.5": {
+      "trace_gamma2": 3.5595283065188346,
+      "ratio": 0.8898820766297086,
+      "deficit_bound": 0.8285574833092921
+    },
+    "16,0.5": {
+      "trace_gamma2": 7.48910760856882,
+      "ratio": 0.9361384510711025,
+      "deficit_bound": 0.9675599291987564
+    },
+    "32,0.5": {
+      "trace_gamma2": 15.418828142710723,
+      "ratio": 0.9636767589194202,
+      "deficit_bound": 1.1076928814690765
+    },
+    "64,0.5": {
+      "trace_gamma2": 31.34858531322176,
+      "ratio": 0.97964329103818,
+      "deficit_bound": 1.248075909017133
+    },
+    "128,0.5": {
+      "trace_gamma2": 63.27835173035177,
+      "ratio": 0.9887242457867464,
+      "deficit_bound": 1.3885178825303932
+    },
+    "2,0.9": {
+      "trace_gamma2": 1.6393506241855016,
+      "ratio": 0.9107503467697231,
+      "deficit_bound": 0.6079271018540267
+    },
+    "4,0.9": {
+      "trace_gamma2": 3.3477942751462852,
+      "ratio": 0.9299428542073014,
+      "deficit_bound": 0.6954575852346507
+    },
+    "8,0.9": {
+      "trace_gamma2": 6.877184818895666,
+      "ratio": 0.9551645581799535,
+      "deficit_bound": 0.8285574833092921
+    },
+    "16,0.9": {
+      "trace_gamma2": 14.007076996669145,
+      "ratio": 0.9727136803242462,
+      "deficit_bound": 0.9675599291987564
+    },
+    "32,0.9": {
+      "trace_gamma2": 28.337912578900003,
+      "ratio": 0.9839552978784722,
+      "deficit_bound": 1.1076928814690765
+    },
+    "64,0.9": {
+      "trace_gamma2": 57.0675183441292,
+      "ratio": 0.9907555268077985,
+      "deficit_bound": 1.248075909017133
+    },
+    "128,0.9": {
+      "trace_gamma2": 114.59734188086884,
+      "ratio": 0.9947685927158754,
+      "deficit_bound": 1.3885178825303932
+    }
+  },
+  "problem_modes_eta_0.6": {
+    "omega_plus_over_omega0": 1.2649110640673518,
+    "omega_minus_over_omega0": 0.6324555320336759,
+    "ground_energy_over_hbaromega0": 0.9486832980505138,
+    "E10_over_hbaromega0": 2.2135943621178655,
+    "E01_over_hbaromega0": 1.5811388300841895
+  },
+  "problem_two_mode_noise": {
+    "rho": 0.5,
+    "mean_occupation": 0.1,
+    "occupation_cutoff": 32,
+    "mean_F_over_epsilon": 0.2,
+    "variance_F_over_epsilon2": 0.275,
+    "analytic_variance": 0.275,
+    "classical_variance": 0.025000000000000005
+  },
+  "source_sha256": {
+    "ch12_born_heisenberg_jordan1926_de.pdf": "e682adba4321d478d7ab931c8a0e4ed120d24fb44b4e80124584ba37f1eb1c46",
+    "ch12_born_jordan1925_de.pdf": "ef65f74717d80e3aabf6d9793b350b8ab805fdbbe1e5644c4265212a98f22f98"
+  }
+}

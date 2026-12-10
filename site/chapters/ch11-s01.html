@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>11-S01 · From dispersion to quantum scattering</title><link rel="stylesheet" href="../book.css"><script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'},options:{enableMenu:false}};</script><script defer src="../vendor/mathjax-3.2.2-tex-mml-svg.js"></script><style>body[data-chapter="11"] figure figcaption:before{content:"Fig. 11-S01." counter(fig) ". ";}</style>
+<!-- CHAPTER-NAV:head:BEGIN -->
+<link rel="stylesheet" href="../chapter-navigation.css">
+<!-- CHAPTER-NAV:head:END -->
+</head><body data-chapter="11"><main>
+<!-- CHAPTER-NAV:top:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, beginning"><a rel="prev" href="ch11.html">Previous · Chapter 11: Heisenberg: a mechanics of transitions</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-index" href="ch11.html">Parent: chapter 11</a><a class="chapter-nav-next" rel="next" href="ch11-s02.html">Next · 11-S02 · Dispersion and the original quantum sums</a></nav>
+<!-- CHAPTER-NAV:top:END -->
+
+<div class="eyebrow">Companion to Chapter 11 · Supplement · Author manuscript</div><h1>From optical dispersion to two-step quantum scattering</h1>
+<p class="lead">A spectral line determines which frequency can be exchanged. Dispersion asks how an atom responds to a field of another frequency. Scattering asks what can emerge after that interaction, including a changed atom. The path from one question to the next requires more than the energy-frequency rule.</p>
+<nav><a href="../index.html">Book</a><a href="ch11.html">Heisenberg’s transition mechanics</a><a href="ch04.html">Radiation transitions</a><a href="../research/ch11-s01-plan.json">Results and sources</a></nav>
+<div class="notice">Complete first mathematical manuscript. The two original 1924 Kramers notes have been read as original page images. Full collation of the 1925 Kramers–Heisenberg paper and the original Thomas/Kuhn arguments remains outstanding. Modern reconstructions are labeled separately; no independent acceptance of this supplement is yet claimed.</div>
+
+<h2 id="two-notes">S01.1 Two notes and an argument about negative dispersion</h2>
+<p>Kramers’s first note appeared in <em>Nature</em> on 10 May 1924, signed Copenhagen, 25 March. It connected optical dispersion to absorption and emission transitions. Contributions from a lower state could have the sign of an ordinary driven oscillator; contributions associated with emission from an excited state carried the opposite sign. His term “virtual oscillator” described a response contribution associated with a transition. It did not require a material particle with negative mass. The note linked this sign to Einstein’s earlier negative-absorption term. <a href="#ref-may">[S1, pp. 673–674]</a></p>
+<p>A later exchange made the disagreement public. Breit proposed a different interpretation; Kramers’s reply gave more of the classical calculation and the correspondence replacement. Both letters appeared on 30 August 1924. Kramers’s reply was dated 22 July, another reason to distinguish the date written from the date published. The reply described a derivative with respect to classical actions and its replacement by a quantum difference, while reserving the validity of the underlying physical assumptions. We will prove the classical response formula under stated hypotheses before discussing that replacement. <a href="#ref-august">[S2, pp. 310–311]</a></p>
+<p>One modern rewriting makes the signed weights transparent. In the finite-level response model of <a href="ch11.html#dispersion-model">§11.8</a>, define the dimensionless oscillator strength from a selected level \(n\) to \(k\) by</p>
+\[f_{nk}=\frac{2m\omega_{kn}}{\hbar}|X_{nk}|^2,\qquad
+\alpha_n(z)=\frac{q^2}{m}\sum_{k\ne n}\frac{f_{nk}}{\omega_{kn}^2-z^2}.
+\tag{S01.1}\]
+<p>Here \(m\) is mass, \(q\) is charge, \(X\) is the coordinate array, \(\omega_{kn}=(E_k-E_n)/\hbar\), and \(z\) is a complex angular frequency with positive imaginary part. The formula follows by substituting the definition into (11.43). An upward transition has positive \(f\); its reverse has negative \(f\), because its frequency changes sign while its magnitude does not. If (11.5) holds, \(\sum_k f_{nk}=1\). These are signed response weights, not probabilities: individual negative values therefore do not contradict positivity of transition probabilities.</p>
+<p>For a diagonal statistical mixture with weights \(w_n\ge0\), \(\sum_nw_n=1\), linearity of the response equation gives \(\alpha_w=\sum_nw_n\alpha_n\). Grouping a pair with \(E_k&gt;E_n\) gives the numerator \((w_n-w_k)\omega_{kn}|X_{nk}|^2\). The sign of one downward contribution is consequently not enough to establish net optical gain. Populations, the full line response and the physical broadening mechanism must also be specified. The positive switch-on parameter used here selects a causal solution; it is not itself a microscopic theory of a linewidth.</p>
+
+<h2 id="classical-response">S01.2 Classical response on an action-angle torus</h2>
+<p>We assume an action-angle description in an open action domain \(U\subset\mathbb R^d\), with angles \(\theta\in(\mathbb R/2\pi\mathbb Z)^d\), normalized actions \(I\) of units joule-seconds, and a \(C^3\) Hamiltonian \(H_0(I)\). We do not claim that an arbitrary atom has such a global description. The unperturbed motion is \(I(t)=I\), \(\theta(t)=\theta_0+\omega(I)t\), with \(\omega=\nabla_IH_0\). The canonical Poisson bracket is</p>
+\[\{a,b\}=\nabla_\theta a\cdot\nabla_I b-\nabla_I a\cdot\nabla_\theta b.
+\tag{S01.2}\]
+<p>Let the dipole component along the applied electric field be the real finite Fourier polynomial</p>
+\[D(I,\theta)=\sum_{\tau\in\mathcal T}d_\tau(I)e^{i\tau\cdot\theta},\qquad
+\mathcal T\subset\mathbb Z^d\text{ finite},\quad
+d_{-\tau}=\overline{d_\tau},\quad
+\omega_\tau=\tau\cdot\omega(I).
+\tag{S01.3}\]
+<p>The finite set is taken symmetric, with absent coefficients zero. The \(d_\tau\) are \(C^2\) on \(U\), of units coulomb-meters. This finite-mode hypothesis avoids an unjustified exchange of infinite Fourier summation, differentiation and integration. A more general dipole requires additional summability estimates. An initially uniform distribution of angle \(\theta_0\) at a fixed \(I\) defines the ensemble; it is a single-torus ensemble, not a thermal distribution of actions.</p>
+<p>Specify the perturbed Hamiltonian \(H_F=H_0-F(t)D\). The first variation in the field obeys the linearized equations</p>
+\[\delta\dot I=F(t)\nabla_\theta D(I,\theta_0+\omega t),\qquad
+\delta\dot\theta=H_0''(I)\delta I-F(t)\nabla_I D(I,\theta_0+\omega t).
+\tag{S01.4}\]
+<p>For an impulse of integral \(F(s)ds\) at time \(s\), the changes immediately after it are \(\delta I=F(s)\nabla_\theta D_s\,ds\) and \(\delta\theta=-F(s)\nabla_ID_s\,ds\). Subsequent free evolution preserves \(\delta I\) and adds \((t-s)H_0''\delta I\) to \(\delta\theta\). Superposition of these impulse responses solves (S01.4). A difference of two solutions with the same initial variation has constant \(\delta I=0\) and constant \(\delta\theta=0\), proving uniqueness directly.</p>
+<div class="prop" id="classical-kernel"><strong>Proposition S01.1 — the retarded phase-averaged kernel.</strong> At the level of this linear variation,
+\[\delta\langle D(t)\rangle=\int_{-\infty}^{t}F(s)\mathcal R_I(t-s)\,ds,\qquad
+\mathcal R_I(v)=\sum_{\tau\in\mathcal T}i\tau\cdot\nabla_I
+\left[|d_\tau(I)|^2e^{-i\omega_\tau v}\right],\quad v\ge0.
+\tag{S01.5}\]
+For a complex probe \(F(t)=F_0e^{-izt}\), \(\operatorname{Im}z&gt;0\), the integral converges, and its polarizability is
+\[\alpha_{\mathrm{cl}}(I,z)=\sum_{\tau\in\mathcal T}
+\tau\cdot\nabla_I\!\left[\frac{|d_\tau(I)|^2}{\omega_\tau-z}\right].
+\tag{S01.6}\]
+The real part gives the response to a real field. This is a result for the specified classical linear-response model, not a proof of atomic quantization.</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>Time translation permits setting the impulse time to zero and writing \(v=t-s\). The induced change in the dipole at time \(v\), divided by the impulse integral, is</p>
+\[\nabla_ID_v\cdot\nabla_\theta D_0
+-\nabla_\theta D_v\cdot\nabla_ID_0
++v\,\nabla_\theta D_v\cdot H_0''\nabla_\theta D_0,
+\tag{S01.7}\]
+<p>where the derivatives on \(D_v\) in this formula act on its coefficient and its explicit angle argument independently. Equivalently, when \(D_v(I,\theta)=D(I,\theta+\omega(I)v)\) is differentiated as a composed function, (S01.7) is exactly \(\{D_0,D_v\}\): its action derivative includes the additional \(vH_0''\nabla_\theta D_v\) term. This establishes the response kernel from Hamilton’s linearized equations, without assuming a quantum response formula.</p>
+<p>Average the finite Fourier products over \(\theta\), with measure \((2\pi)^{-d}d^d\theta\). The integral of \(e^{i(\tau+\sigma)\cdot\theta}\) is one for \(\sigma=-\tau\) and zero otherwise, since each one-dimensional integral is elementary. For an opposite pair the first two derivative terms combine to \(i\tau\cdot\nabla_I|d_\tau|^2\,e^{-i\omega_\tau v}\). The extra frequency-variation term is \(v|d_\tau|^2\tau^TH_0''\tau\,e^{-i\omega_\tau v}\). Their sum is</p>
+\[i\tau\cdot\nabla_I\left[|d_\tau|^2e^{-i\omega_\tau v}\right],
+\quad\text{because}\quad
+\tau\cdot\nabla_I\omega_\tau=\tau^TH_0''\tau.
+\tag{S01.8}\]
+<p>This proves the kernel. On any compact action neighborhood, it is bounded in magnitude by \(C(1+v)\), because the mode set is finite and all required derivatives are bounded. For the complex probe its convolution has the decaying factor \(e^{-\eta v}\), \(\eta=\operatorname{Im}z&gt;0\). The bounds \(\int_0^\infty e^{-\eta v}dv=1/\eta\) and \(\int_0^\infty v e^{-\eta v}dv=1/\eta^2\), obtained by direct integration and integration by parts, justify convergence and the action differentiation of the integral.</p>
+<p>For each mode, evaluating the antiderivative and using the exponential decay gives \(\int_0^\infty e^{i(z-\omega_\tau)v}dv=i/(z-\omega_\tau)\). Multiplication by the prefactor \(i\tau\cdot\nabla_I\) yields \(\tau\cdot\nabla_I[|d_\tau|^2/(\omega_\tau-z)]\). Summing proves (S01.6). The zero mode contributes zero because its multiplier \(\tau\) is zero. <span class="qed">∎</span></p></div>
+<h3 id="cosine-convention">The cosine convention and an exact oscillator check</h3>
+<p>Choose one representative \(\tau\) of each nonzero pair \(\pm\tau\). The equality \(|d_{-\tau}|^2=|d_\tau|^2\), together with \(\omega_{-\tau}=-\omega_\tau\), combines the pair into</p>
+\[\alpha_{\mathrm{cl}}(I,z)=
+2\sum_{\tau\in\mathcal T_+}\tau\cdot\nabla_I
+\left[\frac{\omega_\tau|d_\tau|^2}{\omega_\tau^2-z^2}\right].
+\tag{S01.9}\]
+<p>If a mode is written as a real cosine of amplitude \(C_\tau\), with a fixed phase, then \(|d_\tau|^2=C_\tau^2/4\). Equation (S01.9) becomes one half the action derivative of \(C_\tau^2\omega_\tau/(\omega_\tau^2-z^2)\), summed over the chosen representatives. For general complex coefficients the squared modulus, not the square of a complex amplitude, is required.</p>
+<p>For a one-dimensional oscillator \(H_0=\omega_0I\), \(D=q\sqrt{2I/(m\omega_0)}\cos\theta\), one has \(|d_1|^2=q^2I/(2m\omega_0)\). Its frequency is independent of the action, so (S01.9) gives</p>
+\[\alpha_{\mathrm{cl}}(z)=2\frac{\partial}{\partial I}
+\left[\frac{\omega_0q^2I}{2m\omega_0(\omega_0^2-z^2)}\right]
+=\frac{q^2}{m(\omega_0^2-z^2)}.
+\tag{S01.10}\]
+<p>The same answer follows by substituting a forced solution into \(m\ddot x+m\omega_0^2x=qF\). Its independence of the initial action is a special property of this harmonic model. In an anharmonic system, the action derivative in (S01.9) also differentiates the frequency denominator; dropping that term would lose part of the response.</p>
+
+<h2 id="correspondence-replacement">S01.3 What correspondence replaces</h2>
+<p>Kramers’s August note writes the classical actions in units of \(h\), uses ordinary rather than angular frequencies, and displays a directional derivative over the harmonic integers. Denote those actions here by \(J=2\pi I\), and their frequencies by \(\nu_\tau=\omega_\tau/(2\pi)\). Its cosine-amplitude expression translates as</p>
+\[\frac12\sum_{\tau\in\mathcal T_+}\tau\cdot\nabla_J
+\left[\frac{C_\tau^2\nu_\tau}{\nu_\tau^2-\nu^2}\right]
+=\frac12\sum_{\tau\in\mathcal T_+}\tau\cdot\nabla_I
+\left[\frac{C_\tau^2\omega_\tau}{\omega_\tau^2-\Omega^2}\right],\qquad \Omega=2\pi\nu.
+\tag{S01.11}\]
+<p>Indeed, \(\nabla_J=(2\pi)^{-1}\nabla_I\), while the frequency ratio on the left is \(2\pi\omega_\tau/(\omega_\tau^2-\Omega^2)\). The factors cancel. With \(C_\tau^2=4|d_\tau|^2\), the result is exactly (S01.9) on the real frequency axis away from resonances. The complex switch-on extension was supplied in the preceding proof; it must not be attributed to an unprinted linewidth model in the note. <a href="#ref-august">[S2, p. 311, formula (2*)]</a></p>
+<div class="prop" id="difference-bound"><strong>Proposition S01.2 — the mathematical part of a derivative-to-difference comparison.</strong> Let \(G:U\to\mathbb C\) be \(C^2\), and suppose the segment \(I+v\hbar\tau\), \(0\le v\le1\), lies in \(U\). Then
+\[\frac{G(I+\hbar\tau)-G(I)}{\hbar}
+=\tau\cdot\nabla_IG(I)
++\hbar\int_0^1(1-v)\,\tau^TG''(I+v\hbar\tau)\tau\,dv.
+\tag{S01.12}\]
+If the Hessian norm on the segment is at most \(M_2\), the absolute error is at most \(\hbar M_2\|\tau\|^2/2\).</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>Apply the fundamental theorem of calculus to \(g(v)=G(I+v\hbar\tau)\): \(G(I+\hbar\tau)-G(I)=\hbar\int_0^1\tau\cdot\nabla G(I+u\hbar\tau)du\). Apply it again to the integrand, giving \(\tau\cdot\nabla G(I+u\hbar\tau)=\tau\cdot\nabla G(I)+\hbar\int_0^u\tau^TG''(I+v\hbar\tau)\tau dv\). The resulting continuous integral over \(0\le v\le u\le1\) may be integrated first over \(u\), giving weight \(1-v\). Division by \(\hbar\) proves the identity. The bound follows from the Hessian norm and \(\int_0^1(1-v)dv=1/2\). For complex \(G\), the fundamental theorem applies to its real and imaginary parts, and the same complex modulus bound follows. <span class="qed">∎</span></p></div>
+<p>This is a theorem about a smooth function sampled along an action segment. It does not prove that quantum transition amplitudes equal those samples. In the historical prescription, the derivative of a classical harmonic quantity was replaced by a difference between quantities associated with upward and downward transitions; the classical orbital frequency was also replaced by the exact transition energy difference. Those identifications are additional physical assumptions, motivated by correspondence. Kramers explicitly described that replacement in the August reply. <a href="#ref-august">[S2, p. 311]</a></p>
+<p>One can see its structure by writing the cosine expression as one half the derivative of \(G_\tau=4\omega_\tau|d_\tau|^2/(\omega_\tau^2-z^2)\). A difference with action step \(\hbar\tau\) produces a prefactor \(2/\hbar\) multiplying an upward weighted dipole term minus a downward one. That is the structure of (11.43), now independently obtained in a declared quantum evolution model. The Taylor bound controls the replacement only if the compared quantities really are samples of a common smooth \(G_\tau\), with its Hessian bounded in the stated regime. Near resonances that bound can fail to be uniform; a general finite-\(\hbar\) atomic error estimate does not follow.</p>
+<h3 id="classical-inertial-sum">The inertial coefficient has a classical origin</h3>
+<p>There is another exact consistency check. Suppose the torus coordinates are related by a canonical transformation to a one-dimensional Cartesian pair \((x,p)\), the dipole is \(D=qx\), and \(H_0=p^2/(2m)+U(x)\), with differentiable real \(U\). In these coordinates,</p>
+\[\{D,H_0\}=\frac{qp}{m},\qquad
+\{D,\{D,H_0\}\}=\frac{q^2}{m}.
+\tag{S01.13}\]
+<p>The first equality is \(q\partial_pH_0=qp/m\); the second is \(q\partial_p(qp/m)=q^2/m\). A canonical coordinate change preserves this bracket: the chain rule transforms the bracket matrix to \((DS)\mathbb J(DS)^T=\mathbb J\), which is the assumed canonical condition. Thus the same equalities hold in the action-angle variables.</p>
+<p>Differentiate (S01.5) at \(v=0\). Its finite mode sum gives \(\mathcal R_I'(0)=\sum_\tau\tau\cdot\nabla_I[\omega_\tau|d_\tau|^2]\). Differentiating the independently derived impulse bracket gives \(\mathcal R_I'(0)=\langle\{D,\{D,H_0\}\}\rangle=q^2/m\). Hence, whenever all of the preceding Cartesian and finite-Fourier torus assumptions hold together,</p>
+\[\sum_{\tau\in\mathcal T}\tau\cdot\nabla_I
+\left[\omega_\tau|d_\tau|^2\right]=\frac{q^2}{m}.
+\tag{S01.14}\]
+<p>The derivative in this classical identity and the signed transition sum in the quantum condition are different mathematical objects. Their matching inertial coefficient explains why high-frequency dispersion was a stringent guide. It does not make the quantum condition a theorem of classical mechanics. In a general many-electron atom the existence of the required action-angle torus, the convergence of an infinite Fourier expansion and the relation to observed transitions all need their own arguments.</p>
+
+<h2 id="finite-mode-model">S01.4 A finite-mode radiation model</h2>
+<p>We now specify a modern quantum model from which the two scattering paths can be derived. This is not a claim that the original 1925 paper used a quantized-field Hamiltonian. Its comparison with that paper’s actual argument remains a separate original-source task. Dirac’s 1927 papers form part of the subsequent original-publication trail for quantum radiation and dispersion. The model here has finitely many atomic levels and initially two radiation modes; it describes a selected spectral window, not the complete high-frequency response of an atom. <a href="#ref-dirac">[S5]</a></p>
+<p>For each radiation mode \(\ell\), take a nonzero periodic-box wavevector \(k_\ell\), frequency \(\omega_\ell=c|k_\ell|\), volume \(\mathcal V\), and transverse unit polarization \(\epsilon_\ell\), with \(k_\ell\cdot\epsilon_\ell=0\), \(\epsilon_\ell^*\cdot\epsilon_\ell=1\). The oscillator operators act on finite-support sequences exactly as in §11.4, and separate modes act on separate occupation labels. Define the vector-potential mode by</p>
+\[\boldsymbol A_\ell(x)=A_{0\ell}\left(\epsilon_\ell a_\ell e^{ik_\ell\cdot x}
++\epsilon_\ell^*a_\ell^\dagger e^{-ik_\ell\cdot x}\right).
+\tag{S01.15}\]
+<p>Assign its free time evolution \(a_\ell(t)=a_\ell e^{-i\omega_\ell t}\). This is consistent with \(\dot a=(i/\hbar)[\hbar\omega(a^\dagger a+1/2),a]=-i\omega a\), since direct application to basis vectors gives \([a^\dagger a,a]=-a\). Thus \(\boldsymbol E=-\partial_t\boldsymbol A\) has coefficient \(i\omega_\ell A_{0\ell}\), and \(\boldsymbol B=\nabla\times\boldsymbol A\) has coefficient \(iA_{0\ell}k_\ell\times\epsilon_\ell\). Maxwell’s plane-wave relations and transversality are retained mode by mode; canonical oscillator quantization is the new physical input.</p>
+<h3 id="field-normalization">Fixing the field normalization by its energy</h3>
+<p>For a single mode, spatial integration over the periodic box removes \(e^{\pm2ik_\ell\cdot x}\), because at least one nonzero lattice component integrates to zero. The two surviving mixed terms in the electric energy contain \(a_\ell a_\ell^\dagger+a_\ell^\dagger a_\ell\). The magnetic energy gives the same result, since \(|k_\ell\times\epsilon_\ell|^2=|k_\ell|^2\). Therefore</p>
+\[\frac{\epsilon_0}{2}\int_{\mathcal V}(\boldsymbol E_\ell^2+c^2\boldsymbol B_\ell^2)d^3x
+=\epsilon_0\mathcal V\omega_\ell^2A_{0\ell}^2
+(a_\ell a_\ell^\dagger+a_\ell^\dagger a_\ell).
+\tag{S01.16}\]
+<p>Equating this to \(\hbar\omega_\ell(a_\ell^\dagger a_\ell+1/2)\) and using \(aa^\dagger=a^\dagger a+I\) fixes</p>
+\[A_{0\ell}=\sqrt{\frac{\hbar}{2\epsilon_0\mathcal V\omega_\ell}},\qquad
+\mathcal E_\ell=\omega_\ell A_{0\ell}
+=\sqrt{\frac{\hbar\omega_\ell}{2\epsilon_0\mathcal V}}.
+\tag{S01.17}\]
+<p>Here \(\mathcal E_\ell\) has units electric field. For a family of modes use an orthogonal free-Maxwell mode basis. Cross terms between unequal wavevectors vanish on spatial integration except for opposite wavevectors; in the latter case the anomalous electric and magnetic cross terms cancel because reversing \(k\) reverses the magnetic factor. Opposite polarizations at the same \(k\) are orthogonal. This gives the sum of free oscillator energies. There is no appeal here to an infinite sum of zero-point energies: only the specified finite set of modes is retained.</p>
+<p>Let atomic basis vectors \(e_r\), \(r=1,\ldots,M\), have energies \(E_r\), and let \(\boldsymbol D=(D_x,D_y,D_z)\) be three Hermitian \(M\times M\) dipole matrices, of units coulomb-meters. Their entries are parameters of the effective atom. They are not required to form a finite-dimensional canonical coordinate pair, which §11.9 showed is impossible. Put the atom’s center at the origin and specify</p>
+\[H_0=\sum_r E_r|r\rangle\langle r|
++\sum_{\ell=a,b}\hbar\omega_\ell a_\ell^\dagger a_\ell,
+\qquad
+V=-\boldsymbol D\cdot\boldsymbol E(0)
+=\sum_{\ell=a,b}\left[-i\mathcal E_\ell D_\ell a_\ell
++i\mathcal E_\ell D_\ell^\dagger a_\ell^\dagger\right],
+\quad D_\ell=\boldsymbol D\cdot\epsilon_\ell.
+\tag{S01.18}\]
+<p>Atomic and radiation operators act on different tensor factors and commute. The field vacuum energy has been dropped as a common constant; it cancels from every energy difference below. The interaction is Hermitian, including for complex polarizations.</p>
+<p>The electric-dipole interaction is a physical approximation. Across an atomic region of radius \(R_A\), \(|e^{ik\cdot r}-1|\le|k|R_A\), because \(e^{iu}-1=i\int_0^u e^{iv}dv\) for real \(u\). Thus a long-wavelength expansion requires \(|k_\ell|R_A\ll1\). This elementary bound identifies one expansion parameter; it is not a proof of every multipolar correction or of exact gauge equivalence after truncating the atomic spectrum. The interaction (S01.18), with its stated approximation, is the model analyzed here.</p>
+<h3 id="cutoff-domain">A finite cutoff that makes the time expansion rigorous</h3>
+<p>For the actual finite-time perturbation theorem project to atomic levels \(1,\ldots,M\) and radiation states with total photon number at most \(L\ge2\). Use the compressed Hermitian \(H_0,V\) on that finite space. This gives a bounded matrix evolution. The cutoff modifies commutators at its upper edge; we do not claim otherwise. However, a second-order coefficient between the one-photon states considered next only visits zero- or two-photon intermediate states. Its entries are therefore independent of \(L\) for every \(L\ge2\). No convergence theorem removing arbitrary radiation or atomic cutoffs is needed for that coefficient identity.</p>
+<h3 id="two-paths">Two possible intermediate occupation patterns</h3>
+<p>Take distinct incoming and outgoing modes and choose</p>
+\[|I\rangle=|i;1_a,0_b\rangle,\qquad
+|F\rangle=|f;0_a,1_b\rangle,\qquad
+\mathscr E_I=E_i+\hbar\omega_a,\quad
+\mathscr E_F=E_f+\hbar\omega_b.
+\tag{S01.19}\]
+<p>The first-order matrix element vanishes: one application of \(V\) changes only one photon occupation by one, whereas the specified final state removes one from \(a\) and adds one to \(b\). At second order there are exactly two occupation routes. Absorb the incoming photon first, passing through \(|k;0_a,0_b\rangle\) of energy \(E_k\), or create the outgoing photon first, passing through \(|k;1_a,1_b\rangle\) of energy \(E_k+\hbar\omega_a+\hbar\omega_b\). The atomic label \(k\) is summed in both cases.</p>
+<p>For the absorption-first route the two matrix elements are \(-i\mathcal E_a(D_a)_{ki}\) and \(+i\mathcal E_b(D_b^\dagger)_{fk}\). For the opposite route they are \(+i\mathcal E_b(D_b^\dagger)_{ki}\) and \(-i\mathcal E_a(D_a)_{fk}\). In each product the factors \((-i)(+i)=1\). The occupation square-root factors are one, because each relevant occupation is zero or one when acted upon. Consequently the nonresonant second-order transition matrix is</p>
+\[\begin{aligned}
+T_{FI}^{(2)}=\mathcal E_a\mathcal E_b\sum_k\bigg[
+&\frac{(D_b^\dagger)_{fk}(D_a)_{ki}}{E_i+\hbar\omega_a-E_k}\\
+&+\frac{(D_a)_{fk}(D_b^\dagger)_{ki}}{E_i-\hbar\omega_b-E_k}
+\bigg].
+\end{aligned}\tag{S01.20}\]
+<p>Each denominator is initial total energy minus its intermediate total energy. Their signs are fixed by that subtraction, not by naming one process “counter-rotating.” They need not have equal magnitudes. A single-mode or rotating-wave simplification that discards the second route is an extra approximation, especially questionable far from the selected absorption resonance. Equation (S01.20) is at this point a finite matrix coefficient with nonzero denominators. The next section derives exactly how it enters the time-dependent amplitude and what fails at a vanishing denominator.</p>
+
+<h2 id="second-order-time">S01.5 The second-order time integral</h2>
+<p>Introduce a real dimensionless coupling \(\xi\) and the finite Hermitian Hamiltonian \(H_\xi=H_0+\xi V\). The physical interaction corresponds to the chosen value of \(\xi\); its introduction makes the expansion parameter explicit. All statements in this section refer to the finite cutoff just specified. Matrix exponentials may be defined by their absolutely convergent power series. On every bounded time interval the differentiated series also converges uniformly, so it solves its matrix differential equation term by term.</p>
+<p>The interaction-picture evolution and interaction are</p>
+\[U_I(t)=e^{iH_0t/\hbar}e^{-iH_\xi t/\hbar},\qquad
+V_I(t)=e^{iH_0t/\hbar}Ve^{-iH_0t/\hbar},\qquad
+U_I(t)=I-\frac{i\xi}{\hbar}\int_0^t V_I(s)U_I(s)ds.
+\tag{S01.21}\]
+<p>Differentiating the product gives the integral equation and \(U_I(0)=I\). Since \(H_\xi\) and \(H_0\) are Hermitian, differentiation of each exponential’s \(U^\dagger U\) gives zero derivative and identity initial value. Thus they and \(U_I\) are unitary. In particular \(\|U_I(t)\|=1\) and \(\|V_I(t)\|=\|V\|\).</p>
+<div class="prop" id="dyson-bound"><strong>Proposition S01.3 — a finite-time coefficient expansion with an explicit remainder.</strong> For real \(\xi\) and \(T\ge0\), iteration of (S01.21) through order \(N\) gives
+\[U_I(T)=\sum_{r=0}^{N}\left(-\frac{i\xi}{\hbar}\right)^r
+\int_{0&lt;t_r&lt;\cdots&lt;t_1&lt;T}
+V_I(t_1)\cdots V_I(t_r)\,dt_1\cdots dt_r+R_{N+1}(T),
+\tag{S01.22}\]
+where the order-zero integral is \(I\), and
+\[\|R_{N+1}(T)\|\le\frac{(|\xi|\|V\|T/\hbar)^{N+1}}{(N+1)!}.
+\tag{S01.23}\]
+No infinite-time or zero-cutoff limit is asserted.</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>Substitute the integral equation for its final \(U_I\) factor repeatedly. After \(N+1\) substitutions, the remainder is the ordered integral of \(N+1\) factors \(-i\xi V_I/\hbar\), followed at the earliest time by the actual \(U_I\). Its norm is bounded by \((|\xi|\|V\|/\hbar)^{N+1}\) times the simplex volume. That volume is \(T^{N+1}/(N+1)!\): for one time it is \(T\), and if the volume for \(r\) times up to \(t\) is \(t^r/r!\), integrating the latest time from 0 to \(T\) gives \(T^{r+1}/(r+1)!\). Unitarity bounds the final factor by one. This proves (S01.23), and the substitution itself proves (S01.22). <span class="qed">∎</span></p></div>
+<p>For the selected scattering states the zeroth- and first-order amplitudes are zero. Define \(b^{(2)}_{FI}(T)\) as the coefficient of \(\xi^2\). Inserting a complete finite intermediate basis gives the exact coefficient</p>
+\[b^{(2)}_{FI}(T)=-\frac1{\hbar^2}\sum_J V_{FJ}V_{JI}
+\int_0^Tdt\,e^{i(\mathscr E_F-\mathscr E_J)t/\hbar}
+\int_0^t ds\,e^{i(\mathscr E_J-\mathscr E_I)s/\hbar}.
+\tag{S01.24}\]
+<p>This formula has no singular denominator, including at resonance. Only the two occupation families in §S01.4 have a nonzero product. It is an exact Taylor coefficient of the finite model, not yet the full scattering amplitude at finite coupling.</p>
+<h3 id="finite-time-denominators">Where the denominators come from</h3>
+<p>Write \(S_T(E)=\int_0^T e^{iEt/\hbar}dt\). Direct integration, with its continuous value at zero, gives</p>
+\[S_T(E)=T e^{iET/(2\hbar)}\operatorname{sinc}\!\left(\frac{ET}{2\hbar}\right),\quad
+\operatorname{sinc}x=\begin{cases}\sin x/x,&x\ne0,\\1,&x=0,\end{cases}
+\quad |S_T(E)|\le\min(T,2\hbar/|E|)\ (E\ne0).
+\tag{S01.25}\]
+<p>The bound by \(T\) follows by integrating a unit-modulus integrand; the other follows from \(|e^{iET/\hbar}-1|\le2\). For \(\Delta_J=\mathscr E_J-\mathscr E_I\ne0\), the inner integral in (S01.24) is \(\hbar(e^{i\Delta_Jt/\hbar}-1)/(i\Delta_J)\). Therefore</p>
+\[b^{(2)}_{FI}(T)=\frac{i}{\hbar}\sum_J\frac{V_{FJ}V_{JI}}{\Delta_J}
+\left[S_T(\mathscr E_F-\mathscr E_I)-S_T(\mathscr E_F-\mathscr E_J)\right].
+\tag{S01.26}\]
+<p>The coefficient of the first time factor is precisely the transition matrix (S01.20):</p>
+\[b^{(2)}_{FI}(T)=-\frac{i}{\hbar}T^{(2)}_{FI}
+S_T(\mathscr E_F-\mathscr E_I)+B_{FI}(T),\quad
+B_{FI}(T)=-\frac{i}{\hbar}\sum_J\frac{V_{FJ}V_{JI}}{\Delta_J}
+S_T(\mathscr E_F-\mathscr E_J).
+\tag{S01.27}\]
+<p>If both denominator gaps are nonzero on the contributing intermediate set, the remaining boundary term obeys the time-independent estimate</p>
+\[|B_{FI}(T)|\le2\sum_J
+\frac{|V_{FJ}V_{JI}|}{|\mathscr E_J-\mathscr E_I|\,|\mathscr E_F-\mathscr E_J|}.
+\tag{S01.28}\]
+<p>This follows by applying the second bound in (S01.25) to each summand. At exact final energy matching, the first term in (S01.27) grows proportionally to \(T\), while (S01.28) stays bounded. This is a statement about a perturbative coefficient. It is not a theorem that a probability may grow without limit under the exact unitary dynamics.</p>
+<h3 id="resonance-and-parity">A resonance does not create an infinite finite-time amplitude</h3>
+<p>At \(\Delta_J=0\), return to (S01.24): its inner integral is \(t\). Equivalently, the divided difference in (S01.26) has the continuous limit \(S_T'(\mathscr E_F-\mathscr E_I)\). The contribution is \((i/\hbar)V_{FJ}V_{JI}S_T'(\mathscr E_F-\mathscr E_I)\). If the final energy also matches, \(S_T'(0)=iT^2/(2\hbar)\), giving \(-V_{FJ}V_{JI}T^2/(2\hbar^2)\). More generally the modulus of the ordered double integral is at most \(T^2/2\), its integration area. Large resonant coefficients require a different approximation or resummation; the finite-time formula itself remains finite.</p>
+<p>One can sharpen the remainder for this channel. Photon parity \(\Pi=(-1)^{N_a+N_b}\) commutes with \(H_0\) and anticommutes with \(V\), also after the specified total-number cutoff. Both \(|I\rangle\) and \(|F\rangle\) have odd parity. Inserting \(\Pi^2=I\) into a product of \(r\) interactions multiplies its matrix element by \((-1)^r\), while the two outer parity eigenvalues multiply to one. Every odd-order amplitude coefficient is therefore zero. Apply Proposition S01.3 with \(N=3\), so that its cubic contribution also vanishes in this entry. It gives</p>
+\[\left|\langle F|U_I(T)|I\rangle-\xi^2b^{(2)}_{FI}(T)\right|
+\le r_4(T):=\frac{(|\xi|\|V\|T/\hbar)^4}{24}.
+\tag{S01.29}\]
+<p>For the transition probability, writing the exact amplitude as \(\xi^2b^{(2)}+r\), \(|r|\le r_4\), and expanding its squared modulus yields</p>
+\[\left|P_{FI}(T)-\xi^4|b^{(2)}_{FI}(T)|^2\right|
+\le2|\xi|^2|b^{(2)}_{FI}(T)|r_4(T)+r_4(T)^2.
+\tag{S01.30}\]
+<p>These are explicit finite-time estimates. Their usefulness requires the displayed dimensionless interaction-time scale to be controlled. They do not justify an arbitrary interchange of weak coupling, infinite observation time, continuum mode density and cutoff removal. The next section isolates the mathematical energy-resolution limit of the leading coefficient and states the extra physical approximations used to interpret it as a scattering cross section.</p>
+
+<h2 id="energy-resolution">S01.6 Energy resolution and the differential cross section</h2>
+<p>A monochromatic scattering formula is a long-time statement about a continuum of possible final modes. A finite isolated atom-plus-two-mode matrix has discrete levels and unitary recurrences; it does not by itself possess a constant irreversible transition rate. We first prove the precise energy-resolution statement used in the leading-coefficient calculation.</p>
+<div class="lem" id="sinc-normalization"><strong>Lemma S01.4 — normalization of the finite-time energy profile.</strong> For \(T&gt;0\), set
+\[\delta_T(E)=\frac{|S_T(E)|^2}{2\pi\hbar T}
+=\frac{T}{2\pi\hbar}\operatorname{sinc}^2\!\left(\frac{ET}{2\hbar}\right).
+\tag{S01.31}\]
+It is nonnegative, has integral one on \(\mathbb R\), and obeys
+\[\int_{|E|&gt;d}\delta_T(E)dE\le\frac{4\hbar}{\pi Td},\qquad d&gt;0.
+\tag{S01.32}\]
+For every bounded measurable function \(f\) continuous at zero,
+\[\left|\int_{\mathbb R}\delta_T(E)f(E)dE-f(0)\right|
+\le\sup_{|E|\le d}|f(E)-f(0)|+\frac{8\hbar\|f\|_\infty}{\pi Td}.
+\tag{S01.33}\]
+In particular the integral tends to \(f(0)\).</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>We supply the improper integral normalization rather than assume a delta-function rule. Integration by parts in a finite interval gives, for real \(u\),</p>
+\[\operatorname{sinc}^2u=2\int_0^1(1-t)\cos(2ut)dt.
+\tag{S01.34}\]
+<p>For \(u\ne0\), the right side is \((1-\cos2u)/(2u^2)=\sin^2u/u^2\); at zero both sides are one. Multiply by \(e^{-a|u|}\), \(a&gt;0\), and integrate over \(u\). Absolute integrability permits exchanging the integrals: on bounded rectangles ordinary continuous-integrand integration applies, and the remaining tails are bounded by the integrable exponential. The antiderivative of the complex exponential gives \(\int_{\mathbb R}e^{-a|u|}\cos(2tu)du=2a/(a^2+4t^2)\). Consequently</p>
+\[\begin{aligned}
+\int_{\mathbb R}e^{-a|u|}\operatorname{sinc}^2u\,du
+&=4a\int_0^1\frac{1-t}{a^2+4t^2}dt\\
+&=2\arctan(2/a)-\frac a2\log(1+4/a^2).
+\end{aligned}\tag{S01.35}\]
+<p>The two elementary antiderivatives are \(\arctan(2t/a)/(2a)\) and \(\log(a^2+4t^2)/8\). The displayed expression tends to \(\pi\) as \(a\downarrow0\); the logarithmic term tends to zero: for \(0&lt;a\le1\), \(\log(1+4/a^2)\le\log5+2\log(1/a)\), while \(a\log(1/a)\le2\sqrt a\) follows from \(\log x\le2\sqrt x\) at \(x=1/a\).</p>
+<p>This regulated limit equals the unregulated improper integral. Indeed, \(\operatorname{sinc}^2u\le\min(1,u^{-2})\), so its tail beyond \(|u|=R\) is at most \(2/R\). On \(|u|\le R\), \(0\le1-e^{-a|u|}\le aR\), giving a difference at most \(2aR^2\). First choose \(R\) large and then \(a\) small. This proves \(\int\operatorname{sinc}^2u\,du=\pi\) without an unproved interchange of a limiting regulator and a divergent integral. Substitution \(u=ET/(2\hbar)\) in (S01.31) now proves unit normalization.</p>
+<p>For \(E\ne0\), (S01.25) gives \(\delta_T(E)\le2\hbar/(\pi T E^2)\). Integrating the two tails proves (S01.32). Split the difference against \(f(E)-f(0)\) into \(|E|\le d\) and its complement. Unit normalization bounds the first part by its modulus of continuity; the second is at most \(2\|f\|_\infty\) times the tail mass. This proves (S01.33). Choose \(d\) small using continuity, then \(T\) large, to prove the limit. <span class="qed">∎</span></p></div>
+<figure id="energy-figure"><img src="../figures/ch11s01-energy-resolution.svg" alt="Three normalized finite-time energy profiles sharpen with increasing time; exact tail masses remain below the proved tail bound."><figcaption>Dimensionless time τ=TE*/ℏ and energy mismatch E/E*. Each profile has unit integral over the whole real energy axis; the left display shows only a finite window. Right: exact mass outside |E|&gt;0.2E*, computed from the antiderivative derived in Problem 2, compared with the proved bound and the trivial upper bound one. These are energy-resolution kernels, not detector data or a phenomenological linewidth.</figcaption></figure>
+<h3 id="coefficient-rate">A rate theorem for the leading coefficient</h3>
+<p>Suppose final states are parameterized in an energy window by \(E=\mathscr E_F-\mathscr E_I\), with nonnegative continuous density \(w(E)\) of compact support of finite length \(L_E\). Suppose all contributing intermediate gaps in (S01.28) are uniformly bounded away from zero there, their products are bounded, and \(T^{(2)}_{FI}=T_2(E)\) is continuous. Then \(B_{FI}(T)=B(E,T)\) is uniformly bounded by some finite \(M_B\). Applying (S01.27) and Lemma S01.4 yields the exact coefficient limit</p>
+\[\lim_{T\to\infty}\frac1T\int w(E)|b^{(2)}_{FI}(T)|^2dE
+=\frac{2\pi}{\hbar}w(0)|T_2(0)|^2.
+\tag{S01.36}\]
+<div class="proof"><p class="proof-title">Proof.</p><p>The square of the first term in (S01.27), after division by \(T\) and multiplication by \(w\), integrates to \((2\pi/\hbar)\int\delta_T(E)w(E)|T_2(E)|^2dE\). Its limit is the right side by (S01.33), since \(w|T_2|^2\) is bounded and continuous at zero, and vanishes outside the chosen window. The squared boundary term is bounded by \(\|w\|_\infty M_B^2L_E/T\), which tends to zero. The absolute cross term is at most</p>
+\[\frac{2M_B\|wT_2\|_\infty}{\hbar T}
+\int_{\operatorname{supp}w}|S_T(E)|dE
+\le\frac{2M_B\|wT_2\|_\infty}{\hbar T}
+\sqrt{L_E}\sqrt{2\pi\hbar T},
+\tag{S01.37}\]
+<p>which tends to zero. The last inequality is integral Cauchy–Schwarz, and the second square-root factor follows from the just-proved normalization of \(|S_T|^2\). This accounts for all terms and proves (S01.36). <span class="qed">∎</span></p></div>
+<p>This theorem concerns the second-order <em>amplitude coefficient</em>. To interpret \(\xi^4\) times its limit as the leading transition rate also requires a continuum approximation and a weak-scattering regime. Proposition S01.3 gives a finite-time control; its bound grows with \(T\) and does not prove a kinetic limit at arbitrary long times and fixed nonzero \(\xi\). We do not interchange those limits by calling (S01.36) an exact irreversible law of the finite closed model.</p>
+<h3 id="mode-density-flux">Mode density and incoming photon flux</h3>
+<p>For a periodic cube of volume \(\mathcal V=L^3\), wavevectors are \(2\pi\boldsymbol n/L\). The continuum replacement assigns each polarization a reciprocal-space measure \(\mathcal V d^3k/(2\pi)^3\). For smooth bounded spectral windows this is the limit of the usual Riemann sum: each grid cell has volume \((2\pi/L)^3\), its maximum variation tends to zero by uniform continuity, and boundary cells occupy a vanishing volume. This replacement requires many outgoing modes in the experimental resolution window. A fixed finite box observed for arbitrarily long time does not satisfy that condition.</p>
+<p>Using \(k=\omega_b/c\), \(d^3k=k^2dk\,d\Omega\), the outgoing count per polarization is \(\mathcal V\omega_b^2d\omega_b\,d\Omega/[(2\pi)^3c^3]\). Since \(E=E_f+\hbar\omega_b-E_i-\hbar\omega_a\), one has \(d\omega_b=dE/\hbar\). Thus</p>
+\[w_b(E)=\frac{\mathcal V\omega_b(E)^2}{(2\pi)^3\hbar c^3}
+\quad\text{per unit solid angle and per outgoing polarization}.
+\tag{S01.38}\]
+<p>Apply this density within a compact detector window away from zero frequency and the excluded intermediate resonances. The incoming traveling mode with one photon has energy \(\hbar\omega_a\), spread uniformly over \(\mathcal V\). Its energy flux is \(c\hbar\omega_a/\mathcal V\), hence its photon flux is \(c/\mathcal V\). The energy-flux statement follows from the plane-wave Maxwell relation \(\boldsymbol B=\hat k\times\boldsymbol E/c\): its directed Poynting flux is \(c\) times its energy density after the same vacuum subtraction used in defining photon energy.</p>
+<p>Write the bracketed dipole-and-denominator sum in (S01.20) as \(\mathcal M_{fi}^{ba}\), so \(T_2=\mathcal E_a\mathcal E_b\mathcal M\). The leading rate coefficient from (S01.36) per solid angle is \((2\pi/\hbar)|T_2|^2w_b(0)\). Divide by \(c/\mathcal V\), substitute \(\mathcal E_a^2\mathcal E_b^2=\hbar^2\omega_a\omega_b/(4\epsilon_0^2\mathcal V^2)\), and cancel the factors explicitly:</p>
+\[\frac{2\pi}{\hbar}\,
+\frac{\hbar^2\omega_a\omega_b}{4\epsilon_0^2\mathcal V^2}\,
+\frac{\mathcal V\omega_b^2}{(2\pi)^3\hbar c^3}\,
+\frac{\mathcal V}{c}
+=\frac{\omega_a\omega_b^3}{16\pi^2\epsilon_0^2c^4}.
+\tag{S01.39}\]
+<p>At energy matching, \(\omega_b=\omega_a+(E_i-E_f)/\hbar&gt;0\). The electric-dipole leading scattering cross section, with its stated continuum and weak-scattering interpretation, is therefore</p>
+\[\left(\frac{d\sigma_{i\to f}^{ba}}{d\Omega}\right)_{\mathrm{leading}}
+=\xi^4\frac{\omega_a\omega_b^3}{16\pi^2\epsilon_0^2c^4}
+\left|\mathcal M_{fi}^{ba}\right|^2.
+\tag{S01.40}\]
+<p>For unobserved outgoing polarization, sum over two orthogonal transverse \(\epsilon_b\); for unpolarized incoming light, average over two incoming polarizations. These are distinct operations. The matrix sum has units dipole squared per energy, or \(\mathrm{F\,m^2}\); the prefactor times its squared modulus has units \(\mathrm{m^2}\), as a differential cross section must. The finite-model coefficient, the continuum replacement and the physical leading-order interpretation have each been identified. None supplies the missing nonperturbative interacting-field theorem by itself.</p>
+
+<h2 id="scattering-examples">S01.7 Elastic response, Raman shifts and interference</h2>
+<p>When \(f=i\), energy matching gives \(\omega_b=\omega_a\) in this fixed-center model. For a real scalar dipole \(D=qX\) and matching polarization components, the two denominators combine as</p>
+\[\mathcal M_{ii}=
+-\sum_k|D_{ik}|^2\left[\frac1{E_k-E_i-\hbar\omega_a}
++\frac1{E_k-E_i+\hbar\omega_a}\right]
+=-\alpha_i(\omega_a).
+\tag{S01.41}\]
+<p>The last equality is (11.43) with \(D=qX\), evaluated away from resonances. Thus the elastic cross section contains \(\omega_a^4|\alpha_i|^2/(16\pi^2\epsilon_0^2c^4)\), with the appropriate transverse polarization projection. Both time orders are needed for this agreement.</p>
+<p>It also agrees with the classical far-field calculation. For a dipole amplitude \(\boldsymbol d_0\), the outgoing field amplitude at large distance \(R\) is \(-\omega^2\hat n\times(\hat n\times\boldsymbol d_0)/(4\pi\epsilon_0c^2R)\). The <a href="ch06.html#larmor">radiation calculation in §6.3</a> uses the same electric-dipole approximation. Its time-averaged power per solid angle is \(\omega^4|\hat n\times\boldsymbol d_0|^2/(32\pi^2\epsilon_0c^3)\): multiply the squared field by \(\epsilon_0cR^2/2\). Dividing by incident intensity \(\epsilon_0c|F_0|^2/2\) gives the stated prefactor when \(\boldsymbol d_0\) is the induced dipole. This is a normalization check, not an assertion that a classical deterministic dipole reproduces every inelastic quantum channel.</p>
+<p>For \(E_f&gt;E_i\), the atom retains energy and \(\omega_b&lt;\omega_a\): the Stokes channel requires \(\hbar\omega_a&gt;E_f-E_i\). If that inequality fails, the assumed positive-frequency outgoing channel is closed. For \(E_f&lt;E_i\), an initially excited atom can give a higher-frequency outgoing photon, the anti-Stokes channel. These statements follow directly from total energy matching. Our Hamiltonian fixes the atomic center; it omits translational recoil. A finite-mass free atom requires both recoil energies and the momentum dependence of its matrix elements, as the last problem makes explicit.</p>
+<h3 id="three-level-example">An explicit three-level inelastic amplitude</h3>
+<p>Choose energy unit \(E_*&gt;0\), dipole unit \(d_*&gt;0\), and three levels \(E_0=0\), \(E_1=\delta E_*\), \(E_2=\Delta E_*\), with \(0&lt;\delta&lt;\Delta\). Let the only nonzero real dipole entries along \(x\) be \(D_{02}=D_{20}=d_*\), \(D_{12}=D_{21}=\mu d_*\). Take incoming polarization along \(x\), incoming energy \(\hbar\omega_a=uE_*\), and \(\delta&lt;u&lt;\Delta\). For \(0\to1\), the sole atomic intermediate level is 2. With an outgoing polarization component along \(x\), its scalar matrix sum is</p>
+\[\mathcal M_{10}=\frac{\mu d_*^2}{E_*}
+\left[\frac1{u-\Delta}-\frac1{u-\delta+\Delta}\right].
+\tag{S01.42}\]
+<p>For \(\delta=1\), \(\Delta=3\), \(u=2\), \(\mu=0.7\), the two terms are \(-0.7\) and \(-0.175\), giving \(-0.875d_*^2/E_*\). Squaring only the first term would give a different cross section; the second route is not zero in this model.</p>
+<p>For unobserved outgoing polarization, completeness of an orthonormal transverse pair gives \(\sum_b|\epsilon_b^*\cdot\hat x|^2=1-(\hat n\cdot\hat x)^2\). To prove it, complete the two transverse vectors by \(\hat n\) to an orthonormal basis and resolve \(\hat x\); its three squared components sum to one. In the scattering plane containing \(\hat x\) and the incoming \(\hat z\), this factor is \(\cos^2\theta\). In the perpendicular scattering plane it is one. The polarization geometry is therefore not determined by the energy shift alone.</p>
+<h3 id="interference-example">Two intermediate levels can cancel</h3>
+<p>Add a fourth level at \(5E_*\), with \(D_{03}=D_{30}=d_*\), \(D_{13}=D_{31}=-2.5d_*\), and retain the level-2 product with \(\mu=1\). All other entries are zero. This is still a real Hermitian dipole matrix. Put \(\delta=1\) and define</p>
+\[G_\Delta(u)=\frac1{u-\Delta}-\frac1{u-1+\Delta},\qquad
+\widetilde{\mathcal M}(u)=G_3(u)-\frac52G_5(u).
+\tag{S01.43}\]
+<p>At \(u=2\), \(G_3=-5/4\), \(G_5=-1/2\), hence \(\widetilde{\mathcal M}=0\). The sum of their separate squared contributions is \(25/8\), not zero. The scattering model requires summing the amplitudes before squaring, since the same initial and final states have no record distinguishing the two intermediate routes. Changing the sign of one basis vector cannot remove this cancellation: both dipole entries touching that intermediate vector acquire opposite compensating phases, leaving their product unchanged.</p>
+<figure id="interference-figure"><img src="../figures/ch11s01-interference.svg" alt="Two opposite-sign intermediate-level contributions cancel at incoming energy two, producing a zero of the coherent reduced scattering cross section."><figcaption>Effective four-level example (S01.43), with δ=1, intermediate levels 3 and 5, and dipole products 1 and −2.5. Left: route sums after including both photon time orders for each intermediate level. Right: u(u−1)³ times the coherent squared sum, compared with the sum of the separate squared terms. Divide the differential cross section at unit transverse projection and ξ=1 by σ*=d*⁴E*²/(16π²ε₀²ℏ⁴c⁴) to obtain this reduced quantity. The model is a finite spectral example; it is not measured atomic data or an all-frequency canonical atom.</figcaption></figure>
+<p>The cancellation is in the energy-matched transition matrix. Finite-pulse boundary terms need not vanish. In an independently exponentiated 24-dimensional cutoff model with ℏ=1, E*=1, field factor ℏ/(2ε₀𝒱)=1, ξ=0.005 and T=0.4, the second-order coefficient is 0.218511850410−0.206595078661i even though the energy-matched matrix sum is zero. The actual amplitude differs from ξ² times that coefficient by 2.83×10⁻¹⁰, below the proved finite-time bound 3.16×10⁻⁹. The saved calculation specifies the complete occupation basis and all four intermediate paths.</p>
+<p>The labels “intermediate” or “virtual” describe terms in a time-ordered coefficient. They do not establish an observed sojourn of a measured atom in an energy-violating state, or a rule allowing energy to be borrowed for a time \(\hbar/\Delta E\). Finite-time energy resolution was derived above; the denominator and its resonant limit came from an ordinary time integral. This modern use of intermediate states must also be distinguished from the 1924 BKS virtual-radiation hypothesis.</p>
+
+<h2 id="supplement-problems">S01.8 Problems with complete solutions</h2>
+<div class="problem"><strong>Problem 1 — the frequency derivative in an anharmonic torus model.</strong><p>Take one action, \(H_0(I)=\omega_r I+\kappa I^2/2\), and dipole \(D=\sqrt{2aI}\cos\theta\), with \(I&gt;0\), \(a&gt;0\), and \(\omega=\omega_r+\kappa I&gt;0\). Compute its response and identify the term lost by freezing the frequency during differentiation.</p><details><summary>Solution</summary><p>The Fourier magnitude is \(|d_1|^2=aI/2\). Equation (S01.9) gives \(\alpha=a\partial_I[I\omega/(\omega^2-z^2)]\). Since \(\partial_I\omega=\kappa\), the quotient rule gives</p>\[\alpha=a\left[\frac{\omega+I\kappa}{\omega^2-z^2}
+-\frac{2I\omega^2\kappa}{(\omega^2-z^2)^2}\right]
+=a\left[\frac{\omega}{\omega^2-z^2}
+-\frac{I\kappa(\omega^2+z^2)}{(\omega^2-z^2)^2}\right].\]<p>The entire second term in the last expression is lost if the frequency is incorrectly treated as independent of the action. This is a defined abstract torus model; it is not automatically a Cartesian natural-potential oscillator obeying the additional hypotheses of (S01.13). At \(\kappa=0\) the derivative term vanishes, recovering the harmonic special case.</p></details></div>
+<div class="problem"><strong>Problem 2 — how much of the finite-time peak lies in a detector window?</strong><p>Find \(\int_{-d}^{d}\delta_T(E)dE\) in terms of \(\operatorname{Si}(x)=\int_0^x(\sin v)/v\,dv\).</p><details><summary>Solution</summary><p>Define \(F(x)=\operatorname{Si}(2x)+(\cos2x-1)/(2x)\), with its continuous value zero at zero. Differentiating gives \(F'(x)=\sin2x/x-\sin2x/x-(\cos2x-1)/(2x^2)=\operatorname{sinc}^2x\). Substitution \(x=ET/(2\hbar)\) and evenness yield</p>\[\int_{-d}^{d}\delta_T(E)dE
+=\frac2\pi\left[\operatorname{Si}\!\left(\frac{dT}{\hbar}\right)
++\frac{\cos(dT/\hbar)-1}{dT/\hbar}\right].\]<p>Its complement is the exact tail mass. The normalization is still over the whole energy axis; truncating the plotted profile to a finite detector window does not preserve unit area within that window.</p></details></div>
+<div class="problem"><strong>Problem 3 — a quantitative finite-time error budget.</strong><p>If \(|\xi|\|V\|T/\hbar\le0.1\), bound the amplitude remainder after the second-order scattering term and an absolute transition-probability error. Is there a uniform relative error near a cancellation?</p><details><summary>Solution</summary><p>Equation (S01.29) gives \(r_4\le10^{-4}/24=1/240000\). The double-integral area also gives \(|\xi^2b^{(2)}|\le(0.1)^2/2=0.005\). Therefore the absolute probability error is at most</p>\[2(0.005)\frac1{240000}+\frac1{240000^2}
+\approx4.16841\times10^{-8}.\]<p>At an exact zero of the second-order coefficient, the exact probability is bounded by \(r_4^2\approx1.73611\times10^{-11}\). There is no uniform relative error with respect to a leading probability that can vanish. This is why an interference zero requires an absolute error budget.</p></details></div>
+<div class="problem"><strong>Problem 4 — a doubly resonant coefficient.</strong><p>Take one contributing intermediate level with \(\mathscr E_J=\mathscr E_I=\mathscr E_F\). Find its exact second-order coefficient and explain why a denominator formula is unsuitable.</p><details><summary>Solution</summary><p>Both exponentials in (S01.24) are one, so the inner integral is \(t\) and the outer integral is \(T^2/2\). Thus the contribution is \(-V_{FJ}V_{JI}T^2/(2\hbar^2)\). It is finite for every finite \(T\). The denominator representation splits a continuous divided difference into separately singular terms and must be replaced by this continuous limit. Growth of the coefficient flags the breakdown of a nonresonant approximation; the exact finite-dimensional evolution is still unitary and has probabilities at most one.</p></details></div>
+<div class="problem"><strong>Problem 5 — coherent cancellation and polarization.</strong><p>For the four-level example at \(u=2\), evaluate the separate squared terms and integrate the outgoing transverse factor over a sphere.</p><details><summary>Solution</summary><p>The two scalar amplitude terms are \(-5/4\) and \(+5/4\), so the coherent square is zero, while the sum of their squares is \(2(25/16)=25/8\). For the angular factor, symmetry makes the integrals of \(n_x^2,n_y^2,n_z^2\) equal. Their sum integrates to \(\int1\,d\Omega=4\pi\), so each is \(4\pi/3\). Hence \(\int[1-n_x^2]d\Omega=8\pi/3\). In the three-level example with scalar amplitude \(\mathcal M\), this gives the leading integrated cross section \(\xi^4\omega_a\omega_b^3|\mathcal M|^2/(6\pi\epsilon_0^2c^4)\). For the exact four-level cancellation the same angular multiplication leaves zero at this order; it cannot undo the amplitude cancellation.</p></details></div>
+<div class="problem"><strong>Problem 6 — why two levels are insufficient for this inelastic example.</strong><p>Take only levels 0 and 1, with a dipole matrix having zero diagonal. Can two applications of that dipole produce an atomic \(0\to1\) transition?</p><details><summary>Solution</summary><p>The only possible nonzero dipole step interchanges the two atomic labels. After two steps the label returns to its starting value. Algebraically \(D=\begin{pmatrix}0&d\\\overline d&0\end{pmatrix}\) has \(D^2=|d|^2I\). More explicitly, every intermediate product \(D_{1k}D_{k0}\) is zero: at \(k=0\) one factor is \(D_{00}\), and at \(k=1\) one is \(D_{11}\). Unequal intermediate energy denominators do not change that zero. A third atomic level or a different allowed dipole structure is needed for the inelastic channel in this particular model.</p></details></div>
+<div class="problem"><strong>Problem 7 — restore translational recoil.</strong><p>Let a free atom initially at rest have mass \(M\), internal change \(E_f-E_i\), and nonrelativistic final center-of-mass kinetic energy. Derive the positive outgoing frequency and the final-mode energy Jacobian. State what else must change in a complete recoil calculation.</p><details><summary>Solution</summary><p>Keeping the field’s phase at the center coordinate supplies momentum transfer \(\hbar(k_a-k_b)\): multiplying a center plane wave by \(e^{ik\cdot R}\) shifts its momentum by \(\hbar k\). Put \(\Omega=\omega_a-(E_f-E_i)/\hbar\), \(r=\hbar/(2Mc^2)\), and \(\cos\theta=\hat k_a\cdot\hat k_b\). Energy conservation gives</p>\[\omega_b+r(\omega_a^2+\omega_b^2-2\omega_a\omega_b\cos\theta)=\Omega.\]<p>Assume \(2r\omega_a&lt;1\) and \(\Omega&gt;r\omega_a^2\). The polynomial is strictly increasing for \(\omega_b\ge0\), since its derivative is \(1+2r(\omega_b-\omega_a\cos\theta)&gt;0\); it is negative at zero and tends to infinity, so there is one positive root. Applying the quadratic formula and rationalizing gives</p>\[\omega_b=\frac{2(\Omega-r\omega_a^2)}{1-2r\omega_a\cos\theta+
+\sqrt{(1-2r\omega_a\cos\theta)^2+4r(\Omega-r\omega_a^2)}}.\]<p>For the total final-minus-initial energy, differentiation with respect to \(\omega_b\) gives \(\hbar[1+2r(\omega_b-\omega_a\cos\theta)]\). Thus the mode-density conversion uses the reciprocal of this quantity, not simply \(1/\hbar\). In the limit \(M\to\infty\), \(r\to0\), the root tends to \(\Omega\) and the Jacobian to \(1/\hbar\). A full recoil cross section must also put the appropriate intermediate recoil energies into both denominators and retain the center-coordinate matrix elements; changing the final Jacobian alone is insufficient. This nonrelativistic center model further requires final momentum divided by \(M\) to be small compared with \(c\).</p></details></div>
+
+<h2 id="sources">Original sources, modern reconstruction and access limits</h2>
+<ol class="references">
+<li id="ref-may">Hendrik A. Kramers, <em>The Law of Dispersion and Bohr’s Theory of Spectra</em>, <em>Nature</em> 113, 673–674 (10 May 1924), DOI <a href="https://doi.org/10.1038/113673a0">10.1038/113673a0</a>. <a href="../publication-notes.html?artifact=sources%2Fprimary%2Fch11s01_kramers1924_may.pdf">Local original two-page scan</a>; <a href="https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/kramers_nature_113_673_1924.pdf">University of Tübingen copy</a>. Both original page images were read, including the signed letter date, Copenhagen, 25 March. The adjoining unrelated letters on p. 674 are not Kramers’s text. The original uses its historical electromagnetic units and ordinary frequencies; the present dipole response is written in SI and normalized actions, with conversions made explicitly where compared.</li>
+<li id="ref-august">Gregory Breit, <em>The Quantum Theory of Dispersion</em>, <em>Nature</em> 114, 310 (30 August 1924), DOI <a href="https://doi.org/10.1038/114310a0">10.1038/114310a0</a>; Kramers, <em>The Quantum Theory of Dispersion</em>, <em>Nature</em> 114, 310–311 (same issue), DOI <a href="https://doi.org/10.1038/114310b0">10.1038/114310b0</a>. <a href="../publication-notes.html?artifact=sources%2Fprimary%2Fch11s01_kramers1924_august.pdf">Local original pages</a>; <a href="https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/kramers_nature_114_310_1924.pdf">Tübingen copy</a>. Both images were read: Breit’s letter precedes Kramers’s reply, which begins at the bottom right of p. 310 and ends at the upper right of p. 311, signed Copenhagen, 22 July. The finite-Fourier, complex switch-on and controlled-difference proofs here are explicit modern reconstructions, not claims that every stated regularity hypothesis was printed in 1924.</li>
+<li id="ref-joint">Kramers and Werner Heisenberg, <em>Über die Streuung von Strahlung durch Atome</em>, <em>Zeitschrift für Physik</em> 31, 681–708 (1925), DOI <a href="https://doi.org/10.1007/BF02980624">10.1007/BF02980624</a>. Publisher metadata and its cited predecessor list were inspected; the full original 28 pages have not been collated. The checked direct PDF route returned HTML, not a successful original PDF. This access limitation remains open. Equations (S01.15)–(S01.40) derive a modern finite-mode electric-dipole scattering model; they do not certify a line-by-line reconstruction of the original pre-matrix-mechanics argument, its full polarization treatment or every frequency combination it discussed.</li>
+<li id="ref-sumrule">W. Thomas, <em>Über die Zahl der Dispersionselektronen, die einem stationären Zustande zugeordnet sind. (Vorläufige Mitteilung)</em>, <em>Naturwissenschaften</em> 13, 627 (1925), DOI <a href="https://doi.org/10.1007/BF01558908">10.1007/BF01558908</a>; Werner Kuhn, <em>Über die Gesamtstärke der von einem Zustande ausgehenden Absorptionslinien</em>, <em>Zeitschrift für Physik</em> 33, 408–412 (1925), DOI <a href="https://doi.org/10.1007/BF01328322">10.1007/BF01328322</a>. The original-argument collation remains unfinished; (S01.13)–(S01.14) are a proved classical consistency check, and Chapter 11 separately derives the modern signed quantum relation under its stated premises. The book does not substitute those proofs for a falsely claimed reading of these originals.</li>
+<li id="ref-dirac">Paul A. M. Dirac, <em>The quantum theory of the emission and absorption of radiation</em>, <em>Proceedings of the Royal Society A</em> 114, 243–265 (1927), DOI <a href="https://doi.org/10.1098/rspa.1927.0039">10.1098/rspa.1927.0039</a>; and <em>The quantum theory of dispersion</em>, <em>Proceedings of the Royal Society A</em> 114, 710–728 (1927), DOI <a href="https://doi.org/10.1098/rspa.1927.0071">10.1098/rspa.1927.0071</a>. Author/title/volume/page metadata were verified against the DOI registry and independent bibliographic records. <a href="https://wwwhome.lorentz.leidenuniv.nl/~boyarsky/media/Proc.R.Soc.Lond.-1927-Dirac-243-65.pdf">Institutional copy of the first original publication</a>. Full original derivations are assigned to the quantum-radiation treatment; neither full paper has been read for this supplement. The finite-mode, finite-time and continuum-coefficient proofs above are presented with their own assumptions and do not certify those originals by association.</li>
+</ol>
+<h3 id="notation-and-checks">Notation and reproducibility</h3>
+<p>The normalized classical actions \(I\) satisfy \(J=2\pi I\); all unqualified frequencies \(\omega,z\) are angular. \(D\) is a dipole, so its units include charge, whereas \(X\) in Chapter 11 is a coordinate. \(\mathcal V\) is mode volume and \(V\) is interaction energy. The dimensionless \(\xi\) counts interaction order. \(\mathscr E\) denotes total atom-plus-mode energies; \(E_r\) are internal levels. The finite-model time theorem, the outgoing-mode continuum replacement and the physical leading-order scattering interpretation have distinct scopes.</p>
+<p class="source-note"><a href="../figures/ch11_s01_figures.py">Executed figure and matrix calculation</a> · <a href="../code/ch11s01-results.json">saved inputs and outputs</a> · <a href="../research/ch11-s01-plan.json">result/source ledger</a>. No plotted curve is experimental atomic data. Full original 1925 argument and Thomas/Kuhn source collation remain outstanding even after the present mathematical treatment is reviewed.</p>
+<p class="footer">Return to <a href="ch11.html">Heisenberg’s transition mechanics</a>. This supplement’s independent mathematical and historical reviews are pending.</p>
+<script>const solutionStates=new Map();window.addEventListener('beforeprint',()=>{document.querySelectorAll('.problem details').forEach(d=>{solutionStates.set(d,d.open);d.open=true;});});window.addEventListener('afterprint',()=>{for(const[d,open]of solutionStates)d.open=open;solutionStates.clear();});</script>
+
+<!-- CHAPTER-NAV:bottom:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, end"><a rel="prev" href="ch11.html">Previous · Chapter 11: Heisenberg: a mechanics of transitions</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-index" href="ch11.html">Parent: chapter 11</a><a class="chapter-nav-next" rel="next" href="ch11-s02.html">Next · 11-S02 · Dispersion and the original quantum sums</a></nav>
+<!-- CHAPTER-NAV:bottom:END -->
+</main></body></html>

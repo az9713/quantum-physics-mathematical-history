@@ -1,0 +1,71 @@
+{
+  "chapter": "life-politzer",
+  "html_sha256": "7b13a5b90f063b96580d755bbc7de19d05436e514a2096f94e3aa7b17b6f2039",
+  "relationships": [
+    {
+      "person": "Sidney Coleman",
+      "relation": "Harvard doctoral adviser and teacher; Politzer’s paper acknowledges his insights/advice.",
+      "evidence": [
+        "harvard-theses",
+        "nobel-lecture",
+        "politzer-paper"
+      ],
+      "boundary": "Politzer’s account is first-person; no claim beyond supervision/intellectual contact."
+    },
+    {
+      "person": "Erick Weinberg",
+      "relation": "Fellow Harvard graduate student, one year senior; Politzer later called him a friend and “something of a mentor”; paper thanks him especially for computation help.",
+      "evidence": [
+        "nobel-lecture",
+        "politzer-paper"
+      ],
+      "boundary": "Not a coauthor of the 1973 Politzer paper; specific travel/conversation details are retrospective."
+    },
+    {
+      "person": "Thomas Appelquist",
+      "relation": "Coauthor on heavy-quark/charmonium papers; Politzer later said he underestimated Appelquist’s view and offered a public apology.",
+      "evidence": [
+        "appelquist-prl",
+        "appelquist-prd",
+        "nobel-lecture"
+      ],
+      "boundary": "The evaluation of their private collaboration is Politzer’s own later account."
+    },
+    {
+      "person": "Howard Georgi",
+      "relation": "Coauthor on electroproduction paper and later collaborator.",
+      "evidence": [
+        "georgi-paper",
+        "nobel-lecture"
+      ],
+      "boundary": "Publication records establish coauthorship; personal warmth is described only in Politzer’s retrospective."
+    },
+    {
+      "person": "David J. Gross and Frank Wilczek",
+      "relation": "Independent Princeton authors of a separate 1973 paper; the published records cross-cite and the Gross–Wilczek reference list names a private communication from H. D. Politzer.",
+      "evidence": [
+        "politzer-paper",
+        "gw-paper",
+        "nobel-lecture",
+        "nobel-academy"
+      ],
+      "boundary": "No coauthorship or content of the private communication inferred. Politzer’s 2004 account of telephone chronology remains qualified and potentially variant."
+    },
+    {
+      "person": "John Preskill",
+      "relation": "Caltech colleague identified as author of the 2004 announcement’s later physics-background section; the initial announcement containing the film anecdote is unbylined.",
+      "evidence": [
+        "caltech-2004"
+      ],
+      "boundary": "No claim that Preskill authored the initial notice or had a closer personal relationship."
+    },
+    {
+      "person": "Roland Joffé and Paul Newman",
+      "relation": "Film director who recruited Politzer to play Serber; Newman appeared in the film and is named in the reported set anecdote.",
+      "evidence": [
+        "caltech-2004"
+      ],
+      "boundary": "Anecdote is mediated through Caltech’s account of an internal interview, not direct interview text."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "c196": {
+    "sha256": "c196389398394bfa6174705a5bcb0627abb5c024e3473c1cee98586cc220f117",
+    "viewports": {
+      "1440": {
+        "documentWidth": 1440,
+        "viewport": 1440,
+        "math": 402,
+        "display": 27,
+        "wide": 0,
+        "labelled": 0,
+        "noteDisplay": "absent",
+        "firstWide": null,
+        "overflowX": null,
+        "figureLoaded": [
+          {
+            "src": "../figures/b12-bubble.svg",
+            "loaded": true
+          }
+        ]
+      },
+      "390": {
+        "documentWidth": 390,
+        "viewport": 390,
+        "math": 402,
+        "display": 27,
+        "wide": 27,
+        "labelled": 0,
+        "noteDisplay": "absent",
+        "firstWide": {
+          "index": 0,
+          "tag": "",
+          "scrollWidth": 413,
+          "clientWidth": 354,
+          "tabIndex": 0,
+          "role": null
+        },
+        "overflowX": "auto",
+        "figureLoaded": [
+          {
+            "src": "../figures/b12-bubble.svg",
+            "loaded": true
+          }
+        ],
+        "keyboardMoved": true
+      }
+    },
+    "pageErrors": []
+  },
+  "59314a28": {
+    "sha256": "59314a28e7c8df87dd7238bff0c65d58123d27ce3a635a57362cacd19445094f",
+    "viewports": {
+      "1440": {
+        "documentWidth": 1440,
+        "viewport": 1440,
+        "math": 402,
+        "display": 27,
+        "wide": 0,
+        "labelled": 0,
+        "noteDisplay": "none",
+        "firstWide": null,
+        "overflowX": null,
+        "figureLoaded": [
+          {
+            "src": "../figures/b12-bubble.svg",
+            "loaded": true
+          }
+        ]
+      },
+      "390": {
+        "documentWidth": 390,
+        "viewport": 390,
+        "math": 402,
+        "display": 27,
+        "wide": 27,
+        "labelled": 27,
+        "noteDisplay": "block",
+        "firstWide": {
+          "index": 0,
+          "tag": "",
+          "scrollWidth": 413,
+          "clientWidth": 354,
+          "tabIndex": 0,
+          "role": "region"
+        },
+        "overflowX": "auto",
+        "figureLoaded": [
+          {
+            "src": "../figures/b12-bubble.svg",
+            "loaded": true
+          }
+        ],
+        "keyboardMoved": true
+      }
+    },
+    "pageErrors": []
+  }
+}

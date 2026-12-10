@@ -1,0 +1,12 @@
+{
+  "before_sha256": "91bf7fa1189951fa36eba110e6158f3e17b665225f1aaa3bc34a4096d2cb3719",
+  "after_sha256": "a8ae0d05619b3fd97e59cc7897b4e1ee915be07c5d59bc591cb43712b9b1a0b2",
+  "before_snapshot": "research/ch25-render-91bf7fa1-before.html",
+  "scope": "Only two unsupported psmallmatrix environment pairs replaced by bundled pmatrix; entries, signs, order, and scientific prose unchanged. Raw byte replacement preserves all other bytes.",
+  "original_lines": [
+    102,
+    306
+  ],
+  "independent_narrow_recheck": "pending",
+  "reason": "Global renderer found two merror nodes invisible to the earlier mjx-merror-only selector"
+}

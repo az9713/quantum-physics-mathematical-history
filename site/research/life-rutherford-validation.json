@@ -1,0 +1,43 @@
+{
+  "status": "author_checks_passed_independent_history_review_pending",
+  "manuscript": "workspace\\book\\lives\\rutherford.html",
+  "word_count_including_sources": 4781,
+  "html_ids": 47,
+  "local_targets_resolved": 78,
+  "references": 34,
+  "embedded_images": 0,
+  "browser": {
+    "desktop": {
+      "viewport": 1200,
+      "body_width": 1200,
+      "title": "Ernest Rutherford: A Life Made through Work, Family, and Institutions",
+      "headings": 12,
+      "background": "rgb(17, 22, 28)",
+      "broken_internal": 0,
+      "page_errors": []
+    },
+    "mobile": {
+      "viewport": 390,
+      "body_width": 390,
+      "title": "Ernest Rutherford: A Life Made through Work, Family, and Institutions",
+      "headings": 12,
+      "background": "rgb(17, 22, 28)",
+      "broken_internal": 0,
+      "page_errors": []
+    }
+  },
+  "source_masters": [
+    {
+      "file": "life-rutherford-chadwick1935.pdf",
+      "bytes": 169413,
+      "sha256": "f41c62c45cd89ea374a9327dd24650bbd179fbddc31c440564b136327b24fbc2",
+      "inspection": "specified text passages only; no facsimile visual collation claimed"
+    },
+    {
+      "file": "life-rutherford-fontanus2010.pdf",
+      "bytes": 4924103,
+      "sha256": "04865729e065e4d8ef6facf0197243c5eccb78584d2cc5e6c784830001871dba",
+      "inspection": "specified text passages only; no facsimile visual collation claimed"
+    }
+  ]
+}

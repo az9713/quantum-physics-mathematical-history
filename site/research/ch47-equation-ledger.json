@@ -1,0 +1,78 @@
+{
+  "chapter": "C47",
+  "equations": [
+    {
+      "tag": "47.1",
+      "role": "Gaussian-unit kinetic momentum and covariant derivative",
+      "status": "definition; convention fixed"
+    },
+    {
+      "tag": "47.2",
+      "role": "gauge transformation",
+      "status": "verified by direct substitution in Lemma 47.1"
+    },
+    {
+      "tag": "47.3",
+      "role": "radial monopole field model",
+      "status": "conditional assumption; divergence and flux checked"
+    },
+    {
+      "tag": "47.4",
+      "role": "magnetic flux",
+      "status": "integrated explicitly"
+    },
+    {
+      "tag": "47.5",
+      "role": "global-potential obstruction",
+      "status": "Stokes proof"
+    },
+    {
+      "tag": "47.6",
+      "role": "northern and southern local potentials",
+      "status": "regularity and curl checked"
+    },
+    {
+      "tag": "47.7",
+      "role": "local curvature",
+      "status": "exterior derivative checked"
+    },
+    {
+      "tag": "47.8",
+      "role": "potential overlap",
+      "status": "subtraction checked"
+    },
+    {
+      "tag": "47.9",
+      "role": "wavefunction transition function",
+      "status": "follows from gauge covariance"
+    },
+    {
+      "tag": "47.10",
+      "role": "Dirac charge quantization",
+      "status": "proved iff integer winding; n is nonzero in stated q,g nonzero monopole model; n=0 is a separate trivial extension"
+    },
+    {
+      "tag": "47.11",
+      "role": "winding-number expression",
+      "status": "lift argument"
+    },
+    {
+      "tag": "47.12-47.15",
+      "role": "line-bundle gluing and curvature/winding identity",
+      "status": "two-hemisphere Stokes proof"
+    },
+    {
+      "tag": "47.16",
+      "role": "holonomy",
+      "status": "definition; surface-independence conditional on quantization"
+    },
+    {
+      "tag": "47.17-47.21",
+      "role": "charge-monopole angular momentum and multiplets",
+      "status": "classical conservation and formal operator identities on smooth compactly supported glued sections; multiplet restriction is necessary and conditional on a unitary lifted action; no spectrum/completeness claim"
+    }
+  ],
+  "unit_check": "qg/(hbar c) is dimensionless in Gaussian units; flux has units of magnetic charge; all exponent arguments are dimensionless.",
+  "sign_convention": "pi=-i hbar grad-qA/c; A'=A+d chi; psi'=exp(iq chi/(hbar c))psi; F=dA; outward sphere orientation.",
+  "domain_note": "Operator commutators hold on smooth compactly supported sections of the explicitly glued line bundle, a dense invariant domain. Self-adjointness/closures and group exponentiation are not proved."
+}

@@ -1,0 +1,7 @@
+# C61 nested K-source example: independent review
+
+Reviewed `book/research/ch61-source-insertion-nested-example.md`, SHA256 695228a4cb48c58376b9ad7aaaeb206cded7dd2663bc7d6404de94165c717f4c. Author Luna; reviewer Terra. Bounded PASS for the displayed fixed-cutoff, inner-first example.
+
+The source-left K_W W c vertex and the antighost-W-ghost vertex can be joined by a ghost line; the two W h χ derivative vertices and their h/χ internal lines give the claimed W self-energy H. The graph has four vertices, five internal lines and two loops. H has one loop, two lines and numerator degree two, giving ω(H)=2. The only other proper loop-bearing bridgeless subgraphs are the two cross cycles that use the outer ghost line, both W segments and one scalar line; each has L=1, I=4, numerator degree three and ω=−1. The whole graph has ω=1. With Δ=0, only H is a proper divergent part and the stated nested forest operation is (1−t_G^1)(1−t_H^2).
+
+The child jet uses its single independent W-port momentum q; after q=Ak+Br is substituted, the parent derivative acts on the entire quotient product with the displayed chain rule. Source K remains an uncontracted local vertex label, while the remaining quotient kernel is not called local. Tensor simplification is explicitly conditional on covariant normalization. This example illustrates a specific B12 finite-cutoff convention; it does not prove a QAP, separate convergence of a counterterm coefficient, or equality with another subtraction prescription.

@@ -1,0 +1,44 @@
+{
+  "html_sha256": "3160c5ffd4d1612024130013b6205dd750afd1c281de13fecec4bbd8092adae8",
+  "checks": {
+    "gap-check": {
+      "script_sha256": "76ef35179af7019e3710148d014166e5a941d3a5519c87dc0c0c429286b9c747",
+      "output": {
+        "Lambda": 1.0,
+        "g_critical": 39.47841760435743,
+        "g": 78.95683520871486,
+        "gap_M": 0.5171248572817967,
+        "radial_curvature_per_flavor": 0.013442939853173965,
+        "gap_residual": 6.765421556309548e-17,
+        "quadrature_checked": true,
+        "scope": "regulated constant-field leading-N effective potential, not gauge-complete"
+      }
+    },
+    "gauge-momentum-check": {
+      "script_sha256": "e4c7a675e98a70efffda7b2e8f2fcfe4a507500ad697ce790b36264057fa39e9",
+      "output": {
+        "M": 0.5171248572817967,
+        "beta_per_flavor": {
+          "0.0": 0.00672146992658699,
+          "0.1": 0.006808788999532021,
+          "1.0": 0.007064137094408783
+        },
+        "zero_momentum_identity": "passed",
+        "regulator": "proper-time lower limit, transverse Euclidean response",
+        "scope": "specified one-loop parity-even finite-cutoff model"
+      }
+    },
+    "gauge-pole-check": {
+      "script_sha256": "917c6defebce55fc7ecba6317e640a1189c3612f00e162aecf79811e5337b080",
+      "output": {
+        "M": 0.5171248572817967,
+        "N": 2,
+        "e": 0.1,
+        "pole_m2": 0.0002688484921111027,
+        "leading_m2": 0.00026885879706347964,
+        "threshold": 1.0696724720748745,
+        "scope": "finite-cutoff parity-even leading-N quadratic pole"
+      }
+    }
+  }
+}

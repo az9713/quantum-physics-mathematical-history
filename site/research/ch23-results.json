@@ -1,0 +1,345 @@
+{
+  "chapter": "C23",
+  "manuscript_sha256": "1916fe9056022c95cdcca570beb01a8dc10908443e60502372878d97b0c76011",
+  "author_status": "All routed independent findings repaired; bounded independent mathematical PASS at current hash; historical recheck for technical-source additions routed to root",
+  "results": [
+    {
+      "anchor": "subsystem-commutation",
+      "statement": "Proposition 23.1 — bounded local observables.",
+      "status": "Bounded independent mathematical PASS after substantive recheck; see book/reviews/ch23-mathematics.md for scope",
+      "proof_present": true
+    },
+    {
+      "anchor": "schmidt-theorem",
+      "statement": "Theorem 23.1 — Schmidt expansion for a normalizable bipartite vector.",
+      "status": "Bounded independent mathematical PASS after substantive recheck; see book/reviews/ch23-mathematics.md for scope",
+      "proof_present": true
+    },
+    {
+      "anchor": "partial-trace",
+      "statement": "Theorem 23.2 — the reduced operator and its meaning.",
+      "status": "Bounded independent mathematical PASS after substantive recheck; see book/reviews/ch23-mathematics.md for scope",
+      "proof_present": true
+    },
+    {
+      "anchor": "no-signalling",
+      "statement": "Theorem 23.3 — local trace-preserving operations preserve the remote marginal.",
+      "status": "Bounded independent mathematical PASS after substantive recheck; see book/reviews/ch23-mathematics.md for scope",
+      "proof_present": true
+    },
+    {
+      "anchor": "ensemble-theorem",
+      "statement": "Theorem 23.4 — every finite ensemble decomposition can be remotely realized.",
+      "status": "Bounded independent mathematical PASS after substantive recheck; see book/reviews/ch23-mathematics.md for scope",
+      "proof_present": true
+    },
+    {
+      "anchor": "maximum-steering-weight",
+      "statement": "Proposition 23.2 — exact probability for a specified conditional pure state.",
+      "status": "Bounded independent mathematical PASS after substantive recheck; see book/reviews/ch23-mathematics.md for scope",
+      "proof_present": true
+    },
+    {
+      "anchor": "gaussian-covariance",
+      "statement": "Proposition 23.3 — full covariance of the normalized EPR packet.",
+      "status": "Bounded independent mathematical PASS after substantive recheck; see book/reviews/ch23-mathematics.md for scope",
+      "proof_present": true
+    },
+    {
+      "anchor": "gaussian-inference",
+      "statement": "Proposition 23.4 — conditional inference widths.",
+      "status": "Bounded independent mathematical PASS after substantive recheck; see book/reviews/ch23-mathematics.md for scope",
+      "proof_present": true
+    },
+    {
+      "anchor": "pointer-model",
+      "statement": "Proposition 23.5 — a scoped reference-pointer model.",
+      "status": "Bounded independent mathematical PASS after substantive recheck; see book/reviews/ch23-mathematics.md for scope",
+      "proof_present": true
+    },
+    {
+      "anchor": "chsh-bound",
+      "statement": "Theorem 23.5 — the stochastic CHSH bound.",
+      "status": "Bounded independent mathematical PASS after substantive recheck; see book/reviews/ch23-mathematics.md for scope",
+      "proof_present": true
+    },
+    {
+      "anchor": "quantum-chsh",
+      "statement": "Theorem 23.6 — the CHSH quantum bound.",
+      "status": "Bounded independent mathematical PASS after substantive recheck; see book/reviews/ch23-mathematics.md for scope",
+      "proof_present": true
+    },
+    {
+      "anchor": "decoherence-algebra",
+      "statement": "Proposition 23.6 — loss of accessible coherence does not select a branch.",
+      "status": "Bounded independent mathematical PASS after substantive recheck; see book/reviews/ch23-mathematics.md for scope",
+      "proof_present": true
+    }
+  ],
+  "equations": [
+    {
+      "id": "23.1",
+      "name": "Completed tensor coefficient realization",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "composite"
+    },
+    {
+      "id": "23.2",
+      "name": "Bounded joint-projector Born model",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "composite"
+    },
+    {
+      "id": "23.3",
+      "name": "Finite/countable Schmidt expansion",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "schmidt"
+    },
+    {
+      "id": "23.4",
+      "name": "Unique partial trace and bounded expectations",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "mixed"
+    },
+    {
+      "id": "23.5",
+      "name": "Specified selective projective-update postulate",
+      "status": "Physical update postulate, not deduced from unitarity",
+      "section_anchor": "conditioning"
+    },
+    {
+      "id": "23.6",
+      "name": "Remote marginal invariance identity",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "conditioning"
+    },
+    {
+      "id": "23.7",
+      "name": "Exact maximum steering weight with inverse-form domain",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "steering"
+    },
+    {
+      "id": "23.8",
+      "name": "Original distributional EPR state; not normalized",
+      "status": "Tempered distribution; not a Hilbert-space state",
+      "section_anchor": "epr"
+    },
+    {
+      "id": "23.9",
+      "name": "Normalized two-mode Gaussian family",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "gaussian"
+    },
+    {
+      "id": "23.10",
+      "name": "Full covariance matrix",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "gaussian"
+    },
+    {
+      "id": "23.11",
+      "name": "Collective narrow variances",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "gaussian"
+    },
+    {
+      "id": "23.12",
+      "name": "Physical Fourier Gaussian transform",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "gaussian"
+    },
+    {
+      "id": "23.13",
+      "name": "Conditional position law",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "gaussian"
+    },
+    {
+      "id": "23.14",
+      "name": "Conditional momentum law",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "gaussian"
+    },
+    {
+      "id": "23.15",
+      "name": "Reduced Gaussian kernel",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "gaussian"
+    },
+    {
+      "id": "23.16",
+      "name": "Reduced purity",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "gaussian"
+    },
+    {
+      "id": "23.17",
+      "name": "Squeezing, inference product and energy",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "gaussian"
+    },
+    {
+      "id": "23.18",
+      "name": "Specified pointer noise/disturbance model",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "bohr"
+    },
+    {
+      "id": "23.19",
+      "name": "Harmonic-oscillator quantum/classical support test",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "schrodinger"
+    },
+    {
+      "id": "23.20",
+      "name": "Finite maximally entangled transpose identity",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "schrodinger"
+    },
+    {
+      "id": "23.21",
+      "name": "Matched observable under local unitaries",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "schrodinger"
+    },
+    {
+      "id": "23.22",
+      "name": "Free-particle original and correctly matched variances",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "schrodinger"
+    },
+    {
+      "id": "23.23",
+      "name": "Normalized singlet and Pauli matrices",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "bell"
+    },
+    {
+      "id": "23.24",
+      "name": "Full joint spin probabilities and marginals",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "bell"
+    },
+    {
+      "id": "23.25",
+      "name": "Measurement-independent local stochastic factorization",
+      "status": "Declared hidden-variable model assumptions; not an identity forced by quantum theory",
+      "section_anchor": "bell"
+    },
+    {
+      "id": "23.26",
+      "name": "Stochastic CHSH inequality",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "bell"
+    },
+    {
+      "id": "23.27",
+      "name": "Commuting quantum contraction CHSH bound",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "bell"
+    },
+    {
+      "id": "23.28",
+      "name": "CHSH operator square for involutions",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "bell"
+    },
+    {
+      "id": "23.29",
+      "name": "Orthogonal unitary record model",
+      "status": "Specified orthogonal record interaction; no single-outcome theorem",
+      "section_anchor": "measurement"
+    },
+    {
+      "id": "23.30",
+      "name": "Environment reduction and exact trace-norm distance",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "measurement"
+    }
+  ],
+  "dependencies": [
+    {
+      "chapter": "C14",
+      "anchors": [
+        "trace-functional",
+        "differential-realization"
+      ],
+      "use": "Trace functional and selfadjoint line operators only; countable Schmidt and partial trace locally reconstructed"
+    },
+    {
+      "chapter": "C17",
+      "anchors": [
+        "born-postulate",
+        "amplitude-vs-probability"
+      ],
+      "use": "Physical probability and ideal update postulates explicitly distinguished; finite and countable local-operation proof supplied here"
+    },
+    {
+      "chapter": "C18",
+      "anchors": [
+        "line-uncertainty"
+      ],
+      "use": "Same-state preparation bound only; Gaussian Fourier and all relevant moments computed locally; distinct conditional programmes not conflated"
+    },
+    {
+      "chapter": "C19",
+      "anchors": [
+        "pauli-algebra"
+      ],
+      "use": "Finite spin notation; explicit2x2/singlet derivation also supplied here"
+    },
+    {
+      "chapter": "C13",
+      "anchors": [
+        "oscillator",
+        "hermite"
+      ],
+      "use": "Actual earlier complete oscillator spectrum for original Schrodinger F_b example; ground state rechecked locally"
+    }
+  ],
+  "notation": [
+    {
+      "symbol": "lambda_k",
+      "meaning": "Schmidt weights",
+      "units": "dimensionless;positive,sum1"
+    },
+    {
+      "symbol": "s_plus,s_minus,L,d",
+      "meaning": "Gaussian collective standard deviations,reference length,separation",
+      "units": "length"
+    },
+    {
+      "symbol": "r",
+      "meaning": "s_plus=Lexp(r),s_minus=Lexp(-r)",
+      "units": "dimensionless"
+    },
+    {
+      "symbol": "X,C,P,D",
+      "meaning": "local/cross position and momentum covariances",
+      "units": "X,C length²;P,D momentum²"
+    },
+    {
+      "symbol": "nu,lambda",
+      "meaning": "setting-independent hidden-information measure and variable",
+      "units": "probability measure/model-dependent variable;distinct from Schmidt lambda_k"
+    },
+    {
+      "symbol": "a,b",
+      "meaning": "spin signs in Bell sections; continuous readout values locally named inGaussian section",
+      "units": "dimensionless signs versus declared continuous readout units"
+    },
+    {
+      "symbol": "gamma",
+      "meaning": "environment overlap",
+      "units": "dimensionless complex amplitude"
+    }
+  ],
+  "unnumbered_auxiliary_repairs": [
+    "General correlated-pointer RMS and partial Fourier generator realization",
+    "Complex-linear reversed polynomial transfer including i[X,P] sign check",
+    "Original three-dimensional oscillator product state, energy and normalized radial tail",
+    "Finite record-first unitary extension and label inference distinction",
+    "Zero partial-sum and unit-weight branches in maximum steering theorem"
+  ]
+}

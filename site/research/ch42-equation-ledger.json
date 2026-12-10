@@ -1,0 +1,402 @@
+{
+  "chapter": "C42",
+  "manuscript_sha256": "c9b4675975ae602f83840837c0624548063f9416a84271dab70ed1c88a434549",
+  "created_utc": "2026-12-09T17:49:51.223141+00:00",
+  "status": "author freeze for independent mathematics and history review; no self acceptance",
+  "external_mathematics_review": {
+    "status": "bounded PASS at exact saved hash",
+    "report": "reviews/ch42-mathematics.md",
+    "author_acceptance": false
+  },
+  "external_history_review": {
+    "status": "bounded PASS at exact saved hash",
+    "report": "reviews/ch42-history.md",
+    "author_acceptance": false
+  },
+  "equations": [
+    {
+      "equation": "42.1",
+      "section_anchor": null,
+      "tex": "','\\\\]']],tags:'ams'},svg:{fontCache:'global'}};</script><script defer src=\"../vendor/mathjax-3.2.2-tex-mml-svg.js\"></script></head><body data-chapter=\"42\"><main>\n<div class=\"eyebrow\">Part V · Relativistic fields · Chapter 42</div>\n<h1>Free relativistic fields: from particles to local quantum operators</h1>\n<p class=\"lead\">A relativistic particle state has positive energy. A local quantum field must nevertheless contain both oscillation signs. The second sign creates an excitation; it does not force the physical Hamiltonian to have negative energy. Locality is then a precise statement about the support of a distribution, and statistics determines whether commutators or anticommutators implement it.</p>\n<nav><a href=\"../index.html\">Book home</a><a href=\"#contents\">Contents</a><a href=\"#sources\">Sources</a></nav>\n<p class=\"small\" id=\"review-status\">Author draft prepared for separate mathematics and documentary reviews. Free-model theorems, source reconstructions and remaining documentary obligations are distinguished; this status is not independent acceptance.</p>\n<div class=\"toc\" id=\"contents\"><strong>Contents</strong><ol><li><a href=\"#conventions\">Coordinates, units and what a field means</a></li><li><a href=\"#mass-shell\">A positive mass shell and its invariant measure</a></li><li><a href=\"#classical-scalar\">The scalar Cauchy problem</a></li><li><a href=\"#finite-propagation\">Why the causal kernel has light-cone support</a></li><li><a href=\"#scalar-field\">The free scalar field and its common domain</a></li><li><a href=\"#poincare\">Positive energy and the connected Poincaré group</a></li><li><a href=\"#complex-scalar\">A complex scalar: independent particles and antiparticles</a></li><li><a href=\"#propagators\">Causal Green functions and the Feynman prescription</a></li><li><a href=\"#spacelike-correlations\">Spacelike correlations are compatible with locality</a></li><li><a href=\"#dirac-field\">A free Dirac field with two positive-energy species</a></li><li><a href=\"#dirac-poincare\">Spinor covariance, domains and the positive Dirac Hamiltonian</a></li><li><a href=\"#dirac-propagator\">The Dirac Feynman kernel</a></li><li><a href=\"#proca\">A massive vector: constraints without gauge freedom</a></li><li><a href=\"#vector-propagator\">A vector propagator and a contact term</a></li><li><a href=\"#maxwell\">The free Maxwell field on a positive physical space</a></li><li><a href=\"#coulomb-locality\">Why a Coulomb potential can be nonlocal</a></li><li><a href=\"#vector-mass-limit\">What survives a vector mass limit</a></li><li><a href=\"#bose-kar-kernel\">Bose and Kar's massive-wave problem: the normalized causal kernel</a></li><li><a href=\"#bose-kar-boundary\">The complete source-plus-surface representation</a></li><li><a href=\"#wick-bilinears\">Local conserved currents: a construction of the products</a></li><li><a href=\"#quantitative-examples\">Three quantitative consequences</a></li><li><a href=\"#history\">What the original papers did—and what has been reconstructed</a></li><li><a href=\"#problems\">Problems with complete solutions</a></li><li><a href=\"#notation\">Notation and the boundary of the result</a></li><li><a href=\"#sources\">Documentary sources and exact read limits</a></li></ol></div>\n\n<h2 id=\"conventions\">42.1 Coordinates, units and what a field means</h2>\n<p>Keep the metric \\(\\eta=\\operatorname{diag}(1,-1,-1,-1)\\) and \\(x^0=ct\\) of Chapters 8, 20 and 41. To prevent repeated conversion factors from obscuring the distributional arguments, use wave-number four-vectors \\(k=(\\omega,\\boldsymbol k)\\), with every component in inverse meters, and the inverse Compton length \\(\\kappa=mc/\\hbar\\ge0\\). Thus physical energy and momentum are \\(E=\\hbar c\\omega\\), \\(\\boldsymbol p=\\hbar\\boldsymbol k\\). A derivative with respect to \\(x^0\\) is \\(c^{-1}\\partial_t\\), and \\(\\Box=\\partial_0^2-\\nabla^2\\). Formulas conventionally written with \\(\\hbar=c=1\\) are used in these explicitly rescaled variables; physical generators are restored by \\(\\hbar c\\) or \\(\\hbar\\).</p>\n<p>A scalar field normalization is fixed by the dimensionless action \\(S/\\hbar=\\tfrac12\\int[(\\partial_\\mu\\phi)(\\partial^\\mu\\phi)-\\kappa^2\\phi^2]d^4x\\). Here \\(\\phi\\) has units inverse length and \\(\\pi=\\partial_0\\phi\\) has units inverse length squared. A Dirac field will have units length to the power \\(-3/2\\). A rescaled vector potential will have units inverse length; it is not the unrescaled SI potential of Chapter 41. These choices fix the commutator normalizations, rather than leaving them implicit.</p>\n<p>Use the Schwartz space \\(\\mathcal S(\\mathbb R^d)\\) of complex smooth functions for which every \\(x^\\alpha\\partial^\\beta f\\) is bounded. A multi-index \\(\\alpha\\) is a tuple of nonnegative integers, and \\(x^\\alpha=\\prod_jx_j^{\\alpha_j}\\). A tempered distribution is a continuous linear functional on this space; it acts linearly, without conjugating the test function. Continuity means a bound by a finite sum of these seminorms. Compactly supported smooth functions are included. A distribution vanishes on an open set when its pairing with every smooth compact test function supported there is zero. Its support for τ&gt;0 is the complement of the largest such open set.</p>\n<p>Our spacetime Fourier convention is \\(\\widetilde f(k)=\\int e^{ik\\cdot x}f(x)d^4x\\), with \\(k\\cdot x=k^0x^0-\\boldsymbol k\\cdot\\boldsymbol x\\), and inverse factor \\((2\\pi)^{-4}\\). Spatial Fourier transforms use inverse factor \\((2\\pi)^{-3}\\). Integration by parts shows that each polynomial times each derivative of \\(\\widetilde f\\) is an integral of a finite combination of derivatives of polynomial multiples of \\(f\\), hence is bounded. Choosing enough additional powers of \\(x\\) makes each integrand integrable. Thus the transform maps Schwartz space continuously into itself; the inverse calculation gives the inverse map. The Fourier–Plancherel extension and its finite Cartesian products are proved in <a href=\"ch14.html#plancherel-theorem\">Chapter 14</a>.</p>\n<p>An operator-valued distribution assigns an operator \\(\\phi(f)\\) to a test function on a specified common dense domain. It does not assign an ordinary operator to every spacetime point. Products at a common point are additional constructions. In particular, a classical energy density cannot simply be promoted to an everywhere-defined quantum product. Global conserved generators will be constructed on Fock space directly; local bilinears will have their own smearing and domain statements.</p>\n\n<p>Roman subscripts on three-vectors use the Euclidean metric: \\(k_i=(\\boldsymbol k)_i\\). They are distinct from lowered four-vector components \\(k_\\mu=(\\omega,-\\boldsymbol k)\\). Likewise \\(A_i\\) in a three-vector Hamiltonian or spatial canonical bracket means \\(A^i\\); a genuinely four-covariant \\(A_\\mu\\) is lowered with \\(\\eta\\), and has spatial components \\(-A^i\\). Polynomial estimates written as \\(1+|k|\\) or \\(1+|x|\\) use fixed reference coordinate units; all weights multiplied together below are explicitly dimensionless.</p>\n\n<h2 id=\"mass-shell\">42.2 A positive mass shell and its invariant measure</h2>\n<p>Set \\(\\omega_{\\boldsymbol k}=\\sqrt{|\\boldsymbol k|^2+\\kappa^2}\\). For \\(\\kappa=0\\), omit the single point \\(\\boldsymbol k=0\\) when using a coordinate requiring division by \\(\\omega\\); it is a measure-zero point, and the surrounding integrability must still be checked. The positive-shell measure and one-particle Hilbert space are</p>\n\\[d\\mu_\\kappa(k)=\\frac{d^3\\boldsymbol k}{(2\\pi)^3\\,2\\omega_{\\boldsymbol k}},\\qquad\n\\mathfrak h_\\kappa=L^2(\\mathbb R^3,d\\mu_\\kappa),\\qquad\n\\langle f,g\\rangle=\\int\\overline f g\\,d\\mu_\\kappa.",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.2",
+      "section_anchor": "classical-scalar",
+      "tex": "u(s,\\boldsymbol x)=\\int\\frac{d^3k}{(2\\pi)^3}e^{i\\boldsymbol k\\cdot\\boldsymbol x}\n\\left[\\widehat f(\\boldsymbol k)\\cos(\\omega s)\n+\\widehat g(\\boldsymbol k)\\frac{\\sin(\\omega s)}{\\omega}\\right],\n\\qquad s=x^0.",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.3",
+      "section_anchor": "classical-scalar",
+      "tex": "e=\\tfrac12[(\\partial_su)^2+|\\nabla u|^2+\\kappa^2u^2],\\qquad\n\\partial_s e=\\nabla\\cdot(\\partial_su\\,\\nabla u).\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.4",
+      "section_anchor": "finite-propagation",
+      "tex": "\\Delta_\\kappa(s,\\boldsymbol x)=\\int\\frac{d^3k}{(2\\pi)^3}\n\\frac{\\sin(\\omega s)}{\\omega}e^{i\\boldsymbol k\\cdot\\boldsymbol x}\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.5",
+      "section_anchor": "finite-propagation",
+      "tex": "\\frac{d}{ds}\\int_{|x|&gt;R+s}e\\,d^3x\n=-\\int_{|x|=R+s}[e+\\partial_su\\,\\partial_ru]dA\\le0.",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.6",
+      "section_anchor": "scalar-field",
+      "tex": "\\mathcal D_\\infty=\\left\\{\\Psi:\\Psi_N=0\\text{ for all sufficiently large }N,\n\\quad\\int(1+\\textstyle\\sum_{j=1}^N\\omega_j/\\omega_*)^{2r}|\\Psi_N|^2d\\mu^{\\otimes N}&lt;\\infty\n\\text{ for every integer }r\\ge0\\right\\}.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.7",
+      "section_anchor": "scalar-field",
+      "tex": "\\phi(f)=a(R_\\kappa\\overline f)+a^\\dagger(R_\\kappa f)\n\\quad\\hbox{on }\\mathcal D_\\infty.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.8",
+      "section_anchor": "scalar-field",
+      "tex": "W_\\kappa(z)=\\int d\\mu_\\kappa(k)e^{-ik\\cdot z},\\qquad\n[\\phi(x),\\phi(y)]=-i\\Delta_\\kappa(x-y)I.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.9",
+      "section_anchor": "scalar-field",
+      "tex": "\\langle\\Omega,\\phi(\\overline f)\\phi(f)\\Omega\\rangle\n=\\|R_\\kappa f\\|^2\\ge0.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.10",
+      "section_anchor": "scalar-field",
+      "tex": "[\\phi_s(f),\\phi_s(g)]=[\\pi_s(f),\\pi_s(g)]=0,\n\\qquad[\\phi_s(f),\\pi_s(g)]=i\\int f(x)g(x)d^3x\\ I.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.11",
+      "section_anchor": "poincare",
+      "tex": "(V(a,\\Lambda)h)(k)=e^{ik\\cdot a}h(\\Lambda^{-1}k).\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.12",
+      "section_anchor": "poincare",
+      "tex": "\\Gamma(V(a,\\Lambda))\\phi(x)\\Gamma(V(a,\\Lambda))^{-1}\n=\\phi(\\Lambda x+a),",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.13",
+      "section_anchor": "poincare",
+      "tex": "(H\\Psi)_N=\\hbar c\\Omega_N\\Psi_N,\\qquad\n(\\boldsymbol P\\Psi)_N=\\hbar\\boldsymbol K_N\\Psi_N,\n\\quad D(H)=\\left\\{\\Psi\\in\\mathcal F_+(\\mathfrak h_\\kappa):\\sum_N\\int(\\hbar c\\Omega_N)^2|\\Psi_N|^2d\\mu^{\\otimes N}&lt;\\infty\\right\\}.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.14",
+      "section_anchor": "complex-scalar",
+      "tex": "\\Phi(f)=a(R\\overline f)+b^\\dagger(Rf),\\qquad\n\\Phi^\\dagger(f)=b(R\\overline f)+a^\\dagger(Rf),\n\\quad \\Phi(f)^*\\supset\\Phi^\\dagger(\\overline f).\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.15",
+      "section_anchor": "complex-scalar",
+      "tex": "Q=q(N_a-N_b),\\qquad\nD(Q)=\\left\\{\\Psi\\in\\mathcal F_+(\\mathfrak h\\oplus\\mathfrak h):\n\\sum_{N_a,N_b}q^2(N_a-N_b)^2\\|\\Psi_{N_a,N_b}\\|^2&lt;\\infty\\right\\}.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.16",
+      "section_anchor": "complex-scalar",
+      "tex": "e^{i\\theta Q/q}\\Phi(f)e^{-i\\theta Q/q}=e^{-i\\theta}\\Phi(f),\n\\qquad [Q,\\Phi(f)]=-q\\Phi(f)\\quad\\hbox{on }\\mathcal D_\\infty.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.17",
+      "section_anchor": "complex-scalar",
+      "tex": "j^\\mu=i[\\Phi^*\\partial^\\mu\\Phi-(\\partial^\\mu\\Phi^*)\\Phi],\\qquad\n\\partial_\\mu j^\\mu=i[\\Phi^*\\Box\\Phi-(\\Box\\Phi^*)\\Phi]=0.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.18",
+      "section_anchor": "propagators",
+      "tex": "G_R(s,x)=\\theta(s)\\Delta_\\kappa(s,x),\\qquad\nG_A(s,x)=-\\theta(-s)\\Delta_\\kappa(s,x),\\qquad\n(\\Box+\\kappa^2)G_R=(\\Box+\\kappa^2)G_A=\\delta^4.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.19",
+      "section_anchor": "propagators",
+      "tex": "D_F(s,x)=\\int\\frac{d^3k}{(2\\pi)^3\\,2\\omega}\ne^{-i\\omega|s|+i\\boldsymbol k\\cdot x},\n\\qquad (\\Box+\\kappa^2)D_F=-i\\delta^4.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.20",
+      "section_anchor": "propagators",
+      "tex": "\\widetilde D_F(k^0,\\boldsymbol k)\n=\\frac{i}{2\\omega}\\left[\\frac1{k^0-\\omega+i0}\n-\\frac1{k^0+\\omega-i0}\\right]\n\\equiv\\frac{i}{k_\\mu k^\\mu-\\kappa^2+i0}.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.21",
+      "section_anchor": "spacelike-correlations",
+      "tex": "W_\\kappa(s,\\boldsymbol x)=\\frac1{4\\pi^2r^2}\n\\int_0^\\infty e^{-u-(\\kappa r)^2/(4u)}du.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.22",
+      "section_anchor": "spacelike-correlations",
+      "tex": "\\frac1{2\\sqrt{|k|^2+\\kappa^2}}=\\frac1{2\\sqrt\\pi}\n\\int_0^\\infty\\tau^{-1/2}e^{-\\tau(|k|^2+\\kappa^2)}d\\tau.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.23",
+      "section_anchor": "dirac-field",
+      "tex": "K(k)=\\frac{\\boldsymbol\\sigma\\cdot\\boldsymbol k}{\\omega+\\kappa},\\qquad\nU(k)=\\sqrt{\\omega+\\kappa}\\begin{pmatrix}I_2\\\\K\\end{pmatrix},\\qquad\nV(k)=\\sqrt{\\omega+\\kappa}\\begin{pmatrix}K\\\\I_2\\end{pmatrix}.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.24",
+      "section_anchor": "dirac-field",
+      "tex": "(\\not k-\\kappa)U=0,\\quad(\\not k+\\kappa)V=0,\n\\qquad U\\bar U=\\not k+\\kappa,\\quad V\\bar V=\\not k-\\kappa,\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.25",
+      "section_anchor": "dirac-field",
+      "tex": "\\begin{pmatrix}\\omega+\\kappa&-\\sigma\\cdot k\\\\\\sigma\\cdot k&-\\omega+\\kappa\\end{pmatrix},\\qquad\n\\begin{pmatrix}\\omega-\\kappa&-\\sigma\\cdot k\\\\\\sigma\\cdot k&-\\omega-\\kappa\\end{pmatrix},\\]\n<p>which give (42.24). For the current's time component use the norm just proved. Its spatial component is \\(U^\\dagger\\alpha_iU=(\\omega+\\kappa)(\\sigma_iK+K\\sigma_i)=2k_iI\\); V gives the same two terms in reverse order. No step divided by \\(\\kappa\\), which is why the massless frames are covered. ∎</p></div>\n<p>Choose fermion Fock space over \\((\\mathfrak h_\\kappa\\otimes\\mathbb C^2)_a\\oplus(\\mathfrak h_\\kappa\\otimes\\mathbb C^2)_b\\), with independent particle and antiparticle CAR from <a href=\"ch29.html#ccr-car\">Chapter 29</a>. The symbolic expansion, defined by the smearing rule immediately below it, is</p>\n\\[\\Psi_\\alpha(x)=\\int d\\mu_\\kappa(k)\\sum_{s=1}^2\n[u_{\\alpha s}(k)a_s(k)e^{-ik\\cdot x}\n+v_{\\alpha s}(k)b_s^\\dagger(k)e^{ik\\cdot x}].\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.26",
+      "section_anchor": "dirac-field",
+      "tex": "\\{\\Psi_\\alpha(x),\\bar\\Psi_\\beta(y)\\}\n=[(i\\gamma^\\mu\\partial_\\mu+\\kappa)(-i\\Delta_\\kappa(x-y))]_{\\alpha\\beta},\n\\qquad \\{\\Psi(x),\\Psi(y)\\}=0.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.27",
+      "section_anchor": "dirac-poincare",
+      "tex": "SU(k)=U(k')D_u(A,k),\\quad SV(k)=V(k')D_v(A,k),\\qquad\nD_u=\\frac{U(k')^\\dagger S U(k)}{2\\omega'},\\quad\nD_v=\\frac{V(k')^\\dagger S V(k)}{2\\omega'}.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.28",
+      "section_anchor": "dirac-poincare",
+      "tex": "\\mathcal U(a,A)\\Psi(x)\\mathcal U(a,A)^{-1}\n=S(A)^{-1}\\Psi(\\Lambda(A)x+a).\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.29",
+      "section_anchor": "dirac-poincare",
+      "tex": "(SU)^\\dagger SU=\\bar U S^{-1}\\gamma^0 S U\n=\\Lambda^0{}_{\\nu}\\bar U\\gamma^\\nu U\n=2\\omega'I_2=2\\omega'D_u^\\dagger D_u.\\]\n<p>Thus \\(D_u^\\dagger D_u=I\\), and the same calculation for V gives unitarity of D_v. Applying S(A)S(B) to a frame and using its unique expansion proves the cocycle identity. Importantly this proof used the current matrix, not division by \\(\\bar U U=2\\kappa I\\); it therefore remains valid for the massless field. The particle and antiparticle D matrices need not be identified in a chosen massless frame.</p>\n<p>Define the one-particle transformations by \\((V_a f)(k')=e^{ik'\\cdot a}D_u(A,k)f(k)\\) and \\((V_b g)(k')=e^{ik'\\cdot a}\\overline {D_v(A,k)}g(k)\\), \\(k=\\Lambda^{-1}k'\\). Measure invariance and matrix unitarity prove unitarity. The cocycle and translation calculation of Theorem 42.5 prove their group law. On compactly supported smooth coefficients away from zero, all frame formulas are continuous in A and k and converge to the identity near the group identity. Dominated convergence proves strong continuity there; density and unitarity extend it. Tensor antisymmetrization, finite-sector truncation, and the bound on Lorentz-transformed shell energies prove strong continuity and \\(\\mathcal D_\\infty\\) invariance of their Fock lift exactly as in Theorem 42.5.</p>\n<p>For field covariance keep the conjugate in the antiparticle transformation. The annihilator mode transforms with coefficients \\(e^{-ik'\\cdot a}\\overline{D_u(A,k)_{ts}}\\), and the b creator with \\(e^{ik'\\cdot a}\\overline{D_v(A,k)_{ts}}\\), after \\(k'=\\Lambda k\\). In each case the spinor coefficient in (42.25) becomes the old frame multiplied by \\(D^\\dagger\\), equal to \\(S^{-1}\\) times the new frame by (42.27). Invariance of the measure and \\(k\\cdot x=k'\\cdot\\Lambda x\\) then give (42.28) after smearing. Boundedness extends this identity to all Fock vectors. This is the active pullback convention of (42.12); the S inverse is essential.</p></div>\n<p>A lift of a \\(2\\pi\\) spatial rotation has \\(S=-I\\), hence \\(D_u=D_v=-I_2\\). On Fock space it acts as \\((-1)^{N_a+N_b}\\), the fermion parity. Thus this is a representation of the spin cover, not an assertion that a \\(2\\pi\\) rotation is the identity on every odd state. Even field polynomials are invariant under that central sign. These facts construct the free representation; they are not a general spin–statistics theorem.</p>\n<p>The Hamiltonian and momentum are the real multipliers \\(H=\\hbar c\\sum\\omega\\), \\(\\boldsymbol P=\\hbar\\sum\\boldsymbol k\\), summing both species and spins on the antisymmetric sectors. Their domains require membership in the fermion Fock Hilbert space together with the corresponding squared-multiplier integrability. All conclusions of Theorem 42.6 apply: its adjoint test, graph-core truncations, forward-cone bound, one-particle spectral packets and vacuum uniqueness use an orthogonal permutation projection, and remain valid for the antisymmetric projection, which also commutes with the real symmetric multiplier. In particular the energy is nonnegative, has the same massive or massless spectrum there, and \\(\\mathcal D_\\infty\\) is a common invariant graph core. The charge operator (42.15), now on fermion species sectors, is self-adjoint by the same sector-constant proof and gives \\([Q,\\Psi(f)]=-q\\Psi(f)\\), with antiparticle charge \\(-q\\). Energy, momentum and charge have commuting spectral projections because they are simultaneous real multipliers.</p>\n<p>The sign change from the negative branch of the one-spinor Hamiltonian can be demonstrated without manipulating divergent products. In a finite periodic box with a finite symmetric set of momenta, the classical Dirac Hamiltonian quadratic expression, evaluated on the finite expansion, gives\n\\[H_{\\rm can}=\\sum_{k,s}\\hbar c\\omega_k\n(a_{ks}^\\dagger a_{ks}-b_{ks}b_{ks}^\\dagger)\n=\\sum_{k,s}\\hbar c\\omega_k(a_{ks}^\\dagger a_{ks}+b_{ks}^\\dagger b_{ks})\n-\\sum_{k,s}\\hbar c\\omega_k I.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.30",
+      "section_anchor": "dirac-propagator",
+      "tex": "S_F(x)=(i\\gamma^\\mu\\partial_\\mu+\\kappa)D_F(x),\\qquad\n(i\\gamma^\\mu\\partial_\\mu-\\kappa)S_F=i\\delta^4 I_4,\n\\qquad \\widetilde S_F(k)=\\frac{i(\\not k+\\kappa)}{k^2-\\kappa^2+i0}.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.31",
+      "section_anchor": "proca",
+      "tex": "\\frac S\\hbar=\\int d^4x\\left[-\\tfrac14F_{\\mu\\nu}F^{\\mu\\nu}\n+\\tfrac{\\kappa^2}2 A_\\mu A^\\mu\\right],\\qquad\n\\partial_\\mu F^{\\mu\\nu}+\\kappa^2A^\\nu=0.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.32",
+      "section_anchor": "proca",
+      "tex": "H_c=\\tfrac12\\int[\\Pi^2+|\\nabla\\times A|^2+\\kappa^2 A^2\n-\\kappa^2(A^0)^2+2A^0\\nabla\\cdot\\Pi]d^3x.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.33",
+      "section_anchor": "proca",
+      "tex": "H_{\\rm cl,red}=\\tfrac12\\int\\left[\\Pi^2+|\\nabla\\times A|^2\n+\\kappa^2 A^2+\\frac{(\\nabla\\cdot\\Pi)^2}{\\kappa^2}\\right]d^3x.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.34",
+      "section_anchor": "proca",
+      "tex": "\\epsilon_r^0(k)=\\frac{k_r}{\\kappa},\\qquad\n\\epsilon_r^i(k)=\\delta_{ir}+\\frac{k_i k_r}{\\kappa(\\omega+\\kappa)},\n\\quad r=1,2,3.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.35",
+      "section_anchor": "proca",
+      "tex": "\\sum_r\\epsilon_r^\\mu\\epsilon_r^\\nu\n=-\\eta^{\\mu\\nu}+\\frac{k^\\mu k^\\nu}{\\kappa^2}.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.36",
+      "section_anchor": "proca",
+      "tex": "A^\\mu(x)=\\int d\\mu_\\kappa(k)\\sum_{r=1}^3\\epsilon_r^\\mu(k)\n[a_r(k)e^{-ik\\cdot x}+a_r^\\dagger(k)e^{ik\\cdot x}].\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.37",
+      "section_anchor": "proca",
+      "tex": "[A^\\mu(x),A^\\nu(y)]\n=\\left(-\\eta^{\\mu\\nu}-\\frac{\\partial^\\mu\\partial^\\nu}{\\kappa^2}\\right)\n[-i\\Delta_\\kappa(x-y)]I.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.38",
+      "section_anchor": "vector-propagator",
+      "tex": "D_F^{\\mu\\nu}(x)=\\left(-\\eta^{\\mu\\nu}-\\frac{\\partial^\\mu\\partial^\\nu}{\\kappa^2}\\right)D_F(x),\\qquad\n\\widetilde D_F^{\\mu\\nu}(k)\n=\\frac{i[-\\eta^{\\mu\\nu}+k^\\mu k^\\nu/\\kappa^2]}{k^2-\\kappa^2+i0}.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.39",
+      "section_anchor": "vector-propagator",
+      "tex": "D_F^{\\mu\\nu}(x)=\\langle\\Omega,T A^\\mu(x)A^\\nu(0)\\Omega\\rangle\n+\\frac{i}{\\kappa^2}\\delta^\\mu_0\\delta^\\nu_0\\delta^4(x).\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.40",
+      "section_anchor": "maxwell",
+      "tex": "P_T^{ij}(k)=\\delta_{ij}-\\frac{k_ik_j}{|k|^2}",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.41",
+      "section_anchor": "maxwell",
+      "tex": "A^0=0,\\qquad A^i(x)=\\int d\\mu_0(k)\\sum_{r=1}^2e_r^i(k)\n[a_r(k)e^{-ik\\cdot x}+a_r^\\dagger(k)e^{ik\\cdot x}].\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.42",
+      "section_anchor": "maxwell",
+      "tex": "\\mathcal M_{\\mu\\nu,\\rho\\sigma}\n=\\eta_{\\nu\\sigma}\\partial_\\mu\\partial_\\rho\n-\\eta_{\\nu\\rho}\\partial_\\mu\\partial_\\sigma\n-\\eta_{\\mu\\sigma}\\partial_\\nu\\partial_\\rho\n+\\eta_{\\mu\\rho}\\partial_\\nu\\partial_\\sigma.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.43",
+      "section_anchor": "maxwell",
+      "tex": "\\langle\\Omega,F_{\\mu\\nu}(x)F_{\\rho\\sigma}(y)\\Omega\\rangle\n=\\mathcal M_{\\mu\\nu,\\rho\\sigma}W_0(x-y),\\qquad\n[F_{\\mu\\nu}(x),F_{\\rho\\sigma}(y)]\n=-i\\mathcal M_{\\mu\\nu,\\rho\\sigma}\\Delta_0(x-y)I.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.44",
+      "section_anchor": "maxwell",
+      "tex": "\\sum_r\\epsilon_r^\\mu\\epsilon_r^\\nu\n=-\\eta^{\\mu\\nu}+\\frac{k^\\mu n_0^\\nu+n_0^\\mu k^\\nu}{k\\cdot n_0}\n-\\frac{k^\\mu k^\\nu}{(k\\cdot n_0)^2}.\\]\n<p>The 00 and mixed components on the right are zero, and the spatial components give (42.40), proving the identity. In each F coefficient the polarization occurs as \\(k_\\mu\\epsilon_\\nu-k_\\nu\\epsilon_\\mu\\). Every sum term with a factor k in a polarization index therefore cancels under this antisymmetrization. The two-point polynomial is what remains from \\(-\\eta\\): \\(-[k_\\mu k_\\rho\\eta_{\\nu\\sigma}-k_\\mu k_\\sigma\\eta_{\\nu\\rho}-k_\\nu k_\\rho\\eta_{\\mu\\sigma}+k_\\nu k_\\sigma\\eta_{\\mu\\rho}]\\). Two derivatives on \\(e^{-ik\\cdot(x-y)}\\) produce minus the corresponding momentum product, giving the first formula in (42.43). Subtract its reversed ordering to get the second via (42.8). Derivatives preserve the causal support already proved. Measure invariance and the tensor form of the derivatives prove Lorentz covariance of these distributions.</p>\n<p>Positivity has not been inferred from the indefinite symbol \\(-\\eta\\). For any complex tensor test f, the smeared F acting on the vacuum creates a one-particle vector with its two transverse polarization coefficients. Its norm squared is the sum of their nonnegative \\(d\\mu_0\\) integrals. The same calculation is the tested quadratic form of (42.43), so it is positive. Real tensor smearings have self-adjoint closures by the one-mode proof, and separated such fields have commuting one-parameter unitary groups by the analytic-vector argument of §42.5. ∎</p></div>\n<p>The connected Poincaré action on the physical photon space can be constructed without treating a Coulomb potential as a covariant four-vector. Given \\(k'=\\Lambda k\\), transform \\(\\epsilon_r\\) and compensate its temporal component:\n\\[\\epsilon'_r=\\Lambda\\epsilon_r-\\frac{(\\Lambda\\epsilon_r)^0}{\\omega'}k'.",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.45",
+      "section_anchor": "coulomb-locality",
+      "tex": "[A_i(x),A_j(y)]=-i[P_T^{ij}\\Delta_0](x-y),\\qquad\n[A_i(s,f),\\partial_0A_j(s,g)]=i\\langle f,P_T^{ij}g\\rangle.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.46",
+      "section_anchor": "coulomb-locality",
+      "tex": "[A_i(s,x),A_j(0,0)]=-is\\,\\partial_i\\partial_j\\frac1{4\\pi r},\\qquad\n\\partial_i\\partial_j\\frac1{4\\pi r}\n=\\frac{3x_ix_j-r^2\\delta_{ij}}{4\\pi r^5}.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.47",
+      "section_anchor": "vector-mass-limit",
+      "tex": "\\|A^0_\\kappa(f)\\Omega\\|^2=\\frac1{\\kappa^2}\\int |k|^2|R_\\kappa f(k)|^2d\\mu_\\kappa(k).\\]\n<p>Continuity of the test transform makes \\(R_\\kappa f\\to R_0f\\) uniformly on that region. Shrink to a positive-measure subregion where its modulus has a positive lower bound; the radius and shell density are uniformly bounded above and below there. The displayed squared norm is consequently at least \\(C/\\kappa^2\\) for small positive \\(\\kappa\\), with \\(C&gt;0\\). Thus no componentwise vacuum-vector limit for that potential is hidden by the field-strength cancellation.</p>\n<p>More precisely, applying the two antisymmetric field-strength derivatives to the Proca polarization sum removes its \\(k^\\mu k^\\nu/\\kappa^2\\) term exactly. The resulting two-point function is \\(\\mathcal M W_\\kappa\\), with the same polynomial differential operator as (42.42). It tends to \\(\\mathcal M W_0\\) as a tempered distribution. Indeed the polynomial momentum numerator is bounded by a fixed power of \\(1+|k|\\) for \\(0\\le\\kappa\\le\\kappa_*\\), for a fixed positive reference inverse length \\(\\kappa_*\\), the tested shell transform has arbitrary rapid decay, and \\(d^3k/(2\\sqrt{|k|^2+\\kappa^2})\\le d^3k/(2|k|)\\), whose origin is integrable. Dominated convergence therefore proves the limit for every Schwartz test and its differentiated versions. The limiting positive two-point function is exactly the directly constructed Maxwell one.</p>\n<p>This is a statement about the vacuum field-strength correlations. It does not identify the full three-polarization massive Fock space unitarily with the two-polarization photon space: an entire longitudinal particle sector has become invisible to this limiting field-strength correlation, while its own state norms have not been set to zero. The potential has no corresponding regular componentwise limit in these formulas. In particular, declaring a zero-frequency oscillator or dropping a polarization without specifying the observable and limiting sense would conceal the very constraint change we have analyzed.</p>\n\n<h2 id=\"bose-kar-kernel\">42.18 Bose and Kar's massive-wave problem: the normalized causal kernel</h2>\n<p>The quantum commutator and the classical response solve the same linear equation, but they answer different physical questions. A source produces a response; boundary data can also send a wave into the region. S. N. Bose and S. C. Kar explicitly retained both contributions in their 1941 paper, <cite>The Complete Solution of the Equation: ∇²φ − (1/c²)φ<sub>tt</sub> − k²φ = −4πρ(xyzt)</cite>. Here we write their mass parameter as κ, keeping k for momentum. The source below is a classical prescribed density, not a quantum charge-density product. The inspected document is the ten-page reproduction in the 1994 Bose collection, reproducing original pages 93–102; it is not an acquired original 1941 journal issue. Its first leaf prints receipt on 17 November 1940 and publication on 5 April 1941.</p>\n<p>We first prove the exact response, including its light-cone normalization, without assuming analyticity in time. This also supplies the real-variable foundation against which their contour calculation can be compared. Define the entire function of the variable σ by its convergent series</p>\n\\[Q_\\kappa(\\sigma)=\\sum_{j=0}^{\\infty}\n \\frac{(-1)^j\\kappa^{2j+1}\\sigma^j}{2^{2j+1}j!(j+1)!}\n =\\frac{J_1(\\kappa\\sqrt\\sigma)}{\\sqrt\\sigma},\\qquad Q_\\kappa(0)=\\frac\\kappa2.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.48",
+      "section_anchor": "bose-kar-kernel",
+      "tex": "G_R(s,x)=\\theta(s)\\left\\{\\frac{\\delta(s^2-r^2)}{2\\pi}\n -\\frac{\\kappa}{4\\pi}\\theta(s^2-r^2)Q_\\kappa(s^2-r^2)\\right\\}.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.49",
+      "section_anchor": "bose-kar-kernel",
+      "tex": "\\Box[\\theta(\\sigma)F(\\sigma)]\n =\\theta(\\sigma)(4\\sigma F''+8F')+4F(0)\\delta(\\sigma).\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.50",
+      "section_anchor": "bose-kar-kernel",
+      "tex": "g_\\epsilon=\\frac{\\delta(\\theta-\\tau_\\epsilon)}r\n -c\\kappa\\,\\mathbf1_{\\{\\epsilon(t-\\theta)\\ge r/c\\}}Q,\n\\qquad\n\\mathcal V_\\epsilon[\\rho](x,t)=\\int_V\\left\\{\\frac{\\rho(\\xi,\\tau_\\epsilon)}r-c\\kappa I_\\epsilon(Q\\rho)\\right\\}d^3\\xi.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.51",
+      "section_anchor": "bose-kar-boundary",
+      "tex": "\\begin{split}\n\\phi(x,t)&=\\mathcal V_\\epsilon[\\rho](x,t)\n +\\frac1{4\\pi}\\int_{\\partial V}\\mathcal B_\\epsilon[\\phi](\\xi;x,t)dS,\\\\\n\\mathcal B_\\epsilon[\\phi]&=\n \\frac{[\\partial_n\\phi]_\\epsilon}{r}\n +\\frac{\\epsilon\\,\\partial_n r}{cr}[\\partial_\\theta\\phi]_\\epsilon\n -[\\phi]_\\epsilon\\partial_n\\frac1r\n -\\frac{\\kappa^2}2[\\phi]_\\epsilon\\partial_n r\\\\\n&\\hspace{1em}-c\\kappa I_\\epsilon(Q\\partial_n\\phi-\\phi\\partial_n Q).\n\\end{split}",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.52",
+      "section_anchor": "bose-kar-boundary",
+      "tex": "gD\\phi-\\phi Dg=\n \\nabla_\\xi\\cdot(g\\nabla_\\xi\\phi-\\phi\\nabla_\\xi g)\n -c^{-2}\\partial_\\theta(g\\partial_\\theta\\phi-\\phi\\partial_\\theta g).\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.53",
+      "section_anchor": "bose-kar-boundary",
+      "tex": "\\int_V\\left\\{\\partial_sG_R(c(t-T_0),x-\\xi)\\phi(\\xi,T_0)\n +c^{-1}G_R(c(t-T_0),x-\\xi)\\partial_t\\phi(\\xi,T_0)\\right\\}d^3\\xi.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.54",
+      "section_anchor": "bose-kar-boundary",
+      "tex": "\\nabla b=[\\nabla\\phi]_\\epsilon-\\epsilon e a/c,\\quad\n\\nabla a=[\\nabla\\phi_\\theta]_\\epsilon-\\epsilon e[\\phi_{\\theta\\theta}]_\\epsilon/c,\n\\quad |e|=1,\\quad\\nabla\\cdot e=2/r.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.55",
+      "section_anchor": "bose-kar-boundary",
+      "tex": "\\nabla\\cdot J_c=\\kappa^2 b/r-4\\pi[\\rho]_\\epsilon/r.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.56",
+      "section_anchor": "bose-kar-boundary",
+      "tex": "Q=\\kappa/2,\\qquad Q_\\theta=\\epsilon\\kappa^3cr/8,\n\\qquad \\nabla_\\xi Q=\\kappa^3(\\xi-x)/8,\n\\qquad \\epsilon Q_\\theta/c^2-e\\cdot\\nabla Q/c=0.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.57",
+      "section_anchor": "bose-kar-boundary",
+      "tex": "\\nabla\\cdot(J_c+J_t)=-4\\pi\\left\\{[\\rho]_\\epsilon/r-c\\kappa I_\\epsilon(Q\\rho)\\right\\}.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.58",
+      "section_anchor": "bose-kar-boundary",
+      "tex": "\\chi(\\sigma)=-\\frac1\\sigma+\\kappa Q_\\kappa(\\sigma)\\log\\sqrt\\sigma\n +H_\\kappa(\\sigma),\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.59",
+      "section_anchor": "bose-kar-boundary",
+      "tex": "\\frac{c}{\\pi i}\\int_{\\Gamma_+}\\chi h\\,d\\theta\n =\\frac{h(\\tau_+)}r-c\\kappa\\int_{-\\infty}^{\\tau_+}Qh\\,d\\theta.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.60",
+      "section_anchor": "bose-kar-boundary",
+      "tex": "\\phi=e\\left\\{\\frac1{r(1-n\\cdot v/c)}\\Big|_{\\rm ret}\n -c\\kappa\\int_{-\\infty}^{\\theta_{\\rm ret}}Q\\,d\\theta\\right\\},\\qquad\n A=e\\left\\{\\frac{v/c}{r(1-n\\cdot v/c)}\\Big|_{\\rm ret}\n -\\kappa\\int_{-\\infty}^{\\theta_{\\rm ret}}Qv\\,d\\theta\\right\\}.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.61",
+      "section_anchor": "wick-bilinears",
+      "tex": "\\sup_p\\int (1+|p-q|)^{-N}d\\mu(q)&lt;\\infty.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.62",
+      "section_anchor": "quantitative-examples",
+      "tex": "u(\\tau,\\rho)=\\frac1{2\\rho}\\int_{|\\rho-\\tau|}^{\\rho+\\tau}v b(v)dv,\n\\qquad u(\\tau,0)=\\tau b(\\tau),\\qquad \\tau\\ge0.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.63",
+      "section_anchor": "history",
+      "tex": "\\Delta_{JP}(s,x)=\\int_{\\mathbb R^3}\\frac2{|q|}\n \\sin\\bigl(2\\pi(q\\cdot x-|q|s)\\bigr)d^3q\n =-4\\pi\\Delta_0(s,x),\\qquad k=2\\pi q.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    },
+    {
+      "equation": "42.64",
+      "section_anchor": "history",
+      "tex": "\\partial_s\\Delta_{JP,N}(0,0)=-4\\pi\\int_{|q|\\le N}d^3q\n =-\\frac{16\\pi^2N^3}{3},\\qquad \\nabla\\Delta_{JP,N}(0,0)=0.\n",
+      "status": "defined/model or derived in associated section; original-source variants explicitly separated in42.22"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "units": "dimensionless: hbar=1, initial s=1",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.2.6",
+    "scipy": "1.16.0",
+    "matplotlib": "3.9.3"
+  },
+  "quadrature": {
+    "epsabs": 2e-11,
+    "epsrel": 2e-11
+  },
+  "gaussians": [
+    {
+      "r": 0.0,
+      "norm": 1.0,
+      "x_variance": 1.0,
+      "p_variance": 0.24999999999999997,
+      "covariance": 0.0,
+      "determinant": 0.24999999999999997,
+      "max_fourier_quadrature_error": 1.1102230246251565e-16
+    },
+    {
+      "r": 2.0,
+      "norm": 1.0,
+      "x_variance": 0.9999999999999999,
+      "p_variance": 1.2499999999999998,
+      "covariance": 0.9999999999999999,
+      "determinant": 0.24999999999999978,
+      "max_fourier_quadrature_error": 1.6598043079859175e-14
+    },
+    {
+      "r": -2.0,
+      "norm": 1.0,
+      "x_variance": 0.9999999999999999,
+      "p_variance": 1.2499999999999998,
+      "covariance": -0.9999999999999999,
+      "determinant": 0.24999999999999978,
+      "max_fourier_quadrature_error": 1.6598043079859175e-14
+    }
+  ],
+  "checks": [
+    "normalized Gaussians and moment quadratures",
+    "Fourier complex quadrature at five momenta per chirp",
+    "pointer covariance determinant",
+    "swap cross-term inequality",
+    "hard-aperture truncated moment quadrature"
+  ],
+  "pointer_example": {
+    "s": 1.3,
+    "d": 0.7,
+    "g": 1.8,
+    "probe_chirp": -0.6,
+    "epsilon_squared": 0.15123456790123455,
+    "eta_squared": 2.2481632653061228,
+    "noise_change_covariance": 0.3,
+    "noise_change_determinant": 0.25,
+    "unchirped_conditional_variance": 0.13881252514415982
+  },
+  "swap_example": {
+    "epsilon": 0.0,
+    "eta_squared": 0.5,
+    "noise_disturbance_product": 0.0,
+    "cross_term_lhs": 0.7071067811865476,
+    "rhs": 0.5
+  },
+  "free_focus": {
+    "r": -2.0,
+    "tau": 0.4,
+    "variance_ratio": 0.2
+  },
+  "hard_aperture": [
+    {
+      "R": 10.0,
+      "truncated_second_moment": 3.037799112412335,
+      "exact": 3.037799112412335
+    },
+    {
+      "R": 30.0,
+      "truncated_second_moment": 9.597808702569049,
+      "exact": 9.597808702569049
+    },
+    {
+      "R": 100.0,
+      "truncated_second_moment": 31.96997820001944,
+      "exact": 31.969978200019465
+    }
+  ],
+  "figures": [
+    {
+      "file": "figures/ch18-gaussians.svg",
+      "sha256": "51d70bfd25d71ec38cd515daf0a1e9e1808ec708f99d715b5d827c8adc32eb57",
+      "type": "calculated exact-model curves, not empirical data"
+    },
+    {
+      "file": "figures/ch18-aperture.svg",
+      "sha256": "8229b6ba266da0e52d166f246454bc59edeaf0cd83df4f28ac5095c24368a2df",
+      "type": "calculated exact-model curves, not empirical data"
+    }
+  ]
+}

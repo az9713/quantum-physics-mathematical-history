@@ -1,0 +1,52 @@
+{
+  "matched_cases": [
+    {
+      "omega_over_m": 1000.0,
+      "x": 0.3,
+      "cutoff_over_m": 0.03162277660168379,
+      "matched": 75.86531236941345,
+      "asymptotic": 72.90682970877282,
+      "difference": 2.9584826606406267
+    },
+    {
+      "omega_over_m": 10000.0,
+      "x": 0.3,
+      "cutoff_over_m": 0.01,
+      "matched": 104.2363553119822,
+      "asymptotic": 103.2076349990352,
+      "difference": 1.0287203129469873
+    },
+    {
+      "omega_over_m": 100000.0,
+      "x": 0.3,
+      "cutoff_over_m": 0.003162277660168379,
+      "matched": 133.84822634238256,
+      "asymptotic": 133.50844028929757,
+      "difference": 0.33978605308499255
+    }
+  ],
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "scipy": "1.16.0",
+  "m": 1,
+  "cases": [
+    {
+      "q_over_m": 0.2,
+      "direct": 0.08327694738365496,
+      "feynman": 0.08327694738365618,
+      "difference": -1.2212453270876722e-15
+    },
+    {
+      "q_over_m": 1.0,
+      "direct": 1.8298320946516966,
+      "feynman": 1.8298320946516817,
+      "difference": 1.4876988529977098e-14
+    },
+    {
+      "q_over_m": 3.0,
+      "direct": 8.985142022499051,
+      "feynman": 8.98514202249902,
+      "difference": 3.197442310920451e-14
+    }
+  ],
+  "scope": "numerical checks of transverse convolution; not exact all-angle validation"
+}

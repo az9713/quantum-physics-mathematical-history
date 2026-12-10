@@ -1,0 +1,23 @@
+[
+  {
+    "N": 2,
+    "number_generators": 3,
+    "normalization_error": 0.0,
+    "adjoint_error": 0.0,
+    "fundamental_casimir_error": 0.0
+  },
+  {
+    "N": 3,
+    "number_generators": 8,
+    "normalization_error": 1.1102230246251565e-16,
+    "adjoint_error": 1.3322676295501878e-15,
+    "fundamental_casimir_error": 2.220446049250313e-16
+  },
+  {
+    "N": 4,
+    "number_generators": 15,
+    "normalization_error": 1.1102230246251565e-16,
+    "adjoint_error": 1.7763568394002505e-15,
+    "fundamental_casimir_error": 2.220446049250313e-16
+  }
+]

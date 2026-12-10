@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>47. Dirac monopoles and the geometry of quantum phase</title>
+<link rel="stylesheet" href="../book.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],tags:'ams'},svg:{fontCache:'global'}};</script>
+<script defer src="../vendor/mathjax-3.2.2-tex-mml-svg.js"></script>
+<style>
+@media print{html,body{background:white!important;color:#111!important;color-scheme:light}summary,.eyebrow{color:#111!important}mjx-container[display="true"]{overflow:visible}mjx-container[display="true"]>svg{max-width:100%;height:auto}}
+figure img{width:100%;height:auto;min-width:0}.eq-scroll{max-width:100%;overflow-x:auto}.source-note{border-left:3px solid #6b94c8;padding-left:1rem}.small{font-size:.92em}
+</style>
+<!-- CHAPTER-NAV:head:BEGIN -->
+<link rel="stylesheet" href="../chapter-navigation.css">
+<!-- CHAPTER-NAV:head:END -->
+</head><body data-chapter="47"><main>
+<!-- CHAPTER-NAV:top:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, beginning"><a rel="prev" href="ch46.html">Previous · Chapter 46: Renormalization, Pauli–Villars and the scale of a quantum theory</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-next" rel="next" href="ch48.html">Next · Chapter 48: Yang and Mills: local internal symmetry becomes dynamics</a><div class="chapter-nav-supplements"><a href="ch47-s01.html">Supplement · 47 supplement · Monopole harmonics</a></div></nav>
+<!-- CHAPTER-NAV:top:END -->
+
+<div class="eyebrow">Part V · Relativistic fields · Chapter 47</div>
+<h1>Dirac monopoles and the geometry of quantum phase</h1>
+<p class="lead">A magnetic field can be smooth everywhere outside a point source even when no single smooth vector potential exists there. Quantum mechanics supplies the missing global test: local wavefunctions must agree by single-valued phase transformations where their descriptions overlap. That condition quantizes the product of electric and magnetic charge. It does not establish that magnetic monopoles exist.</p>
+<nav><a href="../index.html">Book home</a><a href="#contents">Contents</a><a href="#sources">Original sources</a></nav>
+<p class="small" id="review-status">Author draft prepared for separate mathematical and historical review. The classical monopole is a conditional model; the phase and bundle arguments are derived below. Source-image access is reported source by source. This status is not independent acceptance.</p>
+<div class="toc" id="contents"><strong>Contents</strong><ol>
+<li><a href="#question">The question and the conventions</a></li><li><a href="#field">The radial monopole field</a></li><li><a href="#local-potentials">Two regular local potentials</a></li><li><a href="#quantum-phase">Quantum phase and gauge change</a></li><li><a href="#overlap">The overlap phase and Dirac quantization</a></li><li><a href="#bundle">Gluing the quantum states</a></li><li><a href="#holonomy">Holonomy, Stokes' theorem and the string</a></li><li><a href="#angular-momentum">Charge–monopole angular momentum</a></li><li><a href="#history">Dirac and Wu–Yang: the source trail</a></li><li><a href="#worked">Worked problems with solutions</a></li><li><a href="#notation">Notation and exact scope</a></li><li><a href="#sources">Sources and page-level access record</a></li></ol></div>
+
+<h2 id="question">47.1 The question and the conventions</h2>
+<p>Ordinary electromagnetism permits a radial magnetic field outside a point if we allow a magnetic source at the origin. The field itself is nonsingular at every point with \(r&gt;0\). Yet a potential \(\mathbf A\) whose curl is that field cannot be chosen as one smooth function on the entire punctured space. Quantum mechanics makes this topological obstruction observable through phase consistency.</p>
+<p>We work first in Gaussian electromagnetic units, because the original Dirac formulas use that convention. Let \(q\ne0\) be the signed electric charge of a nonrelativistic spinless particle, \(g\ne0\) the magnetic pole strength, \(c\) the speed of light, and \(\hbar=h/(2\pi)\). Position is \(\mathbf r\in M=\mathbb R^3\setminus\{0\}\), \(r=|\mathbf r|\), and \(\widehat{\mathbf r}=\mathbf r/r\). The charge \(q\) may be negative. The real two-form \(F\) and magnetic field \(\mathbf B\) will be related by \(F=dA\) locally and \(B_i=\tfrac12\epsilon_{ijk}F_{jk}\). In these units the flux of a pole \(g\) through a sphere is \(4\pi g\).</p>
+<p>For a particle of charge \(q\), the kinetic momentum and gauge-covariant derivative in a local potential are
+\[
+\boldsymbol\pi=-i\hbar\boldsymbol\nabla-\frac{q}{c}\mathbf A,
+\qquad D=d-\frac{iq}{\hbar c}A.
+\tag{47.1}
+\]
+Here \(A=A_i dx^i\) is the vector-potential one-form and \(D\psi\) is the covariant derivative of a local wavefunction. Thus \(\boldsymbol\pi=-i\hbar D\) in spatial components. Our gauge convention is
+\[
+A\longmapsto A+d\chi,
+\qquad \psi\longmapsto e^{iq\chi/\hbar c}\psi.
+\tag{47.2}
+\]
+The sign is fixed by substituting into \(47.1\); it is not a separate convention that may be changed midway through the derivation.</p>
+<p>The object being quantized is initially a hypothetical classical field plus a quantum particle. All statements below are conditional on that model and its single-valued quantum phase. They do not infer the existence of a magnetic pole from observed electric charge quantization.</p>
+
+<h2 id="field">47.2 The radial monopole field</h2>
+<p>Define the candidate magnetic field on \(M\) by
+\[
+\mathbf B=g\frac{\mathbf r}{r^3}=\frac{g}{r^2}\widehat{\mathbf r}.
+\tag{47.3}
+\]
+Its divergence is zero on \(M\), since for a radial field \(f(r)\widehat{\mathbf r}\), \(\boldsymbol\nabla\cdot(f\widehat{\mathbf r})=r^{-2}\partial_r(r^2f)\), and here \(r^2f=g\) is constant. The flux through every outward-oriented sphere \(S_R^2\) is
+\[
+\int_{S_R^2}\mathbf B\cdot d\mathbf S
+=\int_0^{2\pi}\!\int_0^\pi \frac{g}{R^2}R^2\sin\theta\,d\theta\,d\phi
+=4\pi g.
+\tag{47.4}
+\]
+No radius \(R&gt;0\) changes this value.</p>
+<p>The field is smooth on \(M\), but its nonzero flux already rules out a global smooth potential. Suppose a single smooth one-form \(A\) existed on \(M\) with \(F=dA\). Its restriction to the closed sphere \(S_R^2\subset M\) would obey Stokes' theorem:
+\[
+\int_{S_R^2}F=\int_{S_R^2}dA=\int_{\partial S_R^2}A=0,
+\tag{47.5}
+\]
+because the sphere has empty boundary. But \(47.4\) says the same integral is \(4\pi g\ne0\). Contradiction. The obstruction concerns the global potential, not the smoothness of \(\mathbf B\) away from its source.</p>
+
+<h2 id="local-potentials">47.3 Two regular local potentials</h2>
+<p>Use spherical coordinates \((r,\theta,\phi)\), with \(0\le\theta\le\pi\) measured from the positive \(z\)-axis. Remove the negative axis to obtain a northern chart \(U_N\), and remove the positive axis to obtain a southern chart \(U_S\). On these patches define
+\[
+A_N=g\left(1-\cos\theta\right)d\phi,
+\qquad
+A_S=-g\left(1+\cos\theta\right)d\phi.
+\tag{47.6}
+\]
+These are one-forms. In vector notation their azimuthal components are respectively \(g(1-\cos\theta)/(r\sin\theta)\) and \(-g(1+\cos\theta)/(r\sin\theta)\); the one-form notation avoids hiding the spherical-coordinate metric factors.</p>
+<p>We verify regularity and the field. Near the north pole, \(1-\cos\theta=\theta^2/2+O(\theta^4)\), while \(d\phi=(-y\,dx+x\,dy)/(x^2+y^2)\) in the transverse plane. Their product has a smooth limit; \(A_N\) is regular there. At the south pole, \(1+\cos\theta=O((\pi-\theta)^2)\), so \(A_S\) is regular there. The opposite potential is singular at each excluded pole, which is why we use two charts.</p>
+<p>Exterior differentiation gives on either patch
+\[
+F=dA_N=dA_S=g\sin\theta\,d\theta\wedge d\phi.
+\tag{47.7}
+\]
+For example, \(d[g(1-\cos\theta)d\phi]=g\sin\theta\,d\theta\wedge d\phi\), since \(d(d\phi)=0\) on the chart where \(\phi\) is a valid coordinate. The associated radial magnetic field is exactly \(47.3\), because the area form on a sphere of radius \(r\) is \(r^2\sin\theta\,d\theta\wedge d\phi\).</p>
+<figure id="patch-figure"><img src="../figures/ch47-patches.svg" alt="Two overlapping monopole gauge patches on a sphere and the azimuthal overlap transition winding."><figcaption>The northern potential is regular at the north pole and the southern potential at the south pole. The dashed band is illustrative: the patches’ actual overlap is all of S² except both poles; there the potentials differ by \(2g\,d\phi\). The right panel plots the transition phase around one overlap circle for \(n=1\); its winding is the integer that the proof below identifies as \(2qg/(\hbar c)\). The sphere and curve are schematic, not data. <a href="../code/ch47_figure.py">Geometry-generation code</a>; <a href="../research/ch47-figure-data.json">coordinates and parameters</a>.</figcaption></figure>
+
+<h2 id="quantum-phase">47.4 Quantum phase and gauge change</h2>
+<p>A local wavefunction is a complex amplitude. Multiplying the whole state by a constant phase leaves its physical ray unchanged. A position-dependent phase changes derivatives; it is a gauge redundancy only when the potential changes at the same time. We now derive exactly how the charge fixes that local transformation.</p>
+<div class="prop" id="gauge-covariance"><strong>Lemma 47.1 — the charge fixes the local phase transformation.</strong><p>For the kinetic momentum in \(47.1\), the pair \(A'=A+d\chi\) and \(\psi'=e^{iq\chi/(\hbar c)}\psi\) satisfies \(D'\psi'=e^{iq\chi/(\hbar c)}D\psi\).</p><div class="proof"><p>Differentiate the transformed amplitude:
+\[
+d\psi'=e^{iq\chi/\hbar c}\left(d\psi+\frac{iq}{\hbar c}(d\chi)\psi\right).
+\]
+Then
+\[
+D'\psi'=d\psi'-\frac{iq}{\hbar c}\left(A+d\chi\right)\psi'
+=e^{iq\chi/\hbar c}\left(d\psi+\frac{iq}{\hbar c}d\chi\,\psi-\frac{iq}{\hbar c}A\psi-\frac{iq}{\hbar c}d\chi\,\psi\right)
+=e^{iq\chi/\hbar c}D\psi.
+\]
+The \(d\chi\) terms cancel. Multiplication by \(-i\hbar\) gives the same covariance for the kinetic momentum. ∎</p></div></div>
+<p>On a simply connected region, one can often write a potential change as \(d\chi\) with a single-valued \(\chi\). In a monopole problem the overlap winds around the missing source, so \(\chi\) need not return to its starting real value. The exponential phase, however, must return to its initial value if the same local state is to be defined after one circuit.</p>
+
+<h2 id="overlap">47.5 The overlap phase and Dirac quantization</h2>
+<p>On the intersection \(U_N\cap U_S\), subtract the potentials:
+\[
+A_N-A_S=2g\,d\phi=d\left(2g\phi\right)
+\quad\text{locally},
+\tag{47.8}
+\]
+where “locally” matters: the angle \(\phi\) increases by \(2\pi\) after one trip around the axis. Thus the gauge parameter is \(\chi_{NS}=2g\phi\) on any cut overlap strip. By Lemma 47.1, the two local wavefunction representatives must be related by
+\[
+\psi_N=t_{NS}(\phi)\psi_S,
+\qquad
+t_{NS}(\phi)=\exp\!\left(i\frac{2qg}{\hbar c}\phi\right).
+\tag{47.9}
+\]
+The transition function, not either local phase alone, tests whether the two descriptions fit together globally.</p>
+<div class="prop" id="quantization-theorem"><strong>Theorem 47.2 — single-valued overlap phases quantize \(qg\).</strong><p>Assume \(q\ne0\), \(g\ne0\), and \(\hbar c\ne0\), the two local potentials are \(47.6\), and the wavefunction is a nonzero section whose transition function is a continuous single-valued map \(U_N\cap U_S\to U(1)\). Then
+\[
+\frac{2qg}{\hbar c}=n\in\mathbb Z,
+\qquad qg=\frac{n\hbar c}{2}.
+\tag{47.10}
+\]
+Conversely, every nonzero integer \(n\) is realized by taking \(g=n\hbar c/(2q)\), and then \(47.9\) is single-valued. The algebraic case \(n=0\) is the trivial zero-field extension \(g=0\), outside the stated monopole model.</p><div class="proof"><p>Let \(a=2qg/(\hbar c)\). At the same point of the overlap circle, the coordinates \(\phi\) and \(\phi+2\pi\) represent the same location. Equation \(47.9\) assigns the values \(e^{ia\phi}\) and \(e^{ia(\phi+2\pi)}=e^{ia\phi}e^{i2\pi a}\). A single-valued transition function therefore requires \(e^{i2\pi a}=1\). For real \(a\), the unit complex exponential equals one exactly when \(2\pi a=2\pi n\) for some integer \(n\). Hence \(a=n\in\mathbb Z\), which gives \(47.10\). If \(n\) is an integer, the same calculation gives \(t_{NS}(\phi+2\pi)=t_{NS}(\phi)\), proving the converse. ∎</p></div></div>
+<p>There is a second, equivalent route that makes the integer a winding number. Lift the phase of the continuous map \(t_{NS}:S^1\to U(1)\) to a real function \(\lambda\) on the interval \(0\le\phi\le2\pi\). Because \(t_{NS}(0)=t_{NS}(2\pi)\), the lift satisfies \(\lambda(2\pi)-\lambda(0)=2\pi n\) for an integer \(n\). For \(47.9\), \(d\lambda/d\phi=2qg/(\hbar c)\), so
+\[
+n=\frac{1}{2\pi}\int_0^{2\pi}d\lambda
+=\frac{2qg}{\hbar c}.
+\tag{47.11}
+\]
+The integer counts how many times the transition phase winds around \(U(1)\) as the overlap circle is traversed once.</p>
+<p>If \(e&gt;0\) is the magnitude of a chosen elementary electric charge and the monopole couples to that charge, then \(q=\pm e\) gives \(e|g|=|n|\hbar c/2\). The sign records the orientation and charge convention; the usual minimum nonzero pole magnitude is \(\hbar c/(2e)\). This conclusion does <em>not</em> prove that every electric charge is an integer multiple of \(e\). If a set of charges \(q_a\) all couple to the same monopole \(g\), each separately must obey \(2q_ag/(\hbar c)\in\mathbb Z\). Additional assumptions are needed to infer a universal smallest electric charge.</p>
+
+<h2 id="bundle">47.6 Gluing the quantum states</h2>
+<p>For integer \(n\), equation \(47.9\) tells us how to construct one global quantum state from two local representatives. Take the disjoint union of \(U_N\times\mathbb C\) and \(U_S\times\mathbb C\), and identify the fiber coordinates by
+\[
+(x,z)_N\sim\left(x,t_{NS}(x)^{-1}z\right)_S
+\quad x\in U_N\cap U_S.
+\tag{47.12}
+\]
+Because \(t_{NS}\) is single-valued and never zero, this gluing gives a complex one-dimensional vector space over every point of \(S^2\), with smooth local coordinates. This is the line bundle of charge \(q\) over the monopole sphere. A wavefunction is a section: it assigns a fiber vector to each point, represented by functions \(\psi_N\) and \(\psi_S\) related by \(47.9\). It need not be one globally defined complex-valued function.
+<p>The electromagnetic covariant derivative also glues. Define the real local one-form \(a_i=qA_i/(\hbar c)\). Then the dimensionless covariant derivative is \(D_i=d-ia_i\), and \(47.8\)–\(47.9\) give
+\[
+a_N=a_S+d\lambda,
+\qquad \psi_N=e^{i\lambda}\psi_S,
+\qquad D_N\psi_N=e^{i\lambda}D_S\psi_S,
+\tag{47.13}
+\]
+with \(\lambda=2qg\phi/(\hbar c)\) on the overlap strip. Thus \(D\psi\) is itself a section with the same transition rule.</p>
+<p>We can calculate the integer associated with this gluing directly, without assuming a bundle-classification theorem. The normalized curvature is \(f=da=qF/(\hbar c)\). The flux calculation gives
+\[
+\frac{1}{2\pi}\int_{S^2}f
+=\frac{q}{2\pi\hbar c}\int_{S^2}F
+=\frac{q}{2\pi\hbar c}\left(4\pi g\right)
+=\frac{2qg}{\hbar c}=n.
+\tag{47.14}
+\]
+This integer is the first Chern number in the convention \(D=d-ia\), for which the operator curvature is \(D^2=-if\) and \(c_1=(i/2\pi)D^2=f/(2\pi)\). Equation \(47.14\) is the concrete content needed here: the transition phase winds \(n\) times, and its curvature integrates to the same integer. The equality between these two calculations follows from \(47.13\) and Stokes' theorem on the two hemispheres, as we now verify.</p>
+<div class="prop" id="winding-flux"><strong>Lemma 47.3 — overlap winding equals curvature flux.</strong><p>For local potentials on the northern and southern hemispheres related on the equator by \(a_N-a_S=d\lambda\),
+\[
+\int_{S^2} f=\int_0^{2\pi}\!d\lambda.
+\tag{47.15}
+\]</p><div class="proof"><p>Orient \(S^2\) by its outward normal. Cut it along the equator into a north hemisphere \(H_N\) and a south hemisphere \(H_S\). The induced boundary orientation on the equator is positive for \(H_N\) and negative for \(H_S\). Since \(f=da_N=da_S\) on the respective patches, Stokes gives
+\[
+\int_{S^2}f=\int_{H_N}da_N+\int_{H_S}da_S
+=\oint_{\rm eq}a_N-\oint_{\rm eq}a_S
+=\oint_{\rm eq}\left(a_N-a_S\right)
+=\oint_{\rm eq}d\lambda.
+\]
+Parameterize the equator by φ increasing from \(0\) to \(2\pi\); this last integral is the right side of \(47.15\). ∎</p></div></div>
+<p>A nonzero integer means the glued line bundle is nontrivial: if it had a global smooth section that never vanished, that section would give one global trivialization, hence one global potential \(a\), and Stokes would force its curvature flux to vanish. A general section may have zeros; Dirac’s 1931 account uses nodal lines and their phase winding. The no-global-potential proof \(47.5\) is the simpler obstruction for \(g\ne0\).</p>
+
+<h2 id="holonomy">47.7 Holonomy, Stokes' theorem and the Dirac string</h2>
+<p>The local gauge potential also predicts a measurable phase around a closed path. For a loop \(C\) lying in one potential patch, define the electromagnetic holonomy for charge \(q\) by
+\[
+\mathcal H_q(C)=\exp\!\left(\frac{iq}{\hbar c}\oint_C A\right).
+\tag{47.16}
+\]
+If \(C=\partial S\) and one smooth potential covers \(S\), Stokes gives \(\mathcal H_q(C)=\exp(iq\int_S F/(\hbar c))\). With a monopole, a spanning surface may cross the excluded point or may require more than one patch; changing the spanning surface by a full sphere changes the exponent by \(iq(4\pi g)/(\hbar c)=i2\pi n\), so the phase is unchanged exactly when \(47.10\) holds.</p>
+<p>A familiar single-string potential is the northern expression \(A_N\) extended toward the south axis. It is singular on that axis. In a description that insists on one singular potential, the axis is the Dirac string. The southern choice moves the singularity to the north axis. On their common region the difference is \(2g\,d\phi\), so changing string direction multiplies the charged wavefunction by \(e^{i2qg\phi/(\hbar c)}\). If \(47.10\) holds, this factor is single-valued, and the two choices describe the same quantum state after a gauge transformation. If it fails, the phase depends on whether a path winds across the string: the string is detectable and the proposed one-particle quantum model is inconsistent with the assumed unobservable gauge relocation.</p>
+<p>The two-patch construction removes the string from the description. Each potential is regular where it is used; neither is asked to cover the source-free sphere alone. The transition function carries the global information. The field \(F\), the holonomy, and the section are globally defined even though \(A_N\), \(A_S\), \(\psi_N\), and \(\psi_S\) are local representatives.</p>
+<p>This is the precise sense in which “the string is unobservable” is conditional: it follows from an integer overlap winding. It is not the assertion that a singular potential is smooth, or that every magnetic-charge model must include a monopole. Dirac’s 1948 paper treats the string as a dynamical line in its action-based theory and derives a phase condition when the string sweeps around an electric charge. Its printed equation (73) uses units with c=1; restoring c in Gaussian units gives 4πge/c=nh, hence eg=nℏc/2. The present patch construction is a later geometric formulation, not Dirac’s literal 1948 notation.</p>
+
+<h2 id="angular-momentum">47.8 Charge–monopole angular momentum</h2>
+<p>There is a second consequence of the same field that is useful for testing signs. Consider a classical spinless particle moving in the monopole field with no electric field. Its kinetic momentum is \(\boldsymbol\pi=m\dot{\mathbf r}\) and its Lorentz force is
+\[
+\dot{\boldsymbol\pi}=\frac{q}{c}\dot{\mathbf r}\times\mathbf B.
+\tag{47.17}
+\]
+The mechanical orbital angular momentum \(\mathbf L=\mathbf r\times\boldsymbol\pi\) is not conserved by itself.</p>
+<div class="prop" id="charge-monopole-j"><strong>Theorem 47.4 — conserved angular momentum of a charge and a monopole.</strong><p>For \(\mathbf B=g\mathbf r/r^3\) and the force law \(47.17\),
+\[
+\mathbf J=\mathbf r\times\boldsymbol\pi-\frac{qg}{c}\widehat{\mathbf r}
+\tag{47.18}
+\]
+is conserved. In the quantum theory, with \(\boldsymbol\pi=-i\hbar\nabla-q\mathbf A/c\) on a patch, its components obey
+\[
+[J_i,J_j]=i\hbar\epsilon_{ijk}J_k,\qquad
+\mathbf J\cdot\widehat{\mathbf r}=-\frac{qg}{c},\qquad
+\mathbf J^2=\mathbf L^2+\left(\frac{qg}{c}\right)^2.
+\tag{47.19}
+\]</p><div class="proof"><p>For the classical conservation law, differentiate \(\mathbf L\):
+\[
+\dot{\mathbf L}=\mathbf r\times\dot{\boldsymbol\pi}
+=\frac{qg}{c}\,\mathbf r\times\left(\dot{\mathbf r}\times\frac{\mathbf r}{r^3}\right).
+\]
+The vector triple-product identity gives \(\mathbf r\times(\dot{\mathbf r}\times\mathbf r)=r^2\dot{\mathbf r}-\mathbf r(\mathbf r\cdot\dot{\mathbf r})\). Also
+\[
+\dot{\widehat{\mathbf r}}=\frac{\dot{\mathbf r}}r-\frac{\mathbf r\left(\mathbf r\cdot\dot{\mathbf r}\right)}{r^3}.
+\]
+Consequently \(\dot{\mathbf L}=(qg/c)\dot{\widehat{\mathbf r}}\), so differentiating \(47.18\) gives zero.
+<p>For the operator identities, \( [r_i,\pi_j]=i\hbar\delta_{ij}\) and \( [\pi_i,\pi_j]=i\hbar(q/c)\epsilon_{ijk}B_k=i\hbar(qg/c)\epsilon_{ijk}r_k/r^3\). Expanding \(L_i=\epsilon_{iab}r_a\pi_b\), the canonical terms give \(i\hbar\epsilon_{ijk}L_k\), and the momentum commutator contributes \(i\hbar(qg/c)\epsilon_{ijk}\widehat r_k\). Thus
+\[
+[L_i,L_j]=i\hbar\epsilon_{ijk}\left(L_k+\frac{qg}{c}\widehat r_k\right),
+\quad [L_i,\widehat r_j]=i\hbar\epsilon_{ijk}\widehat r_k.
+\]
+Substituting \(J_i=L_i-(qg/c)\widehat r_i\) cancels the extra radial terms and proves the first identity in \(47.19\). Since \(\mathbf L\cdot\widehat{\mathbf r}=0\) (the contraction of \(\epsilon_{ijk}r_j\pi_k\) with \(r_i/r\) vanishes), the other two identities follow by expanding \(\mathbf J\cdot\widehat{\mathbf r}\) and \(\mathbf J^2\). The calculations are local but gauge covariant, so they agree on patch overlaps. ∎</p></div></div>
+<p>Set \(s=qg/(\hbar c)=n/2\). The patch transition makes \(2s=n\) an integer. If the local rotation generators exponentiate to a unitary action on the glued section space, a \(2\pi\) rotation about the radial axis acts on the fiber by \(e^{2\pi i s}=(-1)^n\), and a \(4\pi\) rotation acts trivially. Under this explicit lifting assumption, any finite-dimensional invariant multiplet is a representation of \(SU(2)\), with weights \(-j,-j+1,\ldots,j\) for \(j=0,\tfrac12,1,\ldots\). At a point \(\widehat{\mathbf r}\), rotations about \(\widehat{\mathbf r}\) stabilize the base point. The identity \(\mathbf J\cdot\widehat{\mathbf r}=-s\hbar\) requires that an actual multiplet contain stabilizer weight \(-s\). Therefore a necessary selection rule is \(j\ge |s|\) and \(j+s\in\mathbb Z\), equivalently \(j-s\in\mathbb Z\) because \(2s\in\mathbb Z\). The corresponding candidate labels are</p>
+\[
+j=\frac{|n|}{2},\frac{|n|}{2}+1,\frac{|n|}{2}+2,\ldots .
+\tag{47.20}
+\]
+<p>This is a necessary representation-theoretic restriction, not a construction proving that every listed multiplet occurs in the section Hilbert space. From the operator identity in \(47.19\), any state in an actual \(J^2=\hbar^2j(j+1)\) multiplet has the covariant angular eigenvalue</p>
+\[
+\mathbf L^2=\hbar^2\bigl(j(j+1)-s^2\bigr).
+\tag{47.21}
+\]
+<p>The identities are established on smooth compactly supported sections of the explicitly glued bundle, a dense invariant domain. The existence of a global lifted rotation action, self-adjoint closures, existence of each candidate multiplet, and completeness of monopole harmonics are not proved here. The chapter therefore makes no claim about a complete angular spectrum or a lowest realized multiplet.</p>
+
+<h2 id="history">47.9 Dirac and Wu–Yang: the source trail</h2>
+<p>Paul A. M. Dirac’s “Quantised Singularities in the Electromagnetic Field,” <i>Proceedings of the Royal Society of London A</i> 133 (821), 60–72 (1931), DOI <a href="https://doi.org/10.1098/rspa.1931.0130">10.1098/rspa.1931.0130</a>, is the starting paper. The available McGill PDF is a modern retypeset transcription, not a facsimile of the journal pages. A photograph of the original first-page heading reproduced in <a href="https://www.noncommutativegeometry.nl/wp-content/uploads/2015/04/Vanhove.pdf#page=6">Pierre Vanhove’s lecture slides (p. 6)</a>, reads “Received May 29, 1931”; the <a href="https://wucj.lab.westlake.edu.cn/teach/CNYang/Lec7_dirac1931.pdf#page=1">Westlake-hosted scan text index</a> reports May 28, while the McGill transcription says May 29. The photographed fragment supports May 29, but a full original first page was not obtained for direct inspection, so the discrepancy remains recorded. The accessible McGill item is a retypeset transcription, not a facsimile; its page numbers are not treated as original journal pagination. Indexed text from the <a href="https://wucj.lab.westlake.edu.cn/teach/CNYang/Lec7_dirac1931.pdf">Westlake-hosted scan</a> places Dirac’s nonintegrable-phase discussion in §2, the Weyl and Iwanenko–Fock references on printed p. 66, the nodal-line argument on pp. 66–68, and the pole-flux relation on p. 68. The transcription’s formula has damaged OCR/typesetting in places, so the exact original-page equation has not been visually collation-checked. The chapter therefore uses the modern two-patch derivation for its proof and attributes only the broad historical argument to Dirac 1931. He describes this as a theoretical relation between the smallest electric charge and magnetic pole, not an observed monopole. The indexed text places the one-quantum pole example in §4 and the conclusion on the final printed pages, 71–72. These specific page locations are text-layer-only, not image-verified.</p>
+<p>The indexed text of <a href="https://wucj.lab.westlake.edu.cn/teach/CNYang/Lec7_dirac1931.pdf#page=7">Dirac’s 1931 paper</a> cites Weyl and Iwanenko–Fock in its discussion of gauge invariance/non-integrable phase (printed p. 66, notes 6–7). The indexed page text establishes that Dirac identified those publications as relevant antecedents; no original p. 66 image was obtained. It does not establish a personal exchange, mentorship, or a causal chain. The present chapter has not inspected correspondence about this result and makes no such interpersonal claim.</p>
+<p>In “The Theory of Magnetic Poles,” <i>Physical Review</i> 74, no. 7, 817–830 (1948), DOI <a href="https://doi.org/10.1103/PhysRev.74.817">10.1103/PhysRev.74.817</a>, Dirac broadens the theory to charged particles and poles interacting through the electromagnetic field. The inspected original first page records receipt 21 June 1948, the Institute for Advanced Study affiliation, and the conditional claim \(eg=\tfrac12\hbar c\) for one quantum of pole. The abstract and §I explicitly say that the earlier 1931 theory was “primitive” and addressed one particle’s motion when the other’s motion was prescribed. Sections III–VIII introduce a string world sheet, field and string variables, and an action/Hamiltonian framework. On pp. 828–829, equations (72)–(76), deformation of a string around electric charges changes the action by multiples of \(4\pi ge\); single-valuedness of the wavefunction yields \(4\pi ge=nh\), again \(eg=n\hbar c/2\) for integer \(n\). Dirac also states at the end that difficult self-field interactions remain unsolved. The 1948 paper is not a modern construction of a \(U(1)\) line bundle.</p>
+<p>Tai Tsun Wu and Chen Ning Yang’s “Concept of Nonintegrable Phase Factors and Global Formulation of Gauge Fields,” <i>Physical Review D</i> 12, no. 12, 3845–3857 (1975), DOI <a href="https://doi.org/10.1103/PhysRevD.12.3845">10.1103/PhysRevD.12.3845</a>, was received 8 September and published 15 December 1975. Its APS abstract says that the authors study the global monopole problem through nonintegrable phase factors and identify the non-Abelian generalization with connections on principal fiber bundles. The publisher’s abstract and metadata were checked; the publisher’s full PDF is behind an authorization page in the available route, so this chapter does not claim visual inspection of its interior pages or attribute a specific equation number to it. The derivation in §§47.3–8 is a modern reconstruction. It makes explicit the patch overlap that connects the original Dirac argument to the later geometric language.</p>
+<p>Wu and Yang then published two distinct 1976 works. “Dirac monopole without strings: Monopole harmonics,” <i>Nuclear Physics B</i> 107, no. 3, 365–380 (17 May 1976), DOI <a href="https://doi.org/10.1016/0550-3213(76)90143-7">10.1016/0550-3213(76)90143-7</a>, was received 17 February 1976. Its publisher abstract and indexed text describe the wavefunction as a section and the angular-momentum eigensections as monopole harmonics. A Westlake-hosted PDF is indexed with page text, but direct retrieval returned HTTP 403; no page images, local file, or hash were obtained, so this chapter does not quote an equation or claim image inspection. “Dirac’s monopole without strings: Classical Lagrangian theory,” <i>Physical Review D</i> 14, 437–445 (15 July 1976), DOI <a href="https://doi.org/10.1103/PhysRevD.14.437">10.1103/PhysRevD.14.437</a>, was received 16 March 1976. APS metadata and abstract identify its classical action treatment and state that no strings enter its formalism; the full article is authorization-gated and no interior page image was inspected. These two later papers are explicitly distinct from the 1975 article.</p>
+<p>The 1931 and 1948 Dirac papers use different arguments and levels of description. Wu and Yang’s 1975 paper develops global phase factors and bundle language; their distinct 1976 “Monopole harmonics” paper explicitly treats charged wavefunctions as sections and names angular-momentum eigensections, while their separate 1976 classical Lagrangian paper concerns string-free classical charge–monopole dynamics. The 1976 papers are separate works, not installments of the 1975 article. This chapter gives their publication trail and source limits; it does not claim detailed visual verification of either 1976 original.</p>
+
+<h2 id="worked">47.10 Worked problems with complete solutions</h2>
+<div class="prop"><strong>Problem 1 — recover the quantization condition from flux.</strong><p>Use the magnetic flux through \(S^2\) to derive the integer in \(47.10\), with no appeal to an informal “single-valued wavefunction around the string” phrase.</p><div class="proof"><p>The local curvature is \(F=g\sin\theta\,d\theta\wedge d\phi\). Direct integration gives \(\int_{S^2}F=4\pi g\). The charge-normalized curvature is \(f=qF/(\hbar c)\). The overlap winding is \(n=(2\pi)^{-1}\int_{S^2}f\), by Lemma 47.3. Therefore \(n=(2\pi)^{-1}(q/(\hbar c))(4\pi g)=2qg/(\hbar c)\). The transition function is single-valued only if its winding is an integer, so \(qg=n\hbar c/2\). Every factor \(2\) and \(\pi\) comes from either sphere area or the \(U(1)\) period \(2\pi\). ∎</p></div></div>
+<div class="prop"><strong>Problem 2 — compare north and south gauges.</strong><p>Show that \(A_N-A_S\) has zero curvature on the overlap but need not be the differential of a globally single-valued real function there.</p><div class="proof"><p>Subtract \(47.6\): \(A_N-A_S=2g\,d\phi\). Its exterior derivative on the overlap is \(2g\,d(d\phi)=0\), so the difference is closed. If there were a single-valued real χ on the full overlap with \(d\chi=2g\,d\phi\), its integral around the equator would be zero because \(\oint d\chi=\chi(2\pi)-\chi(0)=0\). But direct integration gives \(\oint2g\,d\phi=4\pi g\ne0\). Thus the one-form is closed but not exact on the annular overlap. Its charged exponential is nevertheless single-valued precisely when \(e^{i4\pi qg/(\hbar c)}=1\), which is \(47.10\). ∎</p></div></div>
+<div class="prop"><strong>Problem 3 — determine the smallest angular multiplet.</strong><p>For transition winding \(n=-3\), find the smallest candidate \(j\) under the necessary selection rule, its representation dimension, and the covariant angular eigenvalue if that candidate is realized.</p><div class="proof"><p>Here \(s=n/2=-3/2\). Equation \(47.20\) gives \(j=3/2\) as the smallest candidate. A spin-\(j\) representation has \(2j+1=4\) weights. If this candidate occurs in the section space, its covariant angular kinetic eigenvalue from \(47.21\) is
+\[
+\hbar^2\left(\frac32\frac52-\frac94\right)=\hbar^2\left(\frac{15}{4}-\frac94\right)=\frac32\hbar^2.
+\]
+The negative sign of \(n\) changes the required fiber weight, not the dimension or the value \(s^2\). ∎</p></div></div>
+<div class="prop"><strong>Problem 4 — identify a string failure.</strong><p>A proposed charge and pole have \(qg=\hbar c/4\). What phase does the charged state acquire when the string is moved once around the source, and is the string unobservable?</p><div class="proof"><p>The overlap parameter is \(2qg/(\hbar c)=1/2\). The transition phase after φ changes by \(2\pi\) is multiplied by \(e^{i2\pi(1/2)}=-1\). It is not single-valued as a function on the overlap circle. Under the assumptions of this chapter, the two string choices therefore do not define one global charged state; the string cannot be removed as an unobservable gauge choice. The calculation diagnoses inconsistency of this proposed pair with the single-valued phase assumption; it does not forbid other theories with different configuration spaces or additional structure. ∎</p></div></div>
+
+<h2 id="notation">47.11 Notation and exact scope</h2>
+<p>Every monopole statement in this chapter is conditional on the field model \(\mathbf B=g\mathbf r/r^3\), an electric test charge \(q\), Gaussian units, and the ordinary complex quantum phase with period \(2\pi\). We prove the phase consistency condition and construct the corresponding line bundle on \(S^2\). We do not assume a magnetic monopole has been observed.</p>
+<p>The sphere surrounding the source captures the topology of \(\mathbb R^3\setminus\{0\}\), which deformation retracts onto \(S^2\). The bundle calculation here is for one Abelian \(U(1)\) charge sector. Non-Abelian transition functions, dyons with independent electric and magnetic charges, the Dirac–Schwinger–Zwanziger pairing, grand-unified monopoles, monopole harmonics as a complete function basis, and field-theoretic monopole creation operators require additional assumptions and proofs; none is used to establish \(47.10\). The angular-momentum section proves the conserved operator algebra and a necessary rotation-representation selection rule for the stated spinless charge–monopole model.</p>
+<p>Dirac’s local wavefunction argument assumes a quantum wave amplitude and quantization rules but does not begin with a modern bundle. The global line-bundle and Chern-number language is the later mathematical reconstruction. Equation \(47.14\) computes the relevant integer in this model; it is not a proof of arbitrary bundle classification. Wu and Yang’s article abstract explicitly connects global gauge fields to principal-bundle connections, while the article’s full page images were not accessible in this review route.</p>
+
+<h2 id="sources">47.12 Sources and page-level access record</h2>
+<ol>
+<li id="ref-dirac1931">P. A. M. Dirac, “Quantised Singularities in the Electromagnetic Field,” <i>Proceedings of the Royal Society of London A</i> 133, no. 821 (1 September 1931), 60–72, DOI <a href="https://doi.org/10.1098/rspa.1931.0130">10.1098/rspa.1931.0130</a>. The McGill PDF and its 13 rendered pages are a modern retypeset transcript, not original journal-page images. Its page sequence was inspected as a transcription, but is not used as original page numbering. For specific original locators, the Westlake PDF text layer reports §2 and Weyl/Iwanenko–Fock on p. 66, the nodal-line argument on pp. 66–68, and the flux condition on p. 68; these text-layer locations were not verified against page images. A reproduced first-page heading in Vanhove slides, p. 6, reads May 29; Westlake OCR reports May 28. Original-page image collation remains open. Title, publication details and DOI are supported by Royal Society/JSTOR metadata.</li>
+<li id="ref-dirac1948">P. A. M. Dirac, “The Theory of Magnetic Poles,” <i>Physical Review</i> 74, no. 7 (1 October 1948), 817–830, DOI <a href="https://doi.org/10.1103/PhysRev.74.817">10.1103/PhysRev.74.817</a>. Inspected original-page images: printed pp. 817–830. The scan used is `book/research/ch47-dirac1948.pdf` (public mirror); renders are `book/research/ch47-dirac1948-page-01.png` through `...-page-14.png`. First-page metadata/abstract: p. 817. Classical field and particle equations: pp. 818–819. String sheets and potential: pp. 819–821. Action and Hamiltonian formulation: pp. 821–827. Quantization and deformation condition: pp. 828–829. Discussion and remaining self-field difficulty: p. 830. APS’s publisher PDF endpoint returned HTTP 403; no access control was circumvented. The bibliographic metadata and receipt date were checked on the APS publisher record.</li>
+<li id="ref-wuyang1975">T. T. Wu and C. N. Yang, “Concept of Nonintegrable Phase Factors and Global Formulation of Gauge Fields,” <i>Physical Review D</i> 12, no. 12 (15 December 1975), 3845–3857, DOI <a href="https://doi.org/10.1103/PhysRevD.12.3845">10.1103/PhysRevD.12.3845</a>. APS publisher metadata and abstract were inspected; its record states received 8 September 1975 and summarizes the monopole and principal-bundle connection. The publisher’s full text requires authorization. A public indexed PDF mirror was found, but direct retrieval timed out; no local PDF, page images, or hash were produced. Accordingly, only metadata and abstract-level claims are attributed to this paper here.</li>
+<li id="ref-wuyang1976harmonics">T. T. Wu and C. N. Yang, “Dirac monopole without strings: Monopole harmonics,” <i>Nuclear Physics B</i> 107, no. 3, 365–380 (17 May 1976), DOI <a href="https://doi.org/10.1016/0550-3213(76)90143-7">10.1016/0550-3213(76)90143-7</a>. Publisher metadata gives publication date and pages; the indexed abstract text gives receipt 17 February 1976 and summarizes the section/eigensection claims. A Westlake-hosted PDF page-text index is accessible, but direct retrieval returned HTTP 403; no original page images, local file or hash are available here. No page-specific equation claim is made.</li>
+<li id="ref-wuyang1976classical">T. T. Wu and C. N. Yang, “Dirac’s monopole without strings: Classical Lagrangian theory,” <i>Physical Review D</i> 14, 437–445 (15 July 1976), DOI <a href="https://doi.org/10.1103/PhysRevD.14.437">10.1103/PhysRevD.14.437</a>. APS states received 16 March 1976 and its abstract describes a multiple-valued classical action and string-free formalism. Full text requires authorization; no original interior pages were inspected.</li>
+</ol>
+<p class="small">The local acquisition, SHA-256 values, exact access attempts, source-image page map, equation/claim ledger, and outstanding source tasks are recorded in <a href="../research/ch47-source-ledger.json">the C47 source ledger</a>. No personal correspondence or private recollection was inspected; citations and coauthorship are not used as evidence of friendship, mentorship, or personal influence.</p>
+
+
+<!-- CHAPTER-NAV:bottom:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, end"><a rel="prev" href="ch46.html">Previous · Chapter 46: Renormalization, Pauli–Villars and the scale of a quantum theory</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-next" rel="next" href="ch48.html">Next · Chapter 48: Yang and Mills: local internal symmetry becomes dynamics</a><div class="chapter-nav-supplements"><a href="ch47-s01.html">Supplement · 47 supplement · Monopole harmonics</a></div></nav>
+<!-- CHAPTER-NAV:bottom:END -->
+</main></body></html>

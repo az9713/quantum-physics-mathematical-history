@@ -1,0 +1,123 @@
+{
+  "chapter": "46",
+  "status": "author draft; independent mathematics and historical reviews pending",
+  "claims": [
+    {
+      "id": "H46-01",
+      "claim": "Two Pauli-Villars moment conditions cancel the leading and next ultraviolet terms in the selected one-loop fermion vacuum-polarization tensor.",
+      "category": "exact conditional result within a regulated perturbative model",
+      "equations": [
+        "46.1",
+        "46.2"
+      ],
+      "hypotheses": "One Dirac loop, same auxiliary species index on both internal fermion lines, c0=1, sum c_i=0 and sum c_i M_i^2=0.",
+      "source": "Modern reconstruction; PV1949 pp.436-438 contains related discrete mass conditions.",
+      "status": "Independent math review by Terra found no further defect; quadrature offers numerical support only. Browser/print checks and root review remain pending."
+    },
+    {
+      "id": "H46-02",
+      "claim": "The whole-expression one-loop regulator gives a transverse vacuum-polarization tensor.",
+      "category": "exact conditional result within a regulated perturbative model",
+      "equations": [
+        "46.2",
+        "46.3"
+      ],
+      "hypotheses": "Correlated mass sum; absolutely convergent regulated integrand; translation-invariant integration over R4.",
+      "source": "PV1949 pp.437-441 states the whole-expression/factorization issue; modern telescoping Ward contraction derived in chapter.",
+      "status": "Independent math review by Terra found no further defect; quadrature offers numerical support only. Browser/print checks and root review remain pending."
+    },
+    {
+      "id": "H46-03",
+      "claim": "The subtracted one-loop scalar polarization has a regulator-independent finite limit at fixed Euclidean momenta.",
+      "category": "exact conditional result within a regulated perturbative model",
+      "equations": [
+        "46.5",
+        "46.6",
+        "46.7"
+      ],
+      "hypotheses": "Q,Q0,m fixed; regulator masses tend to infinity; weights satisfy the two moment conditions.",
+      "source": "Modern loop reconstruction and uniform endpoint bound.",
+      "status": "Independent math review by Terra found no further defect; quadrature offers numerical support only. Browser/print checks and root review remain pending."
+    },
+    {
+      "id": "H46-04",
+      "claim": "The one-electron threshold derivative interpolates from quadratic decoupling to the high-energy slope 2 alpha/(3 pi).",
+      "category": "exact one-loop result and controlled asymptotics",
+      "equations": [
+        "46.8",
+        "46.9",
+        "46.10"
+      ],
+      "hypotheses": "m>0; one-loop subtracted polarization; Q/m low/high regimes.",
+      "source": "Derived from equation 46.7 by justified differentiation, uniform low-Q expansion, and dominated convergence at high Q.",
+      "status": "Independent math review by Terra found no further defect; quadrature offers numerical support only. Browser/print checks and root review remain pending."
+    },
+    {
+      "id": "H46-05",
+      "claim": "One active Dirac species has beta(alpha)=2 alpha^2/(3 pi)+O(alpha^3) in the stated momentum-subtraction convention at scales above threshold.",
+      "category": "formal perturbative result",
+      "equations": [
+        "46.11"
+      ],
+      "hypotheses": "One-loop truncation; Q much larger than m; coupling defined by the stated transverse two-point subtraction.",
+      "source": "Follows from H46-04; full Callan-Symanzik system is not derived.",
+      "status": "Independent math review by Terra found no further defect; quadrature offers numerical support only. Browser/print checks and root review remain pending."
+    },
+    {
+      "id": "H46-06",
+      "claim": "The pole in the one-loop leading-log solution is a breakdown marker of the approximation, not proof of a physical singularity.",
+      "category": "exact solution of a truncated model equation; interpretation boundary",
+      "equations": [
+        "46.12"
+      ],
+      "hypotheses": "Solve only d alpha/d log Q=b alpha^2 with constant one-loop b.",
+      "source": "Elementary integration; chapter states nonperturbative limitation.",
+      "status": "Independent math review by Terra found no further defect; quadrature offers numerical support only. Browser/print checks and root review remain pending."
+    },
+    {
+      "id": "H46-07",
+      "claim": "Pauli and Villars distinguished formalistic auxiliary masses and realistic auxiliary particles and emphasized whole-expression regularization for vacuum polarization.",
+      "category": "historical claim",
+      "equations": [],
+      "hypotheses": "Claims restricted to wording and passages in their 1949 paper.",
+      "source": "PV1949 pp.434-442; publisher text layer, precise section map in source ledger; page images not inspected.",
+      "status": "Primary text read; historical review pending; visual source audit incomplete."
+    },
+    {
+      "id": "H46-08",
+      "claim": "Bloch-Nordsieck infrared radiation and the ultraviolet divergence treated here are different limiting problems.",
+      "category": "historical and conceptual distinction",
+      "equations": [],
+      "hypotheses": "Only scoped to the named 1937 topic and the present UV loop.",
+      "source": "Bloch-Nordsieck bibliographic record/abstract; original pages not read.",
+      "status": "Bibliographic identification only; source check needed."
+    },
+    {
+      "id": "H46-09",
+      "claim": "For the discrete signed mass spectrum, the PV moment conditions are equivalent to R(0)=R′(0)=0 for its Fourier regulator; the separate removal condition implies decoupling whenever |M^2 F(M^2)| is uniformly bounded.",
+      "category": "conditional mathematical result reconstructed from the 1949 prescription",
+      "equations": [],
+      "hypotheses": "Discrete spectrum with finite moments; for decoupling, sup_i |M_i^2 F(M_i^2)| is bounded and sum_i' |c_i|/M_i^2 tends to zero.",
+      "source": "PV1949 §2, equations (6)-(11), publisher text layer.",
+      "status": "Independent text and algebra review by Terra supports the moment/removal argument; original-page image collation remains open."
+    },
+    {
+      "id": "H46-10",
+      "claim": "A time-dependent unitary transformation changes both the Hamiltonian and observables by conjugation; the successive-transformation method is formal order-by-order perturbation theory.",
+      "category": "operator identity and perturbative method",
+      "equations": [],
+      "hypotheses": "Unitary U(t) differentiable on the chosen common domain; perturbative expansion is formal and truncated by order.",
+      "source": "PV1949 §3, equations (17)-(22), publisher text layer.",
+      "status": "Independent check corrected the first-order generator equation; formal perturbative scope and source-image limitation retained."
+    },
+    {
+      "id": "H46-11",
+      "claim": "Pauli and Villars obtain Delta g=alpha/pi from the properly regulated full current; dropping the regulator from an apparently convergent I2 component first changes the intermediate value and fails to reproduce that result.",
+      "category": "historical one-loop calculation and order-of-operations result",
+      "equations": [],
+      "hypotheses": "PV1949 §5 extra-mass regulator convention, not C46 §46.2 physical propagator mass labels; text-layer formulas as printed/extracted.",
+      "source": "PV1949 §5 equations (50)-(62), additional remarks A-C, publisher text layer.",
+      "status": "The source-reported result and order-of-operations point are recorded, but the text-extracted Eq. (58) does not reproduce its adjacent unregulated I2 value under the extra-mass convention; original-image collation and independent derivation are required."
+    }
+  ]
+}

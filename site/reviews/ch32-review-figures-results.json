@@ -1,0 +1,176 @@
+{
+  "sha256": "402ecce8422ba94133443b1d9b9ffe7a7bbaf674d3f3892b20a53f566a07a639",
+  "data_checks": {
+    "star levels 8": 1.9984014443252818e-15,
+    "star weights 8": 1.0824674490095276e-15,
+    "finite density 8": 4.96269692007445e-14,
+    "star levels 64": 1.4432899320127035e-15,
+    "star weights 64": 7.216449660063518e-16,
+    "finite density 64": 3.885780586188048e-14,
+    "continuum density": 0.0,
+    "exterior poles": 2.4447111002245947e-13,
+    "exterior weights": 7.648465194520782e-13,
+    "continuum CDF including atoms": 1.5296652833285407e-12,
+    "HF x": 0.0,
+    "HF y": 0.0,
+    "HF roots": 8.572170751008912e-13,
+    "local gap": 5.551115123125783e-17,
+    "local second": 0.0,
+    "local bound": 0.0,
+    "Kondo singlet probabilities": 2.4424906541753444e-15,
+    "Kondo lower bound": 0.0,
+    "thermal integral": 2.3793411685346655e-11,
+    "flow 0.04": 0.0,
+    "flow 0.07": 0.0,
+    "flow 0.1": 0.0,
+    "overlap amplitude high precision": 1.2534417948018017e-13,
+    "overlap logarithmic remainder": 4.607679939380537e-13,
+    "finite chain hopping": 2.220446049250313e-16
+  },
+  "svg_checks": [
+    {
+      "figure": "hf",
+      "axes": 1,
+      "vertices": 92,
+      "pixel_error": 7.27045146254757e-07
+    },
+    {
+      "figure": "hf",
+      "axes": 2,
+      "vertices": 40,
+      "pixel_error": 8.43877529515663e-07
+    },
+    {
+      "figure": "hf",
+      "axes": 2,
+      "vertices": 40,
+      "pixel_error": 8.438775221589888e-07
+    },
+    {
+      "figure": "local",
+      "axes": 1,
+      "vertices": 37,
+      "pixel_error": 7.350506217722446e-07
+    },
+    {
+      "figure": "local",
+      "axes": 1,
+      "vertices": 45,
+      "pixel_error": 7.40475651831162e-07
+    },
+    {
+      "figure": "local",
+      "axes": 2,
+      "vertices": 8,
+      "pixel_error": 5.647601427871516e-07
+    },
+    {
+      "figure": "local",
+      "axes": 2,
+      "vertices": 31,
+      "pixel_error": 7.86030398333908e-07
+    },
+    {
+      "figure": "scaling",
+      "axes": 2,
+      "vertices": 43,
+      "pixel_error": 8.229301832542129e-07
+    },
+    {
+      "figure": "scaling",
+      "axes": 2,
+      "vertices": 31,
+      "pixel_error": 7.885960914005186e-07
+    },
+    {
+      "figure": "scaling",
+      "axes": 2,
+      "vertices": 22,
+      "pixel_error": 7.590921867555389e-07
+    },
+    {
+      "figure": "spectral",
+      "axes": 1,
+      "vertices": 350,
+      "pixel_error": 7.365669331949568e-07
+    },
+    {
+      "figure": "spectral",
+      "axes": 1,
+      "vertices": 314,
+      "pixel_error": 7.570516877126874e-07
+    },
+    {
+      "figure": "spectral",
+      "axes": 1,
+      "vertices": 116,
+      "pixel_error": 7.31988838753029e-07
+    },
+    {
+      "figure": "spectral",
+      "axes": 2,
+      "vertices": 133,
+      "pixel_error": 7.170301041063287e-07
+    },
+    {
+      "figure": "spectral",
+      "axes": 2,
+      "vertices": 26,
+      "pixel_error": 7.981568260124203e-07
+    },
+    {
+      "figure": "scaling",
+      "axes": 1,
+      "vertices": 10,
+      "pixel_error": 7.130260075658689e-07
+    },
+    {
+      "figure": "scaling",
+      "axes": 1,
+      "vertices": 3,
+      "pixel_error": 2.7272753300167096e-07
+    },
+    {
+      "figure": "orthogonality",
+      "axes": 1,
+      "vertices": 125,
+      "pixel_error": 6.635492914668767e-07
+    },
+    {
+      "figure": "orthogonality",
+      "axes": 1,
+      "vertices": 125,
+      "pixel_error": 6.845166300562238e-07
+    },
+    {
+      "figure": "orthogonality",
+      "axes": 2,
+      "vertices": 125,
+      "pixel_error": 7.000684045533424e-07
+    },
+    {
+      "figure": "orthogonality",
+      "axes": 2,
+      "vertices": 125,
+      "pixel_error": 6.663228265943685e-07
+    },
+    {
+      "figure": "chain",
+      "axes": 1,
+      "vertices": 12,
+      "pixel_error": 8.026554619831983e-07
+    },
+    {
+      "figure": "chain",
+      "axes": 1,
+      "vertices": 12,
+      "pixel_error": 7.802532250603964e-07
+    },
+    {
+      "figure": "chain",
+      "axes": 2,
+      "vertices": 24,
+      "pixel_error": 7.565143732277371e-07
+    }
+  ]
+}

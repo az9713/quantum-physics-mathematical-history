@@ -1,0 +1,149 @@
+{
+  "chapter": "C61",
+  "title": "Quantum consistency of broken gauge theories",
+  "author": "Luna",
+  "status": "author_candidate_for_independent_chapter_review_not_accepted",
+  "updated_utc": "2026-12-09",
+  "candidate": {
+    "path": "book/chapters/ch61.html",
+    "sha256": "3ab52748447368c81738b1ebfd4df86c30dd4c4bfb1c4825f8941cb59666112b",
+    "prior_author_candidate_sha256": "b3d6f0344d63d002e8454523f1cd158f99ce030c019871ffa42dc457eb6b6c0b",
+    "change_since_prior": "Integrated the bounded compact-positive-xi split-line graphwise B12 result after Terra36/Terra44 interface review; moved equation (61.39) before the compact-xi section to preserve tag order and split the b-contact identity across lines so its tag prints within the page.",
+    "bytes": 86561
+  },
+  "coverage": {
+    "main_sections": 11,
+    "numbered_equations": 57,
+    "complete_solutions": 6,
+    "quantitative_figures": 1,
+    "sources_in_source_ledger": 24
+  },
+  "proved_or_derived_within_scope": [
+    "classical broken SU(2) mass and mixing expansion",
+    "finite-Rxi quadratic inversion and local Faddeev-Popov determinant",
+    "classical BRST nilpotence and gauge-fixing fermion identity",
+    "Slavnov functional identity under invariant measure/regulator assumption",
+    "single-selected-leg tree Ward relation under BRST-cohomology, invariant-measure, tadpole and generic-momentum hypotheses",
+    "exact global O(4) tree amplitude in Cartesian and polar parameterizations",
+    "high-energy scalar coupled-channel eigenvalues and necessary tree partial-wave criterion",
+    "superficial graph-counting identity D=4-E-sum(delta_v)",
+    "conditional order-by-order ST-restoration induction from explicit locality/QAP/cohomology assumptions",
+    "finite-energy multi-leg connected-tree equivalence identity in xi=1 under the stated BRST/LSZ and generic-pole assumptions",
+    "connected-tree composite-insertion pole lemma for nonlinear BRST variations and explicit auxiliary-B contact/LSZ analysis",
+    "absolute O(M/Q) multi-leg high-energy remainder under uniform hard, nonexceptional kinematics and bounded non-longitudinal external polarizations"
+  ],
+  "open_obligations": [
+    "general-xi and loop-level equivalence theorem, including unequal Goldstone/vector poles and finite equivalence factors",
+    "model-specific BRST cohomology/anomaly-restoration classification or fully inspected theorem mapping",
+    "full original-page reconstruction for listed Higgs, GHK, Weinberg, Salam-Ward, Salam, Faddeev-Popov, Veltman, BRS76 and LQT sources",
+    "equivalence of the exact B12 forest prescription to conventional BPHZ schemes; QAP; model-specific source-extended ghost-number-one anomaly/cohomology and ghost-number-zero stability classification; general-xi/loop equivalence and full original-source collation"
+  ],
+  "evidence": {
+    "browser_check": "book/research/ch61-browser-check.json",
+    "browser_check_sha256": "6415e7f3e2eed8d51ea4e5ec24cd986951a3211e389c6fc5f27bac1baf868f74",
+    "equation_ledger": "book/research/ch61-equation-ledger.json",
+    "equation_ledger_sha256": "59457292c7fd4a0bf8736b630588ca0a6160a5cc4dc03143f4a60edfc36cb0fc",
+    "result_ledger": "book/research/ch61-result-ledger.md",
+    "result_ledger_sha256": "f86469665aa61c988b91915cc87269ebdddc5f0f23143ef1d21a441029064711",
+    "source_ledger": "book/research/ch61-source-ledger.md",
+    "source_ledger_sha256": "8fc1c98ec17de4e06db2ffd2f9ab13ef42375c67d3a27c650f3d382579338710",
+    "figure_manifest": "book/research/ch61-figure-manifest.json",
+    "figure_manifest_sha256": "f12f551d0ebb132059510eb812ba129cfd496e37f90d862327e11ae1f2abe9af",
+    "multileg_proof": "book/research/ch61-multileg-et-proof.md",
+    "multileg_proof_sha256": "a95ced7f6f559096f56f7ed8b632754db897dcf17bf40bcfe744c11803b379d8",
+    "author_print_pdf": "book/research/ch61-author-print.pdf",
+    "author_print_pdf_sha256": "ddc060fa2e73cf60ca308a1dd2facf977eed03f6b609ec1a9bc846f07aef68f2",
+    "st_counterterm_note": "book/research/ch61-st-counterterm-component.md",
+    "st_counterterm_note_sha256": "db1b4cbe7230dc713c512ee389044e4dbab282d093f04f3ccddf8c7537ece860",
+    "st_counterterm_review": "book/reviews/ch61-st-counterterm-terra-review.md",
+    "st_counterterm_review_sha256": "9ba160ec2830ad20ce554e5af59de272a7b25ed6a80c6f79447df96cae67959e",
+    "predecessor_snapshot": "book/research/ch61-st-counterterm-predecessor.html",
+    "predecessor_snapshot_sha256": "fc4fd1d30adec92f26fb438bccc6bb4d12fb3b82805b507748339b9b57c671f8",
+    "integration_diff": "book/research/ch61-st-counterterm-integration.diff",
+    "integration_diff_sha256": "0de7bdeeac897908cdba5fa784b403595f339425d66faf5c524a8f5617eefa13",
+    "historical_predecessor": "book/research/ch61-historical-citations-predecessor.html",
+    "historical_predecessor_sha256": "a06b111c1f5e0c1fc96056010d8117a1599db72c3ef2c7810190412f2cfa43a2",
+    "historical_diff": "book/research/ch61-historical-citations.diff",
+    "historical_diff_sha256": "89c0390dfd6252dda9d63b9f6d9a168b9934e2ab9d026353624ec5de6f436e7f",
+    "xi1_b12_reduction_note": "book/research/ch61-xi1-b12-reduction.md",
+    "xi1_b12_reduction_note_sha256": "4f5fd37a34334c149fe6b8a6d38793c83b79420d628eff06a9da1dd488d7ced0",
+    "xi1_b12_target_companion_sha256": "cdeca89533685a833c6390754c8a4e9cd6f00c1af2a1e2c67b09e5ea1ff3acb6",
+    "xi1_b12_review_status": "research note and integrated B3D6 successor passed bounded Terra36 mathematics/presentation review conditional on exact B12 theorem; no QAP, scheme-equivalence, anomaly, or cohomology closure claimed",
+    "xi1_b12_integration_predecessor": "book/research/ch61-xi1-b12-predecessor-e639.html",
+    "xi1_b12_integration_predecessor_sha256": "e639deb5c5254310ec349ae858ec523b04eebdaaccf6b1cf054f4301f95ff2a3",
+    "xi1_b12_integration_diff": "book/research/ch61-xi1-b12-integration.diff",
+    "xi1_b12_integration_diff_sha256": "441d82f628b85f8cc301eb662e8110182749ba5bf6b890ca9b8c7a23ebb07a13",
+    "grading_fix_predecessor": "book/research/ch61-xi1-b12-successor-43814.html",
+    "grading_fix_predecessor_sha256": "43814c5ba58e32d3f5eb0f7ed05762e12ea4bf4040936eb465a031dc6193974a",
+    "grading_fix_diff": "book/research/ch61-grading-fix.diff",
+    "grading_fix_diff_sha256": "3ec8d8e286b7210be5886ee948ee44585bc5a560905687b8c530708109f4ae97",
+    "compact_xi_b12_note": "book/research/ch61-compact-xi-b12-extension.md",
+    "compact_xi_b12_note_sha256": "643bc723d849898fd0701510ec992492364f80647a72bdb9a0ffac718e9f5f21",
+    "compact_xi_b12_status": "Terra36 and Terra44 passed predecessor D240 conditionally; current successor 643bc7 narrows conclusion to fixed connected 1PI graphs per B12 §29; reviewer confirmation pending. Split-line graphwise scheme only; not integrated or conventional-scheme equivalence.",
+    "compact_xi_note": "book/research/ch61-compact-xi-b12-extension.md",
+    "compact_xi_note_sha256": "643bc723d849898fd0701510ec992492364f80647a72bdb9a0ffac718e9f5f21",
+    "compact_xi_review": "book/reviews/ch61-compact-xi-b12-terra-review.md",
+    "compact_xi_review_sha256": "433e9f5c8aeec28dde5bf8c5177f5fef4abbe90a8a00b0c7cdbd75bb333175df",
+    "compact_xi_interface_review": "book/reviews/ch61-compact-xi-b12-terra-audit.md",
+    "compact_xi_interface_review_sha256": "50bee738a4560b0ba27a980eaeef56758e973fc84fed37955ec63e28cf0e31dd",
+    "compact_xi_predecessor": "book/research/ch61-xi-compact-predecessor-b3d6.html",
+    "compact_xi_predecessor_sha256": "b3d6f0344d63d002e8454523f1cd158f99ce030c019871ffa42dc457eb6b6c0b",
+    "compact_xi_integration_diff": "book/research/ch61-compact-xi-integration.diff",
+    "compact_xi_integration_diff_sha256": "bc228a90cb605adfe17d8b27b61eda24d2a25c68cde241be7072d179259c3f41",
+    "compact_xi_b12_target_sha256": "cdeca89533685a833c6390754c8a4e9cd6f00c1af2a1e2c67b09e5ea1ff3acb6"
+  },
+  "independent_review": {
+    "reviewer": "Terra36",
+    "mathematics": "Previously passed bounded ξ=1 connected-tree ET and source-extended ST derivations; ξ=1 B12 graph-reduction integrated pass conditional on exact B12 theorem; compact-positive-ξ note passed bounded Terra36/Terra44 interface review under same theorem. Integrated compact-xi HTML successor review requested/pending. General all-orders QAP, model-specific cohomology/anomaly/stability and scheme equivalence remain open.",
+    "history_sources": "Terra36 bounded historical-credit/citation PASS at exact E639DEB5C5254310EC349AE858EC523B04EEBDAACCF6B1CF054F4301F95FF2A3; report book/reviews/ch61-historical-credit-terra-review.md. Original-page collation gaps remain as scoped.",
+    "presentation": "Author exact-hash rerun on 3ab52748447368c81738b1ebfd4df86c30dd4c4bfb1c4825f8941cb59666112b: 1440/390 zero document overflow; 621 MathJax containers, zero errors/raw delimiters; no broken images, local links, duplicate IDs or page errors. All six solutions print in 28-page A4 with mixed details restored, zero off-page text. Equation tags 61.1–61.43 are ordered. Actual pages 18–19 were visually inspected, including the multiline (61.42), (61.43), and conditional statement; Terra36 integrated rerun pending."
+  },
+  "review_boundary": "Current exact candidate 3ab52748447368c81738b1ebfd4df86c30dd4c4bfb1c4825f8941cb59666112b integrates the bounded compact-positive-ξ split-line graphwise B12 extension after independent note/interface review. Author browser and A4 checks pass. The compact conclusion is restricted to fixed connected 1PI graphs and B12’s stated fixed-original-α, common-cutoff forest convention after independent cuts on split denominators; it does not establish equivalence to an unsplit/conventional BPHZ prescription. General-ξ/loop ET, QAP, source-extended cohomology/anomaly/stability and remaining original-page source collation stay open.",
+  "history": [
+    {
+      "sha256": "e544f4e6429833203a36f321a31634eb3a126103c099ed41962ee579424e8876",
+      "note": "Candidate before correcting the front-page status line and repeating all checks."
+    },
+    {
+      "sha256": "8401e9c161a41d7584c43cff9872a7c510803f45e4709010a235bb5718f76530",
+      "note": "Prior held author candidate before A4 reflow of equations (61.5) and (61.12)."
+    },
+    {
+      "sha256": "b3d7b2e5a9b568ce581db756105041ff1574a4b2eb6f7a634d201b7aabd71c3c",
+      "note": "Successor author candidate with reflowed A4 equations and exact-hash 1440/390/MathJax/print checks; PDF pages 2 and 4 visually inspected for equation-tag clipping."
+    },
+    {
+      "sha256": "a96bffadccda21fcd14de3cb5d0ae5f35f1dedf8eda3fd447190a6552046e79f",
+      "note": "Integrated independently checked bounded multi-leg xi=1 tree proof; exact chapter browser/print and Terra36 successor review pending."
+    },
+    {
+      "sha256": "fc4fd1d30adec92f26fb438bccc6bb4d12fb3b82805b507748339b9b57c671f8",
+      "note": "Reflowed three long tagged displays after visual A4 review; reran author exact-byte presentation checks and visually inspected the regenerated pages."
+    },
+    {
+      "sha256": "a06b111c1f5e0c1fc96056010d8117a1599db72c3ef2c7810190412f2cfa43a2",
+      "note": "Integrated independently checked source-extended Slavnov/nilpotency and bounded F^2 closure proof; explicit H0 stability assumption retained; exact author browser/print checks and Terra36 integrated chapter review passed."
+    },
+    {
+      "sha256": "382b5b9cc9a3b83cd4a75e3319a90b1ed62d151dab318b2aed97557ad8f73c91",
+      "note": "Added bounded Taylor/Slavnov, Zinn-Justin, BRS/Tyutin and BV source citations; explicitly limited the classical bracket claim and reran exact browser/print checks. Exact predecessor A06 reconstructed and delta saved."
+    },
+    {
+      "sha256": "e639deb5c5254310ec349ae858ec523b04eebdaaccf6b1cf054f4301f95ff2a3",
+      "note": "Held exact historical-credit candidate. Terra36 source/history recheck passed; exact author 1440/390/MathJax/links/mixed-details/25-page A4 checks rerun. Qualification retains original-page and all-orders obligations."
+    },
+    {
+      "sha256": "43814c5ba58e32d3f5eb0f7ed05762e12ea4bf4040936eb465a031dc6193974a",
+      "note": "Integrated Terra36/Terra44 bounded-reviewed ξ=1 model-to-B12 graphwise convergence proof and explicit cohomology-versus-graph dimension conversion; exact author browser/print checks pass, integrated Terra36 successor review pending."
+    },
+    {
+      "sha256": "b3d6f0344d63d002e8454523f1cd158f99ce030c019871ffa42dc457eb6b6c0b",
+      "note": "Corrected the grading of the ghost-number-zero counterterm Xi_n versus its ghost-number-one breaking Delta_n after Terra36 integrated review; exact author browser/print checks rerun and Terra36 bounded integrated math/presentation PASS conditional on B12 recorded."
+    },
+    {
+      "sha256": "3ab52748447368c81738b1ebfd4df86c30dd4c4bfb1c4825f8941cb59666112b",
+      "note": "Integrated compact-positive-xi split-line B12 graphwise extension; equation tags ordered through 61.43 and equation 61.42 reflowed for print."
+    }
+  ],
+  "compact_xi_b12_status": "Integrated bounded graphwise extension; Terra36 mathematics and Terra44 interface PASS on the compact note under B12 exact hypotheses. Integrated HTML awaits Terra36 exact-hash chapter recheck. Applies only to fixed connected 1PI graphs in the explicitly defined split-line forest scheme; no unsplit/conventional BPHZ equivalence, QAP, ST, anomaly, cohomology or stability theorem is claimed."
+}

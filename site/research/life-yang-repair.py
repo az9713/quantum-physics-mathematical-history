@@ -1,0 +1,12 @@
+from pathlib import Path
+p=Path('book/lives/yang.html')
+s=p.read_text(encoding='utf-8-sig')
+s=s.replace('while retaining the earlier passport-derived date as a documented discrepancy rather than silently correcting it.','while retaining the earlier published date as a documented discrepancy rather than silently correcting it.')
+s=s.replace('Yang’s 1957 Nobel banquet speech described him as a product of both Chinese and Western cultures and expressed pride in his Chinese heritage alongside devotion to modern science. The speech is a contemporary public statement, not a full map of a changing private identity.','A passage from Yang’s 1957 Nobel banquet speech, reproduced in his 2010-amended chronology, describes him as a product of both Chinese and Western cultures and expresses pride in his Chinese heritage alongside devotion to modern science. It is a contemporary public statement, not a full map of a changing private identity.')
+s=s.replace('byline order is a verifiable publication fact, not enough evidence to infer who initiated a line of thought or how the collaborators divided the work. <a href="#s-parity">','byline order is a verifiable publication fact, not enough evidence to infer who initiated a line of thought or how the collaborators divided the work. <a href="#s-chronology">[Yang-amended chronology, p. 3]</a> <a href="#s-parity">')
+s=s.replace('web page displayed as 5 May 1962, while its URL points to a 12 May issue.','web page displays 5 May 1962, while its URL is keyed to 12 May.')
+p.write_text(s,encoding='utf-8')
+p=Path('book/research/life-yang-restart-checkpoint.md')
+p.write_text(p.read_text(encoding='utf-8-sig').replace('passport-era mismatch','date discrepancy'),encoding='utf-8')
+p=Path('book/research/life-yang-source-ledger.json')
+p.write_text(p.read_text(encoding='utf-8-sig').replace('which it reproduces from the passport-era record.',''),encoding='utf-8')

@@ -1,0 +1,13 @@
+{
+  "manuscript_sha256": "402ecce8422ba94133443b1d9b9ffe7a7bbaf674d3f3892b20a53f566a07a639",
+  "controlling_anchor": "notation",
+  "conventions": {
+    "spin": "dimensionless S,s=Pauli/2; positive J AF",
+    "DOS": "rho per spin per original local channel, held fixed under shell elimination",
+    "beta": "g=rho J, dg/dell=g²; j=J/2 gives d(rho j)/dell=2(rho j)²",
+    "resistivity": "varrho distinct from DOSrho",
+    "time": "physical real time useshbar; imaginary time in32.12 has inverse-energy units",
+    "resolution": "eta imposed, distinct from continuumGamma",
+    "orthogonality": "F_N amplitude, squared exponentdoubles; spinless ring/twoedges"
+  }
+}

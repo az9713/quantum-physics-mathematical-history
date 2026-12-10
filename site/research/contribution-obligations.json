@@ -1,0 +1,709 @@
+{
+  "status": "Explicit unfinished obligations; not a complete corpus audit",
+  "items": [
+    {
+      "id": "C06-O01",
+      "origin": "Bohr1913 PartII",
+      "task": "Derive original general inter-ring perpendicular-stability coefficients, beyond authored single-ring Fourier Hessian.",
+      "destination": "C06 supplement",
+      "status": "delivered with bounded current-chapter reviews; exact scope and remaining corpus limits below",
+      "source_ledger": "research/ch06-remaining-corpus-work.md",
+      "earlier_status": "unwritten",
+      "current_delivery_reconciliation": {
+        "path": "chapters/ch06-s01.html",
+        "html_sha256": "ba592f32dd021b630288bd2d8a8d422f2189180af9d37dd1ee8cb2a8b4e0615c",
+        "review_version_binding": {
+          "raw_sha256": "ba592f32dd021b630288bd2d8a8d422f2189180af9d37dd1ee8cb2a8b4e0615c",
+          "review_hash_candidates": [
+            "ba592f32dd021b630288bd2d8a8d422f2189180af9d37dd1ee8cb2a8b4e0615c",
+            "f29f38f7c01e818c75abd9d7a599b4b3991c3af5e2bb1ed2dbd20214077df321"
+          ],
+          "navigation_stripped_sha256": "f29f38f7c01e818c75abd9d7a599b4b3991c3af5e2bb1ed2dbd20214077df321",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "anchors": [
+          "rings"
+        ],
+        "hash_bearing_review_reports": [
+          "reviews/ch06-s01-mathematics-luna.md"
+        ],
+        "resolution": "Original averaged inter-ring perpendicular coefficient, zero-centroid/centroid decomposition and collective stability matrix delivered and independently reviewed; this retains the averaged-ring model and distinct-radii assumptions rather than claiming exact atomic stability.",
+        "whole_original_corpus_closed": false,
+        "reconciliation_review": "Root evidence reconciliation; independent ledger-level recheck requested separately"
+      }
+    },
+    {
+      "id": "C06-O02",
+      "origin": "Bohr1913 PartIIIp867",
+      "task": "Reconstruct unequal-charge/asymmetric molecular configurations; do not treat symmetric H2 calculation as full coverage.",
+      "destination": "C06 supplement",
+      "status": "delivered with bounded current-chapter reviews; exact scope and remaining corpus limits below",
+      "source_ledger": "research/ch06-remaining-corpus-work.md",
+      "earlier_status": "unwritten",
+      "current_delivery_reconciliation": {
+        "path": "chapters/ch06-s01.html",
+        "html_sha256": "ba592f32dd021b630288bd2d8a8d422f2189180af9d37dd1ee8cb2a8b4e0615c",
+        "review_version_binding": {
+          "raw_sha256": "ba592f32dd021b630288bd2d8a8d422f2189180af9d37dd1ee8cb2a8b4e0615c",
+          "review_hash_candidates": [
+            "ba592f32dd021b630288bd2d8a8d422f2189180af9d37dd1ee8cb2a8b4e0615c",
+            "f29f38f7c01e818c75abd9d7a599b4b3991c3af5e2bb1ed2dbd20214077df321"
+          ],
+          "navigation_stripped_sha256": "f29f38f7c01e818c75abd9d7a599b4b3991c3af5e2bb1ed2dbd20214077df321",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "anchors": [
+          "molecule"
+        ],
+        "hash_bearing_review_reports": [
+          "reviews/ch06-s01-mathematics-luna.md"
+        ],
+        "resolution": "Unequal-charge stationary equations, coupled constrained Hessian, source numerical configuration and local relaxed-curvature test delivered and independently reviewed; no global molecular configuration classification or exact quantum molecule is inferred.",
+        "whole_original_corpus_closed": false,
+        "reconciliation_review": "Root evidence reconciliation; independent ledger-level recheck requested separately"
+      }
+    },
+    {
+      "id": "C09-O01",
+      "origin": "deBroglie1926 precursor/1927Solvay/1952return",
+      "task": "Full original many-particle guidance, equilibrium, measurement/double-solution corpus, with actual proof status and uniqueness limitations.",
+      "destination": "C24 expanded sections",
+      "status": "delivered with bounded current-chapter reviews; exact scope and remaining corpus limits below",
+      "source_ledger": "research/ch09-plan.json",
+      "earlier_status": "unwritten",
+      "current_delivery_reconciliation": {
+        "path": "chapters/ch24.html",
+        "html_sha256": "a1f1add84bd9bcaeca45484128f43300e99f72220efcd44d4ed6a04aa02dd453",
+        "review_version_binding": {
+          "raw_sha256": "a1f1add84bd9bcaeca45484128f43300e99f72220efcd44d4ed6a04aa02dd453",
+          "review_hash_candidates": [
+            "a1f1add84bd9bcaeca45484128f43300e99f72220efcd44d4ed6a04aa02dd453",
+            "36a078122fed76a8dc96f89fb5ff104324f13519592f638890775676c0db54e0"
+          ],
+          "navigation_stripped_sha256": "36a078122fed76a8dc96f89fb5ff104324f13519592f638890775676c0db54e0",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "anchors": [
+          "equivariance"
+        ],
+        "hash_bearing_review_reports": [
+          "reviews/ch24-history.md",
+          "reviews/ch24-mathematics.md"
+        ],
+        "resolution": "Many-particle guidance, conditional waves, equivariance, explicit pointer trajectories and original de Broglie/Bohm comparison are written and bounded reviewed. This does not establish a unique guidance theory, general double-solution existence or derivation of the equilibrium postulate.",
+        "whole_original_corpus_closed": false,
+        "reconciliation_review": "Root evidence reconciliation; independent ledger-level recheck requested separately"
+      }
+    },
+    {
+      "id": "C11-S01",
+      "origin": "Kramers1924notes;Kramers–Heisenberg1925;Thomas/Kuhn1925",
+      "task": "Full original collation; classical dispersion/correspondence argument and inelastic two-step amplitudes, polarization, frequencies and domain/causal limits. Distinguish modern derivation and original heuristic.",
+      "destination": "C11 companion supplement; foundational operators/evolution dependencies C12/C13",
+      "status": "S01 and repaired S02 bounded mathematical/history reviews passed; original KH/Thomas/Kuhn/Reiche-Thomas sources inspected and Dirac1927 full original now recovered. Original-to-modern phase/detector normalization and Dirac technical reconstruction in C44 remain open",
+      "source_ledger": "research/ch11-s01-plan.json",
+      "further_manuscript": "chapters/ch11-s02.html",
+      "further_reviewed_hash": "f10d102aeff2f3fc530b4bbcd62ce623259555bfae1c9cf053260dcdc7e437de"
+    },
+    {
+      "id": "C11-O02",
+      "origin": "Heisenberg1925p892",
+      "task": "Seek source-critical explanation of literal printed normalization inconsistency; reproduce actual expressions and independently checked residual meanwhile.",
+      "destination": "C11 source-critical note",
+      "status": "literal_algebra_checked; historical_cause_unresolved",
+      "source_ledger": "research/ch11-plan.json"
+    },
+    {
+      "id": "C13-O01",
+      "origin": "Schrödinger1926PartsI/III",
+      "task": "Full hydrogen and Stark splitting/intensities, including degenerate perturbation proofs.",
+      "destination": "C15 expanded sections",
+      "status": "delivered with bounded current-chapter reviews; exact scope and remaining corpus limits below",
+      "source_ledger": "research/ch13-plan.json",
+      "earlier_status": "unwritten",
+      "current_delivery_reconciliation": {
+        "path": "chapters/ch15.html",
+        "html_sha256": "e2cf9b03fc1a23c85c4ad5bffd221d7326a6a300867c6acdd43e8a5d3bd4749f",
+        "review_version_binding": {
+          "raw_sha256": "e2cf9b03fc1a23c85c4ad5bffd221d7326a6a300867c6acdd43e8a5d3bd4749f",
+          "review_hash_candidates": [
+            "e2cf9b03fc1a23c85c4ad5bffd221d7326a6a300867c6acdd43e8a5d3bd4749f",
+            "c335dfa5543f7f0560b3a1de449b0f28daf5e3462881ff2240936e9cdc472e52"
+          ],
+          "navigation_stripped_sha256": "c335dfa5543f7f0560b3a1de449b0f28daf5e3462881ff2240936e9cdc472e52",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "anchors": [
+          "parabolic",
+          "stark",
+          "intensities"
+        ],
+        "hash_bearing_review_reports": [
+          "reviews/ch15-recheck.md"
+        ],
+        "resolution": "Full scalar Coulomb/Stark and leading intensity treatment delivered; repaired mathematics and technical history passed the separate exact-hash recheck. All-space Stark resonance theory, original errata causes and lifetime corpus remain outside that pass.",
+        "whole_original_corpus_closed": false,
+        "reconciliation_review": "Root evidence reconciliation; independent ledger-level recheck requested separately"
+      }
+    },
+    {
+      "id": "C13-O02",
+      "origin": "Schrödinger1926PartII",
+      "task": "Full rotor and angular separation; no substitution of interval/oscillator as complete coverage.",
+      "destination": "C15 expanded sections",
+      "status": "delivered with bounded current-chapter reviews; exact scope and remaining corpus limits below",
+      "source_ledger": "research/ch13-plan.json",
+      "earlier_status": "unwritten",
+      "current_delivery_reconciliation": {
+        "path": "chapters/ch15.html",
+        "html_sha256": "e2cf9b03fc1a23c85c4ad5bffd221d7326a6a300867c6acdd43e8a5d3bd4749f",
+        "review_version_binding": {
+          "raw_sha256": "e2cf9b03fc1a23c85c4ad5bffd221d7326a6a300867c6acdd43e8a5d3bd4749f",
+          "review_hash_candidates": [
+            "e2cf9b03fc1a23c85c4ad5bffd221d7326a6a300867c6acdd43e8a5d3bd4749f",
+            "c335dfa5543f7f0560b3a1de449b0f28daf5e3462881ff2240936e9cdc472e52"
+          ],
+          "navigation_stripped_sha256": "c335dfa5543f7f0560b3a1de449b0f28daf5e3462881ff2240936e9cdc472e52",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "anchors": [
+          "angular",
+          "rotor"
+        ],
+        "hash_bearing_review_reports": [
+          "reviews/ch15-recheck.md"
+        ],
+        "resolution": "Complete circle/sphere distinction, spherical harmonics and rotor treatment delivered and bounded reviewed in the repaired chapter.",
+        "whole_original_corpus_closed": false,
+        "reconciliation_review": "Root evidence reconciliation; independent ledger-level recheck requested separately"
+      }
+    },
+    {
+      "id": "C13-O03",
+      "origin": "Schrödinger1926PartIV",
+      "task": "Relativistic-magnetic generalization and supporting Klein–Gordon bridge.",
+      "destination": "C20 expanded sections",
+      "status": "delivered with bounded current-chapter reviews; exact scope and remaining corpus limits below",
+      "source_ledger": "research/ch13-plan.json",
+      "earlier_status": "unwritten",
+      "current_delivery_reconciliation": {
+        "path": "chapters/ch20.html",
+        "html_sha256": "22d30050c8f79b2d0a3631aab94d675740da52397b9ecebfe4b66371bb1c6653",
+        "review_version_binding": {
+          "raw_sha256": "22d30050c8f79b2d0a3631aab94d675740da52397b9ecebfe4b66371bb1c6653",
+          "review_hash_candidates": [
+            "22d30050c8f79b2d0a3631aab94d675740da52397b9ecebfe4b66371bb1c6653",
+            "328c804a71da6805de3ad330973781e41d8e57c18334e1e035162a384cdf6a22"
+          ],
+          "navigation_stripped_sha256": "328c804a71da6805de3ad330973781e41d8e57c18334e1e035162a384cdf6a22",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "anchors": [
+          "scalar"
+        ],
+        "hash_bearing_review_reports": [
+          "reviews/ch20-history.md",
+          "reviews/ch20-mathematics.md",
+          "reviews/ch20-terra-current-mathematics.md"
+        ],
+        "resolution": "Relativistic scalar and magnetic bridge delivered with bounded technical/source reviews; full scalar field theory and unrestricted potentials are not inferred.",
+        "whole_original_corpus_closed": false,
+        "reconciliation_review": "Root evidence reconciliation; independent ledger-level recheck requested separately"
+      }
+    },
+    {
+      "id": "C13-O04",
+      "origin": "Schrödinger1926equivalence corpus",
+      "task": "General spectral/domain representation equivalence with precise assumptions; distinguish unitary equivalence from unrestricted formal transforms.",
+      "destination": "C14/C17 expanded sections",
+      "status": "delivered with bounded current-chapter reviews; exact scope and remaining corpus limits below",
+      "source_ledger": "research/ch13-plan.json",
+      "earlier_status": "unwritten",
+      "current_delivery_reconciliation": {
+        "path": "chapters/ch14.html",
+        "html_sha256": "9d96ef4c83fc0bdd734771ad5edfe539bee7bc31a321616730b977f27f981535",
+        "review_version_binding": {
+          "raw_sha256": "9d96ef4c83fc0bdd734771ad5edfe539bee7bc31a321616730b977f27f981535",
+          "review_hash_candidates": [
+            "9d96ef4c83fc0bdd734771ad5edfe539bee7bc31a321616730b977f27f981535",
+            "0d8e0d44187be9f90a0f351a5293059a897565149642efd83d911ab7887b6a45"
+          ],
+          "navigation_stripped_sha256": "0d8e0d44187be9f90a0f351a5293059a897565149642efd83d911ab7887b6a45",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "anchors": [
+          "spectral-theorem",
+          "evolution",
+          "representations"
+        ],
+        "hash_bearing_review_reports": [
+          "reviews/ch14-history.md",
+          "reviews/ch14-mathematics.md"
+        ],
+        "resolution": "Separable self-adjoint spectral representation, exact domains, Fourier unitarity and qualified representation equivalence delivered and bounded reviewed. Chapter17 separately treats transformation theory; unrestricted formal transforms remain excluded.",
+        "whole_original_corpus_closed": false,
+        "reconciliation_review": "Root evidence reconciliation; independent ledger-level recheck requested separately"
+      }
+    },
+    {
+      "id": "C13-O05",
+      "origin": "Continuous-spectrum scattering and probability reception",
+      "task": "Reconstruct scattering and Born interpretation from original sequence; probability is not derived solely from continuity equation.",
+      "destination": "C16",
+      "status": "delivered with bounded current-chapter reviews; exact scope and remaining corpus limits below",
+      "source_ledger": "research/ch13-plan.json",
+      "earlier_status": "unwritten",
+      "current_delivery_reconciliation": {
+        "path": "chapters/ch16.html",
+        "html_sha256": "4d17b531e583d06c5a6b25a0f969e4d50363bce2fe06c4e78b0c5209396d5a4e",
+        "review_version_binding": {
+          "raw_sha256": "4d17b531e583d06c5a6b25a0f969e4d50363bce2fe06c4e78b0c5209396d5a4e",
+          "review_hash_candidates": [
+            "4d17b531e583d06c5a6b25a0f969e4d50363bce2fe06c4e78b0c5209396d5a4e",
+            "155a803a5e9e87ed9bcc8048977e5a29a371be913a3c47f906e209055bca3cbd"
+          ],
+          "navigation_stripped_sha256": "155a803a5e9e87ed9bcc8048977e5a29a371be913a3c47f906e209055bca3cbd",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "anchors": [
+          "born",
+          "cross-section",
+          "channels",
+          "documents"
+        ],
+        "hash_bearing_review_reports": [
+          "reviews/ch16-history-review-claim-map.md",
+          "reviews/ch16-history.md",
+          "reviews/ch16-terra-current-mathematics.md"
+        ],
+        "resolution": "Selected finite-range stationary scattering, Born expansion with remainder, channel normalization and original probability reception delivered and bounded reviewed; a general wave-operator completeness theorem is not claimed.",
+        "whole_original_corpus_closed": false,
+        "reconciliation_review": "Root evidence reconciliation; independent ledger-level recheck requested separately"
+      }
+    },
+    {
+      "id": "C10-O01",
+      "origin": "Einstein first gas paper1924 finalp267; secondpaper1925p10",
+      "task": "Reconstruct original mixing/near-identical-species entropy paradox and subsequent deBroglie wave/interference response, including what it resolves or leaves open. Distinguish modern distinguishability/state-overlap entropy calculations from Einstein historical argument.",
+      "destination": "C30 expanded quantum-gas chapter, with C10 cross-reference",
+      "status": "Original appreciably-different-mass mixing passage and later wave response reconstructed/reviewed; arbitrarily-close distinct-species question remains unresolved, modern entropy models conditional",
+      "source_ledger": "research/ch10-plan.json",
+      "prior_status_before_reconciliation": "unwritten; exact original passages independently identified by mathematical reviewer",
+      "evidence": {
+        "manuscript": "chapters/ch30.html",
+        "sha256": "30051da941d15cae8f5300d3d54ff4fbcff7f6af7aaf4d1eb58bdb5b35c25310",
+        "mathematics": "reviews/ch30-mathematics.md",
+        "history": "reviews/ch30-history.md",
+        "remaining": "research/ch30-remaining-obligations.md",
+        "whole_corpus_closed": false
+      }
+    },
+    {
+      "id": "C12-O01",
+      "origin": "BHJ1926pp606–615Ch4§3,especially614–615",
+      "task": "Complete original continuum/string subvolume band-energy fluctuation derivation eqs41–55, sinc kernel asymptotics and cutoff/zero-point square/cross-term cancellation, with actual coefficient and limiting hypotheses. Finite-mode C12 reconstruction alone is not full coverage.",
+      "destination": "C29 expanded field-quantization treatment",
+      "status": "Full selected finite-band fluctuation/cancellation reconstruction reviewed; cutoff removal and phase/time-average equivalence not proved",
+      "source_ledger": "research/ch12-plan.json",
+      "prior_status_before_reconciliation": "unwritten; original source inspected by C12 author",
+      "evidence": {
+        "manuscript": "chapters/ch29.html",
+        "sha256": "c7f7b095f80d0a431f58aa29f072f9167c26d0d6fb554c9bd82daffffc3ca963",
+        "mathematics": "reviews/ch29-mathematics.md",
+        "history": "reviews/ch29-history.md",
+        "remaining": "research/ch29-remaining-obligations.md",
+        "whole_corpus_closed": false
+      }
+    },
+    {
+      "id": "C12-O02",
+      "origin": "BHJ1926pp602–605",
+      "task": "Full vector j→jprime selection rules and reduced-intensity formulas; C12 angular ladder and projection rule do not exhaust these.",
+      "destination": "C19 or expanded B05 angular bridge; required components before first use in C15 intensities",
+      "status": "delivered with bounded current-chapter reviews; exact scope and remaining corpus limits below",
+      "source_ledger": "research/ch12-plan.json",
+      "dependency_note": "C20 is Dirac electron; not the primary destination for this nonrelativistic vector-coupling proof.",
+      "earlier_status": "required C15 components assigned author_ch15; full original coverage still open",
+      "current_delivery_reconciliation": {
+        "path": "chapters/ch15.html",
+        "html_sha256": "e2cf9b03fc1a23c85c4ad5bffd221d7326a6a300867c6acdd43e8a5d3bd4749f",
+        "review_version_binding": {
+          "raw_sha256": "e2cf9b03fc1a23c85c4ad5bffd221d7326a6a300867c6acdd43e8a5d3bd4749f",
+          "review_hash_candidates": [
+            "e2cf9b03fc1a23c85c4ad5bffd221d7326a6a300867c6acdd43e8a5d3bd4749f",
+            "c335dfa5543f7f0560b3a1de449b0f28daf5e3462881ff2240936e9cdc472e52"
+          ],
+          "navigation_stripped_sha256": "c335dfa5543f7f0560b3a1de449b0f28daf5e3462881ff2240936e9cdc472e52",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "anchors": [
+          "vector-selection"
+        ],
+        "hash_bearing_review_reports": [
+          "reviews/ch15-recheck.md"
+        ],
+        "resolution": "Required vector reduction and reduced-intensity components delivered, original BHJ crosswalk and repaired proof independently rechecked; this is not the entire BHJ publication corpus.",
+        "whole_original_corpus_closed": false,
+        "reconciliation_review": "Root evidence reconciliation; independent ledger-level recheck requested separately"
+      }
+    },
+    {
+      "id": "C12-O03",
+      "origin": "BHJ1926pp580–595",
+      "task": "Source-critical reconstruction of original unbounded Hermitian forms and continuous normalization with rigorous modern domain qualifications.",
+      "destination": "C14",
+      "status": "delivered with bounded current-chapter reviews; exact scope and remaining corpus limits below",
+      "source_ledger": "research/ch12-plan.json",
+      "earlier_status": "assigned_author_ch08",
+      "current_delivery_reconciliation": {
+        "path": "chapters/ch14.html",
+        "html_sha256": "9d96ef4c83fc0bdd734771ad5edfe539bee7bc31a321616730b977f27f981535",
+        "review_version_binding": {
+          "raw_sha256": "9d96ef4c83fc0bdd734771ad5edfe539bee7bc31a321616730b977f27f981535",
+          "review_hash_candidates": [
+            "9d96ef4c83fc0bdd734771ad5edfe539bee7bc31a321616730b977f27f981535",
+            "0d8e0d44187be9f90a0f351a5293059a897565149642efd83d911ab7887b6a45"
+          ],
+          "navigation_stripped_sha256": "0d8e0d44187be9f90a0f351a5293059a897565149642efd83d911ab7887b6a45",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "anchors": [
+          "domains",
+          "normalization",
+          "documents"
+        ],
+        "hash_bearing_review_reports": [
+          "reviews/ch14-history.md",
+          "reviews/ch14-mathematics.md"
+        ],
+        "resolution": "Unbounded forms/domains, continuous normalization and original foundational comparison delivered and bounded reviewed; source-specific inspection limits remain in the chapter.",
+        "whole_original_corpus_closed": false,
+        "reconciliation_review": "Root evidence reconciliation; independent ledger-level recheck requested separately"
+      }
+    },
+    {
+      "id": "C12-O04",
+      "origin": "Born–Jordan1925p886,eqs97–102",
+      "task": "Reconstruct original ordered Maxwell stress, radiation momentum density S/c², local momentum balance and Hertz-vector/spherical-wave construction. C12 energy/Poynting identity and assumed retarded dipole field do not exhaust these original arguments.",
+      "destination": "C29 expanded field-quantization treatment",
+      "status": "Ordered Maxwell momentum/stress and conditional Hertz/radiation reconstruction reviewed; printed-source discrepancies and alternative Debye contour remain unresolved",
+      "source_ledger": "reviews/ch12-mathematics.md",
+      "prior_status_before_reconciliation": "unwritten; selected original page inspected by independent mathematical reviewer",
+      "evidence": {
+        "manuscript": "chapters/ch29.html",
+        "sha256": "c7f7b095f80d0a431f58aa29f072f9167c26d0d6fb554c9bd82daffffc3ca963",
+        "mathematics": "reviews/ch29-mathematics.md",
+        "history": "reviews/ch29-history.md",
+        "remaining": "research/ch29-remaining-obligations.md",
+        "whole_corpus_closed": false
+      }
+    },
+    {
+      "id": "BOSE-O01",
+      "origin": "Bose1924secondradiationpaper",
+      "destination": "C04/C10 supplement; C29 creation/annihilation reconstruction",
+      "task": "Reconstruct matter-plus-radiation counting, equilibrium exchange condition, Bose dynamic postulate, equal-equilibrium/different-relaxation-rate comparison with Einstein signed objection, intensity-dependent initial absorption; preserve first-paper/postcard distinction.",
+      "status": "Selected original joint-counting/dynamical-postulate/Einstein-objection and modern exchange-rate reconstruction reviewed; no equilibrium-to-unique-dynamics inference or full Bose corpus closure",
+      "source_ledger": "research/bose-corpus-audit.md",
+      "prior_status_before_reconciliation": "unwritten; inspected-collection source audit available, derivations not independently verified",
+      "evidence": {
+        "manuscript": "chapters/ch29.html",
+        "sha256": "c7f7b095f80d0a431f58aa29f072f9167c26d0d6fb554c9bd82daffffc3ca963",
+        "mathematics": "reviews/ch29-mathematics.md",
+        "history": "reviews/ch29-history.md",
+        "remaining": "research/ch29-remaining-obligations.md",
+        "whole_corpus_closed": false
+      }
+    },
+    {
+      "id": "BOSE-O02",
+      "origin": "Bose1920Rydberglaw",
+      "destination": "C07 supplement, crosslink C15",
+      "task": "Separate dipole-core Hamilton–Jacobi equation, all turning points/action integrals and controlled angular approximations; recover Coulomb limit and qualified series offsets.",
+      "status": "delivered with bounded current-chapter reviews; exact scope and remaining corpus limits below",
+      "source_ledger": "research/bose-corpus-audit.md",
+      "earlier_status": "unwritten; inspected-collection source audit available, derivations not independently verified",
+      "current_delivery_reconciliation": {
+        "path": "chapters/ch07-s01.html",
+        "html_sha256": "6603928a74a655e3b533b7a927c001fcf3d9e92a6eed8637f79aff1a62edbdc7",
+        "review_version_binding": {
+          "raw_sha256": "6603928a74a655e3b533b7a927c001fcf3d9e92a6eed8637f79aff1a62edbdc7",
+          "review_hash_candidates": [
+            "6603928a74a655e3b533b7a927c001fcf3d9e92a6eed8637f79aff1a62edbdc7",
+            "53fbe956847989d23d8bdf75b5b00f4cd0c86940411c9db37236ed2cf9603e3c"
+          ],
+          "navigation_stripped_sha256": "53fbe956847989d23d8bdf75b5b00f4cd0c86940411c9db37236ed2cf9603e3c",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "anchors": [
+          "turning",
+          "angular-exact",
+          "small-dipole"
+        ],
+        "hash_bearing_review_reports": [
+          "reviews/ch07-s01-mathematics.md"
+        ],
+        "resolution": "Dipole-core separation, turning points, exact actions, Coulomb limit and controlled interior angular expansion delivered in reviewed companion CH07-S01; endpoint and fixed-core limitations retained.",
+        "whole_original_corpus_closed": false,
+        "reconciliation_review": "Root evidence reconciliation; independent ledger-level recheck requested separately"
+      }
+    },
+    {
+      "id": "BOSE-O03",
+      "origin": "Bose–Mukherjee1929berylliumspectrum",
+      "destination": "C19 spectroscopy; C26 band attribution caution",
+      "task": "Reconstruct line/band measurement and uncertainty, arc/spark/source controls, reciprocal-wavelength propagation, marked new lines/fine structure; no unproved molecular carrier identification.",
+      "status": "delivered with bounded current-chapter reviews; exact scope and remaining corpus limits below",
+      "source_ledger": "research/bose-corpus-audit.md",
+      "earlier_status": "unwritten; inspected-collection source audit available, derivations not independently verified",
+      "current_delivery_reconciliation": {
+        "path": "chapters/ch19.html",
+        "html_sha256": "7ab912b9325d1d911035776c17112e918242314b4a67e1c94e4e84268d8abe78",
+        "review_version_binding": {
+          "raw_sha256": "7ab912b9325d1d911035776c17112e918242314b4a67e1c94e4e84268d8abe78",
+          "review_hash_candidates": [
+            "7ab912b9325d1d911035776c17112e918242314b4a67e1c94e4e84268d8abe78",
+            "01f295eecd1a1020b786df7a1a715463866972a5390cb8f930537dbf149f263b"
+          ],
+          "navigation_stripped_sha256": "01f295eecd1a1020b786df7a1a715463866972a5390cb8f930537dbf149f263b",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "anchors": [
+          "bose",
+          "inverse"
+        ],
+        "hash_bearing_review_reports": [
+          "reviews/ch19-history-review-claim-map.md",
+          "reviews/ch19-history.md",
+          "reviews/ch19-mathematics.md"
+        ],
+        "resolution": "Bose–Mukherjee line evidence and modern measurement/uncertainty reconstruction delivered and bounded reviewed; no unique molecular carrier identification inferred.",
+        "whole_original_corpus_closed": false,
+        "reconciliation_review": "Root evidence reconciliation; independent ledger-level recheck requested separately"
+      }
+    },
+    {
+      "id": "BOSE-O04",
+      "origin": "Bose1939Lorentzgroup",
+      "destination": "C20 spinor bridge",
+      "task": "Original algebraic construction including multiplication/crosscommutation tables, factorization, determinant/conjugacy, exceptional cases and correct spin-cover component/kernel; explicitly credit known decomposition.",
+      "status": "delivered with bounded current-chapter reviews; exact scope and remaining corpus limits below",
+      "source_ledger": "research/bose-corpus-audit.md",
+      "earlier_status": "unwritten; inspected-collection source audit available, derivations not independently verified",
+      "current_delivery_reconciliation": {
+        "path": "chapters/ch20.html",
+        "html_sha256": "22d30050c8f79b2d0a3631aab94d675740da52397b9ecebfe4b66371bb1c6653",
+        "review_version_binding": {
+          "raw_sha256": "22d30050c8f79b2d0a3631aab94d675740da52397b9ecebfe4b66371bb1c6653",
+          "review_hash_candidates": [
+            "22d30050c8f79b2d0a3631aab94d675740da52397b9ecebfe4b66371bb1c6653",
+            "328c804a71da6805de3ad330973781e41d8e57c18334e1e035162a384cdf6a22"
+          ],
+          "navigation_stripped_sha256": "328c804a71da6805de3ad330973781e41d8e57c18334e1e035162a384cdf6a22",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "anchors": [
+          "cover"
+        ],
+        "hash_bearing_review_reports": [
+          "reviews/ch20-history.md",
+          "reviews/ch20-mathematics.md",
+          "reviews/ch20-terra-current-mathematics.md"
+        ],
+        "resolution": "Original quaternion/algebra source comparison and corrected spin-cover construction delivered and bounded technically reviewed; literal source exceptional cases and normalization issues are exposed.",
+        "whole_original_corpus_closed": false,
+        "reconciliation_review": "Root evidence reconciliation; independent ledger-level recheck requested separately"
+      }
+    },
+    {
+      "id": "BOSE-O05",
+      "origin": "Bose–Kar1941massivewave",
+      "destination": "C42",
+      "task": "Source-plus-surface retarded/advanced massive-wave representations, normalization/cone support/massless limit; analytic contour vs second route; inspect Bhabha boundary conditions before criticism.",
+      "status": "Selected original-language mathematical reconstruction and bounded independent mathematics/history reviews completed in C42; documentary Bhabha boundary comparison still open; full Bose corpus not closed",
+      "source_ledger": "research/ch42-remaining-ledger.json",
+      "prior_status_before_reconciliation": "unwritten; inspected-collection source audit available, derivations not independently verified",
+      "evidence": {
+        "manuscript": "chapters/ch42.html",
+        "sha256": "c9b4675975ae602f83840837c0624548063f9416a84271dab70ed1c88a434549",
+        "source_ledger": "research/ch42-source-ledger.json",
+        "mathematics": "reviews/ch42-mathematics.md",
+        "history": "reviews/ch42-history.md",
+        "remaining": "Read original Bhabha 1939 boundary assumptions before evaluating criticism"
+      }
+    },
+    {
+      "id": "BOSE-O06",
+      "origin": "Bose–Basu1943DiracZeeman",
+      "destination": "C20 supplement",
+      "task": "Uniform magnetic field Sonine polynomial coupled sectors, normalized matrix elements, energy quadratic and approximation E0/E≈1; zero-field/endpoints/BetheCondonShortley comparison, not exact all-field solution.",
+      "status": "delivered with bounded current-chapter reviews; exact scope and remaining corpus limits below",
+      "source_ledger": "research/bose-corpus-audit.md",
+      "earlier_status": "unwritten; inspected-collection source audit available, derivations not independently verified",
+      "current_delivery_reconciliation": {
+        "path": "chapters/ch20.html",
+        "html_sha256": "22d30050c8f79b2d0a3631aab94d675740da52397b9ecebfe4b66371bb1c6653",
+        "review_version_binding": {
+          "raw_sha256": "22d30050c8f79b2d0a3631aab94d675740da52397b9ecebfe4b66371bb1c6653",
+          "review_hash_candidates": [
+            "22d30050c8f79b2d0a3631aab94d675740da52397b9ecebfe4b66371bb1c6653",
+            "328c804a71da6805de3ad330973781e41d8e57c18334e1e035162a384cdf6a22"
+          ],
+          "navigation_stripped_sha256": "328c804a71da6805de3ad330973781e41d8e57c18334e1e035162a384cdf6a22",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "anchors": [
+          "coulomb",
+          "zeeman"
+        ],
+        "hash_bearing_review_reports": [
+          "reviews/ch20-history.md",
+          "reviews/ch20-mathematics.md",
+          "reviews/ch20-terra-current-mathematics.md"
+        ],
+        "resolution": "Coupled radial/Sonine and weak magnetic doublet reconstruction delivered and bounded reviewed, including normalized source comparisons; no exact all-field solution inferred.",
+        "whole_original_corpus_closed": false,
+        "reconciliation_review": "Root evidence reconciliation; independent ledger-level recheck requested separately"
+      }
+    },
+    {
+      "id": "BOSE-O07",
+      "origin": "Bose1945hydrogenintegralequation",
+      "destination": "C15 supplement",
+      "task": "Fourier singular Coulomb convolution, sector reduction/energy signs, single-valuedness vs domain/normalizability, Gegenbauer normalization and Fredholm kernel completeness/convergence; energy spectrum alone insufficient.",
+      "status": "unwritten; inspected-collection source audit available, derivations not independently verified",
+      "source_ledger": "research/bose-corpus-audit.md"
+    },
+    {
+      "id": "BOSE-O08",
+      "origin": "Bose–Sharma–Dutta1955thermoluminescence",
+      "destination": "C25 crystal spectroscopy supplement",
+      "task": "Original detector bands/scanning/heating-lag/attribution, trap-release first-order model and peak condition plus E/s identifiability, distinguish reconstruction from original empirical claims.",
+      "status": "delivered with bounded current-chapter reviews; exact scope and remaining corpus limits below",
+      "source_ledger": "research/bose-corpus-audit.md",
+      "earlier_status": "unwritten; inspected-collection source audit available, derivations not independently verified",
+      "current_delivery_reconciliation": {
+        "path": "chapters/ch25.html",
+        "html_sha256": "636be3fc6a961a96ee8eca02e97b2c4e40c146f9cba6cf557c1ba42cab7e0d20",
+        "review_version_binding": {
+          "raw_sha256": "636be3fc6a961a96ee8eca02e97b2c4e40c146f9cba6cf557c1ba42cab7e0d20",
+          "review_hash_candidates": [
+            "636be3fc6a961a96ee8eca02e97b2c4e40c146f9cba6cf557c1ba42cab7e0d20",
+            "a8ae0d05619b3fd97e59cc7897b4e1ee915be07c5d59bc591cb43712b9b1a0b2"
+          ],
+          "navigation_stripped_sha256": "a8ae0d05619b3fd97e59cc7897b4e1ee915be07c5d59bc591cb43712b9b1a0b2",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "anchors": [
+          "bose-report",
+          "trap"
+        ],
+        "hash_bearing_review_reports": [
+          "reviews/ch25-history.md",
+          "reviews/ch25-mathematics.md"
+        ],
+        "resolution": "Original thermoluminescence report and explicitly modern trap-release/inverse problem delivered and bounded reviewed; original issue collation and microscopic defect identification remain unclosed.",
+        "whole_original_corpus_closed": false,
+        "reconciliation_review": "Root evidence reconciliation; independent ledger-level recheck requested separately"
+      }
+    },
+    {
+      "id": "BOSE-O09",
+      "origin": "Bose1929/1937/1944addresses",
+      "destination": "C23/C24/C38/C39 history",
+      "task": "Closely read dated original addresses on quantum theory, determinism and nuclear evidence; source intellectual reception without transferring scientific credit.",
+      "status": "unwritten; inspected-collection source audit available, derivations not independently verified",
+      "source_ledger": "research/bose-corpus-audit.md"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "status": "author_checks_passed_independent_history_review_pending",
+  "manuscript": "workspace\\book\\lives\\bohr.html",
+  "word_count_including_sources": 5364,
+  "html_ids": 50,
+  "local_targets_resolved": 76,
+  "references": 37,
+  "embedded_images": 0,
+  "browser": {
+    "desktop": {
+      "viewport": 1200,
+      "body_width": 1200,
+      "title": "Niels Bohr: A Life in Conversation and an Unequal World",
+      "headings": 12,
+      "background": "rgb(17, 22, 28)",
+      "broken_internal": 0,
+      "page_errors": []
+    },
+    "mobile": {
+      "viewport": 390,
+      "body_width": 390,
+      "title": "Niels Bohr: A Life in Conversation and an Unequal World",
+      "headings": 12,
+      "background": "rgb(17, 22, 28)",
+      "broken_internal": 0,
+      "page_errors": []
+    }
+  },
+  "source_masters": [
+    {
+      "file": "life-bohr-formato2016.pdf",
+      "bytes": 9006415,
+      "sha256": "5320167a858a47d136031edc881534f16cd2124b209ebe11cb4cb75c3e3c3138",
+      "inspection": "specified text passages only; no facsimile visual collation claimed"
+    },
+    {
+      "file": "life-bohr-nishina-letters.pdf",
+      "bytes": 8350656,
+      "sha256": "6cb18e8146f6bba13f68a87c15d4711df4ffee272b0a85c769f9d4891b4827d0",
+      "inspection": "specified text passages only; no facsimile visual collation claimed"
+    },
+    {
+      "file": "life-bohr-nobel1922.pdf",
+      "bytes": 447585,
+      "sha256": "9d69d21052ed45140361b25257d6276b30a408e16b5f3057c8025d00556de16d",
+      "inspection": "specified text passages only; no facsimile visual collation claimed"
+    }
+  ]
+}

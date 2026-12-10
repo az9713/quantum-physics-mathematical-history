@@ -1,0 +1,9 @@
+{
+  "change": "One mathematical continuum-hypotheses paragraph replaced; all other bytes unchanged. New mathematical verification and historical provenance transfer remain independently required.",
+  "prior_html_sha256": "9dd33209c7d279e7d1a4f1c4c0261b40aef7dd685027dc2d70dff24db016f5c7",
+  "current_html_sha256": "6141029d25183a2dc88dfe8ac3b2f1b200c536422f268027c0604fbd5df193a1",
+  "prior_snapshot": "research/ch11-s02-before-root-domain-repair.html",
+  "exact_reversal_reproduces_prior_freeze": true,
+  "old_paragraph": "<p>A continuum can be included without pretending it is a countable set of normalizable eigenvectors. Let \\(P_H(B)\\) be the spectral projection of a self-adjoint, lower-bounded \\(H\\), and define the finite positive measure \\(\\mu(B)=\\langle x_jn|P_H(B)x_jn\\rangle\\). If \\(x_j|n\\rangle\\) lies in the quadratic-form domain and \\(\\int|E-E_n|\\,d\\mu(E)&lt;\\infty\\), the spectral theorem gives</p>",
+  "new_paragraph": "<p>A continuum can be included without pretending it is a countable set of normalizable eigenvectors. Retain the Schrödinger Hamiltonian, normalized eigenvector \\(|n\\rangle\\), and common invariant-domain and canonical-commutator hypotheses of Proposition S02.1; a complete discrete eigenbasis is no longer required. Alternatively, the same conclusion holds if the double-commutator calculation in (S02.15) has separately been justified as an equality of quadratic forms with value \\(\\hbar^2/(2m)\\). Let \\(P_H(B)\\) be the spectral projection of this self-adjoint, lower-bounded \\(H\\), and define the finite positive measure \\(\\mu(B)=\\langle x_jn|P_H(B)x_jn\\rangle\\). Assume \\(x_j|n\\rangle\\) lies in the quadratic-form domain and \\(\\int|E-E_n|\\,d\\mu(E)&lt;\\infty\\). The spectral theorem identifies this first moment with the quadratic-form expectation in (S02.15), and the retained double-commutator identity then gives</p>"
+}

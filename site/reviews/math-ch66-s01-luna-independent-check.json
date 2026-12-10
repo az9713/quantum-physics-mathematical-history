@@ -1,0 +1,230 @@
+{
+  "chapter_sha256": "9764581ec41ef2377579b32de8111346ab00461278345c02cbcfee4b2e63c142",
+  "triple_order_movies": [
+    {
+      "height_ranks": [
+        0,
+        1,
+        2
+      ],
+      "left": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "right": [
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "matrix_equal": true
+    },
+    {
+      "height_ranks": [
+        0,
+        2,
+        1
+      ],
+      "left": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "right": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "matrix_equal": true
+    },
+    {
+      "height_ranks": [
+        1,
+        0,
+        2
+      ],
+      "left": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "right": [
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "matrix_equal": true
+    },
+    {
+      "height_ranks": [
+        1,
+        2,
+        0
+      ],
+      "left": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "right": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "matrix_equal": true
+    },
+    {
+      "height_ranks": [
+        2,
+        0,
+        1
+      ],
+      "left": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "right": [
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "matrix_equal": true
+    },
+    {
+      "height_ranks": [
+        2,
+        1,
+        0
+      ],
+      "left": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "right": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "matrix_equal": true
+    }
+  ],
+  "six_artin_identities": {
+    "inverse": true,
+    "second": true,
+    "third": true,
+    "fourth": true,
+    "fifth": true,
+    "base": true
+  },
+  "scope": "Finite exact matrix checks support the direct word derivation; the matrices do not replace the topological proof."
+}

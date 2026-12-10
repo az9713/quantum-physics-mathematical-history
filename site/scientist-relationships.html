@@ -1,0 +1,2589 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A relationship atlas of the quantum revolution</title>
+<style>
+:root{color-scheme:dark;--bg:#101a28;--surface:#172639;--line:#34465c;--fg:#edf2f7;--muted:#b0bfd0;--gold:#e6bf7d;--cyan:#80d0e1}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 Aptos,'Segoe UI',sans-serif}a{color:var(--cyan);text-underline-offset:3px}button,select,input{font:inherit}button,select,input[type=search]{color:var(--fg);background:#1b2d43;border:1px solid #50657e;border-radius:5px;min-height:40px}button{padding:7px 12px;cursor:pointer}button:hover{border-color:var(--cyan)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--gold);outline-offset:3px}[hidden]{display:none!important}
+.wrap{max-width:1740px;margin:auto;padding:22px 28px 44px}.top{display:flex;justify-content:space-between;gap:20px;align-items:center}.back{font-size:13px}.exports{display:flex;gap:7px;flex-wrap:wrap}.exports button{min-height:34px;font-size:12px;padding:5px 9px}
+.intro{margin:23px 0 10px}h1{font:normal clamp(1.9rem,3vw,2.7rem)/1.15 Constantia,Georgia,serif;letter-spacing:-.02em;margin:0 0 10px}h1 span{display:inline}.intro p{max-width:94ch;color:var(--muted);margin:0}.status{font-size:12px;color:var(--muted);margin:9px 0 18px}.status strong{color:var(--fg)}
+.tabs{display:flex;gap:8px;border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:15px}.tabs button{border-color:transparent;background:transparent;border-radius:0}.tabs button[aria-selected=true]{border-bottom:3px solid var(--gold);color:var(--gold)}
+.workspace{display:flex;flex-direction:column;gap:15px}.filters,.stage,.inspector{width:100%;min-width:0}.filters h2{display:none}.filter-summary{cursor:pointer;font-size:14px;color:var(--cyan);display:list-item}.filter-content{display:grid;grid-template-columns:2fr 1.3fr 1fr 1.5fr auto;gap:13px;padding:16px;background:var(--surface);border:1px solid var(--line);border-radius:7px;margin-top:10px}.field span{display:block;font-size:12px;color:var(--muted);margin-bottom:5px}input[type=search],select{width:100%;padding:8px}.scope{align-self:center}.check{display:flex;gap:8px;align-items:center;min-height:31px;font-size:13px;cursor:pointer}.check input{accent-color:var(--cyan);width:16px;height:16px;margin:0;flex:none}.scope small{font-size:11px;color:var(--muted)}.types{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:3px 20px;border-top:1px solid var(--line);padding-top:10px}.swatch{width:20px;height:2px;display:inline-block;flex:none}.tour-list{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:7px;align-items:center}.tour-list h3{font-size:13px;margin:0 8px 0 0}.tour-list button{font-size:12px;min-height:34px;background:transparent}.reset{font-size:13px;align-self:center}
+.stage-tools{display:flex;justify-content:space-between;gap:15px;align-items:center;flex-wrap:wrap;margin-bottom:12px}.mode-controls{display:flex;gap:5px;flex-wrap:wrap}.mode-controls button{font-size:13px;background:transparent}.mode-controls button[aria-pressed=true]{background:#e6bf7d;color:#101a28;border-color:#e6bf7d;font-weight:600}.view-count{font-size:12px;color:var(--muted)}.secondary-controls{display:flex;gap:16px;align-items:center;margin-bottom:10px;flex-wrap:wrap}.secondary-controls button{font-size:12px;min-height:33px;padding:4px 10px}.scroll-hint{font-size:12px;color:var(--muted);margin:0 0 8px}.network-shell{background:#122033;border:1px solid var(--line);border-radius:8px;position:relative;overflow:hidden}.map-scroll{overflow:auto;scrollbar-color:#6b829d #172639}.network-shell svg{display:block;width:100%;min-width:1230px;height:auto;touch-action:auto}.network-shell svg g[role=button]{cursor:pointer}.network-shell svg g[role=button]:focus-visible rect{stroke:#fff;stroke-width:3px}.map-note{font-size:12px;color:var(--muted);padding:10px 13px;border-top:1px solid var(--line);margin:0}.map-controls{display:none}.legend-note{font-size:12px;color:var(--muted);margin:10px 0 0}.map-tip{position:fixed;z-index:10;max-width:350px;padding:10px 13px;background:#07111f;border:1px solid #6d849e;border-radius:6px;box-shadow:0 6px 25px #0007;pointer-events:none;font-size:13px}.map-tip strong{display:block;color:var(--gold)}.map-tip span{display:block;color:var(--muted);font-size:12px}
+.inspector{padding:21px 24px;background:var(--surface);border-top:2px solid var(--gold);border-radius:0 0 7px 7px}.inspector h2{font:normal 1.8rem/1.2 Constantia,Georgia,serif;margin:5px 0 10px}.inspector h3{font-size:14px;margin:20px 0 8px}.inspector p{max-width:110ch;margin:8px 0;font-size:14px}.tag{color:var(--gold);font-size:12px}.role,.limitations{color:var(--muted)}.limitations{font-size:12px!important}.book-links{display:flex;gap:7px 22px;flex-wrap:wrap}.book-links a{font-size:13px}.relationship-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px}.edge-choice{display:block;width:100%;background:transparent;border:0;border-top:1px solid var(--line);padding:10px 0;text-align:left;border-radius:0;min-height:0}.edge-choice span{display:block;color:var(--muted);font-size:12px}.evidence-source{border-top:1px solid var(--line);padding:10px 0;font-size:13px}.evidence-source small{display:block;color:var(--muted)}.back-person{font-size:12px;min-height:32px;padding:4px 9px}
+.timeline{border-left:1px solid #52667e;margin:10px 0 0 15px;padding-left:25px;max-width:1000px}.event{position:relative;margin-bottom:24px}.event:before{content:"";position:absolute;left:-31px;top:9px;width:11px;height:11px;background:var(--gold);border:3px solid var(--bg);border-radius:50%}.date{font-size:12px;color:var(--gold)}.event button{border:0;background:transparent;padding:0;min-height:0;text-align:left;font-size:17px}.event .type-name{font-size:12px;display:block;color:var(--cyan)}.event p{margin:5px 0;color:var(--muted);font-size:13px}
+.table-scroll{overflow-x:auto}.evidence-table{width:100%;min-width:650px;border-collapse:collapse;font-size:13px}.evidence-table th,.evidence-table td{border-bottom:1px solid var(--line);text-align:left;vertical-align:top;padding:12px}.evidence-table th{font-weight:500;color:var(--muted)}.evidence-table button{background:none;border:0;padding:0;min-height:0;color:var(--cyan);text-align:left}.evidence-table small{display:block;color:var(--muted)}.empty{padding:35px;color:var(--muted);border:1px dashed var(--line)}
+.foot{display:grid;grid-template-columns:1fr 1fr;gap:35px;border-top:1px solid var(--line);margin-top:28px;padding-top:18px;color:var(--muted);font-size:12px}.foot h2{font-size:14px;color:var(--fg);margin:0 0 7px}.foot p{margin:0}.print-evidence{display:none}
+@media(max-width:1000px){.filter-content{grid-template-columns:1fr 1fr}.field-search{grid-column:1/-1}.reset{justify-self:start}.scope{grid-column:1/-1}.relationship-choices{grid-template-columns:1fr 1fr}.scroll-hint:after{content:" Scroll horizontally to explore the five columns."}}
+@media(max-width:600px){.wrap{padding:17px 16px 32px}.top{align-items:start}.exports{justify-content:flex-end;max-width:220px;gap:4px}.exports button{font-size:11px;padding:4px 6px}.intro{margin-top:24px}h1{font-size:2rem}.intro p{font-size:14px}.tabs{gap:0}.tabs button{flex:1;font-size:13px;padding:7px}.mode-controls button{font-size:12px;padding:6px 8px}.filter-content{padding:12px}.types{gap:3px 13px}.types .check{font-size:12px}.tour-list{display:block}.tour-list h3{margin-bottom:6px}.tour-list button{margin:3px 3px 3px 0}.inspector{padding:18px}.relationship-choices{grid-template-columns:1fr}.foot{grid-template-columns:1fr;gap:22px}.stage-tools{gap:9px}.secondary-controls{gap:12px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+@media print{:root{color-scheme:light}html,body{background:#fff!important;color:#111!important}body{font:10pt/1.45 Georgia,serif}.wrap{padding:0}.top,.tabs,.workspace,.status{display:none!important}.intro{margin:0 0 18px}.intro h1{font-size:25pt}.intro p{color:#333;font-size:11pt}.print-evidence{display:block}.print-evidence table{width:100%;border-collapse:collapse;font:9pt/1.4 Georgia,serif}.print-evidence th,.print-evidence td{border-bottom:1px solid #bbb;padding:7px;vertical-align:top;text-align:left}.print-evidence tr{break-inside:avoid}.print-evidence a{color:#111;word-break:break-all}.foot{display:block;color:#333}.foot h2{color:#111}@page{size:A4;margin:14mm}}
+</style></head><body>
+<div class="wrap">
+<div class="top"><a class="back" href="index.html">Return to the textbook</a><div class="exports" aria-label="Export this atlas"><button id="export-svg">Save map SVG</button><button id="export-csv">Save table CSV</button><button id="export-json">Save source data</button></div></div>
+<header class="intro"><h1>The quantum revolution: people and connections</h1><p>Five historical columns, one scientist at a time. Select a name to reveal its connections; open a line to read the evidence. “Between eras” and “All connections” reveal the wider network.</p></header>
+<p class="status" id="status" aria-live="polite"></p>
+<div class="tabs" role="tablist" aria-label="Explore the relationships"><button role="tab" id="tab-network" data-view="network" aria-selected="true" aria-controls="view-network">Network</button><button role="tab" id="tab-timeline" data-view="timeline" aria-selected="false" aria-controls="view-timeline">Chronology</button><button role="tab" id="tab-table" data-view="table" aria-selected="false" aria-controls="view-table">Evidence table</button></div>
+<div class="workspace">
+<aside class="filters" aria-label="Filter the atlas"><h2>Find a thread</h2><details id="filter-details"><summary class="filter-summary">Search and filter relationships</summary><div class="filter-content">
+<label class="field field-search"><span>Search people or connections</span><input type="search" id="search" placeholder="Bose, correspondence, symmetry…" autocomplete="off"></label>
+<label class="field"><span>Choose a scientist</span><select id="person"><option value="">Everyone</option></select></label>
+<label class="field"><span>Period</span><select id="period"><option value="all">All periods</option><option value="early">Before 1900</option><option value="1900">1900–1919</option><option value="1920">1920–1939</option><option value="1940">1940–1959</option><option value="1960">1960–1979</option><option value="later">1980 onward</option></select></label>
+<div class="scope"><label class="check"><input id="context" type="checkbox"><span>Include classical and relativity context</span></label><small>The default concentrates on the 31 quantum scientists.</small></div>
+<div class="types" id="types" aria-label="Relationship types"></div>
+<button class="reset" id="reset">Reset view</button>
+<div class="tour-list" id="tours"><h3>Suggested threads</h3><button data-tour="beginnings">Bose, Einstein and the quantum</button><button data-tour="mechanics">Making quantum mechanics</button><button data-tour="mass">Symmetry and particle masses</button><button data-tour="strong">The strong interaction</button></div>
+</div></details></aside>
+<section class="stage" aria-label="Relationship views">
+<div class="stage-tools"><div class="mode-controls" role="group" aria-label="Connections shown"><button data-mode="person" aria-pressed="true">One scientist</button><button data-mode="bridges" aria-pressed="false">Between eras</button><button data-mode="all" aria-pressed="false">All connections</button></div><span class="view-count" id="view-count" aria-live="polite"></span></div>
+<div class="secondary-controls"><button id="clear-selection">Clear selection</button><label class="check"><input type="checkbox" id="focus"><span>Hide unrelated names</span></label></div><p class="scroll-hint">Columns group scientific eras, not lifespans. Each scientist appears once; the chronology tab gives the dates of individual connections.</p>
+<div id="view-network" role="tabpanel" aria-labelledby="tab-network"><div class="network-shell"><div class="map-scroll" id="map-scroll" tabindex="0" role="region" aria-label="Scrollable five-column scientist map"><svg id="network" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Scientist connections in five historical columns"></svg></div><div class="map-controls"><button id="zoom-in" aria-label="Zoom in">+</button><button id="zoom-out" aria-label="Zoom out">−</button><button id="fit" aria-label="Fit map">Fit</button></div><p class="map-note">One line joins a pair of people; it can contain several source records. Dashed lines mark citations, parallel work or theory–experiment links. Open a record to inspect its direction and evidence.</p></div></div>
+<div id="view-timeline" role="tabpanel" aria-labelledby="tab-timeline" hidden><div id="timeline" class="timeline"></div></div>
+<div id="view-table" role="tabpanel" aria-labelledby="tab-table" hidden><div class="table-scroll"><table class="evidence-table"><thead><tr><th>Date</th><th>People</th><th>Relationship</th><th>Documented claim</th></tr></thead><tbody id="table-body"></tbody></table></div></div>
+<p class="legend-note" id="view-note">Start with a scientist, then inspect the connections one at a time.</p>
+</section>
+<aside class="inspector" id="inspector" aria-label="Selected scientist or relationship"></aside>
+</div>
+<section class="print-evidence"><h2>Documented relationships</h2><p>The following table includes the relationships selected by the current filters. Sources are listed with each claim.</p><div id="print-table"></div></section>
+<footer class="foot"><div><h2>How to read this atlas</h2><p>Coauthorship, teaching, correspondence, debate and friendship are different claims. Each connection carries its own sources and inspection limits. Parallel discoveries are identified separately from personal collaboration.</p></div><div><h2>Scope and provenance</h2><p id="scope-note"></p><p style="margin-top:8px">The atlas is a selected, source-backed map accompanying the textbook. Missing links indicate limits of the present map, rather than evidence that two people never met.</p></div></footer>
+</div>
+<div id="map-tip" class="map-tip" role="tooltip" hidden></div>
+<script type="application/json" id="atlas-data">{
+  "schema_version": "1.0",
+  "scope": "41-name historical index; edges are documented relationship claims, not an exhaustive network",
+  "nodes": [
+    {
+      "id": "planck",
+      "name": "Max Planck",
+      "short": "Planck",
+      "group": "quantum",
+      "role": "Quantum energy and radiation",
+      "chapter_links": [
+        "chapters/ch01.html"
+      ],
+      "portrait_link": "lives/planck.html"
+    },
+    {
+      "id": "einstein",
+      "name": "Albert Einstein",
+      "short": "Einstein",
+      "group": "quantum",
+      "role": "Relativity, light quanta and statistical physics",
+      "chapter_links": [
+        "chapters/ch02.html",
+        "chapters/ch03.html",
+        "chapters/ch04.html",
+        "chapters/ch08.html",
+        "chapters/ch10.html"
+      ],
+      "portrait_link": "lives/einstein.html"
+    },
+    {
+      "id": "rutherford",
+      "name": "Ernest Rutherford",
+      "short": "Rutherford",
+      "group": "quantum",
+      "role": "Nuclear structure and radioactive decay",
+      "chapter_links": [
+        "chapters/ch05.html"
+      ],
+      "portrait_link": "lives/rutherford.html"
+    },
+    {
+      "id": "bohr",
+      "name": "Niels Bohr",
+      "short": "Bohr",
+      "group": "quantum",
+      "role": "Atomic structure and quantum theory",
+      "chapter_links": [
+        "chapters/ch06.html",
+        "chapters/ch07.html",
+        "chapters/ch18.html"
+      ],
+      "portrait_link": "lives/bohr.html"
+    },
+    {
+      "id": "de-broglie",
+      "name": "Louis de Broglie",
+      "short": "Broglie",
+      "group": "quantum",
+      "role": "Matter waves",
+      "chapter_links": [
+        "chapters/ch09.html"
+      ]
+    },
+    {
+      "id": "heisenberg",
+      "name": "Werner Heisenberg",
+      "short": "Heisenberg",
+      "group": "quantum",
+      "role": "Matrix mechanics and quantum uncertainty",
+      "chapter_links": [
+        "chapters/ch11.html",
+        "chapters/ch12.html",
+        "chapters/ch18.html"
+      ],
+      "portrait_link": "lives/heisenberg.html"
+    },
+    {
+      "id": "born",
+      "name": "Max Born",
+      "short": "Born",
+      "group": "quantum",
+      "role": "Quantum probability and matrix mechanics",
+      "chapter_links": [
+        "chapters/ch12.html",
+        "chapters/ch14.html",
+        "chapters/ch16.html",
+        "chapters/ch25.html",
+        "chapters/ch26.html"
+      ],
+      "portrait_link": "lives/born.html"
+    },
+    {
+      "id": "jordan",
+      "name": "Pascual Jordan",
+      "short": "Jordan",
+      "group": "quantum",
+      "role": "Matrix mechanics and quantum fields",
+      "chapter_links": [
+        "chapters/ch12.html",
+        "chapters/ch14.html",
+        "chapters/ch17.html",
+        "chapters/ch29.html"
+      ],
+      "portrait_link": "lives/jordan.html"
+    },
+    {
+      "id": "schrodinger",
+      "name": "Erwin Schrödinger",
+      "short": "Schrödinger",
+      "group": "quantum",
+      "role": "Wave mechanics",
+      "chapter_links": [
+        "chapters/ch13.html",
+        "chapters/ch14.html",
+        "chapters/ch15.html"
+      ],
+      "portrait_link": "lives/schrodinger.html"
+    },
+    {
+      "id": "pauli",
+      "name": "Wolfgang Pauli",
+      "short": "Pauli",
+      "group": "quantum",
+      "role": "Exclusion principle and quantum field theory",
+      "chapter_links": [
+        "chapters/ch15.html",
+        "chapters/ch19.html",
+        "chapters/ch22.html"
+      ],
+      "portrait_link": "lives/pauli.html"
+    },
+    {
+      "id": "dirac",
+      "name": "Paul Dirac",
+      "short": "Dirac",
+      "group": "quantum",
+      "role": "Relativistic electron theory and quantum radiation",
+      "chapter_links": [
+        "chapters/ch14.html",
+        "chapters/ch17.html",
+        "chapters/ch20.html",
+        "chapters/ch22.html",
+        "chapters/ch29.html"
+      ],
+      "portrait_link": "lives/dirac.html"
+    },
+    {
+      "id": "carl-anderson",
+      "name": "Carl David Anderson",
+      "short": "C. Anderson",
+      "group": "quantum",
+      "role": "Experimental discovery of the positron",
+      "chapter_links": []
+    },
+    {
+      "id": "fermi",
+      "name": "Enrico Fermi",
+      "short": "Fermi",
+      "group": "quantum",
+      "role": "Quantum statistics and nuclear physics",
+      "chapter_links": [
+        "chapters/ch22.html"
+      ],
+      "portrait_link": "lives/fermi.html"
+    },
+    {
+      "id": "bose",
+      "name": "Satyendra Nath Bose",
+      "short": "Bose",
+      "group": "quantum",
+      "role": "Quantum statistics of radiation",
+      "chapter_links": [
+        "chapters/ch10.html"
+      ],
+      "portrait_link": "lives/bose.html"
+    },
+    {
+      "id": "yang",
+      "name": "Chen Ning Yang",
+      "short": "Yang",
+      "group": "quantum",
+      "role": "Non-Abelian gauge theory and parity",
+      "chapter_links": []
+    },
+    {
+      "id": "mills",
+      "name": "Robert L. Mills",
+      "short": "Mills",
+      "group": "quantum",
+      "role": "Non-Abelian gauge theory",
+      "chapter_links": []
+    },
+    {
+      "id": "lee",
+      "name": "Tsung-Dao Lee",
+      "short": "Lee",
+      "group": "quantum",
+      "role": "Weak-interaction parity and particle theory",
+      "chapter_links": []
+    },
+    {
+      "id": "wu",
+      "name": "Chien-Shiung Wu",
+      "short": "Wu",
+      "group": "quantum",
+      "role": "Experimental tests of parity in beta decay",
+      "chapter_links": []
+    },
+    {
+      "id": "higgs",
+      "name": "Peter Higgs",
+      "short": "Higgs",
+      "group": "quantum",
+      "role": "Gauge-boson mass mechanism",
+      "chapter_links": []
+    },
+    {
+      "id": "englert",
+      "name": "François Englert",
+      "short": "Englert",
+      "group": "quantum",
+      "role": "Spontaneous symmetry breaking and gauge-boson mass",
+      "chapter_links": []
+    },
+    {
+      "id": "brout",
+      "name": "Robert Brout",
+      "short": "Brout",
+      "group": "quantum",
+      "role": "Spontaneous symmetry breaking and gauge-boson mass",
+      "chapter_links": []
+    },
+    {
+      "id": "philip-anderson",
+      "name": "Philip W. Anderson",
+      "short": "P. Anderson",
+      "group": "quantum",
+      "role": "Condensed matter and broken symmetry",
+      "chapter_links": []
+    },
+    {
+      "id": "goldstone",
+      "name": "Jeffrey Goldstone",
+      "short": "Goldstone",
+      "group": "quantum",
+      "role": "Broken-symmetry theorem",
+      "chapter_links": []
+    },
+    {
+      "id": "nambu",
+      "name": "Yoichiro Nambu",
+      "short": "Nambu",
+      "group": "quantum",
+      "role": "Spontaneous symmetry breaking in particle physics",
+      "chapter_links": [
+        "chapters/ch37.html"
+      ]
+    },
+    {
+      "id": "weinberg",
+      "name": "Steven Weinberg",
+      "short": "Weinberg",
+      "group": "quantum",
+      "role": "Quantum field theory and electroweak unification",
+      "chapter_links": []
+    },
+    {
+      "id": "salam",
+      "name": "Abdus Salam",
+      "short": "Salam",
+      "group": "quantum",
+      "role": "Quantum field theory and electroweak unification",
+      "chapter_links": []
+    },
+    {
+      "id": "wilczek",
+      "name": "Frank Wilczek",
+      "short": "Wilczek",
+      "group": "quantum",
+      "role": "Asymptotic freedom in gauge theory",
+      "chapter_links": []
+    },
+    {
+      "id": "gross",
+      "name": "David J. Gross",
+      "short": "Gross",
+      "group": "quantum",
+      "role": "Asymptotic freedom in gauge theory",
+      "chapter_links": []
+    },
+    {
+      "id": "politzer",
+      "name": "H. David Politzer",
+      "short": "Politzer",
+      "group": "quantum",
+      "role": "Asymptotic freedom in gauge theory",
+      "chapter_links": []
+    },
+    {
+      "id": "gell-mann",
+      "name": "Murray Gell-Mann",
+      "short": "Gell-Mann",
+      "group": "quantum",
+      "role": "Quark model and particle classification",
+      "chapter_links": []
+    },
+    {
+      "id": "zweig",
+      "name": "George Zweig",
+      "short": "Zweig",
+      "group": "quantum",
+      "role": "Ace model of hadrons",
+      "chapter_links": []
+    },
+    {
+      "id": "minkowski",
+      "name": "Hermann Minkowski",
+      "short": "Minkowski",
+      "group": "relativity",
+      "role": "Spacetime geometry",
+      "chapter_links": [
+        "chapters/ch08.html"
+      ]
+    },
+    {
+      "id": "grossmann",
+      "name": "Marcel Grossmann",
+      "short": "Grossmann",
+      "group": "relativity",
+      "role": "Differential geometry and gravitation",
+      "chapter_links": []
+    },
+    {
+      "id": "schwarzschild",
+      "name": "Karl Schwarzschild",
+      "short": "Schwarzschild",
+      "group": "relativity",
+      "role": "Exact solution of Einstein’s field equations",
+      "chapter_links": []
+    },
+    {
+      "id": "newton",
+      "name": "Isaac Newton",
+      "short": "Newton",
+      "group": "classical",
+      "role": "Classical mechanics and gravitation",
+      "chapter_links": [
+        "prologue.html"
+      ]
+    },
+    {
+      "id": "galileo",
+      "name": "Galileo Galilei",
+      "short": "Galilei",
+      "group": "classical",
+      "role": "Motion and astronomical observation",
+      "chapter_links": [
+        "prologue.html"
+      ]
+    },
+    {
+      "id": "kepler",
+      "name": "Johannes Kepler",
+      "short": "Kepler",
+      "group": "classical",
+      "role": "Planetary motion",
+      "chapter_links": [
+        "prologue.html"
+      ]
+    },
+    {
+      "id": "huygens",
+      "name": "Christiaan Huygens",
+      "short": "Huygens",
+      "group": "classical",
+      "role": "Optics and mechanics",
+      "chapter_links": [
+        "prologue.html"
+      ]
+    },
+    {
+      "id": "hooke",
+      "name": "Robert Hooke",
+      "short": "Hooke",
+      "group": "classical",
+      "role": "Mechanics and planetary dynamics",
+      "chapter_links": [
+        "prologue.html"
+      ]
+    },
+    {
+      "id": "wren",
+      "name": "Christopher Wren",
+      "short": "Wren",
+      "group": "classical",
+      "role": "Astronomy and scientific instrument design",
+      "chapter_links": [
+        "prologue.html"
+      ]
+    },
+    {
+      "id": "halley",
+      "name": "Edmond Halley",
+      "short": "Halley",
+      "group": "classical",
+      "role": "Astronomy and orbital motion",
+      "chapter_links": [
+        "prologue.html"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "born-heisenberg-coauthorship-1925-26-matrix-mechanics",
+      "source": "born",
+      "target": "heisenberg",
+      "type": "coauthorship",
+      "label": "1925–26 matrix mechanics",
+      "year_start": 1925,
+      "year_end": 1926,
+      "description": "They are coauthors of the three-author sequel received in 1925 and published in 1926.",
+      "evidence": [
+        {
+          "title": "Born, Heisenberg and Jordan, Zur Quantenmechanik II",
+          "url": "https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/born_jordan_heisenberg_ZPhys_35_557_1926.pdf",
+          "locator": "Opening page and three-author byline; received 16 Nov 1925",
+          "source_kind": "original paper scan"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "Opening page and three-author byline; received 16 Nov 1925",
+      "chapter_links": [
+        "chapters/ch12.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "born-jordan-coauthorship-1925-26-matrix-mechanics",
+      "source": "born",
+      "target": "jordan",
+      "type": "coauthorship",
+      "label": "1925–26 matrix mechanics",
+      "year_start": 1925,
+      "year_end": 1926,
+      "description": "They are coauthors of the three-author sequel received in 1925 and published in 1926.",
+      "evidence": [
+        {
+          "title": "Born, Heisenberg and Jordan, Zur Quantenmechanik II",
+          "url": "https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/born_jordan_heisenberg_ZPhys_35_557_1926.pdf",
+          "locator": "Opening page and three-author byline; received 16 Nov 1925",
+          "source_kind": "original paper scan"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "Opening page and three-author byline; received 16 Nov 1925",
+      "chapter_links": [
+        "chapters/ch12.html",
+        "chapters/ch14.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "heisenberg-jordan-coauthorship-1925-26-matrix-mechanics",
+      "source": "heisenberg",
+      "target": "jordan",
+      "type": "coauthorship",
+      "label": "1925–26 matrix mechanics",
+      "year_start": 1925,
+      "year_end": 1926,
+      "description": "They are coauthors of the three-author sequel received in 1925 and published in 1926.",
+      "evidence": [
+        {
+          "title": "Born, Heisenberg and Jordan, Zur Quantenmechanik II",
+          "url": "https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/born_jordan_heisenberg_ZPhys_35_557_1926.pdf",
+          "locator": "Opening page and three-author byline; received 16 Nov 1925",
+          "source_kind": "original paper scan"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "Opening page and three-author byline; received 16 Nov 1925",
+      "chapter_links": [
+        "chapters/ch12.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "born-jordan-coauthorship-born-jordan-paper",
+      "source": "born",
+      "target": "jordan",
+      "type": "coauthorship",
+      "label": "Born–Jordan paper",
+      "year_start": 1925,
+      "year_end": null,
+      "description": "Born and Jordan published the earlier two-author matrix-mechanics paper.",
+      "evidence": [
+        {
+          "title": "Born and Jordan, Zur Quantenmechanik",
+          "url": "https://doi.org/10.1007/BF01328531",
+          "locator": "1925 paper and author list",
+          "source_kind": "original paper / publisher metadata"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1925 paper and author list",
+      "chapter_links": [
+        "chapters/ch12.html",
+        "chapters/ch14.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "heisenberg-pauli-coauthorship-quantum-field-theory",
+      "source": "heisenberg",
+      "target": "pauli",
+      "type": "coauthorship",
+      "label": "Quantum field theory",
+      "year_start": 1929,
+      "year_end": null,
+      "description": "They coauthored a paper on the quantum dynamics of wave fields.",
+      "evidence": [
+        {
+          "title": "Heisenberg and Pauli, Zur Quantendynamik der Wellenfelder",
+          "url": "https://doi.org/10.1007/BF01340129",
+          "locator": "1929 paper and author list",
+          "source_kind": "original paper / bibliographic record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1929 paper and author list",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "fermi-yang-coauthorship-composite-meson-model",
+      "source": "fermi",
+      "target": "yang",
+      "type": "coauthorship",
+      "label": "Composite meson model",
+      "year_start": 1949,
+      "year_end": null,
+      "description": "They proposed a nucleon–antinucleon composite model for mesons.",
+      "evidence": [
+        {
+          "title": "Fermi and Yang, Are Mesons Elementary Particles?",
+          "url": "https://doi.org/10.1103/PhysRev.76.1739",
+          "locator": "1949 article byline and nucleon–antinucleon model",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1949 article byline and nucleon–antinucleon model",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "yang-mills-coauthorship-isotopic-gauge-theory",
+      "source": "yang",
+      "target": "mills",
+      "type": "coauthorship",
+      "label": "Isotopic gauge theory",
+      "year_start": 1954,
+      "year_end": null,
+      "description": "Their joint paper developed a local isotopic gauge principle.",
+      "evidence": [
+        {
+          "title": "Yang and Mills, Conservation of Isotopic Spin and Isotopic Gauge Invariance",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.96.191",
+          "locator": "1954 byline and references 1, 6, 9 and 10",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1954 byline and references 1, 6, 9 and 10",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "lee-yang-coauthorship-parity-proposal",
+      "source": "lee",
+      "target": "yang",
+      "type": "coauthorship",
+      "label": "Parity proposal",
+      "year_start": 1956,
+      "year_end": null,
+      "description": "They jointly examined whether parity conservation held in weak interactions.",
+      "evidence": [
+        {
+          "title": "Lee and Yang, Question of Parity Conservation in Weak Interactions",
+          "url": "https://doi.org/10.1103/PhysRev.104.254",
+          "locator": "1956 proposal and byline",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1956 proposal and byline",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "lee-wu-scientific-response-parity-test",
+      "source": "lee",
+      "target": "wu",
+      "type": "scientific-response",
+      "label": "Parity test",
+      "year_start": 1957,
+      "year_end": null,
+      "description": "Wu and collaborators tested beta-decay parity and cited the Lee–Yang proposal; this is a theory–experiment link, not an assertion of a private exchange.",
+      "evidence": [
+        {
+          "title": "Lee and Yang, Question of Parity Conservation in Weak Interactions",
+          "url": "https://doi.org/10.1103/PhysRev.104.254",
+          "locator": "1956 proposal and byline",
+          "source_kind": "original paper / publisher record"
+        },
+        {
+          "title": "Wu et al., Experimental Test of Parity Conservation in Beta Decay",
+          "url": "https://journals.aps.org/pr/pdf/10.1103/PhysRev.105.1413",
+          "locator": "1957 opening, authors and citation to Lee and Yang",
+          "source_kind": "original paper scan"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1956 proposal and byline; 1957 opening, authors and citation to Lee and Yang",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "yang-wu-scientific-response-parity-test",
+      "source": "yang",
+      "target": "wu",
+      "type": "scientific-response",
+      "label": "Parity test",
+      "year_start": 1957,
+      "year_end": null,
+      "description": "Wu and collaborators tested beta-decay parity and cited the Lee–Yang proposal; this is a theory–experiment link, not an assertion of a private exchange.",
+      "evidence": [
+        {
+          "title": "Lee and Yang, Question of Parity Conservation in Weak Interactions",
+          "url": "https://doi.org/10.1103/PhysRev.104.254",
+          "locator": "1956 proposal and byline",
+          "source_kind": "original paper / publisher record"
+        },
+        {
+          "title": "Wu et al., Experimental Test of Parity Conservation in Beta Decay",
+          "url": "https://journals.aps.org/pr/pdf/10.1103/PhysRev.105.1413",
+          "locator": "1957 opening, authors and citation to Lee and Yang",
+          "source_kind": "original paper scan"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1956 proposal and byline; 1957 opening, authors and citation to Lee and Yang",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "goldstone-salam-coauthorship-broken-symmetries",
+      "source": "goldstone",
+      "target": "salam",
+      "type": "coauthorship",
+      "label": "Broken symmetries",
+      "year_start": 1962,
+      "year_end": null,
+      "description": "They coauthored the 1962 paper proving forms of Goldstone’s conjecture.",
+      "evidence": [
+        {
+          "title": "Goldstone, Salam and Weinberg, Broken Symmetries",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.127.965",
+          "locator": "1962 byline and theorem",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1962 byline and theorem",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "goldstone-weinberg-coauthorship-broken-symmetries",
+      "source": "goldstone",
+      "target": "weinberg",
+      "type": "coauthorship",
+      "label": "Broken symmetries",
+      "year_start": 1962,
+      "year_end": null,
+      "description": "They coauthored the 1962 paper proving forms of Goldstone’s conjecture.",
+      "evidence": [
+        {
+          "title": "Goldstone, Salam and Weinberg, Broken Symmetries",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.127.965",
+          "locator": "1962 byline and theorem",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1962 byline and theorem",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "salam-weinberg-coauthorship-broken-symmetries",
+      "source": "salam",
+      "target": "weinberg",
+      "type": "coauthorship",
+      "label": "Broken symmetries",
+      "year_start": 1962,
+      "year_end": null,
+      "description": "They coauthored the 1962 paper proving forms of Goldstone’s conjecture.",
+      "evidence": [
+        {
+          "title": "Goldstone, Salam and Weinberg, Broken Symmetries",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.127.965",
+          "locator": "1962 byline and theorem",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1962 byline and theorem",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "englert-brout-coauthorship-gauge-boson-mass",
+      "source": "englert",
+      "target": "brout",
+      "type": "coauthorship",
+      "label": "Gauge-boson mass",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "They jointly published their gauge-vector-meson mass paper.",
+      "evidence": [
+        {
+          "title": "Englert and Brout, Broken Symmetry and the Mass of Gauge Vector Mesons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.321",
+          "locator": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+          "source_kind": "original paper / publisher reference list"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "englert-higgs-parallel-work-1964-gauge-mass-papers",
+      "source": "englert",
+      "target": "higgs",
+      "type": "parallel-work",
+      "label": "1964 gauge-mass papers",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "Their 1964 papers are separate author groups; this link does not claim an unverified private exchange or specific priority judgment.",
+      "evidence": [
+        {
+          "title": "Englert and Brout, Broken Symmetry and the Mass of Gauge Vector Mesons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.321",
+          "locator": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+          "source_kind": "original paper / publisher reference list"
+        },
+        {
+          "title": "Higgs, Broken Symmetries and the Masses of Gauge Bosons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.508",
+          "locator": "1964 byline and references to Goldstone",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg); 1964 byline and references to Goldstone",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "englert-nambu-publication-citation-nambu-s-symmetry-work",
+      "source": "nambu",
+      "target": "englert",
+      "type": "publication-citation",
+      "label": "Nambu’s symmetry work",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "The Englert–Brout paper explicitly cites Nambu’s 1960 and Nambu–Jona-Lasinio 1961 papers.",
+      "evidence": [
+        {
+          "title": "Englert and Brout, Broken Symmetry and the Mass of Gauge Vector Mesons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.321",
+          "locator": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+          "source_kind": "original paper / publisher reference list"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "englert-goldstone-publication-citation-cited-broken-symmetry-theorem",
+      "source": "goldstone",
+      "target": "englert",
+      "type": "publication-citation",
+      "label": "Cited broken-symmetry theorem",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "The Englert–Brout paper explicitly refers to the theorem of Goldstone, Salam and Weinberg.",
+      "evidence": [
+        {
+          "title": "Englert and Brout, Broken Symmetry and the Mass of Gauge Vector Mesons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.321",
+          "locator": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+          "source_kind": "original paper / publisher reference list"
+        },
+        {
+          "title": "Goldstone, Salam and Weinberg, Broken Symmetries",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.127.965",
+          "locator": "1962 byline and theorem",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg); 1962 byline and theorem",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "englert-salam-publication-citation-cited-broken-symmetry-theorem",
+      "source": "salam",
+      "target": "englert",
+      "type": "publication-citation",
+      "label": "Cited broken-symmetry theorem",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "The Englert–Brout paper explicitly refers to the theorem of Goldstone, Salam and Weinberg.",
+      "evidence": [
+        {
+          "title": "Englert and Brout, Broken Symmetry and the Mass of Gauge Vector Mesons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.321",
+          "locator": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+          "source_kind": "original paper / publisher reference list"
+        },
+        {
+          "title": "Goldstone, Salam and Weinberg, Broken Symmetries",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.127.965",
+          "locator": "1962 byline and theorem",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg); 1962 byline and theorem",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "englert-weinberg-publication-citation-cited-broken-symmetry-theorem",
+      "source": "weinberg",
+      "target": "englert",
+      "type": "publication-citation",
+      "label": "Cited broken-symmetry theorem",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "The Englert–Brout paper explicitly refers to the theorem of Goldstone, Salam and Weinberg.",
+      "evidence": [
+        {
+          "title": "Englert and Brout, Broken Symmetry and the Mass of Gauge Vector Mesons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.321",
+          "locator": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+          "source_kind": "original paper / publisher reference list"
+        },
+        {
+          "title": "Goldstone, Salam and Weinberg, Broken Symmetries",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.127.965",
+          "locator": "1962 byline and theorem",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg); 1962 byline and theorem",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "brout-higgs-parallel-work-1964-gauge-mass-papers",
+      "source": "brout",
+      "target": "higgs",
+      "type": "parallel-work",
+      "label": "1964 gauge-mass papers",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "Their 1964 papers are separate author groups; this link does not claim an unverified private exchange or specific priority judgment.",
+      "evidence": [
+        {
+          "title": "Englert and Brout, Broken Symmetry and the Mass of Gauge Vector Mesons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.321",
+          "locator": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+          "source_kind": "original paper / publisher reference list"
+        },
+        {
+          "title": "Higgs, Broken Symmetries and the Masses of Gauge Bosons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.508",
+          "locator": "1964 byline and references to Goldstone",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg); 1964 byline and references to Goldstone",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "brout-nambu-publication-citation-nambu-s-symmetry-work",
+      "source": "nambu",
+      "target": "brout",
+      "type": "publication-citation",
+      "label": "Nambu’s symmetry work",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "The Englert–Brout paper explicitly cites Nambu’s 1960 and Nambu–Jona-Lasinio 1961 papers.",
+      "evidence": [
+        {
+          "title": "Englert and Brout, Broken Symmetry and the Mass of Gauge Vector Mesons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.321",
+          "locator": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+          "source_kind": "original paper / publisher reference list"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "brout-goldstone-publication-citation-cited-broken-symmetry-theorem",
+      "source": "goldstone",
+      "target": "brout",
+      "type": "publication-citation",
+      "label": "Cited broken-symmetry theorem",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "The Englert–Brout paper explicitly refers to the theorem of Goldstone, Salam and Weinberg.",
+      "evidence": [
+        {
+          "title": "Englert and Brout, Broken Symmetry and the Mass of Gauge Vector Mesons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.321",
+          "locator": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+          "source_kind": "original paper / publisher reference list"
+        },
+        {
+          "title": "Goldstone, Salam and Weinberg, Broken Symmetries",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.127.965",
+          "locator": "1962 byline and theorem",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg); 1962 byline and theorem",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "brout-salam-publication-citation-cited-broken-symmetry-theorem",
+      "source": "salam",
+      "target": "brout",
+      "type": "publication-citation",
+      "label": "Cited broken-symmetry theorem",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "The Englert–Brout paper explicitly refers to the theorem of Goldstone, Salam and Weinberg.",
+      "evidence": [
+        {
+          "title": "Englert and Brout, Broken Symmetry and the Mass of Gauge Vector Mesons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.321",
+          "locator": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+          "source_kind": "original paper / publisher reference list"
+        },
+        {
+          "title": "Goldstone, Salam and Weinberg, Broken Symmetries",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.127.965",
+          "locator": "1962 byline and theorem",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg); 1962 byline and theorem",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "brout-weinberg-publication-citation-cited-broken-symmetry-theorem",
+      "source": "weinberg",
+      "target": "brout",
+      "type": "publication-citation",
+      "label": "Cited broken-symmetry theorem",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "The Englert–Brout paper explicitly refers to the theorem of Goldstone, Salam and Weinberg.",
+      "evidence": [
+        {
+          "title": "Englert and Brout, Broken Symmetry and the Mass of Gauge Vector Mesons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.321",
+          "locator": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg)",
+          "source_kind": "original paper / publisher reference list"
+        },
+        {
+          "title": "Goldstone, Salam and Weinberg, Broken Symmetries",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.127.965",
+          "locator": "1962 byline and theorem",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references 4–5 (Nambu), 7 (Goldstone–Salam–Weinberg); 1962 byline and theorem",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "higgs-goldstone-publication-citation-goldstone-model",
+      "source": "goldstone",
+      "target": "higgs",
+      "type": "publication-citation",
+      "label": "Goldstone model",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "Higgs’s gauge-boson paper explicitly references Goldstone’s model.",
+      "evidence": [
+        {
+          "title": "Higgs, Broken Symmetries and the Masses of Gauge Bosons",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.13.508",
+          "locator": "1964 byline and references to Goldstone",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1964 byline and references to Goldstone",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "higgs-englert-publication-citation-1966-retrospective-citation",
+      "source": "englert",
+      "target": "higgs",
+      "type": "publication-citation",
+      "label": "1966 retrospective citation",
+      "year_start": 1966,
+      "year_end": null,
+      "description": "Higgs’s later paper explicitly cites Englert and Brout alongside his own earlier work.",
+      "evidence": [
+        {
+          "title": "Higgs, Spontaneous Symmetry Breakdown without Massless Bosons",
+          "url": "https://journals.aps.org/pr/pdf/10.1103/PhysRev.145.1156",
+          "locator": "1966 discussion explicitly citing Englert and Brout",
+          "source_kind": "original paper scan"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1966 discussion explicitly citing Englert and Brout",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "higgs-brout-publication-citation-1966-retrospective-citation",
+      "source": "brout",
+      "target": "higgs",
+      "type": "publication-citation",
+      "label": "1966 retrospective citation",
+      "year_start": 1966,
+      "year_end": null,
+      "description": "Higgs’s later paper explicitly cites Englert and Brout alongside his own earlier work.",
+      "evidence": [
+        {
+          "title": "Higgs, Spontaneous Symmetry Breakdown without Massless Bosons",
+          "url": "https://journals.aps.org/pr/pdf/10.1103/PhysRev.145.1156",
+          "locator": "1966 discussion explicitly citing Englert and Brout",
+          "source_kind": "original paper scan"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1966 discussion explicitly citing Englert and Brout",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "philip-anderson-yang-publication-citation-yang-mills-context",
+      "source": "yang",
+      "target": "philip-anderson",
+      "type": "publication-citation",
+      "label": "Yang–Mills context",
+      "year_start": 1963,
+      "year_end": null,
+      "description": "Anderson’s plasmons paper explicitly discusses Yang–Mills vector bosons.",
+      "evidence": [
+        {
+          "title": "P. W. Anderson, Plasmons, Gauge Invariance, and Mass",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.130.439",
+          "locator": "1963 abstract explicitly invokes Yang–Mills vector bosons",
+          "source_kind": "original paper / publisher record"
+        },
+        {
+          "title": "Yang and Mills, Conservation of Isotopic Spin and Isotopic Gauge Invariance",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.96.191",
+          "locator": "1954 article title and Yang–Mills byline",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1963 abstract names Yang–Mills vector bosons; 1954 article title and byline identify the authors",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "philip-anderson-mills-publication-citation-yang-mills-context",
+      "source": "mills",
+      "target": "philip-anderson",
+      "type": "publication-citation",
+      "label": "Yang–Mills context",
+      "year_start": 1963,
+      "year_end": null,
+      "description": "Anderson’s plasmons paper explicitly discusses Yang–Mills vector bosons.",
+      "evidence": [
+        {
+          "title": "P. W. Anderson, Plasmons, Gauge Invariance, and Mass",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.130.439",
+          "locator": "1963 abstract explicitly invokes Yang–Mills vector bosons",
+          "source_kind": "original paper / publisher record"
+        },
+        {
+          "title": "Yang and Mills, Conservation of Isotopic Spin and Isotopic Gauge Invariance",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.96.191",
+          "locator": "1954 article title and Yang–Mills byline",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1963 abstract names Yang–Mills vector bosons; 1954 article title and byline identify the authors",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "gross-wilczek-coauthorship-asymptotic-freedom",
+      "source": "gross",
+      "target": "wilczek",
+      "type": "coauthorship",
+      "label": "Asymptotic freedom",
+      "year_start": 1973,
+      "year_end": null,
+      "description": "They jointly published one of the 1973 non-Abelian gauge-theory papers.",
+      "evidence": [
+        {
+          "title": "Gross and Wilczek, Ultraviolet Behavior of Non-Abelian Gauge Theories",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.30.1343",
+          "locator": "1973 coauthored paper",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1973 coauthored paper",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "politzer-gross-parallel-independent-asymptotic-freedom",
+      "source": "politzer",
+      "target": "gross",
+      "type": "parallel-independent",
+      "label": "Asymptotic freedom",
+      "year_start": 1973,
+      "year_end": null,
+      "description": "Politzer’s separate paper and the Gross–Wilczek paper appeared in the same issue; the cited historical account identifies independent calculations.",
+      "evidence": [
+        {
+          "title": "Politzer, Reliable Perturbative Results for Strong Interactions?",
+          "url": "https://doi.org/10.1103/PhysRevLett.30.1346",
+          "locator": "1973 independent paper",
+          "source_kind": "original paper / publisher metadata"
+        },
+        {
+          "title": "Gross and Wilczek, Ultraviolet Behavior of Non-Abelian Gauge Theories",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.30.1343",
+          "locator": "1973 coauthored paper",
+          "source_kind": "original paper / publisher record"
+        },
+        {
+          "title": "Physics Today, 2004 Nobel and asymptotic freedom",
+          "url": "https://physicstoday.aip.org/news/physics-nobel-prize-goes-to-gross-politzer-and-wilczek-for-their-discovery-of-asymptotic-freedom",
+          "locator": "Accounts of the two 25 June 1973 papers",
+          "source_kind": "scholarly historical reporting"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "1973 independent paper; 1973 coauthored paper; Accounts of the two 25 June 1973 papers",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "politzer-wilczek-parallel-independent-asymptotic-freedom",
+      "source": "politzer",
+      "target": "wilczek",
+      "type": "parallel-independent",
+      "label": "Asymptotic freedom",
+      "year_start": 1973,
+      "year_end": null,
+      "description": "Politzer’s separate paper and the Gross–Wilczek paper appeared in the same issue; the cited historical account identifies independent calculations.",
+      "evidence": [
+        {
+          "title": "Politzer, Reliable Perturbative Results for Strong Interactions?",
+          "url": "https://doi.org/10.1103/PhysRevLett.30.1346",
+          "locator": "1973 independent paper",
+          "source_kind": "original paper / publisher metadata"
+        },
+        {
+          "title": "Gross and Wilczek, Ultraviolet Behavior of Non-Abelian Gauge Theories",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.30.1343",
+          "locator": "1973 coauthored paper",
+          "source_kind": "original paper / publisher record"
+        },
+        {
+          "title": "Physics Today, 2004 Nobel and asymptotic freedom",
+          "url": "https://physicstoday.aip.org/news/physics-nobel-prize-goes-to-gross-politzer-and-wilczek-for-their-discovery-of-asymptotic-freedom",
+          "locator": "Accounts of the two 25 June 1973 papers",
+          "source_kind": "scholarly historical reporting"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "1973 independent paper; 1973 coauthored paper; Accounts of the two 25 June 1973 papers",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "gell-mann-zweig-parallel-work-quark-and-ace-models",
+      "source": "gell-mann",
+      "target": "zweig",
+      "type": "parallel-work",
+      "label": "Quark and ace models",
+      "year_start": 1964,
+      "year_end": null,
+      "description": "They put forward separate quark and ace schemes; this does not claim personal collaboration.",
+      "evidence": [
+        {
+          "title": "Gell-Mann, A Schematic Model of Baryons and Mesons",
+          "url": "https://doi.org/10.1016/S0031-9163(64)92001-3",
+          "locator": "1964 quark-model article",
+          "source_kind": "original paper / publisher metadata"
+        },
+        {
+          "title": "Zweig, An SU(3) Model for Strong Interaction Symmetry",
+          "url": "https://cds.cern.ch/record/352337",
+          "locator": "1964 CERN report, ace model",
+          "source_kind": "original report / CERN record"
+        },
+        {
+          "title": "Who invented quarks? CERN",
+          "url": "https://home.cern/who-invented-quarks/",
+          "locator": "Separate Gell-Mann paper and Zweig report and their dates",
+          "source_kind": "institutional historical summary"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "1964 quark-model article; 1964 CERN report, ace model; Separate Gell-Mann paper and Zweig report and their dates",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "yang-heisenberg-publication-citation-1954-references",
+      "source": "heisenberg",
+      "target": "yang",
+      "type": "publication-citation",
+      "label": "1954 references",
+      "year_start": 1954,
+      "year_end": null,
+      "description": "The joint Yang–Mills paper explicitly cites Heisenberg; citation alone does not establish a private relationship.",
+      "evidence": [
+        {
+          "title": "Yang and Mills, Conservation of Isotopic Spin and Isotopic Gauge Invariance",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.96.191",
+          "locator": "Printed p. 191, footnote 1; p. 194, footnote 9",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "Publisher reference list and original PDF OCR: Printed p. 191, footnote 1; p. 194, footnote 9",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "yang-pauli-publication-citation-1954-references",
+      "source": "pauli",
+      "target": "yang",
+      "type": "publication-citation",
+      "label": "1954 references",
+      "year_start": 1954,
+      "year_end": null,
+      "description": "The joint Yang–Mills paper explicitly cites Pauli; citation alone does not establish a private relationship.",
+      "evidence": [
+        {
+          "title": "Yang and Mills, Conservation of Isotopic Spin and Isotopic Gauge Invariance",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.96.191",
+          "locator": "Printed p. 192, footnote 6; p. 194, footnote 9",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "Publisher reference list and original PDF OCR: Printed p. 192, footnote 6; p. 194, footnote 9",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "yang-gell-mann-publication-citation-1954-references",
+      "source": "gell-mann",
+      "target": "yang",
+      "type": "publication-citation",
+      "label": "1954 references",
+      "year_start": 1954,
+      "year_end": null,
+      "description": "The joint Yang–Mills paper explicitly cites Gell-Mann; citation alone does not establish a private relationship.",
+      "evidence": [
+        {
+          "title": "Yang and Mills, Conservation of Isotopic Spin and Isotopic Gauge Invariance",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.96.191",
+          "locator": "Printed p. 195, footnote 10",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "Publisher reference list and original PDF OCR: Printed p. 195, footnote 10",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "mills-heisenberg-publication-citation-1954-references",
+      "source": "heisenberg",
+      "target": "mills",
+      "type": "publication-citation",
+      "label": "1954 references",
+      "year_start": 1954,
+      "year_end": null,
+      "description": "The joint Yang–Mills paper explicitly cites Heisenberg; citation alone does not establish a private relationship.",
+      "evidence": [
+        {
+          "title": "Yang and Mills, Conservation of Isotopic Spin and Isotopic Gauge Invariance",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.96.191",
+          "locator": "Printed p. 191, footnote 1; p. 194, footnote 9",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "Publisher reference list and original PDF OCR: Printed p. 191, footnote 1; p. 194, footnote 9",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "mills-pauli-publication-citation-1954-references",
+      "source": "pauli",
+      "target": "mills",
+      "type": "publication-citation",
+      "label": "1954 references",
+      "year_start": 1954,
+      "year_end": null,
+      "description": "The joint Yang–Mills paper explicitly cites Pauli; citation alone does not establish a private relationship.",
+      "evidence": [
+        {
+          "title": "Yang and Mills, Conservation of Isotopic Spin and Isotopic Gauge Invariance",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.96.191",
+          "locator": "Printed p. 192, footnote 6; p. 194, footnote 9",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "Publisher reference list and original PDF OCR: Printed p. 192, footnote 6; p. 194, footnote 9",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "mills-gell-mann-publication-citation-1954-references",
+      "source": "gell-mann",
+      "target": "mills",
+      "type": "publication-citation",
+      "label": "1954 references",
+      "year_start": 1954,
+      "year_end": null,
+      "description": "The joint Yang–Mills paper explicitly cites Gell-Mann; citation alone does not establish a private relationship.",
+      "evidence": [
+        {
+          "title": "Yang and Mills, Conservation of Isotopic Spin and Isotopic Gauge Invariance",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.96.191",
+          "locator": "Printed p. 195, footnote 10",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "Publisher reference list and original PDF OCR: Printed p. 195, footnote 10",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "dirac-bohr-correspondence-archive-correspondence",
+      "source": "dirac",
+      "target": "bohr",
+      "type": "correspondence",
+      "label": "Archive correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Dirac papers catalogue names this scientist among correspondents; individual letters and exact dates were not inspected.",
+      "evidence": [
+        {
+          "title": "P. A. M. Dirac papers, AIP archive catalogue",
+          "url": "https://history.aip.org/history/catalog/icos/1383.html",
+          "locator": "Collection description and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Collection description and named correspondents; individual letters not examined",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "dirac-born-correspondence-archive-correspondence",
+      "source": "dirac",
+      "target": "born",
+      "type": "correspondence",
+      "label": "Archive correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Dirac papers catalogue names this scientist among correspondents; individual letters and exact dates were not inspected.",
+      "evidence": [
+        {
+          "title": "P. A. M. Dirac papers, AIP archive catalogue",
+          "url": "https://history.aip.org/history/catalog/icos/1383.html",
+          "locator": "Collection description and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Collection description and named correspondents; individual letters not examined",
+      "chapter_links": [
+        "chapters/ch14.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "dirac-schrodinger-correspondence-archive-correspondence",
+      "source": "dirac",
+      "target": "schrodinger",
+      "type": "correspondence",
+      "label": "Archive correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Dirac papers catalogue names this scientist among correspondents; individual letters and exact dates were not inspected.",
+      "evidence": [
+        {
+          "title": "P. A. M. Dirac papers, AIP archive catalogue",
+          "url": "https://history.aip.org/history/catalog/icos/1383.html",
+          "locator": "Collection description and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Collection description and named correspondents; individual letters not examined",
+      "chapter_links": [
+        "chapters/ch14.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "dirac-heisenberg-correspondence-archive-correspondence",
+      "source": "dirac",
+      "target": "heisenberg",
+      "type": "correspondence",
+      "label": "Archive correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Dirac papers catalogue names this scientist among correspondents; individual letters and exact dates were not inspected.",
+      "evidence": [
+        {
+          "title": "P. A. M. Dirac papers, AIP archive catalogue",
+          "url": "https://history.aip.org/history/catalog/icos/1383.html",
+          "locator": "Collection description and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Collection description and named correspondents; individual letters not examined",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "dirac-pauli-correspondence-archive-correspondence",
+      "source": "dirac",
+      "target": "pauli",
+      "type": "correspondence",
+      "label": "Archive correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Dirac papers catalogue names this scientist among correspondents; individual letters and exact dates were not inspected.",
+      "evidence": [
+        {
+          "title": "P. A. M. Dirac papers, AIP archive catalogue",
+          "url": "https://history.aip.org/history/catalog/icos/1383.html",
+          "locator": "Collection description and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Collection description and named correspondents; individual letters not examined",
+      "chapter_links": [
+        "chapters/ch22.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "schrodinger-einstein-correspondence-archive-correspondence",
+      "source": "schrodinger",
+      "target": "einstein",
+      "type": "correspondence",
+      "label": "Archive correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Schrödinger correspondence catalogue names this scientist; individual letters and exact dates were not inspected.",
+      "evidence": [
+        {
+          "title": "Erwin Schrödinger selected correspondence, AIP archive catalogue",
+          "url": "https://history.aip.org/history/catalog/icos/5852.html",
+          "locator": "Collection description and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Collection description and named correspondents; individual letters not examined",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "schrodinger-born-correspondence-archive-correspondence",
+      "source": "schrodinger",
+      "target": "born",
+      "type": "correspondence",
+      "label": "Archive correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Schrödinger correspondence catalogue names this scientist; individual letters and exact dates were not inspected.",
+      "evidence": [
+        {
+          "title": "Erwin Schrödinger selected correspondence, AIP archive catalogue",
+          "url": "https://history.aip.org/history/catalog/icos/5852.html",
+          "locator": "Collection description and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Collection description and named correspondents; individual letters not examined",
+      "chapter_links": [
+        "chapters/ch14.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "schrodinger-pauli-correspondence-archive-correspondence",
+      "source": "schrodinger",
+      "target": "pauli",
+      "type": "correspondence",
+      "label": "Archive correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Schrödinger correspondence catalogue names this scientist; individual letters and exact dates were not inspected.",
+      "evidence": [
+        {
+          "title": "Erwin Schrödinger selected correspondence, AIP archive catalogue",
+          "url": "https://history.aip.org/history/catalog/icos/5852.html",
+          "locator": "Collection description and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Collection description and named correspondents; individual letters not examined",
+      "chapter_links": [
+        "chapters/ch15.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "schrodinger-planck-correspondence-archive-correspondence",
+      "source": "schrodinger",
+      "target": "planck",
+      "type": "correspondence",
+      "label": "Archive correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Schrödinger correspondence catalogue names this scientist; individual letters and exact dates were not inspected.",
+      "evidence": [
+        {
+          "title": "Erwin Schrödinger selected correspondence, AIP archive catalogue",
+          "url": "https://history.aip.org/history/catalog/icos/5852.html",
+          "locator": "Collection description and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Collection description and named correspondents; individual letters not examined",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "bohr-einstein-correspondence-bohr-correspondence",
+      "source": "bohr",
+      "target": "einstein",
+      "type": "correspondence",
+      "label": "Bohr correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Bohr archive supplement lists this scientist among correspondents; individual letters and their dates were not inspected for this edge.",
+      "evidence": [
+        {
+          "title": "Niels Bohr scientific correspondence, AIP archive catalogue",
+          "url": "https://history.aip.org/catalog/icos/3834.html",
+          "locator": "Supplement collection and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Supplement collection and named correspondents; individual letters not examined",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "bohr-heisenberg-correspondence-bohr-correspondence",
+      "source": "bohr",
+      "target": "heisenberg",
+      "type": "correspondence",
+      "label": "Bohr correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Bohr archive supplement lists this scientist among correspondents; individual letters and their dates were not inspected for this edge.",
+      "evidence": [
+        {
+          "title": "Niels Bohr scientific correspondence, AIP archive catalogue",
+          "url": "https://history.aip.org/catalog/icos/3834.html",
+          "locator": "Supplement collection and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Supplement collection and named correspondents; individual letters not examined",
+      "chapter_links": [
+        "chapters/ch18.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "bohr-pauli-correspondence-bohr-correspondence",
+      "source": "bohr",
+      "target": "pauli",
+      "type": "correspondence",
+      "label": "Bohr correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Bohr archive supplement lists this scientist among correspondents; individual letters and their dates were not inspected for this edge.",
+      "evidence": [
+        {
+          "title": "Niels Bohr scientific correspondence, AIP archive catalogue",
+          "url": "https://history.aip.org/catalog/icos/3834.html",
+          "locator": "Supplement collection and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Supplement collection and named correspondents; individual letters not examined",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "bohr-dirac-correspondence-bohr-correspondence",
+      "source": "bohr",
+      "target": "dirac",
+      "type": "correspondence",
+      "label": "Bohr correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Bohr archive supplement lists this scientist among correspondents; individual letters and their dates were not inspected for this edge.",
+      "evidence": [
+        {
+          "title": "Niels Bohr scientific correspondence, AIP archive catalogue",
+          "url": "https://history.aip.org/catalog/icos/3834.html",
+          "locator": "Supplement collection and named correspondents; individual letters not examined",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Supplement collection and named correspondents; individual letters not examined",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "bohr-pauli-correspondence-record-1922-1956-letters",
+      "source": "bohr",
+      "target": "pauli",
+      "type": "correspondence-record",
+      "label": "1922–1956 letters",
+      "year_start": 1922,
+      "year_end": 1956,
+      "description": "A separate archival catalogue specifically identifies Pauli–Bohr correspondence.",
+      "evidence": [
+        {
+          "title": "Wolfgang Pauli correspondence with Niels Bohr",
+          "url": "https://history.aip.org/history/catalog/icos/1490.html",
+          "locator": "Catalogue description, 1922–1956",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Catalogue description, 1922–1956",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "planck-einstein-correspondence-einstein-archive",
+      "source": "planck",
+      "target": "einstein",
+      "type": "correspondence",
+      "label": "Einstein archive",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Einstein collection identifies Planck among correspondents; individual letters and exact dates were not inspected.",
+      "evidence": [
+        {
+          "title": "Albert Einstein collection, AIP archive catalogue",
+          "url": "https://history.aip.org/catalog/icos/1394.html",
+          "locator": "Collection description: Planck is a correspondent",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Collection description: Planck is a correspondent",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "born-einstein-correspondence-born-einstein-correspondence",
+      "source": "born",
+      "target": "einstein",
+      "type": "correspondence",
+      "label": "Born–Einstein correspondence",
+      "year_start": null,
+      "year_end": null,
+      "description": "The Born archive contains scientific and family correspondence, including Einstein.",
+      "evidence": [
+        {
+          "title": "Max Born correspondence with Albert Einstein",
+          "url": "https://history.aip.org/history/catalog/icos/1356.html",
+          "locator": "Archive catalogue, circa 1916–1954; individual letters not inspected",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Archive catalogue, circa 1916–1954; individual letters not inspected",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "einstein-bohr-friendship-affection-in-letters",
+      "source": "einstein",
+      "target": "bohr",
+      "type": "friendship",
+      "label": "Affection in letters",
+      "year_start": 1922,
+      "year_end": 1923,
+      "description": "Their published 1922–23 letters express mutual affection and admiration; the claim is bounded to those letters.",
+      "evidence": [
+        {
+          "title": "Einstein and Bohr: letters of 1922 and 1923",
+          "url": "https://www.einstein.caltech.edu/documents/27041/nobel-ae-bohr.pdf",
+          "locator": "11 November 1922 and 10 January 1923, facsimiles and translations",
+          "source_kind": "contemporary letters in edited collection"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "11 November 1922 and 10 January 1923, facsimiles and translations",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "einstein-bohr-scientific-debate-epr-and-bohr-s-reply",
+      "source": "einstein",
+      "target": "bohr",
+      "type": "scientific-debate",
+      "label": "EPR and Bohr’s reply",
+      "year_start": 1935,
+      "year_end": null,
+      "description": "Einstein, Podolsky and Rosen argued about completeness; Bohr replied to that paper.",
+      "evidence": [
+        {
+          "title": "Einstein, Podolsky and Rosen, Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?",
+          "url": "https://doi.org/10.1103/PhysRev.47.777",
+          "locator": "1935 article and author list",
+          "source_kind": "original paper / publisher record"
+        },
+        {
+          "title": "Bohr, Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?",
+          "url": "https://doi.org/10.1103/PhysRev.48.696",
+          "locator": "1935 reply to EPR",
+          "source_kind": "original paper / publisher record"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1935 article and author list; 1935 reply to EPR",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "einstein-grossmann-coauthorship-entwurf-theory",
+      "source": "einstein",
+      "target": "grossmann",
+      "type": "coauthorship",
+      "label": "Entwurf theory",
+      "year_start": 1913,
+      "year_end": null,
+      "description": "Their joint Entwurf assigns physical and mathematical parts to Einstein and Grossmann.",
+      "evidence": [
+        {
+          "title": "Einstein and Grossmann, Entwurf einer verallgemeinerten Relativitätstheorie",
+          "url": "https://zenodo.org/records/7092832",
+          "locator": "1913 work: physical and mathematical parts and credited authors",
+          "source_kind": "archival publication record"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "1913 work: physical and mathematical parts and credited authors",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "einstein-grossmann-friendship-dissertation-dedication",
+      "source": "einstein",
+      "target": "grossmann",
+      "type": "friendship",
+      "label": "Friendship in quoted documents",
+      "year_start": 1901,
+      "year_end": 1905,
+      "description": "A tertiary biography quotes Einstein calling Grossmann a friend in an 1901 letter and dedicating his 1905 dissertation to him.",
+      "evidence": [
+        {
+          "title": "Marcel Grossmann biography and correspondence",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Grossmann/",
+          "locator": "Biography paragraphs quoting the 1901 Einstein–Grossmann exchange and 1905 dissertation dedication",
+          "source_kind": "tertiary biography quoting documents"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Biography transcription of the 1901 exchange and 1905 dedication; original manuscripts not independently inspected",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "minkowski-einstein-teaching-eth-teacher",
+      "source": "minkowski",
+      "target": "einstein",
+      "type": "teaching",
+      "label": "ETH teacher",
+      "year_start": null,
+      "year_end": null,
+      "description": "The ETH archive identifies Minkowski as Einstein’s former teacher; no private dialogue is reconstructed.",
+      "evidence": [
+        {
+          "title": "Hermann Minkowski, ETH library and university archive",
+          "url": "https://library.ethz.ch/sammlungen-und-archive/kurzportraets/hermann-minkowski-1864-1909.html",
+          "locator": "Einstein student record and spacetime work",
+          "source_kind": "university archive"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Einstein student record and spacetime work",
+      "chapter_links": [
+        "chapters/ch08.html"
+      ],
+      "directed": true
+    },
+    {
+      "id": "einstein-schwarzschild-correspondence-1916-gravitation-letter",
+      "source": "einstein",
+      "target": "schwarzschild",
+      "type": "correspondence",
+      "label": "1916 gravitation letter",
+      "year_start": 1916,
+      "year_end": null,
+      "description": "Einstein’s 9 January letter discusses Schwarzschild’s solution and its presentation; the cited scholarly edition quotes it.",
+      "evidence": [
+        {
+          "title": "The First Solutions and the Challenge of Their Interpretation",
+          "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781400888689-008/html",
+          "locator": "Scholarly edition quotes Einstein to Schwarzschild, 9 January 1916",
+          "source_kind": "scholarly edition quoting contemporary letter"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Scholarly edition quotes Einstein to Schwarzschild, 9 January 1916",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "bose-einstein-publication-facilitation-translation-and-submission",
+      "source": "bose",
+      "target": "einstein",
+      "type": "publication-facilitation",
+      "label": "Translation and submission",
+      "year_start": 1924,
+      "year_end": null,
+      "description": "Einstein translated Bose’s paper and arranged its submission, as recorded in the cited postcard and historical study.",
+      "evidence": [
+        {
+          "title": "Bose, Einstein and the origins of quantum statistics",
+          "url": "https://doi.org/10.1063/1.2387088",
+          "locator": "1924 Einstein postcard, translation and publication; historical account",
+          "source_kind": "scholarly history quoting correspondence"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "1924 Einstein postcard, translation and publication; historical account",
+      "chapter_links": [
+        "chapters/ch10.html"
+      ],
+      "directed": true
+    },
+    {
+      "id": "bose-einstein-scientific-development-quantum-statistics",
+      "source": "bose",
+      "target": "einstein",
+      "type": "scientific-development",
+      "label": "Quantum statistics",
+      "year_start": 1924,
+      "year_end": null,
+      "description": "Einstein extended Bose’s radiation counting to material gases; the cited source distinguishes their contributions.",
+      "evidence": [
+        {
+          "title": "Bose, Einstein and the origins of quantum statistics",
+          "url": "https://doi.org/10.1063/1.2387088",
+          "locator": "1924 Einstein postcard, translation and publication; historical account",
+          "source_kind": "scholarly history quoting correspondence"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "1924 Einstein postcard, translation and publication; historical account",
+      "chapter_links": [
+        "chapters/ch10.html"
+      ],
+      "directed": true
+    },
+    {
+      "id": "de-broglie-einstein-intellectual-citation-matter-waves-and-gases",
+      "source": "de-broglie",
+      "target": "einstein",
+      "type": "intellectual-citation",
+      "label": "Matter waves and gases",
+      "year_start": 1925,
+      "year_end": null,
+      "description": "The Einstein Papers introduction documents Einstein’s use of de Broglie’s matter-wave ideas in the gas work.",
+      "evidence": [
+        {
+          "title": "Collected Papers of Albert Einstein, Volume 15 introduction",
+          "url": "https://assets.press.princeton.edu/chapters/i11327.pdf",
+          "locator": "Introduction, matter-wave and ideal-gas discussion",
+          "source_kind": "scholarly edition introduction"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Introduction, matter-wave and ideal-gas discussion",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "einstein-schrodinger-scientific-discussion-gas-statistics-and-wave-mechanics",
+      "source": "einstein",
+      "target": "schrodinger",
+      "type": "scientific-discussion",
+      "label": "Gas statistics and wave mechanics",
+      "year_start": 1925,
+      "year_end": 1926,
+      "description": "The scholarly edition discusses Einstein–Schrödinger exchanges about statistics and matter waves, cautiously as partial inspiration.",
+      "evidence": [
+        {
+          "title": "Collected Papers of Albert Einstein, Volume 15 introduction",
+          "url": "https://assets.press.princeton.edu/chapters/i11327.pdf",
+          "locator": "Introduction, matter-wave and ideal-gas discussion",
+          "source_kind": "scholarly edition introduction"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Introduction, matter-wave and ideal-gas discussion",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "rutherford-bohr-scientific-association-manchester-work",
+      "source": "rutherford",
+      "target": "bohr",
+      "type": "scientific-association",
+      "label": "Manchester work",
+      "year_start": 1912,
+      "year_end": null,
+      "description": "Bohr worked with Rutherford at Manchester; the cited institutional history dates the association.",
+      "evidence": [
+        {
+          "title": "Rutherford’s Nuclear World, AIP",
+          "url": "https://history.aip.org/exhibits/rutherford/sections/alpha-particles-atom.html",
+          "locator": "Bohr first worked with Rutherford in Manchester in 1912",
+          "source_kind": "institutional history"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Bohr first worked with Rutherford in Manchester in 1912",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "schrodinger-heisenberg-scientific-response-equivalence-of-mechanics",
+      "source": "heisenberg",
+      "target": "schrodinger",
+      "type": "scientific-response",
+      "label": "Equivalence of mechanics",
+      "year_start": 1926,
+      "year_end": null,
+      "description": "Schrödinger’s paper explicitly compares his wave mechanics with the Heisenberg–Born–Jordan formulation.",
+      "evidence": [
+        {
+          "title": "Schrödinger, On the Relation of Heisenberg-Born-Jordan Quantum Mechanics to Mine",
+          "url": "https://strangepaths.com/wp-content/uploads/2008/01/schrodinger1926c.pdf",
+          "locator": "1926 original paper, title and first page",
+          "source_kind": "original paper scan"
+        },
+        {
+          "title": "Born, Heisenberg and Jordan, Zur Quantenmechanik II",
+          "url": "https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/born_jordan_heisenberg_ZPhys_35_557_1926.pdf",
+          "locator": "Opening page and three-author byline; received 16 Nov 1925",
+          "source_kind": "original paper scan"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1926 original paper, title and first page; Opening page and three-author byline; received 16 Nov 1925",
+      "chapter_links": [],
+      "directed": true
+    },
+    {
+      "id": "schrodinger-born-scientific-response-equivalence-of-mechanics",
+      "source": "born",
+      "target": "schrodinger",
+      "type": "scientific-response",
+      "label": "Equivalence of mechanics",
+      "year_start": 1926,
+      "year_end": null,
+      "description": "Schrödinger’s paper explicitly compares his wave mechanics with the Heisenberg–Born–Jordan formulation.",
+      "evidence": [
+        {
+          "title": "Schrödinger, On the Relation of Heisenberg-Born-Jordan Quantum Mechanics to Mine",
+          "url": "https://strangepaths.com/wp-content/uploads/2008/01/schrodinger1926c.pdf",
+          "locator": "1926 original paper, title and first page",
+          "source_kind": "original paper scan"
+        },
+        {
+          "title": "Born, Heisenberg and Jordan, Zur Quantenmechanik II",
+          "url": "https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/born_jordan_heisenberg_ZPhys_35_557_1926.pdf",
+          "locator": "Opening page and three-author byline; received 16 Nov 1925",
+          "source_kind": "original paper scan"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1926 original paper, title and first page; Opening page and three-author byline; received 16 Nov 1925",
+      "chapter_links": [
+        "chapters/ch14.html"
+      ],
+      "directed": true
+    },
+    {
+      "id": "schrodinger-jordan-scientific-response-equivalence-of-mechanics",
+      "source": "jordan",
+      "target": "schrodinger",
+      "type": "scientific-response",
+      "label": "Equivalence of mechanics",
+      "year_start": 1926,
+      "year_end": null,
+      "description": "Schrödinger’s paper explicitly compares his wave mechanics with the Heisenberg–Born–Jordan formulation.",
+      "evidence": [
+        {
+          "title": "Schrödinger, On the Relation of Heisenberg-Born-Jordan Quantum Mechanics to Mine",
+          "url": "https://strangepaths.com/wp-content/uploads/2008/01/schrodinger1926c.pdf",
+          "locator": "1926 original paper, title and first page",
+          "source_kind": "original paper scan"
+        },
+        {
+          "title": "Born, Heisenberg and Jordan, Zur Quantenmechanik II",
+          "url": "https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/born_jordan_heisenberg_ZPhys_35_557_1926.pdf",
+          "locator": "Opening page and three-author byline; received 16 Nov 1925",
+          "source_kind": "original paper scan"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "1926 original paper, title and first page; Opening page and three-author byline; received 16 Nov 1925",
+      "chapter_links": [
+        "chapters/ch14.html"
+      ],
+      "directed": true
+    },
+    {
+      "id": "fermi-dirac-parallel-independent-quantum-statistics",
+      "source": "fermi",
+      "target": "dirac",
+      "type": "parallel-independent",
+      "label": "Quantum statistics",
+      "year_start": 1926,
+      "year_end": null,
+      "description": "Fermi and Dirac reached related exclusion-based statistics by distinct routes; the two original publications and historical analysis are cited.",
+      "evidence": [
+        {
+          "title": "Fermi, Zur Quantelung des idealen einatomigen Gases",
+          "url": "https://doi.org/10.1007/BF01400221",
+          "locator": "1926 quantum-gas paper, Zeitschrift für Physik 36, 902–912",
+          "source_kind": "original paper / publisher metadata"
+        },
+        {
+          "title": "Dirac, On the Theory of Quantum Mechanics",
+          "url": "https://ethw-images.s3.us-east-va.perf.cloud.ovh.us/ethw/0/06/P2_Proc._R._Soc._Lond._A-1926-Dirac-661-77.pdf",
+          "locator": "1926 paper, identical-particle symmetry treatment",
+          "source_kind": "original paper scan"
+        },
+        {
+          "title": "Fermi–Dirac statistics and their independent routes",
+          "url": "https://link.springer.com/article/10.1140/epjh/s13129-021-00033-6",
+          "locator": "Historical analysis of 1926 papers and Pauli correspondence",
+          "source_kind": "scholarly historical analysis"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "1926 quantum-gas paper, Zeitschrift für Physik 36, 902–912; 1926 paper, identical-particle symmetry treatment; Historical analysis of 1926 papers and Pauli correspondence",
+      "chapter_links": [
+        "chapters/ch22.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "dirac-carl-anderson-theory-experiment-positron-history",
+      "source": "dirac",
+      "target": "carl-anderson",
+      "type": "theory-experiment",
+      "label": "Positron history",
+      "year_start": 1931,
+      "year_end": 1933,
+      "description": "Dirac’s theory and Anderson’s later positive-electron observations are distinct contributions; the participant lecture discusses their connection.",
+      "evidence": [
+        {
+          "title": "Dirac, Quantised Singularities in the Electromagnetic Field",
+          "url": "https://www.physics.mcgill.ca/~keshav/551III/dirac1931.pdf",
+          "locator": "1931 paper, prediction of an antielectron",
+          "source_kind": "original paper / publisher record"
+        },
+        {
+          "title": "Anderson, The Positive Electron",
+          "url": "https://doi.org/10.1103/PhysRev.43.491",
+          "locator": "1933 experimental paper, positron observations",
+          "source_kind": "original paper / publisher record"
+        },
+        {
+          "title": "Carl Anderson Nobel lecture",
+          "url": "https://www.nobelprize.org/uploads/2018/06/anderson-lecture.pdf",
+          "locator": "Experimental positive-electron account and theoretical context",
+          "source_kind": "participant lecture"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "1931 paper, prediction of an antielectron; 1933 experimental paper, positron observations; Experimental positive-electron account and theoretical context",
+      "chapter_links": [],
+      "directed": false
+    },
+    {
+      "id": "galileo-kepler-correspondence-1597-book-exchange",
+      "source": "galileo",
+      "target": "kepler",
+      "type": "correspondence",
+      "label": "Galileo acknowledges Kepler’s book",
+      "year_start": 1597,
+      "year_end": null,
+      "description": "The Museo Galileo archive records Galileo’s letter acknowledging Kepler’s book.",
+      "evidence": [
+        {
+          "title": "Galileo archive chronology, 1597",
+          "url": "https://galileoteca.museogalileo.it/GTArchivi/QCrono?anno=1597&lang=it",
+          "locator": "4 August 1597 Galileo letter acknowledges Kepler’s book",
+          "source_kind": "museum archive chronology"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "4 August 1597 Galileo letter acknowledges Kepler’s book",
+      "chapter_links": [
+        "prologue.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "kepler-newton-scientific-development-planetary-motion",
+      "source": "kepler",
+      "target": "newton",
+      "type": "scientific-development",
+      "label": "Planetary motion",
+      "year_start": 1687,
+      "year_end": null,
+      "description": "Newton’s Principia treated the astronomical rules associated with Kepler; the cited history discusses their approximate status.",
+      "evidence": [
+        {
+          "title": "Newton’s Principia and Kepler’s planetary findings",
+          "url": "https://plato.stanford.edu/archives/win2019/entries/newton-principia/",
+          "locator": "Historical discussion of the Principia and Keplerian rules",
+          "source_kind": "scholarly reference"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Historical discussion of the Principia and Keplerian rules",
+      "chapter_links": [
+        "prologue.html"
+      ],
+      "directed": true
+    },
+    {
+      "id": "newton-huygens-scientific-debate-1673-scientific-response",
+      "source": "newton",
+      "target": "huygens",
+      "type": "scientific-debate",
+      "label": "1673 scientific response",
+      "year_start": 1673,
+      "year_end": null,
+      "description": "The Royal Society catalogue describes Newton responding to Huygens on optical and dynamical questions through Oldenburg.",
+      "evidence": [
+        {
+          "title": "Newton to Oldenburg, 23 June 1673",
+          "url": "https://catalogues.royalsociety.org/calmview/Record.aspx?id=EL%2FN1%2F47&src=CalmView.Catalog",
+          "locator": "Catalogue describes Newton response to Huygens on optics and motion",
+          "source_kind": "archive catalogue"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "Catalogue describes Newton response to Huygens on optics and motion",
+      "chapter_links": [
+        "prologue.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "newton-halley-publication-facilitation-principia-publication",
+      "source": "halley",
+      "target": "newton",
+      "type": "publication-facilitation",
+      "label": "Principia publication",
+      "year_start": 1686,
+      "year_end": 1687,
+      "description": "Newton’s letters discuss corrections and thank Halley for helping move the printing forward.",
+      "evidence": [
+        {
+          "title": "Newton to Halley, 20 June 1686",
+          "url": "https://newtonproject.ox.ac.uk/view/texts/normalized/NATP00325",
+          "locator": "Letter discusses Hooke, Wren and priority; Newton is one witness",
+          "source_kind": "contemporary letter / edited archive"
+        },
+        {
+          "title": "Newton to Halley, corrections to Principia",
+          "url": "https://www.newtonproject.ox.ac.uk/view/texts/diplomatic/NATP00329",
+          "locator": "13 February 1686/7 letter on printing and corrections",
+          "source_kind": "contemporary letter / edited archive"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "Letter discusses Hooke, Wren and priority; Newton is one witness; 13 February 1686/7 letter on printing and corrections",
+      "chapter_links": [
+        "prologue.html"
+      ],
+      "directed": true
+    },
+    {
+      "id": "newton-hooke-priority-dispute-inverse-square-priority",
+      "source": "newton",
+      "target": "hooke",
+      "type": "priority-dispute",
+      "label": "Inverse-square priority",
+      "year_start": 1686,
+      "year_end": null,
+      "description": "Newton’s letter disputes Hooke’s priority claims; it is Newton’s account and must not be treated as an impartial verdict.",
+      "evidence": [
+        {
+          "title": "Newton to Halley, 20 June 1686",
+          "url": "https://newtonproject.ox.ac.uk/view/texts/normalized/NATP00325",
+          "locator": "Letter discusses Hooke, Wren and priority; Newton is one witness",
+          "source_kind": "contemporary letter / edited archive"
+        }
+      ],
+      "confidence": "documented",
+      "read_scope": "Letter discusses Hooke, Wren and priority; Newton is one witness",
+      "chapter_links": [
+        "prologue.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "halley-hooke-scientific-discussion-orbital-dynamics-discussion",
+      "source": "halley",
+      "target": "hooke",
+      "type": "scientific-discussion",
+      "label": "Orbital dynamics discussion",
+      "year_start": 1684,
+      "year_end": null,
+      "description": "The Newton Project introduction records their discussion of orbital dynamics in early 1684.",
+      "evidence": [
+        {
+          "title": "Newton Project, introduction to texts",
+          "url": "https://www.newtonproject.ox.ac.uk/texts/introduction",
+          "locator": "1684 Halley–Hooke–Wren discussion and 1686 disagreement",
+          "source_kind": "scholarly archive introduction"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "1684 Halley–Hooke–Wren discussion and 1686 disagreement",
+      "chapter_links": [
+        "prologue.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "halley-wren-scientific-discussion-orbital-dynamics-discussion",
+      "source": "halley",
+      "target": "wren",
+      "type": "scientific-discussion",
+      "label": "Orbital dynamics discussion",
+      "year_start": 1684,
+      "year_end": null,
+      "description": "The Newton Project introduction records their discussion of orbital dynamics in early 1684.",
+      "evidence": [
+        {
+          "title": "Newton Project, introduction to texts",
+          "url": "https://www.newtonproject.ox.ac.uk/texts/introduction",
+          "locator": "1684 Halley–Hooke–Wren discussion and 1686 disagreement",
+          "source_kind": "scholarly archive introduction"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "1684 Halley–Hooke–Wren discussion and 1686 disagreement",
+      "chapter_links": [
+        "prologue.html"
+      ],
+      "directed": false
+    },
+    {
+      "id": "hooke-wren-scientific-discussion-orbital-dynamics-discussion",
+      "source": "hooke",
+      "target": "wren",
+      "type": "scientific-discussion",
+      "label": "Orbital dynamics discussion",
+      "year_start": 1684,
+      "year_end": null,
+      "description": "The Newton Project introduction records their discussion of orbital dynamics in early 1684.",
+      "evidence": [
+        {
+          "title": "Newton Project, introduction to texts",
+          "url": "https://www.newtonproject.ox.ac.uk/texts/introduction",
+          "locator": "1684 Halley–Hooke–Wren discussion and 1686 disagreement",
+          "source_kind": "scholarly archive introduction"
+        }
+      ],
+      "confidence": "documented, scope limited to cited record",
+      "read_scope": "1684 Halley–Hooke–Wren discussion and 1686 disagreement",
+      "chapter_links": [
+        "prologue.html"
+      ],
+      "directed": false
+    }
+  ],
+  "coverage": {
+    "node_count": 41,
+    "edge_count": 79,
+    "unconnected_nodes": [],
+    "group_counts": {
+      "quantum": 31,
+      "relativity": 3,
+      "classical": 7
+    }
+  },
+  "notes": [
+    "These selected relationships are not a complete account of the scientists’ lives or connections.",
+    "An archival catalogue naming correspondents does not by itself reveal the contents of their letters.",
+    "A directed arrow identifies the documented direction of a citation, scientific response, teaching, publication assistance, or historical development; it does not imply a private relationship.",
+    "Parallel work and coauthorship do not by themselves establish friendship; absent edges do not imply lack of a relationship."
+  ]
+}</script>
+<script>
+"use strict";
+const DATA=JSON.parse(document.getElementById("atlas-data").textContent);
+const $=id=>document.getElementById(id), NS="http://www.w3.org/2000/svg";
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fold=s=>String(s??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const nodes=DATA.nodes.map(n=>({...n,id:String(n.id),name:n.name||n.label||n.id,short:n.short||n.label||(n.name||n.id).split(" ").slice(-1)[0],group:fold(n.group||"quantum")}));
+const nodeById=new Map(nodes.map(n=>[n.id,n]));
+const edges=DATA.edges.map((e,i)=>({...e,id:String(e.id||"edge-"+i),source:String(e.source),target:String(e.target),type:String(e.type||"documented_relation"),evidence:e.evidence||[],chapter_links:e.chapter_links||[]}));
+function typeInfo(t){
+ const s=fold(t).replace(/[_-]/g," ");
+ if(/coauthor|collabor/.test(s))return{category:"collaboration",label:"Coauthorship / collaboration",color:"#80d0e1"};
+ if(/mentor|teach|student/.test(s))return{category:"teaching",label:"Mentorship / teaching",color:"#e6bf7d"};
+ if(/friend/.test(s))return{category:"friendship",label:"Documented friendship",color:"#9ad4b2"};
+ if(/debate|disagree|rival|priority/.test(s))return{category:"debate",label:"Debate / priority dispute",color:"#ec9eaa"};
+ if(/parallel|independent/.test(s))return{category:"parallel",label:"Parallel discoveries",color:"#b9a5ee"};
+ if(/facilita/.test(s))return{category:"publication",label:"Publication assistance",color:"#c7b8e8"};
+ if(/correspond|letter/.test(s))return{category:"correspondence",label:"Correspondence",color:"#aabfe0"};
+ if(/influ|citation|intellect|precursor|build/.test(s))return{category:"citation",label:"Citation / intellectual link",color:"#a8cda5"};
+ return{category:"exchange",label:"Scientific exchange",color:"#aabfd2"};
+}
+const types=[...new Set(edges.map(e=>e.type))];
+const categories=[...new Map(types.map(t=>[typeInfo(t).category,typeInfo(t)])).values()];
+const ERAS=[
+ {title:"Quantum beginnings",date:"1900–1919",ids:["planck","einstein","rutherford","bohr"]},
+ {title:"Making quantum mechanics",date:"1920–1932",ids:["bose","de-broglie","heisenberg","born","jordan","schrodinger","pauli","dirac","carl-anderson"]},
+ {title:"Fields, matter and parity",date:"1930–1959",ids:["fermi","philip-anderson","yang","mills","lee","wu"]},
+ {title:"Symmetry and mass",date:"1960–1967",ids:["nambu","goldstone","englert","brout","higgs","salam","weinberg"]},
+ {title:"Quarks and the strong force",date:"1964–1973",ids:["gell-mann","zweig","gross","wilczek","politzer"]}
+];
+const eraById=new Map(ERAS.flatMap((e,i)=>e.ids.map(id=>[id,i])));
+const state={person:"einstein",edge:null,bundle:null,mode:"person",focus:false,context:false,search:"",period:"all",types:new Set(types),view:"network",tour:null,scale:1};
+let visible={nodes:[],edges:[]}, positions=new Map(),drawTimer;
+function dateText(e){if(e.year_start==null)return"Date not specified";return e.year_end&&e.year_end!==e.year_start?e.year_start+"–"+e.year_end:String(e.year_start)}
+function isQuantum(n){return /quantum|core/.test(n.group)}
+function sourceLink(a){const u=typeof a==="string"?a:(a.url||a.href||a.path||"");return /^(https?:\/\/|[^:]+$)/i.test(u)?u:""}
+function chapterLinks(list){return (list||[]).map(a=>{const u=sourceLink(a);if(!u)return"";const m=u.match(/ch([0-9]+)(?:-s([0-9]+))?[.]html/);const label=typeof a==="string"?(m?"Chapter "+Number(m[1])+(m[2]?" · Supplement "+Number(m[2]):""):(a.includes("lives/")?"Linked life portrait":"Read in the textbook")):(a.title||a.label||"Read in the textbook");return '<a href="publication-notes.html?artifact=%27%2Besc%28u%29%2B%27">'+esc(label)+'</a>'}).join("")}
+function periodMatch(e){
+ if(state.period==="all")return true;
+ if(e.year_start==null)return false;
+ const a=Number(e.year_start),b=Number(e.year_end||a);
+ if(state.period==="early")return a<1900;
+ if(state.period==="later")return b>=1980;
+ const y=Number(state.period);return a<=y+19&&b>=y;
+}
+function getVisible(){
+ let ns=nodes.filter(n=>state.context||isQuantum(n));let ids=new Set(ns.map(n=>n.id));
+ let es=edges.filter(e=>ids.has(e.source)&&ids.has(e.target)&&state.types.has(e.type)&&periodMatch(e));
+ if(state.tour){const ts=new Set(state.tour);es=es.filter(e=>ts.has(e.source)&&ts.has(e.target));ns=ns.filter(n=>ts.has(n.id))}
+ if(state.search){const q=fold(state.search);es=es.filter(e=>fold([nodeById.get(e.source)?.name,nodeById.get(e.target)?.name,e.label,e.description,e.type].join(" ")).includes(q));const hit=new Set(es.flatMap(e=>[e.source,e.target]));ns=ns.filter(n=>hit.has(n.id)||fold(n.name+" "+(n.role||"")).includes(q))}
+ if(state.mode==="person")es=state.person?es.filter(e=>e.source===state.person||e.target===state.person):[];
+ if(state.mode==="bridges")es=es.filter(e=>eraById.get(e.source)!==eraById.get(e.target));
+ if(state.person&&state.focus){es=es.filter(e=>e.source===state.person||e.target===state.person);const hit=new Set(es.flatMap(e=>[e.source,e.target]).concat(state.person));ns=ns.filter(n=>hit.has(n.id))}
+ ids=new Set(ns.map(n=>n.id));es=es.filter(e=>ids.has(e.source)&&ids.has(e.target));return{nodes:ns,edges:es};
+}
+function selectPerson(id){state.person=id;state.edge=null;state.bundle=null;state.tour=null;state.mode="person";$("person").value=id;render();if(id){const pos=positions.get(id),box=$("map-scroll");if(pos&&box.scrollWidth>box.clientWidth)box.scrollLeft=Math.max(0,pos.x*($("network").getBoundingClientRect().width/1500)-box.clientWidth/2)}}
+function selectEdge(id){state.edge=id;state.bundle=null;const e=edges.find(x=>x.id===id);if(e&&(!state.person||(e.source!==state.person&&e.target!==state.person))){state.person=e.source;$("person").value=state.person}renderInspector();drawGraph()}
+function selectBundle(list){state.bundle=list;state.edge=null;renderInspector();drawGraph()}
+function setMode(mode){state.mode=mode;state.edge=null;state.bundle=null;state.tour=null;render()}
+function connected(id){return visible.edges.filter(e=>e.source===id||e.target===id)}
+function labelPair(e){return(nodeById.get(e.source)?.short||e.source)+" — "+(nodeById.get(e.target)?.short||e.target)}
+function renderInspector(){
+ if(state.bundle){const records=state.bundle.map(id=>edges.find(e=>e.id===id)).filter(Boolean);if(records.length){$("inspector").innerHTML='<div class="tag">One connection · '+records.length+' documented records</div><h2>'+esc(labelPair(records[0]))+'</h2><p>These are separate claims. Select a record to read its exact description, dates, sources and limits.</p><div class="relationship-choices">'+records.map(e=>'<button class="edge-choice" data-edge="'+esc(e.id)+'">'+esc(e.label||e.description)+'<span>'+esc(dateText(e))+' · '+esc(typeInfo(e.type).label)+'</span></button>').join("")+'</div>';$("inspector").querySelectorAll("[data-edge]").forEach(b=>b.onclick=()=>selectEdge(b.dataset.edge));return}}
+ const e=edges.find(e=>e.id===state.edge);
+ if(e){const info=typeInfo(e.type),direction=e.directed?nodeById.get(e.source)?.name+" → "+nodeById.get(e.target)?.name:"Undirected record: no direction of influence is asserted";
+ $("inspector").innerHTML='<button class="back-person" id="back-person">Back to the scientist</button><div class="tag" style="margin-top:14px;color:'+info.color+'">'+esc(info.label)+' · '+esc(dateText(e))+'</div><h2>'+esc(labelPair(e))+'</h2><p>'+esc(e.description||e.label)+'</p><p class="limitations">'+esc(direction)+'</p><h3>Evidence</h3>'+e.evidence.map(source=>'<div class="evidence-source">'+(sourceLink(source)?'<a href="publication-notes.html?artifact=%27%2Besc%28sourceLink%28source%29%29%2B%27" target="_blank" rel="noopener">'+esc(source.title||"Source record")+'</a>':esc(source.title||"Source record"))+'<small>'+esc([source.source_kind,source.locator].filter(Boolean).join(" · "))+'</small></div>').join("")+'<p class="limitations">'+esc(e.read_scope||"")+'</p><div class="book-links">'+chapterLinks(e.chapter_links)+'</div>';
+ $("back-person").onclick=()=>{state.edge=null;renderInspector();drawGraph()};return}
+ const n=nodeById.get(state.person);
+ if(!n){$("inspector").innerHTML='<div class="tag">Explore the evidence</div><h2>Select a scientist or a line</h2><p>One scientist reveals a small set of connections. A line may contain several records; open them to distinguish friendship, coauthorship, correspondence and scientific links.</p><button id="start-einstein">Start with Einstein</button>';$("start-einstein").onclick=()=>selectPerson("einstein");return}
+ const rel=connected(n.id),byPerson=new Map();rel.forEach(e=>{const other=e.source===n.id?e.target:e.source;if(!byPerson.has(other))byPerson.set(other,[]);byPerson.get(other).push(e)});
+ const choices=[...byPerson.entries()].sort((a,b)=>nodeById.get(a[0]).name.localeCompare(nodeById.get(b[0]).name));
+ $("inspector").innerHTML='<div class="tag">'+esc(isQuantum(n)?"Quantum scientist":n.group==="relativity"?"Relativity context":"Classical inheritance")+'</div><h2>'+esc(n.name)+'</h2><p class="role">'+esc(n.role)+'</p><div class="book-links">'+chapterLinks(n.chapter_links||[])+(n.portrait_link?'<a href="publication-notes.html?artifact=%27%2Besc%28sourceLink%28n.portrait_link%29%29%2B%27">Read the full life portrait</a>':"")+'</div><h3>'+choices.length+' connections · '+rel.length+' source records</h3><div class="relationship-choices">'+choices.map(([id,list])=>'<button class="edge-choice" data-pair="'+esc(id)+'">'+esc(nodeById.get(id)?.name)+'<span>'+list.length+' record'+(list.length===1?"":"s")+' · '+esc([...new Set(list.map(e=>typeInfo(e.type).label))].join("; "))+'</span></button>').join("")+'</div>'+(choices.length?"":'<p class="limitations">No connections are shown under these filters. Choose another view or reset the filters.</p>');
+ $("inspector").querySelectorAll("[data-pair]").forEach(b=>b.onclick=()=>{const list=byPerson.get(b.dataset.pair);list.length===1?selectEdge(list[0].id):selectBundle(list.map(e=>e.id))});
+}
+function renderLists(){
+ $("timeline").innerHTML=visible.edges.length?visible.edges.slice().sort((a,b)=>(a.year_start??9999)-(b.year_start??9999)).map(e=>'<article class="event"><div class="date">'+esc(dateText(e))+'</div><button data-edge="'+esc(e.id)+'">'+esc(labelPair(e))+'</button><span class="type-name">'+esc(typeInfo(e.type).label)+'</span><p>'+esc(e.label||e.description)+'</p></article>').join(""):'<div class="empty">No relationships match these filters. Reset the view or select another period.</div>';
+ $("table-body").innerHTML=visible.edges.map(e=>'<tr><td>'+esc(dateText(e))+'</td><td><button data-edge="'+esc(e.id)+'">'+esc(labelPair(e))+'</button></td><td>'+esc(typeInfo(e.type).label)+'</td><td class="claim">'+esc(e.label||e.description)+'<small>'+e.evidence.length+' source record'+(e.evidence.length===1?"":"s")+'</small></td></tr>').join("");
+ for(const id of ["timeline","table-body"])$(id).querySelectorAll("[data-edge]").forEach(b=>b.onclick=()=>{selectEdge(b.dataset.edge);if(innerWidth<761)$("inspector").scrollIntoView({behavior:"smooth",block:"start"})});
+ $("print-table").innerHTML='<table><thead><tr><th>Date / people</th><th>Relationship and evidence</th></tr></thead><tbody>'+visible.edges.map(e=>'<tr><td>'+esc(dateText(e))+'<br>'+esc(labelPair(e))+'</td><td><strong>'+esc(typeInfo(e.type).label)+'</strong><br>'+esc(e.description||e.label)+'<br>'+e.evidence.map(s=>esc(s.title||"Source")+(sourceLink(s)?' — <a href="publication-notes.html?artifact=%27%2Besc%28sourceLink%28s%29%29%2B%27">'+esc(sourceLink(s))+'</a>':"")+(s.locator?' ('+esc(s.locator)+')':"")).join("<br>")+'</td></tr>').join("")+'</tbody></table>';
+}
+function sv(tag,attrs={}){const x=document.createElementNS(NS,tag);for(const[k,v]of Object.entries(attrs))x.setAttribute(k,String(v));return x}
+function layout(W,H){
+ positions=new Map();const offset=state.context?235:0;
+ ERAS.forEach((era,i)=>era.ids.forEach((id,j)=>{positions.set(id,{x:(i+.5)*W/5,y:offset+135+j*72,era:i})}));
+ const context=nodes.filter(n=>!isQuantum(n));context.forEach((n,i)=>positions.set(n.id,{x:150+(i%5)*300,y:84+Math.floor(i/5)*65,era:-1}));
+}
+function pairGroups(){const map=new Map();for(const e of visible.edges){const key=[e.source,e.target].sort().join("|");if(!map.has(key))map.set(key,[]);map.get(key).push(e)}return [...map.values()]}
+function tipFor(records,event){const tip=$("map-tip");tip.innerHTML='<strong>'+esc(labelPair(records[0]))+'</strong><span>'+records.length+' source record'+(records.length===1?"":"s")+'</span>'+esc(records[0].label||records[0].description);tip.hidden=false;const box=event?.currentTarget?.getBoundingClientRect();tip.style.left=Math.max(8,Math.min(innerWidth-360,event?.clientX||box?.x||16))+"px";tip.style.top=Math.min(innerHeight-150,(event?.clientY||box?.y||40)+16)+"px"}
+function drawGraph(){
+ const svg=$("network");if(!svg)return;const W=1500,H=state.context?1015:780,offset=state.context?235:0;layout(W,H);
+ svg.replaceChildren();svg.setAttribute("viewBox","0 0 "+W+" "+H);svg.removeAttribute("height");
+ const desc=sv("desc");desc.textContent="Five stable historical columns. Default: only the selected scientist's connections. Links bundle separate source records. Names remain visible. Dates group scientific eras rather than lifespans.";svg.append(desc);
+ svg.append(sv("rect",{width:W,height:H,fill:"#122033"}));
+ const addText=(parent,text,attrs)=>{const t=sv("text",{"font-family":"Aptos,Segoe UI,sans-serif",...attrs});t.textContent=text;parent.append(t);return t};
+ ERAS.forEach((era,i)=>{svg.append(sv("rect",{x:i*300,y:offset,width:300,height:H-offset,fill:i%2?"#142439":"#122033"}));if(i)svg.append(sv("line",{x1:i*300,y1:offset+18,x2:i*300,y2:H-20,stroke:"#34465c","stroke-dasharray":"3 8"}));addText(svg,era.date,{x:i*300+20,y:offset+31,fill:"#e6bf7d","font-size":17});addText(svg,era.title,{x:i*300+20,y:offset+61,fill:"#edf2f7","font-size":17,"font-weight":600})});
+ if(state.context){addText(svg,"Earlier inheritance and relativity context",{x:20,y:29,fill:"#b9a5ee","font-size":18,"font-weight":600});svg.append(sv("line",{x1:20,y1:210,x2:W-20,y2:210,stroke:"#52677f"}))}
+ const defs=sv("defs");types.forEach((t,i)=>{const m=sv("marker",{id:"arrow-"+i,viewBox:"0 0 10 10",refX:10,refY:5,markerWidth:6,markerHeight:6,orient:"auto"});m.append(sv("path",{d:"M0 0 L10 5 L0 10z",fill:typeInfo(t).color}));defs.append(m)});svg.append(defs);
+ const g=sv("g",{id:"map-content"});svg.append(g);
+ const groups=pairGroups(),neighbors=new Set(visible.edges.flatMap(e=>[e.source,e.target]));
+ groups.forEach(records=>{const chosen=records.find(e=>e.id===state.edge)||records[0],a=positions.get(chosen.source),b=positions.get(chosen.target);if(!a||!b)return;const active=records.some(e=>e.id===state.edge)||(state.bundle&&records.some(e=>state.bundle.includes(e.id))),cats=new Set(records.map(e=>typeInfo(e.type).category)),info=typeInfo(chosen.type),color=cats.size===1||active?info.color:"#b1c0d2";let path;
+ if(a.era===b.era){const side=a.era%2===0?1:-1,x=a.x+side*100;path="M"+x+","+a.y+" C"+(x+side*65)+","+a.y+" "+(x+side*65)+","+b.y+" "+x+","+b.y}
+ else{const sign=b.x>a.x?1:-1,ax=a.x+sign*101,bx=b.x-sign*101,c=Math.max(70,Math.abs(bx-ax)*.45);path="M"+ax+","+a.y+" C"+(ax+sign*c)+","+a.y+" "+(bx-sign*c)+","+b.y+" "+bx+","+b.y}
+ const pg=sv("g",{role:"button",tabindex:0,"aria-label":labelPair(chosen)+", "+records.length+" source records","data-edge":chosen.id,"data-bundle":records.map(e=>e.id).join(",")});const title=sv("title");title.textContent=labelPair(chosen)+" — "+records.length+" source record(s). "+records.map(e=>e.label).join("; ");pg.append(title);
+ const scientific=records.every(e=>["citation","parallel"].includes(typeInfo(e.type).category)||e.type==="theory-experiment");const directed=state.edge===chosen.id&&chosen.directed===true;
+ pg.append(sv("path",{d:path,fill:"none",stroke:color,"stroke-width":active?3.5:2.2,opacity:active?1:0.76,...(scientific?{"stroke-dasharray":"7 6"}:{}),...(directed?{"marker-end":"url(#arrow-"+types.indexOf(chosen.type)+")"}:{})}));pg.append(sv("path",{d:path,fill:"none",stroke:"transparent","stroke-width":15}));
+ const activate=()=>{records.length===1?selectEdge(chosen.id):selectBundle(records.map(e=>e.id));$("map-tip").hidden=true};
+ pg.onclick=activate;pg.onmouseenter=ev=>tipFor(records,ev);pg.onmousemove=ev=>tipFor(records,ev);pg.onmouseleave=()=>{$("map-tip").hidden=true};pg.onblur=()=>{$("map-tip").hidden=true};pg.onkeydown=ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();activate();[...svg.querySelectorAll("g[data-edge]")].find(x=>x.dataset.edge===chosen.id)?.focus()}};g.append(pg);
+ });
+ for(const n of visible.nodes){const p=positions.get(n.id);if(!p)continue;const active=n.id===state.person,related=!state.person||state.mode!=="person"||neighbors.has(n.id)||active,color=isQuantum(n)?"#e6edf5":n.group==="relativity"?"#b9a5ee":"#e6bf7d";
+ const ng=sv("g",{role:"button",tabindex:0,"aria-label":n.name+", "+n.role,"data-person":n.id});const title=sv("title");title.textContent=n.name+" — "+n.role;ng.append(title);
+ ng.append(sv("rect",{x:p.x-102,y:p.y-20,width:204,height:40,rx:6,fill:active?"#25465b":"#122033",stroke:active?"#80d0e1":related?"#597088":"#2c4056","stroke-width":active?2:1}));
+ ng.append(sv("circle",{cx:p.x-84,cy:p.y,r:4.5,fill:active?"#80d0e1":color}));const short=n.id==="de-broglie"?"de Broglie":n.short;
+ addText(ng,short,{x:p.x-69,y:p.y+6,fill:related?"#edf2f7":"#9eafc2","font-size":17,"font-weight":active?650:450});
+ ng.onclick=()=>selectPerson(n.id);ng.onkeydown=ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();selectPerson(n.id);[...svg.querySelectorAll("g[data-person]")].find(x=>x.dataset.person===n.id)?.focus()}};g.append(ng);
+ }
+ if(!visible.nodes.length)addText(svg,"No matches. Reset the filters to restore the map.",{x:W/2,y:H/2,"text-anchor":"middle",fill:"#b1c0d2","font-size":18});
+}
+function render(){
+ visible=getVisible();if(state.edge&&!visible.edges.some(e=>e.id===state.edge))state.edge=null;
+ if(state.bundle&&!state.bundle.some(id=>visible.edges.some(e=>e.id===id)))state.bundle=null;
+ const links=pairGroups().length;$("view-count").textContent=visible.nodes.length+" scientists · "+links+" links · "+visible.edges.length+" source records";
+ $("status").innerHTML="<strong>"+nodes.length+" scientists</strong> in the roster; <strong>"+edges.length+" documented relationship records</strong>. Every record retains its sources.";
+ document.querySelectorAll("[data-mode]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.mode===state.mode)));
+ $("view-note").textContent=state.mode==="person"?(state.person?"Only "+nodeById.get(state.person)?.name+"’s links are shown. Select another name to follow its connections.":"The map is quiet. Select a scientist to reveal their connections."):state.mode==="bridges"?"Only connections crossing the historical columns are shown. This is not a claim that other cross-era relationships did not exist.":"All filtered connections are shown. Choose “One scientist” for a quieter view.";
+ renderLists();renderInspector();drawGraph();
+}
+function setView(v){state.view=v;for(const b of document.querySelectorAll("[data-view]")){b.setAttribute("aria-selected",String(b.dataset.view===v));$(b.getAttribute("aria-controls")).hidden=b.dataset.view!==v}if(v==="network")drawGraph()}
+function reset(){Object.assign(state,{person:"einstein",edge:null,bundle:null,mode:"person",focus:false,context:false,search:"",period:"all",types:new Set(types),tour:null,scale:1});$("person").value="einstein";$("search").value="";$("period").value="all";$("focus").checked=false;$("context").checked=false;document.querySelectorAll("[data-type]").forEach(x=>x.checked=true);render()}
+const tourPeople={beginnings:["planck","einstein","bose","bohr","de-broglie"],mechanics:["bohr","heisenberg","born","jordan","pauli","schrodinger","dirac","de-broglie"],mass:["nambu","goldstone","philip-anderson","englert","brout","higgs","weinberg","salam"],strong:["gell-mann","zweig","yang","mills","gross","wilczek","politzer"]};
+function runTour(key){reset();state.tour=tourPeople[key].filter(id=>nodeById.has(id));state.person="";state.mode="all";state.focus=false;$("person").value="";render()}
+function download(name,text,type){const a=document.createElement("a"),u=URL.createObjectURL(new Blob([text],{type}));a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),5000)}
+function csvCell(x){const s=String(x??"");return'"'+s.replace(/"/g,'""')+'"'}
+$("export-json").onclick=()=>download("scientists-relationships.json",JSON.stringify(DATA,null,2),"application/json");
+$("export-csv").onclick=()=>{const rows=[["Scientist 1","Scientist 2","Relationship","Start","End","Claim","Sources"],...visible.edges.map(e=>[nodeById.get(e.source)?.name,nodeById.get(e.target)?.name,typeInfo(e.type).label,e.year_start,e.year_end,e.description||e.label,e.evidence.map(s=>sourceLink(s)).join(" | ")])];download("scientists-relationships.csv","\ufeff"+rows.map(r=>r.map(csvCell).join(",")).join("\r\n"),"text/csv;charset=utf-8")};
+$("export-svg").onclick=()=>{const original=$("network"),vb=original.viewBox.baseVal,W=vb.width,H=vb.height,cols=Math.max(1,Math.floor(W/235)),legendH=Math.ceil(categories.length/cols)*25+100,copy=sv("svg",{xmlns:NS,width:W,height:H+80+legendH,viewBox:"0 0 "+W+" "+(H+80+legendH)});copy.append(sv("rect",{width:W,height:H+80+legendH,fill:"#122033"}));const text=(s,x,y,size=13,color="#edf2f7")=>{const t=sv("text",{x,y,fill:color,"font-family":"Aptos,Segoe UI,sans-serif","font-size":size});t.textContent=s;copy.append(t)};text("A relationship atlas",18,28,21);text("of the quantum revolution",18,54,19);const map=sv("g",{transform:"translate(0 75)"});for(const c of original.children)map.append(c.cloneNode(true));copy.append(map);let y=H+102;categories.forEach((c,i)=>{const x=18+(i%cols)*(W/cols),yy=y+Math.floor(i/cols)*25;copy.append(sv("line",{x1:x,y1:yy-4,x2:x+19,y2:yy-4,stroke:c.color,"stroke-width":3}));text(c.label,x+26,yy,11.5)});y+=Math.ceil(categories.length/cols)*25+16;text(visible.nodes.length+" scientists · "+visible.edges.length+" selected, sourced connections",18,y,12);text("Positions have no historical scale. Arrows follow documented directions.",18,y+22,Math.min(11,(W-36)/(72*0.55)),"#b1c0d2");const metadata=sv("metadata");metadata.textContent=JSON.stringify({scope:"Selected documented connections; spatial distance is not social closeness.",nodes:visible.nodes,edges:visible.edges});copy.append(metadata);download("scientists-relationship-map.svg",'<?xml version="1.0" encoding="UTF-8"?>\n'+new XMLSerializer().serializeToString(copy),"image/svg+xml")};
+$("person").innerHTML='<option value="">Everyone</option>'+nodes.slice().sort((a,b)=>a.name.localeCompare(b.name)).map(n=>'<option value="'+esc(n.id)+'">'+esc(n.name)+'</option>').join("");
+$("person").onchange=()=>{const n=nodeById.get($("person").value);if(n&&!isQuantum(n)){state.context=true;$("context").checked=true}selectPerson($("person").value)};
+$("search").oninput=()=>{state.search=$("search").value;state.tour=null;render()};
+$("period").onchange=()=>{state.period=$("period").value;state.tour=null;render()};
+$("focus").onchange=()=>{state.focus=$("focus").checked;render()};
+$("context").onchange=()=>{state.context=$("context").checked;render()};
+$("types").innerHTML=categories.map(c=>'<label class="check"><input type="checkbox" checked data-type="'+esc(c.category)+'"><i class="swatch" style="background:'+c.color+'"></i><span>'+esc(c.label)+'</span></label>').join("");
+$("types").querySelectorAll("[data-type]").forEach(x=>x.onchange=()=>{for(const t of types.filter(t=>typeInfo(t).category===x.dataset.type)){x.checked?state.types.add(t):state.types.delete(t)}render()});
+document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>setView(b.dataset.view));
+document.querySelectorAll("[data-view]").forEach(b=>b.onkeydown=ev=>{const tabs=[...document.querySelectorAll("[data-view]")],i=tabs.indexOf(b);let j;if(ev.key==="ArrowRight")j=(i+1)%tabs.length;if(ev.key==="ArrowLeft")j=(i+tabs.length-1)%tabs.length;if(ev.key==="Home")j=0;if(ev.key==="End")j=tabs.length-1;if(j!==undefined){ev.preventDefault();setView(tabs[j].dataset.view);tabs[j].focus()}});
+document.querySelectorAll("[data-tour]").forEach(b=>b.onclick=()=>runTour(b.dataset.tour));
+document.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
+$("clear-selection").onclick=()=>{state.person="";state.edge=null;state.bundle=null;state.tour=null;state.mode="person";state.focus=false;$("focus").checked=false;$("person").value="";render()};
+$("reset").onclick=reset;$("zoom-in").onclick=()=>{state.scale=Math.min(2.3,state.scale+.2);drawGraph()};$("zoom-out").onclick=()=>{state.scale=Math.max(.65,state.scale-.2);drawGraph()};$("fit").onclick=()=>{state.scale=1;drawGraph(true)};
+$("scope-note").textContent=(Array.isArray(DATA.notes)?DATA.notes.join(" "):DATA.notes)||"The roster follows the scientists named in the transcript. The present relationships are selected from primary publications, archive records and scholarly historical work.";
+$("person").value=state.person;
+$("filter-details").open=false;
+$("map-scroll").addEventListener("scroll",()=>{$("map-tip").hidden=true});
+addEventListener("scroll",()=>{$("map-tip").hidden=true},{passive:true});
+addEventListener("keydown",ev=>{if(ev.key==="Escape"){$("map-tip").hidden=true;state.edge=null;state.bundle=null;renderInspector();drawGraph()}});
+addEventListener("resize",()=>{clearTimeout(drawTimer);drawTimer=setTimeout(()=>drawGraph(true),150)});
+addEventListener("beforeprint",()=>renderLists());
+render();
+window.relationshipAtlas={data:DATA,state,getVisible,render,setView,selectPerson,selectEdge,selectBundle,setMode,eraById,reset};
+</script></body></html>

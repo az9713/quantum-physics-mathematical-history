@@ -1,0 +1,28 @@
+{
+  "three_member_decay_at8days": {
+    "analytic": [
+      0.25,
+      0.065625,
+      0.5343749999999998
+    ],
+    "RK4_1000": [
+      0.2500000000000107,
+      0.06562499999995708,
+      0.5343750000000348
+    ],
+    "RK4_2000": [
+      0.2500000000000017,
+      0.06562499999999762,
+      0.5343750000000017
+    ],
+    "max_error": 2.3869795029440866e-15
+  },
+  "angular_integration": {
+    "simpson_10000": 18.310543837086225,
+    "impact_disk_area": 18.31054383708611,
+    "relative_error": 6.217248937900877e-15
+  },
+  "Binet_fivepoint_max_residual": 9.567457937009749e-11,
+  "lab_angle_finite_difference_max_error": 2.7452484729906246e-11,
+  "scope": "Numerical tests supplement written proofs; finite checks not universal certification"
+}

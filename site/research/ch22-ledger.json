@@ -1,0 +1,512 @@
+{
+  "chapter": "C22",
+  "title": "Fermi and Dirac: statistics of indistinguishable fermions",
+  "status": "bounded independent mathematics and history passes; original corpus remains open",
+  "source_ledger": "ch22-source-ledger.json",
+  "results": [
+    {
+      "id": "C22-R01",
+      "anchor": "sector-projectors",
+      "category": "conditional theorem",
+      "statement": "Unitary permutation representation; self-adjoint idempotent S and A; orthogonal ranges forN>=2",
+      "equations": "22.1-22.2",
+      "dependencies": [
+        "C14 tensor",
+        "group character signs"
+      ],
+      "sources": [
+        "D1926:667-670"
+      ],
+      "limitations": "No exclusion of other S_N sectors",
+      "proof": "written in HTML",
+      "author_numerical": "where applicable saved incode/ch22-results.json",
+      "math_review": "bounded pass for actual manuscript; see reviews/ch22-mathematics.md",
+      "history_review": "bounded pass for actual attribution scope; see reviews/ch22-history.md",
+      "acceptance": "selected-scope independent passes; not full scientist-corpus acceptance"
+    },
+    {
+      "id": "C22-R02",
+      "anchor": "slater-basis",
+      "category": "conditional theorem",
+      "statement": "Complete orthonormal antisymmetric Slater basis; dimensions and0/1 mode occupations",
+      "equations": "22.3",
+      "dependencies": [
+        "C22-R01"
+      ],
+      "sources": [
+        "D1926:669 eq15"
+      ],
+      "limitations": "Antisymmetry is a postulate; no spin-statistics proof",
+      "proof": "written in HTML",
+      "author_numerical": "where applicable saved incode/ch22-results.json",
+      "math_review": "bounded pass for actual manuscript; see reviews/ch22-mathematics.md",
+      "history_review": "bounded pass for actual attribution scope; see reviews/ch22-history.md",
+      "acceptance": "selected-scope independent passes; not full scientist-corpus acceptance"
+    },
+    {
+      "id": "C22-R03",
+      "anchor": "grand",
+      "category": "exact ensemble model",
+      "statement": "Finite grand trace product, Bernoulli marginal, moments/covariances/number susceptibility",
+      "equations": "22.4-22.5",
+      "dependencies": [
+        "C22-R02",
+        "Gibbs reservoir prescription"
+      ],
+      "sources": [
+        "F1926G:907 eq11",
+        "D1926:672 eq19"
+      ],
+      "limitations": "Mode independence is grand-canonical only",
+      "proof": "written in HTML",
+      "author_numerical": "where applicable saved incode/ch22-results.json",
+      "math_review": "bounded pass for actual manuscript; see reviews/ch22-mathematics.md",
+      "history_review": "bounded pass for actual attribution scope; see reviews/ch22-history.md",
+      "acceptance": "selected-scope independent passes; not full scientist-corpus acceptance"
+    },
+    {
+      "id": "C22-R04",
+      "anchor": "canonical",
+      "category": "exact model and convergence theorem",
+      "statement": "Alternating canonical recurrence; positive finite subsets; infinite grand product for all finitez",
+      "equations": "22.6",
+      "dependencies": [
+        "C22-R03",
+        "one-particle heat trace finite for each beta>0"
+      ],
+      "sources": [],
+      "limitations": "No canonical/grand fluctuation equivalence",
+      "proof": "written in HTML",
+      "author_numerical": "where applicable saved incode/ch22-results.json",
+      "math_review": "bounded pass for actual manuscript; see reviews/ch22-mathematics.md",
+      "history_review": "bounded pass for actual attribution scope; see reviews/ch22-history.md",
+      "acceptance": "selected-scope independent passes; not full scientist-corpus acceptance"
+    },
+    {
+      "id": "C22-R05",
+      "anchor": "fermi-original",
+      "category": "historical argument plus controlled entropy reconstruction",
+      "statement": "Oscillator shell count, binomial multiplicity, O(logQ) smooth entropy error, unique smooth maximum",
+      "equations": "22.7-22.9",
+      "dependencies": [
+        "exclusion hypothesis"
+      ],
+      "sources": [
+        "F1926I:147-148",
+        "F1926G:904-907"
+      ],
+      "limitations": "Smooth maximum is not exact small-shell integer maximizer",
+      "proof": "written in HTML",
+      "author_numerical": "where applicable saved incode/ch22-results.json",
+      "math_review": "bounded pass for actual manuscript; see reviews/ch22-mathematics.md",
+      "history_review": "bounded pass for actual attribution scope; see reviews/ch22-history.md",
+      "acceptance": "selected-scope independent passes; not full scientist-corpus acceptance"
+    },
+    {
+      "id": "C22-R06",
+      "anchor": "trap-box",
+      "category": "original semiclassical argument and exact integral; controlled global limit",
+      "statement": "Classical orbit phase Jacobian; simplex integral; local FD law; separate global trap continuum limit",
+      "equations": "22.10-22.12",
+      "dependencies": [
+        "C22-R05"
+      ],
+      "sources": [
+        "F1926G:908-910"
+      ],
+      "limitations": "Original local sum-integral replacement not a proved uniform turning-point theorem",
+      "proof": "written in HTML",
+      "author_numerical": "where applicable saved incode/ch22-results.json",
+      "math_review": "bounded pass for actual manuscript; see reviews/ch22-mathematics.md",
+      "history_review": "bounded pass for actual attribution scope; see reviews/ch22-history.md",
+      "acceptance": "selected-scope independent passes; not full scientist-corpus acceptance"
+    },
+    {
+      "id": "C22-R07",
+      "anchor": "bulk-limit",
+      "category": "controlled thermodynamic-limit theorem",
+      "statement": "Uniform positive-temperature box sums; unique finite and bulk mu, fixed-density root convergence",
+      "equations": "22.13",
+      "dependencies": [
+        "C22-R04",
+        "C10 box spectrum"
+      ],
+      "sources": [],
+      "limitations": "Periodic boundary model; fixedT>0; nonrel quadratic dispersion",
+      "proof": "written in HTML",
+      "author_numerical": "where applicable saved incode/ch22-results.json",
+      "math_review": "bounded pass for actual manuscript; see reviews/ch22-mathematics.md",
+      "history_review": "bounded pass for actual attribution scope; see reviews/ch22-history.md",
+      "acceptance": "selected-scope independent passes; not full scientist-corpus acceptance"
+    },
+    {
+      "id": "C22-R08",
+      "anchor": "thermodynamics",
+      "category": "exact bulk model",
+      "statement": "Gamma integrals, n/u/P, mechanical pressure limit and entropy",
+      "equations": "22.14-22.16",
+      "dependencies": [
+        "C22-R07"
+      ],
+      "sources": [
+        "F1926G:909-912",
+        "D1926:673"
+      ],
+      "limitations": "P=2u/3 is quadratic-dispersion result",
+      "proof": "written in HTML",
+      "author_numerical": "where applicable saved incode/ch22-results.json",
+      "math_review": "bounded pass for actual manuscript; see reviews/ch22-mathematics.md",
+      "history_review": "bounded pass for actual attribution scope; see reviews/ch22-history.md",
+      "acceptance": "selected-scope independent passes; not full scientist-corpus acceptance"
+    },
+    {
+      "id": "C22-R09",
+      "anchor": "zero",
+      "category": "controlled zero-temperature limit",
+      "statement": "Filled Fermi sphere; pF andEF; u=3nEF/5; P=2nEF/5",
+      "equations": "22.17",
+      "dependencies": [
+        "C22-R07",
+        "C22-R08"
+      ],
+      "sources": [
+        "F1926G:911"
+      ],
+      "limitations": "Finite last-shell degeneracy not unique ground state",
+      "proof": "written in HTML",
+      "author_numerical": "where applicable saved incode/ch22-results.json",
+      "math_review": "bounded pass for actual manuscript; see reviews/ch22-mathematics.md",
+      "history_review": "bounded pass for actual attribution scope; see reviews/ch22-history.md",
+      "acceptance": "selected-scope independent passes; not full scientist-corpus acceptance"
+    },
+    {
+      "id": "C22-R10",
+      "anchor": "sommerfeld-bound",
+      "category": "controlled approximation theorem",
+      "statement": "Sommerfeld fourth order plus explicit local and exponential-tail error",
+      "equations": "22.18-22.19",
+      "dependencies": [
+        "Taylor theorem",
+        "C14 Laurent density/orthonormal norm identity"
+      ],
+      "sources": [
+        "F1926G:910 eq27"
+      ],
+      "limitations": "mu>0, tau/mu<=1/2; endpoint handled separately",
+      "proof": "written in HTML",
+      "author_numerical": "where applicable saved incode/ch22-results.json",
+      "math_review": "bounded pass for actual manuscript; see reviews/ch22-mathematics.md",
+      "history_review": "bounded pass for actual attribution scope; see reviews/ch22-history.md",
+      "acceptance": "selected-scope independent passes; not full scientist-corpus acceptance"
+    },
+    {
+      "id": "C22-R11",
+      "anchor": "fixed-density",
+      "category": "controlled implicit-root approximation",
+      "statement": "Fixed-density mu fourth order; explicit root bound; energy/pressure/entropy and derivative-integral CV leading limit",
+      "equations": "22.20-22.24",
+      "dependencies": [
+        "C22-R10",
+        "C22-R07"
+      ],
+      "sources": [
+        "F1926G:911-912"
+      ],
+      "limitations": "Explicit root bound statedtheta<=.1; do not differentiateO remainder",
+      "proof": "written in HTML",
+      "author_numerical": "where applicable saved incode/ch22-results.json",
+      "math_review": "bounded pass for actual manuscript; see reviews/ch22-mathematics.md",
+      "history_review": "bounded pass for actual attribution scope; see reviews/ch22-history.md",
+      "acceptance": "selected-scope independent passes; not full scientist-corpus acceptance"
+    },
+    {
+      "id": "C22-R12",
+      "anchor": "dilute",
+      "category": "controlled series and inversion",
+      "statement": "Both cluster signs; virial coefficients throughx² and explicit error envelope",
+      "equations": "22.25-22.27",
+      "dependencies": [
+        "C22-R08",
+        "C10 Bose model"
+      ],
+      "sources": [
+        "F1926G:910-911"
+      ],
+      "limitations": "Seriesz<1; boundx<=1/8; no interacting virial coefficients",
+      "proof": "written in HTML",
+      "author_numerical": "where applicable saved incode/ch22-results.json",
+      "math_review": "bounded pass for actual manuscript; see reviews/ch22-mathematics.md",
+      "history_review": "bounded pass for actual attribution scope; see reviews/ch22-history.md",
+      "acceptance": "selected-scope independent passes; not full scientist-corpus acceptance"
+    },
+    {
+      "id": "C22-H01",
+      "anchor": "documents",
+      "category": "documented history with limits",
+      "statement": "Independent formulations, receipt/presentation/publication distinctions, letter/transcription and recollection levels",
+      "equations": "",
+      "dependencies": [],
+      "sources": [
+        "F1926I:145",
+        "F1926G:902",
+        "D1926:661,670",
+        "SC2003:83-84"
+      ],
+      "limitations": "German public availability unresolved; manuscript letter uninspected",
+      "proof": "written in HTML",
+      "author_numerical": "where applicable saved incode/ch22-results.json",
+      "math_review": "bounded pass for actual manuscript; see reviews/ch22-mathematics.md",
+      "history_review": "bounded pass for actual attribution scope; see reviews/ch22-history.md",
+      "acceptance": "selected-scope independent passes; not full scientist-corpus acceptance"
+    }
+  ],
+  "equations": [
+    {
+      "id": "22.1",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.2",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.3",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.4",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.5",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.6",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.7",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.8",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.9",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.10",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.11",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.12",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.13",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.14",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.15",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.16",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.17",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.18",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.19",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.20",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.21",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.22",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.23",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.24",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.25",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.26",
+      "status": "derived in HTML; independent review pending"
+    },
+    {
+      "id": "22.27",
+      "status": "derived in HTML; independent review pending"
+    }
+  ],
+  "figures": [
+    {
+      "path": "figures\\ch22-occupation.svg",
+      "definition": "Equations22.4-22.5; fixed positive mu",
+      "sha256": "ac571a10d67324413f4d742a843025952e5d032ffd012e39796a4df830de1dd6",
+      "inspection": "Actual generated PNG companion visually inspected; axes, legends, limits and curves checked. SVG is same matplotlib figure."
+    },
+    {
+      "path": "figures\\ch22-trap.svg",
+      "definition": "Exact harmonic oscillator integer state counts; one internal state",
+      "sha256": "6a932bc0d2276cc33bfc963f57c87971f92cf6985748055c7043d2e55086a334",
+      "inspection": "Actual generated PNG companion visually inspected; axes, legends, limits and curves checked. SVG is same matplotlib figure."
+    },
+    {
+      "path": "figures\\ch22-eos.svg",
+      "definition": "Quadrature and unique number-equation roots; fixed density; theta .02..2",
+      "sha256": "12fe9100a752419e6d9e8dedc485cfa9e69c7c8857d1a727a58466928321e2d5",
+      "inspection": "Actual generated PNG companion visually inspected; axes, legends, limits and curves checked. SVG is same matplotlib figure."
+    },
+    {
+      "path": "figures\\ch22-virial.svg",
+      "definition": "Both statistics; x .005..1/8; series99-term tail below1e-60",
+      "sha256": "7cd4b2877019d3f5a17499300f7f763bf80c9c706cebc593e8034db5307dc89b",
+      "inspection": "Actual generated PNG companion visually inspected; axes, legends, limits and curves checked. SVG is same matplotlib figure."
+    }
+  ],
+  "solutions": {
+    "count": 6,
+    "anchors": [
+      "problem-three",
+      "problem-exchange",
+      "problem-canonical",
+      "problem-shells",
+      "problem-fluctuation",
+      "problem-wrong-mu"
+    ],
+    "status": "complete author worked solutions; independent review pending"
+  },
+  "notation_translation": {
+    "FermiGermanAlpha": "modern fugacityz for shifted oscillator ground",
+    "FermiGermanBeta": "b=hnu/(kBT), dimensionless; differs from modern inverse-energybeta",
+    "FermiGermanA": "local fugacityz exp(-U/kBT)",
+    "FermiF_G": "f_3/2 andf_5/2",
+    "Dirac_h": "modernhbar",
+    "DiracAlpha": "-mu/(kBT)",
+    "DiracBeta": "1/(kBT)",
+    "DiracA_s": "degenerate energy-bin mode count"
+  },
+  "dependencies": [
+    {
+      "chapter": "C10",
+      "anchors": [
+        "ensemble",
+        "canonical",
+        "box",
+        "exact-count"
+      ],
+      "status": "actual HTML statistical/box sections read"
+    },
+    {
+      "chapter": "C14",
+      "anchors": [
+        "geometry",
+        "self-adjoint-spectral",
+        "trace",
+        "tensor",
+        "cyclic-unitary"
+      ],
+      "status": "actual HTML trace/tensor and specific theorem proofs inspected"
+    },
+    {
+      "chapter": "C19",
+      "status": "coordinated inverse permutation convention and conditional exclusion; C22 reproves full sector basis independent of concurrent manuscript"
+    }
+  ],
+  "remaining_obligations": [
+    {
+      "id": "C22-O01",
+      "task": "Relativistic spin-statistics theorem selected hypotheses and full proof",
+      "destination": "C43; root allocation",
+      "status": "outside C22 proof scope; not claimed"
+    },
+    {
+      "id": "C22-O02",
+      "task": "Creation/annihilation CAR and domains",
+      "destination": "C29 author_ch29 coordinated",
+      "status": "C22 occupations supply interface only"
+    },
+    {
+      "id": "C22-O03",
+      "task": "Fermi statistical atom, beta/neutron/later contributions",
+      "destination": "C27 C38 C39 C40 C51 in plan",
+      "status": "not discharged here"
+    },
+    {
+      "id": "C22-O04",
+      "task": "Heisenberg1926 resonance original and its original-statistics interpretation",
+      "destination": "root to route exchange/many-body coverage; C29/C30 candidate",
+      "status": "metadata and Dirac added-proof report only, not technical inspection"
+    },
+    {
+      "id": "C22-O05",
+      "task": "Fermi1923 Stern entropy and1924 identical-system quantization primary audit",
+      "destination": "Fermi contribution dossier/root corpus audit",
+      "status": "trail located inSC2003 notes67-68; not covered as proved contributions here"
+    },
+    {
+      "id": "C22-O06",
+      "task": "Full Fermi/Dirac life portraits, primary correspondence, documentary reuse and complete quantum corpus audit",
+      "destination": "root book-wide life/corpus production",
+      "status": "not discharged by this statistics chapter"
+    },
+    {
+      "id": "C22-O07",
+      "task": "Resolve German paper actual publicavailabilityMay/November conflict and inspect original25Oct letter/Dirac1977 account",
+      "destination": "independent history review and later source repair",
+      "status": "explicit source limit; no invented resolution"
+    }
+  ],
+  "author_checks": {
+    "computations": "code/ch22-results.json; trace error3.55e-15, recurrence1.11e-15; root and bound checks passed",
+    "presentation": "research/ch22-presentation-check.json",
+    "independent_review": "not performed by author; parent must route different models"
+  },
+  "freeze": {
+    "html_sha256": "03ae5896b87d6c1f33cbceedb9db67e4376f27dcf4408e03464312e91c10df00",
+    "utc": "2026-12-09T12:13:11.564350+00:00",
+    "static_check": "research/ch22-static-check.json",
+    "presentation_check": "research/ch22-presentation-check.json",
+    "rendered_math_count": 727,
+    "independent_acceptance": "bounded mathematics/history passes recorded separately; corpus obligations open",
+    "original_author_html_sha256": "0bfa8c90ce7dcc278b9561e24a7b26440c2c551ead2110438608c8887ac9664f"
+  },
+  "parent_revision": {
+    "html_sha256": "03ae5896b87d6c1f33cbceedb9db67e4376f27dcf4408e03464312e91c10df00",
+    "added_anchor": "dirac-original-observables",
+    "scope": "Original Dirac667–670 observable restriction, formal CCR contradiction with concrete Schwartz example; symmetric/antisymmetric closures; explicit N>=3 nonselected sector example; Fermi/Heisenberg original issue-closure distinctions",
+    "source_limit": "Issue closure is not evidence of delivery or actual public availability"
+  }
+}

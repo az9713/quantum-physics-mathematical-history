@@ -1,0 +1,13 @@
+{
+  "user_instruction": "Use Terra and Luna only for subagents; replaces earlier Sonnet/Haiku misunderstanding.",
+  "allowed_models": [
+    "gpt-6.1-terra",
+    "gpt-6-luna"
+  ],
+  "assignment_policy": {
+    "writing_source_work": "gpt-6-luna",
+    "demanding_derivations_independent_checks": "gpt-6.1-terra",
+    "independence": "Authors and independent reviewers must differ in model; use Luna review for Terra author or Terra review for Luna author."
+  },
+  "transition": "Save coherent handoff from each earlier-model running agent, then replace. Models of existing agents cannot be edited by the available collaboration API. No Sonnet/Haiku jobs were started."
+}

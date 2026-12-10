@@ -1,0 +1,153 @@
+{
+  "subject": "Marcel Grossmann",
+  "candidate_html": "book/lives/grossmann.html",
+  "sources": [
+    {
+      "id": "s-hls",
+      "title": "Grossmann, Marcel",
+      "creator": "Thomas Fuchs",
+      "type": "Swiss historical dictionary biography",
+      "version": "2003 article version, revised 2018-01-11",
+      "url": "https://hls-dhs-dss.ch/de/articles/031366/2018-01-11/",
+      "read_scope": "Full German entry text and license note read; lines include dates, family, education, ETH post, scientific work, Swiss Mathematical Society and public activities.",
+      "not_read": "No civil records or archival estate items read. The archival photograph is not reused.",
+      "used_for": [
+        "MG01",
+        "MG02",
+        "MG03",
+        "MG10",
+        "MG11",
+        "MG12",
+        "MG13"
+      ]
+    },
+    {
+      "id": "s-ndb",
+      "title": "Großmann, Marcel Hans",
+      "creator": "Johann Jakob Burckhardt",
+      "type": "Neue Deutsche Biographie reference entry",
+      "version": "NDB 7 (1966), p.159; online text",
+      "url": "https://www.deutsche-biographie.de/sfz24061.html",
+      "read_scope": "Full German entry read, including genealogy, education, career, collaborations/publications and teaching description.",
+      "not_read": "Cited literature and archival documents were not separately consulted through this entry.",
+      "used_for": [
+        "MG01",
+        "MG03",
+        "MG10",
+        "MG12",
+        "MG13"
+      ]
+    },
+    {
+      "id": "s-sauer",
+      "title": "Marcel Grossmann and his contribution to the general theory of relativity",
+      "creator": "Tilman Sauer",
+      "type": "scholarly history / arXiv article",
+      "version": "arXiv:1312.4068v2, submitted 2013-12-14, v2 dated 2014-04-20; HTML currently has conflicting internal Version of 2026-08-24",
+      "url": "https://arxiv.org/abs/1312.4068",
+      "full_text_url": "https://arxiv.org/html/1312.4068v2",
+      "read_scope": "Full article text read, focusing on §§2–4, references, documentary citations, career, collaboration, educational and public work, health, and publication chronology.",
+      "not_read": "Underlying cited private letters, ETH registers and administration records not thereby assumed to be independently read; article version/date mismatch recorded.",
+      "used_for": [
+        "MG02",
+        "MG03",
+        "MG04",
+        "MG05",
+        "MG06",
+        "MG07",
+        "MG08",
+        "MG09",
+        "MG10",
+        "MG11",
+        "MG12",
+        "MG13"
+      ]
+    },
+    {
+      "id": "s-entwurf",
+      "title": "Entwurf einer verallgemeinerten Relativitätstheorie und einer Theorie der Gravitation",
+      "creator": "Albert Einstein and Marcel Großmann",
+      "type": "primary publication; Teubner offprint",
+      "publication": "Leipzig and Berlin: B. G. Teubner, offprint dated 1913; journal bibliographic citation ZMP 62(3), 225–261 (volume dated 1913); Sauer dates regular issue 1914-01-30",
+      "url": "https://zenodo.org/records/7092832",
+      "zenodo_doi": "10.5281/zenodo.7092832",
+      "zenodo_file_md5": "abb720cbe995eca91df3d0a8764c9142",
+      "local_file": "book/research/life-grossmann-entwurf-1913.pdf",
+      "sha256": "6519527900AA6E8BAEEC0E8831A5E4C73D6C1407237049DB9EBF3F333F71CF22",
+      "bytes": 27154590,
+      "read_scope": "PDF scan visually inspected at title page (PDF p.6), printed p.3 (PDF p.8), and printed p.23 (PDF p.28). The three pages explicitly credit Einstein's physical part and Grossmann's mathematical part. Local page image for title display is rendered from this source.",
+      "not_read": "Full 91-image PDF was not visually inspected page by page; original journal issue/addendum not collated. Zenodo dates the record/source September 1913 and created the digital record in 2022; it gives no separate scan reuse license. Underlying 1913 publication is public domain by age.",
+      "used_for": [
+        "MG07",
+        "MG08",
+        "MG09"
+      ]
+    },
+    {
+      "id": "s-cpae-correspondence",
+      "title": "Einstein to Marcel Grossmann, 14 April 1901",
+      "creator": "Albert Einstein; scholarly editors A. J. Kox, J. Renn, R. Schulmann et al.",
+      "type": "primary correspondence in critical scholarly edition",
+      "edition": "The Collected Papers of Albert Einstein, vol.1, doc.100, pp.290–291",
+      "url": "https://assets.press.princeton.edu/books/einstein11/c_correspondence.pdf#page=2",
+      "related_index": "https://assets.press.princeton.edu/books/einstein11/a_correspondence.pdf#page=15",
+      "read_scope": "Correspondence date/recipient/page identifiers verified in online CPAE correspondence index; letter used through scholarly edition as cited by Sauer and an archival-edition publication.",
+      "not_read": "Handwritten original not visually inspected; this biography does not claim direct manuscript collation.",
+      "used_for": [
+        "MG05"
+      ]
+    },
+    {
+      "id": "s-cpae-biblio",
+      "title": "Einstein bibliography, 1901–1921",
+      "creator": "Kox, Renn and Schulmann, editors",
+      "type": "scholarly publication bibliography",
+      "edition": "The Collected Papers of Albert Einstein, vol.11 (2009), coauthored works list, pp.86–87",
+      "url": "https://assets.press.princeton.edu/books/einstein11/e_biblio.pdf#page=43",
+      "read_scope": "Relevant bibliography pages and entries for 1913 Entwurf, its reprint, and 1914 covariance paper checked.",
+      "not_read": "No original pages are replaced by this metadata check.",
+      "used_for": [
+        "MG06",
+        "MG08"
+      ]
+    },
+    {
+      "id": "s-eth-fonds",
+      "title": "Grossmann, Marcel: scientific portion of estate",
+      "creator": "ETH-Bibliothek, Hochschularchiv ETH Zürich",
+      "type": "archive finding aid and digitized-item catalogue",
+      "url": "https://www.e-manuscripta.ch/zuthsa/content/structure/148904",
+      "fonds_record": "https://www.e-manuscripta.ch/zuthsa/content/titleinfo/148904",
+      "read_scope": "Catalogue structure and item metadata read, including catalogued lecture notebooks, own work, reports, credentials, correspondence, and the explicit institutional chronology: the Polytechnic was renamed ETH Zurich in 1911. The fonds record states that Grossmann took the professorship in 1907. 28 March 1899 postcard to Pauline Einstein record read: Hs 421a:19; DOI 10.7891/e-manuscripta-12231.",
+      "not_read": "Underlying archival items not read for claims beyond metadata; original image files were not downloaded or reproduced; no family correspondence survey.",
+      "used_for": [
+        "MG03",
+        "MG04",
+        "MG12"
+      ]
+    },
+    {
+      "id": "s-1914",
+      "title": "Kovarianzeigenschaften der Feldgleichungen ...",
+      "creator": "Albert Einstein and Marcel Grossmann",
+      "type": "primary paper / bibliographic trail",
+      "publication": "Zeitschrift für Mathematik und Physik 63 (1914), 215–225; dated 29 May 1914 in Einstein Papers Project record",
+      "url": "https://assets.press.princeton.edu/books/einstein11/e_biblio.pdf#page=43",
+      "read_scope": "Bibliographic metadata only; title, authors, pagination and date cross-checked in Sauer and CPAE bibliography.",
+      "not_read": "Original journal paper pages not inspected.",
+      "used_for": [
+        "MG08"
+      ]
+    },
+    {
+      "id": "s-photo-rights",
+      "title": "Photograph, circa 1935",
+      "creator": "ETH-Bibliothek Zürich, Bildarchiv",
+      "type": "documentary photograph linked in HLS",
+      "url": "https://hls-dhs-dss.ch/de/articles/031366/2018-01-11/",
+      "read_scope": "HLS caption identifies photograph date and institution; HLS notes image rights separately belong to named rights holders.",
+      "not_read": "Image file not copied; no permission for reproduction established.",
+      "used_for": []
+    }
+  ]
+}

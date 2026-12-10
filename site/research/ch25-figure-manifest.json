@@ -1,0 +1,38 @@
+{
+  "figures": [
+    {
+      "file": "figures/ch25-diatomic.svg",
+      "sha256": "3817650db373038e4bc70f8d32de8e8e80f4261e9b6a721428baf97ee6c3fe62",
+      "equation": "25.9",
+      "purpose": "Two-mass branch gap andcount",
+      "generator": "code/ch25_compute.py",
+      "inputs": "code/ch25-results.json",
+      "actual_render_inspected": true,
+      "bbox_check": "research/ch25-validation.json",
+      "independent_scientific_review": "pending"
+    },
+    {
+      "file": "figures/ch25-capacity.svg",
+      "sha256": "598aeafe63a9c64ff42ff578ea8817d4d9c02fda2a0905c1ee46b3dff0ee8cbc",
+      "equation": "25.22with25.9",
+      "purpose": "Integrated1Dheatcapacity",
+      "generator": "code/ch25_compute.py",
+      "inputs": "code/ch25-results.json",
+      "actual_render_inspected": true,
+      "bbox_check": "research/ch25-validation.json",
+      "independent_scientific_review": "pending"
+    },
+    {
+      "file": "figures/ch25-trap.svg",
+      "sha256": "a8fd7aca42236ff8e07791ea3110a0bd54636e3b9952fa47d99d66f96d15c4b0",
+      "equation": "25.41",
+      "purpose": "Illustrativefirstorderglowpeak",
+      "generator": "code/ch25_compute.py",
+      "inputs": "code/ch25-results.json",
+      "actual_render_inspected": true,
+      "bbox_check": "research/ch25-validation.json",
+      "independent_scientific_review": "pending"
+    }
+  ],
+  "historical_plate": "Linked only; no reuse permission assumed"
+}

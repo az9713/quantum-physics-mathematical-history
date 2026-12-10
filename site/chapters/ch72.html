@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>72. Born–Infeld fields and the quantum questions they raise</title>
+<link rel="stylesheet" href="../book.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],tags:'ams'},svg:{fontCache:'global'}};</script>
+<script defer src="../vendor/mathjax-3.2.2-tex-mml-svg.js"></script>
+<style>
+figure img{display:block;width:100%;height:auto;min-width:0}
+figure{margin:1.5rem 0}
+figcaption{line-height:1.55}
+figcaption:before{content:none}
+@page{size:A4;margin:14mm}
+@media print{
+  :root{color-scheme:light}
+  html,body{background:#fff!important;color:#111!important}
+  body{box-shadow:none!important}
+  main{margin:0!important}
+  figure,.theorem,.proof,details{break-inside:avoid}
+}
+</style>
+
+<!-- CHAPTER-NAV:head:BEGIN -->
+<link rel="stylesheet" href="../chapter-navigation.css">
+<!-- CHAPTER-NAV:head:END -->
+</head>
+<body><main>
+<!-- CHAPTER-NAV:top:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, beginning"><a rel="prev" href="ch71.html">Previous · Chapter 71: Salam’s wider quantum-field programs and unification</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-next" rel="next" href="../index.html">Next · Index</a></nav>
+<!-- CHAPTER-NAV:top:END -->
+
+<div class="eyebrow">Part VIII · Quantum fields and the limits of perturbation theory · Chapter 72</div>
+<h1>Born–Infeld fields and the quantum questions they raise</h1>
+<p class="lead">A point charge makes Maxwell’s electric field diverge as \(r^{-2}\), and its classical field energy diverges as an integral of \(r^{-2}dr\) at the origin. Born and Infeld changed the constitutive law so the electric field saturates instead. We derive exactly what that change buys: a bounded radial field and finite classical energy. We also identify what it does not buy: a quantum theory, a unique electron structure, or a proof of stability for the full nonlinear field.</p>
+<nav><a href="../index.html">Book home</a><a href="../plan.html">Chapter plan</a><a href="#contents">Contents</a><a href="#references">Sources</a></nav>
+<p class="small" id="review-status">Source access is limited: Born’s 1937 French article was read through its searchable text layer, but its page images could not be viewed here. The Royal Society route for the 1934 coauthored article returned 403; no mirror was used.</p>
+<div class="toc" id="contents"><strong>Contents</strong><ol>
+<li><a href="#why">The finite-energy question and its historical record</a></li>
+<li><a href="#model">The nonlinear action and its field equations</a></li>
+<li><a href="#point">A point charge in the electrostatic sector</a></li>
+<li><a href="#stability">What local stability calculations establish</a></li>
+<li><a href="#quantum">A classical model meets quantum theory</a></li>
+<li><a href="#problems">Problems with complete solutions</a></li>
+<li><a href="#references">Original sources and access notes</a></li></ol></div>
+
+<h2 id="why">72.1 The finite-energy question and its historical record</h2>
+<p>In rationalized Heaviside–Lorentz units, Maxwell’s field of a static charge \(q\) at the origin is
+\[
+\mathbf E_{\rm M}(r)=\frac{q}{4\pi r^2}\hat{\mathbf r}.
+\]
+Its energy density is \(\tfrac12 E_{\rm M}^2\). The energy outside a small sphere of radius \(\epsilon\) contains
+\[
+4\pi\int_\epsilon^R\frac12\left(\frac{q}{4\pi r^2}\right)^2r^2dr
+=\frac{q^2}{8\pi}\left(\frac1\epsilon-\frac1R\right),
+\]
+which diverges as \(\epsilon\downarrow0\). This is a problem for the classical point-source model, not a claim that every physical electron is a Maxwell point charge.</p>
+<p>In the 1930s Born and Infeld proposed nonlinear field equations partly to address this self-energy problem. Their coauthored 1934 paper, “Foundations of the new field theory,” is the central original publication, but the Royal Society’s usual PDF route returned 403 during this audit. We do not attribute a technical derivation to pages we could not inspect. Separate 1933 Nature announcements establish an earlier publication trail only at the bibliographic/abstract level. <a href="#ref-bi34">[1]</a> <a href="#ref-nature">[2,3]</a></p>
+<p>Born’s later account is accessible as searchable French text. In its introduction, he describes finite point-charge self-energy as the motivation, then cautions that nonlinear electrodynamics had not been reconciled completely with quantum principles and had not removed the infinities of quantum field theory. At printed p. 229 he adds a sharper limitation: many nonlinear generalizations can make classical point energy finite while giving different electron structures and numerical factors; the model supplies no effective electron structure, turning the old “black point” into a “question mark.” These are Born’s own 1937 statements, translated here, not universal theorems about every nonlinear theory. <a href="#ref-born37">[4, pp. 156–157, 229]</a></p>
+<p>We isolate the model consequence from the historical ambition. We choose one explicit Lagrangian and derive its predictions. Whether nature follows it, whether the singular source is physically admissible, and whether any quantization is finite are separate questions.</p>
+
+<h2 id="model">72.2 The nonlinear action and its field equations</h2>
+<h3>Conventions and real branch</h3>
+<p>Work in flat spacetime with signature \(+---\), set \(c=1\), and use rationalized Heaviside–Lorentz units. The fields are \(\mathbf E,\mathbf B\); the positive parameter \(b\) has field-strength dimensions. Define
+\[
+\Delta=1-\frac{\mathbf E^2-\mathbf B^2}{b^2}
+-\frac{(\mathbf E\cdot\mathbf B)^2}{b^4},\qquad
+\mathcal L_{\rm BI}=b^2(1-\sqrt\Delta).
+\tag{72.1}
+\]
+This equation defines the model. Choose the real branch \(\Delta>0\) connected continuously to zero fields, where \(\mathcal L_{\rm BI}=0\). For \(\mathbf B=0\), this requires \(|\mathbf E|\lt b\). The parameter \(b\) is the limiting electric field in that sector, not a universal maximum on every Lorentz frame.</p>
+<p>The combination \(\mathbf E^2-\mathbf B^2\) is a Lorentz scalar; \(\mathbf E\cdot\mathbf B\) is a Lorentz pseudoscalar, unchanged by proper Lorentz transformations but odd under parity. Its square in (72.1) is an ordinary scalar. No gravitational field, charged-matter dynamics, or quantum operator is included here.</p>
+<h3>Constitutive relations by differentiation</h3>
+<p>Define electric displacement and magnetic intensity by
+\[
+\mathbf D=\frac{\partial\mathcal L_{\rm BI}}{\partial\mathbf E},
+\qquad \mathbf H=-\frac{\partial\mathcal L_{\rm BI}}{\partial\mathbf B}.
+\tag{72.2}
+\]
+Write \(p=\mathbf E\cdot\mathbf B\). Componentwise,
+\[
+\frac{\partial\Delta}{\partial E_i}
+=-\frac{2E_i}{b^2}-\frac{2pB_i}{b^4},\qquad
+\frac{\partial\Delta}{\partial B_i}
+=\frac{2B_i}{b^2}-\frac{2pE_i}{b^4}.
+\]
+Since \(\partial_E\mathcal L_{\rm BI}=-b^2(2\sqrt\Delta)^{-1}\partial_E\Delta\), the constitutive laws are
+\[
+\mathbf D=\frac{\mathbf E+p\mathbf B/b^2}{\sqrt\Delta},\qquad
+\mathbf H=\frac{\mathbf B-p\mathbf E/b^2}{\sqrt\Delta}.
+\tag{72.3}
+\]
+These are local relations on the branch \(\Delta>0\); they do not yet solve for \(\mathbf E,\mathbf B\) as functions of \(\mathbf D,\mathbf H\).</p>
+<h3>Variation and Maxwell’s equations with sources</h3>
+<p>Let \(\phi,\mathbf A\) be potentials defined by
+\[
+\mathbf E=-\nabla\phi-\partial_t\mathbf A,\qquad \mathbf B=\nabla\times\mathbf A.
+\tag{72.4}
+\]
+For charge density \(\rho\) and current density \(\mathbf j\), use action density \(\mathcal L_{\rm BI}-\rho\phi+\mathbf j\cdot\mathbf A\), and variations vanishing on spacetime boundaries. Varying \(\phi\) gives
+\[
+\delta S_\phi=\int\mathbf D\cdot(-\nabla\delta\phi)-\rho\delta\phi
+=\int(\nabla\cdot\mathbf D-\rho)\delta\phi,
+\]
+after discarding the boundary term. Hence \(\nabla\cdot\mathbf D=\rho\).</p>
+<p>For \(\delta\mathbf A\), use \(\delta\mathbf E=-\partial_t\delta\mathbf A\), \(\delta\mathbf B=\nabla\times\delta\mathbf A\). Then
+\[
+\delta S_A=\int[-\mathbf D\cdot\partial_t\delta\mathbf A
+-\mathbf H\cdot(\nabla\times\delta\mathbf A)+\mathbf j\cdot\delta\mathbf A]
+=\int(\partial_t\mathbf D-\nabla\times\mathbf H+\mathbf j)\cdot\delta\mathbf A.
+\]
+The second integration by parts uses \(\int\mathbf H\cdot\nabla\times\delta\mathbf A=\int\delta\mathbf A\cdot\nabla\times\mathbf H\). Stationarity, plus the two identities from the potential definitions, gives
+\[
+\nabla\cdot\mathbf D=\rho,\quad
+\nabla\times\mathbf H-\partial_t\mathbf D=\mathbf j,\quad
+\nabla\cdot\mathbf B=0,\quad
+\nabla\times\mathbf E+\partial_t\mathbf B=0.
+\tag{72.5}
+\]
+Nonlinearity changes the constitutive relations; the source and Bianchi equations keep Maxwell’s form.</p>
+<h3>Controlled weak-field limit</h3>
+<p>Set \(x=(\mathbf E^2-\mathbf B^2)/b^2+(\mathbf E\cdot\mathbf B)^2/b^4\). If \(|\mathbf E|,|\mathbf B|\leq\varepsilon b\) with fixed sufficiently small \(\varepsilon\), then \(|x|\leq x_*<1\). Taylor’s theorem gives
+\[
+1-\sqrt{1-x}=\frac{x}{2}+\frac{x^2}{8}+R_3(x),\qquad
+|R_3(x)|\leq C_{x_*}|x|^3.
+\]
+Substitution yields
+\[
+\mathcal L_{\rm BI}=\frac12(\mathbf E^2-\mathbf B^2)
++\frac{(\mathbf E^2-\mathbf B^2)^2+4(\mathbf E\cdot\mathbf B)^2}{8b^2}
++O(F^6/b^4).
+\tag{72.6}
+\]
+In the square term, only \((\mathbf E^2-\mathbf B^2)^2/b^4\) contributes at fourth field degree; cross terms have degree at least six. \(O(F^6/b^4)\) denotes total field degree six and higher on the stated regime. The leading term is Maxwell’s Lagrangian; the expansion does not control fields near \(b\).</p>
+
+
+<h2 id="point">72.3 A point charge in the electrostatic sector</h2>
+<h3>Hamiltonian density</h3>
+<p>For the electric Legendre transform, call the energy density \(\mathcal H=\mathbf D\cdot\mathbf E-\mathcal L_{\rm BI}\); this avoids confusing it with magnetic intensity \(\mathbf H\). The full expression is
+\[
+\mathcal H(\mathbf D,\mathbf B)=b^2\left[
+\sqrt{1+\frac{\mathbf D^2+\mathbf B^2}{b^2}
++\frac{|\mathbf D\times\mathbf B|^2}{b^4}}-1\right].
+\tag{72.7}
+\]
+We verify the algebra. With \(p=\mathbf E\cdot\mathbf B\), (72.3) implies
+\[
+\mathbf D\cdot\mathbf E=\frac{\mathbf E^2+p^2/b^2}{\sqrt\Delta},
+\qquad |\mathbf D\times\mathbf B|^2=\frac{|\mathbf E\times\mathbf B|^2}{\Delta}.
+\]
+Use \(|\mathbf E\times\mathbf B|^2=\mathbf E^2\mathbf B^2-p^2\) and collect over \(\Delta\):
+\[
+1+\frac{\mathbf D^2+\mathbf B^2}{b^2}
++\frac{|\mathbf D\times\mathbf B|^2}{b^4}
+=\frac{(1+\mathbf B^2/b^2)^2}{\Delta}.
+\]
+Because \(1+\mathbf B^2/b^2>0\), its positive square root is \((1+\mathbf B^2/b^2)/\sqrt\Delta\). Also
+\[
+\mathbf E\cdot\mathbf D-\mathcal L_{\rm BI}
+=\frac{\mathbf E^2+p^2/b^2}{\sqrt\Delta}-b^2+b^2\sqrt\Delta
+=b^2\left(\frac{1+\mathbf B^2/b^2}{\sqrt\Delta}-1\right),
+\]
+using \(b^2\Delta=b^2-\mathbf E^2+\mathbf B^2-p^2/b^2\). This proves (72.7) on the selected branch.</p>
+<p>For \(\mathbf B=0\), the relations reduce to
+\[
+\mathbf D=\frac{\mathbf E}{\sqrt{1-\mathbf E^2/b^2}},\quad
+\mathbf E=\frac{\mathbf D}{\sqrt{1+\mathbf D^2/b^2}},\quad
+\mathcal H=b^2\left(\sqrt{1+\frac{\mathbf D^2}{b^2}}-1\right).
+\tag{72.8}
+\]
+Squaring the first equation gives \(D^2=E^2/(1-E^2/b^2)\), hence \(E^2=D^2/(1+D^2/b^2)\), with direction preserved.</p>
+<h3>Gauss law fixes the displacement field</h3>
+<p>Put a static source \(q\ne0\) at the origin: \(\rho=q\delta^{(3)}(\mathbf r)\), \(\mathbf j=0\). Seek a radial electrostatic solution with \(\mathbf B=0\), no added source-free singularities, and \(\mathbf D\to0\) at infinity. Away from \(r=0\), Gauss’s law gives
+\[
+0=\nabla\cdot\mathbf D=\frac1{r^2}\frac{d}{dr}(r^2D_r),
+\]
+so \(r^2D_r=C\). Flux through a sphere is \(4\pi C=q\), and therefore
+\[
+\mathbf D(r)=\frac{q}{4\pi r^2}\hat{\mathbf r},\qquad r>0.
+\tag{72.9}
+\]
+Distributionally, for any compactly supported smooth test function \(\psi\),
+\[
+-\int\mathbf D\cdot\nabla\psi\,d^3r
+=-\frac{q}{4\pi}\int_{S^2}d\Omega\int_0^\infty\partial_r\psi(r\hat{\mathbf r})dr
+=q\psi(0).
+\]
+Thus \(\nabla\cdot\mathbf D=q\delta^{(3)}(\mathbf r)\); the \(r^{-2}\) field is locally integrable.</p>
+<h3>The electric field saturates</h3>
+<p>Invert (72.8) and define
+\[
+r_0^2=\frac{|q|}{4\pi b},\qquad x=\frac r{r_0}.
+\tag{72.10}
+\]
+Then \(D/b=x^{-2}\), so
+\[
+\mathbf E(r)=\operatorname{sgn}(q)\frac{b}{\sqrt{1+x^4}}\hat{\mathbf r}
+=\operatorname{sgn}(q)\frac{br_0^2}{\sqrt{r^4+r_0^4}}\hat{\mathbf r}.
+\tag{72.11}
+\]
+As \(r\downarrow0\), \(E_r\to\operatorname{sgn}(q)b\), but the vector has no direction-independent value at the origin. For \(r\gg r_0\), \(\mathbf E=q\hat{\mathbf r}/(4\pi r^2)+O(r^{-6})\). The model bounds the field magnitude but leaves a singular point-source displacement.</p>
+<figure id="fig-point-charge">
+<picture><source media="(max-width: 600px)" srcset="../research/ch72-point-charge-mobile.svg"><img src="../research/ch72-point-charge.svg" alt="Two plots: for positive charge, the radial electric field divided by b tends to one at the origin; the radial energy integrand has a finite limit there and decays as one over two x squared. The mobile version stacks the panels."></picture>
+<figcaption><strong>Figure 72.1.</strong> Both panels follow from (72.8)–(72.11); \(x=r/r_0\), with no measured inputs. The left panel plots \(E_r/b\) for \(q>0\). Its value at \(x=0\) is a radial limit; the point field direction is undefined there. The right panel plots the shell integrand \(x^2\mathcal H/b^2=\sqrt{1+x^4}-x^2\). The local density \(\mathcal H\) diverges at the origin, but this shell factor has a finite limit and is integrable. The tail behaves as \(1/(2x^2)\). The left panel has \(0\le x\le10\), and the right \(0\le x\le30\); the total-energy integral continues to infinity. Reproduce with the <a href="../research/ch72-figure-and-checks.py">saved figure/check script</a> and <a href="../research/ch72-computation.json">output record</a>.</figcaption>
+</figure>
+
+<h3>Finite total classical energy</h3>
+<p>Substitute (72.9) into the Hamiltonian and integrate:
+\[
+U=4\pi\int_0^\infty\mathcal H(r)r^2dr
+=4\pi b^2r_0^3\int_0^\infty x^2\left(\sqrt{1+x^{-4}}-1\right)dx.
+\]
+For \(x>0\), the integrand factor is \(x^2(\sqrt{1+x^{-4}}-1)=\sqrt{1+x^4}-x^2\). Thus
+\[
+U=4\pi b^2r_0^3 I,\qquad
+I=\int_0^\infty(\sqrt{1+x^4}-x^2)dx.
+\tag{72.12}
+\]
+Near zero the integrand tends to 1. At infinity, rationalization gives
+\[
+\sqrt{1+x^4}-x^2=\frac1{\sqrt{1+x^4}+x^2}\sim\frac1{2x^2},
+\]
+so the integral converges at both ends.</p>
+<p>Set \(h(x)=x(\sqrt{1+x^4}-x^2)\). Differentiating,
+\[
+h'(x)=\sqrt{1+x^4}+\frac{2x^4}{\sqrt{1+x^4}}-3x^2
+=3(\sqrt{1+x^4}-x^2)-\frac2{\sqrt{1+x^4}}.
+\]
+We have \(h(0)=0\); at infinity \(h(x)=x/(\sqrt{1+x^4}+x^2)\sim1/(2x)\to0\). Integrate \(h'\) over the positive real line:
+\[
+0=3I-2J,\qquad J=\int_0^\infty\frac{dx}{\sqrt{1+x^4}},\qquad I=\frac23J.
+\tag{72.13}
+\]
+With \(t=x^4\), \(dx=\tfrac14t^{-3/4}dt\), so
+\[
+J=\frac14\int_0^\infty t^{-3/4}(1+t)^{-1/2}dt
+=\frac14B\left(\frac14,\frac14\right).
+\]
+For completeness, the beta-gamma relation follows from the defining product integral for \(\Gamma(a)\Gamma(c)\). Set \(s=u+v,\ z=u/(u+v)\), so \(u=sz,\ v=s(1-z)\), with Jacobian \(s\). The double integral factors:
+\[
+\Gamma(a)\Gamma(c)
+=\left(\int_0^\infty s^{a+c-1}e^{-s}ds\right)
+\left(\int_0^1z^{a-1}(1-z)^{c-1}dz\right)
+=\Gamma(a+c)B(a,c).
+\]
+At \(a=c=1/4\), \(\Gamma(1/2)=\sqrt\pi\), hence
+\[
+I=\frac{\Gamma(1/4)^2}{6\sqrt\pi}
+=1.2360497848675812789\ldots,\qquad
+U=\frac{\Gamma(1/4)^2}{12\pi}|q|^{3/2}\sqrt b.
+\tag{72.14}
+\]
+In four-dimensional natural units, \([b]=L^{-2}\), and \(U\) has energy dimension \(L^{-1}\). As \(q\to0\), \(U\to0\). This proves finite energy for this classical model and source condition; it proves no finite quantum spectrum.</p>
+
+<h2 id="stability">72.4 What local stability calculations establish</h2>
+<h3>Convexity in the electrostatic sector</h3>
+<p>For \(\mathbf B=0\), differentiate (72.8):
+\[
+\frac{\partial\mathcal H}{\partial D_i}=\frac{D_i}{\sqrt{1+y}},\qquad
+\frac{\partial^2\mathcal H}{\partial D_i\partial D_j}
+=\frac{\delta_{ij}}{\sqrt{1+y}}
+-\frac{D_iD_j}{b^2(1+y)^{3/2}},\quad y=\frac{\mathbf D^2}{b^2}.
+\tag{72.15}
+\]
+If \(w\perp D\), the rank-one term vanishes, giving transverse eigenvalue \((1+y)^{-1/2}\) with multiplicity two. Along \(D\), the eigenvalue is
+\[
+(1+y)^{-1/2}-y(1+y)^{-3/2}=(1+y)^{-3/2}.
+\]
+At \(D=0\), the Hessian is the identity. Both eigenvalues are positive at finite \(D\), so the electrostatic energy density is strictly convex pointwise. The longitudinal eigenvalue tends to zero as \(D^2\to\infty\), so the Hessian has no uniform positive lower bound and the density is not uniformly strongly convex on all of \(D\)-space. It remains coercive because \(\mathcal H(D)\sim b|D|\) as \(|D|\to\infty\). Nor does local convexity prove a global minimizer theorem for the distributional source.</p>
+
+<h3>Small waves on a constant electric background</h3>
+<p>Take a constant background \(\mathbf E_0=E_0\hat{\mathbf z}\), \(\mathbf B_0=0\), and define
+\[
+s=1-\frac{E_0^2}{b^2}>0.
+\tag{72.16}
+\]
+Write \(\mathbf E=\mathbf E_0+\mathbf e\), \(\mathbf B=\mathbf b_1\). Expanding the invariant gives
+\[
+\Delta=s-\frac{2E_0e_z}{b^2}
+-\frac{|\mathbf e|^2-|\mathbf b_1|^2}{b^2}
+-\frac{E_0^2(b_1)_z^2}{b^4}+O(\delta F^3).
+\]
+The first variation is \(\mathbf D_0\cdot\mathbf e\), with \(\mathbf D_0=E_0\hat{\mathbf z}/\sqrt s\) constant. Since \(\mathbf e=-\nabla\delta\phi-\partial_t\delta\mathbf A\), its spacetime integral is a boundary term and vanishes for compactly supported perturbations. Thus the background is stationary for the source-free equations. For the quadratic terms, use \(\sqrt{s+u}=\sqrt s+u/(2\sqrt s)-u^2/(8s^{3/2})+O(u^3)\):
+\[
+\mathcal L_2=\frac{|\mathbf e|^2-|\mathbf b_1|^2}{2\sqrt s}
++\frac{E_0^2 e_z^2}{2b^2s^{3/2}}
++\frac{E_0^2(b_1)_z^2}{2b^2\sqrt s}.
+\]
+Since \(E_0^2/b^2=1-s\), the \(e_z^2\) coefficient becomes
+\([s+(1-s)]/(2s^{3/2})=1/(2s^{3/2})\), while the \(b_z^2\) coefficient is \(-[1-(1-s)]/(2\sqrt s)=-\sqrt s/2\). Therefore
+\[
+\mathcal L_2=\frac12\left[
+\frac{|\mathbf e_\perp|^2}{\sqrt s}
++\frac{e_z^2}{s^{3/2}}
+-\frac{|\mathbf b_{1\perp}|^2}{\sqrt s}
+-\sqrt s(b_1)_z^2\right].
+\tag{72.17}
+\]
+Thus \(D=\epsilon e,\ H=\mu^{-1}b_1\), where
+\[
+\epsilon=\operatorname{diag}(s^{-1/2},s^{-1/2},s^{-3/2}),\qquad
+\mu^{-1}=\operatorname{diag}(s^{-1/2},s^{-1/2},s^{1/2}).
+\tag{72.18}
+\]</p>
+<p>For source-free plane waves \(e^{i(\mathbf k\cdot\mathbf r-\omega t)}\), Faraday’s law gives \(\mathbf b_1=(\mathbf k\times\mathbf e)/\omega\), and Ampère’s law gives \(\mathbf k\times H=-\omega D\). Gauss’s law supplies the physical constraint
+\[
+\mathbf k\cdot D=\mathbf k\cdot\epsilon\mathbf e=0.
+\tag{72.19}
+\]
+It removes the longitudinal zero-frequency/gauge direction; it is not an additional propagating polarization.</p>
+<p>Rotate coordinates about \(z\) so \(\mathbf n=\mathbf k/|\mathbf k|=(\sin\varphi,0,\cos\varphi)\). The cross-product map \(v\mapsto\mathbf n\times v\) has matrix
+\[
+[\mathbf n\times]=\begin{pmatrix}
+0&-\cos\varphi&0\\
+\cos\varphi&0&-\sin\varphi\\
+0&\sin\varphi&0
+\end{pmatrix}.
+\]
+Eliminating \(\mathbf b_1\) yields the eigenproblem
+\[
+\frac{\omega^2}{|\mathbf k|^2}\mathbf e
+=-\epsilon^{-1}[\mathbf n\times]\mu^{-1}[\mathbf n\times]\mathbf e,
+\]
+with
+\[
+-\epsilon^{-1}[\mathbf n\times]\mu^{-1}[\mathbf n\times]
+=\begin{pmatrix}
+\cos^2\varphi&0&-\sin\varphi\cos\varphi\\
+0&\cos^2\varphi+s\sin^2\varphi&0\\
+-s\sin\varphi\cos\varphi&0&s\sin^2\varphi
+\end{pmatrix}.
+\tag{72.20}
+\]
+The \(xz\)-block has determinant zero and trace \(\cos^2\varphi+s\sin^2\varphi\), so its eigenvalues are zero and that trace. The \(y\)-polarized eigenvalue is the same trace. Constraint (72.19) excludes the zero mode for \(\omega\ne0\); both physical polarizations have
+\[
+v^2=\frac{\omega^2}{|\mathbf k|^2}
+=\cos^2\varphi+s\sin^2\varphi.
+\tag{72.21}
+\]
+For \(s>0\), the local speeds are real and positive. At \(\varphi=0\), \(v=1\); at \(\varphi=\pi/2\), \(v=\sqrt s\). The polarizations coincide, so we do not call the system strictly hyperbolic. As \(s\downarrow0\), transverse speed tends to zero and uniform hyperbolicity fails. This constant-background calculation does not prove stability of the spatially varying point-charge solution; near its center \(|E_r|\to b\), for either sign of the source charge, precisely the limiting \(s\to0\) regime is approached.</p>
+
+<h2 id="quantum">72.5 A classical model meets quantum theory</h2>
+<p>Born and Infeld did not stop at the classical variational theory. Their 1934 paper “On the quantization of the new field equations. I” says on its accessible first-page text that their earlier development included an attempted quantization; they state that they met great difficulties and tried another method. The extract is partial and OCR-spaced, and the full original pages have not been examined. This is the authors’ stated aim, not a reconstruction of that paper’s equations. <a href="#ref-bi-q1">[5, opening page]</a></p>
+<p>Born’s 1937 article gives a later first-person account. It treats \(D\) and \(B\) as operators, writes canonical commutators and an energy evolution law, but says at printed pp. 243–244 that the finite-energy eigenvalue problem for a particle remained unsolved. He also notes that choosing the Maxwell Hamiltonian reproduces familiar divergences and that nonlinear terms had not shown how to remove them. These are historical reports in a sole-authored paper, not a modern proof of divergence for every possible quantization. <a href="#ref-born37">[4, pp. 238–244]</a></p>
+<p>From the 1980s onward, Born–Infeld-type determinants reappeared in string theory. Fradkin and Tseytlin’s 1985 title and publisher abstract frame nonlinear electrodynamics as arising from quantized strings. The abstract reports a solution for constant field strength in string tree and one-loop approximations in \(D=26\). Leigh’s 1989 publication is titled “Dirac-Born-Infeld Action from Dirichlet σ-Model.” The technical pages of these papers were not inspected here, so we report only their source-bounded bibliographic/abstract connection, not their detailed derivations. <a href="#ref-string">[6, abstract; 7, metadata]</a></p>
+<p>Polchinski’s 1995 paper established Dirichlet branes as carriers of Ramond–Ramond charges; its publisher and arXiv abstracts support that narrow statement. We have not inspected the full action derivation. A determinant structure shared with a later brane effective action does not retroactively quantize the 1930s point-electron model. Any stronger statement requires reading the relevant paper and identifying its assumptions, corrections, and regime. <a href="#ref-polchinski">[8]</a></p>
+<p>The status boundary is sharp. We prove finite classical self-energy for one specified point-source solution, positive local electrostatic Hessian at finite displacement, and local wave characteristics about a constant subcritical background. We do not prove full nonlinear global stability, a quantum spectrum, removal of QFT divergences, or a UV-complete theory of the electron.</p>
+
+
+<h2 id="problems">Problems with complete solutions</h2>
+<p>These problems extend the derivations above. Every solution is included; no core argument is left to an exercise.</p>
+
+<details class="problem"><summary><strong>Problem 1 — Weak-field expansion and a special configuration.</strong> Derive the \(b^{-2}\) correction in (72.6). Then evaluate that correction when \(\mathbf E\perp\mathbf B\) and \(|\mathbf E|=|\mathbf B|\).</summary>
+<div class="solution"><p>Put \(A=(E^2-B^2)/b^2\) and \(C=(E\cdot B)^2/b^4\). Here \(A=O(F^2/b^2)\), \(C=O(F^4/b^4)\). Expanding,
+\[
+1-\sqrt{1-(A+C)}=\frac{A+C}{2}+\frac{(A+C)^2}{8}+O(F^6/b^6).
+\]
+After multiplication by \(b^2\), retain \(b^2A/2\), \(b^2C/2\), \(b^2A^2/8\). Cross term \(AC\) and \(C^2\) have degree at least six in fields. The quartic correction is \((E^2-B^2)^2/(8b^2)+(E\cdot B)^2/(2b^2)\), as in (72.6). If \(E\perp B\) and their magnitudes agree, both invariants vanish, so this quartic correction is zero. That does not imply that higher-derivative or quantum corrections vanish.</p></div></details>
+
+<details class="problem"><summary><strong>Problem 2 — Invert the radial constitutive law and find the Hessian eigenvalues.</strong> Starting from (72.8), solve for \(E(D)\), differentiate \(\mathcal H(D)\), and show its Hessian is positive for finite \(D\).</summary>
+<div class="solution"><p>Squaring gives \(D^2=E^2/(1-E^2/b^2)\), so \(D^2-D^2E^2/b^2=E^2\), hence \(E^2=D^2/(1+D^2/b^2)\). The constitutive law preserves direction, so \(\mathbf E=\mathbf D/\sqrt{1+D^2/b^2}\). Differentiating \(\mathcal H=b^2(\sqrt{1+y}-1)\), \(y=D^2/b^2\), first gives \(\partial_{D_i}\mathcal H=D_i(1+y)^{-1/2}\). One more derivative gives (72.15). For \(w\perp D\) the eigenvalue is \((1+y)^{-1/2}\). Along \(D\), it is \((1+y)^{-1/2}-y(1+y)^{-3/2}=(1+y)^{-3/2}\). At \(D=0\) the Hessian is the identity. Both eigenvalues are positive for finite \(D\).</p></div></details>
+
+<details class="problem"><summary><strong>Problem 3 — Verify the point-source distribution.</strong> Show that \(D=q\hat r/(4\pi r^2)\) has divergence \(q\delta^{(3)}(\mathbf r)\), even though its ordinary divergence vanishes away from zero.</summary>
+<div class="solution"><p>For \(\psi\in C_c^\infty(\mathbb R^3)\), the distributional divergence acts by \(\langle\nabla\cdot D,\psi\rangle=-\int D\cdot\nabla\psi\,d^3r\). Since \(D\cdot\nabla\psi=q(4\pi r^2)^{-1}\partial_r\psi\) and \(d^3r=r^2dr\,d\Omega\),
+\[
+\langle\nabla\cdot D,\psi\rangle
+=-\frac q{4\pi}\int_{S^2}d\Omega\int_0^\infty\partial_r\psi(r\hat r)dr.
+\]
+Compact support makes the outer boundary zero; the radial integral is \(-\psi(0)\). Thus the displayed expression is \(q(4\pi)^{-1}\int_{S^2}\psi(0)d\Omega=q\psi(0)\), exactly the action of \(q\delta^{(3)}\). The vector is locally integrable: its \(r^{-2}\) magnitude cancels the \(r^2\) factor in the volume element.</p></div></details>
+
+<details class="problem"><summary><strong>Problem 4 — Recover the energy scaling without evaluating the integral.</strong> Show \(U\) is proportional to \(|q|^{3/2}\sqrt b\), and identify the dimensionless factor.</summary>
+<div class="solution"><p>Since \(r_0^2=|q|/(4\pi b)\), \(r_0^3=|q|^{3/2}/(4\pi b)^{3/2}\). The already-derived energy is \(U=4\pi b^2r_0^3I\), where \(I=\int_0^\infty(\sqrt{1+x^4}-x^2)dx\) contains no dimensional parameter. Substitution yields
+\[
+U=4\pi b^2\frac{|q|^{3/2}}{(4\pi b)^{3/2}}I
+=\frac{|q|^{3/2}\sqrt b}{2\sqrt\pi}I.
+\]
+Using the evaluated \(I=\Gamma(1/4)^2/(6\sqrt\pi)\) gives (72.14). The constant \(I\approx1.23604978486758\) is dimensionless and must be retained in any mass comparison.</p></div></details>
+
+<details class="problem"><summary><strong>Problem 5 — Derive the general-angle wave speed.</strong> Multiply the cross-product matrices from (72.18), find the eigenvalues, and explain Gauss’s constraint.</summary>
+<div class="solution"><p>Set \(u=\sin\varphi,\ w=\cos\varphi\). Then
+\[
+[n\times]=\begin{pmatrix}0&-w&0\\w&0&-u\\0&u&0\end{pmatrix}.
+\]
+With \(\epsilon^{-1}=\operatorname{diag}(\sqrt s,\sqrt s,s^{3/2})\) and \(\mu^{-1}=\operatorname{diag}(s^{-1/2},s^{-1/2},s^{1/2})\), multiplication gives
+\[
+-\epsilon^{-1}[n\times]\mu^{-1}[n\times]
+=\begin{pmatrix}w^2&0&-uw\\0&w^2+su^2&0\\-suw&0&su^2\end{pmatrix}.
+\]
+The \(xz\)-block has determinant \(w^2su^2-su^2w^2=0\) and trace \(w^2+su^2\), so its eigenvalues are zero and \(w^2+su^2\). The \(y\) eigenvalue is \(w^2+su^2\). The zero mode is longitudinal/gauge. Gauss’s law \(n\cdot\epsilon e=0\) removes it for \(\omega\ne0\); therefore the two physical polarizations obey \(v^2=w^2+su^2=\cos^2\varphi+s\sin^2\varphi\).</p></div></details>
+
+<details class="problem"><summary><strong>Problem 6 — Separate the classical model from a quantum claim.</strong> Why does the finite point-charge field energy prove neither a finite quantum theory nor a classical BI model of the physical electron?</summary>
+<div class="solution"><p>The calculation integrates an ordinary nonnegative Hamiltonian density for one static classical source. It has no operator products, quantum state space, regulator, or spectral estimate. A finite quantum theory would require a definition of the field operators and Hamiltonian plus control of domains, limits, and physical observables. Born’s 1937 article (printed pp. 243–244) says the particle finite-energy eigenvalue problem had not been solved and nonlinear terms had not been shown to remove divergences. At p. 229 he also observes that different nonlinear models can yield finite point energies with different structures and numerical factors. The classical integral therefore neither establishes quantum finiteness nor selects a unique electron structure.</p></div></details>
+
+<h2 id="references">Original sources and access notes</h2>
+<ol class="references">
+<li id="ref-bi34">M. Born and L. Infeld, “Foundations of the new field theory,” <em>Proceedings of the Royal Society of London. Series A</em> 144(852) (1934), 425–451, DOI <a href="https://doi.org/10.1098/rspa.1934.0059">10.1098/rspa.1934.0059</a>. Metadata checked; official publisher PDF returned 403. No technical page is claimed inspected.</li>
+<li id="ref-nature">M. Born and L. Infeld, “Electromagnetic mass,” <em>Nature</em> 132 (1933), 970, DOI <a href="https://doi.org/10.1038/132970a0">10.1038/132970a0</a>. Metadata/abstract-level record only.</li>
+<li>M. Born and L. Infeld, “Foundations of the New Field Theory,” <em>Nature</em> 132 (1933), 1004, DOI <a href="https://doi.org/10.1038/1321004b0">10.1038/1321004b0</a>. Announcement metadata only; distinct from the 1934 paper.</li>
+<li id="ref-born37">M. Born, “Théorie non-linéaire du champ électromagnétique,” <em>Annales de l’Institut Henri Poincaré</em> 7(4) (1937), 155–265, French, <a href="https://www.numdam.org/item/AIHP_1937__7_4_155_0/">Numdam record and text layer</a>. Text read at printed pp. 156–157, 188–201, 229, 232, 238–244. Page-image screenshot unavailable via the ordinary access route. English passages are our translations.</li>
+<li id="ref-bi-q1">M. Born and L. Infeld, “On the quantization of the new field equations. I,” <em>Proceedings of the Royal Society of London. Series A</em> 147(862) (1934), 522–546, received 19 July 1934, DOI <a href="https://doi.org/10.1098/rspa.1934.0234">10.1098/rspa.1934.0234</a>. Partial publisher-preview text extraction of opening page only; full argument uninspected.</li>
+<li id="ref-string">E. S. Fradkin and A. A. Tseytlin, “Non-linear electrodynamics from quantized strings,” <em>Physics Letters B</em> 163 (1985), 123–130, DOI <a href="https://doi.org/10.1016/0370-2693(85)90205-9">10.1016/0370-2693(85)90205-9</a>. Publisher abstract read; technical pages not inspected.</li>
+<li>R. G. Leigh, “Dirac-Born-Infeld Action from Dirichlet σ-Model,” <em>Modern Physics Letters A</em> 4 (1989), 2767–2772, DOI <a href="https://doi.org/10.1142/S0217732389003099">10.1142/S0217732389003099</a>. Metadata checked; technical pages not inspected.</li>
+<li id="ref-polchinski">J. Polchinski, “Dirichlet-Branes and Ramond-Ramond Charges,” <em>Physical Review Letters</em> 75 (1995), 4724–4727, DOI <a href="https://doi.org/10.1103/PhysRevLett.75.4724">10.1103/PhysRevLett.75.4724</a>, arXiv:<a href="https://arxiv.org/abs/hep-th/9510017">hep-th/9510017</a>. Publisher and arXiv abstracts read; no action derivation is attributed here.</li>
+</ol>
+<p class="small">See the C72 <a href="../research/ch72-source-ledger.md">source ledger</a>, <a href="../research/ch72-claim-ledger.md">claim ledger</a>, <a href="../research/ch72-proof-ledger.md">proof ledger</a>, and <a href="../research/ch72-equation-ledger.md">equation ledger</a> for exact source access and remaining obligations.</p>
+
+<!-- CHAPTER-NAV:bottom:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, end"><a rel="prev" href="ch71.html">Previous · Chapter 71: Salam’s wider quantum-field programs and unification</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-next" rel="next" href="../index.html">Next · Index</a></nav>
+<!-- CHAPTER-NAV:bottom:END -->
+</main>
+<script>
+(function(){
+ let before=null;
+ window.addEventListener("beforeprint",function(){
+   const ds=[...document.querySelectorAll("details")];
+   if(before===null) before=ds.map(d=>d.open);
+   ds.forEach(d=>d.open=true);
+ });
+ window.addEventListener("afterprint",function(){
+   if(before!==null){
+     document.querySelectorAll("details").forEach((d,i)=>{d.open=!!before[i];});
+     before=null;
+   }
+ });
+})();
+</script>
+</body></html>
+
+
+
+
+
+
+

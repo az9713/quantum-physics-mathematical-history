@@ -1,0 +1,13 @@
+{
+  "current_html_sha256": "328c804a71da6805de3ad330973781e41d8e57c18334e1e035162a384cdf6a22",
+  "reconstructed_reviewed_predecessor_sha256": "a926ec6d1e1fb646a08d3b5222a7da51e2b9a5a5f17b0f264aff61a9a96603c5",
+  "operations": [
+    "normalize CRLF to LF",
+    "remove exactly the one local MathJax slashed macro property"
+  ],
+  "exact_removed_property": ",macros:{slashed:['\\\\not{#1}',1]}",
+  "removed_utf8_bytes": 33,
+  "historical_source_and_body_changes": false,
+  "prior_bounded_history_report": "reviews/ch20-history.md",
+  "status": "root exact-byte reconstruction verified; independent narrow historical transfer requested"
+}

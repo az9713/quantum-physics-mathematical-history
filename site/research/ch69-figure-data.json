@@ -1,0 +1,30 @@
+{
+  "domain": "1.001 <= r/r_s <= 5, 600 samples",
+  "definitions": [
+    "f=1-1/x",
+    "K r_s^4=12/x^6",
+    "r_s^2 V0=(1-1/x)/x^3"
+  ],
+  "analytic_max": {
+    "x": 1.3333333333333333,
+    "value": 0.10546875
+  },
+  "numerical_grid_max": {
+    "x": 1.3348063439065108,
+    "value": 0.10546798049573128
+  },
+  "model": "Schwarzschild exterior, c=hbar=1; not observational data",
+  "python": "3.13.5",
+  "numpy": "2.2.6",
+  "matplotlib": "3.9.3",
+  "files": [
+    {
+      "name": "ch69-geometry.svg",
+      "sha256": "fd706eb6c147e5489c5be93c58233425465509b4ff7cab162778e8cf12bbe70d"
+    },
+    {
+      "name": "ch69-geometry.png",
+      "sha256": "8e3442fe0e63d509d70fc02ecb83f31633295964f4476bb9a7b4a65ed191a85a"
+    }
+  ]
+}

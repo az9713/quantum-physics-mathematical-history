@@ -1,0 +1,41 @@
+{
+  "artifact": "bridges/b02.html",
+  "author": "root; separate Terra and Luna independent reviews requested",
+  "status": "both independent Terra/Luna proof and scope reviews PASS; editorial successor transferred; author reader/print results bind current bytes",
+  "mathematical_baseline": [
+    "finite combinatorics",
+    "real differentiation and integration",
+    "finite-dimensional linear algebra",
+    "compactness and continuity in Euclidean space"
+  ],
+  "physical_inputs": [
+    "choice of labelled, unrestricted occupancy or zero-one occupancy state sets",
+    "canonical weighting and independent labels only in the stated canonical theorem"
+  ],
+  "proved_targets": [
+    "finite multinomial, bosonic stars-and-bars and fermionic subset counts",
+    "logarithmic factorial integral error, including zero occupancy",
+    "uniform fixed-cell entropy-per-size limits with explicit errors",
+    "strict concavity and conditional interior constrained maxima",
+    "finite canonical multinomial distribution and Gibbs variational identity",
+    "fixed-state empirical-occupancy concentration without Gaussian assumption",
+    "dilute corrections and fixed-degeneracy nonextensive limit"
+  ],
+  "exclusions": [
+    "spin-statistics theorem",
+    "interacting thermodynamic limits",
+    "continuum density of states",
+    "Bose condensation",
+    "equivalence of ensembles",
+    "central limit theorem",
+    "classical continuum Gibbs correction"
+  ],
+  "historical_attribution": "modern self-contained derivations; chapter links supply original-publication reading paths, not original-proof transcription or page-inspection claims",
+  "figure": "figures/b02-counting-manifest.json",
+  "review_reports": [
+    "reviews/b02-terra-mathematics.md",
+    "reviews/b02-mathematics.md"
+  ],
+  "html_sha256": "1ff48c6e432065295d53de2fe68b90b75329f1041922f15e404070a16a93b6f8",
+  "reader_results": "research/b02-reader-results.json"
+}

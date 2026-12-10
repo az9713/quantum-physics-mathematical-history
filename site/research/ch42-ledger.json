@@ -1,0 +1,195 @@
+{
+  "chapter": "C42",
+  "manuscript_sha256": "c9b4675975ae602f83840837c0624548063f9416a84271dab70ed1c88a434549",
+  "created_utc": "2026-12-09T17:49:51.223141+00:00",
+  "status": "author freeze for independent mathematics and history review; no self acceptance",
+  "external_mathematics_review": {
+    "status": "bounded PASS at exact saved hash",
+    "report": "reviews/ch42-mathematics.md",
+    "author_acceptance": false
+  },
+  "external_history_review": {
+    "status": "bounded PASS at exact saved hash",
+    "report": "reviews/ch42-history.md",
+    "author_acceptance": false
+  },
+  "results": [
+    {
+      "anchor": "shell-theorem",
+      "claim": "Positive-shell invariant measure and weighted Schwartz restriction",
+      "hypotheses_or_scope": "κ≥0; proper orthochronous Lorentz; null origin omitted only as measure-zero point",
+      "proof": "chapter analytic derivation",
+      "independent_review": "separate pending verdict"
+    },
+    {
+      "anchor": "finite-speed",
+      "claim": "Energy Cauchy problem, finite propagation, causal Δ support",
+      "hypotheses_or_scope": "H1/L2 energy class; compact data then tested kernel; cone sign Δ_t0=δ3",
+      "proof": "chapter analytic derivation",
+      "independent_review": "separate pending verdict"
+    },
+    {
+      "anchor": "scalar-domain",
+      "claim": "Tempered scalar field and self-adjoint real smearings",
+      "hypotheses_or_scope": "D∞ finite sectors all total-energy moments; weighted creator estimates; analytic-vector/unitary-group proof",
+      "proof": "chapter analytic derivation",
+      "independent_review": "separate pending verdict"
+    },
+    {
+      "anchor": "scalar-locality",
+      "claim": "Vacuum positivity, commutator−iΔ and strong locality",
+      "hypotheses_or_scope": "Real spacelike-separated tests; commuting one-parameter unitary groups",
+      "proof": "chapter analytic derivation",
+      "independent_review": "separate pending verdict"
+    },
+    {
+      "anchor": "scalar-poincare",
+      "claim": "Connected scalar Poincaré representation",
+      "hypotheses_or_scope": "Positive-shell measure, strong continuity, total-energy weight bounds",
+      "proof": "chapter analytic derivation",
+      "independent_review": "separate pending verdict"
+    },
+    {
+      "anchor": "positive-spectrum",
+      "claim": "Maximal generator domains, future spectrum, unique continuum vacuum",
+      "hypotheses_or_scope": "Explicit Hilbert membership plus energy-square integrability; box zero modes separate",
+      "proof": "chapter analytic derivation",
+      "independent_review": "separate pending verdict"
+    },
+    {
+      "anchor": "charge-theorem",
+      "claim": "Complex scalar particles/antiparticles, positive H and signed charge",
+      "hypotheses_or_scope": "Q=q(Na−Nb),q nonzero; maximal difference domain may exceed D(N)",
+      "proof": "chapter analytic derivation",
+      "independent_review": "separate pending verdict"
+    },
+    {
+      "anchor": "feynman-boundary",
+      "claim": "Causal and Feynman kernels and root boundary prescription",
+      "hypotheses_or_scope": "Tested half-line contractions; quadratic i0 defined by proved root prescription including null vertex",
+      "proof": "chapter analytic derivation",
+      "independent_review": "separate pending verdict"
+    },
+    {
+      "anchor": "spacelike-two-point",
+      "claim": "Spacelike W smooth positive, commutator zero",
+      "hypotheses_or_scope": "Distributional Lorentz transport pullback with Jacobian; Gaussian-regularized trace; no premature pointwise boost",
+      "proof": "chapter analytic derivation",
+      "independent_review": "separate pending verdict"
+    },
+    {
+      "anchor": "dirac-spin-sums",
+      "claim": "Explicit covariant U,V spin sums/current matrices",
+      "hypotheses_or_scope": "κ≥0 away zero-energy null point; C20 v uses w(−k)",
+      "proof": "chapter analytic derivation",
+      "independent_review": "separate pending verdict"
+    },
+    {
+      "anchor": "dirac-locality",
+      "claim": "Bounded smeared CAR field, causal anticommutators and even-observable locality",
+      "hypotheses_or_scope": "Full fermion Fock; D∞ invariance; even bounded polynomial algebra",
+      "proof": "chapter analytic derivation",
+      "independent_review": "separate pending verdict"
+    },
+    {
+      "anchor": "spinor-unitarity",
+      "claim": "Unitary shell cocycles and Fock spin covariance",
+      "hypotheses_or_scope": "Separate Du,Dv; conjugate antiparticle matrix; no division by κ, includes massless shell; spin cover",
+      "proof": "chapter analytic derivation",
+      "independent_review": "separate pending verdict"
+    },
+    {
+      "anchor": "dirac-propagator",
+      "claim": "Dirac time ordering and positive H/P/Q",
+      "hypotheses_or_scope": "Fermion negative-time sign, Green contact; wrong CCR diagnostic only, no general spin–statistics theorem",
+      "proof": "chapter analytic derivation",
+      "independent_review": "separate pending verdict"
+    },
+    {
+      "anchor": "massive-polarizations",
+      "claim": "Proca second-class reduction, canonical diagonalization and positive 3-pol Fock",
+      "hypotheses_or_scope": "κ>0; Euclidean spatial subscripts; real Fourier pairs; physical energy ℏc Hc",
+      "proof": "chapter analytic derivation",
+      "independent_review": "separate pending verdict"
+    },
+    {
+      "anchor": "vector-propagator",
+      "claim": "Proca covariant Green tensor versus canonical time ordering",
+      "hypotheses_or_scope": "00 +iδ4/κ² contact; canonical half-line extension specified",
+      "proof": "chapter analytic derivation",
+      "independent_review": "separate pending verdict"
+    },
+    {
+      "anchor": "maxwell-locality",
+      "claim": "Physical photon positivity, field-strength locality/covariance",
+      "hypotheses_or_scope": "Two measurable transverse polarizations; smooth compact packet continuity; gauge primitive infrared restriction",
+      "proof": "chapter analytic derivation",
+      "independent_review": "separate pending verdict"
+    },
+    {
+      "anchor": "coulomb-locality",
+      "claim": "Coulomb nonlocal potential and local F; exact Newton Fourier transform",
+      "hypotheses_or_scope": "Real equal-time tests; selected decaying inverse; zero-mode model distinction",
+      "proof": "chapter analytic derivation",
+      "independent_review": "separate pending verdict"
+    },
+    {
+      "anchor": "vector-mass-limit",
+      "claim": "Massive F two-point convergence to Maxwell, potential divergence",
+      "hypotheses_or_scope": "Schwartz tested κ→0; vacuum A0 squared norm lower bound C/κ²; no unitary full-sector identification",
+      "proof": "chapter analytic derivation",
+      "independent_review": "separate pending verdict"
+    },
+    {
+      "anchor": "massive-retarded-formula",
+      "claim": "Bose–Kar explicit normalized retarded and advanced massive kernels",
+      "hypotheses_or_scope": "Entire Bessel series; cone/vertex distribution calculation; compact-slice Fourier uniqueness",
+      "proof": "chapter analytic derivation",
+      "independent_review": "separate pending verdict"
+    },
+    {
+      "anchor": "bose-kar-complete",
+      "claim": "Full source-plus-surface and Love/contour reconstructions",
+      "hypotheses_or_scope": "Smooth zero-past/future histories or vanishing endpoint Wronskians plus differentiated convergence; contour additionally holomorphic continuation and remote/jump bounds; sharp initial Cauchy term only no spatial boundary intersection",
+      "proof": "chapter analytic derivation",
+      "independent_review": "separate pending verdict"
+    },
+    {
+      "anchor": "wick-domain",
+      "claim": "Quadratic Wick distributions and local conserved currents/stress",
+      "hypotheses_or_scope": "One common-mass/statistics free multiplet or finite sum of separate expressions; 4D Schwartz smearing on D∞; no unproved sharp-time integrated charge limit",
+      "proof": "chapter analytic derivation",
+      "independent_review": "separate pending verdict"
+    },
+    {
+      "anchor": "quantitative-examples",
+      "claim": "Exact radial characteristic integral, spacelike correlation and longitudinal limit",
+      "hypotheses_or_scope": "Dimensionless plotted data; three equation-derived SVGs; author checks separate from proofs",
+      "proof": "chapter analytic derivation",
+      "independent_review": "separate pending verdict"
+    },
+    {
+      "anchor": "history",
+      "claim": "Original JP/HP variants and modern reconstruction",
+      "hypotheses_or_scope": "Exact scanned pages, editions and access limits distinguished",
+      "proof": "chapter analytic derivation",
+      "independent_review": "separate pending verdict"
+    }
+  ],
+  "counts": {
+    "sections": 25,
+    "theorems": 17,
+    "numbered_equations": 64,
+    "full_solutions": 8,
+    "quantitative_figures": 3,
+    "words": 19414
+  },
+  "full_corpus_complete": false,
+  "prerequisites": {
+    "C14": "#plancherel-theorem Fourier and real-multiplier spectral domains",
+    "C20": "#covariance-result spin representation and block Dirac Hamiltonian; physical v momentum sign converted",
+    "C29": "#fock-definition,#creators,#ccr-car,#number; finite vectors versus energy domain distinguished",
+    "C41": "#transverse-projector,#coulomb,#maxwell-domain exact finite periodic reduction; passed freeze58eb3a03 preserved"
+  },
+  "checks": "research/ch42-computation.json; research/ch42-validation.json"
+}

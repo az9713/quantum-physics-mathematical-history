@@ -1,0 +1,38 @@
+# BRS 1974 preprint: complete local-copy page reading
+
+## Source identity and access
+
+This reading is from the locally held file `book/research/ch61-originals/ch61-becchi-rouet-stora-1975-talk.pdf`, a reproduction of C. Becchi, A. Rouet and R. Stora, “Renormalization of the Abelian Higgs–Kibble Model,” July 1974 preprint 74/P.634, in *Les Rencontres Physiciens–Mathématiciens de Strasbourg—RCP25*, 1975, vol. 22, exposé 9. The reproduced article occupies PDF pages 2–55 and carries its own printed pagination 243–296. PDF page 1 is the proceedings wrapper; PDF page 55 is printed article p.296 and contains references. This is not a scan of the later *Communications in Mathematical Physics* 42 (1975), 127–162 pagination.
+
+Every page image in `book/research/ch61-brs1974-pages/page-01.png` through `page-55.png` was viewed at the rendered 100 dpi. `page-01.png` is the wrapper; `page-02.png` through `page-55.png` cover every page of the article, including its appendices and references. `pdftoppm` reported missing display-font names (Symbol and ArialUnicode) while rendering; the displayed page images were inspected directly, and the equations and text relevant to the claims below were legible. The page-image directory is a reading aid, not a substitute for the identified proceedings reproduction.
+
+## Page map and source-specific findings
+
+| Printed pages | What the pages contain | What this supports, with limits |
+|---|---|---|
+| 243–245 | Title and introduction, including bibliographic identification as preprint 74/P.634 (July 1974), the stated Abelian Higgs–Kibble problem, and the paper’s organization. | The authors explicitly set aside the infrared problem, state that non-Abelian algebraic complications are deferred to later work, and identify renormalized perturbation/action-principle machinery associated with Zimmermann and Lowenstein–Lam. The organization lists tree-level Slavnov invariance, perturbation theory to all orders, gauge invariance of the physical scattering operator, and unitarity. |
+| 246–260 | Sections I and II: tree approximation, the Ward and Slavnov identities, an explicit broken Abelian model with scalar, gauge, ghost and source variables; normalization conditions; the Fock/physical subspace; then the effective Lagrangian, subtraction prescription, renormalized Slavnov transformations, and formal-power-series induction. | This is a source-specific Abelian construction. The all-orders argument is presented in the paper’s stated formal perturbative framework and depends on the renormalized action principle and the formal implicit-function argument developed in its appendices. It is not the non-Abelian BPHZ theorem and does not, by itself, supply this chapter’s separate analytic forest/locality or QAP proofs. |
+| 261–264 | Completion of the section-II coefficient construction and normalization conditions. | The authors show how their chosen Abelian model’s Slavnov identity and normalization requirements determine formal series of Lagrangian/source coefficients. This is not a derivation of general non-Abelian source-extended cohomology. |
+| 265–270 | Section III: gauge invariance of the physical scattering operator, insertion decomposition, normalization conditions, and the proof’s closure; transition to Section IV. | The paper’s claim concerns its Abelian model and specified gauges/normalizations. It should not be attributed to the later general non-Abelian proof. |
+| 270–272 | Section IV, unitarity of the physical (S)-operator, followed by the conclusion/outlook and acknowledgements. | The conclusion says the gauge-invariance problem has been solved for the Abelian Higgs–Kibble model in the stated gauge family, while a more complete treatment of zero-norm/equivalence classes is still desirable. It says the non-Abelian case calls for more refined techniques, including Callan–Symanzik equations, which were not included. The acknowledgements credit discussions with M. Bergère, M. Gomes, Y.-M. P. Lam, J. H. Lowenstein, B. Schroer, M. Weinstein, W. Zimmermann, H. Kluberg-Stern and R. Seiler. |
+| 273 | Appendix I: classical non-Abelian gauge transformations. | The appendix exhibits the extra Lie-algebra-structure-constant term in passing from the Ward identity to the Slavnov identity and writes the corresponding classical transformation. It is explicitly a few details of the classical theory, not an all-orders non-Abelian renormalization proof. |
+| 274 | Appendix II: implicit-function theorem for formal power series. | Gives the algebraic induction tool used in the paper: a uniquely solvable tree-level system remains solvable as a formal perturbative series under the stated invertibility hypothesis. This finite-dimensional formal-series result is not the analytic BPHZ forest theorem. |
+| 275–276 | Appendix III: ghost/mixing relation following from the Slavnov identity and normalization conditions. | Supports a model-specific relation among the Abelian ghost and mixed gauge/scalar propagator poles, under the paper’s gauge restrictions. |
+| 277–280 | Appendix IV: detailed insertion/commutator calculations used for the gauge-invariance argument. | Technical support for the selected paper’s Abelian physical-(S) argument; not a proof of the multileg tree equivalence theorem independently derived in C61. |
+| 281–284 | Appendix V: asymptotic ghost operators and unitarity details. | Supplies the paper’s own technical unitarity argument and its required asymptotic-field/gauge identities. |
+| 285–287 | Appendix VI: a class of local gauge-invariant operators. | Classifies operators in the paper’s particular Abelian setting and normalization scheme. It is not the full source-extended local cohomology/stability theorem needed for C61. |
+| 288–294 | Appendix VII: extension to gauge functions with quadratic terms odd under charge conjugation. | Extends the Abelian construction to the stated gauge family by enlarging external fields/sources and resolving additional identities. This is still an Abelian result. |
+| 295–296 | References. | The local reproduction’s final article page is printed p.296. Its references include the ’t Hooft and ’t Hooft–Veltman papers, Slavnov and Zimmermann, the BRS journal article, Lowenstein, and contemporary preprints. |
+
+## Use in C61
+
+The evidence supports careful historical credit for the 1974 BRS Abelian program: its source-coupled Slavnov identity, formal all-orders construction under its stated renormalized-action framework, physical-(S) gauge invariance, unitarity, and technical appendices. It also directly supports the limitation that the main theorem is Abelian and the paper defers the non-Abelian algebraic complications.
+
+The local reproduction does **not** close C61’s all-orders obligations. In particular, it does not prove that the paper’s subtraction prescription is equivalent to C61’s fixed-α B12 forest prescription, construct a regulator satisfying the exact finite-regulator Ward hypotheses, establish the required QAP, classify the full non-Abelian source-extended (H^0/H^1) and anomalies, or prove all-orders Slavnov restoration for C61’s chosen model. The 1976 BRS article and other non-Abelian sources must be treated separately and with their actual access level.
+
+## Reproducibility
+
+- PDF: `book/research/ch61-originals/ch61-becchi-rouet-stora-1975-talk.pdf`
+- Rendered pages: `book/research/ch61-brs1974-pages/page-01.png` through `page-55.png`
+- Reading rule: page locators above use the printed article pagination, not PDF page numbers.
+- Provenance: proceedings reproduction of preprint 74/P.634; do not call it direct inspection of CMP journal pages.

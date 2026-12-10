@@ -1,0 +1,3 @@
+# C37 historical review
+
+PASS within the documented manuscript and selected-source scope at actual SHA256 `1264049b8b3afb2be64c4d9c3f6baf4a27cc5ffc61a2e4a5f4b4bee7dbe298e8`. The [claim map](ch37-history-review-claim-map.md) records all 12 sections, the 28 result-source relationships, direct original/reprint/preprint image scope and metadata-only access. Nambu's eq12 half is correctly present; the explicitly bounded eq62/63, eq71/72 and preprint lattice-constant comparisons match the inspected source editions. Final journal equations, full 1970s response proofs, full Nambu career corpus and complete physical quantization remain outside this verdict; mathematical validation is a separate review.

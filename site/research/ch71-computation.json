@@ -1,0 +1,23 @@
+{
+  "model": "one family, direct-product Lie algebra su(4)C + su(2)L + su(2)R",
+  "charge_rule": "Q=T3L+T3R+(B-L)/2",
+  "rows": 16,
+  "checks": {
+    "all_16_component_charges_exact": true,
+    "up_quark_charge": "2/3",
+    "down_quark_charge": "-1/3",
+    "neutrino_charge": "0",
+    "charged_lepton_charge": "-1",
+    "right_charges_match_left": true
+  },
+  "coupling_matching_example": {
+    "assumption": "g4=gL=gR at a common matching scale; canonical kinetic terms",
+    "gY_squared_over_g_squared": "3/5",
+    "sin_squared_thetaW": "3/8",
+    "status": "conditional tree-level consequence, not generic low-energy prediction"
+  },
+  "files": {
+    "csv": "research/ch71-fermion-charges.csv",
+    "svg": "figures/ch71-fermion-charges.svg"
+  }
+}

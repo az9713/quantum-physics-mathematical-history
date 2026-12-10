@@ -1,0 +1,359 @@
+{
+  "manuscript_sha256": "402ecce8422ba94133443b1d9b9ffe7a7bbaf674d3f3892b20a53f566a07a639",
+  "equations": [
+    {
+      "number": "32.1",
+      "anchor": "finite-model",
+      "tex": "\\{c_i,c_j^\\dagger\\}=\\delta_{ij}I,\\qquad \\{c_i,c_j\\}=0,\\qquad n_j=c_j^\\dagger c_j=n_j^2.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.2",
+      "anchor": "finite-model",
+      "tex": "H_A=H_b+\\epsilon_d(n_{d\\uparrow}+n_{d\\downarrow})+Un_{d\\uparrow}n_{d\\downarrow}+V,\n\\quad H_b=\\sum_{k\\sigma}\\epsilon_kc_{k\\sigma}^\\dagger c_{k\\sigma},\\quad\nV=\\sum_{k\\sigma}(v_kc_{k\\sigma}^\\dagger d_\\sigma+\\overline v_kd_\\sigma^\\dagger c_{k\\sigma}).",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.3",
+      "anchor": "finite-model",
+      "tex": "\\Delta_0=-\\epsilon_d&gt;0,\\qquad \\Delta_2=\\epsilon_d+U&gt;0.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.4",
+      "anchor": "finite-resolvent",
+      "tex": "G_N(z)=\\langle d,(z-h)^{-1}d\\rangle\n=\\frac1{z-\\epsilon_d-\\Sigma_N(z)},\\qquad\n\\Sigma_N(z)=\\sum_k\\frac{|v_k|^2}{z-\\epsilon_k}.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.5",
+      "anchor": "finite-resolvent",
+      "tex": "w_\\alpha=\\left(1+\\sum_{j=1}^M\\frac{b_j}{(E_\\alpha-e_j)^2}\\right)^{-1}&gt;0,\n\\qquad \\sum_\\alpha w_\\alpha=1.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.6",
+      "anchor": "finite-resolvent",
+      "tex": "\\sum_\\alpha w_\\alpha E_\\alpha=\\langle d,hd\\rangle=\\epsilon_d,\\qquad\n\\sum_\\alpha w_\\alpha E_\\alpha^2=\\|hd\\|^2=\\epsilon_d^2+\\sum_k|v_k|^2.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.7",
+      "anchor": "finite-resolvent",
+      "tex": "A_{N,\\eta}(E)=-\\frac1\\pi\\operatorname{Im}G_N(E+i\\eta)\n=\\sum_\\alpha\\frac{w_\\alpha\\eta}{\\pi[(E-E_\\alpha)^2+\\eta^2]},\\qquad\n\\int_{\\mathbb R}A_{N,\\eta}(E)dE=1.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.8",
+      "anchor": "finite-resolvent",
+      "tex": "E_\\pm=\\frac{\\epsilon_d\\pm\\sqrt{\\epsilon_d^2+4|v|^2}}2.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.9",
+      "anchor": "finite-resolvent",
+      "tex": "\\langle n_{d\\sigma}\\rangle=\\sum_\\alpha w_\\alpha f_\\beta(E_\\alpha).",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.10",
+      "anchor": "bath-limit",
+      "tex": "|G_N(z)-G(z)|\\le\\frac{|\\Sigma_N(z)-\\Sigma(z)|}{\\eta^2},\\qquad\nG(z)=[z-\\epsilon_d-\\Sigma(z)]^{-1}.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.11",
+      "anchor": "bath-limit",
+      "tex": "\\int_{|E|&gt;R}A_{N,\\eta}(E)dE\n\\le\\frac{2\\eta}{\\pi(R-K)}.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.12",
+      "anchor": "flat-band-spectrum",
+      "tex": "\\Sigma(z)=\\frac\\Gamma\\pi\\log\\frac{z+D}{z-D},\\qquad\n\\Sigma(E+i0)=\\Sigma_R(E)-i\\Gamma,\\quad\n\\Sigma_R(E)=\\frac\\Gamma\\pi\\log\\frac{D+E}{D-E}\\quad(|E|&lt;D).",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.13",
+      "anchor": "flat-band-spectrum",
+      "tex": "A(E)=\\frac{\\Gamma}{\\pi[(E-\\epsilon_d-\\Sigma_R(E))^2+\\Gamma^2]}\\quad (|E|&lt;D).",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.14",
+      "anchor": "flat-band-spectrum",
+      "tex": "Z_\\pm=\\left[1+\\frac\\Gamma\\pi\\left(\\frac1{E_\\pm-D}-\\frac1{E_\\pm+D}\\right)\\right]^{-1},\n\\qquad \\int_{-D}^DA(E)dE+Z_-+Z_+=1.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.15",
+      "anchor": "flat-band-spectrum",
+      "tex": "|\\Sigma_R(E)|\\le\\frac{2\\Gamma|E|}{\\pi D(1-r)},\\qquad\n\\left|A(E)-\\frac\\Gamma{\\pi[(E-\\epsilon_d)^2+\\Gamma^2]}\\right|\n\\le\\frac{|\\Sigma_R(E)|}{\\pi\\Gamma^2}.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.16",
+      "anchor": "flat-band-spectrum",
+      "tex": "n_d=\\int_{-\\infty}^0\\frac{\\Gamma\\,dE}{\\pi[(E-\\epsilon_d)^2+\\Gamma^2]}\n=\\frac12-\\frac1\\pi\\arctan\\frac{\\epsilon_d}{\\Gamma}.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.17",
+      "anchor": "hf-bifurcation",
+      "tex": "n_\\uparrow=\\frac12-\\frac1\\pi\\arctan\\frac{\\epsilon_d+Un_\\downarrow}{\\Gamma},\\qquad\nn_\\downarrow=\\frac12-\\frac1\\pi\\arctan\\frac{\\epsilon_d+Un_\\uparrow}{\\Gamma}.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.18",
+      "anchor": "hf-bifurcation",
+      "tex": "m=\\frac2\\pi\\arctan\\frac{Um}{2\\Gamma}.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.19",
+      "anchor": "hf-bifurcation",
+      "tex": "y_c(n)=\\frac\\pi{\\sin^2\\pi n},\\qquad\nx_c(n)=n-\\frac{\\sin2\\pi n}{2\\pi},\\qquad 0&lt;n&lt;1.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.20",
+      "anchor": "sw-operator-theorem",
+      "tex": "A_k=\\frac1{\\epsilon_k-\\epsilon_d},\\qquad B_k=\\frac1{\\epsilon_k-\\epsilon_d-U},\\qquad\nS=\\sum_{k\\sigma}[A_k(1-n_{d,-\\sigma})+B_kn_{d,-\\sigma}]\n(v_kc_{k\\sigma}^\\dagger d_\\sigma-\\overline v_kd_\\sigma^\\dagger c_{k\\sigma}).",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.21",
+      "anchor": "sw-operator-theorem",
+      "tex": "e^SH_Ae^{-S}=H_0+\\tfrac12[S,V]+R,\\qquad\n\\|R\\|\\le2s^2v e^{2s},\\quad s=\\|S\\|,\\ v=\\|V\\|.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.22",
+      "anchor": "exchange-coefficients",
+      "tex": "P(H_0+\\tfrac12[S,V])P=PH_0P+C P+\nP\\sum_{kk'}[J_{kk'}\\boldsymbol S\\cdot\\boldsymbol s_{kk'}+W_{kk'}n_{kk'}]P,",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.23",
+      "anchor": "exchange-coefficients",
+      "tex": "C=-\\sum_k|v_k|^2A_k,\\quad\nJ_{kk'}=v_k\\overline v_{k'}(A_k+A_{k'}-B_k-B_{k'}),\\quad\nW_{kk'}=\\frac{v_k\\overline v_{k'}}4(A_k+A_{k'}+B_k+B_{k'}).",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.24",
+      "anchor": "exchange-coefficients",
+      "tex": "J_{kk'}^{(0)}=2v_k\\overline v_{k'}(\\Delta_0^{-1}+\\Delta_2^{-1}),\\qquad\nW_{kk'}^{(0)}=\\tfrac12v_k\\overline v_{k'}(\\Delta_0^{-1}-\\Delta_2^{-1}).",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.25",
+      "anchor": "spectral-charge-gap",
+      "tex": "g_0&gt;2sv+2r,\\qquad g_*=g_0-2sv,",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.26",
+      "anchor": "local-anderson-check",
+      "tex": "\\begin{pmatrix}-U/2&2v\\\\2v&0\\end{pmatrix},\\qquad\nE_\\pm=\\frac{-U\\pm\\sqrt{U^2+64v^2}}4.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.27",
+      "anchor": "local-anderson-check",
+      "tex": "J_{\\rm exact}=\\frac{\\sqrt{U^2+64v^2}-U}{4},\\qquad J_2=\\frac{8v^2}{U},\\qquad\n0\\le J_2-J_{\\rm exact}\\le\\frac{128v^4}{U^3}.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.28",
+      "anchor": "finite-singlet-theorem",
+      "tex": "0\\le E_*-E\\le\\frac{t_0^2}{g-t_0},\\qquad\n\\langle P_{\\rm singlet}\\rangle\\ge\\frac1{1+[t_0/(g-t_0)]^2},\\qquad E_*=-3J/4+e_r.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.29",
+      "anchor": "particle-hole-order",
+      "tex": "M=\\frac J2\\sum_aS^a\\sigma^a.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.30",
+      "anchor": "particle-hole-order",
+      "tex": "\\sum_{ab}S^aS^b\\sigma^a\\sigma^b=\\boldsymbol S^2I-\\boldsymbol S\\cdot\\boldsymbol\\sigma,\n\\qquad\n\\sum_{ab}S^bS^a\\sigma^a\\sigma^b=\\boldsymbol S^2I+\\boldsymbol S\\cdot\\boldsymbol\\sigma.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.31",
+      "anchor": "log-integral",
+      "tex": "I_e=\\int_\\Lambda^D\\frac{d\\epsilon}{\\epsilon-\\omega}\n=\\log\\frac{D-\\omega}{\\Lambda-\\omega},\\qquad\nI_h=\\int_\\Lambda^D\\frac{d\\epsilon}{\\epsilon+\\omega}\n=\\log\\frac{D+\\omega}{\\Lambda+\\omega}.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.32",
+      "anchor": "log-integral",
+      "tex": "\\delta M=\\frac{\\rho J^2}{4}\n\\left[\\boldsymbol S^2(I_h-I_e)I+(I_e+I_h)\\boldsymbol S\\cdot\\boldsymbol\\sigma\\right].",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.33",
+      "anchor": "log-integral",
+      "tex": "\\frac{I_e+I_h}{2}-\\log\\frac D\\Lambda\n=\\frac12\\log\\frac{1-\\omega^2/D^2}{1-\\omega^2/\\Lambda^2},\\qquad\n0\\le\\frac{I_e+I_h}{2}-\\log\\frac D\\Lambda\n\\le\\frac{\\omega^2}{2\\Lambda^2(1-a^2)}.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.34",
+      "anchor": "one-shell-control",
+      "tex": "\\left\\|[Q(H_b+V-E)Q]^{-1}-[Q(H_b-E)Q]^{-1}\\right\\|\n\\le\\frac v{a(a-v)}.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.35",
+      "anchor": "kondo-free-electron-integral",
+      "tex": "g_{\\rm old}(E)=\\frac{3z}{2\\epsilon_F^{3/2}}\\operatorname{PV}\\int_0^{\\sqrt{\\epsilon_F}}\\frac{u^2}{u^2-E}du\n=\\frac{3z}{2\\epsilon_F}\\left[1+\\frac{\\sqrt E}{2\\sqrt{\\epsilon_F}}\n\\log\\left|\\frac{\\sqrt E-\\sqrt{\\epsilon_F}}{\\sqrt E+\\sqrt{\\epsilon_F}}\\right|\\right].",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.36",
+      "anchor": "thermal-transport",
+      "tex": "L(T,D)=\\int_0^D\\frac{\\tanh[\\epsilon/(2k_BT)]}{\\epsilon}d\\epsilon.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.37",
+      "anchor": "thermal-transport",
+      "tex": "L=\\log a+C_{\\tanh}+r(a),\\quad\nC_{\\tanh}=\\int_0^1\\frac{\\tanh x}{x}dx+\\int_1^\\infty\\frac{\\tanh x-1}{x}dx,\n\\quad 0\\le r(a)\\le\\frac{e^{-2a}}a.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.38",
+      "anchor": "thermal-transport",
+      "tex": "\\iint_{\\mathbb R^2}\\frac{w(\\xi/\\tau)w(\\xi'/\\tau)}{\\tau^2}\n\\log\\frac{|\\xi-\\xi'|}{D}\\,d\\xi\\,d\\xi'\n=\\log\\frac\\tau D+C_{\\rm tr},\\quad\nC_{\\rm tr}=\\iint w(x)w(y)\\log|x-y|dxdy,\\quad \\tau=k_BT.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.39",
+      "anchor": "born-rate",
+      "tex": "\\tau_{\\rm tr}^{-1}=\\frac{2\\pi}{\\hbar}\\,c\\rho(E_F)\\frac{J^2S(S+1)}4\n\\left[1+2\\rho J\\log\\frac D{k_BT}+\\text{nonlogarithmic terms at this order}\\right].",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.40",
+      "anchor": "minimum-law",
+      "tex": "\\varrho(T)=aT^5+c\\varrho_0-c\\varrho_1\\log(T/T_{\\rm ref}),\\qquad\nT_{\\min}=\\left(\\frac{c\\varrho_1}{5a}\\right)^{1/5},\\quad a,\\varrho_1&gt;0.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.41",
+      "anchor": "poor-man-scaling",
+      "tex": "\\frac{dJ}{d\\ell}=\\rho J^2,\\qquad \\frac{dg}{d\\ell}=g^2,\n\\qquad g=\\rho J,\\qquad \\rho\\text{ fixed per spin}.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.42",
+      "anchor": "isotropic-flow",
+      "tex": "g(\\ell)=\\frac{g_0}{1-g_0\\ell}.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.43",
+      "anchor": "isotropic-flow",
+      "tex": "E_K^{(1)}=D_0e^{-1/g_0},\\qquad k_BT_K^{(1)}=E_K^{(1)}.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.44",
+      "anchor": "anisotropic-flow",
+      "tex": "x'=xz,\\qquad z'=x^2,\\qquad z^2-x^2=C.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.45",
+      "anchor": "flow-remainder",
+      "tex": "\\left|\\ell(g_1)-\\left(\\frac1{g_0}-\\frac1{g_1}\\right)\\right|\n\\le\\frac C{1-Cg_{\\max}}\\log\\frac{g_1}{g_0}.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.46",
+      "anchor": "twisted-sea-theorem",
+      "tex": "F_N(\\alpha)=\\left|\\frac{\\sin\\pi\\alpha}{\\pi\\alpha}\\right|^N\n\\prod_{l=1}^{N-1}\\left(1-\\frac{\\alpha^2}{l^2}\\right)^{-(N-l)}.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.47",
+      "anchor": "twisted-sea-theorem",
+      "tex": "C_\\alpha=\\exp\\left[-c(\\gamma_E+1)+\\sum_{l=1}^\\infty\nl\\left\\{\\log(1-c/l^2)+c/l^2\\right\\}\\right]",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.48",
+      "anchor": "twisted-sea-theorem",
+      "tex": "\\left|\\log F_N+c\\log N-\\log C_\\alpha\\right|\n\\le\\frac{2c}{N}+\\frac{3K_c}{N^2}.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.49",
+      "anchor": "fermion-trace-theorem",
+      "tex": "\\operatorname{Tr}_{\\mathcal F}\\bigl(e^{d\\Gamma(A_1)}\\cdots e^{d\\Gamma(A_r)}\\bigr)\n=\\det\\bigl(I+e^{A_1}\\cdots e^{A_r}\\bigr).",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.50",
+      "anchor": "fermion-trace-theorem",
+      "tex": "\\left.\\partial_{\\lambda_r}\\cdots\\partial_{\\lambda_1}\n\\det\\bigl(I+U_r e^{\\lambda_r o_r}U_{r-1}\\cdots e^{\\lambda_1 o_1}U_0\\bigr)\\right|_{\\lambda_1=\\cdots=\\lambda_r=0}.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.51",
+      "anchor": "long-time-kernel",
+      "tex": "K_D(t)=\\rho\\int_0^D e^{-\\epsilon t}\\,d\\epsilon\n=\\frac{\\rho}{t}(1-e^{-Dt}),\\qquad\n\\frac{|K_D(t)-\\rho/t|}{\\rho/t}=e^{-Dt}.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.52",
+      "anchor": "long-time-kernel",
+      "tex": "K_\\infty(t)=\\rho\\int_{-\\infty}^{\\infty}\\frac{e^{-\\epsilon t}}{1+e^{-\\beta\\epsilon}}\\,d\\epsilon\n=\\frac{\\pi\\rho/\\beta}{\\sin(\\pi t/\\beta)}.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.53",
+      "anchor": "long-time-kernel",
+      "tex": "\\rho\\left(\\frac{e^{-Dt}}{t}+\\frac{e^{-D(\\beta-t)}}{\\beta-t}\\right),",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.54",
+      "anchor": "gaussian-gas",
+      "tex": "\\mathbb E\\prod_j\\mathcal V_{q_j}(\\theta_j)\n=\\prod_{i&lt;j}|1-r e^{i(\\theta_i-\\theta_j)}|^{\\eta q_iq_j}.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.55",
+      "anchor": "log-discretization-theorem",
+      "tex": "\\|M-M_{\\rm step}\\|\\le\\delta_{q,M_0}\n:=\\max\\{D(1-q)/2,Dq^{M_0}\\}.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.56",
+      "anchor": "log-discretization-theorem",
+      "tex": "w_n^\\pm=(1-q)q^n/2,\\quad \\epsilon_n^\\pm=\\pm D(1+q)q^n/2,\n\\quad w_c=q^{M_0},\\quad\\epsilon_c=0,\\quad v_I=v\\sqrt{w_I}.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.57",
+      "anchor": "log-discretization-theorem",
+      "tex": "\\|(z-h)^{-1}-(z-h_{\\rm step})^{-1}\\|\\le\\delta_{q,M_0}/\\eta^2.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.58",
+      "anchor": "lanczos-theorem",
+      "tex": "a_n=\\langle b_n,h_bb_n\\rangle,\\quad\nr_n=h_bb_n-a_nb_n-\\beta_nb_{n-1},\\quad\n\\beta_{n+1}=\\|r_n\\|,\\quad b_{n+1}=r_n/\\beta_{n+1}",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    },
+    {
+      "number": "32.59",
+      "anchor": "truncation-theorem",
+      "tex": "\\mu_j-b^2/G\\le\\lambda_j\\le\\mu_j\\quad(1\\le j\\le m),\\qquad\n\\lambda_{m+1}\\ge a+G-b&gt;a.",
+      "status": "Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical"
+    }
+  ]
+}

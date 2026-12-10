@@ -1,0 +1,42 @@
+{
+  "chapter": "C06",
+  "images": [
+    {
+      "asset": "book/figures/ch06-bohr1913-first-page-crop.png",
+      "kind": "actual_published_document_facsimile",
+      "identity": "N. Bohr, On the Constitution of Atoms and Molecules, Part I, first printed page",
+      "creator": "Niels Bohr; original publisher Taylor and Francis",
+      "date": "July 1913 publication; text closing dated 5 April 1913",
+      "recipient": "Public Philosophical Magazine readership; this is not a private letter",
+      "archive": "Niels Bohr Archive old website",
+      "source_url": "https://www.nba-old.nbi.dk/pdffiles/trilogypart1.pdf",
+      "local_source": "book/sources/primary/bohr1913_part1_original.pdf",
+      "source_sha256": "5b1f85c93aaf7b832a10dcf3e0e3ee7028b9eab391f05e77dbcabdb608f8b5cd",
+      "asset_sha256": "027e2829dbe9a412393ccdf7f02c16398370bbfcef17e25061cbb1fd2fbbb7ef",
+      "original_location": "PDF page index 0, right-hand printed page 1",
+      "transformation": {
+        "raster_scale": 2,
+        "crop_box_pixels": [
+          842,
+          480,
+          1676,
+          1180
+        ],
+        "operations": "Faithful crop removing the blank facing page and upper margin; no text reconstruction, recoloring, invented handwriting, or generative alteration"
+      },
+      "transcription": "Communicated by Prof. E. Rutherford, F.R.S.",
+      "language": "English; no translation needed",
+      "reuse_basis": "The underlying published 1913 work is public domain in the United States. The faithful source-page crop contains no added modern illustration. Project Gutenberg eBook 72787 identifies the 1913 publication as PD-US. No worldwide copyright claim or modern archive CC license is inferred.",
+      "rights_support_url": "https://www.gutenberg.org/ebooks/72787",
+      "checks": "Source identity, date, publisher, printed credit, and crop contents visually inspected; caption marks the actual published paper and cropping."
+    }
+  ],
+  "pending_leads": [
+    {
+      "document": "Rutherford to Bohr, 20 March 1913, private letter",
+      "evidence": "Text reproduced in Bohr’s 1961 Rutherford Memorial Lecture, p. 1091; accessible paper transcription inspected",
+      "status": "Original archival facsimile and its reuse terms not established; no letter image inserted",
+      "separation": "The publication facsimile above must not be identified as the private letter"
+    }
+  ]
+}

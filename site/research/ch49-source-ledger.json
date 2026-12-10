@@ -1,0 +1,138 @@
+{
+  "chapter": "C49",
+  "status": "author research ledger; not independent history acceptance",
+  "sources": [
+    {
+      "id": "LY56",
+      "type": "original journal article",
+      "citation": "T. D. Lee and C. N. Yang, Question of Parity Conservation in Weak Interactions, Physical Review 104(1), 254-258 (1956), received 22 June 1956, published 1 October 1956, DOI 10.1103/PhysRev.104.254",
+      "url": "https://doi.org/10.1103/PhysRev.104.254",
+      "local_master": "book/sources/primary/ch49-lee-yang-1956.pdf",
+      "source_access": "Five-page journal scan, all five page images visually inspected; local PDFs and images retained.",
+      "page_images": [
+        "book/research/ch49-lee-yang-page-1.png",
+        "book/research/ch49-lee-yang-page-2.png",
+        "book/research/ch49-lee-yang-page-3.png",
+        "book/research/ch49-lee-yang-page-4.png",
+        "book/research/ch49-lee-yang-page-5.png"
+      ],
+      "controlling_locations": {
+        "254": "Opening assessment distinguishes high-accuracy strong/EM evidence from unsupported weak-parity extrapolation; theta-tau puzzle explicitly not serious evidence by itself; bibliography gives contemporaneous data and earlier Dalitz/Fabri works.",
+        "255": "Beta-decay evidence audit; oriented parent beta angular distribution and hemisphere-asymmetry Eq. (2); source's claims about the sensitivity of prior measured observables.",
+        "256": "Beta–gamma polarization limitations; beta–gamma–gamma triple-correlation proposal and source-reported no-information conclusion; hyperon R observable and production/decay parity discussion continues on p. 257.",
+        "257": "Hyperon and muon-decay proposed tests; angular variables and reflection argument; limits of what is inferred.",
+        "258": "Authors' explicitly speculative mirror-species discussion; acknowledgments; Appendix A Hamiltonian and equations (A.1)-(A.7)."
+      },
+      "claims_supported": [
+        "historical-49.1",
+        "historical-49.2",
+        "source-49.1",
+        "source-49.2",
+        "equation-49.4-source-compare",
+        "experimental-proposal-49.1"
+      ],
+      "limits": "The article's broad appendix is not fully reconstructed here. Its Eq. (A.4) was corrected by the 1957 erratum; the author derivation of Proposition 49.3 is independent of that coefficient. The paper's abstract and argument propose tests; they do not report the later Wu measurement."
+    },
+    {
+      "id": "LY56-erratum",
+      "type": "original journal erratum",
+      "citation": "T. D. Lee and C. N. Yang, Question of Parity Conservation in Weak Interactions, Physical Review 106(6), 1371 (15 June 1957), DOI 10.1103/PhysRev.106.1371",
+      "url": "https://doi.org/10.1103/PhysRev.106.1371",
+      "source_access": "Official APS PDF text was opened and read; local direct-download attempt was blocked with HTTP 403, so no local page image is claimed.",
+      "controlling_location": "p. 1371, corrected Appendix Eq. (A.4) and following statement",
+      "claims_supported": [
+        "source-49.3"
+      ],
+      "limits": "The erratum says its change does not affect the article text or the remaining appendix, and names R. B. Curtis and M. Morita as those who identified the original error. The replacement coefficient is not reproduced in the chapter. The attempted scan URL is recorded for a future access retry.",
+      "access_link_attempted": "https://electronicsandbooks.com/edt/manual/Magazine/P/Physical%20Review/Physical%20Review%201957-1959/root/data/PhysRev%201957-1959/pdf/PR_v105_p1671_1.pdf"
+    },
+    {
+      "id": "Bernstein62",
+      "type": "contemporaneous magazine profile",
+      "citation": "Jeremy Bernstein, A Question of Parity, The New Yorker, 12 May 1962; digitized article",
+      "url": "https://www.newyorker.com/magazine/1962/05/12/a-question-of-parity",
+      "source_access": "Article text opened and inspected in browser; publisher warns that its automated digitization may contain transcription errors. No print facsimile inspected.",
+      "controlling_locations": "Article passages on the spring 1956 Columbia/Brookhaven work, the joint paper, and communication with C. S. Wu as results accumulated.",
+      "claims_supported": [
+        "historical-49.3"
+      ],
+      "limits": "Used as a reported near-contemporary narrative, not a verbatim transcript or a primary source for private motives or a later dispute."
+    },
+    {
+      "id": "AIP1956manuscript-catalog",
+      "type": "archival finding aid",
+      "citation": "American Institute of Physics, Niels Bohr Library & Archives, catalog record for Yang, Chen Ning, Is parity conserved in weak interactions?, manuscript by Yang and Tsung-Dao Lee, 1956",
+      "url": "https://history.aip.org/history/catalog/icos/4223.html",
+      "source_access": "Catalog metadata inspected; archival manuscript itself not inspected.",
+      "claims_supported": [
+        "historical-49.4"
+      ],
+      "limits": "Verifies an archive record/provenance lead only, not technical contents or exact changes between manuscript and publication."
+    },
+    {
+      "id": "Dalitz1953",
+      "type": "original journal article cited in LY56",
+      "citation": "R. H. Dalitz, CXII. On the analysis of tau-meson data and the nature of the tau-meson, Philosophical Magazine, series 7, 44(357), 1068-1080 (1953), received 1 July 1953, DOI 10.1080/14786441008520365",
+      "url": "https://doi.org/10.1080/14786441008520365",
+      "source_access": "Publisher abstract and bibliographic metadata inspected; publisher full text/PDF inaccessible in this pass (HTTP 403). Original pages/images not inspected.",
+      "claims_supported": [],
+      "limits": "Not used for technical claims. LY56 p. 254 cites it as part of the prior theta-tau analysis. The chapter's parity calculation is conditional and independently derived."
+    },
+    {
+      "id": "Fabri1954",
+      "type": "original journal article cited in LY56",
+      "citation": "E. Fabri, A study of tau-meson decay, Il Nuovo Cimento 11(5), 479-491 (1954), DOI 10.1007/BF02781042",
+      "url": "https://doi.org/10.1007/BF02781042",
+      "source_access": "Publisher/API bibliographic record and citation metadata inspected; Springer direct-download attempt returned a 3038-byte security HTML challenge, not a PDF. That failed file was removed. Original pages/images not inspected.",
+      "claims_supported": [],
+      "limits": "Not used for technical claims. LY56 p. 254 cites it as part of the prior theta-tau analysis."
+    },
+    {
+      "id": "OrearHarrisTaylor1956",
+      "type": "contemporary experimental paper cited in LY56",
+      "citation": "J. Orear, G. Harris, and S. Taylor, Spin and parity analysis of Bevatron mesons, Physical Review 102, 1676-1684 (1956), DOI 10.1103/PhysRev.102.1676",
+      "url": "https://doi.org/10.1103/PhysRev.102.1676",
+      "source_access": "Bibliographic citation verified from LY56 p. 254 and APS metadata; paper itself not inspected.",
+      "claims_supported": [],
+      "limits": "Not used to reconstruct the experimental analysis."
+    },
+    {
+      "id": "Wu1957",
+      "type": "original experimental paper reserved for C50",
+      "citation": "C. S. Wu, E. Ambler, R. W. Hayward, D. D. Hoppes, and R. P. Hudson, Experimental Test of Parity Conservation in Beta Decay, Physical Review 105(4), 1413-1415 (15 February 1957), DOI 10.1103/PhysRev.105.1413",
+      "url": "https://doi.org/10.1103/PhysRev.105.1413",
+      "source_access": "APS bibliographic page and title inspected; article pages not reconstructed in this C49 pass. Page 1415 begins with Wu et al. footnote 4 at the top, followed by the separate Garwin–Lederman–Weinrich letter.",
+      "claims_supported": [
+        "handoff-49-C50"
+      ],
+      "limits": "C49 names the later experiment as the follow-on interface only. C50 owns detailed source inspection, apparatus, measurement and uncertainty reconstruction."
+    },
+    {
+      "id": "LY57",
+      "type": "original journal article; source-image inspection incomplete",
+      "citation": "T. D. Lee and C. N. Yang, “Parity Nonconservation and a Two-Component Theory of the Neutrino,” Physical Review 105(5), 1671–1675 (1 March 1957); received 10 January, revised 17 January 1957; DOI 10.1103/PhysRev.105.1671.",
+      "url": "https://doi.org/10.1103/PhysRev.105.1671",
+      "source_access": "Official APS bibliographic record and a web-indexed transcription of the scanned article text were inspected. Direct retrieval from the mirror timed out; APS PDF and browser page-image rendering were inaccessible in this pass. No local PDF or visually inspected page images are claimed.",
+      "controlling_locations": {
+        "1671": "introduction, Wu preliminary-result statement, massless two-component equation and positive-energy helicity assignment",
+        "1672": "hole interpretation; body text states the chosen neutrino/antineutrino screw convention; Salam manuscript note (indexed as n. 5)",
+        "1674": "authors discuss consequences of alternatives and the orientation-beta sign",
+        "1673–1675": "alternative neutron-beta assignments and proposed ways to discriminate; footnote 7 screw-convention recap is indexed at the foot of p. 1673, if cited"
+      },
+      "claims_supported": [
+        "historical-49.5",
+        "theory-49.1",
+        "equation-49.15-source-compare"
+      ],
+      "limits": "Indexed text only; all sign and page-specific claims require independent collation against page images. The article examines both alternative assignments and does not report a direct neutrino-helicity measurement. The body-text locator on p. 1672 is used for the screw convention; the p. 1673 footnote locator remains text-layer-only.",
+      "access_link_attempted": "https://electronicsandbooks.com/edt/manual/Magazine/P/Physical%20Review/Physical%20Review%201957-1959/root/data/PhysRev%201957-1959/pdf/PR/v105/i5/PR_v105_p1671_1.pdf"
+    }
+  ],
+  "relationship_scope": "No private motive, friendship, rivalry, or causal priority claim is asserted. The chapter records coauthorship, institutional affiliations, author acknowledgments, and Bernstein's sourced account of 1956 communications. The LY57 footnote records receipt of a related Salam manuscript; the separate Salam and Lee–Oehme–Yang originals are not inspected here.",
+  "unclosed_source_tasks": [
+    "Acquire legally accessible original page scans of Dalitz (1953) and Fabri (1954), inspect controlling passages, and decide whether they add anything beyond the Lee-Yang paper's cautious summary.",
+    "If a later Lee-Yang relationship history is retained, inspect identified firsthand testimony and a corroborating documentary source before any factual narrative is added.",
+    "C50 owner to inspect Wu et al. original page images and complete the experimental reconstruction.",
+    "Obtain and visually collate LY57 original page images pp. 1671–1675, especially the helicity convention, footnote numbering and alternative beta assignments; replace indexed-text-only access status if successful."
+  ]
+}

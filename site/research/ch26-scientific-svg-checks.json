@@ -1,0 +1,50 @@
+{
+  "status": "author scientific SVG vertex checks, not independent review",
+  "coordinate_rounding_tolerance_pt": 2e-05,
+  "linear_segment_midpoint_tolerance_pt": 0.2,
+  "figures": [
+    {
+      "file": "ch26-scales.svg",
+      "axes": 1,
+      "vertices": 16,
+      "max_error_pt": 5.180159551984833e-07,
+      "units": "eV and mass u"
+    },
+    {
+      "file": "ch26-scales.svg",
+      "axes": 2,
+      "vertices": 20,
+      "max_error_pt": 7.749096329595598e-07,
+      "units": "meV and mass u"
+    },
+    {
+      "file": "ch26-franck-condon.svg",
+      "bars": 26,
+      "max_error_pt": 5.140446194859607e-07,
+      "units": "normalized probability per index"
+    },
+    {
+      "file": "ch26-crossing.svg",
+      "axes": 1,
+      "vertices": 6404,
+      "max_vertex_error_pt": 1.4937508095360109e-06,
+      "max_segment_midpoint_error_pt": 0.000479148920656178,
+      "units": "eV"
+    },
+    {
+      "file": "ch26-crossing.svg",
+      "axes": 2,
+      "vertices": 3202,
+      "max_vertex_error_pt": 1.1215694153144235e-05,
+      "max_segment_midpoint_error_pt": 0.03902393296225735,
+      "units": "inverse angstrom"
+    },
+    {
+      "file": "ch26-phase.svg",
+      "vertices": 2402,
+      "max_vertex_error_pt": 1.0890081673846666e-06,
+      "max_segment_midpoint_error_pt": 0.00010389827096832986,
+      "units": "dimensionless amplitude against theta/pi"
+    }
+  ]
+}

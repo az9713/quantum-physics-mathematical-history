@@ -1,0 +1,745 @@
+{
+  "chapter": "C36",
+  "sha256": "ba802a68fe1be488bc83128bd1f158a275010d3c802dba12e7fc1163bff1d557",
+  "status": "author candidate; no independent acceptance implied",
+  "counts": {
+    "sections": 13,
+    "words": 13960,
+    "numbered": 57,
+    "solutions": 7,
+    "math": 1030
+  },
+  "dependencies": {
+    "ch19#exclusion": "antisymmetry a postulate",
+    "ch22#permutations": "finite group projectors",
+    "ch29#interactions": "bounded pair premise deliberately replaced",
+    "ch31#finite-fock": "finite orbital comparison, no import of continuum theorem",
+    "ch28#magnon": "exchange convention, chain recurrence rederived"
+  },
+  "claims": [
+    {
+      "id": "C36-S01",
+      "anchor": "experiment",
+      "heading": "36.1 A three-body experiment",
+      "claim": "Kinematics only. Conservation leaves a circle, not only permutations.",
+      "hypotheses": "K,E fixed, three equal masses, not all equal wave numbers",
+      "boundary": "No inference of integrability by counting.",
+      "sources": "Y67,Y68",
+      "equations": [
+        "eq36-1"
+      ],
+      "status": "author proof or explicit scope statement; external reviews separate",
+      "proof": "chapters/ch36.html#experiment"
+    },
+    {
+      "id": "C36-S02",
+      "anchor": "contact",
+      "heading": "36.2 What a delta interaction means",
+      "claim": "Semibounded self-adjoint periodic form and exact weak domain, jump equivalence for bounded smooth pieces.",
+      "hypotheses": "Finite N,d, positive L, real c, periodic seams, whole torus norm.",
+      "boundary": "No global piecewise H² theorem at multiple contacts.",
+      "sources": "LL,Y67",
+      "equations": [
+        "eq36-2",
+        "eq36-3",
+        "eq36-4",
+        "eq36-5",
+        "eq36-6"
+      ],
+      "status": "author proof or explicit scope statement; external reviews separate",
+      "proof": "chapters/ch36.html#contact"
+    },
+    {
+      "id": "C36-S03",
+      "anchor": "line",
+      "heading": "36.3 Two particles on the line",
+      "claim": "Two-body full-line relative operator, flux coefficients and bound state.",
+      "hypotheses": "Real c, p>0, center and separation decoupled.",
+      "boundary": "Stationary waves are generalized states.",
+      "sources": "Mc,Y68",
+      "equations": [
+        "eq36-7",
+        "eq36-8",
+        "eq36-9"
+      ],
+      "status": "author proof or explicit scope statement; external reviews separate",
+      "proof": "chapters/ch36.html#line"
+    },
+    {
+      "id": "C36-S04",
+      "anchor": "chambers",
+      "heading": "36.4 A coordinate wave and its exchange rule",
+      "claim": "Checked neighbor coefficients from value and derivative equations and larger permutation space.",
+      "hypotheses": "Real distinct wave numbers, fixed statistics or label columns.",
+      "boundary": "A plane-wave ansatz, not the full spectral theorem.",
+      "sources": "Y67,R",
+      "equations": [
+        "eq36-10",
+        "eq36-11",
+        "eq36-12"
+      ],
+      "status": "author proof or explicit scope statement; external reviews separate",
+      "proof": "chapters/ch36.html#chambers"
+    },
+    {
+      "id": "C36-S05",
+      "anchor": "yang-baxter",
+      "heading": "36.5 Why every path through the chambers agrees",
+      "claim": "Rational identity, path-independent invertible exchanges.",
+      "hypotheses": "Real regular data for unitarity, rational identity elsewhere.",
+      "boundary": "No assertion of a nonzero wave at repeated labels.",
+      "sources": "Y67,Ba",
+      "equations": [
+        "eq36-13",
+        "eq36-14",
+        "eq36-15"
+      ],
+      "status": "author proof or explicit scope statement; external reviews separate",
+      "proof": "chapters/ch36.html#yang-baxter"
+    },
+    {
+      "id": "C36-S06",
+      "anchor": "periodic",
+      "heading": "36.6 Taking a particle around a ring",
+      "claim": "All periodic seams equivalent to simultaneous seed condition.",
+      "hypotheses": "Finite sites and c positive, numerical labels attached to commuting eigenvalues.",
+      "boundary": "Commuting finite family alone does not quantize k.",
+      "sources": "Y67,Ba",
+      "equations": [
+        "eq36-16",
+        "eq36-17",
+        "eq36-18",
+        "eq36-19",
+        "eq36-20",
+        "eq36-21",
+        "eq36-22"
+      ],
+      "status": "author proof or explicit scope statement; external reviews separate",
+      "proof": "chapters/ch36.html#periodic"
+    },
+    {
+      "id": "C36-S07",
+      "anchor": "nested",
+      "heading": "36.7 A second spectral problem inside the first",
+      "claim": "Sufficient nested product eigenvector including every replacement term.",
+      "hypotheses": "Fermionic d=2, generic distinct finite spin parameters, nonzero vector, no singular ratios.",
+      "boundary": "No general count of regular roots or reconstruction of singular ones.",
+      "sources": "Y67,R",
+      "equations": [
+        "eq36-23",
+        "eq36-24",
+        "eq36-25",
+        "eq36-26",
+        "eq36-27",
+        "eq36-28",
+        "eq36-29"
+      ],
+      "status": "author proof or explicit scope statement; external reviews separate",
+      "proof": "chapters/ch36.html#nested"
+    },
+    {
+      "id": "C36-S08",
+      "anchor": "examples",
+      "heading": "36.8 Exact states, norms and a test of nesting",
+      "claim": "One-minority spin basis, lowest pair branch, exact general norm.",
+      "hypotheses": "Real distinct k, c positive. Ground proof for pair uses strict positivity.",
+      "boundary": "The one-spin basis is at fixed k.",
+      "sources": "Y67,Mc",
+      "equations": [
+        "eq36-30",
+        "eq36-31",
+        "eq36-32",
+        "eq36-33",
+        "eq36-34",
+        "eq36-35",
+        "eq36-36"
+      ],
+      "status": "author proof or explicit scope statement; external reviews separate",
+      "proof": "chapters/ch36.html#examples"
+    },
+    {
+      "id": "C36-S09",
+      "anchor": "limit",
+      "heading": "36.9 A thermodynamic limit with an error estimate",
+      "claim": "Unique real scalar solutions, centered scalar ground, exact thermodynamic equation and finite-size estimate.",
+      "hypotheses": "Repulsive scalar sector N/L fixed; positive c.",
+      "boundary": "No uniform claim at zero coupling and no imported completeness.",
+      "sources": "LL,V,YY",
+      "equations": [
+        "eq36-37",
+        "eq36-38",
+        "eq36-39",
+        "eq36-40",
+        "eq36-41",
+        "eq36-42",
+        "eq36-43"
+      ],
+      "status": "author proof or explicit scope statement; external reviews separate",
+      "proof": "chapters/ch36.html#limit"
+    },
+    {
+      "id": "C36-S10",
+      "anchor": "fredholm",
+      "heading": "36.10 Yang’s coupled root densities",
+      "claim": "Conditional nested-density limit, unique L² solution at fixed supports, balanced continuum equation selected by mass.",
+      "hypotheses": "Ordered consecutive centered regular solutions with uniformly converging strictly increasing bounded quantiles for finite B. Infinite B treated separately.",
+      "boundary": "Does not justify the filling hypothesis, ground selection or B removal.",
+      "sources": "Y67,R",
+      "equations": [
+        "eq36-44",
+        "eq36-45",
+        "eq36-46",
+        "eq36-47",
+        "eq36-48",
+        "eq36-49"
+      ],
+      "status": "author proof or explicit scope statement; external reviews separate",
+      "proof": "chapters/ch36.html#fredholm"
+    },
+    {
+      "id": "C36-S11",
+      "anchor": "history",
+      "heading": "36.11 From scattering channels to statistical weights",
+      "claim": "All-single packet channel and transpose symmetry, isolated compound and Bethe chain, rational six-vertex transfer.",
+      "hypotheses": "Real c with separated momentum support, attraction for cluster, regular kinematics and finite rows.",
+      "boundary": "No all-cluster asymptotic completeness or elliptic eight-vertex solution.",
+      "sources": "Y68,Mc,B31,Ba",
+      "equations": [
+        "eq36-50",
+        "eq36-51",
+        "eq36-52",
+        "eq36-53",
+        "eq36-54",
+        "eq36-55",
+        "eq36-56",
+        "eq36-57"
+      ],
+      "status": "author proof or explicit scope statement; external reviews separate",
+      "proof": "chapters/ch36.html#history"
+    },
+    {
+      "id": "C36-S12",
+      "anchor": "problems",
+      "heading": "36.12 Problems with complete solutions",
+      "claim": "Seven solutions: even-N one minority, contact derivative, spectral defect, spin chain from row, joint limit, residual stability, cluster breakup.",
+      "hypotheses": "As specified in individual problem statements.",
+      "boundary": "Use the stated sectors and boundary conditions.",
+      "sources": "Y67,Ba",
+      "equations": [],
+      "status": "author proof or explicit scope statement; external reviews separate",
+      "proof": "chapters/ch36.html#problems"
+    },
+    {
+      "id": "C36-S13",
+      "anchor": "sources",
+      "heading": "36.13 Notation, evidence and boundaries",
+      "claim": "Conventions, scope and access trail.",
+      "hypotheses": "Selected documentary access levels per reference.",
+      "boundary": "Earlier and later related contributions remain individually open as specified.",
+      "sources": "B31,LL,Mc,G,Y67,Y68,YY,Ba,R,V",
+      "equations": [],
+      "status": "author proof or explicit scope statement; external reviews separate",
+      "proof": "chapters/ch36.html#sources"
+    }
+  ],
+  "equations": [
+    {
+      "id": "eq36-1",
+      "formula": "\\[q=\\tfrac13K\\mathbf1+\\sqrt{E-K^2/3}\\left[\\tfrac{(1,-1,0)}{\\sqrt2}\\cos\\theta+\\tfrac{(1,1,-2)}{\\sqrt6}\\sin\\theta\\right].\\tag{36.1}\\]",
+      "section": "experiment"
+    },
+    {
+      "id": "eq36-2",
+      "formula": "\\[H=-\\sum_{i=1}^{N}\\partial_i^2+2c\\sum_{i<j}\\delta_L(x_i-x_j),\\qquad c\\in\\mathbb R.\\tag{36.2}\\]",
+      "section": "contact"
+    },
+    {
+      "id": "eq36-3",
+      "formula": "\\[\\|T_{ij}u\\|^2_{L^2(\\mathbb T_L^{N-1})}\\le \\frac2\\ell\\|u\\|^2+\\ell\\|\\partial_i u\\|^2.\\tag{36.3}\\]",
+      "section": "contact"
+    },
+    {
+      "id": "eq36-4",
+      "formula": "\\[q(v,u)=\\sum_i\\langle\\partial_i v,\\partial_i u\\rangle+2c\\sum_{i<j}\\langle T_{ij}v,T_{ij}u\\rangle,\\qquad v,u\\in H^1.\\tag{36.4}\\]",
+      "section": "contact"
+    },
+    {
+      "id": "eq36-5",
+      "formula": "\\[\\begin{aligned}\nD(H)&=\\{u\\in H^1:\\exists h\\in L^2,\\ q(v,u)=\\langle v,h\\rangle\\text{ for every }v\\in H^1\\},\\\\\nHu&=h .\n\\end{aligned}\\tag{36.5}\\]",
+      "section": "contact"
+    },
+    {
+      "id": "eq36-6",
+      "formula": "\\[[u]_{r=0}=0,\\qquad [\\partial_r u]_{r=0}=c\\,u(X,0).\\tag{36.6}\\]",
+      "section": "contact"
+    },
+    {
+      "id": "eq36-7",
+      "formula": "\\[D(h_c)=\\{f\\in H^1(\\mathbb R):f|_{\\mathbb R_\\pm}\\in H^2(\\mathbb R_\\pm),\\quad f'(0+)-f'(0-)=cf(0)\\}.\\tag{36.7}\\]",
+      "section": "line"
+    },
+    {
+      "id": "eq36-8",
+      "formula": "\\[t_c(u)=\\frac{u}{u+ic},\\qquad r_c(u)=\\frac{-ic}{u+ic},\\qquad |t_c|^2=\\frac{u^2}{u^2+c^2},\\qquad |r_c|^2=\\frac{c^2}{u^2+c^2}.\\tag{36.8}\\]",
+      "section": "line"
+    },
+    {
+      "id": "eq36-9",
+      "formula": "\\[f_{\\rm b}(r)=\\sqrt{|c|/2}\\,e^{-|c||r|/2},\\qquad E_{\\rm rel}^{\\rm phys}=-\\frac{\\hbar^2 c^2}{4m}.\\tag{36.9}\\]",
+      "section": "line"
+    },
+    {
+      "id": "eq36-10",
+      "formula": "\\[\\begin{aligned}\n\\Psi(x)&=\\sum_{w\\in S_N}A(w)\\exp\\!\\left(i\\sum_{j=1}^Nk_{w_j}x_j\\right),\\quad A(w)\\in V,\\\\\nH\\Psi&=\\left(\\sum_jk_j^2\\right)\\Psi\\ \\text{in the interior}.\n\\end{aligned}\\tag{36.10}\\]",
+      "section": "chambers"
+    },
+    {
+      "id": "eq36-11",
+      "formula": "\\[(I-D)(A+B)=0,\\qquad (I+D)\\frac{iu}{2}(B-A)=c(A+B).\\tag{36.11}\\]",
+      "section": "chambers"
+    },
+    {
+      "id": "eq36-12",
+      "formula": "\\[\\begin{aligned}\nA(ws_j)&=\\check S_j(u)A(w),\\\\\n\\check S_j(u)&=\\frac{\\eta uP_{j,j+1}-icI}{u+ic}\n=\\eta P_{j,j+1}\\,R_{j,j+1}^{(\\eta)}(u),\\\\\nR_{ab}^{(\\eta)}(u)&=\\frac{uI-i\\eta cP_{ab}}{u+ic}.\n\\end{aligned}\\tag{36.12}\\]",
+      "section": "chambers"
+    },
+    {
+      "id": "eq36-13",
+      "formula": "\\[R_{12}(a)R_{13}(a+b)R_{23}(b)=R_{23}(b)R_{13}(a+b)R_{12}(a).\\tag{36.13}\\]",
+      "section": "yang-baxter"
+    },
+    {
+      "id": "eq36-14",
+      "formula": "\\[bAB+(a+b)AC+aBC,\\qquad bBA+(a+b)CA+aCB.\\tag{36.14}\\]",
+      "section": "yang-baxter"
+    },
+    {
+      "id": "eq36-15",
+      "formula": "\\[\\check S_1(b)\\check S_2(a+b)\\check S_1(a)=\\check S_2(a)\\check S_1(a+b)\\check S_2(b).\\tag{36.15}\\]",
+      "section": "yang-baxter"
+    },
+    {
+      "id": "eq36-16",
+      "formula": "\\[\\Psi(x_2,\\ldots,x_N,L)=\\eta^{N-1}C\\Psi(0,x_2,\\ldots,x_N).\\tag{36.16}\\]",
+      "section": "periodic"
+    },
+    {
+      "id": "eq36-17",
+      "formula": "\\[\\begin{aligned}\nA(w')&=\\eta^{N-1} C\\,R_{1N}(q_1-q_N)\\cdots R_{12}(q_1-q_2)A(w),\\\\\nA(w)&=e^{iq_1L}R_{1N}(q_1-q_N)\\cdots R_{12}(q_1-q_2)A(w).\n\\end{aligned}\\tag{36.17}\\]",
+      "section": "periodic"
+    },
+    {
+      "id": "eq36-18",
+      "formula": "\\[T_0(z;q)=R_{0N}(z-q_N)\\cdots R_{01}(z-q_1),\\qquad t(z;q)=\\operatorname{tr}_0T_0(z;q).\\tag{36.18}\\]",
+      "section": "periodic"
+    },
+    {
+      "id": "eq36-19",
+      "formula": "\\[\\begin{aligned}\n-\\eta\\, t(q_j;q)&=R_{j,j-1}\\cdots R_{j1}\\,R_{jN}\\cdots R_{j,j+1},\\\\\nR_{ji}&=R_{ji}(q_j-q_i)\\quad\\text{in this product}.\n\\end{aligned}\\tag{36.19}\\]",
+      "section": "periodic"
+    },
+    {
+      "id": "eq36-20",
+      "formula": "\\[\\begin{aligned}\n&R_{i,i+1}(q_i-q_{i+1})\\,R_{0,i+1}(z-q_{i+1})R_{0i}(z-q_i)\\\\\n&\\qquad=R_{0i}(z-q_i)R_{0,i+1}(z-q_{i+1})R_{i,i+1}(q_i-q_{i+1}).\n\\end{aligned}\\tag{36.20}\\]",
+      "section": "periodic"
+    },
+    {
+      "id": "eq36-21",
+      "formula": "\\[(-\\eta)t(k_j;k)A_0=e^{-ik_j L}A_0,\\qquad j=1,\\ldots,N.\\tag{36.21}\\]",
+      "section": "periodic"
+    },
+    {
+      "id": "eq36-22",
+      "formula": "\\[R_{ab}(z-w)T_a(z)T_b(w)=T_b(w)T_a(z)R_{ab}(z-w).\\tag{36.22}\\]",
+      "section": "periodic"
+    },
+    {
+      "id": "eq36-23",
+      "formula": "\\[\\begin{aligned}\n\\mathcal T_0(z)&=\\prod_{j=N,\\ldots,1}[(z-k_j)I+hP_{0j}]\n=\\begin{pmatrix}A(z)&B(z)\\\\ C(z)&D(z)\\end{pmatrix}_0,\\\\\na(z)&=\\prod_j(z-k_j+h),\\qquad d_0(z)=\\prod_j(z-k_j),\\qquad\nt(z)=\\frac{A(z)+D(z)}{a(z)}.\n\\end{aligned}\\tag{36.23}\\]",
+      "section": "nested"
+    },
+    {
+      "id": "eq36-24",
+      "formula": "\\[B(v)\\Omega=h\\sum_{y=1}^N\n\\prod_{j<y}(v-k_j)\\prod_{j>y}(v-k_j+h)\\,|y\\rangle .\\tag{36.24}\\]",
+      "section": "nested"
+    },
+    {
+      "id": "eq36-25",
+      "formula": "\\[(z-v)[T_{ij}(z),T_{kl}(v)]\n=h[T_{kj}(v)T_{il}(z)-T_{kj}(z)T_{il}(v)].\\tag{36.25}\\]",
+      "section": "nested"
+    },
+    {
+      "id": "eq36-26",
+      "formula": "\\[\\begin{aligned}\nX(z)B(v)&=f_X(z-v)B(v)X(z)+g_X(z-v)B(z)X(v),\\\\\nf_X(x)&=1+\\epsilon_X h/x,\\quad g_X(x)=-\\epsilon_Xh/x.\n\\end{aligned}\\tag{36.26}\\]",
+      "section": "nested"
+    },
+    {
+      "id": "eq36-27",
+      "formula": "\\[\\begin{aligned}\nX(z)|\\mathbf v\\rangle={}&x_X(z)\\prod_\\beta f_X(z-v_\\beta)|\\mathbf v\\rangle\\\\\n&+\\sum_\\alpha g_X(z-v_\\alpha)x_X(v_\\alpha)\\prod_{\\beta\\ne\\alpha}f_X(v_\\alpha-v_\\beta)\\,\n B(z)\\prod_{\\beta\\ne\\alpha}B(v_\\beta)\\Omega .\n\\end{aligned}\\tag{36.27}\\]",
+      "section": "nested"
+    },
+    {
+      "id": "eq36-28",
+      "formula": "\\[\\prod_{j=1}^{N}\\frac{\\Lambda_\\alpha-k_j+ic/2}{\\Lambda_\\alpha-k_j-ic/2}\n=\\prod_{\\beta\\ne\\alpha}\\frac{\\Lambda_\\alpha-\\Lambda_\\beta+ic}{\\Lambda_\\alpha-\\Lambda_\\beta-ic},\\qquad 1\\le\\alpha\\le M.\\tag{36.28}\\]",
+      "section": "nested"
+    },
+    {
+      "id": "eq36-29",
+      "formula": "\\[e^{ik_j L}=\\prod_{\\alpha=1}^{M}\\frac{k_j-\\Lambda_\\alpha+ic/2}{k_j-\\Lambda_\\alpha-ic/2},\\qquad 1\\le j\\le N.\\tag{36.29}\\]",
+      "section": "nested"
+    },
+    {
+      "id": "eq36-30",
+      "formula": "\\[\\frac{x+is}{x-is}=-e^{-i\\theta_s(x)},\\quad\nK_s(x)=\\theta_s'(x)=\\frac{2s}{s^2+x^2}.\\tag{36.30}\\]",
+      "section": "examples"
+    },
+    {
+      "id": "eq36-31",
+      "formula": "\\[\\|B(\\Lambda-ic/2)\\Omega\\|^2\n=c^2\\prod_{\\ell=1}^N[(\\Lambda-k_\\ell)^2+c^2/4]\\sum_{y=1}^N\\frac1{(\\Lambda-k_y)^2+c^2/4},\\tag{36.31}\\]",
+      "section": "examples"
+    },
+    {
+      "id": "eq36-32",
+      "formula": "\\[x\\tan x=\\frac{cL}{4},\\quad x=\\frac{kL}2\\in(0,\\pi/2),\\qquad\nE_{\\rm pair}^{\\rm phys}=\\frac{\\hbar^2 k^2}{m}.\\tag{36.32}\\]",
+      "section": "examples"
+    },
+    {
+      "id": "eq36-33",
+      "formula": "\\[\\Psi(x_1,x_2)=\n\\frac{\\cos[k(r-L/2)]\\,\\chi}\n{\\sqrt{L[L/2+\\sin(kL)/(2k)]}}.\\tag{36.33}\\]",
+      "section": "examples"
+    },
+    {
+      "id": "eq36-34",
+      "formula": "\\[q(u,u)-2k^2\\|u\\|^2=\\int_{\\mathbb T_L^2} f^2|\\nabla(u/f)|^2\\,dx_1dx_2\\ge0.\\tag{36.34}\\]",
+      "section": "examples"
+    },
+    {
+      "id": "eq36-35",
+      "formula": "\\[\\|\\Psi\\|^2=N!\\sum_{w,w'}\\langle A(w),A(w')\\rangle\\,I(k_{w'}-k_w),\n\\quad I(d)=\\int_{D_L}e^{id\\cdot x}\\,d^Nx.\\tag{36.35}\\]",
+      "section": "examples"
+    },
+    {
+      "id": "eq36-36",
+      "formula": "\\[I(d)=L^N\\sum_{n=0}^{\\infty}\\frac{(iL)^n}{(N+n)!}\n\\sum_{\\substack{\\alpha_j\\ge0\\\\\\sum_j\\alpha_j=n}}\\prod_j b_j^{\\alpha_j}.\\tag{36.36}\\]",
+      "section": "examples"
+    },
+    {
+      "id": "eq36-37",
+      "formula": "\\[L k_j+\\sum_{\\ell=1}^N\\theta_c(k_j-k_\\ell)=2\\pi I_j,\\qquad I_j\\in\\mathbb Z+(N-1)/2.\\tag{36.37}\\]",
+      "section": "limit"
+    },
+    {
+      "id": "eq36-38",
+      "formula": "\\[\\mathcal Y(k)=\\frac L2\\sum_j k_j^2-2\\pi\\sum_j I_jk_j+\\sum_{i<j}G_c(k_i-k_j)\\tag{36.38}\\]",
+      "section": "limit"
+    },
+    {
+      "id": "eq36-39",
+      "formula": "\\[L E_B(c)=\\sum_{j>\\ell}(k_j-k_\\ell)\\,[\\pi-\\theta_c(k_j-k_\\ell)]\\le 2c\\binom N2.\\tag{36.39}\\]",
+      "section": "limit"
+    },
+    {
+      "id": "eq36-40",
+      "formula": "\\[k(s)+\\nu\\int_0^1\\theta_c(k(s)-k(t))\\,dt=2\\pi\\nu(s-\\tfrac12),\\quad 0\\le s\\le1.\\tag{36.40}\\]",
+      "section": "limit"
+    },
+    {
+      "id": "eq36-41",
+      "formula": "\\[\\frac{2\\pi\\nu}{1+2\\nu/c}(s_j-s_\\ell)\\le k_j-k_\\ell\\le 2\\pi\\nu(s_j-s_\\ell).\\tag{36.41}\\]",
+      "section": "limit"
+    },
+    {
+      "id": "eq36-42",
+      "formula": "\\[\\max_j|k_j-k(s_j)|\\le\\frac{\\pi\\nu^2}{cN},\\qquad\n\\left|\\frac{E_B}{L}-\\nu\\int_0^1k(s)^2ds\\right|\n\\le\\frac{\\pi^2\\nu^3}{N}\\left(1+\\frac{2\\nu}{c}\\right).\\tag{36.42}\\]",
+      "section": "limit"
+    },
+    {
+      "id": "eq36-43",
+      "formula": "\\[\\begin{aligned}\n2\\pi\\rho(p)&=1+\\int_{-Q}^Q\\frac{2c\\,\\rho(q)}{c^2+(p-q)^2}\\,dq,\\qquad\n\\nu=\\int_{-Q}^Q\\rho(p)\\,dp,\\\\\n\\lim_{N\\to\\infty}\\frac{E^{\\rm phys}_0}{L}&=\\frac{\\hbar^2}{2m}\\int_{-Q}^Q p^2\\rho(p)\\,dp .\n\\end{aligned}\\tag{36.43}\\]",
+      "section": "limit"
+    },
+    {
+      "id": "eq36-44",
+      "formula": "\\[\\begin{aligned}\nL k_j+\\sum_\\alpha\\theta_{a_*}(k_j-\\Lambda_\\alpha)&=2\\pi I_j,\\quad I_j\\in\\mathbb Z+M/2,\\\\\n\\sum_j\\theta_{a_*}(\\Lambda_\\alpha-k_j)-\\sum_\\beta\\theta_c(\\Lambda_\\alpha-\\Lambda_\\beta)&=2\\pi J_\\alpha,\\quad J_\\alpha\\in\\mathbb Z+(N-M+1)/2 .\n\\end{aligned}\\tag{36.44}\\]",
+      "section": "fredholm"
+    },
+    {
+      "id": "eq36-45",
+      "formula": "\\[\\left|N/L-\\nu\\right|\\|f\\|_\\infty+\\nu D_f\\left(\\max_j|k_j-k(s_j)|+\\omega_k(1/(2N))\\right),\\tag{36.45}\\]",
+      "section": "fredholm"
+    },
+    {
+      "id": "eq36-46",
+      "formula": "\\[\\begin{aligned}\n2\\pi\\nu(k^{-1}(p)-\\tfrac12)&=p+\\int\\theta_{a_*}(p-y)\\,d\\zeta(y),\\\\\n2\\pi d_s(\\lambda^{-1}(x)-\\tfrac12)&=\\int\\theta_{a_*}(x-p)\\,d\\mu(p)-\\int\\theta_c(x-y)\\,d\\zeta(y).\n\\end{aligned}\\tag{36.46}\\]",
+      "section": "fredholm"
+    },
+    {
+      "id": "eq36-47",
+      "formula": "\\[\\begin{aligned}\n\\rho(p)&=\\frac1{2\\pi}+\\int_{-B}^B P_{a_*}(p-y)\\sigma(y)\\,dy,\\qquad |p|\\le Q,\\\\\n\\sigma(x)&=\\int_{-Q}^Q P_{a_*}(x-p)\\rho(p)\\,dp-\\int_{-B}^B P_c(x-y)\\sigma(y)\\,dy,\\qquad |x|\\le B.\n\\end{aligned}\\tag{36.47}\\]",
+      "section": "fredholm"
+    },
+    {
+      "id": "eq36-48",
+      "formula": "\\[\\begin{aligned}\n\\big[I+FC(I-E)CF\\big]\\sigma&=FCf,\\\\\n\\langle b,[I+FC(I-E)CF]b\\rangle&=\\|b\\|^2+\\|(I-E)CFb\\|^2.\n\\end{aligned}\\tag{36.48}\\]",
+      "section": "fredholm"
+    },
+    {
+      "id": "eq36-49",
+      "formula": "\\[S_c(x)=\\frac{1}{2c\\cosh(\\pi x/c)},\\qquad\n\\sigma=S_c*\\rho,\\qquad \\rho=f+E(P_{c/2}*S_c*\\rho).\\tag{36.49}\\]",
+      "section": "fredholm"
+    },
+    {
+      "id": "eq36-50",
+      "formula": "\\[\\Phi(y,\\tau)=(2\\pi)^{-N/2}\\sum_w\\int_{k_1>\\cdots>k_N}\n e^{i(k_w\\cdot y-|k|^2\\tau)}U_w(k)F(k)\\,d^Nk .\\tag{36.50}\\]",
+      "section": "history"
+    },
+    {
+      "id": "eq36-51",
+      "formula": "\\[(2i\\tau)^{-N/2} e^{i|y|^2/(4\\tau)}\\widehat f(y/(2\\tau)),\\qquad\n\\|\\text{error}\\|_2\\le\\||x|^2f\\|_2/(4|\\tau|).\\tag{36.51}\\]",
+      "section": "history"
+    },
+    {
+      "id": "eq36-52",
+      "formula": "\\[X_{ab}=\\frac{(k_a-k_b)I-ic D_{ab}}{k_a-k_b+ic},\\qquad a<b.\\tag{36.52}\\]",
+      "section": "history"
+    },
+    {
+      "id": "eq36-53",
+      "formula": "\\[F_n(x)=C_n\\exp\\!\\left[-\\frac g2\\sum_{i<j}|x_i-x_j|\\right],\\qquad\nE_n(K)=\\frac{K^2}{n}-\\frac{g^2 n(n^2-1)}{12}.\\tag{36.53}\\]",
+      "section": "history"
+    },
+    {
+      "id": "eq36-54",
+      "formula": "\\[\\begin{aligned}\n2\\epsilon A(m,l)&=4A(m,l)-A(m-1,l)-A(m+1,l)-A(m,l-1)-A(m,l+1),\\\\\n2\\epsilon A(m,m+1)&=2A(m,m+1)-A(m-1,m+1)-A(m,m+2).\n\\end{aligned}\\tag{36.54}\\]",
+      "section": "history"
+    },
+    {
+      "id": "eq36-55",
+      "formula": "\\[C_1(1+z_1z_2-2z_2)+C_2(1+z_1z_2-2z_1)=0.\\tag{36.55}\\]",
+      "section": "history"
+    },
+    {
+      "id": "eq36-56",
+      "formula": "\\[W(x)=xI+\\kappa P=\n\\begin{pmatrix}x+\\kappa&0&0&0\\\\0&x&\\kappa&0\\\\0&\\kappa&x&0\\\\0&0&0&x+\\kappa\\end{pmatrix},\n\\quad (a,b,c_{\\rm v})=(x+\\kappa,x,\\kappa).\\tag{36.56}\\]",
+      "section": "history"
+    },
+    {
+      "id": "eq36-57",
+      "formula": "\\[\\langle\\beta|V(x)|\\alpha\\rangle=\\sum_{\\mu_1,\\ldots,\\mu_N}\n\\prod_{j=1}^N w_j(\\mu_j,\\alpha_j\\mid\\beta_j,\\mu_{j+1}),\\qquad \\mu_{N+1}=\\mu_1.\\tag{36.57}\\]",
+      "section": "history"
+    }
+  ],
+  "notation": [
+    [
+      "Wave numbers and units",
+      "\\(L\\) is a length. The particle numbers \\(N,M\\) count particles and down spins, except for an explicitly indexed number of rows. The real contact strength \\(c\\), rapidities \\(k_j,\\Lambda_\\alpha\\), density \\(\\nu\\) and cutoffs \\(Q,B\\) have units of inverse length. \\(E_B\\) denotes a scaled energy, multiplied by \\(\\hbar^2/(2m)\\) to obtain joules. The symbol \\(h=ic\\) in the auxiliary algebra has units of inverse length. The vertex weights of the example in §36.11 are classical statistical parameters."
+    ],
+    [
+      "Exchanges",
+      "\\(w\\) is a list of momentum indices, \\(Q\\) also denotes a particle ordering when it is a list. \\(P_{ab}\\) exchanges internal slots. A checked matrix acts at neighboring positions; \\(R_{ab}\\) acts on specified slots with no subsequent relabeling. In the distinguishable-particle column space \\(D_{ab}\\) permutes label positions. The Baxter vertex convention orders its outputs differently from our matrix convention."
+    ],
+    [
+      "Three measures",
+      "\\(\\|\\Psi(x)\\|^2dx\\) is a probability measure after normalization. The ordered-chamber integral for an identical-particle state counts only \\(1/N!\\) of its total norm squared. In §36.10 the two root measures count numbers per length and have masses \\(\\nu,d_s\\). The Cauchy kernel \\(P_s\\) has integral one and is unrelated to a tensor permutation."
+    ]
+  ],
+  "bibliography": [
+    {
+      "id": "ref-b31",
+      "note": "B31. H. Bethe, “Zur Theorie der Metalle. I. Eigenwerte und Eigenfunktionen der linearen Atomkette,” Zeitschrift für Physik 71 , nos. 3–4 (1931), 205–226. DOI record and original volume . Contents III–IV and article pp. 205, 207–211, 226 inspected directly, including (1)–(19) and the final acknowledgments. The unrelated correction on p. 278 concerns A. Press. The issue closure is not a verified postal date. The final counting claim on p. 226 and complex-root asymptotics are not treated as a proof of completeness for the continuum gas.",
+      "urls": [
+        "https://doi.org/10.1007/BF01341708",
+        "https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1931_71"
+      ]
+    },
+    {
+      "id": "ref-ll",
+      "note": "LL. E. H. Lieb and W. Liniger, “Exact Analysis of an Interacting Bose Gas. I. The General Solution and the Ground State,” Physical Review 130 (15 May 1963), 1605–1616 . E. H. Lieb, “Exact Analysis of an Interacting Bose Gas. II. The Excitation Spectrum,” same issue, 1616–1624 . Publication records and the account in [V, p. 2] support this attribution. The original typeset calculations have not been independently collated here. Section 36.9 is a direct modern proof for the indicated branch, not a transcription of either paper.",
+      "urls": [
+        "https://doi.org/10.1103/PhysRev.130.1605",
+        "https://doi.org/10.1103/PhysRev.130.1616"
+      ]
+    },
+    {
+      "id": "ref-mc",
+      "note": "Mc. J. B. McGuire, “Study of Exactly Soluble One-Dimensional N-Body Problems,” Journal of Mathematical Physics 5 (1964), 622–636 , journal-copy lead . “Interacting Fermions in One Dimension. I. Repulsive Potential,” 6 (1965), 432–439 , and “II. Attractive Potential,” 7 (1966), 123–132 . M. Flicker and E. H. Lieb, “Delta-Function Fermi Gas with Two-Spin Deviates,” Physical Review 161 (1967), 179–188 . Article records, Yang’s notes 1, 5 and 6, and [R, pp. 3–4]. Full primary calculations remain uncollated. Equation (36.53) is derived here from the contact model.",
+      "urls": [
+        "https://doi.org/10.1063/1.1704156",
+        "https://jupiter.chem.uoa.gr/thanost/papers/Hon_thesis/JMP_5%281964%29622.pdf",
+        "https://doi.org/10.1063/1.1704291",
+        "https://doi.org/10.1063/1.1704798",
+        "https://doi.org/10.1103/PhysRev.161.179"
+      ]
+    },
+    {
+      "id": "ref-gaudin",
+      "note": "G. M. Gaudin, “Un système à une dimension de fermions en interaction,” Physics Letters A 24 (1967), 55–56 . The Caux bibliography gives submission 24 November 1966 and publication 2 January 1967. “Étude d’un modèle à une dimension pour un système de fermions en interaction,” Paris thesis defended 21 November 1967, later included in Modèles exactement résolus (EDP Sciences, 1996), 153–246 . The thesis date is from this later bibliographic record. The correction reference is [R, p. 3 n. 1 and p. 58], not an inspected journal erratum. Original article and thesis image comparison remains open.",
+      "urls": [
+        "https://doi.org/10.1016/0375-9601(67)90193-4",
+        "https://integrability.org/1967.Gaudin.PLA.24.html",
+        "https://doi.org/10.1051/978-2-7598-0254-8.c011"
+      ]
+    },
+    {
+      "id": "ref-y67",
+      "note": "Y67. C. N. Yang, “Some Exact Results for the Many-Body Problem in One Dimension with Repulsive Delta-Function Interaction,” Physical Review Letters 19 , no. 23 (4 December 1967), 1312–1315 . Received 2 November. The four-leaf Westlake teaching copy was examined as page-delimited text through the concluding references on 1315, excluding H. F. Budd’s following article. The text supports the sequence of the argument and the named acknowledgment. Its extracted mathematics is degraded and mixes columns. It does not support a claim of letter-by-letter image collation. Compare the exchange and spin construction on 1312–1313, logarithmic and density steps on 1313–1314, and [R, pp. 8–9] for a legible later notation. The equations here were rederived. In particular, the modern operator-product derivation in §36.7 is not attributed to the letter.",
+      "urls": [
+        "https://doi.org/10.1103/PhysRevLett.19.1312",
+        "https://wucj.lab.westlake.edu.cn/teach/CNYang/Yang_PRL1967.pdf"
+      ]
+    },
+    {
+      "id": "ref-y68",
+      "note": "Y68. C. N. Yang, “S Matrix for the One-Dimensional N-Body Problem with Repulsive or Attractive δ-Function Interaction,” Physical Review 168 , no. 5 (25 April 1968), 1920–1923 , received 14 December 1967. The publisher abstract states the distinguishable-particle scope, symmetry, unitarity and compound rearrangement. The original interior pages are an access gap. The ordered wave packets, comparison of transpose conventions and cluster calculation here are independent constructions. Later work by C. H. Gu and C. N. Yang, “A one-dimensional N Fermion problem with factorized S matrix,” Communications in Mathematical Physics 122 (1989), 105–116 , is a separate continuation, identified bibliographically.",
+      "urls": [
+        "https://doi.org/10.1103/PhysRev.168.1920",
+        "https://doi.org/10.1007/BF01221409"
+      ]
+    },
+    {
+      "id": "ref-yy",
+      "note": "YY. C. N. Yang and C. P. Yang, “One-Dimensional Chain of Anisotropic Spin-Spin Interactions,” Physical Review (1966). I. Proof of Bethe's Hypothesis for Ground State in a Finite System , 150 , 321–327. II. Properties of the Ground-State Energy Per Lattice Site for an Infinite System , 150 , 327–339. III. Applications , 151 , 258–264. The same authors, “Thermodynamics of a One-Dimensional System of Bosons with Repulsive Delta-Function Interaction,” Journal of Mathematical Physics 10 (1969), 1115–1122 . These are the finite-chain comparison and the later thermodynamic trail. Full derivations of these works are outside the proofs here.",
+      "urls": [
+        "https://doi.org/10.1103/PhysRev.150.321",
+        "https://doi.org/10.1103/PhysRev.150.327",
+        "https://doi.org/10.1103/PhysRev.151.258",
+        "https://doi.org/10.1063/1.1664947"
+      ]
+    },
+    {
+      "id": "ref-bax",
+      "note": "Ba. R. J. Baxter, “Eight-Vertex Model in Lattice Statistics” and “One-Dimensional Anisotropic Heisenberg Chain,” Physical Review Letters 26 (1971), 832–833 and 834–835. The longer papers are “Partition function of the Eight-Vertex lattice model,” Annals of Physics 70 (1972), 193–228, and “One-dimensional anisotropic Heisenberg chain,” 323–337. His “Eight-vertex model in lattice statistics and one-dimensional anisotropic Heisenberg chain,” 76 (1973), comprises I. Some fundamental eigenvectors , 1–24, II. Equivalence to a generalized ice-type lattice model , 25–47, and III. Eigenvectors of the transfer matrix and Hamiltonian , 48–71. These article records identify the trail. The technical comparison uses Baxter’s own Exactly Solved Models in Statistical Mechanics , Academic Press, copyright 1982, ANU copy with 1989 printing information, pp. 186–190, 273, especially (9.6.2), (9.6.7)–(9.6.14) and (10.17.1)–(10.17.2), inspected as images. This later exposition is not the original articles.",
+      "urls": [
+        "https://doi.org/10.1103/PhysRevLett.26.832",
+        "https://doi.org/10.1103/PhysRevLett.26.834",
+        "https://doi.org/10.1016/0003-4916(72)90335-1",
+        "https://doi.org/10.1016/0003-4916(72)90270-9",
+        "https://doi.org/10.1016/0003-4916(73)90439-9",
+        "https://doi.org/10.1016/0003-4916(73)90440-5",
+        "https://doi.org/10.1016/0003-4916(73)90441-7",
+        "https://physics.anu.edu.au/research/ftp/_files/Exactly.pdf"
+      ]
+    },
+    {
+      "id": "ref-review",
+      "note": "R. X.-W. Guan, M. T. Batchelor and C. Lee, “Fermi gases in one dimension: From Bethe ansatz to experiments,” Reviews of Modern Physics 85 (2013), 1633–1691. Technical page references here are to the July 2013 preprint , pp. 3–4, 7–9, 58. Its (11) has an explicit minus with the self factor included. Since that factor is \\(-1\\), it agrees with (36.28). Its \\(K_1,K_2\\) in (12) are our \\(P_{c/2},P_c\\). The notation \\(R\\) in the literature does not uniformly distinguish checked and unchecked products. Our definitions are (36.12) and our tests are (36.13) and (36.15).",
+      "urls": [
+        "https://doi.org/10.1103/RevModPhys.85.1633",
+        "https://arxiv.org/abs/1301.6446v2"
+      ]
+    },
+    {
+      "id": "ref-complete",
+      "note": "V. T. C. Dorlas, “Orthogonality and completeness of the Bethe Ansatz eigenstates of the nonlinear Schrödinger model,” Communications in Mathematical Physics 154 (1993), 347–376 . The external completeness statement is reported in J. F. van Diejen, “Diagonalization of an Integrable Discretization of the Repulsive Delta Bose Gas on the Circle,” preprint p. 2, inspected. It is not used as a premise of our proofs. G. J. Heckman and E. M. Opdam, “Yang’s system of particles and Hecke algebras,” Annals of Mathematics 145 (1997), 139–173, introduces a separate real-line generalization. Only its opening summary is used here.",
+      "urls": [
+        "https://doi.org/10.1007/BF02097001",
+        "https://arxiv.org/abs/math-ph/0604029",
+        "https://www.math.utah.edu/~ptrapa/math-library/opdam/heckman-opdam-yang-annals-1997.pdf"
+      ]
+    }
+  ],
+  "local_original_or_support": [
+    {
+      "file": "sources\\primary\\ch36-bethe31.pdf",
+      "sha256": "8bbf6f7f8d0c6b5c0ee04274c919d835bde0893ce830d6aefd755dfa4a1a6ce3",
+      "images_examined": "contents III-IV; 205,207-211,226,278 (separate correction)",
+      "scope": "original, printed 205 on PDF 219"
+    },
+    {
+      "file": "sources\\primary\\ch36-gaudinreview.pdf",
+      "sha256": "7cb2ce88815157d709a4e19136c514680361f585c62d36bde37d9da5104701bf",
+      "images_examined": "3,4,7–9,58",
+      "scope": "2013 v2 review, not the 1967 manuscript"
+    },
+    {
+      "file": "sources\\primary\\ch36-baxter82.pdf",
+      "sha256": "7f7037afb6857e315823ddc76599294955c243e1ba75ea5aaa1c3055f4dbfe4b",
+      "images_examined": "title/imprint, pp186–190 and 273",
+      "scope": "later book with 1989 imprint note"
+    },
+    {
+      "file": "sources\\primary\\ch36-vandiej.pdf",
+      "sha256": "787c08ca559113be75441b18c4d0bdf5fdc0a42819f4ea44dbdbc5430b552b82",
+      "images_examined": "2",
+      "scope": "2006 preprint, historical scope of scalar completeness"
+    },
+    {
+      "file": "sources\\primary\\ch36-heckman.pdf",
+      "sha256": "6bf1d0a6bc079fe4aae5fc60cffebd82e6584b1deef2856c8266f90f44c20bb8",
+      "images_examined": "139",
+      "scope": "1997 opening summary only"
+    }
+  ],
+  "remaining": [
+    {
+      "id": "C36-O01",
+      "topic": "Y67",
+      "task": "Westlake course PDF page-delimited extracted text four leaves ending with footnotes on 1315. Need visual collation, especially exact column layout and spin factors, plus (28) expansion, alternative representations and stated continuations.",
+      "status": "open book obligation"
+    },
+    {
+      "id": "C36-O02",
+      "topic": "Y68",
+      "task": "Publisher abstract and metadata only. Need full four printed pages, exact compound label conventions and their complete amplitudes. Equations 50–53 are independent selected results.",
+      "status": "open book obligation"
+    },
+    {
+      "id": "C36-O03",
+      "topic": "LL/G",
+      "task": "Primary image comparison both Bose installments, Gaudin note (4c) and thesis correction, and full excitation and attractive-root limits.",
+      "status": "open book obligation"
+    },
+    {
+      "id": "C36-O04",
+      "topic": "Mc",
+      "task": "Complete original McGuire and Flicker–Lieb paper calculations including minority asymptotics.",
+      "status": "open book obligation"
+    },
+    {
+      "id": "C36-O05",
+      "topic": "Ba/YY",
+      "task": "Full anisotropic chain trilogy, 1969 finite T gas and Baxter 1971–73 series. Technical comparison bounded to own later book and named identities.",
+      "status": "open book obligation"
+    },
+    {
+      "id": "C36-O06",
+      "topic": "scope",
+      "task": "Full nested spectral completeness, classification of strings, finite-density spin ground selection, finite-temperature root hypotheses, scattering with all compound channels, lattice full solution, Gu–Yang and wider integrable and quantum-field work remain outside proofs. This is a chapter scope statement, not a judgment that every item is open research.",
+      "status": "open book obligation"
+    },
+    {
+      "id": "C36-O07",
+      "topic": "lives",
+      "task": "Complete documentary and technical careers, correspondence and separate life portraits remain book obligations.",
+      "status": "open book obligation"
+    }
+  ],
+  "numerical": {
+    "file": "ch36-results.json",
+    "sha": "17b6643f2f96b2ec7972f5a524ea3b0db3118ac18a39be4c46688bab1c14a12e",
+    "model_checks": {
+      "cases": 16,
+      "maximum": 2.482534153247273e-16
+    },
+    "total_nested": 3460,
+    "nested_error": 3.165868651707748e-14,
+    "figures": [
+      {
+        "file": "ch36-pair.svg",
+        "sha": "d252b266cd4141c8be79c8939f99cae9b4a95211336807968d9ea77ac957a51c"
+      },
+      {
+        "file": "ch36-roots.svg",
+        "sha": "2dde67a138e18a8bf91e4115023e5ec0aad4a8f42e2736e79b28223e0b8bb5e9"
+      }
+    ],
+    "units": "pair x=kL/2, t=r/L, V=cL. Gas: nu=1, momenta and c in units nu, energies per length in hbar^2 nu^3/(2m).",
+    "precision": "float64/complex128",
+    "tolerance": {
+      "algebra": 2e-10,
+      "roots": 2e-12,
+      "probability": 4e-13
+    }
+  },
+  "roles": "Author checks only. Requested model gpt-6.2-astra, no runtime attestation. Root coordinates different-model mathematics and separate history reports."
+}

@@ -1,0 +1,152 @@
+{
+  "subject": "Hermann Minkowski",
+  "sources": [
+    {
+      "id": "s-eth",
+      "title": "Hermann Minkowski (1864-1909)",
+      "creator": "ETH-Bibliothek",
+      "type": "institutional biography and archive description",
+      "url": "https://library.ethz.ch/sammlungen-und-archive/kurzportraets/hermann-minkowski-1864-1909.html",
+      "read_scope": "Full page text read, including cited literature, Einstein class/attendance summary, and ETH holdings of Grossmann’s lecture notes.",
+      "not_read": "No underlying personnel record, student register, manuscript letter, or lecture notebook accessed.",
+      "used_for": [
+        "LM01",
+        "LM03",
+        "LM04",
+        "LM07",
+        "LM13"
+      ]
+    },
+    {
+      "id": "s-ndb",
+      "title": "Minkowski, Hermann",
+      "creator": "Joachim Schwermer, Neue Deutsche Biographie 17 (1994), pp. 537-538",
+      "type": "national biographical reference",
+      "url": "https://www.deutsche-biographie.de/gnd118734091.html?language=de",
+      "read_scope": "Full online German entry text read, including genealogy, education, career, and bibliography.",
+      "not_read": "No family documents or archival files accessed; German wording summarized rather than quoted.",
+      "used_for": [
+        "LM01",
+        "LM02",
+        "LM03",
+        "LM04",
+        "LM05"
+      ]
+    },
+    {
+      "id": "s-hilbert",
+      "title": "Hermann Minkowski: Gedächtnisrede",
+      "creator": "David Hilbert",
+      "type": "primary first-person memorial delivered 1 May 1909, reprinted in Minkowski collected works (1911), vol. 1, pp. V-XXXI",
+      "url": "https://archive.org/details/gesammelteabhand00minkuoft",
+      "local_file": "book/research/life-minkowski-hilbert-1911.pdf",
+      "sha256": "d4d3d597d4dd556f8a633e32c1c88a35f1e73d0a7dae61b50d5a90dcb131fd0",
+      "bytes": 56485887,
+      "read_scope": "Scanned page images visually inspected: memorial title page and pp. V-VII, XXI-XXIV, XXIX, XXXI. Full memorial text layer searched; relevant text manually compared to page images.",
+      "not_read": "No separate first-issue copy of the 1909 Göttingen Nachrichten memorial was acquired. This is the 1911 collected works reprint.",
+      "used_for": [
+        "LM02",
+        "LM03",
+        "LM04",
+        "LM06",
+        "LM08",
+        "LM09",
+        "LM12",
+        "LM13"
+      ]
+    },
+    {
+      "id": "s-raum",
+      "title": "Raum und Zeit",
+      "creator": "Hermann Minkowski",
+      "type": "primary paper in Jahresbericht der Deutschen Mathematiker-Vereinigung 18 (1909), pp. 75-88; lecture delivered 21 September 1908",
+      "url": "https://math.nyu.edu/~tschinke/papers/yuri/14minkowski/raum-und-zeit.pdf",
+      "local_file": "book/research/life-minkowski-raum-und-zeit-1909.pdf",
+      "sha256": "56acb5517341ea770e7d52cd80ae95fe1981b093ce17bb414e9549372028b18d",
+      "bytes": 4183230,
+      "read_scope": "PDF has 15 scan pages: printed page range 74-88; visually inspected printed pp. 75, 80, 81 and 84; the full document text/OCR was searched. The p.75 title page and delivery footnote were directly checked.",
+      "not_read": "Not every page image was individually inspected. OCR errors may affect unreviewed pages; no technical derivation is reproduced in the biography.",
+      "used_for": [
+        "LM09",
+        "LM10",
+        "LM11"
+      ]
+    },
+    {
+      "id": "s-collected",
+      "title": "Gesammelte Abhandlungen von Hermann Minkowski",
+      "creator": "Hermann Minkowski; edited by David Hilbert with Andreas Speiser and Hermann Weyl",
+      "type": "posthumous collected-work edition (1911), Teubner, 2 vols.",
+      "url": "https://archive.org/details/gesammelteabhand00minkuoft",
+      "local_file": "book/research/life-minkowski-hilbert-1911.pdf",
+      "read_scope": "Title page, editors, contents, and scanned memorial were examined.",
+      "not_read": "The two volumes and all included papers were not exhaustively read or collated.",
+      "used_for": [
+        "LM12"
+      ]
+    },
+    {
+      "id": "s-einstein1905",
+      "title": "Zur Elektrodynamik bewegter Körper",
+      "creator": "Albert Einstein",
+      "type": "primary paper, Annalen der Physik 17 (1905), pp. 891-921",
+      "url": "https://archive.org/details/annalenderphysi4171905deut/page/890/mode/2up",
+      "read_scope": "C08 existing original-page images p.891-892 were consulted for paper identity/date and sequence; used only to establish the 1905 chronology.",
+      "not_read": "This paper was not re-read in full for the portrait.",
+      "used_for": [
+        "LM11"
+      ]
+    },
+    {
+      "id": "s-galison",
+      "title": "Minkowski’s Space-Time: From Visual Thinking to the Absolute World",
+      "creator": "Peter Galison, Historical Studies in the Physical Sciences 10 (1979), pp.85-121",
+      "type": "scholarly history",
+      "url": "https://projects.iq.harvard.edu/files/andrewhsmith/files/galison_-_minkowski.pdf",
+      "read_scope": "Bibliographic metadata and search-result abstract/excerpt consulted.",
+      "not_read": "Full article was not read for this portrait; no claim depends solely on it.",
+      "used_for": [
+        "LM11"
+      ]
+    },
+    {
+      "id": "s-mactutor",
+      "title": "Hermann Minkowski (1864-1909)",
+      "creator": "J. J. O’Connor and E. F. Robertson, MacTutor History of Mathematics, last updated 2003",
+      "type": "tertiary chronology cross-check",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Minkowski/",
+      "read_scope": "Full online biography text read; family paragraph supplies Fanny and Toby, not independently archival-verified.",
+      "not_read": "No underlying sources cited by MacTutor were assumed read unless separately listed.",
+      "used_for": [
+        "LM02",
+        "LM05"
+      ]
+    },
+    {
+      "id": "s-petkov-preface",
+      "title": "Space and Time: Minkowski’s Papers on Relativity, Preface",
+      "creator": "Vesselin Petkov, editor (Minkowski Institute Press, 2012), pp. ii-iii",
+      "type": "editor's bibliographic guide to primary publications",
+      "url": "https://mathweb.ucsd.edu/~b3tran/cgm/Minkowski_SpaceAndTime_1909.pdf",
+      "read_scope": "PDF text read for the dates and bibliography of the 1907 ‘Grundgleichungen’ lecture, 1908 publication, and separate Born-edited posthumous derivation in 1910.",
+      "not_read": "This is an editor's preface, not an original publication; no broad historiographic claims are imported from it.",
+      "used_for": [
+        "LM12"
+      ]
+    },
+    {
+      "id": "s-photo",
+      "title": "Hermann Minkowski Portrait.jpg",
+      "creator": "Historical portrait reproduced in the 1909 Raum und Zeit edition; Commons crop",
+      "type": "documentary image and rights record",
+      "url": "https://commons.wikimedia.org/wiki/File:Hermann_Minkowski_Portrait.jpg",
+      "local_file": "book/research/life-minkowski-portrait.jpg",
+      "sha256": "49d86d6ae29b79bf521a2c81689b2d0d5b06bcbfbc48700d8e485514489e3460",
+      "read_scope": "Commons description, source and public-domain license record read; local crop and retained frontispiece reproduction visually inspected. IUCAT 1909 edition catalog record identifies the photographer as Emil Logès. Commons records 2019 contrast adjustment.",
+      "not_read": "Original photographer date is not established; no new alteration made.",
+      "used_for": [
+        "portrait figure and caption"
+      ]
+    }
+  ]
+}

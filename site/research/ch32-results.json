@@ -1,0 +1,102 @@
+{
+  "author_only": true,
+  "independent_acceptance": "Not claimed",
+  "manuscript_sha256": "402ecce8422ba94133443b1d9b9ffe7a7bbaf674d3f3892b20a53f566a07a639",
+  "results": [
+    {
+      "anchor": "finite-model",
+      "equations": "32.1–3",
+      "status": "Exact bounded finite CAR/model/atomic spin and charge gaps"
+    },
+    {
+      "anchor": "finite-resolvent",
+      "equations": "32.4–9",
+      "status": "Exact finite star poles, dark degeneracies, positive weights, normalization/moments; M0 edge"
+    },
+    {
+      "anchor": "flat-band-spectrum",
+      "equations": "32.10–16",
+      "status": "Fixed-resolution weak measure limit, finite-band continuum plus two atoms, contour normalization, controlled wide-band limit"
+    },
+    {
+      "anchor": "hartree-fock",
+      "equations": "32.17–19",
+      "status": "Selected HF approximation: fixed points/bifurcation, response, stationary thermodynamics and two-orbital density model. Not exact interacting phase diagram."
+    },
+    {
+      "anchor": "sw-operator-theorem",
+      "equations": "32.20–25",
+      "status": "Finite bounded SW generator, ordered virtual products/Fierz J/W/scalar, BCH norm remainder, denominator replacement and separately assumed global spectral gap"
+    },
+    {
+      "anchor": "local-anderson-check",
+      "equations": "32.26–27",
+      "status": "Exact finite Ntot2 spectrum and controlled gap/ionic probability"
+    },
+    {
+      "anchor": "finite-singlet-theorem",
+      "equations": "32.28",
+      "status": "Finite strong-exchange unique singlet under unique gapped rest state; no vanishing-gap metal conclusion"
+    },
+    {
+      "anchor": "kondo-logarithm",
+      "equations": "32.29–35",
+      "status": "Exact ordered spin algebra and actual selected second-order integrals, finite shell inverse remainder; original free-electron integral"
+    },
+    {
+      "anchor": "thermal-transport",
+      "equations": "32.36–40",
+      "status": "Controlled selected tanh kernel, formal transport leading log with explicit kinetic hypotheses, independent phenomenological T5 minimum"
+    },
+    {
+      "anchor": "isotropic-flow",
+      "equations": "32.41–43",
+      "status": "Exact solution of retained weak-coupling ODE, explicit stopping, scale convention; no strong-coupling continuation"
+    },
+    {
+      "anchor": "anisotropic-flow",
+      "equations": "32.44",
+      "status": "All retained anisotropic ODE branches and invariant"
+    },
+    {
+      "anchor": "flow-remainder",
+      "equations": "32.45",
+      "status": "Conditional higher-order scalar beta remainder bound; hypothesis not claimed for full coupled physical RG"
+    },
+    {
+      "anchor": "twisted-sea-theorem",
+      "equations": "32.46–48",
+      "status": "Exact spinless ring determinant, sine product proof, positive asymptotic constant and explicit finite-N bound; geometry/edge/amplitude conventions"
+    },
+    {
+      "anchor": "fermion-trace-theorem",
+      "equations": "32.49–50",
+      "status": "Finite exterior-power determinant trace, absolutely convergent alternating history and insertion derivatives"
+    },
+    {
+      "anchor": "long-time-kernel",
+      "equations": "32.51–53",
+      "status": "Exact selected flat free kernels, contour thermal integral, explicit cutoff error"
+    },
+    {
+      "anchor": "gaussian-gas",
+      "equations": "32.54",
+      "status": "Selected Gaussian regularized log gas and separated-vertex bound; not full longitudinal fermion asymptotic equivalence"
+    },
+    {
+      "anchor": "log-discretization-theorem",
+      "equations": "32.55–57",
+      "status": "Step-bath weights, finite-resolution resolvent and fixed-particle error; continuum requires q→1 as well as bin count"
+    },
+    {
+      "anchor": "lanczos-theorem",
+      "equations": "32.58",
+      "status": "Exact finite cyclic chain/CAR unitary conversion"
+    },
+    {
+      "anchor": "truncation-theorem",
+      "equations": "32.59",
+      "status": "One finite kept/discarded minmax and residual/overlap theorem; no automatic iterated continuum accuracy"
+    }
+  ]
+}

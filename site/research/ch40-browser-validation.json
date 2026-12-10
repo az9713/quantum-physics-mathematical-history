@@ -1,0 +1,47 @@
+{
+  "url": "[local-preview]/chapters/ch40.html",
+  "desktop": {
+    "viewport_px": 1440,
+    "document_width_px": 1440,
+    "mathjax_containers": 662,
+    "formula_errors": 0,
+    "javascript_errors": 0,
+    "failed_requests": 0,
+    "heading_count": 1
+  },
+  "mobile": {
+    "viewport_px": 390,
+    "document_width_px": 390,
+    "body_width_px": 390,
+    "figure_wrapper_px": 354,
+    "figure_image_scroll_px": 680,
+    "figure_scrolls_internally": true,
+    "horizontal_document_overflow": false
+  },
+  "print": {
+    "paper": "A4",
+    "pdf_pages": 25,
+    "solutions": 6,
+    "mixed_initial_open_states": [
+      true,
+      false,
+      true,
+      false,
+      true,
+      false
+    ],
+    "all_open_during_print": true,
+    "mixed_states_restored_after_print": true,
+    "solution_labels_present_in_pdf": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "javascript_errors": 0,
+    "failed_requests": 0
+  },
+  "final_text_edit": "Changed only the opening phrase before equation (40.47) from an endpoint-pairing attribution to “Product-to-sum and the finite cosine sums give”; no other manuscript changes since 4fea6917…"
+}

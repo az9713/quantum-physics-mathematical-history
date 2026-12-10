@@ -1,0 +1,620 @@
+{
+  "alternate_locations": {
+    "servers": [
+      {
+        "server": "dn720005.ca.archive.org",
+        "dir": "/0/items/sim_science_1947-01-10_105_2715"
+      },
+      {
+        "server": "dn760100.eu.archive.org",
+        "dir": "/0/items/sim_science_1947-01-10_105_2715"
+      }
+    ],
+    "workable": [
+      {
+        "server": "dn720005.ca.archive.org",
+        "dir": "/0/items/sim_science_1947-01-10_105_2715"
+      },
+      {
+        "server": "dn760100.eu.archive.org",
+        "dir": "/0/items/sim_science_1947-01-10_105_2715"
+      }
+    ]
+  },
+  "created": 1796838384,
+  "d1": "ia600503.us.archive.org",
+  "d2": "ia800503.us.archive.org",
+  "dir": "/3/items/sim_science_1947-01-10_105_2715",
+  "files": [
+    {
+      "name": "__ia_thumb.jpg",
+      "source": "original",
+      "mtime": "1689279274",
+      "size": "18333",
+      "md5": "721336ef04c778c78efc816a988c5e6d",
+      "crc32": "ee111974",
+      "sha1": "fbad5cf940d461c5f11b3a705e8fc4ade54e36d9",
+      "format": "Item Tile",
+      "rotation": "0"
+    },
+    {
+      "name": "header/header_0000.jp2",
+      "source": "original",
+      "mtime": "1622529771",
+      "size": "1558726",
+      "md5": "6361b1afc0a12304ed004e31c8ebaa55",
+      "crc32": "da397c44",
+      "sha1": "d1475aa185c26e77db1ee48b6b3369482d737482",
+      "format": "JPEG 2000"
+    },
+    {
+      "name": "sim_science_1947-01-10_105_2715.pdf",
+      "source": "derivative",
+      "pdf_module_version": "0.0.23",
+      "format": "Text PDF",
+      "original": "sim_science_1947-01-10_105_2715_page_numbers.json",
+      "mtime": "1689279171",
+      "size": "13781187",
+      "md5": "f602e707a2ba7500f082c56e5f9d712a",
+      "crc32": "be9f2b5b",
+      "sha1": "4c57182c0bfdfe4e88bc65d02abe91bffdf70456"
+    },
+    {
+      "name": "sim_science_1947-01-10_105_2715_archive.torrent",
+      "source": "metadata",
+      "btih": "1b64e9f2c762cb6abe7d2bbfd1e2e5e27255f460",
+      "mtime": "1781138156",
+      "size": "7830",
+      "md5": "a90fe5d689296a601a750c544c6c4323",
+      "crc32": "4be0985f",
+      "sha1": "a8c4af646b2c26bb0f74597c3450758c83246370",
+      "format": "Archive BitTorrent"
+    },
+    {
+      "name": "sim_science_1947-01-10_105_2715_chocr.html.gz",
+      "source": "derivative",
+      "ocr": "tesseract 5.3.0-3-g9920",
+      "ocr_parameters": "lang-eng;two-pass-enabled;pass-dpi-enabled;autonomous-mode-disabled;binarisation-method-leptonica-sauvola",
+      "ocr_module_version": "0.0.21",
+      "ocr_detected_script": "Latin",
+      "ocr_detected_script_conf": "1.0000",
+      "ocr_detected_lang": "en",
+      "ocr_detected_lang_conf": "1.0000",
+      "format": "chOCR",
+      "original": "sim_science_1947-01-10_105_2715_jp2.zip",
+      "mtime": "1689278041",
+      "size": "2347375",
+      "md5": "6bc396add924c00de01e7704a76c9d31",
+      "crc32": "2bf39044",
+      "sha1": "42701ac3df247550bfa93965f4ec560ee53e8cf7"
+    },
+    {
+      "name": "sim_science_1947-01-10_105_2715_djvu.txt",
+      "source": "derivative",
+      "format": "DjVuTXT",
+      "original": "sim_science_1947-01-10_105_2715_djvu.xml",
+      "mtime": "1689278451",
+      "size": "167129",
+      "md5": "a4da5989e4fbd480422258cef37111e1",
+      "crc32": "b77b1074",
+      "sha1": "17d59174814d46fd101c0723ba6a2d13e75fae0f"
+    },
+    {
+      "name": "sim_science_1947-01-10_105_2715_djvu.xml",
+      "source": "derivative",
+      "format": "Djvu XML",
+      "original": "sim_science_1947-01-10_105_2715_hocr.html",
+      "mtime": "1689278341",
+      "size": "2213810",
+      "md5": "9decd6bfc8a705609910f504222b3b38",
+      "crc32": "ff9ce668",
+      "sha1": "01cb8af9197b5ea6092543a8cb93c0931a25e859"
+    },
+    {
+      "name": "sim_science_1947-01-10_105_2715_docling.json.gz",
+      "source": "original",
+      "mtime": "1781138112",
+      "size": "174982",
+      "md5": "8f2b9cbd70ea79fd689a5dc2eee8039e",
+      "crc32": "8248070e",
+      "sha1": "39a960d2dbf89542682a2427f77218613bc888e8",
+      "format": "Docling"
+    },
+    {
+      "name": "sim_science_1947-01-10_105_2715_files.xml",
+      "source": "original",
+      "format": "Metadata",
+      "md5": "7ef21b7f14a71aa4680b738822db9784",
+      "summation": "md5"
+    },
+    {
+      "name": "sim_science_1947-01-10_105_2715_frame-md.json",
+      "source": "original",
+      "mtime": "1622529759",
+      "size": "232",
+      "md5": "0ce829bee6b9e8de49aab7e1fe53f96a",
+      "crc32": "04e8c871",
+      "sha1": "cde568dc24a250882a3dead5811c037ff7180361",
+      "format": "JSON"
+    },
+    {
+      "name": "sim_science_1947-01-10_105_2715_hocr.html",
+      "source": "derivative",
+      "hocr_char_to_word_module_version": "1.2.0",
+      "hocr_char_to_word_hocr_version": "1.1.45",
+      "ocr_parameters": "lang-eng;two-pass-enabled;pass-dpi-enabled;autonomous-mode-disabled;binarisation-method-leptonica-sauvola",
+      "ocr_module_version": "0.0.21",
+      "ocr_detected_script": "Latin",
+      "ocr_detected_script_conf": "1.0000",
+      "ocr_detected_lang": "en",
+      "ocr_detected_lang_conf": "1.0000",
+      "format": "hOCR",
+      "original": "sim_science_1947-01-10_105_2715_chocr.html.gz",
+      "mtime": "1689278321",
+      "size": "4272070",
+      "md5": "a770fb989f5cdb6f72fbbf53394bdf5f",
+      "crc32": "443802f4",
+      "sha1": "ca1b0cc3c648ba47a8c9f8278a9671a4917ba3fa"
+    },
+    {
+      "name": "sim_science_1947-01-10_105_2715_hocr_pageindex.json.gz",
+      "source": "derivative",
+      "hocr_pageindex_module_version": "1.0.0",
+      "hocr_pageindex_hocr_version": "1.1.15",
+      "format": "OCR Page Index",
+      "original": "sim_science_1947-01-10_105_2715_hocr.html",
+      "mtime": "1689278367",
+      "size": "383",
+      "md5": "6d994498a976d22d58cf959c5e7e0975",
+      "crc32": "6c5ab832",
+      "sha1": "7c9eafab4d6df4ec23084a8d84eb3fd3cde6d8f8"
+    },
+    {
+      "name": "sim_science_1947-01-10_105_2715_hocr_searchtext.txt.gz",
+      "source": "derivative",
+      "hocr_fts_text_module_version": "1.1.0",
+      "hocr_fts_text_hocr_version": "1.1.15",
+      "word_conf_0_10": "346",
+      "word_conf_11_20": "124",
+      "word_conf_21_30": "174",
+      "word_conf_31_40": "241",
+      "word_conf_41_50": "319",
+      "word_conf_51_60": "329",
+      "word_conf_61_70": "517",
+      "word_conf_71_80": "618",
+      "word_conf_81_90": "1247",
+      "word_conf_91_100": "23301",
+      "format": "OCR Search Text",
+      "original": "sim_science_1947-01-10_105_2715_hocr.html",
+      "mtime": "1689278437",
+      "size": "63955",
+      "md5": "957fa329dc91323dd6b8541c18abef80",
+      "crc32": "8460f42f",
+      "sha1": "1412f8819f092533e1c3a8f4c2967418abc09ff4"
+    },
+    {
+      "name": "sim_science_1947-01-10_105_2715_itemimage.png",
+      "source": "original",
+      "mtime": "1622529768",
+      "size": "2344142",
+      "md5": "95356cf804ec9e7e9298928b5ae5032c",
+      "crc32": "d455ec69",
+      "sha1": "a354c944cff6a9f3cb4ff4747062d564809950ef",
+      "format": "Item Image"
+    },
+    {
+      "name": "sim_science_1947-01-10_105_2715_jp2.zip",
+      "source": "original",
+      "mtime": "1622529737",
+      "size": "52985292",
+      "md5": "eec47aed5f8b93889f89e95876acee1d",
+      "crc32": "8e299bb7",
+      "sha1": "719c5512c744baae4581f918faabb7d564977ef3",
+      "preview-image": "n0",
+      "format": "Single Page Processed JP2 ZIP",
+      "filecount": "30"
+    },
+    {
+      "name": "sim_science_1947-01-10_105_2715_meta.sqlite",
+      "source": "original",
+      "mtime": "1781138122",
+      "size": "40960",
+      "md5": "3e4659267719a44d516864aa43eff98c",
+      "crc32": "5c5af9fd",
+      "sha1": "14a2f260a284c6161c4e807b43e2d885c79f490d",
+      "format": "Metadata"
+    },
+    {
+      "name": "sim_science_1947-01-10_105_2715_meta.xml",
+      "source": "original",
+      "mtime": "1773632290",
+      "size": "3118",
+      "md5": "71fe28de7b25103b14464947b68e0fcc",
+      "crc32": "e3848832",
+      "sha1": "558d3457a1de439c41227e18778f3d7fff014994",
+      "format": "Metadata"
+    },
+    {
+      "name": "sim_science_1947-01-10_105_2715_page_numbers.json",
+      "source": "derivative",
+      "hocr_pagenumber_module_version": "1.0.3",
+      "hocr_pagenumber_hocr_version": "1.1.50",
+      "hocr_pagenumber_confidence": "81",
+      "format": "Page Numbers JSON",
+      "original": "sim_science_1947-01-10_105_2715_hocr.html",
+      "mtime": "1689278595",
+      "size": "5144",
+      "md5": "00eef7311e6c3ade8eee08a347045b8e",
+      "crc32": "596fe79f",
+      "sha1": "87f970c35328e8ff01cad252ee29025fed74f28d"
+    },
+    {
+      "name": "sim_science_1947-01-10_105_2715_rotations.json",
+      "source": "original",
+      "mtime": "1622529765",
+      "size": "1818",
+      "md5": "5df1c77390ff088f6896fa54cedd8230",
+      "crc32": "a9f0d990",
+      "sha1": "ab2db63a9d87a4f2ee639ea4cd43925bed7bea81",
+      "format": "JSON"
+    },
+    {
+      "name": "sim_science_1947-01-10_105_2715_scandata.xml",
+      "source": "derivative",
+      "format": "Scandata",
+      "original": "sim_science_1947-01-10_105_2715_djvu.xml",
+      "mtime": "1689278598",
+      "size": "10758",
+      "md5": "7cd266d7e5b07a0465eb7209458596d2",
+      "crc32": "660e4dff",
+      "sha1": "1413537aa1965f8c9c3335b573ab1f6c06dac70c"
+    }
+  ],
+  "files_count": 20,
+  "frame-md": {
+    "header": {
+      "right_to_left": null,
+      "frame_start": 1513,
+      "frame_end": 1513
+    },
+    "issue": {
+      "right_to_left": null,
+      "frame_start": 2742,
+      "frame_cover": 2742,
+      "frame_end": 2756,
+      "cover_reverse_handedness": false,
+      "split_start_frame": true
+    }
+  },
+  "item_last_updated": 1781138156,
+  "item_size": 79997244,
+  "metadata": {
+    "identifier": "sim_science_1947-01-10_105_2715",
+    "adaptive_ocr": "true",
+    "auditor": "[email omitted]",
+    "betterpdf": "true",
+    "boxid": "IA1627815",
+    "canister": "IA1627815-05",
+    "collection": [
+      "pub_science",
+      "sim_microfilm",
+      "periodicals"
+    ],
+    "contrast_max": "241",
+    "contrast_min": "110",
+    "contributor": "Internet Archive",
+    "copies": "4",
+    "date": "1947-01-10",
+    "derive_version": "0.0.19",
+    "description": "Science 1947-01-10: <a href=\"https://archive.org/search.php?query=sim_pubid%3A1130%20AND%20volume%3A105\" rel=\"ugc nofollow\">Volume 105</a>, Issue 2715.<br />Digitized from <a href=\"https://archive.org/details/sim_raw_scan_IA1627815-05/page/n583\" rel=\"ugc nofollow\">IA1627815-05</a>.<br />Previous issue: <a href=\"https://archive.org/details/sim_science_1947-01-03_105_2714\" rel=\"ugc nofollow\">sim_science_1947-01-03_105_2714</a>.<br />Next issue: <a href=\"https://archive.org/details/sim_science_1947-01-17_105_2716\" rel=\"ugc nofollow\">sim_science_1947-01-17_105_2716</a>.",
+    "issn": "0036-8075",
+    "issue": "2715",
+    "language": "English",
+    "mediatype": "texts",
+    "metadata_operator": "[email omitted]",
+    "next_item": "sim_science_1947-01-17_105_2716",
+    "ppi": "400",
+    "previous_item": "sim_science_1947-01-03_105_2714",
+    "pub_type": "Scholarly Journals",
+    "publisher": "The American Association for the Advancement of Science",
+    "scanner": "SCAN01.cebu.archive.org",
+    "scanningcenter": "cebu",
+    "sim_pubid": "1130",
+    "software_version": "nextStar 4.5.0.20626",
+    "source": [
+      "IA1627815-05",
+      "microfilm"
+    ],
+    "subject": [
+      "Sciences: Comprehensive Works",
+      "Technology: Comprehensive Works",
+      "Scholarly Journals",
+      "microfilm"
+    ],
+    "title": "Science  1947-01-10: Vol 105 Iss 2715",
+    "volume": "105",
+    "uploader": "[email omitted]",
+    "publicdate": "2021-06-01 06:42:35",
+    "addeddate": "2021-06-01 06:42:35",
+    "identifier-access": "http://archive.org/details/sim_science_1947-01-10_105_2715",
+    "identifier-ark": "ark:/13960/t7hr59d1f",
+    "imagecount": "30",
+    "page_number_confidence": "81",
+    "ocr": "tesseract 5.3.0-3-g9920",
+    "ocr_parameters": "-l eng",
+    "ocr_module_version": "0.0.21",
+    "ocr_detected_script": "Latin",
+    "ocr_detected_script_conf": "1.0000",
+    "ocr_detected_lang": "en",
+    "ocr_detected_lang_conf": "1.0000",
+    "page_number_module_version": "1.0.3",
+    "pdf_module_version": "0.0.23",
+    "foldoutcount": "0"
+  },
+  "page_numbers": {
+    "identifier": "sim_science_1947-01-10_105_2715",
+    "format-version": "2",
+    "archive-hocr-tools-version": "1.1.50",
+    "confidence": 81,
+    "pages": [
+      {
+        "leafNum": 0,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 1,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 2,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 3,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 4,
+        "confidence": 70,
+        "pageNumber": "27",
+        "pageProb": 60,
+        "wordConf": 91
+      },
+      {
+        "leafNum": 5,
+        "confidence": 84,
+        "pageNumber": "28",
+        "pageProb": 74,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 6,
+        "confidence": null,
+        "pageNumber": "29",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 7,
+        "confidence": null,
+        "pageNumber": "30",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 8,
+        "confidence": 67,
+        "pageNumber": "31",
+        "pageProb": 57,
+        "wordConf": 90
+      },
+      {
+        "leafNum": 9,
+        "confidence": 73,
+        "pageNumber": "32",
+        "pageProb": 63,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 10,
+        "confidence": 70,
+        "pageNumber": "33",
+        "pageProb": 60,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 11,
+        "confidence": 75,
+        "pageNumber": "34",
+        "pageProb": 65,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 12,
+        "confidence": 79,
+        "pageNumber": "35",
+        "pageProb": 69,
+        "wordConf": 95
+      },
+      {
+        "leafNum": 13,
+        "confidence": 80,
+        "pageNumber": "36",
+        "pageProb": 70,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 14,
+        "confidence": 93,
+        "pageNumber": "37",
+        "pageProb": 83,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 15,
+        "confidence": 81,
+        "pageNumber": "38",
+        "pageProb": 71,
+        "wordConf": 88
+      },
+      {
+        "leafNum": 16,
+        "confidence": 63,
+        "pageNumber": "39",
+        "pageProb": 53,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 17,
+        "confidence": 99,
+        "pageNumber": "40",
+        "pageProb": 89,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 18,
+        "confidence": 82,
+        "pageNumber": "41",
+        "pageProb": 72,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 19,
+        "confidence": 85,
+        "pageNumber": "42",
+        "pageProb": 75,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 20,
+        "confidence": 85,
+        "pageNumber": "43",
+        "pageProb": 75,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 21,
+        "confidence": 74,
+        "pageNumber": "44",
+        "pageProb": 64,
+        "wordConf": 94
+      },
+      {
+        "leafNum": 22,
+        "confidence": null,
+        "pageNumber": "45",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 23,
+        "confidence": 89,
+        "pageNumber": "46",
+        "pageProb": 79,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 24,
+        "confidence": 83,
+        "pageNumber": "47",
+        "pageProb": 73,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 25,
+        "confidence": 78,
+        "pageNumber": "48",
+        "pageProb": 68,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 26,
+        "confidence": 100,
+        "pageNumber": "49",
+        "pageProb": 91,
+        "wordConf": 92
+      },
+      {
+        "leafNum": 27,
+        "confidence": 89,
+        "pageNumber": "50",
+        "pageProb": 79,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 28,
+        "confidence": 79,
+        "pageNumber": "51",
+        "pageProb": 69,
+        "wordConf": 90
+      },
+      {
+        "leafNum": 29,
+        "confidence": 82,
+        "pageNumber": "52",
+        "pageProb": 72,
+        "wordConf": 96
+      }
+    ]
+  },
+  "rotations": {
+    "issue": {
+      "mean": 0.1663349666666667,
+      "std": 0.4143933242464606,
+      "lh_mean": -0.11813166666666668,
+      "lh_std": 0.260442545863169,
+      "rh_mean": 0.4508016,
+      "rh_std": 0.3372992791340849
+    },
+    "pages": {
+      "sim_science_1947-01-10_105_2715_0000.jp2": 0.218168,
+      "sim_science_1947-01-10_105_2715_0001.jp2": 0.330462,
+      "sim_science_1947-01-10_105_2715_0002.jp2": 0.564212,
+      "sim_science_1947-01-10_105_2715_0003.jp2": -0.220605,
+      "sim_science_1947-01-10_105_2715_0004.jp2": 0.71545,
+      "sim_science_1947-01-10_105_2715_0005.jp2": -0.16076,
+      "sim_science_1947-01-10_105_2715_0006.jp2": 0.590964,
+      "sim_science_1947-01-10_105_2715_0007.jp2": -0.115393,
+      "sim_science_1947-01-10_105_2715_0008.jp2": 1.097592,
+      "sim_science_1947-01-10_105_2715_0009.jp2": -0.399886,
+      "sim_science_1947-01-10_105_2715_0010.jp2": 0.617959,
+      "sim_science_1947-01-10_105_2715_0011.jp2": -0.057744,
+      "sim_science_1947-01-10_105_2715_0012.jp2": 0.774261,
+      "sim_science_1947-01-10_105_2715_0013.jp2": -0.61195,
+      "sim_science_1947-01-10_105_2715_0014.jp2": 0.155767,
+      "sim_science_1947-01-10_105_2715_0015.jp2": -0.032181,
+      "sim_science_1947-01-10_105_2715_0016.jp2": 0.558258,
+      "sim_science_1947-01-10_105_2715_0017.jp2": 0.048454,
+      "sim_science_1947-01-10_105_2715_0018.jp2": 0.732051,
+      "sim_science_1947-01-10_105_2715_0019.jp2": -0.445623,
+      "sim_science_1947-01-10_105_2715_0020.jp2": 0.540539,
+      "sim_science_1947-01-10_105_2715_0021.jp2": -0.256216,
+      "sim_science_1947-01-10_105_2715_0022.jp2": 0.046718,
+      "sim_science_1947-01-10_105_2715_0023.jp2": -0.25677,
+      "sim_science_1947-01-10_105_2715_0024.jp2": 0.285885,
+      "sim_science_1947-01-10_105_2715_0025.jp2": -0.073381,
+      "sim_science_1947-01-10_105_2715_0026.jp2": -0.273645,
+      "sim_science_1947-01-10_105_2715_0027.jp2": 0.377798,
+      "sim_science_1947-01-10_105_2715_0028.jp2": 0.137845,
+      "sim_science_1947-01-10_105_2715_0029.jp2": 0.10182
+    }
+  },
+  "server": "ia800503.us.archive.org",
+  "uniq": 488448424,
+  "workable_servers": [
+    "ia800503.us.archive.org",
+    "ia600503.us.archive.org"
+  ]
+}

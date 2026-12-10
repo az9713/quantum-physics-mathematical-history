@@ -1,0 +1,502 @@
+{
+  "chapter": "C06",
+  "title": "Bohr’s atom: a successful model with incompatible premises",
+  "manuscript": "book/chapters/ch06.html",
+  "status": "Frozen substantial author draft; independent review pending",
+  "date": "2026-12-08",
+  "drafting_model": "Inherited parent author model; exact model identifier unavailable to this agent",
+  "core_prerequisites": [
+    "Declared classical mechanics, Maxwell equations, calculus, and linear algebra",
+    "C01 action constant and frequency conventions",
+    "C02 quantum energy-frequency proposal",
+    "C05 nuclear-atom motivation, referenced by plan only"
+  ],
+  "optional_reading_route": {
+    "chapter": "C08",
+    "anchor": "momentum",
+    "use": "Optional reconstruction of the relativistic circular correction printed in Part II, p. 480",
+    "scope": "Additional effective Hamiltonian explicitly postulated locally; core nonrelativistic chapter does not depend on relativity"
+  },
+  "later_scope": {
+    "C07": "General action variables, later correspondence program, multielectron old-quantum-theory obstructions, BKS",
+    "wave_mechanics": "Full quantum postulates, operator domains, excited Coulomb states and angular momentum representations; C06 gives only a separately postulated radial-amplitude comparison with a proved variational bound",
+    "nuclear": "Decay mechanisms, nuclear structure and weak interactions; C06 gives only the 1913 interpretation and conserved-charge bookkeeping"
+  },
+  "trilogy_coverage": [
+    {
+      "part": "I",
+      "publication": "N. Bohr, On the Constitution of Atoms and Molecules, Philosophical Magazine (6)26(151),1–25(July1913), DOI10.1080/14786441308634955",
+      "covered": [
+        "Nuclear-atom motivation and radiative instability",
+        "Kepler mechanical energy and period",
+        "Original half-frequency capture argument and its reinterpretation",
+        "Circular angular-momentum equivalent",
+        "Hydrogen and one-electron helium series",
+        "Absorption, bound-free ionization threshold and limits of intensity claims",
+        "Large-state-number frequency correspondence",
+        "One-ring and general virial extension"
+      ],
+      "boundaries": [
+        "No claim to derive line intensities or a complete dispersion theory",
+        "General later action quantization is not backdated to 1913"
+      ]
+    },
+    {
+      "part": "II",
+      "publication": "N. Bohr, PartII—Systems Containing Only a Single Nucleus, Philosophical Magazine (6)26(153),476–502(September1913), DOI10.1080/14786441308634993",
+      "covered": [
+        "Permanent per-electron angular momentum rule",
+        "Polygon force coefficient and radius",
+        "Constrained radial stability",
+        "Full finite-Fourier diagonalization of perpendicular quadratic",
+        "Averaged inter-ring potential and controlled separated-radius expansion",
+        "Executed self-consistent lithium two-ring solution reproducing p491",
+        "Chemically guided ring assignments and speculative periodicity",
+        "Inner-electron impact threshold and characteristic X-ray interpretation",
+        "Nuclear radioactivity, isotope distinction and charge displacement rules",
+        "Optional p480 relativistic circular reconstruction"
+      ],
+      "boundaries": [
+        "No proof of arbitrary ring-iteration convergence",
+        "No modern shell filling or exclusion principle attributed to Bohr",
+        "Nuclear beta emission does not prove preexisting nuclear electrons"
+      ]
+    },
+    {
+      "part": "III",
+      "publication": "N. Bohr, PartIII—Systems Containing Several Nuclei, Philosophical Magazine (6)26(155),857–875(November1913), DOI10.1080/14786441308635031",
+      "covered": [
+        "Symmetric two-center electron-ring geometry and energies",
+        "Full two-scale Hessian positivity",
+        "Independent perpendicular electronic curvature test",
+        "Hydrogen molecule radius and association energy",
+        "Adiabatically relaxed nuclear-stretch curvature and frequency",
+        "Electric-dipole symmetry and heteronuclear mass-scaling estimate",
+        "Specially oriented formation paths and their limited evidential status",
+        "Molecular ion difficulty",
+        "Water and methane suggestions explicitly classified as speculative"
+      ],
+      "boundaries": [
+        "No global association-path existence or collision-probability theorem claimed",
+        "Single common-ring energy plot is not a dissociation path",
+        "No quantitative general molecular geometry theory attributed to trilogy"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "C06-R01",
+      "anchor": "reduced-mass",
+      "equations": "6.1–6.4",
+      "category": "Exact result within nonrelativistic point-Coulomb model",
+      "statement": "Center-of-mass separation gives reduced mass mM/(m+M), conserved internal energy and relative angular momentum",
+      "proof": "Explicit coordinate inversion, cancellation of kinetic cross terms, differentiation of invariants",
+      "review": "Pending"
+    },
+    {
+      "id": "C06-R02",
+      "anchor": "kepler-orbits",
+      "equations": "6.5–6.9",
+      "category": "Exact conditional mechanical calculation",
+      "statement": "Bound noncolliding ellipse, energy -K/(2a), period2pi sqrt(mu a³/K), mean kinetic energy -E",
+      "hypotheses": [
+        "Nonzero angular momentum",
+        "Negative energy",
+        "Periodic noncolliding orbit",
+        "No radiation"
+      ],
+      "proof": "Binet equation, ellipse completion of square, constant areal velocity and area, period-integrated virial identity",
+      "source": "PartI pp3–5",
+      "review": "Pending"
+    },
+    {
+      "id": "C06-R03",
+      "anchor": "inspiral",
+      "equations": "6.10–6.14",
+      "category": "Classical far-zone radiation and controlled adiabatic approximation",
+      "statement": "Nonrelativistic dipole power and slowly varying circular inspiral; formal zero-radius time identified only as extrapolated scale",
+      "hypotheses": [
+        "Fixed nucleus",
+        "v/c small",
+        "Far-zone retarded radiation approximation",
+        "Slow circular evolution",
+        "Explicit stopping radius above relativistic region"
+      ],
+      "proof": "Transverse retarded field input explained; exact angular power integral; energy balance ODE integrated; fractional change per radian computed",
+      "boundary": "Not an exact Maxwell–point-charge self-force solution or a literal prediction at r0",
+      "review": "Pending"
+    },
+    {
+      "id": "C06-R04",
+      "anchor": "bohr-levels",
+      "equations": "6.15–6.17",
+      "category": "Exact result within postulated circular stationary model",
+      "statement": "Original W=n h f_orb/2 and circular mechanics imply L=n hbar, r_n=hbar²n²/(muK), E_n=-muK²/(2hbar²n²)",
+      "proof": "Original premise isolated from its angular-momentum equivalent; force balance solved explicitly",
+      "source": "PartI pp4–5 and12–15",
+      "review": "Pending"
+    },
+    {
+      "id": "C06-R05",
+      "anchor": "series-formula",
+      "equations": "6.18–6.20",
+      "category": "Spectral prediction conditional on transition postulate",
+      "statement": "Vacuum wave-number series, series limit and ionization threshold, finite-mass coefficient and isotope sign",
+      "hypotheses": [
+        "h nu equals internal energy difference",
+        "Photon recoil and higher corrections omitted",
+        "Point Coulomb model"
+      ],
+      "proof": "Energy subtraction, reduced-mass identity, exact remainder for1/(1+m/M)",
+      "sources": [
+        "PartI pp8–19",
+        "Bohr Nature92,231–232(23October1913), DOI10.1038/092231d0"
+      ],
+      "review": "Pending"
+    },
+    {
+      "id": "C06-R06",
+      "anchor": "normalization-correspondence",
+      "equations": "6.21–6.22",
+      "category": "Exact ratio and controlled asymptotic within selected state ladder",
+      "statement": "Large-n neighboring frequency equality fixes remaining coefficient; finite-step ratio approaches harmonic k under k/n to0",
+      "proof": "Exact rational ratio; explicit uniform departure bound on k/n<=q<1",
+      "boundary": "Does not derive all stationary-state assumptions or intensity and selection rules",
+      "source": "PartI pp12–15",
+      "review": "Pending"
+    },
+    {
+      "id": "C06-R07",
+      "anchor": "ring-force",
+      "equations": "6.23–6.26",
+      "category": "Exact constrained polygon mechanics",
+      "statement": "S_p=(1/4)sumcsc; inward coefficient Z-S_p; radii and energy; exact common-radius energy minimum",
+      "proof": "Pair distances and radial projections; double-counting factor; completed-square energy difference",
+      "source": "PartII pp478–480",
+      "review": "Pending"
+    },
+    {
+      "id": "C06-R08",
+      "anchor": "ring-stability",
+      "equations": "6.27–6.29",
+      "category": "Exact quadratic stability test in specified perpendicular subspace",
+      "statement": "Perpendicular energy positive exactly when Z>q_p; neutral helium ring energetic ionization difference",
+      "proof": "Taylor expansion with finite-distance remainder control; circulant operator; finite geometric orthogonality; all eigenvalues constructed; real negative direction and remainder argument",
+      "source": "PartII pp481–482,487–490",
+      "boundary": "No unrestricted dynamical stability claim",
+      "review": "Pending"
+    },
+    {
+      "id": "C06-R09",
+      "anchor": "averaged-rings",
+      "equations": "6.30–6.32",
+      "category": "Exact averaged-model integral and controlled radius-ratio expansion",
+      "statement": "Distinct inner screening and outer-ring weak inward effect; nonlinear radius equations",
+      "proof": "Integral kernel and derivative, uniform Taylor remainder for ratio bounded away from1",
+      "source": "PartII pp483–486",
+      "review": "Pending"
+    },
+    {
+      "id": "C06-R10",
+      "anchor": "lithium-computation",
+      "category": "Executed numerical solution of a specified averaged model",
+      "statement": "Lithium2+1 ring self-consistency reduces to one ratio equation, reproducing source radii and binding; ionization prediction identified as quantitatively wrong",
+      "proof": "Two force derivatives and consistency equation shown; virial scaling supplies binding; final-core relaxation subtracted",
+      "code": "35-digit quadratures; bracketed root residual<1e-26",
+      "source": "PartII p491",
+      "boundary": "No uniqueness across ring assignments or full stability inferred",
+      "review": "Pending"
+    },
+    {
+      "id": "C06-R11",
+      "anchor": "xray-threshold",
+      "equations": "6.33",
+      "category": "Necessary energy threshold under unscreened inner-electron approximation",
+      "statement": "Impact electron speed must at least alpha c Z in fixed-nucleus nonrelativistic model",
+      "proof": "Ionization energy and incident kinetic-energy inequality",
+      "source": "PartII pp498–500",
+      "boundary": "Not a sufficient collision/ionization condition",
+      "review": "Pending"
+    },
+    {
+      "id": "C06-R12",
+      "anchor": "molecule-equilibrium",
+      "equations": "6.34–6.40",
+      "category": "Exact results within constrained symmetric two-center model",
+      "statement": "Force-balanced geometry, energy, positive two-scale Hessian, independent height criterion and H2 association energy",
+      "hypotheses": [
+        "Equal fixed nuclear charges",
+        "Regular common electron ring",
+        "Axial angular momentum hbar per electron",
+        "Nonrelativistic Coulomb model"
+      ],
+      "proof": "Every pair counted; two partial derivatives; homogeneous scaling; explicit Hessian and determinant; height quadratic; exact H2 inequality",
+      "source": "PartIII pp859–864",
+      "boundary": "Positive2x2 Hessian does not imply all electronic stability",
+      "review": "Pending"
+    },
+    {
+      "id": "C06-R13",
+      "anchor": "adiabatic-stretch",
+      "equations": "6.41–6.45",
+      "category": "Controlled local nuclear-vibration approximation and energetic endpoint comparison",
+      "statement": "Relaxed curvature is Schur complement; correct effective nuclear mass; electric-dipole symmetry; conditional heteronuclear mass scaling; explicit association-family energy",
+      "proof": "Local root and implicit differentiation; Hessian reduction; nuclear kinetic energy; exact dipole cancellation; reduced mass; explicit pair distances and asymptotic endpoints",
+      "hypotheses": [
+        "Slow nuclei",
+        "Small amplitude",
+        "Electronic angular momentum held fixed",
+        "Electronic radial inertia small",
+        "Same restoring scale only for stated heteronuclear estimate"
+      ],
+      "sources": "PartIII pp865–874",
+      "boundary": "No quantum adiabatic theorem or global collision path established",
+      "review": "Pending"
+    },
+    {
+      "id": "C06-R14",
+      "anchor": "relativistic-circular",
+      "equations": "6.46–6.48",
+      "category": "Optional exact result in additional effective relativistic Hamiltonian model",
+      "statement": "Circle requires Zalpha/n<1 and has binding mc²[1-sqrt(1-(Zalpha/n)²)]",
+      "proof": "Hamiltonian stationarity/force balance; subluminality; controlled Taylor remainder",
+      "source": "PartII p480",
+      "boundary": "Not complete fine structure or covariant two-body field theory; standalone C08 route explicit",
+      "review": "Pending"
+    },
+    {
+      "id": "C06-R15",
+      "anchor": "wave-comparison",
+      "equations": "6.49–6.51",
+      "category": "Optional later-model comparison under explicitly new quantum differential definitions",
+      "statement": "Normalized radial exponential has same lowest Coulomb energy and zero orbital angular momentum, with an explicit variational lower bound",
+      "proof": "Normalization integral by parts; radial Laplacian; origin flux check; nonnegative-square factorization; cutoffs and explicit form norm closure",
+      "boundary": "No derivation of quantum postulates, full excited spectrum, or arbitrary self-adjoint-domain theorem",
+      "review": "Pending"
+    }
+  ],
+  "historical_and_human_claims": [
+    {
+      "id": "C06-H01",
+      "claim": "Three installments appeared July, September, November1913 and were communicated by Rutherford",
+      "sources": "Original title/first pages; metadata and exact DOI records",
+      "evidence_type": "Contemporary publication",
+      "review": "Pending"
+    },
+    {
+      "id": "C06-H02",
+      "claim": "Bohr credited Rutherford, Planck, Einstein and Nicholson and criticized identification of line frequencies with changing mechanical vibration",
+      "sources": "PartI pp1–7,12–15",
+      "evidence_type": "Explicit contemporary attribution and disagreement",
+      "boundary": "No private motive inferred",
+      "review": "Pending"
+    },
+    {
+      "id": "C06-H03",
+      "claim": "Rutherford’s20March1913letter praised spectral ingenuity and raised the transition-frequency mechanism difficulty",
+      "source": "Letter reproduced in Bohr’s1961 expanded RutherfordMemorialLecture p1091, accessible text transcription",
+      "evidence_type": "Dated contemporary letter reproduced retrospectively",
+      "boundary": "Not claimed an inspected original archival letter facsimile",
+      "review": "Pending"
+    },
+    {
+      "id": "C06-H04",
+      "claim": "Manchester joining story is Bohr’s retrospective first-person testimony",
+      "source": "MemorialLecture pp1083–1085",
+      "evidence_type": "Retrospective testimony",
+      "review": "Pending"
+    },
+    {
+      "id": "C06-H05",
+      "claim": "Bohr’s preliminary multiple-quanta capture narrative was reinterpreted within the same paper",
+      "source": "PartI pp4–5,12–15",
+      "evidence_type": "Contemporary published revision of interpretation",
+      "review": "Pending"
+    },
+    {
+      "id": "C06-H06",
+      "claim": "PartII does not uniquely calculate shell assignments and uses chemical guidance",
+      "source": "PartII pp486–498",
+      "evidence_type": "Contemporary qualification",
+      "review": "Pending"
+    },
+    {
+      "id": "C06-H07",
+      "claim": "PartIII confronted association-energy disagreement and a positive molecular-ion difficulty",
+      "source": "PartIII pp863–867",
+      "evidence_type": "Contemporary limitations and conjectural rescue",
+      "review": "Pending"
+    },
+    {
+      "id": "C06-H08",
+      "claim": "Bohr’s finite-mass helium note was dated8October and published23October1913; Fowler’s reply is separate",
+      "source": "Nature92 pp231–232 original scan and publication DOI records",
+      "review": "Pending"
+    }
+  ],
+  "source_access": [
+    {
+      "id": "Bohr1913I",
+      "local": "book/sources/primary/bohr1913_part1_original.pdf",
+      "archive": "https://www.nba-old.nbi.dk/pdffiles/trilogypart1.pdf",
+      "access": "13 paired-page PDF images acquired; relevant original pages1,4–5,12–15,22–25 visually inspected; broad argument read through Gutenberg transcription",
+      "original_pagination": "1–25",
+      "date_note": "Closing5April1913 distinct from July issue"
+    },
+    {
+      "id": "Bohr1913II",
+      "local": "book/sources/primary/bohr1913_part2_original.pdf",
+      "archive": "https://www.nba-old.nbi.dk/pdffiles/trilogypart2.pdf",
+      "access": "15 paired-page scan images acquired; source formula pages478–483,490–491,502 visually inspected; other relevant pages available as saved renders and broad text inspected",
+      "original_pagination": "476–502"
+    },
+    {
+      "id": "Bohr1913III",
+      "local": "book/sources/primary/bohr1913_part3_original.pdf",
+      "archive": "https://www.nba-old.nbi.dk/pdffiles/trilogypart3.pdf",
+      "access": "10 paired-page scans acquired; core pages858–859,862–863,866–867 visually inspected; all technical sections read in transcription; saved page renders support further review",
+      "original_pagination": "857–875",
+      "printing_discrepancy": "Definition of s_n onp859 lacks1/4 present in PartIIp479 and required by direct pair-force derivation and H2resultp863"
+    },
+    {
+      "id": "BohrNature1913",
+      "local": "book/sources/primary/bohr1913_helium_nature_original.pdf",
+      "archive": "https://zenodo.org/records/1429570",
+      "access": "Both original pages231–232 visually inspected, including observational table, reduced-mass formula, dated close and beginning of Fowler response",
+      "boundary": "Continuation of Fowler response onp233 not claimed independently audited"
+    },
+    {
+      "id": "BohrMemorial1961",
+      "url": "https://studyres.com/doc/4220184/the-rutherford-memorial-lecture-1958-reminiscences",
+      "doi": "10.1088/0370-1328/78/6/301",
+      "access": "Accessible paper transcription inspected for Manchester narrative, dated letter and1958/1961 distinction; original archival private-letter image not acquired"
+    },
+    {
+      "id": "CODATA2022",
+      "local": "book/research/ch06-codata2022.txt",
+      "url": "https://physics.nist.gov/cuu/Constants/Table/allascii.txt",
+      "access": "Official full listing saved; exact defining constants and central measured values distinguished"
+    },
+    {
+      "id": "NISTionization",
+      "urls": [
+        "https://physics.nist.gov/PhysRefData/Handbook/Tables/lithiumtable1.htm",
+        "https://physics.nist.gov/PhysRefData/Handbook/Tables/heliumtable1.htm"
+      ],
+      "access": "Tables inspected directly; benchmark values explicitly carry handbook rather than newest-data claim"
+    }
+  ],
+  "notation": [
+    {
+      "symbols": "m,M,mu",
+      "meaning": "Electron mass, nuclear mass and reduced mass",
+      "units": "kg",
+      "scope": "Two-body Coulomb sections"
+    },
+    {
+      "symbols": "e,Z,epsilon0,kappa,K_Z",
+      "meaning": "Positive elementary charge, nuclear charge number, vacuum permittivity, e²/(4pi epsilon0), Zkappa",
+      "units": "C,1,F/m,Jm,Jm"
+    },
+    {
+      "symbols": "r,R,L,E,W",
+      "meaning": "Relative separation, center-of-mass vector, relative angular momentum, signed internal energy, positive binding",
+      "units": "m,m,Js,J,J"
+    },
+    {
+      "symbols": "epsilon,a,b",
+      "meaning": "Eccentricity and ellipse semiaxes in6.2; later a,b explicitly redefined as ring radius and nuclear half-separation",
+      "units": "1,m,m"
+    },
+    {
+      "symbols": "f_orb,nu,Omega",
+      "meaning": "Ordinary revolution frequency, radiation frequency, angular frequency",
+      "units": "Hz,Hz,s^-1",
+      "warning": "Source omega denotes ordinary revolution frequency"
+    },
+    {
+      "symbols": "n,p,Z",
+      "meaning": "Principal integer, number of electrons on a ring, nuclear charge number",
+      "units": "1",
+      "warning": "Source tau,n,N respectively"
+    },
+    {
+      "symbols": "S_p,q_p,zeta",
+      "meaning": "Polygon radial-repulsion coefficient, maximum vertical eigenvalue threshold, two-nucleus vertical attraction coefficient",
+      "units": "1"
+    },
+    {
+      "symbols": "a0,mathcalR,alpha",
+      "meaning": "Infinite-mass Bohr length, Rydberg energy scale, dimensionless Coulomb coupling",
+      "units": "m,J,1"
+    },
+    {
+      "symbols": "R_M,R_infinity",
+      "meaning": "Finite-mass and infinite-mass vacuum wave-number coefficients",
+      "units": "m^-1"
+    },
+    {
+      "symbols": "psi,Hhat,Lhat",
+      "meaning": "Spatial amplitude, differential Hamiltonian and orbital angular-momentum operator introduced only in optional later-model comparison",
+      "scope": "Not original Bohr state variables"
+    }
+  ],
+  "figures": [
+    {
+      "number": "6.1",
+      "asset": "book/figures/ch06-bohr1913-first-page-crop.png",
+      "type": "Actual printed document crop",
+      "provenance": "book/research/ch06-image-provenance.json",
+      "review": "Author inspected; independent review pending"
+    },
+    {
+      "number": "6.2",
+      "asset": "book/figures/ch06-levels.svg",
+      "definition": "Computed reduced-mass H levels, selected Balmer energy arrows and exact neighboring-transition/orbital-frequency ratio",
+      "review": "Author construction and render check pending final pass"
+    },
+    {
+      "number": "6.3",
+      "asset": "book/figures/ch06-rings.svg",
+      "definition": "Exact polygon coordinates and finite radial/vertical thresholds forp1..16; neutralZ=p reference",
+      "review": "Circulant mode numerical residual checked; independent scientific review pending"
+    },
+    {
+      "number": "6.4",
+      "asset": "book/figures/ch06-molecule.svg",
+      "definition": "Actual computed axial section and common-ring radial-minimized energy branch; explicitly not atom-dissociation path",
+      "review": "Analytic Hessian determinant and numerical radius stationarity checked; independent scientific review pending"
+    }
+  ],
+  "code": {
+    "generator": "book/figures/ch06_figures.py",
+    "results": "book/code/ch06-results.json",
+    "checks": "book/code/ch06_check.py",
+    "check_output": "book/research/ch06-author-checks.json",
+    "status": "Generator and author-side symbolic, delimiter, local-link, DOM, responsive and print checks executed successfully",
+    "precision": "Binary64 figures and physical scales;35-digit lithium quadratures with1e-26 root residual",
+    "randomness": "None",
+    "numerical_evidence_boundary": "Numerical checks supplement the analytic arguments and do not prove general stability or uniqueness"
+  },
+  "acceptance": {
+    "independent_mathematics": "Pending",
+    "independent_history": "Pending",
+    "independent_figures": "Pending",
+    "author_claim": "Substantial frozen draft, not independently verified chapter"
+  },
+  "author_validation": {
+    "rendered_math_containers": 656,
+    "math_errors": 0,
+    "equation_tags": 51,
+    "local_links_broken": 0,
+    "desktop_width": 1440,
+    "mobile_width": 390,
+    "page_overflow": false,
+    "figure_count": 4,
+    "solved_problems": 6,
+    "print_handlers": "All six solutions open for print and restore afterward",
+    "scientific_previews": "All three computed figures and actual document crop inspected; crowded upper level labels corrected and regenerated",
+    "independent_review": "Pending; author checks are not independent acceptance"
+  },
+  "frozen_manuscript_sha256": "270ad40b6a13d6052c941894e120eda6e0a707b9c3de33fdb9b1ed3f1033dbf3"
+}

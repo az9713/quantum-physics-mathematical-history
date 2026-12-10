@@ -1,0 +1,92 @@
+# C09 independent mathematical and scientific-figure review
+
+Date: 2026-12-08. Reviewer: gpt-6.1-sol, different from the inherited author model.
+
+## Scope and final verdict
+
+Read the actual full `book/chapters/ch09.html`, equations (9.1)–(9.47), six complete solutions and source notes; `research/ch09-freeze.md`, result/source ledger and numerical/provenance outputs; the full actual figure generator and numerical-check script. Applied the project verification protocol and science-editor standard: precise claim, definitions, full mechanism, hypothesis/limit and concrete evidence. This is an actual manuscript review, not acceptance of an author freeze summary alone.
+
+Reviewed saved manuscript SHA256: `452b21e0dcaa4e214e241721d8102795bc70ba31afb105d60159ac9524685be1`.
+
+**Final bounded verdict: accepted Chapter 9's stated mathematical results and proofs, numerical values, six solutions and four scientific figures in the identified version. No unresolved material mathematical defect was found.** Two minor prose/MathJax repairs were requested and re-read in the saved file: the off-worldline example now renders `a(x−vt)²` as mathematics, and the visible escaped apostrophe in the Nobel paragraph is removed. No scientific formula changed.
+
+Acceptance does not mean that the physical premises were proved by mathematics. In particular rest periodicity, its scalar spatial extension, wave superposition, amplitude-to-observation interpretation, a guidance law and statistical initial conditions are separate inputs. This is not a complete de Broglie lifetime-corpus/C24 interpretation audit, biographical or worldwide image-rights certification, independently rerun browser/print acceptance, formal verification, absolute-correctness guarantee or book completion.
+
+## Full derivation audit
+
+### Phase harmony and dispersion: §§9.2–9.3, (9.1)–(9.10)
+
+The rest periodicity has the correct energy/frequency and angular/ordinary frequency factors. A spatially uniform rest phase plus scalar transformation yields ω=γω0 and k=γvω0/c². The fixed-position time derivative differs from the derivative evaluated on x=vt by the chain-rule term −kv. Their values γω0 and ω0/γ are compatible, and the proper-time derivative is invariant. The example of an off-path modification correctly shows why a clock on one worldline cannot by itself determine the surrounding phase field.
+
+The covariant identification follows by transporting the imposed rest-frame equality p′=ℏK′ with the same Lorentz map; it is not a classical derivation of the rest premise. The metric sign, mass shell and units inverse length are consistent. Wavelength h/|p|, massive square-root dispersion, superluminal phase-label speed and subluminal group speed follow correctly. Nonzero momentum is explicitly required for the finite phase speed/product. The two-wave beat calculation uses the centered frequency difference with its correct factor two; it does not pretend two extended sinusoids form a localized particle or prove front propagation. The m=0 branch is distinguished from a nonexistent massless rest clock.
+
+### Norm identity, packet and controlled approximations: §§9.4–9.5, (9.11)–(9.23)
+
+The Fourier convention and dimensions of A,ψ are correct. The Gaussian regulator makes the triple integral absolutely integrable. Its Fourier transform is derived through a real-parameter ODE and real Gaussian normalization, rather than a distributional delta shortcut. Uniform continuity, positivity/unit mass of the Gaussian kernel and a tail estimate establish the approximate-identity limit. Restriction to finite x intervals and their supremum proves the unregulated norm identity, including finiteness. This proof works for the stated Schwartz functions; finite-time multiplication by the smooth massive dispersion phase preserves that class. It is not silently a spectral theorem on all L² data.
+
+The tangent dispersion gives exact translation in the linearized model. The global bound ω″≤ℏ/m and exponential phase-difference inequality produce (9.16) after applying the proved norm identity to the difference spectrum. The bound is absolute L²-amplitude error and requires the stated bandwidth/time product to be small for useful accuracy; it is not pointwise relative control near nodes.
+
+The Gaussian is normalized with spectral variance σk². Repeated integration by parts gives its fourth and sixth moments. Direct complex Gaussian evaluation has the correct sign of iDt/2, continuous square-root branch in Re(a)>0, carrier phase and normalization. Its density, width `1/(4σk²)+D²σk²t²` and translated center follow correctly. The third derivative and its conservative global bound give the displayed quadratic-dispersion norm error with √15/2. The analytic Gaussian is not falsely called exact for the relativistic dispersion. Its noncompact tails and positive-energy restriction do not establish causal compact support, as the text explicitly states.
+
+The energy expansion at fixed momentum has a nonpositive remainder bounded by p⁴/(8m³c²). Factoring the rest oscillation and differentiating the Schwartz integral produces the free nonrelativistic wave equation. The eighth spectral moment gives (9.22), including its ℏ³ factor; the compact-support consequence and long-time limitation are correct. Direct substitution into the massive scalar equation gives the **positive** second-time-derivative term in (9.23), with the rest terms canceled. Selection of positive-frequency data is separate from that second-order equation. The Gaussian width product ℏ/2 is an example calculation, not a general uncertainty theorem or probability derivation.
+
+### Action, electromagnetic phase and boundary cycles: §9.6, (9.24)–(9.30)
+
+The endpoint variation of a local classical extremal yields dS=p·dq−Hdt, including the moving-end-time correction. Branch and caustic limitations are explicit. The charged Lagrangian gives canonical P=γmv+qe A and its Legendre transform; the mechanical momentum is P−qe A. The Hamilton–Jacobi square and positive-energy branch are correct. Gauge changes of A,V,S cancel in both mechanical combinations, while the phase gains the appropriate qeΛ/ℏ. This is a consistency calculation, not an interacting quantum-wave derivation.
+
+In the fixed-energy scalar-potential region, the proposed local wave-number magnitude p/ℏ makes Fermat and Maupertuis functionals proportional. The curve variation and independent Hamilton-equation calculation give `d(p T)/ds=∇p` with the same signs and c factors. The allowed-region and no-magnetic-potential restrictions matter; a canonical direction-dependent line integral replaces p ds in the magnetic case.
+
+Loop phase closure gives an integer canonical action only with the stated nonzero field and periodic boundary premise. The moving-crest catch-up time produces the same pL/h phase count, but is explicitly an extension to curved motion, not a boost of a whole circular trajectory. The torus result proves necessity/sufficiency under each independent phase identification; approximate recurrence along one physical orbit is not substituted for that global assumption. Turning points, zeros and reflecting boundaries are distinguished, with the box's half-wavelength traversal separated from a round trip. No universal semiclassical shift is asserted without its later derivation.
+
+### Mode counting and statistical assumptions: §9.7, (9.31)–(9.33)
+
+The positive-octant Dirichlet lattice spacing h/(2L), its cell volume and one scalar degree of freedom give the correct 4πp³/(3h³) count per volume. The upper-corner cube construction rigorously bounds the union between octant balls separated by √3δp, with O(1/L) error per volume at fixed p. The continuum shell is obtained after the large-volume limit, rather than differentiating a finite staircase. Spin/internal multiplicity is a separate physical input.
+
+Changing from momentum to kinetic energy gives the displayed relativistic density and its nonrelativistic limit; the ratio `(1+α)√(1+α/2)` is correct. Geometric unlimited-occupancy weights give the Planck denominator. The text does not confuse mode number with occupation statistics, omit a matter-gas number constraint, or derive Bose/exclusion rules from relativity. Chemical potential, dilute weights and the photon polarization multiplier are explicitly additional premises. Transfer of a mode count alone is not a proof of quantum statistics.
+
+### Diffraction and measurement: §9.8, (9.34)–(9.40)
+
+Far-field path expansion gives the relative phase (ki−kf)·Rj. Coherent elastic single-scattering and common-amplitude assumptions are visible. The finite geometric sum, squared amplitude, continuous peak limit and nearest zeros are correct; finite-width peaks are not delta distributions. The Laue/plane reflection condition yields 2d sinθB=nλ only for the stated glancing-angle geometry.
+
+The nickel surface model fixes incident ki=−k ez, outgoing colatitude Θ and propagation deflection π−Θ. Its lateral row condition is nλ=drow sinΘ, so inserting the source's 50 degrees into an unspecified bulk Bragg angle would be wrong. The chapter makes this distinction. Relativistic voltage-to-momentum conversion is exact for the adopted initial-energy/effective-voltage model. The signed nominal discrepancy, small relativistic correction, differential angle/voltage sensitivities and inverse nonidentifiability are correct. No significance is assigned from printed digits or invented uncertainty bars.
+
+The detector-response integral multiplies an incident rate/energy distribution, a flux-normalized scattered fraction, acceptance, efficiency and collected charge. It does not derive absolute intensity from phase closure. The film's exact ray relation r=L tanϑ and conditional first-order Bragg conversion give (9.40); the small-angle estimate has its proper limiting qualification. The geometrical scales inferred from approximate film radii are not presented as a new celluloid structure determination.
+
+### Guidance and singular waves: §9.9, (9.41)–(9.47)
+
+The wave equation with real scalar potential is introduced as a model. The polar derivatives, real Hamilton–Jacobi/quantum-potential part, imaginary continuity part and units are correct on a smooth nonzero local branch. Guidance is then a separate postulate; the amplitude-rescaling cancellation and node failure are explicit.
+
+The flow proof assumes the smooth invertible no-loss trajectory flow it uses. Differentiating the determinant gives J′=J div(v), so the continuity equation preserves ρ(X,t)J. The change-of-variables formula proves conditional equivariance. The ratio of an arbitrary transported density to |ψ|² remains constant along a trajectory; this proof therefore does not erase a nonequilibrium initial ratio or derive the Born assignment from ignorance alone. The Gaussian phase gradient, velocity equation, Y=0 special case and spreading trajectory solution are all correct.
+
+For the exterior massive wave at its rest frequency, the time and mass terms cancel, and ∆(1/r)=0 for r>0. Its nonnormalizable tail and singular core are separate problems. The inner-boundary integration by parts correctly gives −4πδ0 for the Laplacian through the origin; no homogeneous source-free global solution has been manufactured. The final C24 obligations appropriately distinguish a proved elementary exterior calculation, an added pilot-wave law, a double-solution postulate and an unproved general nonlinear-core program.
+
+### All six complete solutions
+
+Independently checked the β=0.6 clock/wave/spatial rates and λ/λC; Gaussian width-doubling time and central-momentum distinction; sufficient long-time norm-error condition; nickel inverse sensitivity and parameter ambiguity; the closed equal-frequency trajectory versus independent torus cycles; and the regularized core's nonzero Laplacian/residual plus remaining nonintegrable tail. No core proof is left to an unsolved exercise.
+
+## Reproducible independent computation and actual visuals
+
+Saved and ran `book/reviews/ch09_math_check.py`, importing no author generator: **46 independent symbolic/numerical assertions pass**, with 65-decimal arithmetic for numerical references. Checks include dispersion derivatives, rest-factor differential equation, Gaussian guidance ODE, regularized-core Laplacian, all published numerical tables/worked values and independent infinite-range spectral quadrature. The exact/quadratic packet error at T=160 is independently `0.038789985917103947869359318595013177147776138`, versus saved 0.03878998591710408. The stated 0.1586373978606558 bound agrees. Complex Gaussian integrals were checked at independent positive/negative times and parameters, and the transported density/Jacobian agrees at several times. Finite positive-mode counts 26,410,3719 at lattice radii 4.5,10,20 satisfy the analytic bounds; these samples supplement rather than prove the bound.
+
+Recomputed λ54=1.668910255653741 Å, row-angle λ=1.646995552705803 Å, −1.31311452330634 percent discrepancy and −0.00264177940555 percent relativistic wavelength correction. The film wavelength, deflections and all conditional spacings agree. These are recalculations of nominal source inputs, not a fresh experimental fit. Central-value constants carry no fabricated historical accuracy.
+
+Read the full generator and parsed all four actual SVGs, then actually viewed the saved Chrome 1440-pixel renders of all scientific figures and the source-document crop. The phase contours/worldline/light reference and two frequency derivatives are consistent; packet translation/spreading and error curve match the equations; loop/trial winding and positive lattice slice respect their boundary interpretation; diffraction arrows/angles and finite-array peaks use the stated colatitude. Captions preserve the mathematical-model/observation distinction. These actual images were inspected; no code-only inspection is labeled a visual pass.
+
+Independently decoded 21 actual phase-contour vertices, obtaining maximum residual 9.55×10−9 cycles from integer phase. Decoded all 128,172,205 actual finite-array curve vertices for N=4,12,32 and compared against independent direct finite phasor sums, not the generator's sinc expression: maximum intensity discrepancies are 1.59×10−8,4.74×10−8,1.20×10−7, consistent with serialized pixel coordinates. Independently rebuilt the documentary crop from its stated source page/rectangle/scale; its 1056×549 pixels are identical to the inserted image. This verifies that transformation, not worldwide rights or all archival provenance.
+
+The author's responsive/print and separate numerical outputs were inspected as records. I did not independently rerun every browser viewport or inspect every print page. Such presentation acceptance must not be inferred from this mathematical/scientific-figure verdict.
+
+## Original-source access and precise limits
+
+* Actually inspected **all ten original pages** of the three 1923 Academy notes: pp. 507–510,548–550,630–632, excluding editorial wrappers. They support the rest/observed frequency distinction and catch-up action condition; neighboring-wave group argument, correction footnote and electron-diffraction proposal; and gas-mode/statistical assumptions plus Fermat/Maupertuis identification. The modern norm/error/flow theorems are not falsely attributed to those notes.
+* Actually viewed thesis original p. 35 in the accessed reproduction: its phase harmony and Lorentz time transformation support the stated historical distinction. Also viewed selected original 1924 English-paper pp. 451–452 on ray/action and coherence. This is selected-page inspection, not a full thesis or 1924-paper mathematical collation.
+* Actually viewed selected original May 1927 offprint pages containing the free-wave discussion, eq. (26′), the double-solution postulate/statistical discussion and final pilot-wave alternative/received line. The nonrelativistic phase convention maps correctly to ∇S/m; the original general matching is explicitly a postulate. The chapter's modern polar/flow proof is separate from the historical argument. I did not independently collate every cited eq. (40)/(65) or the complete 1927/Solvay corpus.
+* Read the full four-page **1952 text extraction**, whose substantive discussion supports the historical distinction between Bohm's revival and the stronger singular-wave/nonlinear-core program. Its page-number OCR is faulty; I did not independently collate that original title image in this mathematical pass. The separate history review controls that bibliographical image check. No unproved universal singular-solution/nonlinear existence theorem is certified from this note.
+* Independently opened the [April 1927 Davisson–Germer original scan text](https://upload.wikimedia.org/wikipedia/commons/6/69/The_Scattering_of_Electrons_by_a_Single_Crystal_of_Nickel.pdf): normal incidence, 54 V/50-degree beam and drow=2.15 Å with the lateral grating formula match the chapter's nominal inputs and angle treatment. This was original-scan text access, not my independent image collation of every table entry. Read the full-paper original extracted pp. 713–714 describing the retarding-collector distortion, and actually inspected the p. 740 documentary crop.
+* Actually viewed **Thomson–Reid's original p. 890**, confirming the celluloid setup, 10 cm distance, 13,800 V and approximate 3/5/6.7 mm radii. Its own atom-versus-molecule uncertainty is preserved. No full later metal-film dataset or likelihood was reconstructed.
+
+Broader life-story evidence, all correspondence, documentary reuse rights, later C24 publications, source-contribution completeness and integrated book coverage remain separate obligations. The explicit C24 allocations are not mislabeled as completed work. No theorem actually claimed in this chapter depends on accepting an unproved general double-solution existence result.
+
+## Assessment
+
+The chapter's main strength is that it earns its mathematical conclusions while making each physical addition visible. A clock phase is separated from an off-worldline field, a group derivative from a controlled packet, mode count from occupation law, an angular peak from a detector inverse problem, and equivariance from its initial ensemble assignment. Its counterexamples and bounds make those distinctions usable by the intended advanced reader. The bounded acceptance at the top applies to the saved version and recorded scope, not to absolute physical truth or unwritten book content.

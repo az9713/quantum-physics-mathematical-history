@@ -1,0 +1,271 @@
+{
+  "claim": "b(x)=(4/pi) integral_0^1 [u(1-u)]^2 x^2/[1+u(1-u)x^2] du",
+  "units": "dimensionless; x=Q/m",
+  "method": "composite Simpson quadrature",
+  "intervals_per_integral": 20000,
+  "precision": "Python binary64, math.pi",
+  "tolerance": "not adaptive; checked against asymptotic limits",
+  "environment": "Python 3 standard library",
+  "x_samples": 61,
+  "x_range_logarithmic": [
+    0.1,
+    30.0
+  ],
+  "asymptotic_high_energy": 0.2122065907891938,
+  "actual_values": [
+    {
+      "Q_over_m": 0.1,
+      "beta_over_alpha_squared": 0.0004235057411932289
+    },
+    {
+      "Q_over_m": 0.10997281811737798,
+      "beta_over_alpha_squared": 0.0005119595265490167
+    },
+    {
+      "Q_over_m": 0.120940207246779,
+      "beta_over_alpha_squared": 0.0006188300237217551
+    },
+    {
+      "Q_over_m": 0.13300135414628025,
+      "beta_over_alpha_squared": 0.0007479250936325795
+    },
+    {
+      "Q_over_m": 0.14626533728893854,
+      "beta_over_alpha_squared": 0.0009038276703113331
+    },
+    {
+      "Q_over_m": 0.16085211334553381,
+      "beta_over_alpha_squared": 0.0010920478985004115
+    },
+    {
+      "Q_over_m": 0.1768936020474426,
+      "beta_over_alpha_squared": 0.0013192025429488465
+    },
+    {
+      "Q_over_m": 0.19453487924091245,
+      "beta_over_alpha_squared": 0.0015932253460226684
+    },
+    {
+      "Q_over_m": 0.21393548892246952,
+      "beta_over_alpha_squared": 0.001923611904580762
+    },
+    {
+      "Q_over_m": 0.23527088612123076,
+      "beta_over_alpha_squared": 0.0023217021524209766
+    },
+    {
+      "Q_over_m": 0.2587340236772446,
+      "beta_over_alpha_squared": 0.002801002461290741
+    },
+    {
+      "Q_over_m": 0.28453709726634985,
+      "beta_over_alpha_squared": 0.0033775474217469757
+    },
+    {
+      "Q_over_m": 0.31291346445318985,
+      "beta_over_alpha_squared": 0.004070298147700008
+    },
+    {
+      "Q_over_m": 0.34411975512789267,
+      "beta_over_alpha_squared": 0.004901568968161157
+    },
+    {
+      "Q_over_m": 0.3784381924127639,
+      "beta_over_alpha_squared": 0.005897467022732873
+    },
+    {
+      "Q_over_m": 0.4161791450287817,
+      "beta_over_alpha_squared": 0.007088318888667452
+    },
+    {
+      "Q_over_m": 0.4576839342049609,
+      "beta_over_alpha_squared": 0.008509044285039739
+    },
+    {
+      "Q_over_m": 0.5033279205156815,
+      "beta_over_alpha_squared": 0.010199418686780549
+    },
+    {
+      "Q_over_m": 0.5535238985626912,
+      "beta_over_alpha_squared": 0.012204144451654507
+    },
+    {
+      "Q_over_m": 0.6087258302025682,
+      "beta_over_alpha_squared": 0.01457262500472112
+    },
+    {
+      "Q_over_m": 0.6694329500821694,
+      "beta_over_alpha_squared": 0.017358311723166986
+    },
+    {
+      "Q_over_m": 0.736194280611662,
+      "beta_over_alpha_squared": 0.020617474050276377
+    },
+    {
+      "Q_over_m": 0.8096135972076022,
+      "beta_over_alpha_squared": 0.024407239038125823
+    },
+    {
+      "Q_over_m": 0.8903548887106778,
+      "beta_over_alpha_squared": 0.028782769419932748
+    },
+    {
+      "Q_over_m": 0.979148362360977,
+      "beta_over_alpha_squared": 0.033793513961283404
+    },
+    {
+      "Q_over_m": 1.0767970476385222,
+      "beta_over_alpha_squared": 0.03947858302027653
+    },
+    {
+      "Q_over_m": 1.1841840586928079,
+      "beta_over_alpha_squared": 0.045861480197076754
+    },
+    {
+      "Q_over_m": 1.3022805810412263,
+      "beta_over_alpha_squared": 0.05294464427580614
+    },
+    {
+      "Q_over_m": 1.4321546547664008,
+      "beta_over_alpha_squared": 0.06070448516031235
+    },
+    {
+      "Q_over_m": 1.5749808336458166,
+      "beta_over_alpha_squared": 0.06908776687797229
+    },
+    {
+      "Q_over_m": 1.7320508075688776,
+      "beta_over_alpha_squared": 0.07801021884910682
+    },
+    {
+      "Q_over_m": 1.9047850843082985,
+      "beta_over_alpha_squared": 0.08735807611616535
+    },
+    {
+      "Q_over_m": 2.0947458362933093,
+      "beta_over_alpha_squared": 0.09699284412721663
+    },
+    {
+      "Q_over_m": 2.30365102856819,
+      "beta_over_alpha_squared": 0.1067590175982841
+    },
+    {
+      "Q_over_m": 2.533389955706402,
+      "beta_over_alpha_squared": 0.11649389593441234
+    },
+    {
+      "Q_over_m": 2.786040328192925,
+      "beta_over_alpha_squared": 0.12603820206620445
+    },
+    {
+      "Q_over_m": 3.063887062800405,
+      "beta_over_alpha_squared": 0.1352460630474193
+    },
+    {
+      "Q_over_m": 3.369442946895365,
+      "beta_over_alpha_squared": 0.1439930897823507
+    },
+    {
+      "Q_over_m": 3.7054713635580594,
+      "beta_over_alpha_squared": 0.15218173000769836
+    },
+    {
+      "Q_over_m": 4.075011283037232,
+      "beta_over_alpha_squared": 0.1597436188474494
+    },
+    {
+      "Q_over_m": 4.481404746557164,
+      "beta_over_alpha_squared": 0.16663915953478048
+    },
+    {
+      "Q_over_m": 4.928327091034856,
+      "beta_over_alpha_squared": 0.17285492286997634
+    },
+    {
+      "Q_over_m": 5.419820188053225,
+      "beta_over_alpha_squared": 0.17839961709913246
+    },
+    {
+      "Q_over_m": 5.960328997696708,
+      "beta_over_alpha_squared": 0.1832993712983023
+    },
+    {
+      "Q_over_m": 6.5547417678343365,
+      "beta_over_alpha_squared": 0.18759295106978197
+    },
+    {
+      "Q_over_m": 7.208434242404263,
+      "beta_over_alpha_squared": 0.19132734809279134
+    },
+    {
+      "Q_over_m": 7.927318278510036,
+      "beta_over_alpha_squared": 0.19455400525243186
+    },
+    {
+      "Q_over_m": 8.717895312011498,
+      "beta_over_alpha_squared": 0.1973257876149365
+    },
+    {
+      "Q_over_m": 9.587315155141829,
+      "beta_over_alpha_squared": 0.19969469914940963
+    },
+    {
+      "Q_over_m": 10.543440657903936,
+      "beta_over_alpha_squared": 0.20171027572505756
+    },
+    {
+      "Q_over_m": 11.59491881803038,
+      "beta_over_alpha_squared": 0.20341854952067734
+    },
+    {
+      "Q_over_m": 12.751258982610178,
+      "beta_over_alpha_squared": 0.20486146920519688
+    },
+    {
+      "Q_over_m": 14.022918848621718,
+      "beta_over_alpha_squared": 0.20607666517625717
+    },
+    {
+      "Q_over_m": 15.421399040142271,
+      "beta_over_alpha_squared": 0.20709746262871637
+    },
+    {
+      "Q_over_m": 16.95934711757074,
+      "beta_over_alpha_squared": 0.20795306218413678
+    },
+    {
+      "Q_over_m": 18.650671959500848,
+      "beta_over_alpha_squared": 0.20866882501104606
+    },
+    {
+      "Q_over_m": 20.51066955169069,
+      "beta_over_alpha_squared": 0.20926661499561194
+    },
+    {
+      "Q_over_m": 22.55616132073722,
+      "beta_over_alpha_squared": 0.20976516376473084
+    },
+    {
+      "Q_over_m": 24.805646263516714,
+      "beta_over_alpha_squared": 0.21018043502352732
+    },
+    {
+      "Q_over_m": 27.279468248217395,
+      "beta_over_alpha_squared": 0.21052597290399375
+    },
+    {
+      "Q_over_m": 30.0,
+      "beta_over_alpha_squared": 0.21081322515609394
+    }
+  ],
+  "limit_checks": {
+    "low_x_b_over_x2": 0.042441309063272606,
+    "low_x_expected": 0.04244131815783876,
+    "high_x_b_at_1e6": 0.21220659078792056,
+    "high_x_expected": 0.2122065907891938
+  },
+  "files": [
+    "figures\\ch46-threshold.svg",
+    "research\\ch46-threshold-results.json"
+  ]
+}

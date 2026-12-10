@@ -1,0 +1,187 @@
+{
+  "chapter": "C23",
+  "manuscript_sha256": "1916fe9056022c95cdcca570beb01a8dc10908443e60502372878d97b0c76011",
+  "equations": [
+    {
+      "id": "23.1",
+      "name": "Completed tensor coefficient realization",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "composite"
+    },
+    {
+      "id": "23.2",
+      "name": "Bounded joint-projector Born model",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "composite"
+    },
+    {
+      "id": "23.3",
+      "name": "Finite/countable Schmidt expansion",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "schmidt"
+    },
+    {
+      "id": "23.4",
+      "name": "Unique partial trace and bounded expectations",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "mixed"
+    },
+    {
+      "id": "23.5",
+      "name": "Specified selective projective-update postulate",
+      "status": "Physical update postulate, not deduced from unitarity",
+      "section_anchor": "conditioning"
+    },
+    {
+      "id": "23.6",
+      "name": "Remote marginal invariance identity",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "conditioning"
+    },
+    {
+      "id": "23.7",
+      "name": "Exact maximum steering weight with inverse-form domain",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "steering"
+    },
+    {
+      "id": "23.8",
+      "name": "Original distributional EPR state; not normalized",
+      "status": "Tempered distribution; not a Hilbert-space state",
+      "section_anchor": "epr"
+    },
+    {
+      "id": "23.9",
+      "name": "Normalized two-mode Gaussian family",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "gaussian"
+    },
+    {
+      "id": "23.10",
+      "name": "Full covariance matrix",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "gaussian"
+    },
+    {
+      "id": "23.11",
+      "name": "Collective narrow variances",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "gaussian"
+    },
+    {
+      "id": "23.12",
+      "name": "Physical Fourier Gaussian transform",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "gaussian"
+    },
+    {
+      "id": "23.13",
+      "name": "Conditional position law",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "gaussian"
+    },
+    {
+      "id": "23.14",
+      "name": "Conditional momentum law",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "gaussian"
+    },
+    {
+      "id": "23.15",
+      "name": "Reduced Gaussian kernel",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "gaussian"
+    },
+    {
+      "id": "23.16",
+      "name": "Reduced purity",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "gaussian"
+    },
+    {
+      "id": "23.17",
+      "name": "Squeezing, inference product and energy",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "gaussian"
+    },
+    {
+      "id": "23.18",
+      "name": "Specified pointer noise/disturbance model",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "bohr"
+    },
+    {
+      "id": "23.19",
+      "name": "Harmonic-oscillator quantum/classical support test",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "schrodinger"
+    },
+    {
+      "id": "23.20",
+      "name": "Finite maximally entangled transpose identity",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "schrodinger"
+    },
+    {
+      "id": "23.21",
+      "name": "Matched observable under local unitaries",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "schrodinger"
+    },
+    {
+      "id": "23.22",
+      "name": "Free-particle original and correctly matched variances",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "schrodinger"
+    },
+    {
+      "id": "23.23",
+      "name": "Normalized singlet and Pauli matrices",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "bell"
+    },
+    {
+      "id": "23.24",
+      "name": "Full joint spin probabilities and marginals",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "bell"
+    },
+    {
+      "id": "23.25",
+      "name": "Measurement-independent local stochastic factorization",
+      "status": "Declared hidden-variable model assumptions; not an identity forced by quantum theory",
+      "section_anchor": "bell"
+    },
+    {
+      "id": "23.26",
+      "name": "Stochastic CHSH inequality",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "bell"
+    },
+    {
+      "id": "23.27",
+      "name": "Commuting quantum contraction CHSH bound",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "bell"
+    },
+    {
+      "id": "23.28",
+      "name": "CHSH operator square for involutions",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "bell"
+    },
+    {
+      "id": "23.29",
+      "name": "Orthogonal unitary record model",
+      "status": "Specified orthogonal record interaction; no single-outcome theorem",
+      "section_anchor": "measurement"
+    },
+    {
+      "id": "23.30",
+      "name": "Environment reduction and exact trace-norm distance",
+      "status": "Author derivation supplied in surrounding proof; independent review pending",
+      "section_anchor": "measurement"
+    }
+  ],
+  "scope": "Numbered equations plus all unnumbered auxiliary derivations remain in actual manuscript; this ledger is an index, not a proof substitute."
+}

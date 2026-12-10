@@ -1,0 +1,70 @@
+{
+  "environment": {
+    "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.2.6",
+    "scipy": "1.16.0",
+    "matplotlib": "3.9.3"
+  },
+  "units": "All computations dimensionless, hbar set to 1 in checks only",
+  "precision": "IEEE binary64; quadrature epsabs=epsrel=1e-12",
+  "seed": 1729,
+  "checks": {
+    "interference_legend_geometry": {
+      "legend_bottom_px": 328.6116222666667,
+      "axes_top_px": 318.2843377777778,
+      "legend_outside_data": true
+    },
+    "rotation_unitarity_residual": 3.197625428141064e-16,
+    "coherent_00_probability": 1.8202353171583768e-33,
+    "intermediate_measurement_00_probability": 0.5000000000000002,
+    "mixed_norm_error": 0.0,
+    "mixed_inverse_residual": 3.7678426971877816e-17,
+    "delta_tests": [
+      {
+        "epsilon": 0.1,
+        "test": "exp(-x*x)",
+        "regularized_pairing": 0.8451542547285166,
+        "analytic_pairing": 0.8451542547285166,
+        "absolute_residual": 0.0,
+        "quadrature_error_estimate": 1.4140407774005892e-13
+      },
+      {
+        "epsilon": 0.01,
+        "test": "exp(-x*x)",
+        "regularized_pairing": 0.9805806756909203,
+        "analytic_pairing": 0.9805806756909201,
+        "absolute_residual": 2.220446049250313e-16,
+        "quadrature_error_estimate": 1.0616367061913488e-13
+      },
+      {
+        "epsilon": 0.001,
+        "test": "exp(-x*x)",
+        "regularized_pairing": 0.998005980069749,
+        "analytic_pairing": 0.998005980069749,
+        "absolute_residual": 0.0,
+        "quadrature_error_estimate": 1.1303397480659589e-13
+      }
+    ],
+    "finite_fourier_unitarity": 4.97737241512571e-16,
+    "clock_shift_residual": 2.0014830212433605e-16
+  },
+  "figures": {
+    "ch17-interference.svg": {
+      "sha256": "1a5abed462b2866f7af0c8086160a656bc17644fd91a978042429137ca5e30c5",
+      "file_bytes": 17748,
+      "domain": "angle/pi in [0,1]",
+      "definition": "equation (17.1)",
+      "construction": "Matplotlib vector plot; not empirical data",
+      "visual_inspection": "Separate author inspection required"
+    },
+    "ch17-ordered.svg": {
+      "sha256": "fd8f9ab972897b256487c39ecae070b09e28e3a1a9635e147fb6e82f87f67401",
+      "file_bytes": 21073,
+      "domain": "m=0,...,12",
+      "definition": "equation (17.32), squared norm",
+      "construction": "Matplotlib vector plot; not empirical data",
+      "visual_inspection": "Separate author inspection required"
+    }
+  }
+}

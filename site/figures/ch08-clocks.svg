@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 510" role="img">
+<title>Reunion paths and accumulated proper time</title>
+<rect width="100%" height="100%" fill="#11161c"/>
+<style>text{font-family:Georgia,serif;fill:#e8edf3;font-size:16px}.muted{fill:#b0bdcb}.small{font-size:14px}.heading{font-size:19px;font-weight:bold}</style>
+<text x="29.0000" y="32.0000" class="heading">Fixed reunion events, different elapsed clock times</text>
+<line x1="58.6000" y1="432.0000" x2="428.2000" y2="432.0000" stroke="#708697" stroke-width="1.4" stroke-dasharray=""/>
+<line x1="85.0000" y1="436.8000" x2="85.0000" y2="89.6000" stroke="#708697" stroke-width="1.4" stroke-dasharray=""/>
+<text x="52.0000" y="437.0000" class="small">0</text>
+<line x1="80.0000" y1="432.0000" x2="90.0000" y2="432.0000" stroke="#708697" stroke-width="1.4" stroke-dasharray=""/>
+<text x="52.0000" y="277.0000" class="small">5</text>
+<line x1="80.0000" y1="272.0000" x2="90.0000" y2="272.0000" stroke="#708697" stroke-width="1.4" stroke-dasharray=""/>
+<text x="52.0000" y="117.0000" class="small">10</text>
+<line x1="80.0000" y1="112.0000" x2="90.0000" y2="112.0000" stroke="#708697" stroke-width="1.4" stroke-dasharray=""/>
+<text x="169.0000" y="457.0000" class="small">1</text>
+<text x="257.0000" y="457.0000" class="small">2</text>
+<text x="345.0000" y="457.0000" class="small">3</text>
+<text x="37.0000" y="74.0000" class="small">ct (light-seconds)</text>
+<text x="189.0000" y="484.0000" class="small">x (light-seconds)</text>
+<polyline points="85.0000,432.0000 85.0000,112.0000" fill="none" stroke="#a9d8ef" stroke-width="4" stroke-dasharray=""/>
+<polyline points="85.0000,432.0000 349.0000,272.0000 85.0000,112.0000" fill="none" stroke="#dec48e" stroke-width="3" stroke-dasharray=""/>
+<circle cx="85.0000" cy="432.0000" r="4.5" fill="#dec48e"/>
+<text x="65.0000" y="456.0000" class="">O</text>
+<circle cx="349.0000" cy="272.0000" r="4.5" fill="#dec48e"/>
+<text x="321.0000" y="255.0000" class="">P = (3, 5)</text>
+<circle cx="85.0000" cy="112.0000" r="4.5" fill="#dec48e"/>
+<text x="98.0000" y="107.0000" class="">R</text>
+<text x="113.0000" y="250.0000" class="small" style="fill:#a9d8ef">Rest clock: 10 s</text>
+<text x="180.0000" y="398.0000" class="small" style="fill:#dec48e">Traveler: 4 s + 4 s</text>
+<line x1="562.0000" y1="432.0000" x2="887.5000" y2="432.0000" stroke="#708697" stroke-width="1.4" stroke-dasharray=""/>
+<line x1="562.0000" y1="432.0000" x2="562.0000" y2="106.5000" stroke="#708697" stroke-width="1.4" stroke-dasharray=""/>
+<text x="556.0000" y="457.0000" class="small">0</text>
+<text x="533.0000" y="437.0000" class="small">0</text>
+<text x="711.0000" y="457.0000" class="small">5</text>
+<text x="533.0000" y="282.0000" class="small">5</text>
+<text x="866.0000" y="457.0000" class="small">10</text>
+<text x="533.0000" y="127.0000" class="small">10</text>
+<polyline points="562.0000,432.0000 872.0000,122.0000" fill="none" stroke="#a9d8ef" stroke-width="2.6" stroke-dasharray=""/>
+<polyline points="562.0000,432.0000 872.0000,184.0000" fill="none" stroke="#dec48e" stroke-width="2.6" stroke-dasharray=""/>
+<text x="552.0000" y="73.0000" class="small">Accumulated proper time τ (s)</text>
+<text x="731.0000" y="484.0000" class="small">S time t (s)</text>
+<text x="763.5000" y="117.3500" class="small" style="fill:#a9d8ef">τ = t</text>
+<text x="760.4000" y="298.7000" class="small" style="fill:#dec48e">τ = 0.8t</text>
+</svg>

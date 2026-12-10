@@ -1,0 +1,74 @@
+{
+  "nonhermitian_counterexample_eigenvalues": [
+    0.25505102572168215,
+    0.7449489742783177
+  ],
+  "arbitrary_magnetic_representatives": [
+    {
+      "lengths": [
+        4
+      ],
+      "unitarity": 3.2727258999107884e-16,
+      "bond_transform_error": 8.855074329052485e-16,
+      "self_inverse_Q_classes": 1
+    },
+    {
+      "lengths": [
+        6
+      ],
+      "unitarity": 2.6505920978377184e-15,
+      "bond_transform_error": 3.398012255308027e-15,
+      "self_inverse_Q_classes": 0
+    },
+    {
+      "lengths": [
+        4,
+        4
+      ],
+      "unitarity": 2.023777442676327e-15,
+      "bond_transform_error": 6.0295915825524036e-15,
+      "self_inverse_Q_classes": 2
+    },
+    {
+      "lengths": [
+        4,
+        6
+      ],
+      "unitarity": 3.616860381262463e-15,
+      "bond_transform_error": 9.700591553048695e-15,
+      "self_inverse_Q_classes": 0
+    },
+    {
+      "lengths": [
+        4,
+        4,
+        4
+      ],
+      "unitarity": 5.553811302624523e-15,
+      "bond_transform_error": 2.239967672466586e-14,
+      "self_inverse_Q_classes": 4
+    }
+  ],
+  "distinct_channel_tensor_sign_residual": 0.0,
+  "A50_finite_denominator_contraction": [
+    {
+      "x": 0.0,
+      "residual": 3.8459253727671276e-16
+    },
+    {
+      "x": 0.2,
+      "residual": 3.597533769998862e-16
+    },
+    {
+      "x": 0.7,
+      "residual": 4.440892098500626e-16
+    },
+    {
+      "x": 1.0,
+      "residual": 4.440892098500626e-16
+    }
+  ],
+  "dimer_stable_identity_max": 5.551115123125783e-17,
+  "weight_count_pairs": 49,
+  "status": "All focused author checks passed; independent recheck still required"
+}

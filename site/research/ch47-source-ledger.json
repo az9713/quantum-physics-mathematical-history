@@ -1,0 +1,208 @@
+{
+  "chapter": "C47",
+  "status": "author draft frozen after bounded local checks; independent different-model mathematics/history reviews pending",
+  "claim_scope": "A conditional Dirac charge-quantization result for one U(1) test-charge sector, derived from patchwise wavefunction consistency; no monopole discovery claim.",
+  "sources": [
+    {
+      "id": "D31",
+      "authors": [
+        "P. A. M. Dirac"
+      ],
+      "original_title": "Quantised Singularities in the Electromagnetic Field",
+      "journal": "Proceedings of the Royal Society of London A",
+      "volume": "133",
+      "issue": "821",
+      "pages": "60-72",
+      "year": 1931,
+      "issue_date": "1931-09-01",
+      "received": "1931-05-29",
+      "doi": "10.1098/rspa.1931.0130",
+      "doi_url": "https://doi.org/10.1098/rspa.1931.0130",
+      "local_file": "book/research/ch47-dirac1931-mcgill-retypeset.pdf",
+      "local_sha256": "B378B6A2FC4838949C9FC9293A78F96EEA0C02CBB3E03F4EDA3633AB2537A02F",
+      "source_host": "McGill physics course public mirror",
+      "pdf_pages": 13,
+      "visual_inspection": "All 13 retypeset transcription page images inspected: ch47-dirac1931-transcription-page-01.png through -13.png. No original printed journal page images are present in this PDF.",
+      "specific_pages_used": {
+        "transcription p.1": "Title/byline and retypeset receipt date May 29; the original printed heading has a reproduced image in Vanhove lecture slides p.6 reading May 29; Westlake indexed OCR reads May 28, so receipt-day conflict is disclosed.",
+        "transcription pp.4-7": "Modern text for non-integrable phase and nodal argument. These modern page numbers are not asserted as original printed pagination.",
+        "printed p.66 (indexed text only)": "Westlake PDF text layer locates Weyl/Iwanenko-Fock references and §3 beginning; not image-inspected.",
+        "printed pp.66-68 (indexed text only)": "Westlake PDF text layer maps nodal-line derivation; p.68 gives pole-flux relation. Exact equation formula is not visually collated.",
+        "printed pp.71-72 (indexed text only)": "Conclusion locator from indexed text; not image-inspected."
+      },
+      "limitations": "Do not call the McGill PDF a scan/facsimile or its rendered pages original journal pages. Full original-page visual collation remains open. The one-day receipt-date discrepancy is retained.",
+      "source_version": "Modern retypeset transcription hosted by a McGill physics course; not an original journal-page facsimile.",
+      "access_attempts": [
+        "McGill public course PDF retrieved as transcription, HTTP 200.",
+        "Royal Society direct article PDF returned HTTP 403.",
+        "Westlake-hosted PDF direct request returned HTTP 403; web text index was accessible, no page images or local hash."
+      ]
+    },
+    {
+      "id": "D48",
+      "authors": [
+        "P. A. M. Dirac"
+      ],
+      "original_title": "The Theory of Magnetic Poles",
+      "journal": "Physical Review",
+      "volume": "74",
+      "issue": "7",
+      "pages": "817-830",
+      "year": 1948,
+      "issue_date": "1948-10-01",
+      "received": "1948-06-21",
+      "doi": "10.1103/PhysRev.74.817",
+      "doi_url": "https://doi.org/10.1103/PhysRev.74.817",
+      "local_file": "book/research/ch47-dirac1948.pdf",
+      "local_sha256": "4C523F8204758A05D7D87C48E008B526E05B4CF1497C87DA4A65EB87C245A364",
+      "source_host": "Public archive mirror at rusmagnet.ru",
+      "pdf_pages": 14,
+      "visual_inspection": "All 14 printed journal page images inspected locally (page renders 01-14); detailed transcription checked against pages 817, 828-830.",
+      "specific_pages_used": {
+        "817": "Title, affiliation, receipt date, abstract and first quantum condition.",
+        "818-819": "Classical field and particle equations.",
+        "819-821": "String sheets and electromagnetic potentials.",
+        "821-823": "Action principle.",
+        "824": "Hamiltonian formulation.",
+        "827-829": "Quantization, unit charge/pole condition, and string-deformation phase condition (equations 72-76); c=1 note at equation 73 was visually checked.",
+        "830": "Discussion and remaining self-field difficulty."
+      },
+      "limitations": "Publisher PDF endpoint returned HTTP 403. The public mirror was used without access-control circumvention; source scans are not embedded in the chapter."
+    },
+    {
+      "id": "WY75",
+      "authors": [
+        "Tai Tsun Wu",
+        "Chen Ning Yang"
+      ],
+      "original_title": "Concept of Nonintegrable Phase Factors and Global Formulation of Gauge Fields",
+      "journal": "Physical Review D",
+      "volume": "12",
+      "issue": "12",
+      "pages": "3845-3857",
+      "year": 1975,
+      "issue_date": "1975-12-15",
+      "received": "1975-09-08",
+      "doi": "10.1103/PhysRevD.12.3845",
+      "doi_url": "https://doi.org/10.1103/PhysRevD.12.3845",
+      "publisher_record": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.12.3845",
+      "local_file": null,
+      "local_sha256": null,
+      "publisher_access": "Metadata and abstract available; APS full-content view requires authorization. Direct PDF request returned HTTP 403.",
+      "web_index_access": "Search indexed a third-party hosted PDF with extracted page text. The page-image PDF could not be retrieved locally; this text extraction was not treated as visual inspection or as evidence for detailed equation transcription.",
+      "visual_inspection": "No original page images inspected; no local PDF or hash.",
+      "claims_used": "Coauthors, title, journal metadata, receipt/publication dates and publisher-abstract summary that the work examines the monopole globally through phase factors and identifies non-Abelian generalization with principal-bundle connections.",
+      "limitations": "No page-specific interior claim or equation number is attributed to the 1975 paper. Modern patch and transition arguments in the chapter are independently derived."
+    },
+    {
+      "id": "WY76A",
+      "authors": [
+        "Tai Tsun Wu",
+        "Chen Ning Yang"
+      ],
+      "original_title": "Dirac monopole without strings: Monopole harmonics",
+      "journal": "Nuclear Physics B",
+      "volume": "107",
+      "issue": "3",
+      "pages": "365-380",
+      "year": 1976,
+      "received": "1976-02-17",
+      "issue_date": "1976-05-17",
+      "doi": "10.1016/0550-3213(76)90143-7",
+      "doi_url": "https://doi.org/10.1016/0550-3213(76)90143-7",
+      "publisher_record": "https://www.sciencedirect.com/science/article/pii/0550321376901437",
+      "local_file": null,
+      "local_sha256": null,
+      "publisher_metadata": "Publisher record/search indexing gives authors, title, issue, pages and date; indexed article text gives receipt date.",
+      "access_attempts": [
+        "Westlake-hosted public PDF text index accessible through search/open extraction.",
+        "Direct public PDF retrieval returned HTTP 403."
+      ],
+      "visual_inspection": "No original page images inspected; no local PDF or hash.",
+      "claims_used": "Bibliographic trail and abstract/index-level distinction that this separate paper treats wavefunctions as sections and angular-momentum eigensections as monopole harmonics. No page-specific equation claim.",
+      "limitations": "Text-layer/index output is not a page-image inspection. Full original-page access remains open."
+    },
+    {
+      "id": "WY76B",
+      "authors": [
+        "Tai Tsun Wu",
+        "Chen Ning Yang"
+      ],
+      "original_title": "Dirac's monopole without strings: Classical Lagrangian theory",
+      "journal": "Physical Review D",
+      "volume": "14",
+      "issue": "2",
+      "pages": "437-445",
+      "year": 1976,
+      "received": "1976-03-16",
+      "issue_date": "1976-07-15",
+      "doi": "10.1103/PhysRevD.14.437",
+      "doi_url": "https://doi.org/10.1103/PhysRevD.14.437",
+      "publisher_record": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.14.437",
+      "local_file": null,
+      "local_sha256": null,
+      "publisher_access": "APS metadata and abstract available; article full text shows authorization required.",
+      "visual_inspection": "No original interior pages inspected; no local PDF or hash.",
+      "claims_used": "Separate 1976 bibliographic trail; abstract-level note that it treats classical action dynamics without strings.",
+      "limitations": "No detailed formula or page-specific equation claim; this is distinct from the 1975 paper and the 1976 monopole-harmonics paper."
+    }
+  ],
+  "equation_sources": {
+    "D31_indexed_text_pages_66-68": "Historical nonintegrable phase/nodal-line argument, page locators text-layer only, formula not image-collated.",
+    "D48_pages_828-829_equations_72-76": "Historical string-deformation/action phase quantization; printed equation 73 uses c=1.",
+    "WY75_abstract_only": "Global phase factors, monopole and principal-bundle framing; no detailed formula attribution.",
+    "WY76A_metadata_and_index": "Separate monopole-harmonics paper; no page-image or equation attribution.",
+    "WY76B_APS_abstract_only": "Separate classical Lagrangian paper; no interior-page attribution."
+  },
+  "chapter_modern_derivations": [
+    "Two-patch potentials and their curvature",
+    "Overlap phase and integer winding",
+    "Line-bundle gluing and curvature integral",
+    "Holonomy consistency",
+    "Charge-monopole conserved angular momentum operator identities",
+    "Necessary representation-weight selection rule only; no full monopole-harmonic basis/spectrum claim"
+  ],
+  "reuse_note": "Primary scans are retained as research evidence only and are not embedded in the reader-facing HTML.",
+  "source_claim_map": {
+    "historical metadata and publication details": [
+      "D31",
+      "D48",
+      "WY75",
+      "WY76A",
+      "WY76B"
+    ],
+    "original page-image inspected technical claims": [
+      "D48 printed pp. 817-830"
+    ],
+    "transcription-only claims": [
+      "D31 McGill retypeset text; no original page images"
+    ],
+    "indexed-text-only locators": [
+      "D31 printed pp. 66-68",
+      "WY76A article/index text"
+    ],
+    "abstract/metadata-only claims": [
+      "WY75",
+      "WY76B"
+    ],
+    "personal relationship claims": []
+  },
+  "figure": {
+    "file": "book/figures/ch47-patches.svg",
+    "sha256": "83811A6DBBCB059BFEB06F406C35059D2D182FEDFA0C638161EADD2530C29593",
+    "data": "book/research/ch47-figure-data.json",
+    "data_sha256": "61EE51BF04291982052116A0B31F503BEFC9A245D35C98C62C96D320513DE5A0",
+    "generator": "book/code/ch47_figure.py",
+    "generator_sha256": "B4B125CEB7E261CDD2F491DC23F924113F553A44E8D01EA336A12A66EA96BD86",
+    "definition": "Two-patch schematic plus t(phi)=exp(i n phi), with n=1; 361 unit-circle samples from 0 to 2pi, exact formulas in C47 equations 47.6-47.11; Gaussian units; no empirical data.",
+    "numerical_output": {
+      "sample_count": 361,
+      "max_unit_circle_radius_error": 1.1102230246251565e-16,
+      "closed_loop_endpoint_gap": 2.4492935982947064e-16,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    "visual_inspection": "SVG rendered and inspected at 1440 and 390 CSS-pixel viewports; at 390 the 680px-wide figure is locally horizontally scrollable so labels retain scale; the figure caption states that the equatorial band is only a selected part of the full overlap.",
+    "limitations": "Schematic, no scale claim; figure geometry illustrates the formula, it does not prove it."
+  }
+}

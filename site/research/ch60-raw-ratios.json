@@ -1,0 +1,20 @@
+{
+  "model": "independent Poisson count ratio, first-order delta method; raw counts only",
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "runs": [
+    {
+      "run": "neutrino",
+      "candidates": 102,
+      "charged_events": 428,
+      "ratio": 0.2383177570093458,
+      "delta_standard_error": 0.026258648344616706
+    },
+    {
+      "run": "antineutrino",
+      "candidates": 64,
+      "charged_events": 148,
+      "ratio": 0.43243243243243246,
+      "delta_standard_error": 0.06469419963618563
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+"""C32 ledgers from saved manuscript/assets; never edits chapter prose or review files."""
+from pathlib import Path
+import re,json,hashlib,fitz
+ROOT=Path(__file__).resolve().parents[1]
+chapter=ROOT/'chapters/ch32.html'
+source=chapter.read_text(encoding='utf-8')
+sha=hashlib.sha256(chapter.read_bytes()).hexdigest()
+def save(name,value):
+ (ROOT/'research'/('ch32-'+name+'.json')).write_text(json.dumps(value,indent=2,ensure_ascii=False),encoding='utf-8')
+ledger=json.loads((ROOT/'research/ch32-sources.json').read_text(encoding='utf-8-sig'))
+ledger['status']='Author source collation frozen for bounded review; substantive access/corpus obligations remain open'
+ledger['manuscript_sha256']=sha
+ledger['missing_core_originals']=['Anderson1970 poor-man scaling full six original pages','Wilson1975 complete original, especially VII–IX and documentary trail','Yuval–Anderson1970 PRB1,1522–1528 full original','Anderson1967 PRL18,1049–1051 full original','Anderson1967 PR164,352–359 full original','BasicNotions scaling reprint errata texts, not just contents','Complete precursor/competing infrared original and corrections trail']
+ledger['metadata_only']=[{'id':'yuvalanderson1970','doi':'10.1103/PhysRevB.1.1522','authors':['G. Yuval','P. W. Anderson'],'title':'Exact Results for the Kondo Problem: One-Body Theory and Extension to Finite Temperature','pages':'1522–1528','received':'1969-09-23','issue':'1970-02-15','source':'https://journals.aps.org/prb/abstract/10.1103/PhysRevB.1.1522','original_images_viewed':[]},{'id':'wilson1975','doi':'10.1103/RevModPhys.47.773','authors':['Kenneth G. Wilson'],'title':'The renormalization group: Critical phenomena and the Kondo problem','pages':'773–840','issue':'1975-10-01','source':'https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.47.773','original_images_viewed':[]},{'id':'anderson1970','doi':'10.1088/0022-3719/3/12/008','authors':['P. W. Anderson'],'title':"A poor man's derivation of scaling laws for the Kondo problem",'journal':'Journal of Physics C: Solid State Physics3(12)','pages':'2436–2441','original_images_viewed':[]},{'id':'orthogonality1967','doi':'10.1103/PhysRevLett.18.1049','received':'1967-03-27','issue':'1967-06-12','original_images_viewed':[]},{'id':'anderson1967ground','doi':'10.1103/PhysRev.164.352','received':'1967-07-21','issue':'1967-12-10','original_images_viewed':[]}]
+preview=ROOT/'research/ch32-source-basicnotions-preview.pdf'
+ledger['reprint_preview']={'path':str(preview.relative_to(ROOT)),'url':'https://api.pageplace.de/preview/DT0400.9780429962660_A35154996/preview-9780429962660_A35154996.pdf','sha256':hashlib.sha256(preview.read_bytes()).hexdigest(),'pdf_pages':57,'actual_page_images_viewed_one_based':[5,12],'identification':'Accessed CRC2018 reprint preview; copyright page states first published1984 by Westview Press; contentsxi has Errata labels. Actual correction texts not included/read.'}
+ledger['literal_source_discrepancies']=[{'source':'Anderson1961p51','detail':'Printed57 level-sum heat and58 factor distinguished from stationary physical HF double-counting subtraction. Printed59 rho_d differs from normalized22 and dimensions. No cause/erratum/novelty inferred.'},{'source':'Anderson1961p47','detail':'Printed n_up=.822,n_down=.178,m=.644 retained; exact selected HF root .823936920554/.176063079446/.647873841108 shown separately.'},{'source':'AYH1970p4473','detail':'Source explicitly states divide A11–A13 by(2−epsilon_0) after physical-cutoff match; subscript0 preserved.'},{'source':'SW1966p492','detail':'Bare10b potential combines +Jold/4 after nd1; modern coefficientW=(Asum+Bsum)/4, not bareWold alone.'}]
+ledger['checkpoint_correction']='Old checkpoint mention of Bailyn as Kondo1964p49 precursor was erroneous and is not in manuscript/reference attribution. Actual reference page inspected; no Bailyn attribution retained.'
+for record in ledger['records']:
+ path=ROOT.parent/record['file'].replace('\\','/')
+ assert path.exists(),path
+ assert hashlib.sha256(path.read_bytes()).hexdigest()==record['sha256']
+ record['actual_pdf_page_count']=len(fitz.open(path))
+save('sources',ledger)
+
+results=[('finite-model','32.1–3','Exact bounded finite CAR/model/atomic spin and charge gaps'),('finite-resolvent','32.4–9','Exact finite star poles, dark degeneracies, positive weights, normalization/moments; M0 edge'),('flat-band-spectrum','32.10–16','Fixed-resolution weak measure limit, finite-band continuum plus two atoms, contour normalization, controlled wide-band limit'),('hartree-fock','32.17–19','Selected HF approximation: fixed points/bifurcation, response, stationary thermodynamics and two-orbital density model. Not exact interacting phase diagram.'),('sw-operator-theorem','32.20–25','Finite bounded SW generator, ordered virtual products/Fierz J/W/scalar, BCH norm remainder, denominator replacement and separately assumed global spectral gap'),('local-anderson-check','32.26–27','Exact finite Ntot2 spectrum and controlled gap/ionic probability'),('finite-singlet-theorem','32.28','Finite strong-exchange unique singlet under unique gapped rest state; no vanishing-gap metal conclusion'),('kondo-logarithm','32.29–35','Exact ordered spin algebra and actual selected second-order integrals, finite shell inverse remainder; original free-electron integral'),('thermal-transport','32.36–40','Controlled selected tanh kernel, formal transport leading log with explicit kinetic hypotheses, independent phenomenological T5 minimum'),('isotropic-flow','32.41–43','Exact solution of retained weak-coupling ODE, explicit stopping, scale convention; no strong-coupling continuation'),('anisotropic-flow','32.44','All retained anisotropic ODE branches and invariant'),('flow-remainder','32.45','Conditional higher-order scalar beta remainder bound; hypothesis not claimed for full coupled physical RG'),('twisted-sea-theorem','32.46–48','Exact spinless ring determinant, sine product proof, positive asymptotic constant and explicit finite-N bound; geometry/edge/amplitude conventions'),('fermion-trace-theorem','32.49–50','Finite exterior-power determinant trace, absolutely convergent alternating history and insertion derivatives'),('long-time-kernel','32.51–53','Exact selected flat free kernels, contour thermal integral, explicit cutoff error'),('gaussian-gas','32.54','Selected Gaussian regularized log gas and separated-vertex bound; not full longitudinal fermion asymptotic equivalence'),('log-discretization-theorem','32.55–57','Step-bath weights, finite-resolution resolvent and fixed-particle error; continuum requires q→1 as well as bin count'),('lanczos-theorem','32.58','Exact finite cyclic chain/CAR unitary conversion'),('truncation-theorem','32.59','One finite kept/discarded minmax and residual/overlap theorem; no automatic iterated continuum accuracy')]
+save('results',{'author_only':True,'independent_acceptance':'Not claimed','manuscript_sha256':sha,'results':[{'anchor':a,'equations':e,'status':d} for a,e,d in results]})
+equations=[]
+equation_source=re.sub(r'<script\b[^>]*>.*?</script>', '', source, flags=re.S)
+for m in re.finditer(r'\\\[(.*?)\\\]',equation_source,re.S):
+ tag=re.search(r'\\tag\{32\.(\d+)\}',m[1])
+ if tag is None:continue
+ previous=re.findall(r'id="([^"]+)"',equation_source[:m.start()])
+ equations.append({'number':'32.'+tag[1],'anchor':previous[-1] if previous else None,'tex':m[1][:tag.start()].strip(),'status':'Meaning and assumptions in actual adjoining manuscript; author reconstruction unless explicitly historical'})
+assert len(equations)==59
+save('equations',{'manuscript_sha256':sha,'equations':equations})
+save('notation',{'manuscript_sha256':sha,'controlling_anchor':'notation','conventions':{'spin':'dimensionless S,s=Pauli/2; positive J AF','DOS':'rho per spin per original local channel, held fixed under shell elimination','beta':'g=rho J, dg/dell=g²; j=J/2 gives d(rho j)/dell=2(rho j)²','resistivity':'varrho distinct from DOSrho','time':'physical real time useshbar; imaginary time in32.12 has inverse-energy units','resolution':'eta imposed, distinct from continuumGamma','orthogonality':'F_N amplitude, squared exponentdoubles; spinless ring/twoedges'}})
+figures=[]
+for number,name in enumerate(['spectral','hf','local','scaling','orthogonality','chain'],1):
+ files=[]
+ for ext in ['svg','png']:
+  path=ROOT/f'figures/ch32-{name}.{ext}'
+  files.append({'file':str(path.relative_to(ROOT)),'sha256':hashlib.sha256(path.read_bytes()).hexdigest(),'bytes':path.stat().st_size})
+ figures.append({'number':f'32.{number}','anchor':'fig-'+name,'files':files,'input_record':'ch32-figure-data.json#'+name,'actual_visual_inspection':'FinalPNG and actualChromeSVG rendering inspected; axes/units/normalization/geometric scope checked','data_kind':'Computed declared model, no measured dataset'})
+save('figures',{'manuscript_sha256':sha,'entry_point':'book/code/ch32_more_figures.py','also_executes':'book/code/ch32_figures.py','figures':figures,'source_document_reuse':'Original page scans linked as provenance, not embedded or represented as permission to republish archival images'})
+remaining={'manuscript_sha256':sha,'full_corpus_complete':False,'items':[{'id':'source-access','owner':'C32 author, coordinated with root source support','status':'OPEN','task':ledger['missing_core_originals']},{'id':'thermodynamic-Kondo','owner':'C32 scope record; broader mathematical treatment requires separate theorem','status':'NOT CLAIMED','task':'No proof of general interacting thermodynamic Kondo screening, full UV-matched phase determinant, or uniform iterativeNRG error is asserted. Finite/local/selected continuum theorems remain as stated.'},{'id':'independent-review','owner':'Root assigns independent reviewers','status':'PENDING FINAL FROZEN-HASH VERDICTS','task':'Different-model mathematics and history reviews; author does not self accept.'},{'id':'wider-Anderson','owner':'Root corpus/life coordination; C31/C33 actual chapter authors','status':'SEPARATE ASSIGNED BOOK OBLIGATIONS','task':'Superexchange/localization and a complete life portrait are not claimed discharged by this impurity chapter.'}]}
+save('remaining-obligations',remaining)
+manifest=[]
+for pattern in ['code/ch32*.py','figures/ch32*.svg','figures/ch32*.png']:
+ for path in sorted(ROOT.glob(pattern)):
+  if 'review' in path.name:continue
+  manifest.append({'path':str(path.relative_to(ROOT)),'sha256':hashlib.sha256(path.read_bytes()).hexdigest()})
+save('author-freeze',{'manuscript_sha256':sha,'status':'Author freeze for bounded independent reviews; source/corpus obligations open','chapter_bytes':chapter.stat().st_size,'numbered_equations':59,'solutions':9,'figures':6,'independent_acceptance':'Not claimed','assets':manifest})
+print(json.dumps({'author_frozen_sha256':sha,'equations':59,'solutions':9,'figures':6,'source_images_fully_inspected_originals':42,'source_obligations_open':True}))

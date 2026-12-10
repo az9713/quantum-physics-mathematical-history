@@ -1,0 +1,14 @@
+{
+  "domain": "-0.98<=omega*r<=0.98; endpoints omitted",
+  "grid_points": 401,
+  "checks": {
+    "energy_cumulative_at_zero": 0.5,
+    "angular_cumulative_at_zero": 0.5,
+    "density_at_zero": 1.0
+  },
+  "python": "3.13.5",
+  "numpy": "2.2.6",
+  "matplotlib": "3.9.3",
+  "svg_sha256": "a1b4274d3e12055badcb7f79cb6333cfe11ab075906a70d4265132ac0c7adcca",
+  "csv_sha256": "1db937f4661bd3e823ae758840aaa36c7ea9a61c4a4d715febe3928a7f034dbf"
+}

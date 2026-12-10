@@ -1,0 +1,51 @@
+{
+  "chapter": "C49",
+  "status": "open until independent reviews and source access close",
+  "obligations": [
+    {
+      "id": "review-math",
+      "scope": "Independent different-model reconstruction of parity representations, current transformations, interference cancellation, angular model, response estimator and all five solutions",
+      "status": "bounded independent review passed at f33d383e52f05372dbd7a35afb5bd99263b511a40930ca7e06cdabec849e5e5b; LY57 page-image limitation remains explicit"
+    },
+    {
+      "id": "review-history",
+      "scope": "Independent date, citation, documentary relationship, theta-tau framing, and claim-strength review",
+      "status": "bounded independent review passed at f33d383e52f05372dbd7a35afb5bd99263b511a40930ca7e06cdabec849e5e5b; LY57 page-image limitation remains explicit"
+    },
+    {
+      "id": "Dalitz1953-source",
+      "scope": "Direct image inspection of cited Dalitz pages if access can be obtained; otherwise retain explicit source limitation and do not attribute technical details",
+      "status": "open; publisher full-text returned 403"
+    },
+    {
+      "id": "Fabri1954-source",
+      "scope": "Direct image inspection of cited Fabri pages if access can be obtained; otherwise retain explicit source limitation and do not attribute technical details",
+      "status": "open; direct publisher endpoint returned security HTML, not a PDF"
+    },
+    {
+      "id": "Wu1957-interface",
+      "scope": "C50 owner inspects Wu et al. page images and reconstructs apparatus, measurement, uncertainty and result",
+      "status": "assigned to C50; this chapter only links the interface"
+    },
+    {
+      "id": "relationship-history",
+      "scope": "Do not state later Lee-Yang rupture, credit dispute, motives or priority as settled unless identified firsthand records and independent corroboration are inspected",
+      "status": "active restraint"
+    },
+    {
+      "id": "print-and-responsive",
+      "scope": "Run desktop/mobile MathJax, overflow, local-link, print all-solutions inclusion and original disclosure-state restoration checks on frozen bytes",
+      "status": "passed at f33d383e52f05372dbd7a35afb5bd99263b511a40930ca7e06cdabec849e5e5b including A4 print and 390px mobile figure"
+    },
+    {
+      "id": "LY57-page-images",
+      "scope": "Visually inspect and collate original Lee–Yang 1957 pp. 1671–1675 to verify mass/helicity sign conventions, alternative neutron beta assignments and p.1672 footnote numbering.",
+      "status": "open; indexed text only; direct retrieval timed out"
+    },
+    {
+      "id": "independent-review",
+      "scope": "Different-model math and documentary/history review of full C49 draft, including Eq. 49.15, parity inference, original-source limits and historical transitions.",
+      "status": "bounded independent review passed at f33d383e52f05372dbd7a35afb5bd99263b511a40930ca7e06cdabec849e5e5b; LY57 page-image limitation remains explicit"
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "sha256": "d05ef234eb06f2fb86f77e858e810139fc283998f1734319743baff96c48019f",
+  "status": "predecessor; source identity defects require repair",
+  "claims": [
+    {
+      "id": "HP01",
+      "current_text": "Caltech identifies him professionally as H. David Politzer; its directory gives the fuller form Hugh D. (David) Politzer, and a 2004 institutional announcement calls him Hugh David Politzer. Caltech’s 2004 announcement says he was a native of New York City; the Royal Swedish Academy’s prize notice gives his birth year as 1949. Neither source gives a birth day, which this account does not supply. [Caltech directory] [Caltech, 2004]",
+      "mapped_sources": [
+        "directory",
+        "caltech-2004",
+        "nobel-academy"
+      ],
+      "scope": "Institutional identity records identify same theoretical physicist; Academy gives birth year only.",
+      "limits": "No birth day asserted; no namesake source used."
+    },
+    {
+      "id": "HP02",
+      "current_text": "A 2004 Caltech Magazine profile describes the 1973 article as Politzer’s first publication. That retrospective places his result in the context of the parallel Gross–Wilczek work, but the original paper—not the magazine story—is the evidence used here for what the calculation established. [Douglas L. Smith, Caltech Magazine, 2004] [Politzer, 1973]",
+      "mapped_sources": [
+        "nobel-lecture"
+      ],
+      "scope": "Politzer’s postscript description of parents and curiosity encouragement.",
+      "limits": "Retrospective; no parents named; no migration dates or family archive."
+    },
+    {
+      "id": "HP03",
+      "current_text": "The Bronx High School of Science identifies Politzer as an alumnus of its 1966 class. In a later recollection quoted by the American Physical Society, he said the 1966 transit strike did not keep Bronx Science students away: they walked, bicycled, or hitchhiked to school. This is a retrospective anecdote, not a contemporaneous attendance record. [Bronx Science alumni record] [American Physical Society, Bronx Science history]",
+      "mapped_sources": [
+        "nobel-lecture",
+        "bronx",
+        "aps-bronx"
+      ],
+      "scope": "School class record and Politzer’s later public-school recollection.",
+      "limits": "Transit-strike detail is a 2010 quotation, not contemporary diary."
+    },
+    {
+      "id": "HP04",
+      "current_text": "A different kind of early learning took place in the school workshop. On his personal website, Politzer writes that he built his first banjo at fifteen, using school hand tools, a lathe, and a bandsaw; he made some brass fittings himself, while a family friend nickel-plated them. His later dated entries describe repair, restoration, instrument design, and experiments with sound. The website is his own curated account, not an exhaustive record of his leisure or family life. [Politzer, personal website]",
+      "mapped_sources": [
+        "personal-site"
+      ],
+      "scope": "First-person dated entry says built first instrument at age 15 using school shop tools.",
+      "limits": "Self-curated website; no inference about motive or total leisure life."
+    },
+    {
+      "id": "HP05",
+      "current_text": "Politzer earned a bachelor’s degree at the University of Michigan in 1969 and a Harvard Ph.D. in 1974. Harvard’s physics thesis register lists his dissertation, Asymptotic Freedom: An Approach to Strong Interactions , and names Sidney Coleman as adviser. These records establish a formal training path; they do not tell us what the student-teacher relationship felt like from both sides. [Caltech directory] [Harvard thesis register]",
+      "mapped_sources": [
+        "directory",
+        "nobel-academy",
+        "harvard-theses"
+      ],
+      "scope": "Institutional degree records and Harvard thesis title/adviser register.",
+      "limits": "Thesis itself not read."
+    },
+    {
+      "id": "HP06",
+      "current_text": "In his Nobel lecture, Politzer recalled traveling with fellow graduate student Erick Weinberg to hear their teacher Sidney Coleman speak at a conference in Hoboken. He dated the trip tentatively—“I think it was 1970”—and described asking Weinberg about Yang–Mills theory during the drive. He called Weinberg “a friend and something of a mentor,” a year ahead of him. The scene is a vivid account of how one question entered his research, but the tentative date and retrospective setting matter. [Politzer, Nobel lecture]",
+      "mapped_sources": [
+        "nobel-lecture"
+      ],
+      "scope": "2004 first-person recollection describes trip and calls Weinberg a friend/mentor.",
+      "limits": "Date qualified by Politzer as 'I think it was 1970'; no travel/conference records checked."
+    },
+    {
+      "id": "HP07",
+      "current_text": "Politzer said he “tagged along” with Coleman and Weinberg’s work on spontaneous symmetry breaking, while later asking what changed if a theory had no elementary scalar fields. His Nobel lecture says that question occupied him and Coleman for months; after Coleman left Harvard on sabbatical, Politzer sought a project he could pursue independently. The 1973 article itself thanks Coleman for insights and advice and Weinberg especially for help with computations. That combination documents advice and intellectual exchange, while the sole-author byline preserves the paper’s authorship accurately. [Politzer, Nobel lecture] [Politzer, 1973, p. 1348]",
+      "mapped_sources": [
+        "nobel-lecture",
+        "politzer-paper"
+      ],
+      "scope": "Retrospective account plus original p. 1348 thanks/advice/computation acknowledgment.",
+      "limits": "Not coauthorship on 1973 paper; private exchange not independently corroborated."
+    },
+    {
+      "id": "HP08",
+      "current_text": "The original article, “Reliable Perturbative Results for Strong Interactions?,” appeared under Politzer’s sole byline in Physical Review Letters 30, 1346–1349 (1973). The Caltech-hosted copy records receipt on 3 May; the issue is dated 25 June. The title’s question mark is apt: on inspected pp. 1346–1349, the paper derives weak-coupling behavior for deep-Euclidean Green functions in a broad class of Yang–Mills theories, then explicitly warns that perturbation theory does not determine the symmetric theory’s mass-shell spectrum or low-energy dynamics. To connect the asymptotic functions to a physically broken theory, Politzer makes a hypothesis of dynamical symmetry breaking; he does not prove that hypothesis there. [Politzer, 1973, pp. 1346–1349]",
+      "mapped_sources": [
+        "politzer-paper"
+      ],
+      "scope": "All printed pages 1346–1349 visually inspected; exact text and caveats transcribed.",
+      "limits": "Does not prove dynamical symmetry breaking, confinement, mass gap, or low-energy spectrum."
+    },
+    {
+      "id": "HP09",
+      "current_text": "The nearby Gross–Wilczek letter was a separate paper, with a different byline and institutional setting. The publisher’s record for that letter lists a note citing “H. D. Politzer private communication” and Politzer’s paper; in the other direction, his p. 1349 cites their preceding letter. These records document distinct papers and at least one named private communication, but they do not reveal its content. In 2004, Politzer recalled completing his own beta-function calculation, telephoning Coleman, and being told that Gross and Wilczek had found the opposite sign; he says Coleman later told him that the Princeton group had corrected a mistake and submitted its paper. He also says the crucial conversations survive as “folklore” in variant versions, with no relevant printed record. The telephone sequence remains Politzer’s qualified memory, not a settled priority transcript. [Politzer, 1973, p. 1349] [Gross and Wilczek, 1973] [Politzer, Nobel lecture]",
+      "mapped_sources": [
+        "politzer-paper",
+        "gw-paper",
+        "nobel-lecture"
+      ],
+      "scope": "Separate bylines and p.1349 reference; Politzer’s 2004 memory states its own uncertainty.",
+      "limits": "Telephone/story sequence is retrospective folklore by his account, not established fact."
+    },
+    {
+      "id": "HP10",
+      "current_text": "Politzer used the Nobel lecture to resist a tidy “three people, one minus sign” account. He described asymptotic freedom as a result made possible by a broader community across years and countries, and warned that retrospective memory can differ among honest participants and shift over time. He said he had assembled relevant personal episodes from memory in October and November 2004 and had not sought out the corresponding printed references. The lecture is valuable evidence for how he understood attribution, and also states its own limits. [Politzer, Nobel lecture and postscript]",
+      "mapped_sources": [
+        "nobel-lecture"
+      ],
+      "scope": "Full lecture and postscript explicitly discuss community, memory and attribution limits.",
+      "limits": "Participant statement; not a neutral ruling on historical priority."
+    },
+    {
+      "id": "HP11",
+      "current_text": "In summer 1974, Politzer and Thomas Appelquist worked on how asymptotic freedom would shape a hypothetical heavy charm quark. The Aspen Center for Physics’ later institutional history places their collaboration at Aspen; Politzer’s Nobel lecture recalls crossing paths there with Ken Wilson, who pointed to charm as an explanation for an electron–positron cross-section feature. Appelquist and Politzer predicted narrow near-threshold states and a broader enhancement. Their short paper was received on 19 November 1974 and published on 6 January 1975—after the November announcements of the J/ψ—so the publication date must not be mistaken for a pre-discovery prediction date. [Aspen Center history] [Politzer, Nobel lecture] [Appelquist and Politzer, 1975]",
+      "mapped_sources": [
+        "aspen",
+        "nobel-lecture",
+        "appelquist-prl",
+        "physicstoday"
+      ],
+      "scope": "Center history, first-person retrospective, APS abstract/date, contemporary secondary chronology.",
+      "limits": "The short paper appeared after J/psi announcement; no pre-discovery paper date implied."
+    },
+    {
+      "id": "HP12",
+      "current_text": "Politzer separates two delays in his Nobel lecture. Before the November 1974 discovery, he says his own conservatism led him to underweight Appelquist’s argument and to postpone submitting work he now thought could have been sent in September; he calls this a mistake and offers a “public apology.” After the discovery, they hurriedly submitted a short account, then encountered an editor’s objection to “charmonium” in the title, which Politzer says delayed publication. The journal record dates receipt to 19 November 1974 and publication to 6 January 1975. The full paper was not read here, so the account of submission and the naming dispute remains Politzer’s retrospective; no claim is made that the published letter acknowledged the discoveries. [Politzer, Nobel lecture] [Appelquist and Politzer, 1975]",
+      "mapped_sources": [
+        "nobel-lecture",
+        "appelquist-prl"
+      ],
+      "scope": "Politzer’s first-person public apology plus original paper metadata/abstract.",
+      "limits": "Retrospective account of each collaborator’s judgment; full article not read."
+    },
+    {
+      "id": "HP13",
+      "current_text": "Another early collaboration joined Politzer with Howard Georgi on electroproduction in an asymptotically free theory. The Caltech repository’s public record lists the two authors, publication date, abstract, and a note that Appelquist advised and encouraged the work from the beginning; it also records an error flagged by Zee and Appelquist in an earlier version. These details show an evolving group of collaborators and critics, not a solitary chain of discoveries. The full article’s technical derivation is outside this portrait’s scope. [Georgi and Politzer, 1974]",
+      "mapped_sources": [
+        "georgi-paper",
+        "nobel-lecture"
+      ],
+      "scope": "Official repository coauthor record, abstract and acknowledgment; lecture later describes collaboration.",
+      "limits": "Full technical article not reconstructed."
+    },
+    {
+      "id": "HP14",
+      "current_text": "After the Ph.D., Politzer joined Caltech as a visiting associate in 1975–76; the directory lists him as associate professor in 1977–79, professor from 1979, and Richard Chace Tolman Professor from 2004 onward. Harvard’s Society of Fellows roster also lists him as a Junior Fellow from 1974 to 1977, overlapping the Caltech visiting appointment. He served as the Physics Department’s executive officer from 1986 to 1988. These are institutional summaries, not personnel files, and the overlap alone does not establish a move date. [Caltech directory] [Caltech faculty profile] [Harvard Society of Fellows roster]",
+      "mapped_sources": [
+        "directory",
+        "caltech-2004"
+      ],
+      "scope": "Current Caltech directory’s appointment sequence.",
+      "limits": "No personnel files; 1976 not otherwise characterized."
+    },
+    {
+      "id": "HP15",
+      "current_text": "Caltech’s 2004 announcement recounts an unexpected acting role: filmmaker Roland Joffé recruited Politzer to play physicist Robert Serber in Fat Man and Little Boy (1989). The report says Politzer was reluctant, spent two weeks on set, and discussed nuclear-defense policy over dinner with Paul Newman. It quotes an interview from Caltech’s internal publication On Campus , which this portrait did not independently retrieve; the anecdote is therefore attributed to that mediated institutional account. [Caltech announcement, 2004]",
+      "mapped_sources": [
+        "caltech-2004"
+      ],
+      "scope": "2004 colleague-authored Caltech notice attributes details to On Campus interview.",
+      "limits": "Internal interview itself not accessed; mediated account kept explicit."
+    },
+    {
+      "id": "HP16",
+      "current_text": "Making instruments continued well beyond the school workshop. Politzer’s personal site documents banjo repair and construction through dated entries extending to 2025, including the first banjo he built at fifteen and later restoration work. Caltech’s 2025–26 course catalog lists him teaching “The Science of Music,” a course joining acoustics, how instruments produce sound, listening, and student-designed projects. Taken together, the sources show a public connection between craft, music, and physics; they do not warrant a psychological explanation for that connection. [Politzer, personal website] [Caltech profile and courses]",
+      "mapped_sources": [
+        "personal-site",
+        "caltech-faculty"
+      ],
+      "scope": "Self-authored entries plus 2025–26 institutional course listing.",
+      "limits": "No inference that hobby explains or caused physics research."
+    },
+    {
+      "id": "HP17",
+      "current_text": "In 2010, Politzer returned to Bronx Science as “Principal for the Day.” The school’s notice records the visit; the American Physical Society’s retrospective on the school quotes his memory of making the trip during the 1966 transit strike. Those small details leave a more ordinary image beside the Nobel story: an alumnus returning to a public school, and a teenager who considered getting to class worth a walk, a bicycle ride, or a hitchhike. The last sentence is a narrative reading of his attributed recollection, not a claim about his private feelings. [Bronx Science, 2010] [American Physical Society, Bronx Science history]",
+      "mapped_sources": [
+        "bronx-2010",
+        "aps-bronx"
+      ],
+      "scope": "School records visit; APS later quotes his account of school attendance during strike.",
+      "limits": "No claims about private feeling or contemporary school records."
+    }
+  ],
+  "references": [
+    {
+      "id": "s-caltech-dir",
+      "text": "California Institute of Technology, Directory, “Hugh D. (David) Politzer,” current faculty record, checked 9 December 2026. Identifies full name, current Tolman title, degrees, appointment sequence, and executive-officer dates. Caltech directory record .",
+      "links": [
+        "https://www.directory.caltech.edu/personnel/politzer"
+      ]
+    },
+    {
+      "id": "s-caltech-faculty",
+      "text": "California Institute of Technology, Division of Physics, Mathematics and Astronomy, “Hugh D. (David) Politzer,” current profile and 2025–26 course listing, checked 9 December 2026. Caltech faculty profile .",
+      "links": [
+        "https://www.pma.caltech.edu/people/hugh-d-david-politzer"
+      ]
+    },
+    {
+      "id": "s-caltech-2004",
+      "text": "Caltech, “David Politzer Wins Nobel Prize in Physics,” 5 October 2004. The initial announcement is unbylined; a later section identifies John Preskill as author of the physics background. The film episode quotes a Caltech On Campus interview that was not independently accessed. Caltech announcement .",
+      "links": [
+        "https://www.caltech.edu/about/news/david-politzer-wins-nobel-prize-physics-895"
+      ]
+    },
+    {
+      "id": "s-caltech-magazine",
+      "text": "Douglas L. Smith, “Quark Tale,” Engineering & Science 67, no. 3 (2004), pp. 8–11. Caltech’s archive hosts a text-readable PDF; its retrospective calls Politzer’s 1973 article his first-ever publication. The magazine pages were not visually inspected for this portrait. Issue record · Article PDF .",
+      "links": [
+        "https://calteches.library.caltech.edu/713/",
+        "https://calteches.library.caltech.edu/713/02/Quark.pdf"
+      ]
+    },
+    {
+      "id": "s-harvard-theses",
+      "text": "Harvard University Department of Physics, “Harvard PhD Theses in Physics: 1971–2000,” Politzer entry: Asymptotic Freedom: An Approach to Strong Interactions , adviser Sidney Coleman. Harvard thesis register .",
+      "links": [
+        "https://www.physics.harvard.edu/academics/phds1971-2000"
+      ]
+    },
+    {
+      "id": "s-harvard-fellows",
+      "text": "Harvard Society of Fellows, “Past Junior Fellows—Physics, Applied Physics & Engineering,” entry for David Politzer, years served 1974–77. Roster listing; no appointment file checked. Society of Fellows roster .",
+      "links": [
+        "https://socfell.fas.harvard.edu/past-junior-fellows-physics-applied-physics-engineering"
+      ]
+    },
+    {
+      "id": "s-bronx",
+      "text": "The Bronx High School of Science, Alumni Hall of Fame, “H. David Politzer ’66.” School record identifying graduation in 1966 and subsequent degrees. Bronx Science record .",
+      "links": [
+        "https://bxscience.edu/apps/pages/index.jsp?pREC_ID=695708&termREC_ID=&type=d&uREC_ID=350440"
+      ]
+    },
+    {
+      "id": "s-bronx-2010",
+      "text": "The Bronx High School of Science, “Nobel Laureate David Politzer ’66 Returns to Bronx Science,” posted 16 October 2010; records his 15 October visit as “Principal for the Day.” School notice .",
+      "links": [
+        "https://www.bxscience.edu/apps/news/show_news.jsp?REC_ID=157088&id=1"
+      ]
+    },
+    {
+      "id": "s-aps-bronx",
+      "text": "American Physical Society, “The Bronx High School of Science,” historic-site essay; quotes Politzer’s account of attending during the 1966 transit strike. Later recollection. APS history .",
+      "links": [
+        "https://www.aps.org/funding-recognition/historic-sites/bronx-science"
+      ]
+    },
+    {
+      "id": "s-nobel-lecture",
+      "text": "H. David Politzer, “The Dilemma of Attribution,” public Nobel lecture, Stockholm, 8 December 2004, followed by a written postscript. Full searchable PDF text read; original page images not visually inspected. Pages 1–14 contain the delivered talk; the later written postscript and references continue on pp. 15–16. Supports his recollections of Coleman, Erick Weinberg, the asymptotic-freedom calculation and Appelquist, plus his explicit memory caveats. It is not evidence for the Poland/Italy family background or public-school praise attributed to Frank Wilczek in a different Nobel lecture. Nobel Foundation PDF · author-hosted copy .",
+      "links": [
+        "https://www.nobelprize.org/uploads/2018/06/politzer-lecture.pdf",
+        "https://www.politzer.caltech.edu/NOBEL_LECTURE.pdf"
+      ]
+    },
+    {
+      "id": "s-politzer-paper",
+      "text": "H. David Politzer, “Reliable Perturbative Results for Strong Interactions?,” Physical Review Letters 30(26), 1346–1349 (1973), DOI 10.1103/PhysRevLett.30.1346 . Received 3 May; issue date 25 June. Caltech-hosted public original paper; actual printed pp. 1346–1349 visually inspected. CaltechAUTHORS record and PDF · APS record .",
+      "links": [
+        "https://doi.org/10.1103/PhysRevLett.30.1346",
+        "https://authors.library.caltech.edu/records/fm8ka-55a61",
+        "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.30.1346"
+      ]
+    },
+    {
+      "id": "s-gw-paper",
+      "text": "David J. Gross and Frank Wilczek, “Ultraviolet Behavior of Non-Abelian Gauge Theories,” Physical Review Letters 30(26), 1343–1346 (1973), DOI 10.1103/PhysRevLett.30.1343 . Publisher metadata/abstract and Politzer’s direct citation on his p. 1349 inspected; paper not otherwise read for this portrait. APS record .",
+      "links": [
+        "https://doi.org/10.1103/PhysRevLett.30.1343",
+        "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.30.1343"
+      ]
+    },
+    {
+      "id": "s-georgi-paper",
+      "text": "Howard Georgi and H. David Politzer, “Electroproduction Scaling in an Asymptotically Free Theory of Strong Interactions,” Physical Review D 9, 416–420 (1974), DOI 10.1103/PhysRevD.9.416 . Caltech repository metadata/abstract and acknowledgment text read; full article not read for this portrait. CaltechAUTHORS record .",
+      "links": [
+        "https://doi.org/10.1103/PhysRevD.9.416",
+        "https://authors.library.caltech.edu/records/bfd0h-1tq58"
+      ]
+    },
+    {
+      "id": "s-aspen",
+      "text": "Aspen Center for Physics, “Particle Physics History,” institutional retrospective; identifies Appelquist and Politzer’s summer 1974 Aspen work on heavy-quark predictions. Aspen history .",
+      "links": [
+        "https://aspenphys.org/particle-physics-history/"
+      ]
+    },
+    {
+      "id": "s-appelquist-prl",
+      "text": "Thomas Appelquist and H. David Politzer, “Heavy Quarks and e + e − Annihilation,” Physical Review Letters 34(1), 43–45 (1975), DOI 10.1103/PhysRevLett.34.43 . Received 19 November 1974; published 6 January 1975. APS metadata and abstract read, not original page images. APS record .",
+      "links": [
+        "https://doi.org/10.1103/PhysRevLett.34.43",
+        "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.34.43"
+      ]
+    },
+    {
+      "id": "s-appelquist-prd",
+      "text": "Thomas Appelquist and H. David Politzer, “Heavy Quarks and Longlived Hadrons,” Physical Review D 12, 1404–1414 (1975), DOI 10.1103/PhysRevD.12.1404 . Bibliographic record/abstract only; full article not read. INSPIRE record .",
+      "links": [
+        "https://doi.org/10.1103/PhysRevD.12.1404",
+        "https://inspirehep.net/literature/98885"
+      ]
+    },
+    {
+      "id": "s-physicstoday",
+      "text": "“Physics Nobel Prize Goes to Gross, Politzer, and Wilczek for Their Discovery of Asymptotic Freedom,” Physics Today , 5 October 2004. Contemporary secondary account used for the publication/discovery chronology and Appelquist–Politzer paper context; not treated as a substitute for the primary papers. Physics Today .",
+      "links": [
+        "https://physicstoday.aip.org/news/physics-nobel-prize-goes-to-gross-politzer-and-wilczek-for-their-discovery-of-asymptotic-freedom"
+      ]
+    },
+    {
+      "id": "s-nobel-award",
+      "text": "Royal Swedish Academy of Sciences, 2004 Nobel Prize in Physics announcement and citation, awarding the prize jointly to David Gross, H. David Politzer, and Frank Wilczek “for the discovery of asymptotic freedom in the theory of the strong interaction”; its notice gives Politzer’s birth year as 1949 and doctorate year as 1974. Nobel Prize record · Royal Swedish Academy announcement .",
+      "links": [
+        "https://www.nobelprize.org/prizes/physics/2004/summary/",
+        "https://www.kva.se/en/news/nobelpriset-i-fysik-2004-2/"
+      ]
+    },
+    {
+      "id": "s-personal-site",
+      "text": "H. David Politzer, personal website, instrument-making and banjo entries (including “I built my first banjo when I was 15,” dated July 2020; later entries through 2025). First-person web material, checked 9 December 2026; no accompanying image reused. Politzer’s website .",
+      "links": [
+        "https://www.politzer.caltech.edu/"
+      ]
+    }
+  ]
+}

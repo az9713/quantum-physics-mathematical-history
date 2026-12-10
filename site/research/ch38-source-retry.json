@@ -1,0 +1,59 @@
+[
+  {
+    "id": "pauli_inspire",
+    "url": "https://inspirehep.net/files/ceda89eb81759764d867728e46fc3755",
+    "status": 200,
+    "bytes": 801285,
+    "type": "application/pdf",
+    "final": "https://inspirehep.net/files/ceda89eb81759764d867728e46fc3755",
+    "path": "sources\\primary\\ch38_pauli_inspire.pdf",
+    "sha256": "c2854b596d10062291ae82cc61dee312bf91d22a6b8230fd2f7bc0b5cf3665e2",
+    "pages": 4
+  },
+  {
+    "id": "pauli_commons",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Pauli_letter_collection%2C_letter_to_Lise_Meitner_4_December_1930.pdf?download=1",
+    "status": 429,
+    "bytes": 3246,
+    "type": "text/html; charset=utf-8",
+    "final": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Pauli_letter_collection%2C_letter_to_Lise_Meitner_4_December_1930.pdf?download=1"
+  },
+  {
+    "id": "pauli_cern",
+    "url": "https://cds.cern.ch/record/83282/files/meitner_0393.pdf?download=1",
+    "status": 200,
+    "bytes": 7130,
+    "type": "text/html; charset=utf-8",
+    "final": "https://cds.cern.ch/record/83282/files/meitner_0393.pdf?download=1"
+  },
+  {
+    "id": "ellis_narod",
+    "url": "https://acmephysics.narod.ru/b_r/ellis.zip",
+    "status": 404,
+    "bytes": 3754,
+    "type": "text/html; charset=UTF-8",
+    "final": "https://acmephysics.narod.ru/b_r/ellis.zip"
+  },
+  {
+    "id": "ellis_royal",
+    "url": "https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.1927.0168",
+    "status": 403,
+    "bytes": 5135,
+    "type": "text/html; charset=UTF-8",
+    "final": "https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.1927.0168"
+  },
+  {
+    "id": "pauli_lapp_links",
+    "url": "https://lappweb.in2p3.fr/neutrinos/aplettre.html",
+    "status": 200,
+    "bytes": 2421,
+    "type": "text/html; charset=UTF-8",
+    "final": "https://lappweb.in2p3.fr/neutrinos/aplettre.html",
+    "links": [
+      null,
+      "aneut.html",
+      null,
+      "mailto:[email omitted]"
+    ]
+  }
+]

@@ -1,0 +1,133 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.2.6",
+    "matplotlib": "3.9.3",
+    "scipy": "1.16.0",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "constants_SI_exact": {
+    "h_J_s": 6.62607015e-34,
+    "k_B_J_K": 1.380649e-23,
+    "c_m_s": 299792458.0,
+    "e_C": 1.602176634e-19
+  },
+  "constant_source": "https://www.bipm.org/en/measurement-units/si-defining-constants",
+  "precision": "IEEE754 binary64; quadrature epsabs=epsrel=1e-12; ratio check tolerance 1e-11",
+  "entropy_figure": {
+    "n0": 0.02,
+    "V_over_V0_domain": [
+      0.1,
+      10
+    ],
+    "points": 501,
+    "rows": [
+      {
+        "V_over_V0": 0.1,
+        "n": 0.19999999999999998,
+        "Wien_delta_per_kN": -2.3025850929940455,
+        "Planck_delta_per_kN": -2.2185897443354827
+      },
+      {
+        "V_over_V0": 0.25,
+        "n": 0.08,
+        "Wien_delta_per_kN": -1.3862943611198906,
+        "Planck_delta_per_kN": -1.3572542978873225
+      },
+      {
+        "V_over_V0": 1,
+        "n": 0.02,
+        "Wien_delta_per_kN": 0.0,
+        "Planck_delta_per_kN": 0.0
+      },
+      {
+        "V_over_V0": 4,
+        "n": 0.005,
+        "Wien_delta_per_kN": 1.3862943611198906,
+        "Planck_delta_per_kN": 1.37885621273358
+      },
+      {
+        "V_over_V0": 10,
+        "n": 0.002,
+        "Wien_delta_per_kN": 2.302585092994046,
+        "Planck_delta_per_kN": 2.293650434888081
+      }
+    ]
+  },
+  "compression_example": {
+    "nu_Hz": 600000000000000.0,
+    "E_J": 3.1805136719999998e-18,
+    "n_quanta": 8,
+    "p": 0.25,
+    "probability": 1.52587890625e-05,
+    "delta_S_over_k": -11.090354888959125
+  },
+  "binomial": {
+    "n": 8,
+    "p": 0.25,
+    "probabilities": [
+      0.1001129150390625,
+      0.2669677734375,
+      0.31146240234375,
+      0.2076416015625,
+      0.086517333984375,
+      0.0230712890625,
+      0.00384521484375,
+      0.0003662109375,
+      1.52587890625e-05
+    ],
+    "mean": 2.0,
+    "variance": 1.5
+  },
+  "h_over_e_V_s": 4.135667696923859e-15,
+  "Phi2eV_threshold_Hz": 483597848416983.6,
+  "Phi2eV_threshold_wavelength_nm": 619.9209921660013,
+  "photoelectric_rows": [
+    {
+      "wavelength_nm": 700,
+      "frequency_Hz": 428274939999999.94,
+      "energy_eV": 1.7712028347600037,
+      "Phi_eV": 2.0,
+      "stopping_voltage_V": 0,
+      "emission_allowed": false
+    },
+    {
+      "wavelength_nm": 500,
+      "frequency_Hz": 599584915999999.9,
+      "energy_eV": 2.4796839686640046,
+      "Phi_eV": 2.0,
+      "stopping_voltage_V": 0.47968396866400465,
+      "emission_allowed": true
+    },
+    {
+      "wavelength_nm": 300,
+      "frequency_Hz": 999308193333333.2,
+      "energy_eV": 4.132806614440009,
+      "Phi_eV": 2.0,
+      "stopping_voltage_V": 2.1328066144400086,
+      "emission_allowed": true
+    }
+  ],
+  "Einstein1905_zero_work_example": {
+    "nu_Hz": 1030000000000000.0,
+    "modern_hnu_over_e_V": 4.259737727831575
+  },
+  "historical_ionization_example": {
+    "wavelength_m": 1.9e-07,
+    "modern_hnu_eV": 6.525484128063171
+  },
+  "fluorescence_example": {
+    "lambda_in_nm": 450,
+    "lambda_out_nm": 550,
+    "input_eV": 2.7552044096266726,
+    "output_eV": 2.254258153330914,
+    "remaining_eV": 0.5009462562957591
+  },
+  "Wien_integrals": {
+    "I3": 6.000000000000001,
+    "I2": 1.9999999999999998,
+    "mean_energy_over_kT": 3.000000000000001
+  },
+  "Millikan1916_h_J_s": 6.57e-34,
+  "Millikan_relative_difference_from_modern": -0.008462051975106188
+}

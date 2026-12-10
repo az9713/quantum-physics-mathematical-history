@@ -1,0 +1,12 @@
+[
+  {
+    "id": "dirac1931-original",
+    "url": "https://kirkmcd.princeton.edu/examples/QED/dirac_prsla_133_60_31.pdf",
+    "error": "HTTPSConnectionPool(host='kirkmcd.princeton.edu', port=443): Max retries exceeded with url: /examples/QED/dirac_prsla_133_60_31.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))"
+  },
+  {
+    "id": "foldy1950",
+    "url": "https://kirkmcd.princeton.edu/examples/QED/foldy_pr_78_29_50.pdf",
+    "error": "HTTPSConnectionPool(host='kirkmcd.princeton.edu', port=443): Max retries exceeded with url: /examples/QED/foldy_pr_78_29_50.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))"
+  }
+]

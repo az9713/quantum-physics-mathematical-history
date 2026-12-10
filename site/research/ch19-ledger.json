@@ -1,0 +1,455 @@
+{
+  "status": "full author draft pending independent review; remaining corpus obligations explicit",
+  "results": [
+    {
+      "id": "C19-R01",
+      "anchor": "spin-probabilities",
+      "statement": "two-outcome spin projectors and pure/mixed Bloch bounds",
+      "category": "finite matrix theorem",
+      "hypotheses_dependencies": "C14state/Bornpostulate;C19explicitmatrices",
+      "proof": "explicit in HTML; author reconstruction",
+      "boundary": "none",
+      "math_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not independently accepted"
+    },
+    {
+      "id": "C19-R02",
+      "anchor": "pauli-algebra",
+      "statement": "nineproducts,commutators,Casimir",
+      "category": "finite matrix theorem",
+      "hypotheses_dependencies": "defined2x2matrices",
+      "proof": "explicit in HTML; author reconstruction",
+      "boundary": "doesnotfixstatisticsorg",
+      "math_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not independently accepted"
+    },
+    {
+      "id": "C19-R03",
+      "anchor": "double-cover",
+      "statement": "constructive SU2toSO3 onto/kernel/localbranches",
+      "category": "exact finite group theorem",
+      "hypotheses_dependencies": "matrixproduct andrealaxisrotationproof",
+      "proof": "explicit in HTML; author reconstruction",
+      "boundary": "doesnotproveallprojectiverepresentationclassification",
+      "math_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not independently accepted"
+    },
+    {
+      "id": "C19-R04",
+      "anchor": "clebsch-gordan",
+      "statement": "complete ℓ⊗1/2basis/eigenvalues/ladders",
+      "category": "exactfiniteconditionaltheorem",
+      "hypotheses_dependencies": "C15finiteℓblock ladder/sphericalharmonics;explicit2x2proof",
+      "proof": "explicit in HTML; author reconstruction",
+      "boundary": "noinfinitecomponentdomaininvariance",
+      "math_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not independently accepted"
+    },
+    {
+      "id": "C19-R05",
+      "anchor": "pauli-factorization",
+      "statement": "πcommutator and g2factorization",
+      "category": "exactdifferentialidentity",
+      "hypotheses_dependencies": "smoothcompactcore and statedminimalπ",
+      "proof": "explicit in HTML; author reconstruction",
+      "boundary": "factorizationadditionalpostulate;Dirac/QEDnotderived",
+      "math_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not independently accepted"
+    },
+    {
+      "id": "C19-R06",
+      "anchor": "pauli-selfadjoint",
+      "statement": "H²selfadjoint/core realization",
+      "category": "exactconditionaltheorem",
+      "hypotheses_dependencies": "boundedC1A/boundedphiB;3DFourierfreeoperator",
+      "proof": "explicit in HTML; author reconstruction",
+      "boundary": "notuniformfieldglobaldomain",
+      "math_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not independently accepted"
+    },
+    {
+      "id": "C19-R07",
+      "anchor": "continuity",
+      "statement": "density/convectivecurrent/curlimprovement/gauge",
+      "category": "conditionalidentitypluscurrentdefinition",
+      "hypotheses_dependencies": "regularsolutions/staticselfadjointclass;boundedenergyvariation",
+      "proof": "explicit in HTML; author reconstruction",
+      "boundary": "continuitydoesnotfixcurlcoefficient",
+      "math_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not independently accepted"
+    },
+    {
+      "id": "C19-R08",
+      "anchor": "vector-projection",
+      "statement": "diagonal vectorprojection unique viaexplicitrecurrence",
+      "category": "finiteconditionaltheorem",
+      "hypotheses_dependencies": "singleirreduciblejblock withvectorcommutators",
+      "proof": "explicit in HTML; author reconstruction",
+      "boundary": "notgeneraloffdiagonalWignerEckarttheorem",
+      "math_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not independently accepted"
+    },
+    {
+      "id": "C19-R09",
+      "anchor": "lande-factor",
+      "statement": "LSgformula andhalfspinspecialization",
+      "category": "exactcompressedmatrix/firstordercoefficient",
+      "hypotheses_dependencies": "specifiedℓsjsubspace;magneticmomentmodel",
+      "proof": "explicit in HTML; author reconstruction",
+      "boundary": "notarbitraryatomicconfigurationmixing",
+      "math_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not independently accepted"
+    },
+    {
+      "id": "C19-R10",
+      "anchor": "field-regime",
+      "statement": "exact2x2energies/weakfieldremainder",
+      "category": "finiteeffective-modelresult",
+      "hypotheses_dependencies": "a>0;|db|≤D/2remainder",
+      "proof": "explicit in HTML; author reconstruction",
+      "boundary": "spinorbitcoefficientpostulated;omittedradiallevelsnotcontrolled",
+      "math_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not independently accepted"
+    },
+    {
+      "id": "C19-R11",
+      "anchor": "doublet-strengths",
+      "statement": "all10PtoSdipolesticks and basisinvariantsum",
+      "category": "exactfiniteconditionaltheorem",
+      "hypotheses_dependencies": "sharedradialPfunction;dipolespinidentity;Y1harmonics",
+      "proof": "explicit in HTML; author reconstruction",
+      "boundary": "noequalpopulationassumptionoruniversalmeasuredintensity",
+      "math_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not independently accepted"
+    },
+    {
+      "id": "C19-R12",
+      "anchor": "inverse",
+      "statement": "calibrationinverse andcovariance/reciprocalremainder",
+      "category": "mathematicalmeasurementmodel",
+      "hypotheses_dependencies": "fullrankX;positiveW;covariancegiven;smallerrorlinearization",
+      "proof": "explicit in HTML; author reconstruction",
+      "boundary": "notraw1929statisticalfit",
+      "math_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not independently accepted"
+    },
+    {
+      "id": "C19-R13",
+      "anchor": "bose",
+      "statement": "5publishedpairrecomputation;stars/bands/sourcecontrols",
+      "category": "sourcefactplusauthorrecomputation",
+      "hypotheses_dependencies": "P146–150actualimages;roundingmodel0.005A",
+      "proof": "explicit in HTML; author reconstruction",
+      "boundary": "roundingnotmeasuredvariance;tentativecarrier",
+      "math_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not independently accepted"
+    },
+    {
+      "id": "C19-R14",
+      "anchor": "antisymmetrizer",
+      "statement": "orthogonalprojector and duplicate/dependencezero",
+      "category": "exactconditionaltheorem",
+      "hypotheses_dependencies": "Hilberttensorproduct;electronantisymmetrypostulate",
+      "proof": "explicit in HTML; author reconstruction",
+      "boundary": "nonrelspinnotstatisticsproof",
+      "math_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not independently accepted"
+    },
+    {
+      "id": "C19-R15",
+      "anchor": "slater",
+      "statement": "Gramdeterminantnorm/normalizeddeterminant",
+      "category": "exactconditionaltheorem",
+      "hypotheses_dependencies": "L²orbitals;finiteN",
+      "proof": "explicit in HTML; author reconstruction",
+      "boundary": "notallcorrelatedstatesaresingledeterminants",
+      "math_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not independently accepted"
+    },
+    {
+      "id": "C19-R16",
+      "anchor": "shells",
+      "statement": "binomialexteriorsector/2n²capacity",
+      "category": "exactconditionalmodelcount",
+      "hypotheses_dependencies": "C15scalarnshellmultiplets;antisymmetry",
+      "proof": "explicit in HTML; author reconstruction",
+      "boundary": "notactualperiodfillingtheorem",
+      "math_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not independently accepted"
+    },
+    {
+      "id": "C19-R17",
+      "anchor": "core-test",
+      "statement": "virialy=<1/gamma>=1+W/mc² andoldcoretests",
+      "category": "classicalconditionaltheoremplushistoricalempiricalcomparison",
+      "hypotheses_dependencies": "boundedr.p,existingorbitaverage;C07actionformula",
+      "proof": "explicit in HTML; author reconstruction",
+      "boundary": "noThomasfactor;nospecificspinproof;sourceBavaluekeptseparate",
+      "math_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not independently accepted"
+    }
+  ],
+  "equations": [
+    {
+      "equation": "19.1",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.2",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.3",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.4",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.5",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.6",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.7",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.8",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.9",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.10",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.11",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.12",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.13",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.14",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.15",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.16",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.17",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.18",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.19",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.20",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.21",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.22",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.23",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.24",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.25",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.26",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    },
+    {
+      "equation": "19.27",
+      "status": "derived or model-defined in local text; see result anchors",
+      "source_translation": "modernSIunlesscorehistoricaltranslationexplicit"
+    }
+  ],
+  "notation": [
+    {
+      "symbol": "sigma",
+      "meaning": "dimensionlessHermitianPauli matrices",
+      "domain_units": "C²"
+    },
+    {
+      "symbol": "S",
+      "meaning": "ℏsigma/2",
+      "domain_units": "angularmomentumJs"
+    },
+    {
+      "symbol": "L",
+      "meaning": "orbitalangularmomentum",
+      "domain_units": "finiteℓblockunlessdomainspecified"
+    },
+    {
+      "symbol": "J",
+      "meaning": "L+S",
+      "domain_units": "totalangularmomentum"
+    },
+    {
+      "symbol": "q",
+      "meaning": "signedcharge;electron−e",
+      "domain_units": "C"
+    },
+    {
+      "symbol": "m",
+      "meaning": "restmass",
+      "domain_units": "kg"
+    },
+    {
+      "symbol": "phi",
+      "meaning": "electric scalarpotential",
+      "domain_units": "V"
+    },
+    {
+      "symbol": "A",
+      "meaning": "vectorpotential",
+      "domain_units": "momentum/charge"
+    },
+    {
+      "symbol": "pi",
+      "meaning": "p−qA",
+      "domain_units": "kg m/s"
+    },
+    {
+      "symbol": "g_s",
+      "meaning": "intrinsicspinfactor",
+      "domain_units": "dimensionless"
+    },
+    {
+      "symbol": "g_j",
+      "meaning": "compressedmultipletfactor",
+      "domain_units": "dimensionless"
+    },
+    {
+      "symbol": "b",
+      "meaning": "μ_BB",
+      "domain_units": "J"
+    },
+    {
+      "symbol": "a",
+      "meaning": "finite-modelspinorbitcoefficient",
+      "domain_units": "J"
+    },
+    {
+      "symbol": "D",
+      "meaning": "a(ℓ+1/2)",
+      "domain_units": "J"
+    },
+    {
+      "symbol": "k",
+      "meaning": "sphericalcomponent−1,0,1;oldactionintegeronlyintheexplicitcoresection",
+      "domain_units": "scoped"
+    },
+    {
+      "symbol": "M",
+      "meaning": "Jz/ℏ",
+      "domain_units": "dimensionless"
+    },
+    {
+      "symbol": "U",
+      "meaning": "activeSU2stateunitary",
+      "domain_units": "RviaUσ(v)Udag=σ(Rv)"
+    },
+    {
+      "symbol": "y",
+      "meaning": "historicalrelativisticorbitalreduction",
+      "domain_units": "dimensionless;notdetectorcoordinateu"
+    },
+    {
+      "symbol": "wedge",
+      "meaning": "sqrt(N!)A_N product",
+      "domain_units": "normalizationexplicit"
+    },
+    {
+      "symbol": "lambda",
+      "meaning": "vacuumwavelengthunlesssourceconventionqualified",
+      "domain_units": "m orÅexplicit"
+    }
+  ],
+  "interfaces": {
+    "C20": "σ,S,U,π signs agreed;Thomas/Diracspinorbitderivationdeferred",
+    "C22": "Pσ slotpermutation inverse convention,A_N and normalizedwedge;fullFockstatsdeferred",
+    "C29": "Pauli algebra finite anchor;no spin-statistics implication"
+  },
+  "prerequisite_caution": "C15 revised freeze c335dfa5543f7f0560b3a1de449b0f28daf5e3462881ff2240936e9cdc472e52 reported repaired. C19 relies on finite spherical-harmonic blocks and explicit 3D Fourier bridge, not D(Lz) rotation invariance. General off-diagonal vector table is not claimed as C19 coverage.",
+  "freeze_sha256": "01f295eecd1a1020b786df7a1a715463866972a5390cb8f930537dbf149f263b"
+}

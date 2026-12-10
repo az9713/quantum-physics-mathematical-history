@@ -1,0 +1,33 @@
+# C61 all-orders BRST bridge: theorem targets and one closed doublet lemma
+
+**Research draft by Terra; independent review pending.** This is not an all-orders renormalizability proof. It concerns the scalar-only fully broken SU(2) doublet model of C61 with the auxiliary field retained, not the Standard Model. The model has gauge field W, scalar doublet Φ (or h and χ), ghost c, antighost c̄, and auxiliary b, with s c̄=b and s b=0; the BRST variations of W, Φ and c contain neither c̄ nor b. We work perturbatively in local polynomials about the chosen vacuum, off shell and before eliminating b.
+
+## Required chain for the all-orders claim
+
+1. Specify a regulator/subtraction scheme, source-extended action and all quantum numbers, including external sources for nonlinear BRST variations, canonical dimension, ghost number, Lorentz/global symmetries and normalization conditions. Formulate the Slavnov functional and its nilpotent linearization when the classical identity holds. Distinguish off-shell source-extended cohomology from on-shell gauge-fixed cohomology.
+2. Prove the applicable arbitrary-graph forest locality and power-counting theorem and quantum action principle (QAP). If the Slavnov identity has held through order n−1, these inputs must produce a local ghost-number-one breaking Δ_n of the allowed dimension. Algebraic consistency then yields B_Σ Δ_n=0, modulo total derivatives. None of those analytic steps follows from the doublet lemma below.
+3. Establish the relevant model-specific ghost-number-one local cohomology, including all external sources and stated dimensions/symmetries, and show every possible breaking compatible with the theory is B_Σ-exact modulo d, or else show the coefficient of each nontrivial anomaly vanishes by a separately justified model-specific argument. A Lie-algebra tensor calculation alone is not the complete source-extended cohomology or a global anomaly analysis.
+4. Establish the ghost-number-zero stability theorem: all allowed invariant counterterms equal parameter/field/source redefinitions plus B_Σ-exact terms and total derivatives, with any independent physical couplings and vacuum/tadpole normalization explicitly enumerated. The gauge-fixing equation and antighost identities needed to preserve the selected linear gauge require proof, not just a choice of gauge.
+5. Combine (2)–(4) by loop-order induction: add the local counterterm cancelling Δ_n, check signs, power counting and auxiliary identities, absorb the remaining invariant divergences, and repeat. State separately the assumptions for physical unitarity, infrared behavior, and the all-orders equivalence theorem; UV renormalizability alone does not supply them. No nonperturbative cutoff removal follows.
+
+These are required targets, not established conclusions. B12 currently has only partial forest work; locality, arbitrary-graph convergence, QAP and the source-extended cohomology/stability classifications remain open.
+
+## Closed component: elimination of the antighost–auxiliary doublet
+
+Let A be the graded-commutative algebra of local polynomial differential forms in finitely many jets of W, Φ, c, c̄ and b (and optional spectator variables whose s-transformations contain no c̄ or b), with polynomial coefficients and finitely many derivatives in each element. Let ∂_μ act on jets as total differentiation. For each color a and symmetric multi-index I, write u_I^a=∂_I c̄^a and v_I^a=∂_I b^a. Assume s is a nilpotent odd graded derivation, commutes with total derivatives, satisfies s u_I^a=v_I^a, s v_I^a=0, and preserves the subalgebra A0 independent of u,v. Define d=dx^μ ∂_μ. The operators s and h act coefficientwise on forms and fix dx; under this convention they commute with d as ordinary operators. A total-grading convention instead introduces corresponding signs; the following proof uses the coefficientwise convention throughout. Ghost number and form degree are arbitrary. We do not quotient by field equations or impose non-polynomial coordinate changes.
+
+**Claim.** Inclusion A0→A induces an isomorphism both on H(s) and on H(s|d): every solution s a+d b_form=0 is equivalent, modulo s-exact and d-exact terms, to one independent of c̄,b and all their derivatives; conversely a doublet-independent cocycle that is trivial in A is already trivial in A0.
+
+**Proof.** Define the odd graded derivation h=Σ_{a,I}u_I^a ∂/∂v_I^a and the even counting operator N=Σ_{a,I}(u_I^a∂/∂u_I^a+v_I^a∂/∂v_I^a), using left graded derivatives. The sums act finitely on every polynomial. Direct evaluation on every generator gives sh+hs=N: on u, hs(u)=h(v)=u; on v, sh(v)=s(u)=v; on the remaining generators both sides vanish. The graded Leibniz rule extends the identity to the whole algebra. Both s and d preserve N-degree; h commutes with total derivatives, so hd=dh in our coefficientwise convention.
+
+Decompose a=Σ_{n≥0}a_n and b_form=Σ_{n≥0}b_n into finite homogeneous N-degrees. From s a+d b_form=0 each n obeys s a_n+d b_n=0. For n>0, apply h and use hs=N−sh:
+
+n a_n = s(h a_n) − d(h b_n).
+
+Therefore a−a_0 is s-exact plus d-exact, while s a_0+d b_0=0 is a cocycle in A0. This proves surjectivity. For injectivity suppose a_0=s r+d t for r,t in A. Projecting onto N=0 gives a_0=s r_0+d t_0, with r_0,t_0∈A0. The same argument with b_form=0 gives the ordinary H(s) result. The conclusion holds at each ghost number and form degree. If a canonical-dimension bound is imposed, it is preserved only when the chosen dimension assignments make h dimension nonincreasing; that condition must be checked in a concrete source convention. □
+
+This lemma removes dependence on a contractible gauge-fixing pair in the stated off-shell polynomial complex. It does **not** classify the remaining SU(2) cohomology, prove the analogous result after eliminating b or quotienting by equations of motion, settle the full antifield/source-extended problem, or exclude anomalies. If the sources for the nonminimal fields themselves are included, their transformations must be specified and separately checked before applying the lemma to that enlarged complex.
+
+## Source and review boundary
+
+Barnich, Brandt and Henneaux, *Local BRST cohomology in gauge theories*, arXiv:hep-th/0002245 v3, §2.7, pp.18–19, explicitly presents the antighost/auxiliary contractible-pair argument and its application modulo d: https://arxiv.org/pdf/hep-th/0002245 . I inspected the web-extracted §2.7 text, not original page images; the conventions there use s c̄=i b. The proof above is restated for C61's s c̄=b convention. The broader review's source-dependent general cohomology results are not claimed proved here. Independent different-model review is required.

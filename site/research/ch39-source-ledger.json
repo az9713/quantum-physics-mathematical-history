@@ -1,0 +1,83 @@
+{
+  "chapter": "C39",
+  "claims_source_scope": "source access is distinct from proof review and independent acceptance",
+  "records": [
+    {
+      "id": "AF34",
+      "citation": "Fermi, Amaldi, D'Agostino, Rasetti, Segrè, Proc. R. Soc. A 146 (1934), 483-500, DOI 10.1098/rspa.1934.0168",
+      "primary": "ch39-team1934-original.pdf",
+      "inspected": "all 18 original article pages 483-500",
+      "status": "source read; contribution/use bounded in chapter"
+    },
+    {
+      "id": "AF35",
+      "citation": "Amaldi, D'Agostino, Fermi, Pontecorvo, Rasetti, Segrè, Proc. R. Soc. A 149 (1935), 522-558, DOI 10.1098/rspa.1935.0080",
+      "primary": "ch39-team1935-original.pdf",
+      "inspected": "all original article pages 522-557 visually inspected; pp.552-553 contain provisional transuranic/protactinium discussion; pp.554-555 are tables; p558 unrelated Howarth article excluded",
+      "status": "complete direct image review; historical claims limited to what the authors call evidence and the simplest then-consistent chain interpretation"
+    },
+    {
+      "id": "F36a/b",
+      "citation": "Fermi, La Ricerca Scientifica 7 pt2 (1936), 13-52; edited Italian 1962 reprint and Temmer translation",
+      "primary": "ch39-fermi1936-italian-edited-reprint.pdf; ch39-fermi1936-temmer-translation.pdf",
+      "inspected": "Italian edited reprint pp.967-974 and English edited translation pp.985-986 (equations 16-20); direct original-issue material not collated",
+      "status": "selected controlling passages reviewed; Eq.20 explicitly marked erroneous by 1962 editor and left unreconstructed pending Marshak Eq.108 source"
+    },
+    {
+      "id": "JC32",
+      "citation": "Chadwick, Proc. R. Soc. A 136 (1932), 692-708, DOI 10.1098/rspa.1932.0112",
+      "primary": "ch39-chadwick1932long.pdf",
+      "inspected": "all original pages 692-708 visually inspected; maximum hydrogen/nitrogen recoil derivation and energy-balance sections read",
+      "status": "full report reviewed; idealized recoil-mass derivation reconstructed in §39.17; 1932 measurement precision and proton-electron historical hypothesis bounded"
+    },
+    {
+      "id": "N34",
+      "citation": "Unsigned Research Items, Nature 134 (27 October 1934), 668",
+      "primary": "ch39-nature1934-3391.pdf",
+      "inspected": "original issue leaves 666-668; p668 directly viewed",
+      "status": "verified unsigned summary, not Fermi-signed article"
+    },
+    {
+      "id": "EF47",
+      "citation": "Fermi, Science 105 no.2715 (10 January 1947), 27-32, DOI 10.1126/science.105.2715.27",
+      "primary": "ch39-science1947-issue.pdf",
+      "inspected": "all six original article pages 27-32",
+      "status": "source reviewed; Gaussian slowing convolution and local diffusion distinguished"
+    },
+    {
+      "id": "FM35",
+      "citation": "Fermi, Phys. Rev. 48 (1935), 570, DOI 10.1103/PhysRev.48.570",
+      "primary": "ch39-fermi1935-recombination.pdf",
+      "inspected": "original p570",
+      "status": "source reviewed for M1/E1 and inverse process"
+    },
+    {
+      "id": "RM47",
+      "citation": "Marshak, Rev. Mod. Phys. 19 (1947), 185-238, DOI 10.1103/RevModPhys.19.185",
+      "primary": "not acquired; APS request returned HTTP403",
+      "inspected": "only editor note in Fermi edited reprint p986 and APS metadata",
+      "status": "equation108 correction source not read; obtain original or keep formula unclaimed"
+    },
+    {
+      "id": "BP35a/b",
+      "citation": "Bethe-Peierls 1935 diplon and scattering papers",
+      "primary": "ch39-bethe-peierls1935diplon-original.pdf; ch39-bethe-peierls1935scattering-original.pdf",
+      "inspected": "original issue scans pp.146-156 and pp.176-183 visually read; the first pages occur below the ends of preceding papers on PDF page 2; none of the printed opening pages are missing",
+      "status": "source reviewed in full across the cited article pages; used only as historical context in §39.17"
+    },
+    {
+      "id": "Bose37",
+      "citation": "Bose, Recent Progress in Nuclear Physics, Science and Culture 2 (1937), 473-479",
+      "primary": "bose-corpus-audit-volume.pdf, collected-paper reprint of Science and Culture 2 (1937), 473-479",
+      "inspected": "all seven English collected-paper reprint pages visually read; p.191 footnote states Adharchandra Memorial Lecture delivered at Calcutta University Science College on 21 Dec 1936; p.185 is institutional affiliation, not venue",
+      "status": "contemporary reception source used with English reprint/venue distinction and 1936 uranium interpretation clearly dated as superseded"
+    },
+    {
+      "id": "Fission39",
+      "citation": "Hahn-Strassmann 1939; Meitner-Frisch 1939; Frisch 1939",
+      "primary": "ch39-hahn-strassmann1939-original.pdf (five pages); Meitner-Frisch and Frisch Nature pages cited by DOI",
+      "inspected": "all five Hahn-Strassmann primary pages visually inspected; Nature 239-240 and p.276 online article text consulted; their original scans not inspected",
+      "status": "chemical evidence read in primary scan; Nature publication texts support sequence and authorship, scanned page images remain unavailable"
+    }
+  ]
+}

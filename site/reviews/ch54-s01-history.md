@@ -1,0 +1,34 @@
+# C54-S01 independent history and source review
+
+Reviewer: independent AI review, assigned model `gpt-6-luna`.
+
+Reviewed supplement SHA-256: `829ED7C7D193AACA1532282C12AE0376688D9D9D1FCCB392047BC76982CED40B` (`book/chapters/ch54-s01.html`).
+
+## Verdict
+
+**Bounded history/source PASS for this exact candidate.** The cited original is P. W. Anderson, “Theory of Dirty Superconductors,” *Journal of Physics and Chemistry of Solids* 11, 26–30 (1959), DOI [10.1016/0022-3697(59)90036-8](https://doi.org/10.1016/0022-3697(59)90036-8). I visually inspected all five original printed page images in the locally acquired public course reproduction `book/research/corpus-anderson-terra-dirty1959.pdf` (PDF SHA-256 `8BFDC17D1D6A60677E4BD57F0FE408786FFE86039AD5B897E3D6F828BBFB393E`). The page scans show the original journal masthead, pagination 26–30, title, author, affiliation and paper typography; they are not OCR-only records. Publisher metadata at [ScienceDirect](https://www.sciencedirect.com/science/article/pii/0022369759900368) independently matches the title, author and DOI. The page images are saved under `book/research/corpus-anderson-terra-dirty1959-1.png` through `-5.png`.
+
+## Original-page claim map
+
+| Supplement claim | Exact source evidence visually inspected | Finding |
+|---|---|---|
+| Citation, receipt date, initial problem and regime (§S1.1) | Original p. 26: journal masthead and printed volume/pages; title and P. W. Anderson byline; Bell Telephone Laboratories affiliation; “Received 3 March 1959”; abstract describes elastic scattering from physical and chemical impurities large compared with the gap. | Exact citation and date are correct. The text properly presents the result as a “very dirty” regime analysis and gives the journal’s paper context rather than claiming unrestricted disorder invariance. |
+| Exact-state and time-reversal construction (§S1.1–S1.2) | Original p. 27, equations (1)–(2): disordered exact one-electron wavefunctions are expanded in plane-wave states, and the time-reversed wavefunction is explicitly constructed. The paragraph states equal energy and describes the pair basis. | Summary is accurate. The supplement’s antiunitary/Kramers proof is a modern mathematical expansion and is clearly not attributed as a proof printed by Anderson. |
+| Phonon kernel and normalization (§S1.3) | Original p. 27, equations (3)–(4): averaged electron–phonon interaction contains squared overlap weights, the phonon matrix element and the phonon-energy denominator; the normalization is `Σ_n |(n|k)|²=1`. | The source-specific kernel and exact constant-fraction normalization are correctly transcribed. The text properly distinguishes this phonon kernel from its separate modern local-contact model and states that the original gives the reduced expression after phonon elimination rather than every virtual-state derivation step. |
+| Strong-scattering average (§S1.1 and §S1.3) | Original p. 27 continues onto p. 28: scattering mixes states, and for sufficiently strong scattering the averaged interaction becomes approximately constant, up to smooth energy dependence. | The supplement calls constancy an averaging hypothesis, not an identity for nonuniform kernels. This is appropriately bounded. |
+| Gap comparison and physical limits (§S1.1, §S1.6) | Original p. 28 says the scattered-state gap and transition temperature are slightly smaller in the stated comparison, attributes differences to the average being less favorable, and discusses finite-size/level-spacing limits. | The supplement explicitly rejects a universal ordering theorem for arbitrary spectra or interactions and separates the original physical estimate from its exact finite model and ideal bulk integral. |
+| Magnetic impurities and other deviations (§S1.1 and §S1.6) | Original p. 26 distinguishes magnetic ions from ordinary chemical impurities; p. 28 discusses particle-size effects and how level separations can undermine superconductivity. | The supplement’s scope notes are source-consistent and do not claim to derive a quantitative magnetic pair-breaking law. |
+| Acknowledged related contributions (§S1.1) | Original p. 29: Anderson says Abrahams and Weiss at Rutgers had made similar calculations, Bardeen and Mattis used a related wavefunction, Cooper and Pippard/Heine had independently addressed gap anisotropy, and Herring and Suhl provided discussions. | Names and relationships match the wording and type of acknowledgment. The supplement does not infer private mentorship, priority, or identity of each calculation with a later paper. It explicitly says Anderson’s p. 29 does not establish that his Abrahams–Weiss reference means one specific 1958 paper. |
+| References and publication corpus (§Sources) | Original p. 30 contains the article’s bibliography. | The supplement labels BCS as a citation used for context, not as proof of its new derivation. The 1961/1973 helium-3 references are separately identified as a future obligation. |
+
+## Version, access and historical limits
+
+The reviewed PDF is a publicly hosted course reproduction, not a publisher-downloaded licensed article. The five inspected pages are page images of the original printed article, with the original printed page numbers and masthead visible. I did not infer full-paper access from publisher metadata alone. The DOI/title/author metadata were independently cross-checked at ScienceDirect; all historical passage claims above were checked against page images, not just the text layer.
+
+The historical prose correctly distinguishes the author’s actual source from the modern derivations in this supplement. It does not state that the 1959 paper proves every equation here, that time reversal alone guarantees superconductivity, or that all nonmagnetic disorder leaves every physical parameter unchanged. Its descriptions of magnetic impurities, finite levels, averaging and acknowledgments are appropriately source-bounded.
+
+The Bardeen–Cooper–Schrieffer 1957 citation is not used as evidence for the supplement’s derivation; its original pages were not read in this review. The Anderson–Morel 1961 and Anderson–Brinkman / Brinkman–Anderson 1973 helium-3 works are explicitly a distinct obligation. Their publisher metadata and abstracts are recorded by the author, but their full original pages and corrections were not inspected here. Their pairing-symmetry and stability results are not claimed as established in this supplement.
+
+## Remaining limits
+
+This pass verifies only the bounded 1959 source claims and their attribution in C54-S01. It is not a complete history of dirty superconductivity, an adjudication of independent priority, an independent review of the full BCS paper, a source-complete ³He account, or a review of the parent C54 chapter’s separate 1958 RPA response. The source coverage and access limits should remain explicit in the book.

@@ -1,0 +1,38 @@
+{
+  "ch17-interference.svg": {
+    "sha256": "1a5abed462b2866f7af0c8086160a656bc17644fd91a978042429137ca5e30c5",
+    "file_bytes": 17748,
+    "domain": "angle/pi in [0,1]",
+    "definition": "equation (17.1)",
+    "construction": "Matplotlib vector plot; not empirical data",
+    "visual_inspection": "Separate author inspection required",
+    "author_visual_inspection": {
+      "actual_images_viewed": [
+        "research/ch17-figure-1-1440.png",
+        "research/ch17-figure-1-390.png",
+        "research/ch17-figure-1-390-right.png"
+      ],
+      "observed": "Axes, phase curves/log norm curves, legends, caption, mobile local scrolling inspected",
+      "scientific_check": "Explicit formula, units, sample grid and numerical checks in ch17_compute.py; no clipping in browser SVG geometry check",
+      "independent_review": "See matching-hash ch17-review-response.json and root-owned review report"
+    }
+  },
+  "ch17-ordered.svg": {
+    "sha256": "fd8f9ab972897b256487c39ecae070b09e28e3a1a9635e147fb6e82f87f67401",
+    "file_bytes": 21073,
+    "domain": "m=0,...,12",
+    "definition": "equation (17.32), squared norm",
+    "construction": "Matplotlib vector plot; not empirical data",
+    "visual_inspection": "Separate author inspection required",
+    "author_visual_inspection": {
+      "actual_images_viewed": [
+        "research/ch17-figure-2-1440.png",
+        "research/ch17-figure-2-390.png",
+        "research/ch17-figure-2-390-right.png"
+      ],
+      "observed": "Axes, phase curves/log norm curves, legends, caption, mobile local scrolling inspected",
+      "scientific_check": "Explicit formula, units, sample grid and numerical checks in ch17_compute.py; no clipping in browser SVG geometry check",
+      "independent_review": "See matching-hash ch17-review-response.json and root-owned review report"
+    }
+  }
+}

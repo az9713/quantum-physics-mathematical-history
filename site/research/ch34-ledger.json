@@ -1,0 +1,368 @@
+{
+  "chapter": 34,
+  "sha256": "6e2c320c6e7c9d10f5fc96d42d94311cdde8abb29c544075b7ce7f5810137332",
+  "equations": {
+    "34.1": {
+      "subject": "finite Gibbs, signed cycles, logarithmic Jensen, loop polynomial",
+      "status": "exact finite"
+    },
+    "34.2": {
+      "subject": "finite Gibbs, signed cycles, logarithmic Jensen, loop polynomial",
+      "status": "exact finite"
+    },
+    "34.3": {
+      "subject": "finite Gibbs, signed cycles, logarithmic Jensen, loop polynomial",
+      "status": "exact finite"
+    },
+    "34.4": {
+      "subject": "finite Gibbs, signed cycles, logarithmic Jensen, loop polynomial",
+      "status": "exact finite"
+    },
+    "34.5": {
+      "subject": "finite Gibbs, signed cycles, logarithmic Jensen, loop polynomial",
+      "status": "exact finite"
+    },
+    "34.6": {
+      "subject": "finite Gibbs, signed cycles, logarithmic Jensen, loop polynomial",
+      "status": "exact finite"
+    },
+    "34.7": {
+      "subject": "finite Gibbs, signed cycles, logarithmic Jensen, loop polynomial",
+      "status": "exact finite"
+    },
+    "34.8": {
+      "subject": "finite Gibbs, signed cycles, logarithmic Jensen, loop polynomial",
+      "status": "exact finite"
+    },
+    "34.9": {
+      "subject": "replicas, thermal relaxation and path limits",
+      "status": "exact finite and limits"
+    },
+    "34.10": {
+      "subject": "replicas, thermal relaxation and path limits",
+      "status": "exact finite and limits"
+    },
+    "34.11": {
+      "subject": "replicas, thermal relaxation and path limits",
+      "status": "exact finite and limits"
+    },
+    "34.12": {
+      "subject": "replicas, thermal relaxation and path limits",
+      "status": "exact finite and limits"
+    },
+    "34.13": {
+      "subject": "replicas, thermal relaxation and path limits",
+      "status": "exact finite and limits"
+    },
+    "34.14": {
+      "subject": "tiling, independent-coordinate variance",
+      "status": "proved"
+    },
+    "34.15": {
+      "subject": "tiling, independent-coordinate variance",
+      "status": "proved"
+    },
+    "34.16": {
+      "subject": "EA75 pp966–968 Langevin and onset",
+      "status": "conditional Gaussian tilt closure"
+    },
+    "34.17": {
+      "subject": "EA75 pp966–968 Langevin and onset",
+      "status": "conditional Gaussian tilt closure"
+    },
+    "34.18": {
+      "subject": "EA75 pp966–968 Langevin and onset",
+      "status": "conditional Gaussian tilt closure"
+    },
+    "34.19": {
+      "subject": "EA75 pp968–970 replica integral and trial",
+      "status": "positive integers only for Jensen"
+    },
+    "34.20": {
+      "subject": "EA75 pp968–970 replica integral and trial",
+      "status": "positive integers only for Jensen"
+    },
+    "34.21": {
+      "subject": "EA75 pp968–970 replica integral and trial",
+      "status": "positive integers only for Jensen"
+    },
+    "34.22": {
+      "subject": "EA75 pp968–970 replica integral and trial",
+      "status": "positive integers only for Jensen"
+    },
+    "34.23": {
+      "subject": "EA75 pp970–973 vector thermodynamics",
+      "status": "formal continuation, checked coefficients"
+    },
+    "34.24": {
+      "subject": "EA75 pp970–973 vector thermodynamics",
+      "status": "formal continuation, checked coefficients"
+    },
+    "34.25": {
+      "subject": "EA75 pp970–973 vector thermodynamics",
+      "status": "formal continuation, checked coefficients"
+    },
+    "34.26": {
+      "subject": "EA75 pp970–973 vector thermodynamics",
+      "status": "formal continuation, checked coefficients"
+    },
+    "34.27": {
+      "subject": "EA75 pp970–973 vector thermodynamics",
+      "status": "formal continuation, checked coefficients"
+    },
+    "34.28": {
+      "subject": "EA75 pp970–973 vector thermodynamics",
+      "status": "formal continuation, checked coefficients"
+    },
+    "34.29": {
+      "subject": "SK75 pp1792–1793 normalization, annealed pressure and variance",
+      "status": "exact finite"
+    },
+    "34.30": {
+      "subject": "SK75 pp1792–1793 normalization, annealed pressure and variance",
+      "status": "exact finite"
+    },
+    "34.31": {
+      "subject": "SK75 pp1792–1793 normalization, annealed pressure and variance",
+      "status": "exact finite"
+    },
+    "34.32": {
+      "subject": "SK75 pp1792–1793 normalization, annealed pressure and variance",
+      "status": "exact finite"
+    },
+    "34.33": {
+      "subject": "Gaussian interpolation and thermodynamic limit",
+      "status": "proved GT specialization"
+    },
+    "34.34": {
+      "subject": "Gaussian interpolation and thermodynamic limit",
+      "status": "proved GT specialization"
+    },
+    "34.35": {
+      "subject": "Gaussian interpolation and thermodynamic limit",
+      "status": "proved GT specialization"
+    },
+    "34.36": {
+      "subject": "Gaussian interpolation and thermodynamic limit",
+      "status": "proved GT specialization"
+    },
+    "34.37": {
+      "subject": "second moment threshold, overlap derivative and single parameter comparison",
+      "status": "proved"
+    },
+    "34.38": {
+      "subject": "second moment threshold, overlap derivative and single parameter comparison",
+      "status": "proved"
+    },
+    "34.39": {
+      "subject": "second moment threshold, overlap derivative and single parameter comparison",
+      "status": "proved"
+    },
+    "34.40": {
+      "subject": "second moment threshold, overlap derivative and single parameter comparison",
+      "status": "proved"
+    },
+    "34.41": {
+      "subject": "second moment threshold, overlap derivative and single parameter comparison",
+      "status": "proved"
+    },
+    "34.42": {
+      "subject": "integer moments, Laplace limit, symmetric trial",
+      "status": "formal only at continuation and imposed symmetry"
+    },
+    "34.43": {
+      "subject": "integer moments, Laplace limit, symmetric trial",
+      "status": "formal only at continuation and imposed symmetry"
+    },
+    "34.44": {
+      "subject": "integer moments, Laplace limit, symmetric trial",
+      "status": "formal only at continuation and imposed symmetry"
+    },
+    "34.45": {
+      "subject": "integer moments, Laplace limit, symmetric trial",
+      "status": "formal only at continuation and imposed symmetry"
+    },
+    "34.46": {
+      "subject": "integer moments, Laplace limit, symmetric trial",
+      "status": "formal only at continuation and imposed symmetry"
+    },
+    "34.47": {
+      "subject": "SK75 pp1794–1795 response and entropy",
+      "status": "stationary trial calculations, not true entropy"
+    },
+    "34.48": {
+      "subject": "SK75 pp1794–1795 response and entropy",
+      "status": "stationary trial calculations, not true entropy"
+    },
+    "34.49": {
+      "subject": "SK75 pp1794–1795 response and entropy",
+      "status": "stationary trial calculations, not true entropy"
+    },
+    "34.50": {
+      "subject": "SK75 pp1794–1795 response and entropy",
+      "status": "stationary trial calculations, not true entropy"
+    },
+    "34.51": {
+      "subject": "two-level bound and strict improvement",
+      "status": "proved via Gaussian comparison"
+    },
+    "34.52": {
+      "subject": "two-level bound and strict improvement",
+      "status": "proved via Gaussian comparison"
+    },
+    "34.53": {
+      "subject": "two-level bound and strict improvement",
+      "status": "proved via Gaussian comparison"
+    },
+    "34.54": {
+      "subject": "two-level bound and strict improvement",
+      "status": "proved via Gaussian comparison"
+    },
+    "34.55": {
+      "subject": "two-level bound and strict improvement",
+      "status": "proved via Gaussian comparison"
+    },
+    "34.56": {
+      "subject": "two-level bound and strict improvement",
+      "status": "proved via Gaussian comparison"
+    },
+    "34.57": {
+      "subject": "two-level bound and strict improvement",
+      "status": "proved via Gaussian comparison"
+    },
+    "34.58": {
+      "subject": "two-level bound and strict improvement",
+      "status": "proved via Gaussian comparison"
+    },
+    "34.59": {
+      "subject": "hierarchical pressure and array geometry",
+      "status": "definitions and cited external theorems"
+    },
+    "34.60": {
+      "subject": "hierarchical pressure and array geometry",
+      "status": "definitions and cited external theorems"
+    },
+    "34.61": {
+      "subject": "hierarchical pressure and array geometry",
+      "status": "definitions and cited external theorems"
+    },
+    "34.62": {
+      "subject": "cylinder boundary energies",
+      "status": "independent bounds, not AP78 derivation"
+    },
+    "34.63": {
+      "subject": "cylinder boundary energies",
+      "status": "independent bounds, not AP78 derivation"
+    },
+    "34.64": {
+      "subject": "replacement sensitivity",
+      "status": "proved free boundary, compare Chatterjee"
+    },
+    "34.65": {
+      "subject": "replacement sensitivity",
+      "status": "proved free boundary, compare Chatterjee"
+    },
+    "34.66": {
+      "subject": "replacement sensitivity",
+      "status": "proved free boundary, compare Chatterjee"
+    }
+  },
+  "sources": {
+    "ea": "EA. S. F. Edwards and P. W. Anderson, Theory of spin glasses , Journal of Physics F 5 , 965–974 (1975). Journal facsimile at MIT . Pages 965–968 introduce the material and the two-time closure. Pages 968–971 replace the occupation variables by effective couplings and vary the replicated trial law. Pages 971–974 give the limits, heat capacity, susceptibility, reservations and letter acknowledgment. In §34.6 all coefficient comparisons refer to this printing. They establish the effect of stated normalizations. They do not identify how a discrepancy arose. The 1976 sequel is a separate publication, outside the derivation here.",
+    "memory": "Participant testimony. S. F. Edwards, recollection signed 17 July 1985 , Current Contents , no. 37, 16 September, p. 20. Compare P. W. Anderson’s autobiographical account , pp. 373–374, which looks back on the Edwards collaboration and later work with Thouless and Palmer. The volume also prints the lecture of 8 December 1977 beginning on p. 376, Local moments and localized states . The retrospective and the lecture have different dates and purposes.",
+    "sk75": "SK. D. Sherrington and S. Kirkpatrick, Solvable Model of a Spin-Glass , Physical Review Letters 35 , 1792–1796 (1975). Journal facsimile at MIT . The tilded couplings in the paper are our size-independent \\(J_0,J\\). Pages 1792–1793 give the scaling and trial, including the denominator \\((2kT)^2\\) in (9). Pages 1794–1795 discuss the limiting magnetization, differential susceptibility, heat capacity, negative entropy and short-range caveat. Page 1796 completes the notes. The sign of a uniform applied field here is fixed by the energy \\(-h\\sum_i\\sigma_i\\).",
+    "skmemory": "Later account by both authors. D. Sherrington and S. Kirkpatrick, 50 years of spin glass theory (2025), pp. 1–2. For orientation the later 1978 treatment lists Kirkpatrick first. The Thouless–Anderson–Palmer work ( Philosophical Magazine 35 , 593–601, 1977, received 12 October 1976), the de Almeida–Thouless stability analysis and Parisi’s 1979 proposal are distinct developments. The abstract of the first paper describes a mean-field method and qualifies the claim of exactness at infinite range. Problem 4 derives a finite Taylor coefficient, and Theorem 34.10 tests a variational direction directly. Neither purports to reproduce those papers line by line.",
+    "rough": "Interfaces. G. Toulouse, J. Vannimenus and J. M. Maillard, Spin glasses and roughening transition , Journal de Physique Lettres 38 , L459–L461 (15 November 1977), received 16 September and accepted 19 October. See their defect picture and references, and Toulouse’s publication list , entries 42–44, for the related papers on frustration. The grid construction above fixes its own boundary and parity conventions.",
+    "pond": "Dimension. P. W. Anderson and Caroline Morgan Pond, Anomalous Dimensionalities in the Spin-Glass Problem , Physical Review Letters 40 , 903 (27 March 1978). The publisher lists Anderson at Princeton and Bell and Pond at Princeton. Only the abstract and publication record were available for this comparison. Equations (34.62)–(34.63) are independent bounds, not a reconstruction of the paper’s unseen steps.",
+    "gt": "Interpolation. F. Guerra and F. L. Toninelli, The thermodynamic limit in mean field spin glass models , 2002 preprint, pp. 3–7. Section 34.8 keeps the diagonal covariance correction and specializes to the Gaussian two-spin model.",
+    "guerra": "Hierarchical comparison. F. Guerra, Broken replica symmetry bounds in the mean field spin glass model , 2002 preprint, pp. 3–7, especially Theorems 2–3 and the conjectured equality. The direct two-level proof here keeps its own conditional sampling weights.",
+    "tal": "Equality. M. Talagrand, The Parisi formula , Annals of Mathematics 163 , 221–263 (2006), definitions and Theorem 1.1 on pp. 221–223. This is an external theorem for the stated variational identification.",
+    "chen": "Optimizer. A. Auffinger and W.-K. Chen, The Parisi formula has a unique minimizer , preprint version 3, pp. 1–3. The result concerns the extended functional on probability measures.",
+    "pan": "Geometry. D. Panchenko, The Parisi ultrametricity conjecture , pp. 1–2, Theorem 1. Its hypotheses concern the law of an entire array.",
+    "chaos": "Short-range comparison. S. Chatterjee, Spin glass phase at zero temperature in the Edwards–Anderson model , version 6, pp. 1–4, Theorem 1 and Corollary 1. That formulation concerns Gaussian ground states and includes boundary conditions and perturbations beyond our free-boundary replacement experiment. The elementary projection proof here allows more general symmetric distributions and finite temperatures in that experiment."
+  },
+  "source_links": [
+    "https://arxiv.org/abs/2601.19192v4",
+    "https://doi.org/10.1088/0305-4608/5/5/017",
+    "https://www.mit.edu/~8.334/lectures/EApaper.pdf",
+    "https://doi.org/10.1088/0305-4608/6/10/022",
+    "https://garfield.library.upenn.edu/classics1985/A1985APZ5700001.pdf",
+    "https://www.nevis.columbia.edu/~haas/documents/physics_nobel_lectures/physics71-80-2.pdf#page=97",
+    "https://www.nevis.columbia.edu/~haas/documents/physics_nobel_lectures/physics71-80-2.pdf#page=100",
+    "https://doi.org/10.1103/RevModPhys.50.191",
+    "https://doi.org/10.1103/PhysRevLett.35.1792",
+    "https://web.mit.edu/8.334/www/lectures/SKpaper.pdf",
+    "https://arxiv.org/abs/2505.24432v3",
+    "https://doi.org/10.1103/PhysRevB.17.4384",
+    "https://doi.org/10.1080/14786437708235992",
+    "https://doi.org/10.1088/0305-4470/11/5/028",
+    "https://doi.org/10.1103/PhysRevLett.43.1754",
+    "https://www.lptmc.jussieu.fr/files/maillard/PUB2/Roughening_1977.pdf",
+    "https://www.phys.ens.fr/~toulouse/PubliA.html",
+    "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.40.903",
+    "https://arxiv.org/abs/cond-mat/0204280v1",
+    "https://arxiv.org/abs/cond-mat/0205123v1",
+    "https://annals.math.princeton.edu/wp-content/uploads/annals-v163-n1-p04.pdf",
+    "https://arxiv.org/abs/1402.5132v3",
+    "https://arxiv.org/abs/1112.1003v2",
+    "https://arxiv.org/abs/2301.04112v6"
+  ],
+  "notation": {
+    "Jij": "positive aligned in Ising energy; EA site energy convention tracked separately",
+    "beta": "1/(k_B T)",
+    "h,H": "Ising energy and reduced field, except EA physical vector field",
+    "q": "EA sections 2 and 3 distinct; SK symmetric parameter or hierarchy point",
+    "D": "EA field dot variance, later local boundary difference",
+    "lambda": "EA beta squared row variance /3",
+    "a,b": "SK beta J0 and beta J",
+    "u": "hierarchy power, unrelated to integer counts",
+    "R": "site overlap, or radial Gaussian length in EA section",
+    "p": "pressure or edge replacement probability as locally indicated"
+  },
+  "figures": {
+    "fig-path": "Common bonds in both copies. The ordinate is the finite sum in (34.13) divided by \\(N\\), bounded by one. The crossover shifts with size even though the fixed-temperature limit is zero. Calculation .",
+    "fig-entropy": "The symmetric stationary prediction from (34.49), the high-temperature answer and the negative limiting value. Finite-system markers use exact summation of all spin words at each sampled bond realization, followed by a numerical disorder average over 1,024 shared samples at each temperature. The bars are one sample standard deviation divided by \\(\\sqrt{1024}\\), often smaller than the marker. The trial crosses zero at \\(b\\approx3.682\\). They do not extrapolate a thermodynamic transition. Computation and sample statistics ."
+  },
+  "problems": [
+    "1. One defect on a circuit",
+    "2. A disorder average that hides the correlations",
+    "3. Locate the finite-size crossover",
+    "4. Recover the reaction of a spin on its neighbors",
+    "5. Extract the low-temperature heat capacity of the symmetric trial",
+    "6. Can exact integer moments determine a quenched free energy?",
+    "7. A perturbation that changes nothing locally"
+  ],
+  "limitations": [
+    "Author checks only. Independent reviews pending.",
+    "Anderson Pond publisher abstract and metadata only. No full article or derivation verified. EA76, TAP77, AT78, KS78 and original Parisi paper not full-text reconstructions.",
+    "No all-corpus claim. No universal finite-range glass transition, phase diagram or identification with a quantum alloy. No proof here of the full Parisi formula, uniqueness or ultrametricity theorem.",
+    "Different EA75 coefficient calculations compare specified normalizations, with no attribution of cause, priority or erratum status."
+  ],
+  "read": [
+    "EA75 965–974 first viewer then all MIT images",
+    "SK75 1792–1796 MIT",
+    "TVM77 L459–461",
+    "Edwards85 p20, Nobel 373–374 and 376, SK retrospective pp1–2",
+    "GT 1,3–7, Guerra 3–7, Talagrand 221–223, Auffinger Chen 1–3, Panchenko 1–2, Chatterjee 1–4, Miranda-Filho Jin v4 abstract"
+  ],
+  "evidence": {
+    "sources\\primary\\ch34_2026.pdf": "acec557cf0491e18f9f5a6527c2f1cea41fd72d386fc4f76d0b54b33789f5b83",
+    "sources\\primary\\ch34_chen.pdf": "6d1cd1836eab75c785d926794332686b6210d754ec4a044dd200dd3152accf60",
+    "sources\\primary\\ch34_ea85.pdf": "04b3b18aaca37635f6739db5e4c50ad7bdec6e89b57aba703f29f72bff6b54c8",
+    "sources\\primary\\ch34_gt.pdf": "c8834b706b86dcc6f4d06bf809f75c9b2635fe0a5681b0a4c555d51bd778da8d",
+    "sources\\primary\\ch34_guerra.pdf": "436cb82e6dc257058ba372562c3fd641d4bad14be399bd1dadb96d9b6501d0e8",
+    "sources\\primary\\ch34_history.pdf": "0f7c23cffcb85f532914a7a20e01e316ff45a4faa0b2dc7b1f8bf8be9965c3b2",
+    "sources\\primary\\ch34_history2.pdf": "db382e73b716ed704b62fecd9136ddcddec548cfe161a72e5a8927a916dde632",
+    "sources\\primary\\ch34_nobel.pdf": "b592927f923c304843559fe4b553c68cebf6c1f5c5fd894f6ff95df7f46e42a7",
+    "sources\\primary\\ch34_pan.pdf": "e0c29c79c56ce582f0419ebc83d19b121e51952c9a1b5d65148159907a00e0b9",
+    "sources\\primary\\ch34_rough77.pdf": "6d4ff5ab15e97f11e73ae0ee5cf51b68992e4d065c3c771100143da4fb368721",
+    "sources\\primary\\ch34_skmit.pdf": "d3b42568414aeecd8188554587eb710e01d8d2158d2ce89e7625f53d7c4c9e2e",
+    "sources\\primary\\ch34_tal06.pdf": "c810b21e3f0fb30ad61a3aac06bf56c228e9379f529e6f928031534f91483abe",
+    "sources\\primary\\ch34_temp.pdf": "62c0b0ac4c6894ccba622edbca20500b3e7eeae1229ee025a7fcb966684e1b32",
+    "sources\\primary\\source-access-wave4-edwards-anderson1975.pdf": "5b593b0c131a790d542cc3905f554ff77f7544df4aef75a874e54872c94c991f",
+    "figures\\ch34-entropy.svg": "018119f9a2a153569b91cfc179db28c9e05dfd7b4ad325553419e379e8e9b97e",
+    "figures\\ch34-path.svg": "b00cfd80c14e722f811417effb3614b2b106f6ed842f4f9497f5c873c7ba0db4",
+    "code\\ch34_compute.py": "20178485807a369f26f6c2984704136de93a8236ab42c67f40e1de238ed01100",
+    "research\\ch34-results.json": "2268cbb82edbbec23a05f3799a631519c9dd120aa60b9a1328d6d641399f4313"
+  }
+}

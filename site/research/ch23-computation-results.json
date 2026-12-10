@@ -1,0 +1,286 @@
+{
+  "author_only": true,
+  "independent_acceptance": "Not claimed",
+  "environment": {
+    "python": "3.13.5",
+    "sympy": "1.14.0",
+    "numpy": "2.2.6",
+    "scipy": "1.16.0",
+    "matplotlib": "3.9.3"
+  },
+  "units": "hbar=m=L=1 in numerical checks; r and angles dimensionless",
+  "tolerances": {
+    "matrix_exact": "zero symbolic residual",
+    "numeric_covariance_abs": 2e-10,
+    "gaussian_integrals_abs": 2e-10
+  },
+  "random_seed": "None; deterministic exact and quadrature checks",
+  "singlet_correlations_xyz": [
+    "-1",
+    "0",
+    "0",
+    "0",
+    "-1",
+    "0",
+    "0",
+    "0",
+    "-1"
+  ],
+  "CHSH_eigenvalues_exact": {
+    "2*sqrt(2)": 1,
+    "0": 2,
+    "-2*sqrt(2)": 1
+  },
+  "CHSH_deterministic_values": [
+    -2,
+    2
+  ],
+  "nonunitary_local_channel_remote_residual": "0",
+  "ensemble_theorem_exact_residuals": [
+    "0",
+    "0",
+    "0"
+  ],
+  "maximum_steering_p_quarter_to_plus": "3/8",
+  "countable_truncation_weights": [
+    {
+      "N": 1,
+      "pmax": "1/2"
+    },
+    {
+      "N": 2,
+      "pmax": "3/8"
+    },
+    {
+      "N": 4,
+      "pmax": "15/64"
+    },
+    {
+      "N": 8,
+      "pmax": "255/2048"
+    },
+    {
+      "N": 16,
+      "pmax": "65535/1048576"
+    }
+  ],
+  "symbolic_gaussian_residuals": {
+    "symplectic": "0",
+    "conditionals": "0",
+    "free_matched_variance": "0"
+  },
+  "gaussians": [
+    {
+      "r": 0,
+      "covariance": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.25,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.25
+        ]
+      ],
+      "xB_given_xA1_mean": 0.0,
+      "x_inference_variance": 1.0,
+      "p_inference_variance": 0.25,
+      "inference_product_over_hbar_half": 1.0,
+      "purity": 1.0,
+      "kinetic_energy": 0.25
+    },
+    {
+      "r": 0.5,
+      "covariance": [
+        [
+          1.543080634815244,
+          0.0,
+          1.1752011936438016,
+          0.0
+        ],
+        [
+          0.0,
+          0.38577015870381093,
+          0.0,
+          -0.29380029841095034
+        ],
+        [
+          1.1752011936438016,
+          0.0,
+          1.543080634815244,
+          0.0
+        ],
+        [
+          0.0,
+          -0.29380029841095034,
+          0.0,
+          0.38577015870381093
+        ]
+      ],
+      "xB_given_xA1_mean": 0.7615941559557649,
+      "x_inference_variance": 0.6480542736638853,
+      "p_inference_variance": 0.16201356841597137,
+      "inference_product_over_hbar_half": 0.6480542736638855,
+      "purity": 0.6480542736638855,
+      "kinetic_energy": 0.38577015870381093
+    },
+    {
+      "r": 1,
+      "covariance": [
+        [
+          3.762195691083631,
+          0.0,
+          3.6268604078470186,
+          0.0
+        ],
+        [
+          0.0,
+          0.9405489227709077,
+          0.0,
+          -0.9067151019617546
+        ],
+        [
+          3.6268604078470186,
+          0.0,
+          3.762195691083631,
+          0.0
+        ],
+        [
+          0.0,
+          -0.9067151019617546,
+          0.0,
+          0.9405489227709077
+        ]
+      ],
+      "xB_given_xA1_mean": 0.964027580075817,
+      "x_inference_variance": 0.2658022288340791,
+      "p_inference_variance": 0.06645055720851978,
+      "inference_product_over_hbar_half": 0.2658022288340797,
+      "purity": 0.2658022288340797,
+      "kinetic_energy": 0.9405489227709077
+    },
+    {
+      "r": 1.5,
+      "covariance": [
+        [
+          10.067661995777764,
+          0.0,
+          10.0178749274099,
+          0.0
+        ],
+        [
+          0.0,
+          2.5169154989444418,
+          0.0,
+          -2.504468731852476
+        ],
+        [
+          10.0178749274099,
+          0.0,
+          10.067661995777764,
+          0.0
+        ],
+        [
+          0.0,
+          -2.504468731852476,
+          0.0,
+          2.5169154989444418
+        ]
+      ],
+      "xB_given_xA1_mean": 0.9950547536867306,
+      "x_inference_variance": 0.09932792741943075,
+      "p_inference_variance": 0.024831981854857688,
+      "inference_product_over_hbar_half": 0.0993279274194332,
+      "purity": 0.0993279274194332,
+      "kinetic_energy": 2.5169154989444418
+    },
+    {
+      "r": 2,
+      "covariance": [
+        [
+          27.30823283601649,
+          0.0,
+          27.289917197127753,
+          0.0
+        ],
+        [
+          0.0,
+          6.827058209004121,
+          0.0,
+          -6.8224792992819365
+        ],
+        [
+          27.289917197127753,
+          0.0,
+          27.30823283601649,
+          0.0
+        ],
+        [
+          0.0,
+          -6.8224792992819365,
+          0.0,
+          6.827058209004121
+        ]
+      ],
+      "xB_given_xA1_mean": 0.9993292997390669,
+      "x_inference_variance": 0.03661899347369513,
+      "p_inference_variance": 0.009154748368422894,
+      "inference_product_over_hbar_half": 0.03661899347368653,
+      "purity": 0.03661899347368653,
+      "kinetic_energy": 6.827058209004121
+    }
+  ],
+  "erfc1": 0.15729920705028516,
+  "postselected_local_model": {
+    "coincidence_probability": 0.25,
+    "correlations": {
+      "00": 1.0,
+      "01": 1.0,
+      "10": 1.0,
+      "11": -1.0
+    },
+    "S": 4
+  },
+  "problem_answers": {
+    "Gaussian_r_log2_cosine": "17/8",
+    "Gaussian_r_log2_purity": "8/17",
+    "noisy_CHSH_v_three_quarters": 2.1213203435596424,
+    "environment_gamma": "1/4",
+    "environment_trace_norm": "1/4"
+  },
+  "figures": {
+    "covariance_ellipse_vertices_per_curve": 721,
+    "r_grid": [
+      0,
+      2,
+      401
+    ],
+    "bell_theta_grid": [
+      0,
+      "pi",
+      721
+    ],
+    "CHSH_theta_grid": [
+      0,
+      "pi/2",
+      401
+    ]
+  },
+  "manuscript_sha256": "1916fe9056022c95cdcca570beb01a8dc10908443e60502372878d97b0c76011"
+}

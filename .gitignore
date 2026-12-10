@@ -1,0 +1,20 @@
+# Only the deliberate public edition is tracked.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/PUBLICATION.md
+!/ATTRIBUTIONS.md
+!/.github/
+!/.github/**
+!/site/
+!/site/**
+!/tools/
+!/tools/**
+!/assets/
+!/assets/**
+!/release/
+!/release/**
+**/__pycache__/
+**/*.pyc
+**/.DS_Store

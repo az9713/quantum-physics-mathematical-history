@@ -1,0 +1,80 @@
+{
+  "runtime": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.2.6",
+  "matplotlib": "3.9.3",
+  "dimensionless_samples": [
+    {
+      "x": 0.1,
+      "U_over_kT": 0.950833194477505,
+      "RJ_relative_error_percent": 5.170918075647624,
+      "Wien_relative_error_percent": -90.48374180359595
+    },
+    {
+      "x": 1.0,
+      "U_over_kT": 0.5819767068693265,
+      "RJ_relative_error_percent": 71.82818284590451,
+      "Wien_relative_error_percent": -36.787944117144235
+    },
+    {
+      "x": 5.0,
+      "U_over_kT": 0.03391827453152116,
+      "RJ_relative_error_percent": 2848.263182051532,
+      "Wien_relative_error_percent": -0.6737946999085467
+    },
+    {
+      "x": 10.0,
+      "U_over_kT": 0.00045401991009687764,
+      "RJ_relative_error_percent": 220154.65794806718,
+      "Wien_relative_error_percent": -0.004539992976248485
+    }
+  ],
+  "entropy_limit_y2": 1.9095425048844386,
+  "finite_entropy": [
+    {
+      "N": 10,
+      "P": 20,
+      "S_over_Nk": 1.6119595026333045,
+      "limit_minus_finite": 0.2975830022511341,
+      "proved_bound": 1.0798127036878302
+    },
+    {
+      "N": 100,
+      "P": 200,
+      "S_over_Nk": 1.8683587490843103,
+      "limit_minus_finite": 0.04118375580012823,
+      "proved_bound": 0.17705882315860438
+    },
+    {
+      "N": 1000,
+      "P": 2000,
+      "S_over_Nk": 1.9042737117549096,
+      "limit_minus_finite": 0.0052687931295289925,
+      "proved_bound": 0.024613637594842575
+    },
+    {
+      "N": 10000,
+      "P": 20000,
+      "S_over_Nk": 1.9089005050668348,
+      "limit_minus_finite": 0.0006419998176037112,
+      "proved_bound": 0.003152139287382471
+    }
+  ],
+  "RK_table_II_500C": {
+    "observed_interpolated_deflection": 64.5,
+    "comparisons": {
+      "Planck": {
+        "source_deflection": 63.8,
+        "relative_residual_percent": -1.0852713178294617
+      },
+      "Wien": {
+        "source_deflection": 96.0,
+        "relative_residual_percent": 48.83720930232558
+      },
+      "Lummer-Jahnke": {
+        "source_deflection": 65.5,
+        "relative_residual_percent": 1.550387596899225
+      }
+    }
+  },
+  "source_note": "Rubens-Kurlbaum 1901 Table II p.348; normalized detector deflections, not absolute energy densities."
+}

@@ -1,0 +1,91 @@
+{
+  "chapter": "C66",
+  "candidate_sha256": "6acad01ba7a758bcd83651fbf1c5ebcc1ce3b0e205bfd5cfc5b7348201c98f15",
+  "date": "2026-12-09",
+  "browser": "Microsoft Edge via Chrome DevTools; local file URL",
+  "desktop": {
+    "viewport_css_px": [
+      1440,
+      1000
+    ],
+    "document_scroll_width_px": 1425,
+    "mathjax_containers": 243,
+    "display_math": 18,
+    "mathjax_error_nodes": 0,
+    "raw_delimiters_in_rendered_text": 0,
+    "broken_images": 0,
+    "console_messages_after_reload": 0,
+    "caption_prefix": "suppressed locally; visible caption begins Figure 66.1."
+  },
+  "mobile": {
+    "viewport_css_px": [
+      390,
+      844
+    ],
+    "document_scroll_width_px": 390,
+    "mathjax_containers": 243,
+    "display_math": 18,
+    "mathjax_error_nodes": 0,
+    "raw_delimiters_in_rendered_text": 0,
+    "long_scrolling_equations": 15,
+    "long_scrolling_equations_keyboard_focusable": 15,
+    "figure_client_width_px": 354,
+    "figure_scroll_width_px": 900,
+    "figure_keyboard_focusable": true,
+    "broken_images": 0
+  },
+  "print": {
+    "file": "book/reviews/ch66-author-print.pdf",
+    "pages": 15,
+    "solution_panels_in_pdf_text": 5,
+    "sources_section_in_pdf_text": true,
+    "mixed_initial_details_state": [
+      true,
+      false,
+      true,
+      false,
+      true
+    ],
+    "all_open_during_beforeprint": true,
+    "original_states_restored_after_afterprint": [
+      true,
+      false,
+      true,
+      false,
+      true
+    ],
+    "screen_equation_widths_cleared_for_print_and_restored": true,
+    "visually_inspected_pages": [
+      3,
+      6,
+      10,
+      11
+    ],
+    "visual_inspection": "Page 3 figure caption is not duplicated, figure panels and equation (66.4) are visible; page 6 equations (66.11)-(66.14) and tags are visible; pages 10-11 show all five complete solution panels across the page break."
+  },
+  "static": {
+    "script": "book/research/ch66-author-verify.py",
+    "result": "PASS",
+    "missing_local_paths": 0,
+    "missing_fragments": 0,
+    "duplicate_ids": 0,
+    "control_bytes": 0,
+    "balanced_inline_delimiters": 225,
+    "balanced_display_delimiters": 18,
+    "unescaped_html_angles_inside_math": 0,
+    "numbered_equations": 18,
+    "worked_solutions": 5
+  },
+  "figure_generation": {
+    "generator": "book/code/ch66-topology-figure.py",
+    "samples": 161,
+    "minimum_pair_separation": 0.9999999999999999,
+    "unwrapped_half_turn_rad": 3.141592653589793,
+    "double_exchange_endpoint": [
+      1.0,
+      -2.4492935982947064e-16
+    ],
+    "result": "PASS"
+  },
+  "boundary": "Presentation and bounded chapter checks only. This does not close the explicit proof and source obligations in the chapter or imply independent acceptance."
+}

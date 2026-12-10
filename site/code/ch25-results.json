@@ -1,0 +1,44 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.2.6",
+  "scipy": "1.16.0",
+  "matplotlib": "3.9.3",
+  "precision": "IEEE754 float64/complex128",
+  "quadrature": {
+    "thermal_interval": [
+      0,
+      100
+    ],
+    "thermal_epsabs": 1e-10,
+    "capacity_epsabs": 1e-09,
+    "trap_grid_points": 10001,
+    "trap_interval_K": [
+      100,
+      600
+    ],
+    "trap_root_xtol_K": 1e-11
+  },
+  "units": "harmonic plots use a=kappa=m_A=hbar=k_B=1; trap uses K,s",
+  "masses": [
+    1.0,
+    4.0
+  ],
+  "max_eigen_residual": 6.757069826888173e-16,
+  "max_orthogonality_error": 6.955527313080394e-16,
+  "edge_frequencies": [
+    0.7071067811865476,
+    1.4142135623730951
+  ],
+  "optical_center_frequency": 1.5811388300841898,
+  "thermal_integral_numeric": 25.97575760906732,
+  "thermal_integral_exact": 25.975757609067312,
+  "high_temperature_cv_at_12": 1.9985542950121764,
+  "trap_parameters": {
+    "E_over_kB_K": 5000.0,
+    "s_per_s": 100000000.0,
+    "heating_K_per_s": 1.0,
+    "T0_K": 100.0
+  },
+  "trap_peak_K": 239.67005348657466,
+  "trap_integrated_emission": 0.9999984103990639
+}

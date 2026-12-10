@@ -1,0 +1,356 @@
+{
+  "chapter": "C10",
+  "status": "author draft frozen for independent review; mathematical and historical acceptance pending",
+  "scope": "Bose radiation counting; Einstein's three gas papers; exact/statistical/thermodynamic distinctions; ideal homogeneous condensation and ensemble caveats.",
+  "sources": [
+    {
+      "id": "bose1924",
+      "author": "S. N. Bose",
+      "title": "Plancks Gesetz und Lichtquantenhypothese",
+      "publication": "Zeitschrift für Physik 26 (1924), 178–181; received 2 July 1924",
+      "doi": "10.1007/BF01327326",
+      "url": "https://homepages.physik.uni-muenchen.de/~vondelft/Lehre/09qm/lec15-16-BoseEinsteinCondensation/Bose1924.pdf",
+      "local": "book/sources/primary/bose1924_ch10.pdf",
+      "inspected": "All four original pages visually read, including Einstein's translation credit and editorial note."
+    },
+    {
+      "id": "einstein1924",
+      "author": "Albert Einstein",
+      "title": "Quantentheorie des einatomigen idealen Gases",
+      "publication": "Sitzungsberichte der Preussischen Akademie der Wissenschaften, physical-mathematical class (1924), 261–267; session 10 July, issue 20 September",
+      "url": "https://www.uni-muenster.de/imperia/md/content/physik_ap/demokritov/mbecfornonphysicists/einstein_1924_1925.pdf",
+      "local": "book/sources/primary/einstein1924_1925_gas_ch10.pdf",
+      "inspected": "All seven original first-paper images read. Compilation PDF pages1–7. Publication issue date corroborated by Pérez–Sauer chronology, not inferred from session."
+    },
+    {
+      "id": "einstein1925ii",
+      "author": "Albert Einstein",
+      "title": "Quantentheorie des einatomigen idealen Gases. Zweite Abhandlung",
+      "publication": "Sitzungsberichte der Preussischen Akademie der Wissenschaften (1925), 3–14; dated December1924, session8January1925, issued9February",
+      "local": "book/sources/primary/einstein1924_1925_gas_ch10.pdf",
+      "inspected": "All twelve original images visually read; compilationPDF9–20. Last page visibly has December1924 and issued9February."
+    },
+    {
+      "id": "einstein1925iii",
+      "author": "Albert Einstein",
+      "title": "Zur Quantentheorie des idealen Gases",
+      "publication": "Sitzungsberichte der Preussischen Akademie der Wissenschaften (1925), 18–25; session29January1925; issued5March according to criticalhistoricalchronology",
+      "url": "https://archive.org/details/sitzungsbericht1925preu/page/18",
+      "local": "book/sources/primary/einstein1925_iii_ch10.pdf",
+      "inspected": "All eight original pages visually read; extracted from annual scan PDFpages34–41. Annual master retained under research/ch10-einstein1925-annual-source.pdf."
+    },
+    {
+      "id": "correspondence",
+      "repository": "S.N.Bose National Centre archive",
+      "items": [
+        {
+          "author": "S.N.Bose",
+          "recipient": "A.Einstein",
+          "date": "4June1924",
+          "url": "https://www.bose.res.in/Prof.S.N.Bose-Archive/objects/0169.jpg",
+          "local": "book/research/ch10-bose-to-einstein-1924.jpg"
+        },
+        {
+          "author": "A.Einstein",
+          "recipient": "S.N.Bose",
+          "date": "2July1924",
+          "url": "https://www.bose.res.in/Prof.S.N.Bose-Archive/objects/0038.jpg",
+          "local": "book/research/ch10-einstein-to-bose-postcard1924.jpg"
+        }
+      ],
+      "inspection": "Both original-letter reproductions downloaded and visually inspected. Selected legible passages used for translation/submission/assessment and polarization reservation. No explicit image reuse permission established; external links only."
+    },
+    {
+      "id": "bose-life",
+      "title": "S N Bose: The Man and His Work, PartII: Life, Lectures and Addresses, Miscellaneous Pieces",
+      "editors": [
+        "C.K.Majumdar",
+        "Partha Ghose",
+        "Enakshi Chatterjee",
+        "Samik Bandyopadhyay",
+        "Santimay Chatterjee (principal editor)"
+      ],
+      "publisher": "S.N.Bose National Centre for Basic Sciences, Calcutta,1994",
+      "local": "book/research/ch10-bose-life.pdf",
+      "url": "https://www.bose.res.in/Prof.S.N.Bose-Archive/objects/Life,%20Lectures%20and%20Addresses,%20Miscellaneous%20Pieces.pdf",
+      "inspected": "Title/copyright/editor page visually inspected; selected text pp29–30 scholarship restriction, p41 correspondence context and following letters, pp97–99 Bengali science teaching, pp104–105 family. Not a whole-volume audit."
+    },
+    {
+      "id": "perez-sauer",
+      "authors": [
+        "Enric Pérez",
+        "Tilman Sauer"
+      ],
+      "title": "Einstein's quantum theory of the monatomic ideal gas: non-statistical arguments for a new statistics",
+      "url": "https://arxiv.org/abs/1004.5567",
+      "inspected": "Selected introduction, chronology and reconstruction headings; original papers independently read before result claims."
+    }
+  ],
+  "proof_obligations": [
+    "Exact histogram and occupation counts; distinguish statistical postulate.",
+    "Controlled entropy limit and concavity/constraint maximization.",
+    "Finite geometric sums, grand product convergence, moment differentiation.",
+    "Finite box state sum and uniform critical low-momentum bound.",
+    "Bose integral/series identity and dimension threshold.",
+    "Fixed-density thermodynamic condensation; canonical strict-condensed regime via conditioning and variance bound.",
+    "Energy/pressure/entropy/heat capacity; explicit classical errors.",
+    "Original fluctuation argument versus exact modern mode statistics.",
+    "Third paper's adiabatic/scaling/field restrictions and nonuniqueness."
+  ],
+  "notation": {
+    "beta": "1/(k_B T), inverse energy; differs from Bose1924 beta=k_B T.",
+    "z": "exp(beta mu), 0<z<1 in finite volume with epsilon0=0.",
+    "lambda_T": "h/sqrt(2pi m k_B T), thermal wavelength, not one monochromatic wavelength.",
+    "n": "N/V, total number density.",
+    "G": "integer number of one-particle modes in an energy group.",
+    "g_s": "Bose function sum z^ell/ell^s.",
+    "E": "total kinetic energy; rest energy removed; potentialenergy zero reference stated.",
+    "P": "thermodynamic pressure.",
+    "hbar": "h/(2 pi), defined in section10.6.",
+    "epsilon": "Nonrelativistic one-mode kinetic energy, rendered varepsilon throughout; epsilon0=0.",
+    "eta": "n lambda_T^3, phase-space density.",
+    "a": "beta/(2m) in critical momentum bounds; locally redefined a=2^(-3/2) in classical expansion, explicitly stated.",
+    "alpha": "-log z=-beta mu for occupation weights; original Bose beta instead energy kT."
+  },
+  "checks": {
+    "numerical": "passed; 54 finite-box roots with Gaussian tail guarantees, enlarged cutoff, three independent integral quadratures <1e-20, 110 pressure-envelope points, inversion/entropy checks",
+    "finite_exact": "35 count cases, rational canonical recurrence N0..5 and conditioning identity, geometric fourth cumulants, finite fixed-mean response derivative difference <2e-11",
+    "browser": {
+      "math_segments": 830,
+      "unique_ids": 42,
+      "numbered_equations": 44,
+      "checked_local_links": 76,
+      "viewports": [
+        {
+          "width": 1440,
+          "math": 830,
+          "mathErrors": 0,
+          "pageOverflow": false,
+          "imagesLoaded": true,
+          "figurePrefix": "\"Fig. 10.\" counter(fig) \". \""
+        },
+        {
+          "width": 390,
+          "math": 830,
+          "mathErrors": 0,
+          "pageOverflow": false,
+          "imagesLoaded": true,
+          "figurePrefix": "\"Fig. 10.\" counter(fig) \". \""
+        }
+      ],
+      "external_svg_geometry": [
+        {
+          "viewBox": [
+            0,
+            0,
+            800.3995361328125,
+            469.1664733886719
+          ],
+          "content": [
+            0,
+            0,
+            800.3995361328125,
+            469.1664733886719
+          ],
+          "clipped": false,
+          "file": "ch10-counting.svg"
+        },
+        {
+          "viewBox": [
+            0,
+            0,
+            872.3995361328125,
+            361.19952392578125
+          ],
+          "content": [
+            0,
+            0,
+            872.3995361328125,
+            361.19952392578125
+          ],
+          "clipped": false,
+          "file": "ch10-bose-functions.svg"
+        },
+        {
+          "viewBox": [
+            0,
+            0,
+            872.3995361328125,
+            368.3995056152344
+          ],
+          "content": [
+            0,
+            0,
+            872.3995361328125,
+            368.3995056152344
+          ],
+          "clipped": false,
+          "file": "ch10-condensation.svg"
+        },
+        {
+          "viewBox": [
+            0,
+            0,
+            1088.3995361328125,
+            353.99951171875
+          ],
+          "content": [
+            0,
+            0,
+            1088.3995361328125,
+            353.99951171875
+          ],
+          "clipped": false,
+          "file": "ch10-thermodynamics.svg"
+        },
+        {
+          "viewBox": [
+            0,
+            0,
+            872.3995361328125,
+            368.3995056152344
+          ],
+          "content": [
+            0,
+            0,
+            872.3995361328125,
+            368.3995056152344
+          ],
+          "clipped": false,
+          "file": "ch10-classical-fluctuations.svg"
+        }
+      ],
+      "print_open_restore": {
+        "open_at_print": 7,
+        "closed_after_print": 7
+      },
+      "page_errors": []
+    },
+    "print": "30 pages; all seven solutions open during print and previous closed state restored",
+    "visual_author": "All five desktop scientific figure screenshots actually viewed; mobile opening and histogram proof, right-hand scrolled Bose-function figure and printed solution page actually viewed. Shared figure scroll includes caption.",
+    "math_review": "pending independent different-model review",
+    "history_review": "pending independent review",
+    "print_pages": 30
+  },
+  "source_hashes": [
+    {
+      "file": "book\\sources\\primary\\bose1924_ch10.pdf",
+      "sha256": "8264afefa394b71ea6845266a3d89a571bb7faf82c4d208a4b2523c0fadeae95"
+    },
+    {
+      "file": "book\\sources\\primary\\einstein1924_1925_gas_ch10.pdf",
+      "sha256": "926a3bd8ae179964c78876971d77533a1eea914b46bad4bc940d312d8566170d"
+    },
+    {
+      "file": "book\\sources\\primary\\einstein1925_iii_ch10.pdf",
+      "sha256": "050abbb40817328a329348b4674c394cf42c794e8089d3c09351d26f8e14be46"
+    }
+  ],
+  "proof_obligations_completed": [
+    "Exact occupation/histogram bijection and distinct independently labeled weights.",
+    "Elementary factorial remainder; entropy concavity and constrained maximum.",
+    "Original Bose histogram variation with fixed-R then large-G and subsequently R-to-infinity reconstruction.",
+    "Finite geometric polynomials, countable finite-support probability construction and heat-sum derivative bounds.",
+    "Canonical coefficient recurrence and positive-temperature finite-N analyticity.",
+    "Photon momentum-shell density with polarization and absent number constraint.",
+    "Periodic massive spectrum, uniform critical low-momentum lattice bound and Gaussian tails.",
+    "Bose integral/series proof, endpoint criterion and dimension-dependent saturation.",
+    "Grand fixed-density ground fraction; strict-condensed canonical conditioning and variance concentration.",
+    "Energy/pressure/entropy; fixed-density heat capacity checked by finite covariance response and canonical fourth-moment conditioning in strict-condensed regime.",
+    "Explicit uniform dilute inversion, pressure and entropy errors.",
+    "Exact group fluctuation versus original entropy-curvature Gaussian reconstruction; grand/canonical ground fluctuation boundary.",
+    "Einstein third paper conditional mechanical scaling, local entropy assumption, Liouville isotropic ansatz, exponential functional equation and explicit nonuniqueness.",
+    "Seven complete solutions; none substitutes for missing core proof."
+  ],
+  "numerical_artifacts": {
+    "generator": "book/code/ch10_figures.py",
+    "results": "book/research/ch10-numerics.json",
+    "exact_and_response_code": "book/code/ch10-selfcheck.py",
+    "exact_and_response_results": "book/research/ch10-selfchecks.json"
+  },
+  "limitations": [
+    "No general interacting condensation or superfluidity theorem.",
+    "Canonical concentration and fluctuation-derived heat capacity proved at fixed strictly condensed temperature; no sharp canonical critical-window distribution claimed.",
+    "Bose/Einstein correspondence images linked but not embedded because no explicit reuse grant was established.",
+    "First/third Einstein issue dates attributed to scholarly chronology; third issue colophon not independently inspected.",
+    "All three gas articles and Bose article original images read; later biographies and source history selectively inspected, not full-career/full-archive audit.",
+    "Original English Bose submitted manuscript not compared to published German translation.",
+    "Exact geometric grand probabilities are modern reconstruction distinct from original macroscopic entropy approximation."
+  ],
+  "frozen_chapter": {
+    "path": "book/chapters/ch10.html",
+    "sha256": "3b9cd53a02f305b83afdcb7b65f3fa95ead730b23c31847895a161ec8615d751",
+    "bytes": 100789,
+    "whitespace_words_including_tex": 11488,
+    "equations": 44,
+    "solutions": 7,
+    "scientific_figures": 5
+  },
+  "artifact_policy": "No further chapter mathematical edits after freeze except explicit reviewer repair. Shared state/index/library edits belong to root.",
+  "generated_artifact_hashes": [
+    {
+      "path": "book/code/ch10_figures.py",
+      "sha256": "d3508835a508191d9037ea6e7c242d8f05a2abbf6489a349cfd6244599802c9d"
+    },
+    {
+      "path": "book/code/ch10-selfcheck.py",
+      "sha256": "c908db6e25da0d0c8a6e7751cb131097da1515fad140166c253003a77a8b0ea1"
+    },
+    {
+      "path": "book/code/ch10-check.py",
+      "sha256": "32ef8fb39cefab4faff187533163c1bc047840865ac860b0a305258c9e2501f6"
+    },
+    {
+      "path": "book/figures/ch10-bose-functions.svg",
+      "sha256": "bb501e490fc18fdc8c87316a3fbc6577f88b5695894ca1dff3f3455611f0324b"
+    },
+    {
+      "path": "book/figures/ch10-classical-fluctuations.svg",
+      "sha256": "fcca7194ea30994e24627e858acc19ffb3dfd1eb655f4a6d3ae63bfef5fd3eb2"
+    },
+    {
+      "path": "book/figures/ch10-condensation.svg",
+      "sha256": "dd659c9b57a9fde182e7a8e67c6d55b84add8679cd182cce504bdf7c8ba312f8"
+    },
+    {
+      "path": "book/figures/ch10-counting.svg",
+      "sha256": "1bde6b2501379f80e6c6aaebf2459515c9a0bfd31a8b89c3ca0d2f4bd0fe2d55"
+    },
+    {
+      "path": "book/figures/ch10-thermodynamics.svg",
+      "sha256": "831c12fcbd9c2939a4b88dfd5b6a2e7229a57e86780008a4936cb2c20347bd43"
+    },
+    {
+      "path": "book/research/ch10-numerics.json",
+      "sha256": "1ac61220b2a5cb8b1477a3ea73690979850faea5d561c59d82677a7170d618f7"
+    },
+    {
+      "path": "book/research/ch10-selfchecks.json",
+      "sha256": "8b8cb903e21ba7246dd5651f95adf084d1ac966662a95fe6055db2834f27bc8d"
+    },
+    {
+      "path": "book/research/ch10-validation.json",
+      "sha256": "d3806d81751af44d7cb72e87557b5460fb4648a9015ff400150caa81d1a798eb"
+    }
+  ],
+  "review_repairs": [
+    {
+      "request": "Independent math reviewer: factorization after eq10.44 gives c1<0; c1=-1 requires explicit calibration.",
+      "repair": "Added explicit classical entropy or ideal-gas-law premise, deriving E/N=-3/(2c1 beta), P=-nkBT/c1 and hence c1=-1 under P=nkBT. No other chapter mathematical changes.",
+      "sha256": "3b9cd53a02f305b83afdcb7b65f3fa95ead730b23c31847895a161ec8615d751",
+      "independent_recheck": "pending"
+    }
+  ],
+  "independent_mathematical_review": "bounded_pass; reviews/ch10-mathematics.md",
+  "additional_corpus_obligation": {
+    "id": "C10-O01",
+    "original_locations": [
+      "Einstein1924p267",
+      "Einstein1925secondpaperp10"
+    ],
+    "task": "Mixing/near-identical-species entropy paradox and wave/interference response",
+    "destination": "C30 expanded sections",
+    "status": "unwritten; original passages independently read, not part of current bounded acceptance"
+  },
+  "independent_history_review": "bounded_pass; reviews/ch10-history.md"
+}

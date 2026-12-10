@@ -1,0 +1,128 @@
+{
+  "precision_digits": 45,
+  "radial_tests": [
+    {
+      "g": 0.1,
+      "p": 0.3,
+      "R": 0.01,
+      "ODE_residual": 2.6086922096792965e-47,
+      "exact_twochannel_factor": 2.647675918229447,
+      "leading_F0": 2.6530731529871834,
+      "relative_error": 0.002034333185144017,
+      "bound": 0.03323083983880986
+    },
+    {
+      "g": 0.1,
+      "p": 1.0,
+      "R": 0.01,
+      "ODE_residual": 6.17759077571751e-47,
+      "exact_twochannel_factor": 1.6039811608173504,
+      "leading_F0": 1.607811284049026,
+      "relative_error": 0.0023821970088615772,
+      "bound": 0.10861992874666652
+    },
+    {
+      "g": 0.1,
+      "p": 3.0,
+      "R": 0.01,
+      "ODE_residual": 1.500084111172431e-46,
+      "exact_twochannel_factor": 1.4342778844893596,
+      "leading_F0": 1.4409518798373302,
+      "relative_error": 0.00463165733801205,
+      "bound": 0.3519277771215286
+    },
+    {
+      "g": 0.3,
+      "p": 0.3,
+      "R": 0.01,
+      "ODE_residual": 1.1358978438322116e-46,
+      "exact_twochannel_factor": 12.220276863250545,
+      "leading_F0": 12.296248874003968,
+      "relative_error": 0.006178470485746212,
+      "bound": 0.04494136457554016
+    },
+    {
+      "g": 0.3,
+      "p": 1.0,
+      "R": 0.01,
+      "ODE_residual": 2.7528516999206423e-46,
+      "exact_twochannel_factor": 5.006574745441305,
+      "leading_F0": 5.043016929941668,
+      "relative_error": 0.007226266539776537,
+      "bound": 0.11355300028968626
+    },
+    {
+      "g": 0.3,
+      "p": 3.0,
+      "R": 0.01,
+      "ODE_residual": 5.479598338039138e-46,
+      "exact_twochannel_factor": 3.6396573530670304,
+      "leading_F0": 3.690548658355695,
+      "relative_error": 0.013789631298707482,
+      "bound": 0.3555947447625857
+    },
+    {
+      "g": 0.6,
+      "p": 0.3,
+      "R": 0.01,
+      "ODE_residual": 8.255189184473519e-46,
+      "exact_twochannel_factor": 145.5458240317166,
+      "leading_F0": 147.47721284162674,
+      "relative_error": 0.013096184642330014,
+      "bound": 0.07312218051139587
+    },
+    {
+      "g": 0.6,
+      "p": 1.0,
+      "R": 0.01,
+      "ODE_residual": 3.6122595697889496e-46,
+      "exact_twochannel_factor": 51.10134600173881,
+      "leading_F0": 51.909871076200226,
+      "relative_error": 0.015575555432887756,
+      "bound": 0.13015026522847437
+    },
+    {
+      "g": 0.6,
+      "p": 3.0,
+      "R": 0.01,
+      "ODE_residual": 7.006492321624085e-46,
+      "exact_twochannel_factor": 26.734504367328967,
+      "leading_F0": 27.565929190962244,
+      "relative_error": 0.03016132044284095,
+      "bound": 0.3699861286904721
+    }
+  ],
+  "outgoing_checks": [
+    {
+      "kappa": -1,
+      "r": 100,
+      "normalization_ratio": 1.0064655098782522
+    },
+    {
+      "kappa": -1,
+      "r": 1000,
+      "normalization_ratio": 1.0007198848853316
+    },
+    {
+      "kappa": -1,
+      "r": 10000,
+      "normalization_ratio": 1.0000575176421385
+    },
+    {
+      "kappa": 1,
+      "r": 100,
+      "normalization_ratio": 1.0064655098782522
+    },
+    {
+      "kappa": 1,
+      "r": 1000,
+      "normalization_ratio": 1.0007198848853316
+    },
+    {
+      "kappa": 1,
+      "r": 10000,
+      "normalization_ratio": 1.0000575176421385
+    }
+  ],
+  "scope": "Author numerical checks; analytic derivations in chapter; no independent acceptance"
+}

@@ -1,0 +1,5 @@
+# Planck 1916 separatrix phase-volume asymptotic: bounded independent review
+
+PASS for `book/research/corpus-planck-luna-1916-asymmetric-separatrix-limit-work.md`, SHA-256 `3fcd4b9cca5efe62af415a3381add08f3431fea898ac19a2b0fa45a955751a55`, for U→0+ with V bounded away from zero. I independently checked the elliptic-integral substitution and the explicit split proof: the limiting constants log[2/(√2+1)] and log(√2+1) sum to log 2, giving log(4/k′); splitting near t=k′ and bounding the remaining difference yields the stated O(k′² log(1/k′)). Integrating ∂U I gives the +1/2 and O(U² V^(−3/2) log(V/U)) terms. Independent 45-digit numerical evaluations at U=10^(−3),10^(−5),10^(−7), V=2 support the remainder scale. The logarithmic density is locally integrable near each V>0.
+
+This is a phase-volume coordinate limit, not an independent proof of dynamical instability, global continuation through the separatrix, the joint U=V=0 endpoint, or a chapter render review. Planck's p.410 source attribution and the distinction from nonlinear trajectories remain appropriately qualified.

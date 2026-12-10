@@ -1,0 +1,322 @@
+{
+  "chapter": "C15",
+  "scope": "Selected original hydrogen, rotor, Stark and angular-vector source trail; not a complete scientist corpus audit",
+  "inspection_date": "2026-12-09",
+  "source_records": [
+    {
+      "id": "Pauli1926",
+      "authors": [
+        "W. Pauli jr."
+      ],
+      "original_title": "Über das Wasserstoffspektrum vom Standpunkt der neuen Quantenmechanik",
+      "journal": "Zeitschrift für Physik",
+      "volume": "36",
+      "issue": "5",
+      "pages": "336–363",
+      "year": 1926,
+      "doi": "10.1007/BF01450175",
+      "publisher_url": "https://link.springer.com/article/10.1007/BF01450175",
+      "metadata_status": "Publisher DOI/bibliography plus original volume title/contents inspected; public-availability date remains unestablished",
+      "original_scan_status": "Original German article recovered from digitized volume; author inspected selected controlling page images, not all 28 original pages",
+      "accessed_type": "Annotated scan of English translation, paginated 387–415",
+      "accessed_file": "research/ch15-pauli1926-translation.pdf",
+      "accessed_url": "https://informationphilosopher.com/solutions/scientists/pauli/H_Spectrum_Pauli.pdf",
+      "edition_limit": "Translation associated with van der Waerden Sources of Quantum Mechanics; hosted scan lacks imprint, exact reprint edition not authenticated",
+      "receipt": "17January1926, directly visible on original p336 and translation p387",
+      "read_passages": "Selected translation passages within pp387,398–415; text and listed rendered formula pages, not a page-by-page complete collation",
+      "visually_inspected_translation_pages": [
+        387,
+        395,
+        398,
+        403,
+        404,
+        405,
+        406,
+        409,
+        412
+      ],
+      "crosswalk": [
+        {
+          "source": "German351 eq50–52,I–IV; translation403",
+          "chapter": "15.27–15.36",
+          "status": "Ordered algebra reconstructed; original vector is -A/kappa in this chapter"
+        },
+        {
+          "source": "German352–353 eq53; translation405–406",
+          "chapter": "15.49",
+          "status": "Overbar explicitly deletes unequal-energy entries; full-space regularity and compressed identity proved locally"
+        },
+        {
+          "source": "German354–357 eq54–68; translation406–410",
+          "chapter_anchor": "pauli-original-recurrence",
+          "status": "All adjacent angular factors, recurrence and termination reconstructed"
+        },
+        {
+          "source": "German359–361 eq75–85; translation412–413 selected eq78–84",
+          "chapter": "15.50",
+          "status": "Independent finite rotations, signs and physical unit conversion proved"
+        },
+        {
+          "source": "German361–363 section6; translation413–415",
+          "chapter_anchor": "limits",
+          "status": "Spin/relativistic limitations retained as model changes"
+        }
+      ],
+      "limitations": "Selected original technical passages collated against separate translation; not a word-for-word collation of every page or full correction/companion-paper audit. Translation imprint still unauthenticated.",
+      "original_file": "research/ch15-pauli1926-de.pdf",
+      "original_scan_url": "https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1926_36/page/n343/mode/1up",
+      "original_extract_sha256": "d359029a5fc2ef5c15c5e4c2ecb9c5710e317e76c8dd8670722572c9ca789377",
+      "original_provenance": "Exact 28-page extract of printed336–363 from archive volume; full volume provenance and IA SHA1 verification held by independent rechecker. Author copied extract byte-for-byte from reviews/ch15-recheck-pauli1926-de.pdf.",
+      "visually_inspected_original_pages": [
+        336,
+        343,
+        344,
+        349,
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361,
+        362,
+        363
+      ],
+      "original_front_matter_inspected": [
+        "Volume title (March–May1926)",
+        "Contents pV: fifth issue closed27March1926; article336, next364"
+      ],
+      "issue_closure": "27 March1926 explicitly printed in volume contents pV; not proof of public-availability day",
+      "literal_source_comparisons": [
+        {
+          "location": "German358 eq69 versus353 eq53 and359 eq75",
+          "claim": "First RHS carries extra3/2 multiplying eF zbar; eF zbar agrees with last RHS and model. Cause unresolved."
+        },
+        {
+          "location": "German343 eq13star versus344 eq23 and358 eq70",
+          "claim": "First gives full signed s range; latter print nonnegative s while358 refers back to13star. Full signed set used; no cause inferred."
+        }
+      ]
+    },
+    {
+      "id": "Schrodinger1926I",
+      "authors": [
+        "Erwin Schrödinger"
+      ],
+      "original_title": "Quantisierung als Eigenwertproblem. Erste Mitteilung",
+      "journal": "Annalen der Physik",
+      "series_volume": "4th series 79",
+      "cumulative_volume": "384",
+      "pages": "361–376",
+      "year": 1926,
+      "doi": "10.1002/andp.19263840404",
+      "file": "sources/primary/ch13_schrodinger1926_i.pdf",
+      "receipt": "27 January 1926, p376",
+      "read_text_pages": "361–376",
+      "visually_inspected_pages": [
+        363,
+        364,
+        365,
+        366,
+        367,
+        368,
+        369
+      ],
+      "crosswalk": [
+        {
+          "source": "p363 eq7; p364 eq8–10",
+          "chapter": "15.10–15.16",
+          "status": "full angular/domain endpoints and factorization supplied"
+        },
+        {
+          "source": "pp365–368 eq12–17",
+          "chapter": "15.24–15.26 and following gamma proof",
+          "status": "Laplace first-order transform and endpoint coefficient derived"
+        },
+        {
+          "source": "p369 eq18; pp370–371 counting",
+          "chapter": "15.14,15.22",
+          "status": "residue polynomial, normalization and multiplicity reconstructed"
+        }
+      ],
+      "limit": "Original received date distinct from later addendum; no all-career coverage claim"
+    },
+    {
+      "id": "Schrodinger1926II",
+      "authors": [
+        "Erwin Schrödinger"
+      ],
+      "original_title": "Quantisierung als Eigenwertproblem. Zweite Mitteilung",
+      "journal": "Annalen der Physik",
+      "series_volume": "4th series 79",
+      "cumulative_volume": "384",
+      "pages": "489–527",
+      "year": 1926,
+      "doi": "10.1002/andp.19263840602",
+      "file": "sources/primary/ch13_schrodinger1926_ii.pdf",
+      "receipt": "23 February 1926, p527 (also C13 ledger)",
+      "read_text_pages": "518–522",
+      "visually_inspected_pages": [
+        519,
+        520,
+        521
+      ],
+      "crosswalk": [
+        {
+          "source": "pp519–520 eq29–31",
+          "chapter_anchor": "rotor",
+          "status": "circle modes, multiplicity and periodic domain supplied"
+        },
+        {
+          "source": "pp520–522 eq32–34prime",
+          "chapter": "15.4–15.9",
+          "status": "complete sphere harmonics, self-adjoint angular domain and rotor supplied"
+        }
+      ]
+    },
+    {
+      "id": "Schrodinger1926III",
+      "authors": [
+        "Erwin Schrödinger"
+      ],
+      "original_title": "Quantisierung als Eigenwertproblem. Dritte Mitteilung. Störungstheorie, mit Anwendung auf den Starkeffekt der Balmerlinien",
+      "journal": "Annalen der Physik",
+      "series_volume": "4th series 80",
+      "cumulative_volume": "385",
+      "pages": "437–490",
+      "year": 1926,
+      "doi": "10.1002/andp.19263851302",
+      "file": "sources/primary/ch13_schrodinger1926_iii.pdf",
+      "receipt": "10 May 1926, p490",
+      "read_text_pages": "Selected passages within437–439,448–490; imperfect OCR, listed original formula pages inspected visually, not a page-by-page complete collation",
+      "visually_inspected_pages": [
+        457,
+        458,
+        463,
+        468,
+        469,
+        474,
+        476,
+        478,
+        480,
+        482,
+        487,
+        488,
+        489,
+        490
+      ],
+      "crosswalk": [
+        {
+          "source": "pp448–456 secular eq22",
+          "chapter": "15.47",
+          "status": "bounded finite-degeneracy theorem with quantified remainder; uniform full Stark limit not asserted"
+        },
+        {
+          "source": "pp457–464 eq33–64, especially46,62",
+          "chapter": "15.41–15.46",
+          "status": "metric, Jacobian, separated waves, norms and first shifts proved"
+        },
+        {
+          "source": "pp464–467 eq65,65prime",
+          "chapter": "15.51–15.54",
+          "status": "full finite factorial formula and projection rules proved"
+        },
+        {
+          "source": "pp468–469 Tables1–4",
+          "chapter_anchor": "balmer-tables",
+          "status": "56 state-combination rows recomputed, 55 match literal theory, one located discrepancy; dash observational rows not extra states"
+        },
+        {
+          "source": "pp474–477",
+          "chapter_anchor": "series-total",
+          "status": "historical limitations preserved; no blanket empirical intensity confirmation"
+        },
+        {
+          "source": "pp478–483 eq66–78; p489 eq121–124",
+          "chapter": "15.55",
+          "status": "full spherical tridiagonal construction and its equality with parabolic result"
+        },
+        {
+          "source": "pp487–488 eq116–120",
+          "chapter": "15.51–15.53",
+          "status": "finite unlike-scale Laguerre products independently reconstructed"
+        },
+        {
+          "source": "pp489–490 correction-stage Pauli communication",
+          "chapter": "15.56–15.59",
+          "status": "general-n Lyman/Balmer totals proved via Laplace moments and angular traces"
+        },
+        {
+          "source": "p476 footnote2 correction-stage addition",
+          "chapter_anchor": "series-total",
+          "status": "Initial fourth-power doubt explicitly withdrawn after correcting earlier time-derivative ansatz; excitation and empirical disagreements remain"
+        }
+      ],
+      "discrepancies": [
+        {
+          "location": "p469 Table3 Hgamma sigma (302)(101)",
+          "literal": 88232,
+          "recomputed": 83232,
+          "literal_weighted_total": 305685,
+          "printed_total_and_recomputed_total": 300685,
+          "evidence": "research/ch15-source-iii-p469-number-detail.png",
+          "historical_cause": "unresolved; no inspected erratum"
+        },
+        {
+          "location": "p476 Hgamma decimal",
+          "literal_approximation": "0.0008312...",
+          "exact_p476_expression_and_correction_stage_formula": "0.00082738319715781...",
+          "historical_cause": "unresolved"
+        },
+        {
+          "location": "p458 eq36",
+          "literal": "r2=x2+y2+z2=(lambda1+lambda2)/2",
+          "reconstruction": "r=(lambda1+lambda2)/2; r2=(lambda1+lambda2)^2/4 from eq33",
+          "historical_cause": "unresolved; no erratum claim"
+        }
+      ],
+      "repair_inspection": "Original p457 eq32(+eFz),33(z=(lambda1-lambda2)/2),463 eq62 sign,476 correction-stage footnote withdrawal actually viewed in repair pass"
+    },
+    {
+      "id": "BHJ1926",
+      "authors": [
+        "Max Born",
+        "Werner Heisenberg",
+        "Pascual Jordan"
+      ],
+      "original_title": "Zur Quantenmechanik. II.",
+      "journal": "Zeitschrift für Physik",
+      "volume": "35",
+      "pages": "557–615",
+      "year": 1926,
+      "doi": "10.1007/BF01379806",
+      "file": "sources/primary/ch12_born_heisenberg_jordan1926_de.pdf",
+      "receipt": "16 November 1925, original p557, established C12",
+      "read_text_pages": "602–605",
+      "visually_inspected_pages": [
+        602,
+        603,
+        604,
+        605
+      ],
+      "crosswalk": [
+        {
+          "source": "p602 eq21–24",
+          "chapter_anchor": "vector-reduction",
+          "status": "full finite j selection by tensor decomposition proved"
+        },
+        {
+          "source": "pp603–605 eq25–34",
+          "chapter": "15.37–15.39",
+          "status": "all same/adjacent-j m-dependent factors proved before use; circular sqrt2 convention translated"
+        }
+      ],
+      "limit": "The entire original field and continuum corpus remains outside this chapter"
+    }
+  ],
+  "reproduction_rights_note": "Research inspection copies and mathematical excerpts; no new archival image license asserted. Original scientific figures generated locally."
+}

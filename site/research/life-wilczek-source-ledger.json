@@ -1,0 +1,177 @@
+{
+  "chapter": "life-wilczek",
+  "html": "book/lives/wilczek.html",
+  "html_sha256": "62e2f7b13af995c3bccd34e641a3e4080c004cf37ae4042b577d94dc91c33d1a",
+  "identity_rule": "All sources below were checked for explicit identification of Frank Wilczek as the physicist (or exact byline on the cited publication); no similarly named person is used.",
+  "sources": [
+    {
+      "id": "autobio",
+      "url": "https://www.frankawilczek.com/single-post/2017/11/08/biography-of-nobel-laureate-frank-wilczek",
+      "citation": "Frank Wilczek, Biography of Nobel Laureate Frank Wilczek, 8 Nov 2017",
+      "type": "first-person retrospective",
+      "read_scope": "Full web essay read.",
+      "supports": "Family migration, childhood setting, school, interests, religious background and evolution, Chicago and Princeton transitions, family names and self-description of later work.",
+      "limits": "Published decades later; not contemporaneous records; no family archive consulted."
+    },
+    {
+      "id": "about",
+      "url": "https://www.frankawilczek.com/about?lang=en",
+      "citation": "Frank Wilczek official biography and website",
+      "type": "author-maintained institutional/career summary",
+      "read_scope": "Full biography read and checked 9 Dec 2026.",
+      "supports": "Professional chronology, research themes, family/marriage, books and current self-reported outside appointments.",
+      "limits": "Author-maintained; external positions require host-institution confirmation for current status."
+    },
+    {
+      "id": "cv",
+      "url": "https://search.asu.edu/profile/1723883/cv",
+      "citation": "Frank Wilczek, Curriculum Vitae, March 2018",
+      "type": "first-person supplied CV",
+      "read_scope": "Full searchable PDF text read; page images not visually inspected.",
+      "supports": "Education, academic appointments through 2018, marriage date, children names and birth dates.",
+      "limits": "Historical CV; does not establish current appointment status."
+    },
+    {
+      "id": "lindau",
+      "url": "https://mediatheque.lindau-nobel.org/laureates/wilczek/research-profile",
+      "citation": "Roberto Lalli, Research Profile — Frank Wilczek, Lindau Mediatheque",
+      "type": "scholarly retrospective",
+      "read_scope": "Full web article read.",
+      "supports": "Birthplace/date, family background, education, Freund/Gross relations, research historical context and career overview.",
+      "limits": "Retrospective secondary account; not contemporaneous documentation."
+    },
+    {
+      "id": "aip",
+      "url": "https://history.aip.org/catalog/icos/44536.html",
+      "citation": "AIP oral history interview catalogue, 4 Jun 2020",
+      "type": "archival catalogue",
+      "read_scope": "Catalogue summary and identity terms read; transcript/audio not accessed.",
+      "supports": "Existence/date/interviewer of oral history; topics and named interlocutors only.",
+      "limits": "Not a transcript; use only as catalogue-level evidence."
+    },
+    {
+      "id": "mit",
+      "url": "https://physics.mit.edu/faculty/frank-wilczek/",
+      "citation": "MIT Physics faculty profile, checked 9 Dec 2026",
+      "type": "current institutional record",
+      "read_scope": "Current profile read.",
+      "supports": "Emeritus title, MIT affiliation, award/honor summaries and current research interests.",
+      "limits": "Institutional profile is not complete employment record."
+    },
+    {
+      "id": "gw",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.30.1343",
+      "citation": "Gross and Wilczek, Ultraviolet Behavior of Non-Abelian Gauge Theories, PRL 30(26), 1343–1346 (1973), DOI 10.1103/PhysRevLett.30.1343",
+      "type": "original publication record",
+      "read_scope": "APS metadata and searchable p.1343 text read; no personal visual inspection of page image; direct PDF returned 403.",
+      "supports": "Byline, title, publication date and abstract-level claim.",
+      "limits": "Full paper not read for portrait; Terra separately inspected p.1343 and p.1346 scans in C62 review."
+    },
+    {
+      "id": "gw1",
+      "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.8.3633",
+      "citation": "Gross and Wilczek, Asymptotically Free Gauge Theories I, PRD 8, 3633–3652 (1973)",
+      "type": "original publication record",
+      "read_scope": "Publisher metadata and abstract only.",
+      "supports": "Publication identity, byline, issue details and abstract scope.",
+      "limits": "Article not read."
+    },
+    {
+      "id": "gw2",
+      "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.9.980",
+      "citation": "Gross and Wilczek, Asymptotically Free Gauge Theories II, PRD 9, 980–993 (1974)",
+      "type": "original publication record",
+      "read_scope": "Publisher metadata and abstract only.",
+      "supports": "Publication identity, byline, issue details and abstract scope.",
+      "limits": "Article not read."
+    },
+    {
+      "id": "politzer",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.30.1346",
+      "citation": "Politzer, Reliable Perturbative Results for Strong Interactions?, PRL 30(26), 1346–1349 (1973)",
+      "type": "independent contemporaneous publication record",
+      "read_scope": "Publisher metadata and abstract only.",
+      "supports": "Separate independent byline and publication record.",
+      "limits": "Article not read here; no joint collaboration inferred."
+    },
+    {
+      "id": "nobel",
+      "url": "https://www.nobelprize.org/prizes/physics/2004/summary/",
+      "citation": "Nobel Foundation, 2004 Physics Prize",
+      "type": "official award record",
+      "read_scope": "Laureate list and citation read.",
+      "supports": "Three awardees and exact award rationale.",
+      "limits": "Award wording does not settle complete historical attribution."
+    },
+    {
+      "id": "nobellecture",
+      "url": "https://www.nobelprize.org/prizes/physics/2004/wilczek/lecture/",
+      "citation": "Wilczek, Asymptotic Freedom: From Paradox to Paradigm, Nobel lecture, 8 Dec 2004",
+      "type": "first-person retrospective lecture",
+      "read_scope": "Full searchable text read; page images not visually inspected.",
+      "supports": "Wilczek's later reconstruction of the QCD work and Nobel contribution.",
+      "limits": "Participant account, three decades later; not a contemporary paper or complete archival record."
+    },
+    {
+      "id": "pq",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.38.1440",
+      "citation": "Peccei and Quinn, CP Conservation in the Presence of Pseudoparticles, PRL 38(25), 1440–1443 (1977), DOI 10.1103/PhysRevLett.38.1440",
+      "type": "original publication record",
+      "read_scope": "APS metadata and abstract read; paper pages not inspected.",
+      "supports": "Prior publication of the Peccei-Quinn symmetry mechanism, authorship and bibliographic trail.",
+      "limits": "Abstract-level only; no derivation reconstructed."
+    },
+    {
+      "id": "wilczekaxion",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.40.279",
+      "citation": "Wilczek, Problem of Strong P and T Invariance in the Presence of Instantons, PRL 40(5), 279–282 (1978), DOI 10.1103/PhysRevLett.40.279",
+      "type": "original publication record",
+      "read_scope": "Publisher metadata and abstract only; paper pages not inspected.",
+      "supports": "Wilczek's separate 1978 publication and stated pseudoscalar-particle result.",
+      "limits": "Abstract-level only."
+    },
+    {
+      "id": "weinberg",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.40.223",
+      "citation": "Weinberg, A New Light Boson?, PRL 40(4), 223–226 (1978), DOI 10.1103/PhysRevLett.40.223",
+      "type": "original publication record",
+      "read_scope": "Publisher metadata and abstract read; paper pages not inspected.",
+      "supports": "Separate related Weinberg paper and byline/publication date.",
+      "limits": "Abstract-level only; independent chronology supplied by Wilczek retrospective."
+    },
+    {
+      "id": "axionretro",
+      "url": "https://garfield.library.upenn.edu/classics1991/A1991FE77000001.pdf",
+      "citation": "Frank Wilczek, The Birth of Axions, Current Contents/Engineering, Technology & Applied Sciences, no.16 (22 Apr 1991), 8–9",
+      "type": "first-person retrospective essay",
+      "read_scope": "Both pages read in searchable scan; no publisher original image inspected.",
+      "supports": "Wilczek's account of recognition of Peccei-Quinn priority, naming the axion, Shrock/Weinberg discussion and subsequent independent work.",
+      "limits": "Retrospective recollection written approximately 13 years after events; not contemporaneous correspondence."
+    },
+    {
+      "id": "book",
+      "url": "https://www.nature.com/articles/333220a0",
+      "citation": "Frank Wilczek and Betsy Devine, Longing for the Harmonies: Themes and Variations from Modern Physics (W. W. Norton, 1988), title/authors/year cross-checked against Chris Quigg, Nature 333, 220 (1988).",
+      "type": "book bibliographic record and institutional biography",
+      "read_scope": "MIT biography and full searchable text of Quigg review page read; book not read.",
+      "supports": "Coauthored public-facing book and publication date.",
+      "limits": "Contemporary review metadata/title page evidence only; no claim about the full book contents."
+    },
+    {
+      "id": "templeton",
+      "url": "https://physics.mit.edu/faculty/frank-wilczek/",
+      "citation": "MIT Physics current profile, awards list",
+      "type": "institutional record",
+      "read_scope": "Current awards list read.",
+      "supports": "Templeton Prize year 2022.",
+      "limits": "No separate award file inspected."
+    }
+  ],
+  "unresolved": [
+    "No personal correspondence, school files, family archive, or direct contemporaneous appointment records consulted.",
+    "AIP oral-history transcript and recording remain unaccessed.",
+    "Complete 1973–74 Gross–Wilczek, 1977 Peccei–Quinn, and 1978 Weinberg/Wilczek papers were not read; publisher PDFs not downloaded or visually inspected.",
+    "Wilczek's chronology for axion recognition and the later Shrock/Weinberg conversation rests on his 1991 retrospective; no contemporaneous correspondence checked.",
+    "The later history of axion model variants and experimental searches is beyond this biographical treatment."
+  ]
+}

@@ -1,0 +1,465 @@
+{
+  "environment": "3.13.5",
+  "method": "radial-variable quadrature; bisection, independent of author code",
+  "roots": [
+    {
+      "theta": 0.005,
+      "q": 0.9999794375630646,
+      "pressure": 0.4000411218295016,
+      "number_residual": 7.815970093361102e-14
+    },
+    {
+      "theta": 0.02,
+      "q": 0.9996708177770461,
+      "pressure": 0.4006575831462824,
+      "number_residual": 1.6719958750854857e-13
+    },
+    {
+      "theta": 0.05,
+      "q": 0.9979360702661584,
+      "pressure": 0.40409689924953557,
+      "number_residual": 1.7896795156957523e-13
+    },
+    {
+      "theta": 0.1,
+      "q": 0.9916412363705351,
+      "pressure": 0.4161887374339189,
+      "number_residual": 1.2034817586936697e-13
+    },
+    {
+      "theta": 0.5,
+      "q": 0.7431120842588239,
+      "pressure": 0.681094891193565,
+      "number_residual": 1.0391687510491465e-13
+    },
+    {
+      "theta": 1,
+      "q": -0.021460754986785346,
+      "pressure": 1.1311595691791267,
+      "number_residual": 1.092459456231154e-13
+    },
+    {
+      "theta": 2,
+      "q": -2.461438843431532,
+      "pressure": 2.093568886444831,
+      "number_residual": 4.6851411639181606e-14
+    }
+  ],
+  "fixed_density_bound": [
+    {
+      "theta": 0.01,
+      "error": 9.275913370743183e-12,
+      "bound": 9.256866571672588e-10,
+      "pass": true
+    },
+    {
+      "theta": 0.02,
+      "error": 5.91402149474618e-10,
+      "bound": 5.9315940411211064e-08,
+      "pass": true
+    },
+    {
+      "theta": 0.05,
+      "error": 1.5206504422327072e-07,
+      "bound": 7.09387934732308e-05,
+      "pass": true
+    },
+    {
+      "theta": 0.1,
+      "error": 1.2331931431242005e-05,
+      "bound": 0.01895852105612658,
+      "pass": true
+    }
+  ],
+  "heat_capacity": [
+    {
+      "theta": 0.01,
+      "Cv_over_NkB": 0.04933339883233921,
+      "ratio_to_leading": 0.9997036725584266
+    },
+    {
+      "theta": 0.025,
+      "Cv_over_NkB": 0.12314058297931084,
+      "ratio_to_leading": 0.998139969749703
+    },
+    {
+      "theta": 0.05,
+      "Cv_over_NkB": 0.24487407008755702,
+      "ratio_to_leading": 0.9924372249835223
+    }
+  ],
+  "sommerfeld": [
+    {
+      "a": 0.5,
+      "t": 0.01,
+      "error": 6.483924508415839e-12,
+      "bound": 1.4849242404918235e-10,
+      "pass": true
+    },
+    {
+      "a": 0.5,
+      "t": 0.02,
+      "error": 4.181575086192879e-10,
+      "bound": 9.504584081965096e-09,
+      "pass": true
+    },
+    {
+      "a": 0.5,
+      "t": 0.05,
+      "error": 1.0839541120244434e-07,
+      "bound": 1.1346480473843144e-05,
+      "pass": true
+    },
+    {
+      "a": 0.5,
+      "t": 0.1,
+      "error": 9.089220636138151e-06,
+      "bound": 0.0029780932663151178,
+      "pass": true
+    },
+    {
+      "a": 0.5,
+      "t": 0.2,
+      "error": 0.00034810340589819244,
+      "bound": 0.08642331522463718,
+      "pass": true
+    },
+    {
+      "a": 0.5,
+      "t": 0.5,
+      "error": 0.031923139703881165,
+      "bound": 3.5158023095755473,
+      "pass": true
+    },
+    {
+      "a": 1.5,
+      "t": 0.01,
+      "error": 2.7762792065288977e-12,
+      "bound": 3.181980515340396e-11,
+      "pass": true
+    },
+    {
+      "a": 1.5,
+      "t": 0.02,
+      "error": 1.785455672198566e-10,
+      "bound": 2.037825341867544e-09,
+      "pass": true
+    },
+    {
+      "a": 1.5,
+      "t": 0.05,
+      "error": 4.5223917055636775e-08,
+      "bound": 1.202046694053324e-05,
+      "pass": true
+    },
+    {
+      "a": 1.5,
+      "t": 0.1,
+      "error": 3.4562618392297573e-06,
+      "bound": 0.0036699742873095927,
+      "pass": true
+    },
+    {
+      "a": 1.5,
+      "t": 0.2,
+      "error": 0.00021432718193553635,
+      "bound": 0.1019400672299989,
+      "pass": true
+    },
+    {
+      "a": 1.5,
+      "t": 0.5,
+      "error": 0.0063992945017313785,
+      "bound": 2.0606720805004217,
+      "pass": true
+    }
+  ],
+  "finite": {
+    "trace_product_error": 1.1368683772161603e-13,
+    "recurrence_error": 4.440892098500626e-16
+  },
+  "virial": [
+    {
+      "eta": 1,
+      "x": 0.005,
+      "z": 0.0050088460321024,
+      "ratio": 1.0008838009879084,
+      "error": 1.2920553515982647e-11,
+      "bound": 1.1253448664720307e-07,
+      "pass": true
+    },
+    {
+      "eta": 1,
+      "x": 0.03,
+      "z": 0.030319756577703152,
+      "ratio": 1.0053003338070499,
+      "error": 3.0019886576582167e-09,
+      "bound": 2.4915775201697228e-05,
+      "pass": true
+    },
+    {
+      "eta": 1,
+      "x": 0.08,
+      "z": 0.08229244466830213,
+      "ratio": 1.0141210720763072,
+      "error": 5.683542370071848e-08,
+      "bound": 0.0004965888783490162,
+      "pass": true
+    },
+    {
+      "eta": 1,
+      "x": 0.125,
+      "z": 0.1306380934603824,
+      "ratio": 1.022045739977519,
+      "error": 2.165001256049237e-07,
+      "bound": 0.0019818590717637736,
+      "pass": true
+    },
+    {
+      "eta": -1,
+      "x": 0.005,
+      "z": 0.004991168355375627,
+      "ratio": 0.9991160340086875,
+      "error": 1.333377852574813e-11,
+      "bound": 1.1143089724567829e-07,
+      "pass": true
+    },
+    {
+      "eta": -1,
+      "x": 0.03,
+      "z": 0.02968335113699199,
+      "ratio": 0.9946937260797316,
+      "error": 3.0075314461086577e-09,
+      "bound": 2.3485237423835877e-05,
+      "pass": true
+    },
+    {
+      "eta": -1,
+      "x": 0.08,
+      "z": 0.07776648907406174,
+      "ratio": 0.9858366868678992,
+      "error": 5.7125522423540076e-08,
+      "bound": 0.0004241587719445165,
+      "pass": true
+    },
+    {
+      "eta": -1,
+      "x": 0.125,
+      "z": 0.11958673541046808,
+      "ratio": 0.9778511314242795,
+      "error": 2.1822895479584048e-07,
+      "bound": 0.0015492333969660626,
+      "pass": true
+    }
+  ],
+  "phase_integral": [
+    {
+      "A": 0.03,
+      "integral": 1.0882796185405306,
+      "expected": 1.0882796185405306
+    },
+    {
+      "A": 1,
+      "integral": 6.283185307179586,
+      "expected": 6.283185307179586
+    },
+    {
+      "A": 7,
+      "integral": 16.623745764132163,
+      "expected": 16.623745764132163
+    }
+  ],
+  "trap_counts": [
+    {
+      "S": 0,
+      "number": 1,
+      "energy": 0
+    },
+    {
+      "S": 1,
+      "number": 4,
+      "energy": 3
+    },
+    {
+      "S": 3,
+      "number": 20,
+      "energy": 45
+    },
+    {
+      "S": 10,
+      "number": 286,
+      "energy": 2145
+    },
+    {
+      "S": 30,
+      "number": 5456,
+      "energy": 122760
+    }
+  ],
+  "chapter_sha256": "16275f365b26bd2744c6510d7101bd2ce96edd13adb344c7ccf9e119fb5c2cbc",
+  "svg": {
+    "ch22-eos.svg": {
+      "sha256": "12fe9100a752419e6d9e8dedc485cfa9e69c7c8857d1a727a58466928321e2d5",
+      "nan_inf": false,
+      "text_labels": [
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.17812500000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344 20.554102\" y=\"-4.389062500000001\">âˆ’1</tspan>\n       ",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.06875000000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344\" y=\"-4.279687500000001\">0</tspan>\n       ",
+        "T / TF",
+        "âˆ’2.5",
+        "âˆ’2.0",
+        "âˆ’1.5",
+        "âˆ’1.0",
+        "âˆ’0.5",
+        "0.0",
+        "0.5",
+        "1.0",
+        "mu / EF",
+        "Exact integral root",
+        "Fourth order",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.17812500000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344 20.554102\" y=\"-4.389062500000001\">âˆ’1</tspan>\n       ",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.06875000000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344\" y=\"-4.279687500000001\">0</tspan>\n       ",
+        "T / TF",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.17812500000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344 20.554102\" y=\"-4.389062500000001\">âˆ’1</tspan>\n       ",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.06875000000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344\" y=\"-4.279687500000001\">0</tspan>\n       ",
+        "P / (n EF)",
+        "Exact pressure",
+        "Classical P = n kBT",
+        "Zero T: 2/5",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.17812500000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344 20.554102\" y=\"-4.389062500000001\">âˆ’1</tspan>\n       ",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 9.141602 20.501465 27.5\" y=\"-0.06875000000000142\">2Ã—10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"34.603809 41.055566\" y=\"-4.279687500000001\">âˆ’2</tspan>\n       ",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 9.141602 20.501465 27.5\" y=\"-0.06875000000000142\">3Ã—10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"34.603809 41.055566\" y=\"-4.279687500000001\">âˆ’2</tspan>\n       ",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 9.141602 20.501465 27.5\" y=\"-0.06875000000000142\">4Ã—10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"34.603809 41.055566\" y=\"-4.279687500000001\">âˆ’2</tspan>\n       ",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 9.141602 20.501465 27.5\" y=\"-0.06875000000000142\">6Ã—10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"34.603809 41.055566\" y=\"-4.279687500000001\">âˆ’2</tspan>\n       ",
+        "T / TF (bound regime)",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.06875000000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344 20.554102\" y=\"-4.279687500000001\">âˆ’9</tspan>\n       ",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.06875000000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344 20.554102\" y=\"-4.279687500000001\">âˆ’8</tspan>\n       ",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.17812500000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344 20.554102\" y=\"-4.389062500000001\">âˆ’7</tspan>\n       ",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.06875000000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344 20.554102\" y=\"-4.279687500000001\">âˆ’6</tspan>\n       ",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.17812500000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344 20.554102\" y=\"-4.389062500000001\">âˆ’5</tspan>\n       ",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.17812500000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344 20.554102\" y=\"-4.389062500000001\">âˆ’4</tspan>\n       ",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.06875000000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344 20.554102\" y=\"-4.279687500000001\">âˆ’3</tspan>\n       ",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.06875000000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344 20.554102\" y=\"-4.279687500000001\">âˆ’2</tspan>\n       ",
+        "Error in mu / EF",
+        "Absolute mu error",
+        "Proved bound22.22"
+      ]
+    },
+    "ch22-occupation.svg": {
+      "sha256": "ac571a10d67324413f4d742a843025952e5d032ffd012e39796a4df830de1dd6",
+      "nan_inf": false,
+      "text_labels": [
+        "0.0",
+        "0.5",
+        "1.0",
+        "1.5",
+        "2.0",
+        "Energy / mu",
+        "0.0",
+        "0.2",
+        "0.4",
+        "0.6",
+        "0.8",
+        "1.0",
+        "Mean mode occupation",
+        "kBT/mu = 0.03",
+        "kBT/mu = 0.1",
+        "kBT/mu = 0.3",
+        "0.0",
+        "0.2",
+        "0.4",
+        "0.6",
+        "0.8",
+        "1.0",
+        "Mean occupation f",
+        "0.0",
+        "0.2",
+        "0.4",
+        "0.6",
+        "0.8",
+        "1.0",
+        "Number variance",
+        "Fermi: f(1-f)",
+        "Poisson: f"
+      ]
+    },
+    "ch22-trap.svg": {
+      "sha256": "6a932bc0d2276cc33bfc963f57c87971f92cf6985748055c7043d2e55086a334",
+      "nan_inf": false,
+      "text_labels": [
+        "0",
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "Shell index s = shifted energy / (h nu)",
+        "0",
+        "100",
+        "200",
+        "300",
+        "400",
+        "500",
+        "States in shell",
+        "Exact Q(s)",
+        "Leading s squared / 2",
+        "0",
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "Shell index s = shifted energy / (h nu)",
+        "0",
+        "1000",
+        "2000",
+        "3000",
+        "4000",
+        "5000",
+        "States through shell",
+        "Exact cumulative capacity",
+        "Leading s cubed / 6"
+      ]
+    },
+    "ch22-virial.svg": {
+      "sha256": "7cd4b2877019d3f5a17499300f7f763bf80c9c706cebc593e8034db5307dc89b",
+      "nan_inf": false,
+      "text_labels": [
+        "0.00",
+        "0.02",
+        "0.04",
+        "0.06",
+        "0.08",
+        "0.10",
+        "0.12",
+        "Degeneracy x = n lambda cubed / g",
+        "0.98",
+        "0.99",
+        "1.00",
+        "1.01",
+        "1.02",
+        "P / (n kBT)",
+        "Fermi exact",
+        "Bose exact",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.06875000000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344 20.554102\" y=\"-4.279687500000001\">âˆ’2</tspan>\n       ",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.17812500000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344 20.554102\" y=\"-4.389062500000001\">âˆ’1</tspan>\n       ",
+        "Degeneracy x",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.17812500000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344 20.554102 25.453076\" y=\"-4.389062500000001\">âˆ’11</tspan>\n       ",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.06875000000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344 20.554102 25.453076\" y=\"-4.279687500000001\">âˆ’10</tspan>\n       ",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.06875000000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344 20.554102\" y=\"-4.279687500000001\">âˆ’9</tspan>\n       ",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.06875000000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344 20.554102\" y=\"-4.279687500000001\">âˆ’8</tspan>\n       ",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.17812500000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344 20.554102\" y=\"-4.389062500000001\">âˆ’7</tspan>\n       ",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.06875000000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344 20.554102\" y=\"-4.279687500000001\">âˆ’6</tspan>\n       ",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.17812500000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344 20.554102\" y=\"-4.389062500000001\">âˆ’5</tspan>\n       ",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.17812500000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344 20.554102\" y=\"-4.389062500000001\">âˆ’4</tspan>\n       ",
+        "\n        <tspan style=\"font: 11px 'DejaVu Sans'\" x=\"0 6.998535\" y=\"-0.06875000000000142\">10</tspan>\n        <tspan style=\"font: 7.7px 'DejaVu Sans'\" x=\"14.102344 20.554102\" y=\"-4.279687500000001\">âˆ’3</tspan>\n       ",
+        "Second-order virial error",
+        "Fermi error",
+        "Fermi bound",
+        "Bose error",
+        "Bose bound"
+      ]
+    }
+  }
+}

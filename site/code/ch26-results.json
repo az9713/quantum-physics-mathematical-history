@@ -1,0 +1,377 @@
+{
+  "environment": {
+    "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.2.6",
+    "scipy": "1.16.0",
+    "matplotlib": "3.9.3",
+    "sympy": "1.14.0"
+  },
+  "precision": "float64; exact SymPy integer polynomial check",
+  "tolerances": {
+    "norm": 2e-12,
+    "matrix_inequality_eV": 2e-12,
+    "quadrature_abs": 2e-12,
+    "quadrature_rel": 2e-12
+  },
+  "constants": {
+    "h_Js": 6.62607015e-34,
+    "hbar_Js": 1.0545718176461565e-34,
+    "e_C": 1.602176634e-19,
+    "atomic_mass_kg": 1.66053906892e-27,
+    "electron_mass_kg": 9.1093837139e-31,
+    "source": "scipy.constants CODATA; h and e are exact SI"
+  },
+  "assumptions": [
+    "synthetic scalar nonrelativistic models",
+    "no measured molecular potential surfaces",
+    "fixed finite nuclear grid for band theorem",
+    "whole-line oscillator for overlap integrals",
+    "all figures reproducible from this file"
+  ],
+  "scales": [
+    {
+      "mass_u": 1.0,
+      "omega_rad_s": 548732209445890.3,
+      "vibrational_gap_eV": 0.3611821014213743,
+      "rotor_B_eV": 0.0020900796398894985,
+      "oscillator_length_A": 0.10758043721014932,
+      "ell_over_R0": 0.10758043721014932,
+      "ground_x_rms_A": 0.07607085667431016,
+      "negative_radius_probability": 9.013837765306538e-40,
+      "negative_radius_bound": 9.065411887684545e-40
+    },
+    {
+      "mass_u": 2.0,
+      "omega_rad_s": 388012266354665.94,
+      "vibrational_gap_eV": 0.2553943131582611,
+      "rotor_B_eV": 0.0010450398199447492,
+      "oscillator_length_A": 0.09046400400144188,
+      "ell_over_R0": 0.09046400400144188,
+      "ground_x_rms_A": 0.06396771068270651,
+      "negative_radius_probability": 2.1732726354951157e-55,
+      "negative_radius_bound": 2.1820940499360407e-55
+    }
+  ],
+  "franck_condon": [
+    {
+      "S": 0.2,
+      "displayed_weights_v0_to_12": [
+        0.8187307530779818,
+        0.1637461506155964,
+        0.016374615061559638,
+        0.001091641004103976,
+        5.45820502051988e-05,
+        2.183282008207952e-06,
+        7.277606694026507e-08,
+        2.079316198293288e-09,
+        5.19829049573322e-11,
+        1.1551756657184934e-12,
+        2.310351331436987e-14,
+        4.2006387844308855e-16,
+        7.001064640718142e-18
+      ],
+      "omitted_tail_above_12": 1.0926815774623428e-19,
+      "sum_first_five": 0.9999977418094471,
+      "overlap_checks": [
+        {
+          "v": 0,
+          "integral": 0.9048374180359595,
+          "analytic": 0.9048374180359595,
+          "quad_error": 1.113968572071106e-12
+        },
+        {
+          "v": 1,
+          "integral": -0.40465559506276,
+          "analytic": -0.40465559506275994,
+          "quad_error": 1.5645987001435296e-12
+        },
+        {
+          "v": 2,
+          "integral": 0.1279633348329109,
+          "analytic": 0.12796333483291075,
+          "quad_error": 3.319000727888746e-13
+        },
+        {
+          "v": 3,
+          "integral": -0.03303999098220182,
+          "analytic": -0.03303999098220179,
+          "quad_error": 1.1815341711174409e-12
+        },
+        {
+          "v": 4,
+          "integral": 0.007387966581218357,
+          "analytic": 0.007387966581218324,
+          "quad_error": 1.986591115314242e-12
+        },
+        {
+          "v": 5,
+          "integral": -0.001477593316243704,
+          "analytic": -0.0014775933162436646,
+          "quad_error": 1.5741796940366804e-12
+        },
+        {
+          "v": 6,
+          "integral": 0.00026977039670853247,
+          "analytic": 0.00026977039670850655,
+          "quad_error": 1.0739316851808455e-12
+        },
+        {
+          "v": 7,
+          "integral": -4.5599519715579595e-05,
+          "analytic": -4.5599519715598826e-05,
+          "quad_error": 1.547082221283305e-12
+        }
+      ]
+    },
+    {
+      "S": 2.0,
+      "displayed_weights_v0_to_12": [
+        0.1353352832366127,
+        0.2706705664732254,
+        0.2706705664732254,
+        0.1804470443154836,
+        0.0902235221577418,
+        0.03608940886309672,
+        0.012029802954365574,
+        0.0034370865583901638,
+        0.0008592716395975409,
+        0.00019094925324389798,
+        3.8189850648779595e-05,
+        6.943609208869018e-06,
+        1.1572682014781697e-06
+      ],
+      "omitted_tail_above_12": 2.0734695813702573e-07,
+      "sum_first_five": 0.9473469826562889,
+      "overlap_checks": [
+        {
+          "v": 0,
+          "integral": 0.36787944117144233,
+          "analytic": 0.36787944117144233,
+          "quad_error": 2.561378354196227e-13
+        },
+        {
+          "v": 1,
+          "integral": -0.5202600950228891,
+          "analytic": -0.520260095022889,
+          "quad_error": 1.079283245973171e-12
+        },
+        {
+          "v": 2,
+          "integral": 0.5202600950228892,
+          "analytic": 0.520260095022889,
+          "quad_error": 1.2763621811989615e-12
+        },
+        {
+          "v": 3,
+          "integral": -0.42479058877932285,
+          "analytic": -0.4247905887793228,
+          "quad_error": 2.5626771347749117e-14
+        },
+        {
+          "v": 4,
+          "integral": 0.3003723059100854,
+          "analytic": 0.3003723059100853,
+          "quad_error": 1.5502460370412725e-12
+        },
+        {
+          "v": 5,
+          "integral": -0.18997212654254517,
+          "analytic": -0.18997212654254503,
+          "quad_error": 1.3366270759653958e-13
+        },
+        {
+          "v": 6,
+          "integral": 0.1096804583978641,
+          "analytic": 0.10968045839786403,
+          "quad_error": 3.4880067638476807e-13
+        },
+        {
+          "v": 7,
+          "integral": -0.05862667104987436,
+          "analytic": -0.05862667104987428,
+          "quad_error": 1.1837550052441172e-12
+        }
+      ]
+    }
+  ],
+  "avoided_crossings": [
+    {
+      "delta_eV": 0.2,
+      "min_gap_eV": 0.4,
+      "coupling_peak_inverse_A": 2.5,
+      "geometric_peak_eV_at_one_u": 0.013062997749309364,
+      "norm_error": 2.220446049250313e-16,
+      "eigen_residual_eV": 2.3592239273284576e-16
+    },
+    {
+      "delta_eV": 0.05,
+      "min_gap_eV": 0.1,
+      "coupling_peak_inverse_A": 10.0,
+      "geometric_peak_eV_at_one_u": 0.20900796398894983,
+      "norm_error": 2.220446049250313e-16,
+      "eigen_residual_eV": 2.220446049250313e-16
+    }
+  ],
+  "grid": {
+    "sites_A": [
+      -2.0,
+      -1.8,
+      -1.6,
+      -1.4,
+      -1.2,
+      -1.0,
+      -0.7999999999999998,
+      -0.5999999999999999,
+      -0.3999999999999999,
+      -0.19999999999999996,
+      0.0,
+      0.20000000000000018,
+      0.40000000000000036,
+      0.6000000000000001,
+      0.8000000000000003,
+      1.0,
+      1.2000000000000002,
+      1.4000000000000004,
+      1.6,
+      1.8000000000000003,
+      2.0
+    ],
+    "q": 2,
+    "N": 21,
+    "reference_mass_electron_masses": 10000,
+    "K_spring_eV_per_A2": 0.01,
+    "delta_eV": 0.2,
+    "boundary": "zero exterior values, second difference",
+    "kinetic_coefficient_eV": 0.009524955277421464,
+    "bands": [
+      {
+        "eta": 1.0,
+        "k_norm_eV": 0.03790592048794036,
+        "Delta_lower_bound_eV": 0.3041881590241193,
+        "b_norm_eV": 0.005379401166843047,
+        "energy_error_bound_eV": 0.00019026353298346387,
+        "max_observed_energy_error_eV": 1.2300784631810724e-05,
+        "max_observed_leakage_ratio": 0.005426135177257573,
+        "leakage_ratio_bound": 0.017684452886335102,
+        "time_s": 1e-14,
+        "time_error": 0.007060317762018968,
+        "time_error_bound": 0.08172749081864938
+      },
+      {
+        "eta": 0.5,
+        "k_norm_eV": 0.03790592048794036,
+        "Delta_lower_bound_eV": 0.34209407951205967,
+        "b_norm_eV": 0.0026897005834215244,
+        "energy_error_bound_eV": 4.229531968969989e-05,
+        "max_observed_energy_error_eV": 4.105330923665981e-06,
+        "max_observed_leakage_ratio": 0.0031305608887781727,
+        "leakage_ratio_bound": 0.007862458734328098,
+        "time_s": 1e-14,
+        "time_error": 0.003487028750076346,
+        "time_error_bound": 0.040863745409324706
+      },
+      {
+        "eta": 0.25,
+        "k_norm_eV": 0.03790592048794036,
+        "Delta_lower_bound_eV": 0.3610470397560298,
+        "b_norm_eV": 0.0013448502917107624,
+        "energy_error_bound_eV": 1.0018762698271464e-05,
+        "max_observed_energy_error_eV": 1.4405207852145538e-06,
+        "max_observed_leakage_ratio": 0.0018572595488322075,
+        "leakage_ratio_bound": 0.0037248617039472684,
+        "time_s": 1e-14,
+        "time_error": 0.0017304488631694178,
+        "time_error_bound": 0.020431872704662356
+      },
+      {
+        "eta": 0.125,
+        "k_norm_eV": 0.03790592048794036,
+        "Delta_lower_bound_eV": 0.3705235198780149,
+        "b_norm_eV": 0.0006724251458553811,
+        "energy_error_bound_eV": 2.4406309047668056e-06,
+        "max_observed_energy_error_eV": 5.021545697318948e-07,
+        "max_observed_leakage_ratio": 0.001102005376376246,
+        "leakage_ratio_bound": 0.001814797468394879,
+        "time_s": 1e-14,
+        "time_error": 0.0008616681186647442,
+        "time_error_bound": 0.010215936352331177
+      }
+    ]
+  },
+  "ring": [
+    {
+      "k": 0.5,
+      "a_meV": 1.0,
+      "b_meV": 100.0,
+      "energy_error_meV": 0.0012499921875976548,
+      "upper_component_probability": 6.249882814941353e-06,
+      "energy_bound_meV": 0.00125,
+      "leakage_probability_bound": 6.25e-06
+    },
+    {
+      "k": 1.5,
+      "a_meV": 1.0,
+      "b_meV": 100.0,
+      "energy_error_meV": 0.011249367258681395,
+      "upper_component_probability": 5.624050959193482e-05,
+      "energy_bound_meV": 0.01125,
+      "leakage_probability_bound": 5.625e-05
+    },
+    {
+      "k": 2.5,
+      "a_meV": 1.0,
+      "b_meV": 100.0,
+      "energy_error_meV": 0.031245118712783123,
+      "upper_component_probability": 0.00015617679593862274,
+      "energy_bound_meV": 0.03125,
+      "leakage_probability_bound": 0.00015625
+    },
+    {
+      "k": 5.5,
+      "a_meV": 1.0,
+      "b_meV": 100.0,
+      "energy_error_meV": 0.15113578986510923,
+      "upper_component_probability": 0.0007545385714956794,
+      "energy_bound_meV": 0.15125,
+      "leakage_probability_bound": 0.00075625
+    }
+  ],
+  "symbolic": {
+    "cubic_denominator_polynomial": "-30*v**2 - 30*v - 11",
+    "original_printed_frequency_divided_by_recomputed": 0.5,
+    "original_pages": [
+      478,
+      483
+    ],
+    "status": "literal discrepancy, no cause or erratum inferred"
+  },
+  "problem_26_5": {
+    "Delta_eV": 0.91,
+    "energy_bound_eV": 1.978021978021978e-05,
+    "component_ratio": 0.0032967032967032967,
+    "squared_component_ratio": 1.0868252626494385e-05
+  },
+  "figures": [
+    {
+      "file": "figures\\ch26-scales.svg",
+      "sha256": "b1fbb38cebf4ca006035f899035603d6630c7fbb08f3fe53efb3fed014cb8111",
+      "bytes": 21717
+    },
+    {
+      "file": "figures\\ch26-franck-condon.svg",
+      "sha256": "0a5e694c9ce1a639dd36ebb5faf812c5e6bbe51fd7c914086dc9ac3d9d0cdced",
+      "bytes": 21110
+    },
+    {
+      "file": "figures\\ch26-crossing.svg",
+      "sha256": "19eff8eaf0a325cb9483f748a5e3e39f31e8f8c3d4bb4a565dbf1aeb2a8e9fa2",
+      "bytes": 270183
+    },
+    {
+      "file": "figures\\ch26-phase.svg",
+      "sha256": "ee8ff0f94f837bcfabd164b9ffed4f7e5302ec70f1b9ffdd7836e9a81c5cba58",
+      "bytes": 70874
+    }
+  ]
+}

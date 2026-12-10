@@ -1,0 +1,22 @@
+# C62 proof ledger — author draft
+
+| ID | Exact claim | Author state | Proof location / boundaries |
+|---|---|---|---|
+| C62-P1 | Fundamental SU(N) generator completeness follows from the traceless-matrix projector. | Derived in draft; independent review pending. | §62.2, Eq. (62.5); uses an orthonormal matrix basis and subtracts the identity projector. |
+| C62-P2 | \(C_F=(N^2-1)/(2N)\), \(C_A=N\), and \(T_F=1/2\). | Derived in draft; independent review pending. | §62.2, Eqs. (62.6)–(62.7); completeness and adjoint double commutator. |
+| C62-P3 | Background-field Feynman gauge yields \(\Delta_1=-D^2\delta-2\Omega\), FP operator \(-D^2\), and squared Dirac operator \(-D^2-\tfrac12\gamma_{\mu\nu}\Omega_{\mu\nu}\). | Expanded derivation added after reviewer finding; independent review pending. | §62.2, Eqs. (62.8)–(62.12); component normalization, expansion of \(F(\bar A+a)\), the two curvature contributions, gauge-fixing cancellation, ghost variation and determinant signs. |
+| C62-P4 | For the covariantly constant commuting background, the needed integrated \(s^2\) coefficient is \(\mathrm{tr}(E^2/2+\Omega^2/12)\). | Derived from oscillator and finite-spin traces in draft; independent review pending. | §62.3, Eqs. (62.13)–(62.17). The general varying-background total derivative \(D^2E\) is explicitly omitted only under stated boundary conditions; constant-field large-s instability is IR-regulated. |
+| C62-P5 | Vector, complex ghost and Dirac determinants give weighted coefficient \(A_4=g^2F^2(11C_A/12-T_Fn_f/3)\). | Derived algebraically in draft; independent review pending. | §62.3, Eqs. (62.14)–(62.18); determinant weights \(1/2,-1,-n_f/2\), Euclidean spin traces and color trace normalization displayed. |
+| C62-P6 | The UV pole implies \(Z_{\bar A}=1+\beta_0g^2/(16\pi^2\epsilon)\), then background covariance gives \(Z_gZ_{\bar A}^{1/2}=1\). | Derived in draft; independent review pending. | §62.4, Eqs. (62.19)–(62.21); assumes a background-gauge-invariant regulator/counterterms and equates inhomogeneous background transformations. |
+| C62-P7 | At fixed bare coupling, \(\beta(g)=-g^3[(11/3)C_A-(4/3)T_Fn_f]/(16\pi^2)+O(g^5)\). | Derived in draft; independent review pending. | §62.4, Eqs. (62.21)–(62.23); dimensional regularization \(d=4-2\epsilon\), MS pole, then four-dimensional limit. |
+| C62-P8 | For SU(Nc) fundamental massless Dirac matter, \(\beta_0=11N_c/3-2n_f/3\), so one-loop AF iff integer \(n_f<11N_c/2\). | Derived in draft; independent review pending. | §62.4 after Eq. (62.23). At equality the one-loop coefficient is inconclusive. |
+| C62-P9 | The fixed-flavor one-loop solution tends to zero logarithmically when \(\beta_0>0\). | Derived in draft; independent review pending. | §62.5, Eqs. (62.24)–(62.26); positive \(Q,\mu_0\), nonzero reference coupling for Lambda; no threshold matching. The pole marks breakdown of the approximation only. |
+| C62-P10 | A multiplicative anomalous dimension of order \(g^2\) integrates to a power of the one-loop logarithmic running factor. | Derived for the stated one-loop truncation. | §62.5, Eq. (62.27); matrix mixing, Wilson coefficients and hadronic matrix elements remain outside this generic example. |
+| C62-P11 | The original GW Landau-gauge gauge/vertex poles cancel gauge-parameter dependence in the coupling. | Source-reported; algebra checked. | §62.6 and Problem 6, Eq. (62.28); coefficients are transcribed from inspected GW-PRD-I pages and are not rederived by the heat-kernel proof. |
+
+## Review and source obligations
+
+- Independent mathematics/source and 1440/390/print review is not yet complete on the final chapter bytes. Do not mark C62 accepted until the reviewer returns a hash-bounded verdict and the author resolves it.
+- The PRL scalar-matter and coupled scalar/quartic flow (Eq. 11) are outside the planned no-scalar gauge-beta target and are not derived in this chapter. Root assigned C62-S01 to `math_s02_luna`, with `math_ch39_ch40_terra` as the planned independent reviewer after S01 author's current C53 review.
+- The expanded paper's detailed OPE/current-operator/scaling derivations are not reproduced. C63 owns detailed predictions/controlled observables; it may depend on C62-P7 only after independent acceptance. C63 ownership does not itself complete or prove these derivations; retain them as open C63 obligations. Threshold matching is also C63-owned.
+- No claims of confinement, a mass gap, or a nonperturbatively constructed continuum QCD theory follow from this chapter.

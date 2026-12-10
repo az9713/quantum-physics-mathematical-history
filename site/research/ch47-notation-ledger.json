@@ -1,0 +1,28 @@
+{
+  "chapter": "C47",
+  "conventions": {
+    "units": "Gaussian electromagnetic units",
+    "metric": "No spacetime metric is used in the nonrelativistic monopole model.",
+    "orientation": "S^2 has outward orientation; azimuth phi increases from 0 to 2pi.",
+    "gauge": "A -> A+d chi; psi -> exp(i q chi/(hbar c)) psi.",
+    "charge": "q is signed; e>0 denotes a chosen elementary-charge magnitude.",
+    "phase": "U(1) period is 2pi."
+  },
+  "symbols": {
+    "q": "signed electric test charge",
+    "g": "magnetic pole strength in Gaussian units",
+    "c": "speed of light",
+    "hbar": "Planck constant divided by 2pi",
+    "r": "distance from source; positive on the base manifold",
+    "theta": "polar angle from positive z-axis",
+    "phi": "azimuthal angle, periodic modulo 2pi",
+    "A_N,A_S": "local potential one-forms on north/south patches",
+    "F": "local electromagnetic curvature two-form dA, globally defined",
+    "t_NS": "U(1) transition map on patch overlap",
+    "n": "integer winding / charge-pole quantum number",
+    "s=qg/(hbar c)": "dimensionless charge-monopole coupling, n/2",
+    "pi": "gauge-covariant kinetic momentum",
+    "L": "mechanical orbital angular momentum r cross pi",
+    "J": "conserved total charge-monopole angular momentum"
+  }
+}

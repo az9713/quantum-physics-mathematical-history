@@ -1,0 +1,321 @@
+{
+  "scope": "Bounded full-life portrait reviews; not scientist corpus certification",
+  "portraits": [
+    {
+      "id": "planck",
+      "path": "lives/planck.html",
+      "html_sha256": "f4477d0263918cd492cb856ec3d46abdf75366b2f27a0ea6c015dd3f7142169a",
+      "status": "fresh current-claim bounded historical/source PASS, based on complete current prose/source/relationship crosswalk; no absent predecessor byte equality or new rendered-check claim",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-legacy-bindings-terra.md"
+      ],
+      "current_version_binding": "reviews/life-legacy-bindings-terra.md"
+    },
+    {
+      "id": "einstein",
+      "path": "lives/einstein.html",
+      "html_sha256": "1ce2bf47fc4b4d70ae12a3d0b9f0fb37049c4fe8378eb543a3a99495ee3198e1",
+      "status": "fresh current-claim bounded historical/source PASS, based on complete current prose/source/relationship crosswalk; no absent predecessor byte equality or new rendered-check claim",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-legacy-bindings-terra.md"
+      ],
+      "current_version_binding": "reviews/life-legacy-bindings-terra.md"
+    },
+    {
+      "id": "rutherford",
+      "path": "lives/rutherford.html",
+      "html_sha256": "6c7b9acd93f69c04d7ce874c82e6cad89fddc1cf0f8b5bd5d06219810c59f1c8",
+      "status": "fresh current-claim bounded historical/source PASS, based on complete current prose/source/relationship crosswalk; no absent predecessor byte equality or new rendered-check claim",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-legacy-bindings-terra.md"
+      ],
+      "current_version_binding": "reviews/life-legacy-bindings-terra.md"
+    },
+    {
+      "id": "bohr",
+      "path": "lives/bohr.html",
+      "html_sha256": "2a7d60e896e86045b5c3af4a142594f9a6ca1f0272a31eb4f616e9783972a532",
+      "status": "fresh current-claim bounded historical/source PASS, based on complete current prose/source/relationship crosswalk; no absent predecessor byte equality or new rendered-check claim",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-legacy-bindings-terra.md"
+      ],
+      "current_version_binding": "reviews/life-legacy-bindings-terra.md"
+    },
+    {
+      "id": "bose",
+      "path": "lives/bose.html",
+      "html_sha256": "7e14a22248b0effe8ba42247549edff43baac80aa69931175f74665a10899e6f",
+      "status": "fresh current-claim bounded historical/source PASS; complete prose, relationships and reference crosswalk reviewed with explicit source limits",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-bose-terra-current-history.md"
+      ],
+      "current_version_binding": "reviews/life-bose-terra-current-history.md"
+    },
+    {
+      "id": "schrodinger",
+      "path": "lives/schrodinger.html",
+      "html_sha256": "0027622b165fbc5c2c8e9adc1fd1dd3dbc79174a115fab513e76300431662fa1",
+      "status": "bounded independently reviewed full portrait; exact source/version limits remain in manuscript and reports",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-schrodinger-history.md",
+        "reviews/life-schrodinger-review-claim-map.md"
+      ]
+    },
+    {
+      "id": "heisenberg",
+      "path": "lives/heisenberg.html",
+      "html_sha256": "c1381e50d42530d2885d43b33c0b1d3576b75422ce80bafde9ac9242f10019db",
+      "status": "bounded independently reviewed full portrait; exact source/version limits remain in manuscript and reports",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-heisenberg-history.md",
+        "reviews/life-heisenberg-review-claim-map.md"
+      ]
+    },
+    {
+      "id": "pauli",
+      "path": "lives/pauli.html",
+      "html_sha256": "35ae3df3815e244e7fab2cd2992bb3727b9623e5b831af6422cc909b04510a09",
+      "status": "bounded independently reviewed full portrait; exact source/version limits remain in manuscript and reports",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-pauli-history.md",
+        "reviews/life-pauli-review-claim-map.md"
+      ]
+    },
+    {
+      "id": "born",
+      "path": "lives/born.html",
+      "html_sha256": "776e4aa8532d84c8791c946f721ffb30456f4c75167ea5fa8f0420b0c4d76b8f",
+      "status": "bounded independently reviewed full portrait; exact source/version limits remain in manuscript and reports",
+      "current_hash_mentioned_in_reports": [
+        "reviews/history-review-handoff.md",
+        "reviews/life-born-history.md"
+      ]
+    },
+    {
+      "id": "fermi",
+      "path": "lives/fermi.html",
+      "html_sha256": "36ea52ea1efa4b460ef249ee7574cdc313980f5d59f82ad2d329f7d3f9b58b43",
+      "status": "bounded independently reviewed full portrait; exact source/version limits remain in manuscript and reports",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-fermi-history.md"
+      ]
+    },
+    {
+      "id": "dirac",
+      "path": "lives/dirac.html",
+      "html_sha256": "657fcdad7478e51574279bac573f98d48a5dc2047884d312073ab360b6a538af",
+      "status": "bounded independently reviewed full portrait; exact source/version limits remain in manuscript and reports",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-dirac-history.md"
+      ]
+    },
+    {
+      "id": "jordan",
+      "path": "lives/jordan.html",
+      "html_sha256": "2102759c767a87e2c1f551e0afafbc010c959f1144ecdedeec7760553c5db45d",
+      "status": "bounded independently reviewed full portrait; exact source/version limits remain in manuscript and reports",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-jordan-history.md"
+      ]
+    },
+    {
+      "id": "de_broglie",
+      "path": "lives/de_broglie.html",
+      "html_sha256": "68feda22646bcf3d9e67fe0aeefa639b94d1a87ba71fc55b0668cce899da9de1",
+      "status": "bounded historical pass transferred by independently verified footer-only byte delta; malformed earlier successor hash corrected explicitly",
+      "current_hash_mentioned_in_reports": [],
+      "current_version_binding": "reviews/life-legacy-bindings-terra.md"
+    },
+    {
+      "id": "carl_anderson",
+      "path": "lives/carl_anderson.html",
+      "html_sha256": "cbc6efb0a57978675e420a3b19f3d738a28d42e339377519ffd1ab37bfdcd663",
+      "status": "bounded independently reviewed full portrait; exact source/version limits remain in manuscript and reports",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-carl-anderson-history.md"
+      ]
+    },
+    {
+      "id": "philip_anderson",
+      "path": "lives/philip_anderson.html",
+      "html_sha256": "1daeeac5f23f1f3bc2ff16621b051be0e2844c77bdd3b1040fb1a4c24389cd2d",
+      "status": "bounded independently reviewed full portrait; exact source/version limits remain in manuscript and reports",
+      "current_hash_mentioned_in_reports": [
+        "reviews/integration-bindings-terra.md",
+        "reviews/life-philip-anderson-history.md"
+      ]
+    },
+    {
+      "id": "yang",
+      "path": "lives/yang.html",
+      "html_sha256": "b6adfa041c98f8fe2f8953f3733bfa79dfa87f59da271fb1ca7ca84a6077b973",
+      "status": "bounded independently reviewed full portrait; exact source/version limits remain in manuscript and reports",
+      "current_hash_mentioned_in_reports": [
+        "reviews/integration-bindings-terra.md",
+        "reviews/life-yang-history.md"
+      ]
+    },
+    {
+      "id": "lee",
+      "path": "lives/lee.html",
+      "html_sha256": "eee5d4dd90a42ba6b81f7b47c30d79bfc23b62337710326643d7c89f2f7dd968",
+      "status": "bounded independently reviewed full portrait; exact source/version limits remain in manuscript and reports",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-lee-history.md"
+      ]
+    },
+    {
+      "id": "higgs",
+      "path": "lives/higgs.html",
+      "html_sha256": "00438cfad9874ac290c8d331d643768d113ba6fc184ae2157452c52945029c2e",
+      "status": "bounded independently reviewed full portrait; exact source and access limits explicit",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-higgs-history.md"
+      ]
+    },
+    {
+      "id": "mills",
+      "path": "lives/mills.html",
+      "html_sha256": "75abdec30c60c13bf776c69e4d5fd14bb4bc2a929f7308b990485174e993305f",
+      "status": "bounded independently reviewed full portrait; exact source and access limits explicit",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-mills-history.md"
+      ]
+    },
+    {
+      "id": "englert",
+      "path": "lives/englert.html",
+      "html_sha256": "d691d9d0e5661675511b51df2cd5ccfcdd5dba6d01c64f86bfd6f9c96d771533",
+      "status": "bounded independently reviewed full portrait; exact source and access limits explicit",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-englert-history.md"
+      ]
+    },
+    {
+      "id": "brout",
+      "path": "lives/brout.html",
+      "html_sha256": "94a916aac8ed7580db17a120226759033a90fc356a09f9dcc9323f8801a170d3",
+      "status": "bounded independently reviewed full portrait; exact source and access limits explicit",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-brout-history.md"
+      ]
+    },
+    {
+      "id": "wu",
+      "path": "lives/wu.html",
+      "html_sha256": "b218641359b8c1143fe979698191e55ec8c21b8adac6ebcef592fc409e449ac1",
+      "status": "bounded independently reviewed full portrait; exact source and access limits explicit",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-wu-history.md"
+      ]
+    },
+    {
+      "id": "weinberg",
+      "path": "lives/weinberg.html",
+      "html_sha256": "f79401a6c54351682925ff1f93f7b915122bd86d6a78d7357d6cae48f6a752ba",
+      "status": "bounded independently reviewed full portrait; exact source and access limits explicit",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-weinberg-history.md"
+      ]
+    },
+    {
+      "id": "salam",
+      "path": "lives/salam.html",
+      "html_sha256": "2d877aa90ac94f81f224fd4bce0b77822534b5af3fe21bb8e314465beaceef15",
+      "status": "bounded independently reviewed full portrait; exact source and access limits explicit",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-salam-history.md"
+      ]
+    },
+    {
+      "id": "gell_mann",
+      "path": "lives/gell_mann.html",
+      "html_sha256": "86abf8ea88c570488b4dcc71295cd4539aefb08528048f4a84a90f912f17479e",
+      "status": "bounded independently reviewed full portrait; exact source and access limits explicit",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-gell-mann-luna.md"
+      ]
+    },
+    {
+      "id": "zweig",
+      "path": "lives/zweig.html",
+      "html_sha256": "f0afd94f26b27afcf8db1aabb29bfd2a42c6cf0ed6aea6efdf39d3e05a53d040",
+      "status": "bounded independently reviewed full portrait; exact source and access limits explicit",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-zweig-luna.md"
+      ]
+    },
+    {
+      "id": "goldstone",
+      "path": "lives/goldstone.html",
+      "html_sha256": "939ba2c108d23ebaacaf5e10369159aee32957438c3212d447249e8f242c3344",
+      "status": "bounded independently reviewed full portrait; exact source and access limits explicit",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-goldstone-history.md"
+      ]
+    },
+    {
+      "id": "gross",
+      "path": "lives/gross.html",
+      "html_sha256": "ce97191da132a2c65285837e53b9649f25d47c08720b89470a638e807b5757cc",
+      "status": "bounded independently reviewed full portrait; exact source and access limits explicit",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-gross-history.md"
+      ]
+    },
+    {
+      "id": "wilczek",
+      "path": "lives/wilczek.html",
+      "html_sha256": "62e2f7b13af995c3bccd34e641a3e4080c004cf37ae4042b577d94dc91c33d1a",
+      "status": "bounded independently reviewed full portrait; exact source and access limits explicit",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-wilczek-history.md"
+      ]
+    },
+    {
+      "id": "nambu",
+      "path": "lives/nambu.html",
+      "html_sha256": "5fa6a25f1eeb78c16a746f1f06866213028bd6a4a68a6fd7c153a1f069ae455e",
+      "status": "bounded independently reviewed full portrait; exact source and access limits explicit",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-nambu-history.md"
+      ]
+    },
+    {
+      "id": "politzer",
+      "path": "lives/politzer.html",
+      "html_sha256": "7b13a5b90f063b96580d755bbc7de19d05436e514a2096f94e3aa7b17b6f2039",
+      "status": "bounded independently reviewed full portrait; exact source and access limits explicit",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-politzer-history.md"
+      ]
+    },
+    {
+      "id": "minkowski",
+      "path": "lives/minkowski.html",
+      "html_sha256": "05dd20c70e83cbbff0b592981361d2b8b2da594bdeeb29046ae3bdb5802fa026",
+      "status": "bounded independently reviewed full portrait; exact source and access limits explicit",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-minkowski-history.md"
+      ]
+    },
+    {
+      "id": "grossmann",
+      "path": "lives/grossmann.html",
+      "html_sha256": "a18dd22b3e58fe6abd1236e0a5bb69926003461ddf553e86721c42ec434994d1",
+      "status": "bounded independently reviewed full portrait; exact source and access limits explicit",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-grossmann-history.md"
+      ]
+    },
+    {
+      "id": "schwarzschild",
+      "path": "lives/schwarzschild.html",
+      "html_sha256": "b64dde7c519eb2932d8a6584c10f1f3bb1428542d677038f8d3f68713d57ba92",
+      "status": "bounded independently reviewed full portrait; exact source and access limits explicit",
+      "current_hash_mentioned_in_reports": [
+        "reviews/life-schwarzschild-history.md"
+      ]
+    }
+  ]
+}

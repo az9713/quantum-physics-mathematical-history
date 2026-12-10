@@ -1,0 +1,60 @@
+{
+  "chapter": "C23",
+  "manuscript_sha256": "1916fe9056022c95cdcca570beb01a8dc10908443e60502372878d97b0c76011",
+  "status": "Author computed/inspected; independent review pending",
+  "figure_inputs": {
+    "covariance": "s_plus=L exp(r),s_minus=L exp(-r);d=0; L reference length; ellipses from V_x inverse quadratic form=1 for r=0,.75,1.5; ratios for0≤r≤2",
+    "Bell": "Singlet -cos(theta), Bell hemisphere -1+2theta/pi, isotropic antiparallel product -cos(theta)/3; CHSH family A0=z,A1=x,B0/1=z cos(theta)±x sin(theta),0≤theta≤pi/2"
+  },
+  "environment": {
+    "python": "3.13.5",
+    "sympy": "1.14.0",
+    "numpy": "2.2.6",
+    "scipy": "1.16.0",
+    "matplotlib": "3.9.3"
+  },
+  "inspection": "Final full PNGs, Chromium SVG geometry and full SVG screenshots, desktop captions and mobile left/right figure crops visually inspected. Local image horizontal scroll and caption wrapping checked; no figure uses measured data.",
+  "files": [
+    {
+      "file": "code/ch23_compute.py",
+      "sha256": "31c88c62b51bd5602a4fd109259df53fb5a4fc95a02e635563850f1953e5b3c6",
+      "bytes": 11882
+    },
+    {
+      "file": "code/ch23_check.py",
+      "sha256": "d103fa366f3afec8a749351577d2a2642e32fd52ed47d856e0309072a08a609f",
+      "bytes": 6538
+    },
+    {
+      "file": "research/ch23-figure-data.json",
+      "sha256": "8ab5ca4e0641df58c1ef84c57824e0698a54717bedd8b90b0deb4dc938fca280",
+      "bytes": 246339
+    },
+    {
+      "file": "research/ch23-computation-results.json",
+      "sha256": "f64ef6414423b1f0485a87d8b56b61eb064ea51059b680d398ed08ec5a0f371c",
+      "bytes": 6151
+    },
+    {
+      "file": "figures/ch23-covariance.svg",
+      "sha256": "301c86094dc3fcdd7e643b6a477f664bd542b4d3d72cdc42c1efa467aa37750b",
+      "bytes": 43469
+    },
+    {
+      "file": "figures/ch23-covariance.png",
+      "sha256": "1a3b8c1b3b559a7d3b2053f27e1a7a0a9b26c451eb9f0a23a1f8503f640b1bcc",
+      "bytes": 122219
+    },
+    {
+      "file": "figures/ch23-bell.svg",
+      "sha256": "3828490dc9e992e0b51b082fd8e5005c3a0aa6c523cc483f3bc748a9dcb5ebf5",
+      "bytes": 35587
+    },
+    {
+      "file": "figures/ch23-bell.png",
+      "sha256": "5993f4d88b52200342e7596504a5d52fd5a8da7dd2f58079ecd025e776030ece",
+      "bytes": 120947
+    }
+  ],
+  "repair_note": "Scientific figure equations/data unchanged by repairs; regenerated SVG/PNG outputs passed fresh geometry checks."
+}

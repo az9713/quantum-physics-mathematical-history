@@ -1,0 +1,5 @@
+# C01-S01 1916 circular-wall reconstruction: bounded independent review
+
+**Bounded math/source/reader PASS** for chapter SHA-256 `94a19eeff9dfec66650e08aede094041a1960033a79c85f17c03e447e7c39d37`. I derived the phase-shell measure including both radial-momentum branches, differentiated the radial action, and recovered the factorized measure, angular ratio tan α−α=nπ/n′ and speed. Its strict regular-orbit interval is now explicit; monotonicity follows from tan²α>0 on the open interval. I personally inspected original pp.416–418 and p.407 (54). In particular, Planck's dG=4πL dg dg′ with g′=2πL means dg d[(g′)²], not dg(dg′)². The chapter records this source algebra and correctly leaves an independent full 3D canonical factorization open. Author repaired the dimensional factor and TeX/domain defects found during review.
+
+Independent desktop/mobile run found 649 MathJax containers, no errors, broken images or page overflow; the A4 PDF has 29 pages with no off-page text. Pages 18–19, containing the complete wall block, were visually inspected. This is not whole-supplement or complete 1916 corpus acceptance.

@@ -1,0 +1,58 @@
+{
+  "chapter": "46",
+  "last_updated": "2026-12-09",
+  "sources": [
+    {
+      "id": "PV1949",
+      "citation": "W. Pauli and F. Villars, On the Invariant Regularization in Relativistic Quantum Theory, Reviews of Modern Physics 21(3), 434-444 (1949), doi:10.1103/RevModPhys.21.434.",
+      "role": "Original source for formalistic versus realistic mass regularization, moment conditions, whole-expression prescription, vacuum polarization, invariant perturbation transformations, and the anomalous electron magnetic moment.",
+      "access": "APS public PDF text layer opened and read, printed pages 434-444; direct PDF retrieval returned HTTP 403. Text-layer passages: title/receipt/abstract and §§1-2, pp.434-438; discrete moment conditions (I) and (Ia) on p.436; equation (5) is a delta-function expansion; equation (6) on p.437 is the separate removal condition sum-prime |c_i|/M_i^2 -> 0; §§3 pp.438-439, 4 pp.439-442, and 5 pp.443-444. Equations (35)-(43) cover vacuum polarization; (50)-(62) and additional remarks concern the anomalous magnetic moment.",
+      "image_inspection": "Not completed. No scanned page images saved or independently visually inspected. Do not claim image collation.",
+      "used_claims": [
+        "H46-02",
+        "H46-03",
+        "H46-07",
+        "H46-09",
+        "H46-10",
+        "H46-11"
+      ],
+      "limits": "Publisher text-layer only; original scanned page images were not visually inspected. The original allows unbounded auxiliary weights subject to its separate removal condition (6). This chapter uses a bounded-weight fixed-separated-ratio path. Equation (5) is not the second moment condition. Modern same-index Feynman loop is a reconstruction, not a transcription of the source distribution-function formalism. §2 signed-spectrum/Fourier moment and removal-bound, §3 unitary-transformation, and §5 I2/J2/current-form-factor arguments are now reconstructed in §46.6; they are not claimed as independent reproductions of the original calculation and remain subject to specialist review. The §5 magnetic-moment equations use an auxiliary mass shift convention (unshifted M0=0) distinct from C46 §46.2 (physical propagator mass M0=m). The text-extracted equation (58) and adjacent reported unregulated I2 value differ by a factor of two under direct evaluation; page image/source reconciliation is open."
+    },
+    {
+      "id": "Ward1950",
+      "citation": "J. C. Ward, An Identity in Quantum Electrodynamics, Physical Review 78(2), 182 (1950), doi:10.1103/PhysRev.78.182.",
+      "role": "Historical context for renormalization-constant relation.",
+      "access": "Complete one-page letter reproduced on slide 62, https://fcfm.unach.mx/images/PlaticasPDF/seminariodrcraig.pdf; image visually inspected. It presents a zero-photon-momentum vertex/self-energy relation and obtains Z1=Z2.",
+      "image_inspection": "Slide reproduction inspected; not an independent APS issue scan. Local files ch46-ward-slide.pdf and ch46-ward-slide-page.png."
+    },
+    {
+      "id": "GellMannLow1954",
+      "citation": "M. Gell-Mann and F. E. Low, Quantum Electrodynamics at Small Distances, Physical Review 95(5), 1300-1312 (1954), doi:10.1103/PhysRev.95.1300.",
+      "role": "Historical context for QED scale dependence.",
+      "access": "First-page header and opening abstract reproduced on slide 5, https://itp.uni-frankfurt.de/~kopietz/documents/talk_09_innsbruck.pdf; image visually inspected. Remainder of paper and detailed derivation not inspected.",
+      "image_inspection": "Opening portion reproduced on slide; not the complete original page or an independent issue scan. Local files ch46-gellmannlow-slide.pdf and ch46-gellmannlow-slide-page.png."
+    },
+    {
+      "id": "Weinberg1960",
+      "citation": "S. Weinberg, High-Energy Behavior in Quantum Field Theory, Physical Review 118(3), 838-849 (1960), doi:10.1103/PhysRev.118.838.",
+      "role": "Historical context for conditional perturbative convergence and high-energy asymptotics.",
+      "access": "Publisher metadata and abstract checked; original technical pages not inspected.",
+      "image_inspection": "Not completed."
+    },
+    {
+      "id": "BlochNordsieck1937",
+      "citation": "F. Bloch and A. Nordsieck, Note on the Radiation Field of the Electron, Physical Review 52, 54-59 (1937), doi:10.1103/PhysRev.52.54.",
+      "role": "Scope distinction: infrared radiation issue versus ultraviolet subtraction.",
+      "access": "Publisher metadata and abstract checked; original pages not visually inspected.",
+      "image_inspection": "Not completed."
+    },
+    {
+      "id": "Antecedents",
+      "citation": "Feynman; Stueckelberg and Rivier; Pauli and Rose; and Rayski, as cited by Pauli and Villars.",
+      "role": "Prior-work trail identified in the inspected publisher text of Pauli-Villars.",
+      "access": "Names identified in Pauli-Villars paper; exact titles, publication trails, and technical pages not independently audited.",
+      "image_inspection": "Not completed."
+    }
+  ],
+  "history_status": "Partial. Pauli-Villars was read in publisher text only; Ward one-page reproduction and the Gell-Mann–Low first-page opening were visually inspected in slides. Other original-page and detailed technical audits remain open."
+}

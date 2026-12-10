@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C70-S02. Rank-16 heterotic lattices and their current algebra</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="../book.css">
+<style>
+@page{size:A4;margin:12mm 11mm}
+main{max-width:1050px;margin:auto;padding:1rem}
+nav.section-nav{display:flex;flex-wrap:wrap;gap:.65rem 1rem;margin:1rem 0;padding:.75rem;border:1px solid #466079;border-radius:.6rem}
+.theorem,.source-note{border-left:4px solid #65b5c9;padding:.8rem 1rem;background:rgba(70,120,150,.12);margin:1rem 0}
+.proof-map{display:grid;grid-template-columns:1fr;gap:.25rem;max-width:850px;margin:1.25rem auto;padding:1rem;border:1px solid #58728a;border-radius:.75rem}
+.proof-step{display:grid;grid-template-columns:minmax(9rem,15rem) 1fr;gap:1rem;align-items:center;padding:.85rem 1rem;border:1px solid #708799;border-radius:.5rem;background:rgba(73,121,148,.12)}
+.proof-arrow{text-align:center;font-size:1.35rem;color:#2a829d;line-height:1}
+@media screen and (min-width:800px){.proof-map{grid-template-columns:repeat(5,1fr);align-items:stretch}.proof-step{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:8rem}.proof-arrow{display:none}}
+details{border:1px solid #516273;border-radius:.5rem;padding:.65rem .9rem;margin:.8rem 0}
+summary{cursor:pointer;font-weight:650}
+table{border-collapse:collapse;width:100%;margin:.8rem 0}th,td{border:1px solid #687988;padding:.45rem;text-align:left}code{overflow-wrap:anywhere;word-break:break-word}
+ul,ol{line-height:1.55}
+@media screen and (max-width:680px){main{padding:.8rem}mjx-container[display="true"]{max-width:100%;overflow-x:auto;overflow-y:hidden}}
+@media print{:root{color-scheme:light!important}html,body{background:white!important;color:#111!important}main{max-width:none;padding:0}a{color:#111;text-decoration:none}details[open]>summary{display:list-item}details:not([open])>*{display:block!important}}
+</style>
+<script>let ch70s02PrintStates=null;window.addEventListener('beforeprint',()=>{ch70s02PrintStates=[...document.querySelectorAll('details')].map(d=>d.open);document.querySelectorAll('details').forEach(d=>d.open=true)});window.addEventListener('afterprint',()=>{if(ch70s02PrintStates){document.querySelectorAll('details').forEach((d,i)=>d.open=ch70s02PrintStates[i]);ch70s02PrintStates=null}});</script>
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],tags:'ams'},svg:{fontCache:'global'}};</script><script defer src="../vendor/mathjax-3.2.2-tex-mml-svg.js"></script>
+<!-- CHAPTER-NAV:head:BEGIN -->
+<link rel="stylesheet" href="../chapter-navigation.css">
+<!-- CHAPTER-NAV:head:END -->
+</head><body data-chapter="70"><main>
+<!-- CHAPTER-NAV:top:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, beginning"><a rel="prev" href="ch70-s01.html">Previous · C70-S01: Why the covariant string has no negative-norm states</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-index" href="ch70.html">Parent: Chapter 70</a><a rel="next" href="ch71.html">Next · Chapter 71</a><div class="chapter-nav-supplements"><a href="ch70-s01.html">C70-S01</a><a href="ch70-s02.html">C70-S02</a></div></nav>
+<!-- CHAPTER-NAV:top:END -->
+<div class="eyebrow">Chapter 70 supplement · C70-S02</div>
+<h1>Rank-16 heterotic lattices and their current algebra</h1>
+<p class="lead">The free heterotic construction selects a sixteen-dimensional even self-dual Euclidean lattice. This supplement proves that only two isometry classes meet that condition, then derives how their norm-two vectors and sixteen Cartan directions become a level-one current algebra.</p>
+<aside class="theorem"><strong>The theorem and boundary.</strong> Every positive-definite, even, integral, unimodular lattice of rank 16 is isometric to E₈ ⊕ E₈ or D₁₆⁺. In the free chiral-boson theory explicitly defined below, these produce the Lie algebras 𝔢₈ ⊕ 𝔢₈ and 𝔰𝔬(32) at level one; the spinor coset fixes the global form in the second case. These statements do not prove the complete interacting heterotic string.</aside>
+
+<figure class="proof-map" aria-labelledby="proof-map-caption">
+<div class="proof-step"><strong>1 · Theta series</strong><span>Modularity fixes the weight-8 form.</span></div>
+<div class="proof-arrow" aria-hidden="true">↓</div>
+<div class="proof-step"><strong>2 · Root count</strong><span>The coefficient of q is 480 norm-two roots.</span></div>
+<div class="proof-arrow" aria-hidden="true">↓</div>
+<div class="proof-step"><strong>3 · Root geometry</strong><span>ADE graphs and explicit counts leave E₈⊕E₈ or D₁₆.</span></div>
+<div class="proof-arrow" aria-hidden="true">↓</div>
+<div class="proof-step"><strong>4 · Even gluing</strong><span>Determinants give E₈⊕E₈ or the unique D₁₆⁺ extension.</span></div>
+<div class="proof-arrow" aria-hidden="true">↓</div>
+<div class="proof-step"><strong>5 · Free currents</strong><span>480 root currents plus 16 Cartan currents make 496.</span></div>
+<figcaption id="proof-map-caption">The classification proof’s dependency chain. Each step is justified below; the schematic is not itself a proof.</figcaption>
+</figure>
+
+<nav class="section-nav"><a href="#a-classification-theorem-and-scope">Theorem</a><a href="#b-theta-series-modularity-weight-eight-and-480-roots">Theta proof</a><a href="#c-deriving-the-finite-ade-root-system-list">ADE derivation</a><a href="#d-root-counts-and-the-sharp-rank-16-bound">Root counts</a><a href="#e-determinants-and-the-unique-d16-even-gluing">Gluing</a><a href="#f-free-chiral-bosons-and-the-physical-current-algebra">Currents</a><a href="#worked">Worked problems</a><a href="#sources">Sources</a><a href="ch70.html">Parent C70</a><a href="ch70-s01.html">C70-S01</a></nav>
+<h2 id="a-classification-theorem-and-scope">A. Classification theorem and scope</h2>
+<p>Let \(\Lambda\subset E\cong\mathbb R^{16}\) be a full-rank lattice in a positive-definite Euclidean space. Assume it is integral, even, and unimodular: \(x\cdot y\in\mathbb Z\), \(x^2\in2\mathbb Z\), and \(\operatorname{covol}(\Lambda)=1\). The theorem to prove is that, up to Euclidean isometry,
+\[
+\Lambda\cong E_8\oplus E_8\quad\hbox{or}\quad D_{16}^{+}.
+\]
+The proof proceeds by an invariant determined by the lattice itself: the coefficient of \(q\) in its theta series counts its norm-two vectors. It is exactly 480. Those vectors form a finite simply-laced root system. A derived ADE graph classification and explicit root counts show that 480 roots in rank at most 16 occur only for root system \(E_8\oplus E_8\) or \(D_{16}\). Their root lattices have determinants 1 and 4, respectively. The first already equals the unimodular lattice; the second has only one even index-two unimodular gluing, up to isometry.</p>
+<p>The theorem is purely Euclidean lattice mathematics. The current-algebra consequence uses 16 free chiral bosons with a stated canonical OPE, a momentum-sector Hilbert space \(\bigoplus_{\lambda\in\Lambda}\mathcal F_\lambda\), and the explicitly built cocycle. It does not assert full modular invariance of the heterotic amplitude, a nonperturbative string construction, or interaction/anomaly cancellation.</p>
+<h2 id="b-theta-series-modularity-weight-eight-and-480-roots">B. Theta series: modularity, weight eight, and 480 roots</h2>
+<p>Use \(q=e^{2\pi i\tau}\), \(\Im\tau>0\), and
+\[
+\Theta_\Lambda(\tau)=\sum_{x\in\Lambda}q^{x^2/2}.
+\]
+Positive definiteness gives normal convergence on compact subsets. Evenness makes \(x^2/2\in\mathbb Z\), hence \(\Theta(\tau+1)=\Theta(\tau)\).</p>
+<p>For a covolume-one lattice, Poisson summation on the Gaussian gives
+\[
+\sum_{x\in\Lambda}e^{-\pi t x^2}=t^{-8}\sum_{y\in\Lambda^*}e^{-\pi y^2/t},\qquad t>0.
+\]
+The Fourier transform used here follows by completing the square in each real coordinate:
+\(\widehat{e^{-\pi t|x|^2}}(y)=t^{-8}e^{-\pi|y|^2/t}\). Since integrality gives \(\Lambda\subseteq\Lambda^*\), and covolumes satisfy \(\operatorname{covol}(\Lambda^*)=1/\operatorname{covol}(\Lambda)=1\), the inclusion is equality. Thus \(\Theta(-1/\tau)=(-i\tau)^8\Theta(\tau)\) for imaginary \(\tau=it\), and the Gaussian Fourier transform with complex parameter, holomorphic for \(\Im\tau>0\), extends it to the full upper half-plane. The evenness and self-duality conditions therefore make \(\Theta_\Lambda\) a holomorphic modular form of weight 8 with constant coefficient 1.</p>
+<p>Here is the needed weight-8 dimension argument, rather than an imported dimension table. For a nonzero holomorphic modular form \(f\) of weight \(k\) for \(SL_2(\mathbb Z)\), apply the argument principle to \(f'/f\) on the truncated standard fundamental domain
+\(\mathcal F_Y=\{|\Re\tau|\le\tfrac12, |\tau|\ge1, \Im\tau\le Y\}\), indenting around zeros on the boundary. The two vertical integrals cancel by \(f(\tau+1)=f(\tau)\). On the two paired halves of the unit-circle boundary, differentiate \(f(-1/\tau)=\tau^k f(\tau)\):
+\[
+\frac{f'(-1/\tau)}{\tau^2f(-1/\tau)}=\frac{k}{\tau}+\frac{f'(\tau)}{f(\tau)}.
+\]
+The paired logarithmic-derivative terms cancel; the remaining integral is \(k\int d\tau/\tau\) along the arc from \(\rho\) to \(i\), which subtends angle \(\pi/6\); after division by \(2\pi i\) and using the identified edges, its contribution is \(k/12\). A zero at \(i\) is counted with half weight because it lies on a boundary identified by a stabilizer of order 2; the two identified corners at \(\rho=e^{2\pi i/3}\) are counted with weight 1/3 because the stabilizer has order 3. The top edge tends, from \(f=q^m(a+O(q))\), to the cusp order \(m=\operatorname{ord}_\infty(f)\). The argument principle therefore gives
+\[
+\operatorname{ord}_\infty(f)+\tfrac12\operatorname{ord}_i(f)+\tfrac13\operatorname{ord}_\rho(f)+\sum_{z\in\mathcal F^\circ}\operatorname{ord}_z(f)=\frac{k}{12}.
+\]
+For \(k=8\), a cusp form has left side at least 1 while the right side is 2/3, impossible. Thus there are no nonzero weight-8 cusp forms.</p>
+<p>To exhibit a normalized weight-8 form, define the absolutely convergent Eisenstein sum
+\[
+E_4(\tau)=\frac{1}{2\zeta(4)}\sum_{(m,n)\in\mathbb Z^2\setminus\{(0,0)\}}(m\tau+n)^{-4}.
+\]
+A change of integer basis \((m,n)\mapsto(m,n)\gamma\) proves its weight-4 modular transformation. For \(\Im z>0\), the partial-fraction identity
+\[
+\sum_{n\in\mathbb Z}(z+n)^{-2}=\pi^2\csc^2(\pi z)=-4\pi^2\sum_{r\ge1}r e^{2\pi i r z}
+\]
+comes from the poles and residues of \(\pi\cot(\pi z)\), followed by a geometric-series expansion. Differentiating twice and dividing by 6 yields
+\[
+\sum_n(z+n)^{-4}=\frac{8\pi^4}{3}\sum_{r\ge1}r^3e^{2\pi i r z}.
+\]
+The elementary Fourier series of \(x^2\) on \([-\pi,\pi]\), Parseval, and \(\int_{-\pi}^{\pi}x^4dx=2\pi^5/5\) give \(\zeta(4)=\pi^4/90\). Separate the \(m=0\) terms in the Eisenstein sum and pair positive/negative \(m\); then
+\[
+E_4=1+240\sum_{N\ge1}\sigma_3(N)q^N.
+\]
+Therefore \(E_4^2\) is a weight-8 modular form with constant coefficient 1. Any weight-8 form \(f\) differs from \(f(\infty)E_4^2\) by a cusp form, so the absence just proved shows the space is one-dimensional, generated by \(E_4^2\). Since the coefficient of \(q\) in \(E_4^2\) is \(2\cdot240=480\),
+\[
+\left|\{x\in\Lambda:x^2=2\}\right|=480.
+\]</p>
+<h2 id="c-deriving-the-finite-ade-root-system-list">C. Deriving the finite ADE root-system list</h2>
+<p>Let \(R=\{\alpha\in\Lambda:\alpha^2=2\}\). It is finite because a lattice has finitely many points in a compact sphere. If \(\alpha,\beta\in R\), then \(\alpha\cdot\beta\in\mathbb Z\) by integrality, and
+\[
+s_\alpha(\beta)=\beta-\frac{2(\beta\cdot\alpha)}{\alpha^2}\alpha=\beta-(\beta\cdot\alpha)\alpha\in\Lambda,
+\]
+with squared norm 2. Thus \(R\) is closed under its root reflections. Its only roots parallel to \(\alpha\) are \(\pm\alpha\), since the fixed norm is 2. It spans a Euclidean subspace of rank \(r\le16\).</p>
+<p>Choose \(h\) not orthogonal to any root and call \(R^+=\{\alpha:h\cdot\alpha>0\}\). A positive root not expressible as a sum of two positive roots is simple. Induction on the finite ordered set of positive \(h\)-heights expresses every positive root as a nonnegative integral sum of simple roots. For distinct simple roots \(\alpha,\beta\), Cauchy and integrality give \(\alpha\cdot\beta\in\{-1,0,1\}\). If it were 1, \(s_\alpha\beta=\beta-\alpha\) is a root; either it or its negative is positive, so either \(\beta\) or \(\alpha\) decomposes into two positive roots, contradicting simplicity. Hence distinct simples have inner product 0 or −1.</p>
+<p>The simple roots are linearly independent. In a real relation, if all nonzero coefficients have one sign, the corresponding nonzero nonnegative combination \(u\) has \(h\cdot u>0\) because every simple root has positive \(h\)-height, so it cannot vanish. Otherwise split the relation into positive and negative coefficients and write the common vector as \(u=v\), where \(u\) and \(v\) are nonnegative combinations from disjoint sets of simple roots. Their cross inner products are nonpositive, so \(u^2=u\cdot v\le0\). Positive definiteness forces \(u=v=0\), but \(h\cdot u>0\) for any nonzero nonnegative combination; hence both coefficient sets were empty, a contradiction. Thus the simple-root Gram matrix is positive definite, with 2 on its diagonal and 0 or −1 off it.</p>
+<p>The graph determines the full root set, not just its simple-root Gram matrix. If \(\beta=\sum_i n_i\alpha_i\) is a positive non-simple root, then
+\[
+2=\beta^2=\sum_i n_i(\beta\cdot\alpha_i).
+\]
+At least one index with \(n_i>0\) therefore has \(\beta\cdot\alpha_i>0\). Since \(\beta\ne\alpha_i\), equal lengths, integrality and Cauchy force that inner product to be 1. Reflection gives \(s_i\beta=\beta-\alpha_i\), which is still a positive root and has height \(\sum_jn_j\) smaller by one. Induction shows that every positive root is carried to a simple root by simple reflections; negative roots are their negatives. Thus the entire root set is the union of Weyl orbits generated by the simple-root Gram matrix. Any coordinate model with the same simple-root graph and a reflection-closed spanning set has the same root counts. This is the bridge from the ADE graph calculation to the explicit coordinate counts below.</p>
+<p>Make a graph with one node per simple root and an edge for inner product −1. We now constrain the graph by explicit quadratic-form tests.</p>
+<ol>
+<li>A cycle on \(m\) nodes cannot occur: the vector with value 1 on its cycle and 0 elsewhere has \(x^TCx=2m-2m=0\). Thus every connected component is a tree.</li>
+<li>A node cannot have four neighbors: on the induced four-leaf star, give the center value 2 and each leaf value 1. Then \(x^TCx=2(4+4)-2(4\cdot2)=0\).</li>
+<li>Two trivalent nodes cannot occur: take the path between them, give every node on it value 2, and give the two first leaves off each endpoint value 1. If the path has \(d+1\) nodes, its contribution is \(8\); the four leaves contribute \(-8\), so again \(x^TCx=0\).</li>
+</ol>
+<p>Consequently each connected graph is a path or a tree with exactly one trivalent node and three arms of positive lengths \(a\le b\le c\). The path is \(A_r\). For the trivalent case, an arm of length \(a\) has Cartan matrix \(C_{A_a}\). Solving \(C_{A_a}x=e_1\) by the recurrence \(2x_i-x_{i-1}-x_{i+1}=0\) gives \(x_1=a/(a+1)\). Taking the Schur complement of the three arms, positive definiteness is exactly
+\[
+2-\frac{a}{a+1}-\frac{b}{b+1}-\frac{c}{c+1}>0,
+\quad\hbox{equivalently}\quad
+\frac1{a+1}+\frac1{b+1}+\frac1{c+1}>1.
+\]
+If \(a+1\ge3\), the left side is at most 1, impossible. Hence \(a=1\). If \(b=1\), any \(c\ge1\) works and the graph is \(D_{c+3}\). If \(b=2\), the inequality becomes \(1/(c+1)>1/6\), giving \(c=2,3,4\), respectively \(E_6,E_7,E_8\). If \(b\ge3\), the sum is at most 1. This derives the finite ADE list without invoking a classification table. Orthogonal graph components give the direct-sum decomposition.</p>
+<h2 id="d-root-counts-and-the-sharp-rank-16-bound">D. Root counts and the sharp rank-16 bound</h2>
+<p>For type \(A_r\), the roots \(e_i-e_j\) are generated from the simple roots \(e_i-e_{i+1}\), whose Gram graph is the path; coordinate permutations are their reflections and generate all differences. For type \(D_r\), the roots \(\pm e_i\pm e_j\) are generated by the simple roots \(e_i-e_{i+1}\) (1≤i&lt;r) together with \(e_{r-1}+e_r\); their Gram graph is the one-trivalent \(D_r\) graph. Signed permutations with an even number of sign changes preserve and act transitively on the listed roots. By the height-descent argument, these coordinate models realize the entire root systems attached to those graphs. The classical coordinate root sets are
+\[
+A_r:\ \{e_i-e_j:i\ne j\}\subset\{x\in\mathbb R^{r+1}:\sum x_i=0\},\qquad
+D_r:\ \{\pm e_i\pm e_j:i&lt;j\}\subset\mathbb R^r.
+\]
+They contain \(r(r+1)\) and \(4\binom r2=2r(r-1)\) roots, respectively. The \(E\)-counts can be obtained explicitly from the following \(E_8\) coordinate set:
+\[
+R_8=\{\pm e_i\pm e_j:i&lt;j\}\cup
+\left\{\tfrac12(\epsilon_1e_1+\cdots+\epsilon_8e_8):\epsilon_i=\pm1,\ \left|\{i:\epsilon_i=-1\}\right|\text{ even}\right\}.
+\]
+The first part has \(4\binom82=112\) roots; the second has \(2^7=128\), total 240. This is a root system: reflections in integer roots are signed coordinate swaps with an even number of sign flips, preserving both displayed sets. For a half-root \(\alpha=(\epsilon_i/2)\), its dot product with an integer root is 0 or ±1; in the nonzero case reflection produces a half-root whose number of minus signs is even. For two half-roots, if they differ in \(k\) signs, their dot product is \(2-k/2\), with even \(k\). Values ±2 give each other, 0 fixes the root, and ±1 reflect to an integer root with two nonzero entries. This checks closure in all cases. The set spans \(\mathbb R^8\); the integer \(D_8\) roots form a connected subsystem and every half-root has nonzero dot product with some integer root, so it is irreducible. Since among the rank-8 ADE systems only \(E_8\) has 240 roots, this is the \(E_8\) system.</p>
+<p>Intersect \(R_8\) with the hyperplane \(x_7+x_8=0\). The integer roots are 60 with both indices in 1,…,6 and 2 roots \(\pm(e_7-e_8)\); the half-roots require opposite signs in positions 7,8 and an odd number of minuses among positions 1,…,6, giving 64. Total: 126 roots in rank 7. The subsystem is irreducible: its integer \(D_6\) roots form a connected rank-6 set, every half-root has nonzero inner product with a root \(e_i\pm e_j\) among the first six, and \(e_7-e_8\) is nonorthogonal to the half-roots. The only connected rank-7 ADE graphs are \(A_7,D_7,E_7\), whose counts 56,84,126 identify type \(E_7\). Intersect further with \(x_6+x_8=0\). There are 40 integer roots supported in positions 1,…,5 and 32 half-roots, since the final three signs are fixed up to a common choice and the first five have the required parity. Total: 72 roots in rank 6. This subsystem is irreducible: the \(D_5\) integer roots span the first five coordinates and each half-root has nonzero inner product with at least one \(e_i\pm e_j\) among them. The only connected rank-6 ADE graphs are \(A_6,D_6,E_6\), whose counts 42,60,72 identify type \(E_6\). The rank assertions follow from the rank-6 and rank-5 classical subsystems plus a root outside their spans.</p>
+<p>For the sharp bound, note from these counts that among irreducible components of rank at most 15 and type other than \(E_8\), roots/rank is at most 28, with equality only for \(D_{15}\). If the root system has no \(E_8\) component and total rank is below 16, it therefore has at most \(28\cdot15=420\) roots. At rank 16, a reducible system has every component rank at most 15, hence at most \(28\cdot16=448\) roots. The only irreducible rank-16 systems are \(A_{16}\) and \(D_{16}\), with 272 and 480 roots. If an \(E_8\) component is present, it contributes 240 roots in rank 8; every remaining rank-\(s\) subsystem contributes at most \(30s\), with equality only if it is a rank-8 \(E_8\). Thus a system of rank at most 16 has at most 480 roots, with equality only for \(E_8\oplus E_8\) or \(D_{16}\). Since the theta calculation gives 480, the lattice roots span all of rank 16 and their root lattice is exactly one of these two.</p>
+<h2 id="e-determinants-and-the-unique-d16-even-gluing">E. Determinants and the unique D16 even gluing</h2>
+<p>For \(D_n=\{z\in\mathbb Z^n:\sum_i z_i\text{ even}\}\), the parity map shows index 2 in \(\mathbb Z^n\), so its covolume is 2 and Gram determinant is 4. The simple roots \(e_i-e_{i+1}\) (1≤i&lt;n) and \(e_{n-1}+e_n\) generate it. Put \(v=(1/2,\ldots,1/2)\); \(2v=(1,\ldots,1)\in D_n\) when n is even. For n=8,16, \(v^2=n/4\) is even. Also \(v\cdot d=(\sum d_i)/2\in\mathbb Z\), so
+\[
+D_n^+=D_n\cup(v+D_n)
+\]
+is an even integral index-two extension with covolume 1. For n=8 this is the coordinate \(E_8\) lattice: the integer roots \(\pm e_i\pm e_j\) generate \(D_8\) (for example, the simple roots \(e_i-e_{i+1}\) and \(e_7+e_8\) generate it), while \(v\) itself is one of the norm-two half-roots. Therefore the full displayed \(E_8\) root set generates exactly \(D_8^+\), whose covolume and Gram determinant are 1. For n=16 it is one candidate \(D_{16}^+\). The product \(E_8\oplus E_8\) is also even, integral and unimodular.</p>
+<p>If the root lattice \(R=E_8\oplus E_8\) lies in \(\Lambda\), their covolumes are both 1, so the inclusion index is 1 and \(R=\Lambda\). If \(R=D_{16}\), its covolume is 2 and \(\Lambda\) has covolume 1, so \([\Lambda:R]=2\). Integrality implies \(R\subseteq\Lambda\subseteq R^*\). Thus \(H=\Lambda/R\) is an order-two subgroup of the discriminant group \(A_R=R^*/R\).</p>
+<p>For completeness, overlattices correspond here to isotropic subgroups of the discriminant quadratic form \(q(x+R)=x^2\pmod{2\mathbb Z}\). It is well-defined because replacing x by x+r changes the square by \(2x\cdot r+r^2\in2\mathbb Z\). If L is even and integral, each class in L/R has q=0. Conversely, the preimage of a subgroup on which q vanishes is even; polarization \(q(x+y)-q(x)-q(y)=2x\cdot y\pmod{2\mathbb Z}\) then gives integral pairings. Covolumes give \(\det L=\det R/|H|^2\).</p>
+<p>The dual of \(D_{16}\) consists of vectors whose coordinates are either all integers or all half-integers: testing against \(e_i-e_j\) forces equal fractional parts and testing against \(e_{15}+e_{16}\) makes twice that common fraction integral. Modulo \(D_{16}\), this gives exactly four classes: 0, the vector class \(v_0=e_1\), and the two spinor classes \(s=(1/2,\ldots,1/2)\) and \(c=(1/2,\ldots,1/2,-1/2)\). Each nonzero class has order two. Their quadratic values are \(q(v_0)=1\pmod2\) and \(q(s)=q(c)=16/4=4=0\pmod2\). Thus the only order-two isotropic choices are \(\langle s\rangle\) and \(\langle c\rangle\). A reflection of one coordinate preserves \(D_{16}\) and exchanges s and c, so these give one isometry class. The resulting even unimodular lattice is \(D_{16}^+=D_{16}\cup(s+D_{16})\). Its new coset vectors have norm at least 4, so its norm-two roots remain exactly \(D_{16}\). This closes the classification; it does not merely cite that only two such lattices exist.</p>
+<h2 id="f-free-chiral-bosons-and-the-physical-current-algebra">F. Free chiral bosons and the physical current algebra</h2>
+<p>Choose 16 chiral bosons with
+\[
+X^I(z)X^J(w)\sim-\delta^{IJ}\log(z-w),\qquad
+T(z)=-\tfrac12:\partial X^I\partial X^I:.
+\]
+Then \(\partial X^I(z)\partial X^J(w)\sim-\delta^{IJ}(z-w)^{-2}\), \(H^I=i\partial X^I\) obey \(H^I(z)H^J(w)\sim\delta^{IJ}(z-w)^{-2}\), and the stress tensor has central charge 16. For the lattice Hilbert space \(\mathcal H_\Lambda=\bigoplus_{\lambda\in\Lambda}\mathcal F_\lambda\), the full normal-ordered exponential includes the zero-mode translation: it sends a momentum vacuum \( |\mu\rangle \) to \(z^{\lambda\cdot\mu}|\lambda+\mu\rangle\), in addition to its oscillator factors. Define the cocycle operator as a diagonal phase \(C_\lambda|\mu\rangle=\epsilon(\lambda,\mu)|\mu\rangle\), and order the vertex as \(V_\lambda(z)=:e^{i\lambda\cdot X(z)}:C_\lambda\). Thus \(C_\lambda\) acts first, contributing the phase at the incoming momentum, and the full exponential supplies the unique momentum shift. In particular, \(V_\lambda(z)|\mu\rangle=\epsilon(\lambda,\mu)z^{\lambda\cdot\mu}|\lambda+\mu\rangle\) before oscillator descendants are included.</p>
+<p>Let \(b_1,\ldots,b_{16}\) be an integral lattice basis with Gram matrix \(G_{ij}=b_i\cdot b_j\) (symmetric integral with even diagonal); write \(\lambda=\sum m_i b_i\), \(\mu=\sum n_i b_i\), and define
+\[
+\epsilon(\lambda,\mu)=(-1)^{\sum_{i>j}m_i n_jG_{ij}}.
+\]
+Bilinearity of the exponent gives the associativity condition
+\[
+\epsilon(\lambda,\mu)\epsilon(\lambda+\mu,\nu)=\epsilon(\mu,\nu)\epsilon(\lambda,\mu+\nu).
+\]
+Also
+\[
+\frac{\epsilon(\lambda,\mu)}{\epsilon(\mu,\lambda)}=(-1)^{\lambda\cdot\mu},
+\]
+because the diagonal Gram terms are even and subtraction equals addition modulo 2. The oscillator OPE supplies the exchange factor \((-1)^{\lambda\cdot\mu}\) under a half-turn of \(z-w\); the cocycle commutator supplies the same sign, so their product is +1. Thus the full lattice vertices are mutually local. A coboundary rephasing \(\epsilon' = f(\lambda)f(\mu)\epsilon(\lambda,\mu)/f(\lambda+\mu)\) can normalize \(\epsilon(\lambda,-\lambda)=1\): choose phases independently on each pair {λ,−λ}; the choices are consistent because evenness implies \(\epsilon(\lambda,-\lambda)=\epsilon(-\lambda,\lambda)\). This change preserves the two-cocycle and commutator equations. In the normalization used here the opposite-root phase is chosen to be +1; Gross et al., Part I, Eq. (2.59), instead print ε(K,0)=1 and ε(K,−K)=−1. The two are related by the explicitly permitted coboundary rephasing and are not being presented as the same source convention.</p>
+<p>The oscillator contraction gives the factor \( (z-w)^{\lambda\cdot\mu}\); the ordered zero modes translate the incoming momentum once, and the diagonal cocycle phases combine by its two-cocycle equation. Together these give \[
+V_\lambda(z)V_\mu(w)=\epsilon(\lambda,\mu)(z-w)^{\lambda\cdot\mu}
+:e^{i\lambda\cdot X(z)+i\mu\cdot X(w)}:.\]
+This fixes the zero-mode convention used in every OPE below. For \(H^I=i\partial X^I\), Wick contraction gives
+\[
+H^I(z)V_\lambda(w)\sim\frac{\lambda^I V_\lambda(w)}{z-w}.
+\]
+The conformal weight of \(V_\lambda\) is \(h=\lambda^2/2\). For every root \(\alpha^2=2\), the current \(J_\alpha=V_\alpha\) has weight one. The 16 Cartan currents \(H^I\) also have weight one. Expanding the vertex OPE for opposite roots, using \(\epsilon(\alpha,-\alpha)=1\), gives
+\[
+J_\alpha(z)J_{-\alpha}(w)\sim\frac1{(z-w)^2}+\frac{\alpha\cdot H(w)}{z-w}.
+\]
+For distinct roots with \(\alpha\cdot\beta=-1\), \((\alpha+\beta)^2=2\), and
+\[
+J_\alpha(z)J_\beta(w)\sim\frac{\epsilon(\alpha,\beta)J_{\alpha+\beta}(w)}{z-w}.
+\]
+All other distinct-root products have no pole: by Cauchy, integral inner products of norm-two roots lie in {-2,-1,0,1,2}; −2 is the opposite-root case, and the remaining possibilities give no negative powers. Along with \(H^I H^J\sim\delta^{IJ}/(z-w)^2\), these OPEs produce the affine current modes
+\[
+[H_m^I,H_n^J]=m\delta^{IJ}\delta_{m+n,0},\quad
+[H_m^I,J_n^\alpha]=\alpha^I J_{m+n}^\alpha,
+\]
+\[
+[J_m^\alpha,J_n^\beta]=\begin{cases}
+\epsilon(\alpha,\beta)J_{m+n}^{\alpha+\beta},&\alpha+\beta\text{ is a root},\\
+\alpha\cdot H_{m+n}+m\delta_{m+n,0},&\beta=-\alpha,\\
+0,&\text{otherwise}.
+\end{cases}
+\]
+The central term is level one in the normalization with roots of length squared 2. The Jacobi identities follow from associativity of the lattice-vertex products, itself the cocycle equation plus the associative free-boson OPE. Hence the root systems give the finite Lie algebras \(\mathfrak e_8\oplus\mathfrak e_8\) and \(\mathfrak{so}(32)\); with the 16 Cartan currents each has 496 weight-one currents. In the second case the selected lattice includes one spinor-weight coset but not the vector coset, so its global group is the corresponding \(\operatorname{Spin}(32)/\mathbb Z_2\) quotient, not \(SO(32)\). The root system determines the Lie algebra; the additional weight coset determines this global form.</p>
+<p>Under the free heterotic mass-shell/level-matching equations quoted in the original GMR source and in C70, \(N=\widetilde N-1+p^2/2\) and \(\alpha'M^2/2=2N\). For a massless state N=0; positive evenness then leaves either p=0 with \(\widetilde N=1\) (the 16 neutral internal oscillator currents) or p²=2 with \(\widetilde N=0\) (the 480 root currents). This recovers the free-theory massless vector count, not the interacting gauge-field action or full string consistency.</p>
+
+<section id="worked"><h2>G. Worked problems with complete solutions</h2>
+<details><summary>Problem 1 — the first theta coefficient</summary>
+<p><strong>Problem.</strong> Given E₄ = 1 + 240q + O(q²), find the q coefficient of E₄² and explain its lattice meaning.</p>
+<p><strong>Solution.</strong> A degree-one term in the square comes only from 1·240q or 240q·1. Thus [q]E₄² = 240 + 240 = 480. The theta series is ΘΛ = Σₓ∈Λ q^(x²/2). Evenness makes its exponents integral, and exponent 1 is equivalent to x² = 2. So 480 is exactly the norm-two vector count.</p></details>
+<details><summary>Problem 2 — root counts and equality cases</summary>
+<p><strong>Problem.</strong> Count E₈ and D₁₆ roots and verify the rank-16 totals.</p>
+<p><strong>Solution.</strong> E₈ integer roots choose 2 of 8 positions and 4 sign pairs: 4·C(8,2)=112. Half-integer roots have eight ±½ entries; even minus parity leaves 2⁷=128. Therefore E₈ has 112+128=240 roots and E₈⊕E₈ has 480. D₁₆ roots likewise choose two positions and two signs: 4·C(16,2)=480. The proved rank bound says equality at 480 occurs only for these two root systems; the height descent ensures the simple-root graph determines every root, not only the simple ones.</p></details>
+<details><summary>Problem 3 — the D₁₆ discriminant form</summary>
+<p><strong>Problem.</strong> Find D₁₆*/D₁₆ and the even index-two gluings.</p>
+<p><strong>Solution.</strong> Pairing a dual vector with every eᵢ−eⱼ forces all coordinate differences integral; hence coordinates are all integral or all half-integral. Modulo D₁₆ these give four classes: 0, v=e₁, s=(½,…,½), c=(½,…,½,−½). Each nonzero class has order two. Their squared norms modulo 2 are q(v)=1 and q(s)=q(c)=16/4=4≡0. An even extension must choose an isotropic order-two class, so it adjoins s or c. Reflecting one coordinate preserves D₁₆ and exchanges these classes. Thus both choices are isometric and yield the unique extension D₁₆⁺=D₁₆∪(s+D₁₆), with determinant 4/2²=1.</p></details>
+<details><summary>Problem 4 — vertex weights and root-current poles</summary>
+<p><strong>Problem.</strong> Derive the vertex weight and the opposite-root poles from Xᴵ(z)Xᴶ(w) ~ −δᴵᴶ log(z−w).</p>
+<p><strong>Solution.</strong> Contracting ∂Xᵢ once into exp(iα·X) gives −iαᵢ/(z−w). The double contraction with T=−½:∂X·∂X: is −½(−i)²α²/(z−w)² = α²/[2(z−w)²]. The single contractions give ∂V/(z−w), so h=α²/2. Hᵢ=i∂Xᵢ then gives Hᵢ(z)Vα(w)~αᵢVα/(z−w). For α²=2, VαV−α has leading (z−w)⁻²; expanding the uncontracted exponential gives 1+(z−w)α·H+…, and ε(α,−α)=1 yields the simple pole α·H/(z−w).</p></details>
+<details><summary>Problem 5 — massless internal sectors</summary>
+<p><strong>Problem.</strong> Solve N = Ñ−1+p²/2 and α′M²/2=2N for M²=0, with N,Ñ nonnegative integers and p²≥0.</p>
+<p><strong>Solution.</strong> M²=0 forces N=0, so p²/2=1−Ñ. Nonnegativity permits only Ñ=0 or 1. If Ñ=0, p²=2, giving 480 norm-two lattice momenta. If Ñ=1, p²=0, and positive definiteness forces p=0, giving 16 Cartan oscillator directions. Ñ≥2 would require p²<0 and is impossible. The free internal current count is therefore 480+16=496.</p></details></section>
+
+
+<section id="sources"><h2>H. Original papers and what they establish</h2>
+<p>Gross, Harvey, Martinec and Rohm’s four-page “Heterotic String” letter (<em>Physical Review Letters</em> 54 (1985), 502–505; received 21 November 1984) introduces the left/right construction. Its p.503 equations give the compactification momenta and level matching; p.504 counts 480 nonzero-weight vectors plus 16 neutral vectors and explicitly marks some interacting diagrams as not yet computed. The letter announces the lattice choices; it does not supply the classification proof given here.</p>
+<p>The subsequent paper, “Heterotic String Theory I: The Free Heterotic String,” <em>Nuclear Physics B</em> 256 (1985), 253–284, states the even self-dual lattice conditions and the two rank-16 choices on p.264, constructs the Spin(32)/Z₂ weight lattice and root count on pp.265–266, and develops lattice translation operators/current generators on pp.269–271. This supplement independently supplies the classification and cocycle calculations. Part I Eq. (2.59), p.270, prints ε(K,0)=1 and ε(K,−K)=−1; this supplement uses the coboundary-rephased convention ε(λ,−λ)=+1 for its opposite-root OPE and does not present its phase as the printed source convention. Part II, “The Interacting Heterotic String,” <em>Nuclear Physics B</em> 267 (1986), 75–124, discusses the self-dual lattice in its one-loop modular transformation on p.116. The theta transformation proved above is one factor in that story, not the complete interacting amplitude.</p>
+<ul><li><a href="../publication-notes.html?artifact=research%2Fch70-heterotic1985-prl.pdf">Gross et al., 1985 PRL scan</a> (all four pages visually inspected; SHA-256 <code>c00d69656ffbb9d3ec9647fe578af9e285b4c307604d2e14248a57333a7bb00f</code>).</li><li><a href="../publication-notes.html?artifact=research%2Fch70-heterotic1985-I.pdf">Gross et al., 1985 Part I scan</a> (selected pages 262, 264–266, 269–271 visually inspected; SHA-256 <code>fb02ad92498c05356851808c544eb4f881827dabe18b6d97273a403f42b26175</code>).</li><li><a href="../publication-notes.html?artifact=research%2Fch70-heterotic1986-II.pdf">Gross et al., 1986 Part II scan</a> (pp.75 and 116 visually inspected; SHA-256 <code>f725298ae27b0d81ff64a3aea2bee3d37cf6ac8271b63deeff90917f5989d42d</code>).</li></ul>
+<p>Conventions: the original free-string paper uses α′ = 1/2 and writes its internal vertex as exp(2iK·X<sub>GMR</sub>); its product has factor (z−w)<sup>K·L</sup>. The rescaled field X = 2X<sub>GMR</sub> has contraction X(z)X(w) ∼ −log(z−w), so lattice momentum λ corresponds to source momentum K, and root vectors have λ² = 2.</p>
+<p>Here we prove the rank-16 lattice classification and the level-one currents of the stated free chiral theory. This does not prove the full interacting heterotic construction. The source links above record selected inspected pages, not full line-by-line collation of either long paper.</p></section>
+
+<!-- CHAPTER-NAV:bottom:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, end"><a rel="prev" href="ch70-s01.html">Previous · C70-S01</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-index" href="ch70.html">Parent: Chapter 70</a><a rel="next" href="ch71.html">Next · Chapter 71</a></nav>
+<!-- CHAPTER-NAV:bottom:END -->
+</main></body></html>

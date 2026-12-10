@@ -1,0 +1,463 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chapter 61 · Causal Ward identities and renormalization proofs</title><link rel="stylesheet" href="../book.css"><style>@page{size:A4;margin:15mm}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.9em;padding:1em;border:1px solid #42566a}section{margin-top:3rem}h2,h3{break-after:avoid}nav{display:flex;gap:1.5rem;flex-wrap:wrap}.scope{border-left:3px solid #dec48e;padding:1em}code{overflow-wrap:anywhere}@media print{html,body{background:white!important;color:#111!important}nav{display:none}a{color:#111}pre{font-size:9pt}section{break-before:page}}/* proof-mobile-wrap */ main{min-width:0}p,li,td,th{overflow-wrap:anywhere}table{width:100%;table-layout:fixed}/* proof-readable-equations */ pre code{font-size:inherit}@media print{pre{font-size:10.5pt;background:transparent;color:#111}}</style></head><body><main><nav><a href="../chapters/ch61.html">Chapter 61</a><a href="../index.html">Book index</a></nav><h1>Causal Ward identities and the remaining renormalization proofs</h1><p class="scope">These are direct author derivations for Chapter 61, with explicit hypotheses and proof boundaries. They supply the numerical-kernel scaling argument, source/ghost signs and classical algebraic bridges. They do not certify equivalence to B12, a nonperturbative theory, or simultaneous completion of every analytic normalization condition. No new independent-model review is claimed.</p><p>The equations in the technical derivations use fixed-width notation where it makes graded slot order and operator composition explicit. Each source note and its precise scope is retained.</p><ol><li><a href="#proof-1">Translation covariance closes the numerical-kernel scaling induction</a></li><li><a href="#proof-2">Restoring Lorentz covariance of a point extension</a></li><li><a href="#proof-3">Linear-field insertions in the causal construction</a></li><li><a href="#proof-4">Ordinary-source leaves in the Ward recursion: cancellation ledger</a></li><li><a href="#proof-5">Graded source Ward identity and the proper Slavnov functional</a></li><li><a href="#proof-6">First-breaking locality and the proper-insertion map</a></li><li><a href="#proof-7">Auxiliary equations and compatible minimal counterterms</a></li><li><a href="#proof-8">Canonical gauge-fixing transport: direct sign proof</a></li><li><a href="#proof-9">Direct audit of the nonminimal-pair reduction</a></li><li><a href="#proof-10">Counterterm absorption in nonsingular parameter coordinates</a></li><li><a href="#proof-11">From the master identity to order-by-order restoration</a></li><li><a href="#proof-12">Local comparison of two causal prescriptions</a></li></ol><section id="proof-1"><h2>1. Translation covariance closes the numerical-kernel scaling induction</h2><p>Root proof audit of the flat-space causal construction. This treats the selected finite massive scalar/vector/ghost multiplet coefficientwise. It is not a statement about arbitrary operator-valued distributions or arbitrary products.</p>
+<h2>1. The deliberately enlarged cone</h2>
+<p>Let t(x_1,...,x_k) be a translation-invariant numerical distribution. Choose linear coordinates y=x_1 and z_i=x_i-x_1. Then t=1_y tensor u(z). Use the closed cone</p>
+<pre><code>G_k={ (x_1,...,x_k; ξ_1,...,ξ_k): sum_i ξ_i=0, (ξ_i)≠0 }.
+</code></pre>
+<p>This is much larger than the actual wavefront set, but is sufficient for a causal split. It is the annihilator of common translations; in (y,z) coordinates its common-coordinate covector η is zero. For k=1 the cone is empty and a translation-invariant coefficient is constant.</p>
+<p><strong>Bounded-family lemma.</strong> If u_a is bounded in D' on each fixed compact relative-coordinate set, then 1 tensor u_a is bounded in the NORMAL distribution topology with cone G_k.</p>
+<p>Proof: uniform boundedness of distributions gives, for each fixed relative compact set, an order m and C such that |u_a(f)|≤C max_(|β|≤m)||∂^β f||∞. For a compact cutoff χ(y,z), its localized Fourier transform is</p>
+<pre><code>Fourier[χ(1 tensor u_a)](η,ζ)
+  =u_a(e^(-iζz) ∫ e^(-iηy)χ(y,z)dy).
+</code></pre>
+<p>Integrating by parts in y arbitrarily many times, including all z derivatives needed by the order-m estimate, bounds this by C_M(1+|ζ|)^m(1+|η|)^(-M), uniformly in a. On a closed Fourier cone missing η=0, compactness on the unit sphere gives |η|≥c|(η,ζ)|. Choose M&gt;N+m to bound every order-N normal Fourier seminorm. The ordinary strong distribution seminorms are bounded by hypothesis. This proves the lemma.</p>
+<p>The same argument works after a partial collision dilation. In those coordinates, common translations of the whole block still move one quotient center and fix its relative variables, so its annihilator is independent of the collision scale.</p>
+<p>This lemma does NOT say ordinary distribution boundedness supplies arbitrary microlocal bounds. It uses exact common-translation invariance and the specified enlarged cone. The oscillating-family counterexample for the empty cone remains valid.</p>
+<h2>2. Causal products of block kernels</h2>
+<p>Fix a causal split chart with disjoint nonempty vertex blocks, each represented by one LOWER-ORDER numerical time-ordered coefficient. Keep the block kernels uncut; a smooth partition function is multiplied after their product. Choose a topological rank r(C) increasing along each cross-contraction edge. Such edges are positive-frequency contractions from the free star product, not Feynman edges. Their covectors have one fixed future causal orientation. Derivatives preserve that cone.</p>
+<p>Take ANY subset of factors. For each chosen block coefficient use an arbitrary covector array ξ_C in G_C; allow zero for unused factors. Let κ_e be the cross-edge covectors, V=ξ+Bκ the resulting sum, and write κ_e^0&gt;0 in the chosen orientation. Summing the energy components over a block kills ξ_C. Hence</p>
+<pre><code>sum_C r(C) sum_(v in C) V_v^0
+  =sum_(e:C-&gt;D)[r(D)-r(C)]κ_e^0
+  ≥sum_e κ_e^0.
+</code></pre>
+<p>A future causal covector obeys |κ_e|_Euclidean≤sqrt(2)κ_e^0. Since the graph is finite, the left side is bounded by R sum_v|V_v| for a finite R (increase all ranks if necessary). Thus sum_e|κ_e|≤c_1 sum_v|V_v|. Triangle inequality then gives sum_v|ξ_v|≤sum_v|V_v|+2sum_e|κ_e|. Together,</p>
+<pre><code>sum_v|V_v| ≥ c [sum_v|ξ_v|+sum_e|κ_e|]
+</code></pre>
+<p>with c&gt;0 depending only on the finite chart graph. If there are no active edges the inequality follows from V=ξ directly. This works for each subset, which is necessary for iterated multiplication.</p>
+<p>For a partial dilation, choose coordinates for each collapsed cluster consisting of a quotient center a and relative coordinates u. A crossing edge has argument a+εu and covector (κ,εκ). Its norm is uniformly comparable to |κ| for 0≤ε≤1. Common BLOCK translations act on quotient centers, not on u, so the same rank identity holds. The inverse estimate on ξ now uses all its quotient and relative components and the same triangle inequality. Thus no scale-dependent zero-sum degeneration appears.</p>
+<p>The normalized cones of partial products are closed: if their output covectors converge, the displayed lower bound bounds every constituent covector; a subsequence therefore converges in the closed constituent cones. A partial product cone cannot cancel the next factor cone, since that would contradict the same estimate for their union.</p>
+<h2>3. Bounded products: use hypocontinuity correctly</h2>
+<p>Multiplication in the normal topology is hypocontinuous, not generally jointly continuous. That is enough. For a hypocontinuous bilinear map f and bounded sets A,B, given an output neighborhood V there is an input neighborhood U with f(A×U)⊂V. Boundedness of B gives B⊂tU for some t, hence f(A×B)⊂tV. Thus the image is bounded.</p>
+<p>Apply this successively with the admissible partial-product cones just proved. If ε^(σ_i+η_i)u_(i,ε) are bounded in their normal topologies, then ε^(sum_i σ_i+sum_i η_i) times their product is bounded. All η_i may be arbitrarily small positive numbers. No claim of joint continuity is used.</p>
+<p>For the lower block kernels, the bounded-family lemma converts their scaled D' bounds to precisely the enlarged normal cones G_C needed here. For the free positive-frequency cross edges use the single-free-line normal bounds already established in the causal construction. A crossing edge with argument a+εu is a uniformly nondegenerate submersion pullback: the derivative in a is the identity. On compact sets and the common future cone this preserves its bounded family and contributes degree zero. A line whose endpoints both scale contributes degree 2 plus its derivative order.</p>
+<p>Primary topology reference: C. Brouder, N. V. Dang and F. Hélein, arXiv:1409.7662, Theorem 6.1 (PDF p.21), gives normal-topology hypocontinuity; the argument above states the bounded-set consequence actually used. The theorem's hypotheses, rather than a general assertion of continuity, are enforced by section 2.</p>
+<h2>4. Induction on input number</h2>
+<p>Prove simultaneously the ordinary distribution scaling bounds for the full diagonal and each proper collision cluster. At input number one the numerical kernel is a constant and the claim is immediate.</p>
+<p>Assume the claims for every lower number. At order n, causal factorization defines the distribution off the new total diagonal.</p>
+<p>For a PROPER collapsing cluster I, work in a compact quotient chart where its center is distinct from the other quotient centers. A causal split can be chosen keeping coincident labels together. Thus all labels in I lie in one lower-order block; the other blocks have no collapsing labels. The lower coefficient has the induction bound for that same proper or full cluster. The preceding product estimate adds only degree-zero crossing edges to different quotient centers. The extension at the n-point total diagonal never changes this proper-cluster chart.</p>
+<p>For the FULL cluster, dilate all relative coordinates by ε. On the compact unit annulus in rescaled coordinates choose a finite causal split cover and a smooth subordinate partition. One is allowed to use this cover for the estimate because the off-diagonal causal definitions agree on overlaps; it is not a new definition depending on ε. Each lower block now undergoes a full dilation. Its scaled distribution family is bounded by induction and is bounded in G_C by section 1. Each cross edge contributes its endpoint-jet dimensions. The product estimate therefore bounds every rescaled coefficient on the annulus.</p>
+<p>Count dimensions: the block bound subtracts the dimensions of its uncontracted slots, including slots destined for cross contractions. Every cross edge restores exactly its two endpoint dimensions, including derivative orders. What remains subtracted is only the final residual Wick monomial H. Consequently</p>
+<pre><code>sd(t_H)≤sum_i d_i-d(H).
+</code></pre>
+<p>At a proper cluster, half-edges leaving that cluster remain counted in its residual slots, since their crossing propagators have degree zero. This gives the corresponding cluster bound. Finite charts and partitions preserve it.</p>
+<h2>5. Extension at the new total diagonal</h2>
+<p>Only the FULL n-point diagonal is newly extended. Translation invariance reduces its coefficient to a distribution in N=4(n-1) relative variables. It has the finite scaling bound σ just proved. For σ&lt;N the punctured distribution has its unique extension of the same bound. Otherwise subtract the Taylor jet through R=floor(σ-N) using a fixed smooth compact cutoff.</p>
+<p>The Taylor remainder has order R+1. On dyadic shells of radius ρ its pairing is bounded by C ρ^(N+R+1-σ-η), for 0&lt;η&lt;N+R+1-σ. The shell series converges.</p>
+<p>Here is the dilation estimate explicitly. Pair the extension with f_λ(x)=λ^(-N)f(x/λ). The annular estimate is |t(g on a shell ρ)|≤C ρ^(N-σ-η) times a fixed rescaled test seminorm.</p>
+<ul>
+<li>On shells ρ≤λ, the Taylor-subtracted test and all derivatives in that rescaled seminorm are bounded by C λ^(-N-R-1)ρ^(R+1). For derivatives beyond order R+1 the additional factor (ρ/λ)^(k-R-1) is ≤1. Summing these shells gives C λ^(-N-R-1)λ^(N+R+1-σ-η)=C λ^(-σ-η).</li>
+<li>On the finitely many shells with ρ comparable to λ, the unsubtracted f_λ is bounded by C λ^(-N) in the rescaled seminorm. Their sum is again C λ^(-σ-η).</li>
+<li>On shells ρ much larger than λ, f_λ vanishes and only its subtracted Taylor jet remains. A monomial of degree |α| contributes at most C λ^(-N-|α|)ρ^(N+|α|-σ-η). Since |α|≤R≤σ-N, the exponent of ρ is negative. The shell sum from λ to a fixed radius is bounded by its small-radius term, giving C λ^(-σ-η).</li>
+<li>Outside a fixed small ball the distribution is already defined. Its pairing with each fixed cutoff polynomial costs C λ^(-N-|α|), which is bounded by C λ^(-σ-η) because N+|α|≤σ. An added fixed local jet of the allowed order has the same bound.</li>
+</ul>
+<p>If σ&lt;N there is no Taylor polynomial: choose η&lt;N-σ, use the ordinary C λ^(-N) bound for ρ≤λ, and sum ρ^(N-σ-η); the result is again C λ^(-σ-η).</p>
+<p>Because η may be arbitrarily small positive, these estimates prove scaling degree ≤σ, including the logarithmic endpoints. The only ambiguity is a fixed sum of delta derivatives of orders |α|≤floor(σ-N). This is a point extension in relative coordinates; no extension across a surface with a singular quotient coefficient is required at this new step.</p>
+<p>The extended coefficient is still translation-invariant. Its scaled relative-coordinate distributions are bounded by the preserved scaling degree (with positive η slack). Section 1 again converts this to a bounded family in G_n. This is exactly the induction input needed for the next causal split. Proper-cluster bounds away from the full diagonal are unchanged. The induction is closed.</p>
+<p>Arbitrary ε-dependent added local jets would destroy the estimate, as the zero-off-diagonal example ε^(-M)δ shows. They are excluded. Subsequent normalization changes must have their local coefficients bounded in the same scaled grading.</p>
+<h2>6. Additional normalization and limits</h2>
+<p>The point-extension ambiguity is finite-dimensional at fixed graph and input degree. The Lorentz-extension proof in ch61-lorentz-extension-root.md supplies covariant corrections. A correction map on a fixed finite-dimensional ambiguity space preserves bounded coefficient families; Lorentz generators x∂ preserve engineering degree. To preserve ordinary-source leaves and matched antighost/current vertices, solve in their common allowed ambiguity subspace. It is Lorentz-stable: the linear insertion identities are covariant and the current pairings share contracted-slot kernels. Leaf kernels already defined globally need no new correction.</p>
+<p>This closes the numerical-kernel scaling induction for the declared flat-space causal prescription. It does not identify it with the B12 proper-time forest convention. It also does not prove a statement for arbitrary operator-valued distributions, arbitrary independently normalized local jets, or a nonperturbative continuum limit.</p></section><section id="proof-2"><h2>2. Restoring Lorentz covariance of a point extension</h2><p>Root derivation. The result is finite-order and local. It does not settle the nonlinear BRST normalization conditions.</p>
+<h2>Setup</h2>
+<p>Fix a graph order and a finite collection of tensor-valued numerical Wick kernels in relative Minkowski coordinates. Assume their off-diagonal distributions are covariant under the connected Lorentz group and have extensions with a finite scaling-degree bound. Let E be the finite-dimensional space of allowed local ambiguities at the new total diagonal: derivatives of delta up to the permitted order, tensored with the finite slot/species representation. Work at fixed interaction/loop degree so only finitely many coupling monomials occur. The Lorentz action preserves E.</p>
+<p>Choose any extension t. For a Lorentz Lie-algebra generator X, put c(X)=rho(X)t, where rho includes the action on relative coordinates and tensor slots. Since t is covariant off the diagonal, c(X) is supported on the diagonal and belongs to E. Lorentz generators are linear vector fields x∂ and tensor matrices, so they do not increase the scaling degree. Thus the local-ambiguity bound is preserved.</p>
+<p>The representation identity gives</p>
+<pre><code>c([X,Y])=rho(X)c(Y)-rho(Y)c(X).
+</code></pre>
+<p>We prove directly that c(X)=rho(X)r for a single r in E. Then t-r is covariant.</p>
+<h2>Finite-dimensional cocycle proof</h2>
+<p>Complexify the real Lorentz Lie algebra:</p>
+<pre><code>so(1,3)_C ≅ sl(2,C) ⊕ sl(2,C).
+</code></pre>
+<p>Use its compact real form k=su(2)⊕su(2). Any finite-dimensional representation restricts to k and integrates to the simply connected compact group SU(2)×SU(2). Averaging a positive Hermitian form over its normalized Haar measure gives an invariant positive form, so rho(X) is skew-Hermitian for X in k.</p>
+<p>Choose an orthonormal basis e_i of k for an invariant positive form. Define</p>
+<pre><code>C=-sum_i rho(e_i)^2,    B=sum_i rho(e_i)c(e_i).
+</code></pre>
+<p>For any w in E,</p>
+<pre><code>&lt;w,Cw&gt;=sum_i ||rho(e_i)w||².
+</code></pre>
+<p>Hence ker C is exactly the invariant subspace. Its orthogonal complement is invariant and C is invertible there. The invariant projection c_0 of c satisfies c_0([X,Y])=0. Since su(2) is spanned by commutators, k=[k,k], so c_0=0.</p>
+<p>For X in k write [X,e_i]=sum_j a_ji e_j. Invariance of the basis inner product gives a_ji=-a_ij. Now expand:</p>
+<pre><code>rho(X)B
+  =sum_i rho(e_i)rho(X)c(e_i)
+     +sum_i rho([X,e_i])c(e_i)
+  =sum_i rho(e_i)c([X,e_i])
+     +sum_i rho(e_i)^2 c(X)
+     +sum_i rho([X,e_i])c(e_i).
+</code></pre>
+<p>The first and third sums cancel. In components they are respectively</p>
+<pre><code>sum_(i,j) a_ji rho(e_i)c(e_j),
+sum_(i,j) a_ji rho(e_j)c(e_i);
+</code></pre>
+<p>interchanging i,j in the second and using a_ij=-a_ji gives the negative of the first. Therefore rho(X)B=-C c(X). The Casimir C commutes with rho(X): expand [rho(X),sum rho(e_i)^2] and use the same antisymmetry. Set</p>
+<pre><code>r=-C^{-1}B
+</code></pre>
+<p>on the noninvariant subspace, with invariant part zero. Then rho(X)r=c(X). Complex linearity extends the equality from k to the complex Lorentz algebra and hence to its real so(1,3) form. Thus rho(X)(t-r)=0 for every real Lorentz generator.</p>
+<p>An infinitesimally invariant vector in this differentiable distribution representation is invariant under each one-parameter subgroup: d/ds [exp(sX)(t-r)]=exp(sX)rho(X)(t-r)=0. Products of such subgroups generate the connected group, proving connected Lorentz covariance.</p>
+<h2>What the correction preserves</h2>
+<p>r is a local ambiguity in E, so it changes no off-diagonal value and preserves the extension's scaling-degree bound. Translation covariance is preserved because relative-coordinate delta jets and their constant coefficients are translation-invariant under common shifts. A finite permutation symmetry can be restored by averaging the correction over the finite slot-permutation group; that action commutes with common Lorentz transformations. If field independence was implemented through common contracted-slot kernels, apply this correction to those common kernels rather than independently to displayed residual polynomials.</p>
+<p>The map c -&gt; r is a fixed linear map between finite-dimensional spaces. Therefore a family with uniformly bounded defect coefficients has a uniformly bounded correction. Uniform bounds on those defect coefficients are a premise to check, not a consequence of the finite-dimensional argument.</p>
+<p>This proves that a Lorentz-covariant point extension can be chosen at the stated order. It does not automatically preserve a separately imposed nonlinear Ward identity, unitarity condition or action Ward identity. Simultaneous normalization must be analyzed in the common allowed ambiguity space.</p></section><section id="proof-3"><h2>3. Linear-field insertions in the causal construction</h2><p>Root proof. This closes a specific normalization construction, not the entire nonlinear Master Ward Identity.</p>
+<h2>Distribution product</h2>
+<p>Let x be the coordinate of an additional linear field input and let t(y_1,...,y_n) be an already defined numerical Wick kernel. A contraction joining x to y_j contributes</p>
+<pre><code>C_F(x-y_j) t(y_1,...,y_n)
+</code></pre>
+<p>or derivatives of that expression, where C_F includes the contraction normalization i hbar and its finite species indices. This product exists on the full configuration space. A nonzero wavefront covector of C_F(x-y_j) has x-component k≠0 and y_j-component -k. A wavefront covector of the pullback of t has x-component zero. Their sum cannot vanish: its x-component would first force k=0. This also applies at x=y_j, where the propagator has its larger diagonal wavefront fiber. Derivatives do not enlarge that wavefront set. Thus Hörmander's product criterion holds without a new diagonal extension.</p>
+<p>This argument is special to a leaf coordinate appearing in only one contraction. It does not authorize arbitrary products of internal singular kernels.</p>
+<h2>Exact Wick rule</h2>
+<p>Take the linear input q^B(x) first and homogeneous polynomial inputs F_1,...,F_n in the displayed order. Its time-ordered Wick expansion has only two kinds of terms:</p>
+<ol>
+<li>q^B is uncontracted. Multiply each residual Wick monomial of T_n by q^B using the ordinary graded Wick-symbol product.</li>
+<li>q^B contracts with one jet ∂^α q^C at some input j. Multiply the lower kernel by ∂_(y_j)^α C_F^{BC}(x-y_j), replace F_j by its left derivative with respect to that jet, and use the sign of moving the first odd input past the earlier homogeneous inputs. The remaining slot permutations are exactly those in the lower Wick expansion.</li>
+</ol>
+<p>There is no third case because the input contains only one field occurrence. Every lower coefficient has already been extended. The product lemma above defines every term globally, so this rule defines the linear-input products without new normalization constants. It coincides with causal factorization off the diagonals because it is precisely its finite graded Wick expansion there. It preserves graded symmetry by relabeling the distinguished slot and preserves field independence by the ordinary graded Leibniz rule.</p>
+<p>For an input ∂^β q^B(x), DEFINE its insertion by ∂_x^β of this rule. Then the action Ward identity holds whenever the distinguished input is linear, including all the derivatives required for its free Euler operator. This restricted statement does not impose an action Ward identity on every nonlinear composite input.</p>
+<h2>Degree bound</h2>
+<p>For this degree statement assume the lower kernels have the uniform microlocal seminorm bounds required in the candidate causal construction; an individual scaling-degree bound alone is insufficient to control an arbitrary product. At a total collision, contracting the linear field with a jet of dimension 1+|α| removes that jet from F_j, while its propagator derivative contributes scaling degree at most 2+|α|. The net increase relative to F_j is</p>
+<pre><code>-(1+|α|)+(2+|α|)=1,
+</code></pre>
+<p>exactly the dimension of the added linear input. An extra β derivatives raises both sides by |β|. The argument uses the already controlled lower kernel and the globally defined leaf product; it introduces no independent overlapping counterterm.</p>
+<p>For collision strata in which the leaf and its neighbor do not both collapse, retain the quotient variables. The map (a,u) -&gt; a+εu is a uniformly nondegenerate submersion for ε in [0,1], since its derivative in a is the identity. A fixed propagator pulls back continuously along this compact family of submersions, with the induced common wavefront cone. This gives the relevant distribution-valued degree-zero statement; it is not an assertion that a propagator evaluated at a fixed null quotient separation is a uniformly bounded ordinary function.</p>
+<h2>Free equation-of-motion contacts</h2>
+<p>Let E_A=K_AB q^B be the linear free Euler operator and normalize the contraction matrix by K_AC C_F^{CB}=i hbar δ_A^B δ. Apply K at the distinguished input to the leaf rule. On its uncontracted term this gives the uncontracted Wick symbol E_A times the lower product. On a contracted term it gives i hbar times the derivative of δ(x-y_j), multiplying the lower product with that jet removed, with exactly the same slot sign. There are no other terms because K acts in x and the lower product is x-independent.</p>
+<p>This proves the linear Schwinger–Dyson contact identity in this normalization. Odd species use the ordered graded contraction matrix; they do not use an unsigned scalar contraction copied from the even sector. The species-dependent K and its graded inverse must be specified before applying this formula to the auxiliary sector.</p>
+<p>For C61 the propagating massive multiplet has this matrix inverse after the stated Gaussian reduction of b. Retained b contacts are governed by that separate Gaussian identity. The argument does not promote b to an additional propagating field.</p>
+<h2>Remaining nonlinear step</h2>
+<p>This construction supplies linear insertions and their Euler contacts. To infer the source-independent local BRST anomaly used by the Legendre proof, one must still carry these identities through the nonlinear MWI recursion and show that all ordinary-J leaf terms cancel against the corresponding source/current insertions. That cancellation is not a consequence of the product-existence lemma alone.</p></section><section id="proof-4"><h2>4. Ordinary-source leaves in the Ward recursion: cancellation ledger</h2><p>Root proof audit. This makes the missing ordinary-source calculation explicit. It uses the exact linear-insertion normalization of ch61-linear-insertion-root.md and the recursive MWI definition in the causal construction. The locality and joint-scaling statements of that construction remain separately auditable analytic inputs.</p>
+<h2>Ordered inputs and the three exhaustive cases</h2>
+<p>Construct the MWI recursion for transformations of BOTH parities σ=0,1, with |Q^A|=ε_A+σ, not only for odd BRST transformations. This is necessary because differentiating an odd transformation with respect to an odd field produces an even one. The recursion is linear in each homogeneous Q; the parameter carrying that variation has parity σ. BRST is the σ=1 case.</p>
+<p>Introduce an ordinary source as the even input J_B(x)q^B(x), with J_B on the left and |J_B|=|q^B|=ε_B. Keep J external: it is never a contraction slot. Mark this occurrence in every term of the recursive MWI. It contains exactly one field slot. Each Wick contraction pattern therefore falls into exactly one of:</p>
+<p>(U) the marked field is unpaired;
+(N) it pairs with a slot other than the distinguished free Euler factor;
+(E) it pairs with that Euler factor.</p>
+<p>There cannot be two edges on the marked slot. A self-contraction is impossible for a one-slot input. The same division applies if other ordinary-source inputs occur.</p>
+<h2>Case U</h2>
+<p>Removing the unpaired occurrence leaves precisely the lower-input recursive MWI expression, multiplied by the residual symbol J_B q^B. The recursive subtraction inserts the already constructed lower anomaly with that same spectator. It uses the same kernel because the extension label depends on contracted slots, not spectators. These terms cancel before any new extension is chosen.</p>
+<h2>Case N</h2>
+<p>Removing the marked occurrence and its edge leaves a lower kernel with one field slot differentiated. Its coefficient is a derivative of C_F(x-y_j). Removing a field slot from an ordered Wick monomial gives its LEFT field derivative; the sign of moving the marked slot to that location is retained in both terms being compared.</p>
+<p>Apply the left field derivative to the complete lower MWI recursion. Differentiation of its first two terms acts on every ordinary input and on Q. Differentiation of the classical variation term Q δL/δq acts on Q and on δL/δq. Differentiation of each inserted lower anomaly acts on that same inserted polynomial. Derivatives of the linear Euler factor in the first two terms cancel each other: its derivative is the same c-number free operator, with the same undifferentiated Q insertion. Thus the differentiated identity is exactly the sum of all lower recursions with a removed slot, including the differentiated anomaly.</p>
+<p>The marked-edge contributions are this differentiated lower identity multiplied by the common propagator edge. The lower-anomaly insertion subtraction contains its differentiated-anomaly term with the opposite sign. Consequently the whole case N cancels. This operation takes place on globally defined leaf products, so it introduces no diagonal-extension ambiguity at x.</p>
+<h2>Case E and its ghost sign</h2>
+<p>Normalize the ordered propagator by the free Euler contact</p>
+<pre><code>C_F(E_A(y),q^B(x)) = i hbar δ_A^B δ(y-x).
+</code></pre>
+<p>Reversing the two field slots gives</p>
+<pre><code>C_F(q^B(x),E_A(y))
+  =(-1)^ε_A i hbar δ_A^B δ(y-x).
+</code></pre>
+<p>The factor Q^A has parity ε_A+σ. Moving E_A past Q^A gives (-1)^{ε_A(ε_A+σ)}. Combined with the reversed-contraction sign (-1)^ε_A, the result is (-1)^{σε_A}. Thus contracting the marked field in the order J_B q^B Q^A E_A leaves, for BRST (σ=1),</p>
+<pre><code>i hbar (-1)^ε_A J_A Q^A δ(y-x).
+</code></pre>
+<p>The i hbar is cancelled by the common interaction-expansion factor in the Ward recursion. The remaining sign and polynomial are precisely the localized classical variation</p>
+<pre><code>δ_Q(J_A q^A)=(-1)^ε_A J_A Q^A.
+</code></pre>
+<p>That term is already subtracted explicitly in the MWI recursion. For general σ the same computation gives (-1)^{σε_A}J_AQ^A, exactly the sign obtained by moving the parity-σ variation parameter through J_A. The cancellation therefore holds for both parities of transformations, even fields and odd ghosts. This closes the parity change needed in case N. Derivative versions follow by differentiating the same contact delta; derivatives of the ordinary source or localization function remain the corresponding contact derivatives, not discarded boundary terms.</p>
+<h2>Why no unexamined fourth contact may be added</h2>
+<p>The leaf-normalization rule defines these kernels by the product of a propagator distribution and an extended lower kernel, not by an independently adjustable extension of the full marked graph. Therefore a new local normalization at the ordinary-source leaf is not part of the prescription. If one permits such an extra normalization, the conclusion below does not follow automatically.</p>
+<p>Removing several ordinary-source leaves in either order gives the same product: their leaf coordinates are independent, and their global products satisfy the same wavefront criterion. Graded permutation signs are the signs of the same slot permutation in both removal orders. Euler contacts on two leaves are products of independent relative-coordinate deltas; they do not multiply two distributions in the same independent normal variable.</p>
+<h2>Consequence and scope</h2>
+<p>Cases U,N,E exhaust every marked pattern. After the lower-anomaly subtractions and the explicit classical ordinary-source variation, the new anomaly coefficient with an ordinary-source leaf is zero in this prescription. Hence the combined remaining local anomaly insertion depends on physical fields, K,L and the specified auxiliary contacts, but not on J.</p>
+<p>The graded Legendre proof in ch61-graded-ward-legendre-root.md then maps the Ward identity into S(Gamma)=Gamma_V(A). Formal triangularity supplies first-breaking locality once the causal construction's local anomaly and scaling statements have been verified in this common prescription.</p>
+<p>This is a cancellation proof in a specified leaf-normalized Ward recursion. It is not a proof that an arbitrary prescription has the same normalization, nor that the causal and B12 schemes agree. The global auxiliary Gaussian contacts still have to be included consistently; replacing b by a new propagating scalar would change the theorem.</p></section><section id="proof-5"><h2>5. Graded source Ward identity and the proper Slavnov functional</h2><p>Root derivation. This establishes the algebraic Ward-to-Legendre signs and states precisely the analytic locality input. It is not itself a proof of the quantum action principle.</p>
+<h2>1. Source and derivative conventions</h2>
+<p>Let the integration fields q^A have parity ε_A, ordinary sources J_A have parity ε_A, and nonlinear-variation sources K_A have parity ε_A+1. Put every source on the left. Use left variations δF=δz F_L,z and the Chapter 61 right/left derivative conversion. Write the ordinary-source term as J_A q^A and the BRST-source term K_A Q^A(q), with |Q^A|=ε_A+1. Define W=(hbar/i)log Z, φ^A=W_L,J_A, and</p>
+<pre><code>Gamma(φ,K)=W(J,K)-∫J_A φ^A .
+</code></pre>
+<p>All quantities are off-shell formal series about a nondegenerate free Gaussian. The inverse J=J(φ,K) is the formal Legendre inverse; one does not assume an exact nonperturbative path measure.</p>
+<p>At fixed K,</p>
+<pre><code>δGamma=δJ_A W_L,J_A-δJ_A φ^A-J_A δφ^A
+       =-J_A δφ^A
+       =-(-1)^ε_A δφ^A J_A.
+</code></pre>
+<p>Thus Gamma_L,φ^A=-(-1)^ε_A J_A. At fixed φ, the same cancellation gives Gamma_L,K_A=W_L,K_A. The derivative with respect to K inserts Q^A, including its chosen composite-operator renormalization.</p>
+<h2>2. Sign of the ordinary-source Ward term</h2>
+<p>Let θ be an external odd parameter on the left, and vary q^A by δq^A=θ Q^A while J,K stay fixed. The coefficient of θ in δ(J_A q^A) is</p>
+<pre><code>(-1)^ε_A J_A Q^A.
+</code></pre>
+<p>This follows from moving θ past the source J_A. Reordering J_A past Q^A introduces no further sign, since ε_A(ε_A+1) is even. Therefore</p>
+<pre><code>(-1)^ε_A J_A W_L,K_A
+   =-Gamma_L,K_A Gamma_L,φ^A.
+</code></pre>
+<p>The order on the right is the chapter's source-left Slavnov order.</p>
+<p>For an even field, Gamma_φ=-J and the Ward term is J Gamma_K.
+For an odd ghost c, Gamma_c=+J_c and the Ward term is -J_c Gamma_L.
+For the odd antighost u, Q^u=b and the Ward term is -J_u b=-b Gamma_u.
+The auxiliary field b has Q^b=0 and supplies no ordinary-source term.</p>
+<p>Summing gives the negative of</p>
+<pre><code>S(Gamma)=∫[Gamma_KW Gamma_W+Gamma_Kφ Gamma_φ
+            +Gamma_Kφ† Gamma_φ†+Gamma_L Gamma_c+b Gamma_u].
+</code></pre>
+<p>This is an algebraic equality, not a bosonic Legendre formula applied to odd variables by analogy.</p>
+<h2>3. How a local Ward insertion enters</h2>
+<p>Suppose a renormalized Ward construction in one specified prescription has proved</p>
+<pre><code>sum_A (-1)^ε_A J_A W_KA + &lt;A&gt;_(J,K) = 0,
+</code></pre>
+<p>where A is a ghost-one local functional and <A> is its normalized connected one-insertion expectation. For odd A introduce an odd external source η on the left, so ηA is even. Define Z(J,K,η) using that local insertion and the same prescription. Differentiating W on the left in η at zero gives <A>. The Legendre cancellation at fixed φ applies to η as it did to K:</p>
+<pre><code>Gamma_L,η|_(η=0)=W_L,η|_(η=0)=&lt;A&gt;_(J(φ,K),K).
+</code></pre>
+<p>The left member is the proper one-insertion map Gamma_V(A): differentiating the effective action with respect to the insertion source marks one vertex in each proper graph. Consequently the Ward identity becomes</p>
+<pre><code>S(Gamma)=Gamma_V(A).
+</code></pre>
+<p>The formal triangularity lemma in ch61-proper-insertion-triangular-root.md then shows that if S(Gamma) vanishes below loop order r, its first order-r coefficient equals A_r. No separate lower-order vanishing assumption for each component anomaly map is needed.</p>
+<h2>4. The analytic premise must not be hidden</h2>
+<p>The premise above is stronger than merely defining A as the inverse proper-insertion image of S(Gamma). The inverse exists formally, but it need not map an arbitrary nonlocal breaking to a local functional. Locality must be proved from the renormalized Ward construction.</p>
+<p>Likewise, adding arbitrary ordinary sources J to an interaction and citing locality of a general MWI anomaly does not automatically prove that the local insertion is independent of J. That independence needs the normalization of linear-field insertions and their contact identities. Otherwise a local polynomial in J becomes nonlocal after substituting J(φ,K), defeating the intended argument.</p>
+<p>The candidate causal proof must therefore verify:</p>
+<ol>
+<li>the linear-field insertion rule for every relevant component and derivative;</li>
+<li>the resulting equation-of-motion contacts, with ghost signs;</li>
+<li>the cancellation of linear-J contributions in the recursive combined anomaly;</li>
+<li>preservation of those normalizations by the distribution extensions;</li>
+<li>locality, covariance and the degree bound of the remaining J-independent insertion.</li>
+</ol>
+<p>The sign derivation in sections 1–3 is complete under its stated formal Legendre and Ward assumptions. It does not prove items 1–5. This distinction prevents a circular QAP argument.</p></section><section id="proof-6"><h2>6. First-breaking locality and the proper-insertion map</h2><p>Root derivation. This removes an unnecessarily strong restoration hypothesis in the causal research route, once the off-shell graded insertion identity has been proved. It does not assume that identity without proof.</p>
+<h2>Exact algebraic lemma</h2>
+<p>Let V be a graded vector space of off-shell functionals, possibly completed in interaction degree. Let</p>
+<pre><code>P = id + sum_(k&gt;=1) hbar^k P_k
+</code></pre>
+<p>be an even linear map on V[[hbar]]. Each coefficient at a fixed loop and interaction degree must be well defined. The P_k need not be local. For A=sum_(n&gt;=0)hbar^n A_n, write G=P A. Coefficient extraction gives</p>
+<pre><code>G_n=A_n+sum_(k=1)^n P_k A_(n-k).
+</code></pre>
+<p>If G_0,...,G_(r-1) vanish, induction gives A_0=G_0=0; assuming A_0,...,A_(n-1)=0, the displayed sum vanishes, so A_n=G_n=0. At order r the same formula gives G_r=A_r. This proves both implications:</p>
+<pre><code>G=O(hbar^r) iff A=O(hbar^r),
+and, under that condition, [G]_r=[A]_r.
+</code></pre>
+<p>An explicit inverse is obtained recursively by P^{-1}=id+sum hbar^n Q_n, Q_n=-sum_(k=1)^n P_k Q_(n-k), Q_0=id. No analytic convergence is required: only finitely many terms contribute at fixed degree.</p>
+<h2>Why the proper-insertion map starts with the identity</h2>
+<p>For one insertion F, P(F)=Gamma_V(F) is the sum of proper (one-particle-irreducible) graphs with one marked F vertex. Its tree term is exactly F. To prove this, a connected tree with two or more vertices has an edge, and every edge in a tree is a bridge: if deleting an edge left its endpoints connected, that alternative path together with the deleted edge would be a cycle. Deleting a bridge disconnects the graph, so no such tree is one-particle-irreducible. A self-contraction is a loop and belongs to positive loop order. The only remaining connected proper tree has a single vertex, the marked F vertex, with no internal edges. External K,L labels do not change this argument because they are not propagated or contracted.</p>
+<p>Therefore P=id+O(hbar), also for an odd local insertion F. Koszul signs affect positive-loop coefficients but cannot change the unique one-vertex tree coefficient, which is one.</p>
+<h2>Consequence for the combined BRST anomaly</h2>
+<p>Suppose a causal construction has established both:</p>
+<ol>
+<li>a local combined insertion A(V) of ghost number one with the required degree bound; and</li>
+<li>the OFF-SHELL identity S(Gamma)=Gamma_V(A(V)), with all component, source and auxiliary-contact signs fixed.</li>
+</ol>
+<p>Then S(Gamma)=O(hbar^r) implies A(V)=O(hbar^r), and the first order-r Slavnov breaking equals the local A_r(V). It is not necessary to impose, separately, vanishing of every component Master-Ward anomaly map at lower orders. It is also not necessary to demand that the anomaly map vanish on every possible interaction if restoration has only been established for the selected localized interaction family.</p>
+<p>The evaluated sum A(V) must vanish as an off-shell functional (and for the test functions used to localize the identity). A vacuum expectation, an on-shell matrix element, or its value at a single field configuration does not meet that hypothesis. Such evaluations are not injective. For example, F(phi)=phi is nonzero but F(0)=0; ordinary triangularity cannot reconstruct F from its value at zero.</p>
+<p>Thus the older statement in b12-causal-qap-construction-luna-work.md that lower-order restoration of the off-shell Slavnov functional cannot imply lower-order vanishing of the combined insertion is too strong under its own proper-map premise. The actual remaining work is to establish that premise, locality and the normalization hypotheses in the same scheme. This lemma does not identify the causal and B12 prescriptions.</p></section><section id="proof-7"><h2>7. Auxiliary equations and compatible minimal counterterms</h2><p>Root derivation for the linear gauge F=∂·W+ξMχ, with b retained. It isolates the normalization identities needed to choose cohomology primitives without changing the gauge.</p>
+<h2>1. The linear auxiliary equation</h2>
+<p>The action depends on b only through ∫(bF+ξb²/2). Add the ordinary source J_b b. Completing the square pointwise gives</p>
+<pre><code>b = -(F+J_b)/ξ
+</code></pre>
+<p>for the conditional Gaussian mean, with covariance i hbar δ/ξ. F is linear in W,χ, so <F>=F(<W>,&lt;χ&gt;). Therefore</p>
+<pre><code>J_b=-F(φ)-ξb.
+</code></pre>
+<p>Since b is even, the Legendre convention gives Gamma_b=-J_b=F(φ)+ξb. This is exact in a prescription which retains the defining auxiliary Gaussian identity. It is not a saddle-point approximation.</p>
+<p>No independent propagating b modes are introduced. Products with several b insertions follow by Gaussian differentiation and include their local contact terms.</p>
+<h2>2. Antighost dependence</h2>
+<p>After integration by parts, the antighost/source part of the classical action is</p>
+<pre><code>(K_W+∂bar-c)sW + (K_χ-ξM bar-c)sχ + other minimal sources.
+</code></pre>
+<p>Define hat-K_W=K_W+∂bar-c and hat-K_χ=K_χ-ξM bar-c. Constant Berezin translation of bar-c, accompanied by opposite external-source shifts, has unit Jacobian. With the shared normalization of these source/current insertions, its linear Ward equation is</p>
+<pre><code>G Gamma := Gamma_bar-c +∂_mu Gamma_KW_mu +ξM Gamma_Kχ=0.
+</code></pre>
+<p>The plus sign before ξM follows from the minus sign in hat-K_χ. The ordinary antighost source is odd: moving the odd translation parameter past it supplies the minus sign already accounted for in the graded Legendre transform.</p>
+<p>This identity must use the same source/current prescription as the ordinary-source leaf identities. Its perturbative implementation can be checked on proper graphs rather than assumed for arbitrary composite-source prescriptions:</p>
+<ul>
+<li>Beyond the free quadratic action, there is no b interaction vertex, because F is linear. No positive-loop proper graph has an external b leg. Thus all loop corrections are b-independent.</li>
+<li>An external antighost in a loop correction comes from an interaction vertex -bar-c ∂sW-ξM bar-c sχ. Integrating its external derivative by parts replaces that vertex by exactly the K_W or K_χ source-current vertex, with coefficients +∂bar-c or -ξM bar-c. Its remaining propagating field slots and all internal contractions are unchanged.</li>
+<li>The pieces of sW or sχ linear in a propagating field generate source vertices of internal valence one. A connected graph with more than one vertex and such a source vertex has a bridge, so it is not proper. Those pieces contribute only their tree-level source terms, matching the free antighost quadratic terms already included.</li>
+<li>For nonlinear pieces, replacement of one external antighost slot by the corresponding source slot is a bijection of proper marked graphs. Repeat for every external antighost. Internal contracted antighost slots are unchanged. The graph's numerical kernel is unchanged; only its uncontracted polynomial label and the explicit external derivative change.</li>
+</ul>
+<p>Use the common contracted-slot extension for these graph pairs. Since spectator/source labels are not independent extension labels, their local normalization constants are the same. Thus the bijection survives extension. At every loop order the dependence is through hat-K, plus the tree auxiliary terms. This realizes the antighost identity in this common prescription. Choosing unrelated source-current extensions would lose this argument.</p>
+<h2>3. Solving the two linear conditions</h2>
+<p>The auxiliary equation implies</p>
+<pre><code>Gamma=∫(bF+ξb²/2)+Gamma_hat,
+</code></pre>
+<p>where Gamma_hat is independent of b. Change coordinates from (K,bar-c) to (hat-K,bar-c). The operator G is the derivative with respect to bar-c at fixed hat-K, so its kernel consists of Gamma_hat(φ,c,hat-K,L), modulo total derivatives.</p>
+<p>For local densities the last statement is a variational one. If the Euler derivative in bar-c vanishes, scale bar-c and all its jets by t. Differentiating the density in t and integrating every derivative off δbar-c writes that derivative as bar-c times its Euler derivative plus a total divergence. Integrate t from zero to one. The Euler term vanishes, so the difference from its bar-c=0 representative is a total divergence. This proves the local-functional statement without discarding a nonzero Euler term.</p>
+<h2>4. Slavnov breaking transports into the minimal algebra</h2>
+<p>Restore the nonminimal term -bar-c* b and let T be the gauge-fermion canonical map already proved. For any Gamma satisfying the two identities,</p>
+<pre><code>T^{-1}[Gamma-bar-c*_new b]
+   =Gamma_hat(φ,c,K_old,L)-bar-c*_old b.
+</code></pre>
+<p>Indeed T^{-1} changes hat-K into K_old, while the transformed nonminimal term cancels bF+ξb²/2. Since Gamma_hat contains no nonminimal variables, its master bracket has no cross term with -bar-c* b. Hence</p>
+<pre><code>S(Gamma)=T[ (Gamma_hat,Gamma_hat)_min /2 ].
+</code></pre>
+<p>The breaking therefore lies in the transported MINIMAL algebra; it is not an arbitrary nonminimal cocycle. If its first local coefficient Delta obeys B_Sigma Delta=0, then delta=T^{-1}Delta is a minimal relative cocycle. The reviewed finite minimal H¹ result supplies a minimal primitive C with delta=s_min C modulo d. Its transport TC cancels Delta while remaining b-independent and a function of hat-K. Thus it preserves the two homogeneous linear normalization identities.</p>
+<p>For homogeneous counterterms these conditions are X_b=0 and GX=0, even though the full action obeys the inhomogeneous auxiliary equation. The invariant H⁰ representatives and the BRST-exact primitive can be selected in this minimal algebra and transported likewise.</p>
+<h2>Boundary of the result</h2>
+<p>This proves compatibility of minimal counterterms with the stated auxiliary and antighost normalizations in the common graph/source prescription just described. The nonlinear MWI must use that same prescription, including its ordinary-source leaf contacts. This result does not independently establish the nonlinear anomaly's locality, remove global anomalies, or identify causal and B12 counterterms.</p></section><section id="proof-8"><h2>8. Canonical gauge-fixing transport: direct sign proof</h2><p>Root-authored continuation. This is a classical local-functional statement, not a quantum action principle or an independent-model review.</p>
+<h2>1. Coordinates and differentiation</h2>
+<p>Let q^A have parity ε_A and p_A=q_A* parity ε_A+1. For homogeneous F, right and left derivatives satisfy F_R,z=(-1)^{|z|(|F|+1)}F_L,z. Use the Chapter 61 bracket</p>
+<pre><code>(F,G)=sum_A [F_R,qA G_L,pA - F_R,pA G_L,qA].
+</code></pre>
+<p>Functional derivatives mean Euler derivatives; compact support removes boundary terms. In local coordinates these elementary brackets are (q^A,p_B)=δ^A_B, (p_B,q^A)=-δ^A_B, and (q,q)=(p,p)=0.</p>
+<p>Let Ψ depend only on fields and their finite jets, have parity one and ghost number -1. Put Ψ_A=δ_LΨ/δq^A and define a substitution T from old functions into new coordinates by</p>
+<pre><code>Tq^A=q^A,     Tp_A=p_A-Ψ_A.
+</code></pre>
+<p>T^{-1} replaces minus by plus. It prolongs to jets by total differentiation.</p>
+<h2>2. Check every elementary bracket</h2>
+<p>The q-q bracket stays zero. The q-p bracket stays δ because Ψ_A has no antifields. The only nontrivial check is p-p. Since |Ψ_A|=1+ε_A,</p>
+<pre><code>(p_A,Ψ_B)=-δ_LΨ_B/δq^A,
+(Ψ_A,p_B)=(-1)^{ε_A ε_B} δ_LΨ_A/δq^B.
+</code></pre>
+<p>Therefore</p>
+<pre><code>(Tp_A,Tp_B)
+  = δ_LΨ_B/δq^A
+    -(-1)^{ε_A ε_B}δ_LΨ_A/δq^B = 0.
+</code></pre>
+<p>The last equality is graded commutation of the two left variations of Ψ. For derivative-dependent Ψ the Hessian entries are distributional kernels: transpose their spacetime arguments and integrate by parts, obtaining precisely the same graded symmetry. This is why Euler derivatives, rather than partial derivatives of the gauge-fermion density, are required. The graded Leibniz rule extends the elementary bracket check to polynomial local functionals, and the variational chain rule extends it to the allowed integrated jet polynomials. Thus (TF,TG)=T(F,G).</p>
+<p>This directly checks odd coordinates too, avoiding any unstated derivative-side convention for a generating function.</p>
+<h2>3. Transport the action and differential</h2>
+<p>For the chapter's source convention p_A=(-1)^{ε_A}K_A, the minimal source action is sum K_A s q^A. Add the nonminimal term -p_bar-c b. Since Ψ is independent of c, the ghost source does not shift. For even minimal q, substitution adds -Ψ_A s q^A=(s q^A)Ψ_A, because both factors are odd. The nonminimal term adds b Ψ_bar-c. The shift of p_b multiplies sb=0. Hence</p>
+<pre><code>S'=T S = S_inv + minimal sources -p_bar-c b + sΨ.
+</code></pre>
+<p>Here S' on the right uses the new antifields. In particular sΨ=b F+ξ b²/2-bar-c sF for Ψ=integral bar-c(F+ξb/2).</p>
+<p>Set s_old=(S,.) and s_new=(S',.). Bracket preservation gives</p>
+<pre><code>s_new(TX)=(TS,TX)=T(S,X)=T(s_old X).
+</code></pre>
+<p>No equation of motion has been used.</p>
+<h2>4. Reduced algebra and relative cohomology</h2>
+<p>Let A_pre omit p_bar-c and p_b but include minimal antifields and all bar-c,b jets. It is s_old-stable: S_min is independent of the nonminimal variables, and -p_bar-c b produces only s bar-c=b, sb=0 on its generators. T(A_pre) is exactly the polynomial algebra generated by the same fields and new minimal antifields: shifts of minimal antifields involve only the included fields. The inverse substitution proves equality, not merely inclusion.</p>
+<p>The intertwining identity therefore makes this image s_new-stable. On its generators s_new is Chapter 61's B_Σ, where Σ=S' with new nonminimal antifields zero. Indeed all minimal-coordinate derivatives of -p_bar-c b vanish, and differentiation in p_bar-c gives B_Σ bar-c=b. One must use this invariant image subalgebra; quotienting by the ideal generated by omitted antifields need not define a complex.</p>
+<p>Because T is prolonged to jets, D_mu T=T D_mu; hence dT=Td. Thus if sa+dj=0, then s_new(Ta)+d(Tj)=0. If a=sr+dt, then Ta=s_new(Tr)+d(Tt). The inverse proves both injectivity and surjectivity:</p>
+<pre><code>H(s_old|d,A_pre) ≅ H(B_Σ|d,T(A_pre)).
+</code></pre>
+<p>The gauge fermion has density dimension four and ghost number -1. Each Ψ_A consequently has exactly the parity, ghost number and engineering dimension of p_A. The substitution and inverse preserve the density/current dimension bounds and proper Lorentz type. They need not preserve antifield number or pair number.</p>
+<p>Now apply the all-jet doublet contraction in ch61-doublet-root-audit.md in PRE-gauge coordinates. Together these results transport the selected minimal cohomology to the reduced gauge-fixed algebra without assuming the antighost decouples from gauge-fixed source variations.</p>
+<p>The color-singlet restriction must also be transported: T need not commute with the naive color action after fixing a vacuum direction. Singlets become T(A_pre^SU2). Any extension from this sector to all color representations requires the separate constant-ghost Cartan contraction already recorded in the finite-complex inputs. The transport theorem itself does not prove that additional contraction.</p>
+<h2>5. Quantum limit</h2>
+<p>If a quantum Slavnov breaking has already been proved to belong to this local complex, the transported cohomology can classify it. This proof does not establish that locality premise. It also does not prove microlocal graph-extension bounds, compatibility of all normalization identities, prescription equivalence, a loop equivalence theorem, global anomaly absence or nonperturbative existence.</p></section><section id="proof-9"><h2>9. Direct audit of the nonminimal-pair reduction</h2><p>Status: root mathematical audit, not a new independent-model review. No subagents used.</p>
+<h2>Hypotheses and theorem</h2>
+<p>Let A be a supercommutative polynomial algebra of horizontal forms in jets of minimal fields and sources and pairs (u_I^a,v_I^a), where u is odd, v is even, and I is a symmetric derivative multi-index. Each polynomial uses finitely many jets. Set gh(u)=-1, gh(v)=0, dim(u_I)=dim(v_I)=2+|I|. Let s=s_min+s_D be an odd nilpotent derivation with s_D u_I=v_I, s_D v_I=0, s_min independent of these pairs, and [s,D_mu]=0. Work off shell; keep the auxiliary field. Use coefficientwise s,d conventions, so sd=ds, and impose relative equations s a+d j=0. Do not identify this pre-gauge differential with the source-dependent gauge-fixed differential before proving a chain isomorphism.</p>
+<p>Inclusion of the pair-independent subalgebra A_min induces an isomorphism on H(s|d), also with density/current engineering-dimension bounds (4,3).</p>
+<h2>Proof without a finite-jet truncation</h2>
+<p>Define h=sum u_I partial/partial v_I and N=sum(u_I partial_L/partial u_I+v_I partial/partial v_I). The sums are locally finite operators on A. Both h and s are odd. Their anticommutator is an even derivation: expanding (sh+hs)(fg) by both graded product rules cancels the two cross terms, leaving (sh+hs)(f)g+f(sh+hs)(g).</p>
+<p>On u_I, sh(u_I)+hs(u_I)=h(v_I)=u_I. On v_I it is s(u_I)=v_I. On each minimal generator it is zero, since its s-image is pair-independent. Thus {s,h}=N on all polynomials. It also follows on generators that s preserves pair number, hence [s,N]=0.</p>
+<p>Total differentiation sends u_I to u_(I+mu), v_I to v_(I+mu), and a minimal jet to the next minimal jet. On u_I, [h,D_mu]u_I=0; on v_I, h(v_(I+mu))-D_mu(u_I)=0; on minimal jets it vanishes. A commutator of derivations is a derivation, so [h,D_mu]=0 everywhere. Similarly [N,D_mu]=0. This argument takes place in the full jet algebra: truncating away the highest jet would not justify it.</p>
+<p>Write a=sum_n a_n, j=sum_n j_n in homogeneous pair number. These are finite sums. Since s and d preserve N, s a_n+d j_n=0. For n&gt;0:</p>
+<pre><code>n a_n = (sh+hs)a_n
+      = s(h a_n)+h(-d j_n)
+      = s(h a_n)-d(h j_n).
+</code></pre>
+<p>Hence a_n=s r_n+d t_n, with r_n=h a_n/n and t_n=-h j_n/n. Summing proves every class has representative a_0 in A_min. For injectivity, if a_0=s r+d t in A, projection P_0 onto pair number zero commutes with s and d, giving a_0=s(P_0 r)+d(P_0 t) already in A_min. This proves both directions.</p>
+<p>The replacement v_I -&gt; u_I preserves engineering dimension and form degree and lowers ghost number by one. Therefore r has the same dimension bound as a and ghost number gh(a)-1; t has the same bound as j and ghost number gh(j)-1. If a is a dimension-at-most-four density and j a dimension-at-most-three current, the primitives obey those same respective bounds. h is Lorentz-equivariant and color-equivariant when the pairs transform in identical representations, since it contracts their identical jet/color indices.</p>
+<p>For Chapter 61's symmetric bookkeeping, dim_sym=dim_coh+gh. Consequently a ghost-one breaking of cohomological dimension &lt;=4 may have symmetric dimension &lt;=5; its h-primitive has ghost zero and symmetric dimension &lt;=4. Imposing symmetric dimension &lt;=4 on the breaking would wrongly exclude permitted terms.</p>
+<h2>Corrections to the pending canonical-map draft</h2>
+<p>The pending note ch61-gauge-fixed-bridge-luna-proof.md defines the pullback by</p>
+<pre><code>T(q*_old)=q*_new-Psi_,q.
+</code></pre>
+<p>Its section 3, item 2, incorrectly said "plus". Change that word to "minus"; the displayed inverse relation q<em>_new=T(q</em><em>old+Psi</em>,q) then agrees with the definition. This is a real sign inconsistency in the prose, even though the inverse relation itself was correct.</p>
+<p>There is a second verification issue: a generating-functional derivative convention must be checked on odd canonical coordinates explicitly, not inferred from the even-field calculation. The proposed transformation is more safely specified as the pullback above and checked using the declared odd bracket. The full bridge remains a candidate until its anticanonical property, generator-by-generator differential transport and restricted source algebra have been checked. The doublet proof here establishes only the pre-gauge reduction, not that missing transport.</p>
+<h2>Check boundary</h2>
+<p>ch61-doublet-root-check.py exhausts a finite exterior-polynomial basis for two doublets and a minimal odd spectator. It checks nilpotency, the anticommutator, the Euler count, the contracting identity, and ghost/dimension bounds. It is a regression check on signs, not a proof for arbitrary jets or the interacting differential. The all-jet proof above supplies that argument.</p>
+<p>Quantum locality/QAP, graph-product extension estimates, prescription equivalence, global anomalies and all-orders restoration are not consequences of this lemma.</p></section><section id="proof-10"><h2>10. Counterterm absorption in nonsingular parameter coordinates</h2><p>Root derivation; no independent-model acceptance claimed. This addresses the algebraic absorption step conditional on the finite cohomology classification and canonical transport. It supplies no QAP.</p>
+<h2>Parameterization</h2>
+<p>Fix g≠0. Write the connection A=gW and rescale the ghost to C=gc. In these coordinates the BRST transformations of A,C and the scalar are independent of g. Rescale their sources by the inverse field-coordinate map so that the source pairing is unchanged. Let ρ=φ·φ=2Φ†Φ and use independent parameters g,λ,μ²,Λ:</p>
+<pre><code>S_inv=∫[-F(A)²/(4g²) + (D_A φ)²/2
+         -λρ²/4 + μ²ρ/2 -Λ].
+</code></pre>
+<p>The broken classical point is μ²=λv² with λ&gt;0 and v&gt;0; Λ is an independently adjustable vacuum coefficient. Gauge-fixing terms may depend on parameters through Ψ. Their parameter variations are BRST-exact because the pre-gauge differential in these connection coordinates is parameter-independent. For this statement, hold the coordinate/source pairing fixed when differentiating.</p>
+<h2>Four derivatives</h2>
+<p>At fixed A,φ,C and sources, the invariant derivatives are</p>
+<pre><code>∂g S_inv = ∫ F(A)²/(2g³),
+∂λ S_inv = -∫ρ²/4,
+∂μ² S_inv = ∫ρ/2,
+∂Λ S_inv = -∫1.
+</code></pre>
+<p>Consequently an invariant representative</p>
+<pre><code>∫[a_F F(A)² + a_4 ρ² + a_m v²ρ + a_0 v⁴]
+</code></pre>
+<p>is produced exactly to first order by</p>
+<pre><code>δg=2g³ a_F,   δλ=-4a_4,
+δμ²=2v² a_m, δΛ=-v⁴ a_0.
+</code></pre>
+<p>These changes use no inverse λ or v. If desired, all a's carry the chosen loop order ℏ^n. Quadratic errors in the changes start at ℏ^(2n) and are treated in later orders.</p>
+<p>The BRST-exact remainder B_Σ R is an infinitesimal local canonical change. In the full canonical coordinates the local functional R has ghost number -1 and odd parity. With the convention X_R=(R,.), its action variation is (R,Σ)=-(Σ,R)=-B_Σ R on the pre-gauge full BV action; choose generator -R to add +B_Σ R. Transport to the reduced gauge-fixed algebra using T, including the nonminimal pair as specified in the transport proof. This is a formal local canonical redefinition; an arbitrary R need not preserve a selected linear gauge, gauge-fixing equation or antighost normalization. Those auxiliary identities require separate normalization conditions and compatible primitives. No preservation of those extra conditions is inferred.</p>
+<h2>Why broken coordinates need care</h2>
+<p>If one eliminates μ² in favor of v, the Jacobian is</p>
+<pre><code>δμ²=v² δλ+2λv δv.
+</code></pre>
+<p>For λv≠0,</p>
+<pre><code>δv=(δμ²-v²δλ)/(2λv).
+</code></pre>
+<p>Thus arbitrary independent mass and quartic changes in (μ²,λ) need not be polynomial changes in (v,λ) over a coefficient ring forbidding 1/λ and 1/v. A physical choice of fixed positive λ,v permits local analytic coordinates there, but that is a different coefficient assumption. At λ=0 or v=0 this coordinate inversion fails. Keeping μ²,λ,Λ independent avoids the singular inversion.</p>
+<p>This distinction prevents the finite polynomial cohomology calculation from being silently promoted to a polynomial parameter-redefinition theorem in singular broken coordinates.</p>
+<h2>Conditional loop-order induction</h2>
+<p>Suppose a renormalization prescription has supplied a local first Slavnov breaking Δ_n of ghost number one and cohomological dimension ≤4, and the graded consistency identity yields B_Σ Δ_n=0 modulo d. The transported H¹ result then gives Δ_n=B_Σ C_n modulo d, with C_n ghost zero of dimension ≤4. For Γ'=Γ-ℏ^n C_n, Taylor expansion of the quadratic Slavnov functional gives</p>
+<pre><code>S(Γ')=S(Γ)-ℏ^n B_Σ C_n+O(ℏ^(n+1))
+      =O(ℏ^(n+1)).
+</code></pre>
+<p>Here Γ-Σ=O(ℏ); replacing B_Γ by B_Σ in the order-n term changes only higher orders. The quadratic term in the correction is O(ℏ^(2n)), and 2n≥n+1 for n≥1.</p>
+<p>Two choices of C_n differ by a B_Σ-closed density. Conditional H⁰ classifies that difference into the four invariant representatives above and a B_Σ-exact term. The displayed parameter and canonical changes therefore absorb it in the enlarged parameter family, subject to any additional normalization identities being separately maintained.</p>
+<p>This argument is complete as an algebraic CONDITIONAL induction. It assumes, rather than proves, the actual scheme's QAP/locality, covariance and consistency hypotheses. It neither identifies causal and B12 subtraction schemes nor constructs a nonperturbative theory.</p></section><section id="proof-11"><h2>11. From the master identity to order-by-order restoration</h2><p>Direct author derivation. This closes the formal consistency and induction steps after the analytic insertion and finite local-complex hypotheses have been matched. It does not assert that the B12 forest prescription satisfies those hypotheses.</p>
+<h2>1. The exact consistency identity</h2>
+<p>Work in the full pre-gauge canonical algebra, including the nonminimal pair, with odd antibracket ( , ). Gamma has even parity and ghost number zero. Define</p>
+<pre><code>D(Gamma)=(Gamma,Gamma)/2,   B_Gamma F=(Gamma,F).
+</code></pre>
+<p>The antibracket has parity one. Its graded Jacobi identity in cyclic form has coefficient (-1)^((|F|+1)(|H|+1)) on (F,(G,H)). Setting F=G=H=Gamma makes all three coefficients -1 and all three nested brackets identical. Over a characteristic-zero field this yields</p>
+<pre><code>(Gamma,(Gamma,Gamma))=0,
+B_Gamma D(Gamma)=0.
+</code></pre>
+<p>For completeness, Jacobi with two equal even Hamiltonians also gives 2 B_Gamma^2 F=((Gamma,Gamma),F): expand (Gamma,(Gamma,F)) by the derivation form of Jacobi. The second nested bracket appears with a minus sign on the right, and moving it to the left gives the factor two. Therefore B_Sigma^2=0 when (Sigma,Sigma)=0. The canonical transport previously proved carries both equalities to the gauge-fixed reduced functional with its explicit b Gamma_bar-c term; it is not permissible to delete that term first.</p>
+<p>Write Gamma=Sigma+sum_(k&gt;=1) hbar^k Gamma_k. Suppose D(Gamma)=hbar^n Delta_n+O(hbar^(n+1)), n&gt;=1. Substituting into the exact consistency identity gives</p>
+<pre><code>0=hbar^n B_Sigma Delta_n+O(hbar^(n+1)).
+</code></pre>
+<p>Every correction to B_Sigma has at least one extra hbar; all lower coefficients of D are zero. Hence B_Sigma Delta_n=0. No claim that B_Gamma is nilpotent at a broken quantum action was needed.</p>
+<h2>2. Which complex contains Delta_n?</h2>
+<p>The hypothesis needed here is a LOCAL, Lorentz-covariant, ordinary-source-independent first insertion of ghost number one and cohomological degree at most four, in the stated coefficient algebra. The graded Ward/Legendre calculation and proper-insertion triangularity show why a first local Ward insertion has precisely this role. Formal inversion alone does not prove locality.</p>
+<p>The auxiliary equation and antighost identity imply</p>
+<pre><code>Gamma = integral(b F+xi b^2/2)
+            + Gamma_hat(phi,c,hat-K,L).
+</code></pre>
+<p>Undoing the gauge-fermion canonical map gives Gamma_hat plus the decoupled nonminimal term. Its master defect is therefore the transport of a MINIMAL defect, with no b or antighost dependence in the old coordinates. Thus delta_n=T^(-1)Delta_n is a cocycle in the same minimal algebra, provided the analytic degree and coefficient restrictions match those of that algebra.</p>
+<p>The finite-complex certificate used in this chapter has this precise domain: the scalar-only SU(2) model, fixed g!=0, polynomial field and jet dependence, no inverse fields/momenta, dimension-four local densities modulo polynomial total derivatives, and the stated nonnegative parameter grading. It is not a classification of arbitrary nonlocal functionals or an inverse-mass effective field theory.</p>
+<p>Its assembly does not require a new infinite-dimensional cohomology assertion. Let F be the source-free relative complex, A the minimal-source complex and Q=A/F. A-cocycles project to Q-cocycles. The stored source matrices supply H^0(Q)=H^1(Q)=0. Subtracting a lifted source primitive reduces every degree-zero or degree-one A-cocycle to F. Since H^1(F)=0, every ghost-one A-cocycle is exact. At ghost zero, field-only classes can additionally be killed by the connecting map from H^(-1)(Q). The explicit connecting witness is</p>
+<pre><code>K - lambda rho^2 + lambda v^2 rho.
+</code></pre>
+<p>Its K coefficient is the unit 1; eliminating K requires no inverse lambda. The resulting H^0(A) basis is Fmunu^2, rho^2, v^2 rho, v^4. These finite inputs, their matrices and independently reviewed predecessor certificates are in ch61-combined-finite-cohomology-terra-work.md and the two combined-cohomology review files. The assembly above explains their use; it is not a replacement for those explicit basis/witness calculations.</p>
+<h2>3. Removing the first breaking</h2>
+<p>By H^1(A)=0 choose a local minimal C_n of ghost number zero with delta_n=s_min C_n modulo a divergence. Put X_n=T C_n. The auxiliary proof shows X_n is b-independent and depends on the antighost only through hat-K. Subtract hbar^n X_n from Gamma. The quadratic master functional expands EXACTLY as</p>
+<pre><code>D(Gamma-hbar^n X_n)
+  =D(Gamma)-hbar^n (Gamma,X_n)
+                +hbar^(2n) (X_n,X_n)/2.
+</code></pre>
+<p>Because Gamma=Sigma+O(hbar), the order-n change is -hbar^n B_Sigma X_n=-hbar^n Delta_n. Since 2n&gt;=n+1, the last term affects only a later order. Thus the corrected identity vanishes through order n. The linear auxiliary and antighost equations are preserved because their homogeneous operators annihilate X_n.</p>
+<p>Starting with the classical solution, repeat for n=1,2,... . At every finite loop order only finitely many previous operations enter. This is an induction in the hbar-adic topology, not convergence in a numerical coupling and not a construction of a nonperturbative measure.</p>
+<h2>4. Stability and finite redefinitions</h2>
+<p>Two restorations at order n differ by a local B_Sigma-closed ghost-zero functional Y_n. Transport to the minimal algebra and use the four H^0 representatives just listed. In connection coordinates A=gW, C=gc, with independent parameters g,lambda,mu^2,Lambda_vac, the invariant part is</p>
+<pre><code>a_F F(A)^2 + a_4 rho^2 + a_m v^2 rho + a_0 v^4.
+</code></pre>
+<p>The parameter variations derived in the parameter note are delta g=2g^3 a_F, delta lambda=-4a_4, delta mu^2=2v^2 a_m and delta Lambda_vac=-v^4 a_0. Their first-order action variation is exactly this invariant part. The remainder is B_Sigma R with R odd of ghost number -1. With X_R=(R, .), the generator -R changes Sigma by +B_Sigma R because (R,Sigma)=-(Sigma,R).</p>
+<p>The formal exponential of this Hamiltonian derivation is canonical. Indeed, differentiating</p>
+<pre><code>(exp(t X_R)F,exp(t X_R)G)
+</code></pre>
+<p>in t and using Jacobi gives X_R applied to that same bracket, with the same initial value (F,G); coefficientwise uniqueness of the power series in t gives exp(t X_R)(F,G). Locality holds at each coefficient: functional derivatives of local densities are finite jet expressions, their bracket integrates a local density, and repeated brackets remain local. Ghost number and the stated local power-counting space are preserved by choosing a generator in the corresponding bounded space.</p>
+<p>These infinitesimal parameter changes and canonical maps are composed order by order. Their products and higher Taylor terms enter later loop coefficients, where the same induction applies. This proves formal stability under the hypotheses, without claiming that an arbitrary canonical map preserves a chosen linear gauge. Compatibility in this construction comes from selecting the transported MINIMAL primitive, as proved above.</p>
+<h2>5. The remaining analytic boundary</h2>
+<p>The preceding algebra is a complete CONDITIONAL restoration/stability proof. The local causal kernel and Ward notes supply significant parts of its analytic premise in a selected flat-space prescription. To assert the chapter's B12 all-orders theorem, one must additionally establish all of the following in that actual prescription: the common nonlinear Ward identity with all auxiliary normalizations; passage from localized interactions to the constant-coupling effective action being claimed; the precise mass/parameter coefficient class; and equality or a proved local change of prescription relating it to B12's proper-time forest amplitudes.</p>
+<p>A fixed-graph convergence estimate does not imply any of these identifications. For a concrete coefficient-space test, rho has dimension two and v has dimension one, so rho^3/v^2 has dimension four and ghost number zero. It is a local gauge-invariant polynomial in fields at fixed v!=0, but is excluded by the finite certificate's prohibition of inverse parameters. Therefore an engineering-dimension bound by itself does NOT prove membership in that certificate's space. A normalization controlling mass/parameter dependence is essential; one cannot silently admit inverse masses and still reuse the enumeration unchanged. This example is a test of the domain, not an unproved assertion that this particular density is a new nontrivial relative class.</p>
+<p>Neither the Jacobi identity, a finite cohomology rank calculation nor the successful source-sign checks supply those identifications. The absence of chiral fermions in this selected model also means that this proof is not a theorem about global anomalies in chiral SU(2) theories.</p></section><section id="proof-12"><h2>12. Local comparison of two causal prescriptions</h2><p>Direct proof of the comparison statement actually needed for scheme transfer. This theorem has hypotheses; the B12 Euclidean convergence theorem alone does not satisfy them.</p>
+<h2>Precise setup</h2>
+<p>Let T and T_hat be two translation- and connected-Lorentz-covariant systems of numerical Wick time-ordered kernels for the SAME free multiplet, free star product and local input space. Assume graded symmetry, causal factorization, field independence, identical order-zero and order-one normalizations, and the same numerical power-counting bounds at every input number, including composite insertions. Their coefficientwise products are defined in the causal Wick algebra. All interactions are compactly supported. Absorb the common powers of i/hbar into input conventions, so that the formal series is</p>
+<pre><code>S_T(F)=sum_(n&gt;=0) T_n(F,...,F)/n!.
+</code></pre>
+<p>The total interaction F is even, including external odd sources multiplied by odd field polynomials. Polarization with commuting even labels is therefore sufficient here. Odd composite insertions can be recovered by adjoining an external odd marker so that the marked input is even, and retaining its fixed left order.</p>
+<p>We prove the existence and uniqueness of multilinear local maps Z_n, Z_1=id and Z_0=0, for which</p>
+<pre><code>T_hat_n(F_1,...,F_n)
+  =sum_(partitions pi of {1,...,n})
+       T_|pi|( Z_|B1|(F_B1),...,Z_|Bk|(F_Bk) ).
+</code></pre>
+<p>The singleton partition gives T_n. The one-block partition gives Z_n, since T_1=id. Every other term uses only Z_j with j&lt;n. Thus this formula recursively defines Z_n uniquely.</p>
+<h2>Diagonal support: the induction rather than an appeal to convergence</h2>
+<p>Assume Z_j is local for all j&lt;n and the partition formula is established at those orders. Fix an off-total-diagonal configuration and a separating causal split I,J, both nonempty. Such a split exists for finitely many distinct points by the causal-separation lemma used in the time-ordered construction; coincident labels remain in the same block.</p>
+<p>On this neighborhood, a partition block B meeting both I and J gives zero whenever |B|&gt;1: locality of Z_|B| requires all its input coordinates to coincide, whereas the two split groups have disjoint neighborhoods. The one-block Z_n is precisely the as-yet-unknown residual under study, so do not use its locality in this argument.</p>
+<p>Every proper partition term that can survive is consequently a pair of partitions pi_I, pi_J, one of each split group. Causal factorization puts the I output blocks and J output blocks in the same time order as their original points. Summing such terms factors into the product of the two lower-order partition sums. By the induction hypothesis these sums are T_hat_|I| and T_hat_|J|. Their product is exactly T_hat_n on the chosen chart. Hence the recursively defined residual Z_n vanishes on that chart. These charts cover the complement of the total diagonal; Z_n has total-diagonal support.</p>
+<p>The argument uses locality only for proper blocks, whose sizes are less than n. It therefore is an induction, not a circular assumption that the difference of two prescriptions is local.</p>
+<h2>From support to a local map and its degree</h2>
+<p>Use the common contracted-slot Wick expansion and field independence. At fixed polynomial input degree there are finitely many residual field jets. Polarizing those jets gives unique numerical distributions; their field-point arguments occur at the original input points. The total-diagonal support just proved therefore forces all field points to the same common coordinate.</p>
+<p>Translation invariance removes dependence of the numerical coefficients on that common coordinate. The finite point-support theorem in 4(n-1) relative variables gives, for each numerical coefficient, a finite sum of derivatives of delta. Integration against the input test functions makes Z_n a local jet polynomial: derivatives of delta differentiate these test functions and the residual fields at the common point. This is locality as a functional map, rather than merely a statement about vacuum matrix elements.</p>
+<p>Let the homogeneous inputs have dimensions d_i, the residual Wick monomial H dimension d(H), and the relative delta derivative order |alpha|. The common scaling bound yields</p>
+<pre><code>4(n-1)+|alpha| &lt;= sum_i d_i-d(H).
+</code></pre>
+<p>Thus |alpha|+d(H)&lt;=sum_i d_i-4(n-1). In particular inputs of dimension at most four generate local counterterms of dimension at most four after all relative coordinates are integrated. No inverse-mass enlargement of the coefficient ring is inferred; the maps must be defined in the coefficient class stipulated in the setup.</p>
+<p>Connected Lorentz covariance and translation covariance pass to Z_n by the recursive subtraction. Graded signs in an odd insertion are precisely those fixed by its external marker. If one needs additional gauge, antighost or action-Ward normalizations, one must further show the two prescriptions and this comparison preserve them. They are not consequences of covariance.</p>
+<h2>Why the partition coefficients give composition of formal interactions</h2>
+<p>Set Z(F)=sum_(j&gt;=1) Z_j(F,...,F)/j!. Expand S_T(Z(F)). To obtain a term with n labeled inputs, choose a partition into k blocks; each block of size j is used once as a Z_j input. The factor 1/k! removes the ordering of blocks, and the factors 1/j! remove ordering within each block. Differentiating in all n independent labels cancels exactly those factorials. Every set partition is left once, with coefficient one. This is precisely the proved partition formula, so</p>
+<pre><code>S_T_hat(F)=S_T(Z(F)).
+</code></pre>
+<p>No convergence of either infinite series is used: at a fixed total input degree the set of partitions is finite.</p>
+<p>The map Z has a formal local inverse Y. At degree one put Y_1=id. At degree n the coefficient of Z(Y(F)) is Y_n+Z_n plus a finite sum using only lower degrees. Set Y_n equal to minus that known sum minus Z_n. Its inputs and outputs are local because composition and derivatives of finite jet polynomials remain local. The same induction proves Y(Z(F))=F as well: a formal map with identity linear coefficient has a unique inverse, and the recursively constructed left and right inverses coincide by composition. Hence the comparison is an invertible formal change of local interaction.</p>
+<h2>The exact limitation in Chapter 61</h2>
+<p>This proves local equivalence for two causal time-ordered prescriptions meeting the setup. To use it for B12, one still needs a system T_B12 on all relevant local inputs, not only connected 1PI Euclidean amplitudes; its Minkowski boundary distributions, causal factorization, common field/source insertion normalization and coefficient-space bound must be established. A locally uniform Euclidean cutoff limit with all fixed external derivatives is not that construction.</p>
+<p>For example, h(p)=1/(p^2+mu^2), mu&gt;0 in Euclidean momentum, is smooth on every real compact set with all derivatives bounded there. Multiplying it by any finite coefficient preserves such bounds. It is nevertheless not a polynomial. A translation-invariant relative-coordinate distribution supported only at zero has polynomial Fourier transform, since it is a finite sum of delta derivatives. Therefore h cannot represent such a local counterterm. This explicit counterexample shows why smooth convergence estimates alone cannot supply the missing comparison hypothesis.</p>
+<p>Primary historical setting: Epstein and Glaser, “The role of locality in perturbation theory,” Annales de l'Institut Henri Poincare A 19 (1973), 211–295, https://www.numdam.org/item/AIHPA_1973__19_3_211_0/. The proof above states its own finite-order assumptions and argument; it is not a claim that all pages of that article or its comparison theorem were reconstructed here.</p></section><h2 id="sources">Primary mathematical and field-theory sources</h2><ol class="references"><li id="ref-bf">R. Brunetti and K. Fredenhagen, <i>Microlocal Analysis and Interacting Quantum Field Theories: Renormalization on Physical Backgrounds</i>, <a href="https://arxiv.org/abs/math-ph/9903028">arXiv:math-ph/9903028</a>. The point-extension argument is compared with §5.2, Theorems 5.2–5.3, in the locally held preprint. Its scalar-field construction is not cited as a proof of the full graded gauge theorem.</li><li id="ref-bdh">C. Brouder, N. V. Dang and F. Hélein, <i>Continuity of the fundamental operations on distributions having a specified wave front set</i>, <a href="https://arxiv.org/abs/1409.7662">arXiv:1409.7662</a>, Theorem 6.1, PDF p.21. Its normal-topology hypocontinuity theorem supplies the bounded-product operation used above; the causal cone and translation-family estimates are derived here.</li><li id="ref-bd">F. Brennecke and M. Dütsch, <i>The Quantum Action Principle in the framework of Causal Perturbation Theory</i>, <a href="https://arxiv.org/abs/0801.1408">arXiv:0801.1408v1</a>. The local MWI recursion and diagonal-support argument in the causal research construction are compared with the scalar paper's §§4–5. The source/ghost and auxiliary extensions are separate arguments here.</li><li id="ref-eg">H. Epstein and V. Glaser, “The role of locality in perturbation theory,” <i>Annales de l'Institut Henri Poincaré A</i> 19(3) (1973), 211–295, <a href="https://www.numdam.org/item/AIHPA_1973__19_3_211_0/">original publication</a>. This is the historical causal-extension framework, not an attribution of this volume's later cohomology notation to the 1973 paper.</li></ol><nav><a href="../chapters/ch61.html">Return to Chapter 61</a><a href="../index.html">Book index</a></nav></main></body></html>

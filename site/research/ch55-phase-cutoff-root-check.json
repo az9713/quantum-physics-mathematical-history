@@ -1,0 +1,22 @@
+{
+  "nonconstant_two_mode_operator_adjoint_relation": "PASS",
+  "paired_determinant_positive": "PASS",
+  "proper_time_quadratures_and_remainder_bounds": [
+    {
+      "Lambda_over_M": 2,
+      "gLambda2_tuned": "76.25288879123680738803307736738248114886",
+      "E1_remainder": "0.2352039382253804363084860083983315467827"
+    },
+    {
+      "Lambda_over_M": 10,
+      "gLambda2_tuned": "41.57064584542415580264216802287571116464",
+      "E1_remainder": "0.009975055451555324357211072168035024789267"
+    },
+    {
+      "Lambda_over_M": 100,
+      "gLambda2_tuned": "39.5164845242773189995930459346673598187",
+      "E1_remainder": "0.00009999750005555451390555532407690851006025"
+    }
+  ],
+  "scope": "finite matrix and numerical regressions of the analytic proofs; no continuum existence claim"
+}

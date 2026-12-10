@@ -1,0 +1,73 @@
+{
+  "html_sha256": "d691d9d0e5661675511b51df2cd5ccfcdd5dba6d01c64f86bfd6f9c96d771533",
+  "html_claim_paragraphs": 14,
+  "ledger_claims": 14,
+  "claim_coverage": {
+    "unledgered_html_claims": [],
+    "missing_claim_paragraphs": []
+  },
+  "broken_source_citations": [],
+  "unknown_source_ids": {
+    "claims": [],
+    "events": [],
+    "relationships": []
+  },
+  "events": 11,
+  "relationship_edges": 5,
+  "local_targets": [
+    {
+      "href": "../book.css",
+      "exists": true
+    },
+    {
+      "href": "../index.html",
+      "exists": true
+    },
+    {
+      "href": "higgs.html",
+      "exists": true
+    },
+    {
+      "href": "brout.html",
+      "exists": true
+    },
+    {
+      "src": "../research/life-englert-portrait-commons.jpg",
+      "exists": true
+    }
+  ],
+  "local_source_files": [
+    {
+      "source_id": "S01",
+      "path": "book/research/life-englert-nobel-biography.html",
+      "exists": true
+    },
+    {
+      "source_id": "S02",
+      "path": "book/research/life-englert-nobel-lecture.pdf",
+      "exists": true
+    },
+    {
+      "source_id": "S05",
+      "path": "book/research/ch56-eng-brout.pdf",
+      "exists": true
+    },
+    {
+      "source_id": "S08",
+      "path": "book/research/life-englert-portrait-commons.jpg",
+      "exists": true
+    },
+    {
+      "source_id": "S09",
+      "path": "book/research/life-englert-francqui-1982.pdf",
+      "exists": true
+    }
+  ],
+  "photo": {
+    "expected_sha256": "BCB368F7D14F0D0FE8A90BC48D9BBEB1A4A1A5B56056C8BF70B78812856C1F7E",
+    "actual_sha256": "bcb368f7d14f0d0fe8a90bc48d9bbeb1a4a1a5b56056c8bf70b78812856c1f7e",
+    "hash_matches": true,
+    "exists": true
+  },
+  "pass": true
+}

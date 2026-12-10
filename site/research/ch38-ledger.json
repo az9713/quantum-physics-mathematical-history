@@ -1,0 +1,303 @@
+{
+  "chapter": "C38",
+  "html_sha256": "18d24e4b491f381fdb4e1ee0369edd44b24666de8638998ef1adc754732deaa1",
+  "status": "Complete selected-scope author manuscript; independent final review is not author acceptance",
+  "results": [
+    {
+      "id": "C38-R01",
+      "statement": "Measurement models",
+      "category": "Defined instrumental model and source comparison",
+      "anchor": "evidence",
+      "hypotheses": "Magnetic curvature, explicit detector response; calorimeter containment and identifiable transient input",
+      "boundary": "No energy-deficit inference of neutrino species; actual historical calibration distinct",
+      "mathematics": "Bounded independent PASS at18d24e4b",
+      "author_code": [
+        "code/ch38_compute.py",
+        "code/ch38_coulomb_checks.py"
+      ]
+    },
+    {
+      "id": "C38-R02",
+      "statement": "Three-body endpoint",
+      "category": "Exact conditional kinematics",
+      "anchor": "kinematics",
+      "hypotheses": "Mi>Mf+m+mu,Mf,m>0; fixed daughter internal state",
+      "boundary": "Interior invariant masses constructed; threshold equality zero phase volume",
+      "mathematics": "Bounded independent PASS at18d24e4b",
+      "author_code": [
+        "code/ch38_compute.py",
+        "code/ch38_coulomb_checks.py"
+      ]
+    },
+    {
+      "id": "C38-R03",
+      "statement": "Finite weak model",
+      "category": "Exact finite operator construction",
+      "anchor": "finite-model",
+      "hypotheses": "Finite box/cutoff, massless zero mode removed, ON nuclear levels, realG, all-species CAR",
+      "boundary": "Hermitian H0/V; invariant ordered pair sector and exact interaction norm",
+      "mathematics": "Bounded independent PASS at18d24e4b",
+      "author_code": [
+        "code/ch38_compute.py",
+        "code/ch38_coulomb_checks.py"
+      ]
+    },
+    {
+      "id": "C38-R04",
+      "statement": "Dyson estimate",
+      "category": "Controlled finite-time approximation",
+      "anchor": "dyson-bound",
+      "hypotheses": "Finite v, reallambda; explicit exponential remainder",
+      "boundary": "No all-time exponential claim",
+      "mathematics": "Bounded independent PASS at18d24e4b",
+      "author_code": [
+        "code/ch38_compute.py",
+        "code/ch38_coulomb_checks.py"
+      ]
+    },
+    {
+      "id": "C38-R05",
+      "statement": "Sinc rate coefficient",
+      "category": "Exact test-kernel and ordered perturbative limits",
+      "anchor": "rate-limit",
+      "hypotheses": "Reservoir first at fixed cutoff/time, then time coefficient; continuous compact pushforward density proved",
+      "boundary": "Not regulator-free interacting dynamics or uniform exponential weak-coupling theorem",
+      "mathematics": "Bounded independent PASS at18d24e4b",
+      "author_code": [
+        "code/ch38_compute.py",
+        "code/ch38_coulomb_checks.py"
+      ]
+    },
+    {
+      "id": "C38-R06",
+      "statement": "Spin traces",
+      "category": "Exact finite Clifford algebra",
+      "anchor": "spin-sums",
+      "hypotheses": "Unit Euclidean u/v, v=w(-q); vector versus declared chiral C",
+      "boundary": "Literal original delta-matrix dictionary not silently equated",
+      "mathematics": "Bounded independent PASS at18d24e4b",
+      "author_code": [
+        "code/ch38_compute.py",
+        "code/ch38_coulomb_checks.py"
+      ]
+    },
+    {
+      "id": "C38-R07",
+      "statement": "Allowed spectrum",
+      "category": "Controlled form-factor approximation and phase-space coefficient",
+      "anchor": "spectrum",
+      "hypotheses": "Static daughter, specifiedM0/Bdensity/radius; piecewise physical support",
+      "boundary": "Absolute error valid if M0=0; relative allowed condition can fail",
+      "mathematics": "Bounded independent PASS at18d24e4b",
+      "author_code": [
+        "code/ch38_compute.py",
+        "code/ch38_coulomb_checks.py"
+      ]
+    },
+    {
+      "id": "C38-R08",
+      "statement": "Origin and Kummer solution",
+      "category": "Exact subcritical radial construction",
+      "anchor": "kummer-continuum",
+      "hypotheses": "0<|g|<sqrt3/2; nonresonant Frobenius allkappa; explicit±1endpoint proof",
+      "boundary": "Gamma no-zero and Abel cutoff tails proved, not cited as tables",
+      "mathematics": "Bounded independent PASS at18d24e4b",
+      "author_code": [
+        "code/ch38_compute.py",
+        "code/ch38_coulomb_checks.py"
+      ]
+    },
+    {
+      "id": "C38-R09",
+      "statement": "Radial domain and measure",
+      "category": "Exact selected continuum normalization",
+      "anchor": "radial-measure",
+      "hypotheses": "Compact positive momentum tests; uniform bounded transfer and HolderD",
+      "boundary": "Diagonal boundary quotient controlled; no unproved shellD smoothness",
+      "mathematics": "Bounded independent PASS at18d24e4b",
+      "author_code": [
+        "code/ch38_compute.py",
+        "code/ch38_coulomb_checks.py"
+      ]
+    },
+    {
+      "id": "C38-R10",
+      "statement": "Radial operator and box basis",
+      "category": "Exact domain/Green/Pruefer argument",
+      "anchor": "radial-operator",
+      "hypotheses": "Regular origin and F(L)=0 outer wall; fixedchannel finiteinterval",
+      "boundary": "Compact Green resolvent, SA core/directsum, unique upward crossings and weak Riemann density",
+      "mathematics": "Bounded independent PASS at18d24e4b",
+      "author_code": [
+        "code/ch38_compute.py",
+        "code/ch38_coulomb_checks.py"
+      ]
+    },
+    {
+      "id": "C38-R11",
+      "statement": "Point factor and radius error",
+      "category": "Exact leading-density definition with bounded remainder",
+      "anchor": "fermi-factor",
+      "hypotheses": "Complete kappa±1 sum, radialdp and declared free density; R>0",
+      "boundary": "Factor4 versus restricted s-components2(1+gamma) derived; no finite-charge universality",
+      "mathematics": "Bounded independent PASS at18d24e4b",
+      "author_code": [
+        "code/ch38_compute.py",
+        "code/ch38_coulomb_checks.py"
+      ]
+    },
+    {
+      "id": "C38-R12",
+      "statement": "Extended-charge shell",
+      "category": "Exact selected potential and normalized surface density",
+      "anchor": "finite-radius",
+      "hypotheses": "FixedR>0, attractive shell; explicit regularBessel matching",
+      "boundary": "Outgoing Volterra tail bound; relative error composition; arbitrary profiles require own construction",
+      "mathematics": "Bounded independent PASS at18d24e4b",
+      "author_code": [
+        "code/ch38_compute.py",
+        "code/ch38_coulomb_checks.py"
+      ]
+    },
+    {
+      "id": "C38-R13",
+      "statement": "Coherent allowed sampling",
+      "category": "Controlled amplitude bound",
+      "anchor": "allowed-coulomb-prescription",
+      "hypotheses": "Specified nuclear density, current operator norm and electron variation",
+      "boundary": "Density prescription not every coherent finite nucleus",
+      "mathematics": "Bounded independent PASS at18d24e4b",
+      "author_code": [
+        "code/ch38_compute.py",
+        "code/ch38_coulomb_checks.py"
+      ]
+    },
+    {
+      "id": "C38-R14",
+      "statement": "Kurie and branches",
+      "category": "Exact consequences of stated model plus inverse caveats",
+      "anchor": "endpoint",
+      "hypotheses": "C0>0,E>m,finitepositiveF; finite common-factor channels; accessiblepositiveweight",
+      "boundary": "Piecewise thresholds, orthogonal rate sum; response/exposure and normalization specified",
+      "mathematics": "Bounded independent PASS at18d24e4b",
+      "author_code": [
+        "code/ch38_compute.py",
+        "code/ch38_coulomb_checks.py"
+      ]
+    },
+    {
+      "id": "C38-R15",
+      "statement": "Original lifetime integral",
+      "category": "Exact recomputation of source approximation",
+      "anchor": "original-integrals",
+      "hypotheses": "German rounded polynomial model and dimensionless variables",
+      "boundary": "Explicit integrals/asymptotics; F(2)1.075 versus printed1.2 recorded without cause claim",
+      "mathematics": "Bounded independent PASS at18d24e4b",
+      "author_code": [
+        "code/ch38_compute.py",
+        "code/ch38_coulomb_checks.py"
+      ]
+    },
+    {
+      "id": "C38-R16",
+      "statement": "Nuclear vector selection",
+      "category": "Exact selected finite model",
+      "anchor": "vector-selection",
+      "hypotheses": "Finite unitary rotation representations, O=sumtau sigma, same orbital parity",
+      "boundary": "Full addition argument imported from actual passedC31; necessary not sufficient; no full V-A inference",
+      "mathematics": "Bounded independent PASS at18d24e4b",
+      "author_code": [
+        "code/ch38_compute.py",
+        "code/ch38_coulomb_checks.py"
+      ]
+    },
+    {
+      "id": "C38-R17",
+      "statement": "Historical heat ratio",
+      "category": "Exact finite two-member chain and source row reconstruction",
+      "anchor": "history",
+      "hypotheses": "InitialRaE N0,noPo; positive rates and t>0; corrected separated heating",
+      "boundary": "No substituted steadyRaD feed; external activity solution6 hypothetical",
+      "mathematics": "Bounded independent PASS at18d24e4b",
+      "author_code": [
+        "code/ch38_compute.py",
+        "code/ch38_coulomb_checks.py"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "id": "C38-H01",
+      "claim": "Pauli archival copies/circular identity, statistics/mass/spin, naming and personal episode",
+      "sources": [
+        "P30"
+      ],
+      "boundary": "No autograph/delivery or underlying reuse claim"
+    },
+    {
+      "id": "C38-H02",
+      "claim": "Original experimental apparatus, normalization, uncertainty and continuum claims",
+      "sources": [
+        "CH14",
+        "EW27",
+        "S33"
+      ],
+      "boundary": "No raw event reanalysis or neutral-species proof"
+    },
+    {
+      "id": "C38-H03",
+      "claim": "1933preliminary versus1934long versions; exact original/collected/transcription editions",
+      "sources": [
+        "F33",
+        "F34I",
+        "F34D"
+      ],
+      "boundary": "Complete original1933glyphcollation remains"
+    },
+    {
+      "id": "C38-H04",
+      "claim": "Perrin concurrent conditional creation/equalmomentum proposal versus Fermi Hamiltonian",
+      "sources": [
+        "PE33",
+        "F33",
+        "F34D"
+      ],
+      "boundary": "No exclusive creation-priority claim or massparaphrase substituted for Pauli"
+    },
+    {
+      "id": "C38-H05",
+      "claim": "Crossspecies CAR and original spinor/normalization conventions distinguished",
+      "sources": [
+        "F34D",
+        "H31"
+      ],
+      "boundary": "Unresolved literal massive spinor dictionary, no unseen erratum/cause/novelty claim"
+    },
+    {
+      "id": "C38-H06",
+      "claim": "KRP actual square/fourthroot fits, Sargent empirical groups and GT M1/M2 context",
+      "sources": [
+        "KRP35",
+        "KRP36",
+        "S33",
+        "GT36"
+      ],
+      "boundary": "No modern-ordinate priority or complete chiral theory from those papers"
+    },
+    {
+      "id": "C38-H07",
+      "claim": "Rasetti Nature-rejection/naming recollections and printed colleague credits",
+      "sources": [
+        "RASETTI",
+        "EW27",
+        "H31",
+        "KRP35",
+        "KRP36"
+      ],
+      "boundary": "Retrospective testimony distinguished; no private motives/friendship invented"
+    }
+  ],
+  "sources": "research/ch38-source-ledger.json",
+  "equations": "research/ch38-equation-claims.json",
+  "remaining": "research/ch38-remaining-corpus-work.json"
+}

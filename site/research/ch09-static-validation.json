@@ -1,0 +1,44 @@
+[
+  {
+    "check": "checktex.py",
+    "returncode": 0,
+    "stdout": "[checktex] book/chapters/ch09.html: 0 math segment(s), 0 issue(s)\n",
+    "stderr": ""
+  },
+  {
+    "check": "checklt.py",
+    "returncode": 0,
+    "stdout": "[checklt] book/chapters/ch09.html: 0 math segment(s) with raw < or >\n",
+    "stderr": ""
+  },
+  {
+    "check": "check_links.py",
+    "returncode": 0,
+    "stdout": "[check_links] book/chapters/ch09.html: 54 internal link(s), 0 broken; 5 unlinked section ref(s)\n  unlinked § refs (run autolink_sections.py): ['§9.9', '§9.7', '§9.5', '§9.8', '§11–12']\n",
+    "stderr": ""
+  },
+  {
+    "check": "check_proofs.py",
+    "returncode": 0,
+    "stdout": "[check_proofs] book/chapters/ch09.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings — an unproved sibling law is a judgement call this can't see.)\n",
+    "stderr": ""
+  },
+  {
+    "check": "check_prose.py",
+    "returncode": 0,
+    "stdout": "[check_prose] book/chapters/ch09.html: 0 advisory prose flag(s)\n  (advisory — verify each; then read every paragraph aloud, generator-script prose included)\n",
+    "stderr": ""
+  },
+  {
+    "check": "check_code.py",
+    "returncode": 0,
+    "stdout": "[check_code] book/chapters/ch09.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n",
+    "stderr": ""
+  },
+  {
+    "check": "check_svg.py",
+    "returncode": 0,
+    "stdout": "[check_svg] book/chapters/ch09.html: 0 hard issue(s), 0 advisory\n",
+    "stderr": ""
+  }
+]

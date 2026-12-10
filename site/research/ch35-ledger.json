@@ -1,0 +1,709 @@
+{
+  "chapter": "C35",
+  "html": "book\\chapters\\ch35.html",
+  "sha256": "6d4a350a747f5bffe1aa884a76db16dd4f15cc1fe7f8ecab4ca8b886c0fe1b05",
+  "bytes": 118312,
+  "status": "Author freeze for independent mathematics and history review; author checks are not acceptance.",
+  "ownership": "Only ch35.html and uniquely ch35-prefixed assets; no child agents; other authors preserved.",
+  "results": [
+    {
+      "id": "C35-R01",
+      "anchor": "finite",
+      "equations": [
+        1,
+        3
+      ],
+      "status": "author-proof-submitted-for-independent-review",
+      "hypotheses_and_content": "Finite classical pair model at positive beta: finite partition polynomial, variance derivative and spin reversal."
+    },
+    {
+      "id": "C35-R02",
+      "anchor": "circle",
+      "equations": [
+        4,
+        7
+      ],
+      "status": "author-proof-submitted-for-independent-review",
+      "hypotheses_and_content": "Finite nonnegative couplings: full bidisk contraction and edge assembly, including disconnected graphs and isolated vertices."
+    },
+    {
+      "id": "C35-R03",
+      "anchor": "gas",
+      "equations": [
+        8,
+        9
+      ],
+      "status": "author-proof-submitted-for-independent-review",
+      "hypotheses_and_content": "Exact finite classical occupation bijection. Regular graph activity shift and explicit free-boundary degree dependence."
+    },
+    {
+      "id": "C35-R04",
+      "anchor": "pressure",
+      "equations": [
+        10,
+        12
+      ],
+      "status": "author-proof-submitted-for-independent-review",
+      "hypotheses_and_content": "Translation-invariant finite-range lattice couplings; cubes and rectangles. Uniform real-field bounds, cutting estimates and convex derivative lemma."
+    },
+    {
+      "id": "C35-R05",
+      "anchor": "pressure",
+      "equations": [
+        13,
+        13
+      ],
+      "status": "author-proof-submitted-for-independent-review",
+      "hypotheses_and_content": "Selected continuum class: measurable hard core a, finite range R, nonnegative finite lower-bound constant B, positive activity, cubic boxes. Packing, upper cut and lower corridor bounds."
+    },
+    {
+      "id": "C35-R06",
+      "anchor": "zero-measure",
+      "equations": [
+        14,
+        16
+      ],
+      "status": "author-proof-submitted-for-independent-review",
+      "hypotheses_and_content": "Normalized circle-zero probability measures. Analytic coefficient limit, Fejer approximation, unique weak limit and Poisson moment. Continuous local density is an additional hypothesis."
+    },
+    {
+      "id": "C35-R07",
+      "anchor": "chain",
+      "equations": [
+        17,
+        20
+      ],
+      "status": "author-proof-submitted-for-independent-review",
+      "hypotheses_and_content": "Periodic chain with N at least three: exact transfer eigenvalues, complete zero list and normalized limiting density. Fixed positive temperature and zero-temperature limits distinguished."
+    },
+    {
+      "id": "C35-R08",
+      "anchor": "transfer",
+      "equations": [
+        21,
+        23
+      ],
+      "status": "author-proof-submitted-for-independent-review",
+      "hypotheses_and_content": "Finite symmetric positive transfer: Perron simplicity proved. Anisotropic quantum product limit in finite-dimensional norm, including the continuous normalized Gamma=0 endpoint."
+    },
+    {
+      "id": "C35-R09",
+      "anchor": "clifford",
+      "equations": [
+        24,
+        29
+      ],
+      "status": "author-proof-submitted-for-independent-review",
+      "hypotheses_and_content": "Finite Majorana CAR and physical boundary parity. Complete Fourier basis, spinor lift, even Perron vacuum and covariance proved."
+    },
+    {
+      "id": "C35-R10",
+      "anchor": "clifford",
+      "equations": [
+        30,
+        30
+      ],
+      "status": "author-proof-submitted-for-independent-review",
+      "hypotheses_and_content": "Bulk zero-field pressure from Perron eigenvalue Riemann sums. Its first derivative through criticality is proved in the phase-selection section."
+    },
+    {
+      "id": "C35-R11",
+      "anchor": "correlation",
+      "equations": [
+        31,
+        34
+      ],
+      "status": "author-proof-submitted-for-independent-review",
+      "hypotheses_and_content": "Finite Gaussian Wick induction and bond-string determinant. Fixed-distance width limit and physical transposed-symbol branch proved."
+    },
+    {
+      "id": "C35-R12",
+      "anchor": "nuclear",
+      "equations": [
+        35,
+        38
+      ],
+      "status": "author-proof-submitted-for-independent-review",
+      "hypotheses_and_content": "Half-line Hilbert space: Hilbert-Schmidt and nuclear series, trace cyclicity, exterior determinant continuity, multiplicativity and derivative."
+    },
+    {
+      "id": "C35-R13",
+      "anchor": "szego",
+      "equations": [
+        39,
+        43
+      ],
+      "status": "author-proof-submitted-for-independent-review",
+      "hypotheses_and_content": "Analytic annulus logarithm with zero index. Nuclear convergence of the finite boundary correction, commutator trace and uniformly bounded finite inverses."
+    },
+    {
+      "id": "C35-R14",
+      "anchor": "magnetization",
+      "equations": [
+        44,
+        45
+      ],
+      "status": "author-proof-submitted-for-independent-review",
+      "hypotheses_and_content": "Ordered regime alpha2<1: absolutely convergent logarithm series and explicit hyperbolic algebra give the long-distance correlation amplitude."
+    },
+    {
+      "id": "C35-R15",
+      "anchor": "selection",
+      "equations": [
+        46,
+        46
+      ],
+      "status": "author-proof-submitted-for-independent-review",
+      "hypotheses_and_content": "Positive finite couplings: uniform heat-bath coupling, association and finite-chain contraction. Ordered Gibbs boundary limits and maximality."
+    },
+    {
+      "id": "C35-R16",
+      "anchor": "selection",
+      "equations": [
+        47,
+        49
+      ],
+      "status": "author-proof-submitted-for-independent-review",
+      "hypotheses_and_content": "Exact zero-field joint spin-bond law. Bond heat-bath finite energy. Continuous pressure derivatives, including criticality, imply equal free and wired infinite bond laws."
+    },
+    {
+      "id": "C35-R17",
+      "anchor": "selection",
+      "equations": [
+        50,
+        51
+      ],
+      "status": "author-proof-submitted-for-independent-review",
+      "hypotheses_and_content": "Mixing and ergodicity; finite-energy encounter forest with collar bound gives unique infinite cluster. Theta equals plus magnetization and the long-distance correlation equals its square. Nonzero-field analyticity and maximality prove the ordered field limit."
+    },
+    {
+      "id": "C35-R18",
+      "anchor": "critical",
+      "equations": [
+        52,
+        53
+      ],
+      "status": "author-proof-submitted-for-independent-review",
+      "hypotheses_and_content": "Disordered regime: physical index-minus-one symbol, cofactor identity and strong finite-inverse column estimate give vanishing correlation."
+    },
+    {
+      "id": "C35-R19",
+      "anchor": "critical",
+      "equations": [
+        54,
+        55
+      ],
+      "status": "author-proof-submitted-for-independent-review",
+      "hypotheses_and_content": "Critical phase jump: Fourier tail and unitary-compression leakage prove vanishing correlation. Full critical correlation power-law asymptotics are not claimed."
+    },
+    {
+      "id": "C35-R20",
+      "anchor": "critical",
+      "equations": [
+        56,
+        56
+      ],
+      "status": "author-proof-submitted-for-independent-review",
+      "hypotheses_and_content": "Isotropic critical Taylor expansion with bounded remainder gives the moment exponent 1/8 for this specific model."
+    },
+    {
+      "id": "C35-R21",
+      "anchor": "clifford",
+      "equations": null,
+      "status": "author-proof-submitted-for-independent-review",
+      "hypotheses_and_content": "Ordered physical periodic vacuum parity and analytic Fourier quadrature prove a logarithmic leading-eigenvalue ratio of order L*rho^L. No vanishing absolute difference is claimed."
+    }
+  ],
+  "equations": [
+    {
+      "label": "35.1",
+      "result": "C35-R01"
+    },
+    {
+      "label": "35.2",
+      "result": "C35-R01"
+    },
+    {
+      "label": "35.3",
+      "result": "C35-R01"
+    },
+    {
+      "label": "35.4",
+      "result": "C35-R02"
+    },
+    {
+      "label": "35.5",
+      "result": "C35-R02"
+    },
+    {
+      "label": "35.6",
+      "result": "C35-R02"
+    },
+    {
+      "label": "35.7",
+      "result": "C35-R02"
+    },
+    {
+      "label": "35.8",
+      "result": "C35-R03"
+    },
+    {
+      "label": "35.9",
+      "result": "C35-R03"
+    },
+    {
+      "label": "35.10",
+      "result": "C35-R04"
+    },
+    {
+      "label": "35.11",
+      "result": "C35-R04"
+    },
+    {
+      "label": "35.12",
+      "result": "C35-R04"
+    },
+    {
+      "label": "35.13",
+      "result": "C35-R05"
+    },
+    {
+      "label": "35.14",
+      "result": "C35-R06"
+    },
+    {
+      "label": "35.15",
+      "result": "C35-R06"
+    },
+    {
+      "label": "35.16",
+      "result": "C35-R06"
+    },
+    {
+      "label": "35.17",
+      "result": "C35-R07"
+    },
+    {
+      "label": "35.18",
+      "result": "C35-R07"
+    },
+    {
+      "label": "35.19",
+      "result": "C35-R07"
+    },
+    {
+      "label": "35.20",
+      "result": "C35-R07"
+    },
+    {
+      "label": "35.21",
+      "result": "C35-R08"
+    },
+    {
+      "label": "35.22",
+      "result": "C35-R08"
+    },
+    {
+      "label": "35.23",
+      "result": "C35-R08"
+    },
+    {
+      "label": "35.24",
+      "result": "C35-R09"
+    },
+    {
+      "label": "35.25",
+      "result": "C35-R09"
+    },
+    {
+      "label": "35.26",
+      "result": "C35-R09"
+    },
+    {
+      "label": "35.27",
+      "result": "C35-R09"
+    },
+    {
+      "label": "35.28",
+      "result": "C35-R09"
+    },
+    {
+      "label": "35.29",
+      "result": "C35-R09"
+    },
+    {
+      "label": "35.30",
+      "result": "C35-R10"
+    },
+    {
+      "label": "35.31",
+      "result": "C35-R11"
+    },
+    {
+      "label": "35.32",
+      "result": "C35-R11"
+    },
+    {
+      "label": "35.33",
+      "result": "C35-R11"
+    },
+    {
+      "label": "35.34",
+      "result": "C35-R11"
+    },
+    {
+      "label": "35.35",
+      "result": "C35-R12"
+    },
+    {
+      "label": "35.36",
+      "result": "C35-R12"
+    },
+    {
+      "label": "35.37",
+      "result": "C35-R12"
+    },
+    {
+      "label": "35.38",
+      "result": "C35-R12"
+    },
+    {
+      "label": "35.39",
+      "result": "C35-R13"
+    },
+    {
+      "label": "35.40",
+      "result": "C35-R13"
+    },
+    {
+      "label": "35.41",
+      "result": "C35-R13"
+    },
+    {
+      "label": "35.42",
+      "result": "C35-R13"
+    },
+    {
+      "label": "35.43",
+      "result": "C35-R13"
+    },
+    {
+      "label": "35.44",
+      "result": "C35-R14"
+    },
+    {
+      "label": "35.45",
+      "result": "C35-R14"
+    },
+    {
+      "label": "35.46",
+      "result": "C35-R15"
+    },
+    {
+      "label": "35.47",
+      "result": "C35-R16"
+    },
+    {
+      "label": "35.48",
+      "result": "C35-R16"
+    },
+    {
+      "label": "35.49",
+      "result": "C35-R16"
+    },
+    {
+      "label": "35.50",
+      "result": "C35-R17"
+    },
+    {
+      "label": "35.51",
+      "result": "C35-R17"
+    },
+    {
+      "label": "35.52",
+      "result": "C35-R18"
+    },
+    {
+      "label": "35.53",
+      "result": "C35-R18"
+    },
+    {
+      "label": "35.54",
+      "result": "C35-R19"
+    },
+    {
+      "label": "35.55",
+      "result": "C35-R19"
+    },
+    {
+      "label": "35.56",
+      "result": "C35-R20"
+    }
+  ],
+  "notation_anchor": "notation",
+  "sources": [
+    {
+      "key": "yang_lee_I1952",
+      "path": "book/sources/primary/ch35_yang_lee_I1952.pdf",
+      "sha256": "9efeb45f886ce6f86a3a26d81f30be96c64a8bbc3945485defd0da306d7cbfa0",
+      "actual_images_inspected_printed_pages": [
+        404,
+        405,
+        406,
+        407,
+        408,
+        409
+      ],
+      "read_limit": "All six original images viewed. Original p408 tileable-region Omega unions distinguished from selected cube proof. Prior author single-cube criticism withdrawn after enlarged source recheck."
+    },
+    {
+      "key": "lee_yang_II",
+      "path": "book/sources/primary/ch35_lee_yang_II.pdf",
+      "sha256": "b1ec5e6624139eab776100842f451c9906af13d291ec99709056786796b4eee7",
+      "actual_images_inspected_printed_pages": [
+        410,
+        411,
+        412,
+        413,
+        414,
+        415,
+        416,
+        417,
+        418,
+        419
+      ],
+      "read_limit": "All ten original images viewed. Original induction not Asano contraction; normalized root sums; degenerate endpoint boundary lemma caution."
+    },
+    {
+      "key": "yang1952magnetization",
+      "path": "book/sources/primary/ch35_yang1952magnetization.pdf",
+      "sha256": "dbe4d280640b8518f52822cb0e11ecf0199a2d30c46efb810dce7dc363e05f1c",
+      "actual_images_inspected_printed_pages": [
+        808,
+        809,
+        810,
+        811,
+        812,
+        813,
+        814,
+        815,
+        816
+      ],
+      "read_limit": "All nine original images viewed. p816 ends above next article. Artificial spectral limit/contours/elliptic eigenvalue-product route distinguished from complete modern reconstruction."
+    },
+    {
+      "key": "onsager1944",
+      "path": "book/sources/primary/ch35_onsager1944.pdf",
+      "sha256": "58c0bbc530f79e5e32ca95c8b087d8e4c495494e0dc89fde874dd17eb8fbb6fa",
+      "actual_images_inspected_printed_pages": [
+        117,
+        137,
+        138,
+        139,
+        149
+      ],
+      "read_limit": "Selected controlling original pages only; no full33pageinspectionclaim. p138ratio not absolute eigenvalue splitting."
+    },
+    {
+      "key": "kaufman1949",
+      "path": "book/sources/primary/ch35_kaufman1949.pdf",
+      "sha256": "b51298e6795a7b641d9e232f3873223fd56626e797ee5270c55b25a17b6345eb",
+      "actual_images_inspected_printed_pages": [
+        1232,
+        1233,
+        1234,
+        1235,
+        1236,
+        1237,
+        1238,
+        1239,
+        1240,
+        1241,
+        1242,
+        1243
+      ],
+      "read_limit": "All twelve original images viewed. Physical parity and spinor eigenvectors; Yang810correction to11."
+    },
+    {
+      "key": "kaufman_onsager1949",
+      "path": "book/sources/primary/ch35_kaufman_onsager1949.pdf",
+      "sha256": "9652fde495d13a40f2bb30896a3ea984d2cbd6852d238a2c53daecb317827cf2",
+      "actual_images_inspected_printed_pages": [
+        1244,
+        1245,
+        1249,
+        1250,
+        1251,
+        1252
+      ],
+      "read_limit": "Selected six of nine pages viewed. Two determinants/neglected correction/critical approximation; Baxter2011signqualification attributed."
+    },
+    {
+      "key": "baxter2011",
+      "path": "book/sources/primary/ch35_baxter2011.pdf",
+      "sha256": "8ab34292afaf2ad3a1ef51881fd8fc02f6d3dec16fc3760faf3a3252c10d224f",
+      "actual_images_inspected_printed_pages": [
+        2
+      ],
+      "read_limit": "Selected opening text and preprintp2image viewed; reproduced archival draft pages notallviewed."
+    },
+    {
+      "key": "baxter2012",
+      "path": "book/sources/primary/ch35_baxter2012.pdf",
+      "sha256": "6dbb32a9542cb9b5d4912bbbf4bad8eb0f31c07fc445c9acf50b7a64463f4f10",
+      "actual_images_inspected_printed_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "read_limit": "All four preprintv2images and text viewed; later documentary account not originalletterinspection."
+    },
+    {
+      "key": "ruelle1971",
+      "path": "book/sources/primary/ch35_ruelle1971.pdf",
+      "sha256": "f89de4e841360b5218ccbbf7e8c2bcd809bdc4dfc651ac2b7244ed766f44c9db",
+      "actual_images_inspected_printed_pages": [
+        303,
+        304
+      ],
+      "read_limit": "Both original images viewed. CreditsAsanoandDyson. Generalregionextension/erratum870notusedoraudited."
+    },
+    {
+      "key": "onsager-yale-findingaid",
+      "path": "book/sources/primary/ch35_onsager-yale-findingaid.pdf",
+      "sha256": "80d174c7c01345deaea970f5117cebdd3df3376e9b5c4d375377f86084f37903",
+      "actual_images_inspected_printed_pages": [
+        43
+      ],
+      "read_limit": "Cataloguepageviewed; box17folder121typescripts/1950letter existence not contents/dateApr12 verifieddirectly."
+    },
+    {
+      "key": "lee-columbia-bio",
+      "path": "book/sources/primary/ch35_lee-columbia-bio.pdf",
+      "sha256": "63ea457edc1a88968e292b1902eb7f731fb719632349dd3ee1118bc091d69a32",
+      "actual_images_inspected_printed_pages": [
+        1
+      ],
+      "read_limit": "Institutionalretrospectivefirstpageviewed. Internaladjacentyearinconsistency notresolvedbyinference."
+    },
+    {
+      "key": "burton-keane1989",
+      "path": "book/sources/primary/ch35_burton-keane1989.pdf",
+      "sha256": "4cdfa4e30b67ff855cf85fce06fff15ba83797cfd450edf78d2fdc0ecfbeccb6",
+      "actual_images_inspected_printed_pages": [
+        501,
+        503,
+        504
+      ],
+      "read_limit": "Original pp. 501, 503 and 504 images viewed. Public PDF has six pages, the last blank; not all five printed pages were inspected."
+    },
+    {
+      "key": "yang-biography",
+      "path": "book/sources/primary/ch35_yang-tsinghua-bio.html",
+      "status": "Host-text read; TsinghuareproducesolderNobelbiography, notcomposedatcurrenthostingdate"
+    },
+    {
+      "key": "ias-affiliations",
+      "status": "Browser-source page text checked; directdownload403; datesYang1949Lee1951–53 andNobelsubjectonly"
+    },
+    {
+      "key": "edwards-sokal1988",
+      "status": "Publishermetadataandpublicoriginalfirstpagetextchecked; completeimagesnotviewed; jointbinaryidentityfullyprovedhere"
+    },
+    {
+      "key": "fortuin-kasteleyn1972",
+      "status": "Bibliographicmetadataonly; originalnotviewed; requiredbinarybondrepresentationprovedhere"
+    },
+    {
+      "key": "asano1970",
+      "status": "Ruelle304creditactuallyviewed; Asanooriginalnotviewed; nofullAsanocorpusclaim"
+    },
+    {
+      "key": "szego1952-montroll-potts-ward1963",
+      "status": "Verifiedbibliographictrail/Baxter2012discussion; originalsnotviewed; analyticcomplex-symboltheoremfullyprovedhere"
+    },
+    {
+      "key": "ruelle-erratum1971",
+      "status": "RecordedPRL26p870nottechnicallyaudited; unrestrictedextensionnotused"
+    },
+    {
+      "key": "original-archive-letter",
+      "status": "Yalecataloguecorroborates1950copy; exact12Aprdate/contentreportedthroughBaxter2012; originalletteruninspected"
+    }
+  ],
+  "acquisition_record": "ch35-source-acquisition.json",
+  "figures": [
+    {
+      "path": "book\\figures\\ch35-circle.svg",
+      "sha256": "364ce5c4a67763ff2ed881781ae23018f55222ea6e240d79768de670d3f8559e",
+      "bytes": 59285
+    },
+    {
+      "path": "book\\figures\\ch35-circle.png",
+      "sha256": "18216c2bab5ce3b8952440ae20223939c910e814a0727a52632af6fddf96fda3",
+      "bytes": 92616
+    },
+    {
+      "path": "book\\figures\\ch35-density.svg",
+      "sha256": "6136dcc53a168e6f507b1b739e98c77e69b5d8b64f7da219b860a2827045d4d4",
+      "bytes": 25217
+    },
+    {
+      "path": "book\\figures\\ch35-density.png",
+      "sha256": "eedc9d615b46438926c16befb370f4423ece71398c8d718411aff8f59c5ca180",
+      "bytes": 76570
+    },
+    {
+      "path": "book\\figures\\ch35-order.svg",
+      "sha256": "2e4a24bb3692edbd9b917a7bf897782a2c2ebde1762721216ee782cf158fc076",
+      "bytes": 36806
+    },
+    {
+      "path": "book\\figures\\ch35-order.png",
+      "sha256": "c359452decbb496199c01fdb9ec912d2ad5eba5a144fccfc96b9216c4b044955",
+      "bytes": 85590
+    },
+    {
+      "path": "book\\figures\\ch35-transfer.svg",
+      "sha256": "a6c1eb1607f7c5b806f9a96ac187bb108452dfd43b15655f2b966ad318e6831e",
+      "bytes": 32399
+    },
+    {
+      "path": "book\\figures\\ch35-transfer.png",
+      "sha256": "8b120406b5efd33a975edf457c1d0eb303be33e56c08a7f696f8f1bc64216581",
+      "bytes": 114410
+    }
+  ],
+  "scientific_checks": {
+    "main": 210,
+    "separate_finite_covariance_comparisons": 27,
+    "maximum_finite_covariance_error": 1.259580258872589e-15,
+    "separate_output": "book/code/ch35-probe-results.json"
+  },
+  "presentation": "ch35-validation.json",
+  "solutions": 7,
+  "remaining": "ch35-remaining-obligations.md",
+  "prerequisites": {
+    "actual_read": "C10/C22duringC30;C28graph/historical/limits;localfinite/analysisprobabilityproofsprovided",
+    "B02_B07": "Planprerequisites;noexistingbridgeartifactorunprovedbridgeimportused",
+    "global_contribution_obligations": "Reviewedexistingregistry;noadditionalC35entryfound;nootherchapterobligationclosed"
+  },
+  "independent_reviews": "Independent history PASS and mathematics PASS reported on exact6d4a350a747f5bffe1aa884a76db16dd4f15cc1fe7f8ecab4ca8b886c0fe1b05; math report book/reviews/ch35-mathematics.md. Root owns formal acceptance; no corpus-wide closure.",
+  "repair_delta": [
+    "Print display SVG min-width overridden explicitly; actual drawn-glyph and document fit checked at A4 content width.",
+    "Original I408 approximants are tileable Omega unions, not single cubes. Prior ball/single-cube criticism withdrawn; geometric boundary-tile assumption stated with ball annulus estimate.",
+    "Original printed b/2 side reduction distinguished from modern corridor width greater than interaction range; no cause inferred."
+  ],
+  "presentation_summary": {
+    "mathjax": 884,
+    "math_segments": 886,
+    "print_pages": 43,
+    "print_content_widths_tested": [
+      794,
+      673
+    ],
+    "print_glyph_bounds_fit": true,
+    "solutions_open_and_restored": 7
+  }
+}

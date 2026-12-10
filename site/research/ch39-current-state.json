@@ -1,0 +1,61 @@
+{
+  "chapter": "C39",
+  "sha256": "08a456bc3f0756377f9fbc0fd44abe2d9972e1aad8cabff9b94fb9711054a4c9",
+  "bytes": 134116,
+  "words": 15647,
+  "main_sections": 20,
+  "equations": 49,
+  "solutions": 6,
+  "figures": 3,
+  "status": "author candidate frozen for full independent review; not accepted or complete",
+  "visual_check": {
+    "desktop_1440": {
+      "document_width": 1440,
+      "horizontal_overflow": false,
+      "mathjax_nodes": 913,
+      "mathjax_errors": 0,
+      "broken_images": 0
+    },
+    "mobile_390": {
+      "document_width": 390,
+      "horizontal_overflow": false,
+      "mathjax_nodes": 913,
+      "mathjax_errors": 0,
+      "broken_images": 0
+    },
+    "console_errors": 0,
+    "page_errors": 0,
+    "print": {
+      "solutions_forced_open": true,
+      "mixed_open_closed_states_restored": true,
+      "pdf_pages": 34,
+      "blank_pages": [],
+      "replacement_characters": 0,
+      "pdf_sha256": "0a5f554c1fcf8262f28d8cd261bafa9bc96fbce4e2349a4886e97236718caca6",
+      "equation_39_44_reflow_visually_inspected": true,
+      "chadwick_derivation_pdf_pages": [
+        30,
+        34
+      ]
+    }
+  },
+  "independent_review": "Terra 1440/390 rendering, local-link, MathJax and print-state checks pass on the held 08a456 successor; full mathematics and source review remains pending on this exact byte hash.",
+  "remaining": [
+    "F36 mixed-medium equation (20) correction via Marshak Rev Mod Phys 19 (1947) Eq 108 could not be acquired; chapter does not teach or claim it.",
+    "Native original page facsimiles for Nature 143 (1939) pp.239-240 and p.276 were not inspected; article texts consulted online.",
+    "Full current candidate independent mathematical, historical, source and print/render review pending."
+  ],
+  "review_scope": "Current chapter includes Chadwick recoil derivation (39.46-39.47), the accurate AF35 p.552-553 evidence wording, and four-line print reflow of eq. (39.44).",
+  "hash_history": [
+    {
+      "sha256": "a0dfde409a2030c3d7d9c475afd0ad65e9832ebb36f66b7ccaab3c3a25ac9ea1",
+      "bytes": 133991,
+      "status": "previous recorded checkpoint; superseded by held candidate"
+    },
+    {
+      "sha256": "08a456bc3f0756377f9fbc0fd44abe2d9972e1aad8cabff9b94fb9711054a4c9",
+      "bytes": 134116,
+      "status": "live held review candidate; byte hash computed from file"
+    }
+  ]
+}

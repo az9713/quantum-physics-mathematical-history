@@ -1,0 +1,31 @@
+{
+  "independent_checks": [
+    "Bessel coefficient ratios integrated directly from the defining angular integral",
+    "beta*(1-I1/I0) approaches 1/2 in the weak-spacing continuum scaling",
+    "SU(3) disk color/action coefficient reduces to (beta/18)^A",
+    "two-state crossing gap is 2|v|"
+  ],
+  "bessel_quadrature": [
+    {
+      "beta": "0.1",
+      "I1_over_I0": "0.0499376039879389194",
+      "beta_times_one_minus_ratio": "0.0950062396012061081"
+    },
+    {
+      "beta": "1.0",
+      "I1_over_I0": "0.446389965896534507",
+      "beta_times_one_minus_ratio": "0.553610034103465493"
+    },
+    {
+      "beta": "10.0",
+      "I1_over_I0": "0.948599825954845959",
+      "beta_times_one_minus_ratio": "0.51400174045154041"
+    },
+    {
+      "beta": "100.0",
+      "I1_over_I0": "0.994987373005168766",
+      "beta_times_one_minus_ratio": "0.501262699483123441"
+    }
+  ],
+  "scope": "numerical/algebraic checks only; not a 4D uniform area law or continuum Yang-Mills construction"
+}

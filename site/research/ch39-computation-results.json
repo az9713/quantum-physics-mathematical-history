@@ -1,0 +1,332 @@
+{
+  "chapter": "C39",
+  "category": "executed author support; not independent acceptance",
+  "environment": {
+    "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.2.6",
+    "scipy": "1.16.0",
+    "matplotlib": "3.9.3",
+    "mpmath": "1.3.0"
+  },
+  "precision": {
+    "radial_digits": 70,
+    "quadrature": "adaptive or Gauss-Legendre as listed",
+    "tolerance": 1e-11
+  },
+  "checks": {
+    "radial": [
+      {
+        "depth": "0.6",
+        "a_over_R": "-0.140228013902820528451542362438892908737756801261303410062306694195715",
+        "effective_range_over_R": "3.857466691330548031628978845392492202189490778950687749990921852753096",
+        "derivative_error": 1.3040177873510466e-69,
+        "integral_error": 1.2677950710357397e-69
+      },
+      {
+        "depth": "1.3",
+        "a_over_R": "-1.770848036898444731716265780828087492079250637426826765919843453375923",
+        "effective_range_over_R": "1.227846905407407762311357347400191356108550714383459495998608448865535",
+        "derivative_error": 0.0,
+        "integral_error": 0.0
+      },
+      {
+        "depth": "1.45",
+        "a_over_R": "-4.681443277907315229707849440638210664661662001981065324410432856416586",
+        "effective_range_over_R": "1.086388132916580107283530902563659289123903592720330126385218261669725",
+        "derivative_error": 1.8111358157653425e-71,
+        "integral_error": 3.622271631530685e-71
+      },
+      {
+        "depth": "1.55",
+        "a_over_R": "-30.01837579304449566808532880680543881484898737618357500148336873364621",
+        "effective_range_over_R": "1.013496026030712921096106158358633240603072619010592182377660517678747",
+        "derivative_error": 0.0,
+        "integral_error": 0.0
+      },
+      {
+        "depth": "1.8",
+        "a_over_R": "3.38125648590447973636216052904459260011520001881013791353393701354194",
+        "effective_range_over_R": "0.8795641031281292946563724820778740990998432885695059989602192149400372",
+        "derivative_error": 0.0,
+        "integral_error": 0.0
+      },
+      {
+        "depth": "2.7",
+        "a_over_R": "1.175084307075199077019255252319961170762211746413364176645269551417991",
+        "effective_range_over_R": "0.6418624615884944895593798877849855501219210595921774028223620653161784",
+        "derivative_error": 0.0,
+        "integral_error": 9.055679078826712e-72
+      },
+      {
+        "depth": "3.4",
+        "a_over_R": "0.922259735038992568544434425317569028315596677649192457277272155171679",
+        "effective_range_over_R": "0.5143057268393374568901094555883556613946007749623089492590986874239553",
+        "derivative_error": 9.055679078826712e-72,
+        "integral_error": 2.7167037236480137e-71
+      }
+    ],
+    "loss": [
+      {
+        "A": 1,
+        "alpha": 0.0,
+        "xi": 1,
+        "mean_energy_ratio": 0.5,
+        "mean_cosine": 0.6666666666666665,
+        "xi_quadrature_error": 1.1102230246251565e-16,
+        "cosine_error": 1.1102230246251565e-16
+      },
+      {
+        "A": 2,
+        "alpha": 0.1111111111111111,
+        "xi": 0.7253469278329725,
+        "mean_energy_ratio": 0.5555555555555556,
+        "mean_cosine": 0.3333333333333333,
+        "xi_quadrature_error": 2.220446049250313e-16,
+        "cosine_error": 0.0
+      },
+      {
+        "A": 12,
+        "alpha": 0.7159763313609467,
+        "xi": 0.15776898982320375,
+        "mean_energy_ratio": 0.8579881656804733,
+        "mean_cosine": 0.05555555555555555,
+        "xi_quadrature_error": 1.1102230246251565e-16,
+        "cosine_error": 0.0
+      },
+      {
+        "A": 56,
+        "alpha": 0.9310557094490612,
+        "xi": 0.03529285829205642,
+        "mean_energy_ratio": 0.9655278547245306,
+        "mean_cosine": 0.011904761904761915,
+        "xi_quadrature_error": 2.0816681711721685e-17,
+        "cosine_error": 1.0408340855860843e-17
+      },
+      {
+        "A": 238,
+        "alpha": 0.9833336251116052,
+        "xi": 0.00837987180285904,
+        "mean_energy_ratio": 0.9916668125558026,
+        "mean_cosine": 0.0028011204481792834,
+        "xi_quadrature_error": 2.949029909160572e-17,
+        "cosine_error": 1.1709383462843448e-17
+      }
+    ],
+    "oscillator_form_factor_max_error": 1.1102230246251565e-16,
+    "oscillator_cross_sections": [
+      {
+        "x": 0.01,
+        "channel_coefficients_over_4pi_a2": [
+          3.921056084767679,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "total": 3.921056084767679,
+        "elastic_formula_error": 4.440892098500626e-16,
+        "quadrature_doubling_error": 0.0
+      },
+      {
+        "x": 0.1,
+        "channel_coefficients_over_4pi_a2": [
+          3.296799539643607,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "total": 3.296799539643607,
+        "elastic_formula_error": 4.440892098500626e-16,
+        "quadrature_doubling_error": 4.440892098500626e-16
+      },
+      {
+        "x": 0.4,
+        "channel_coefficients_over_4pi_a2": [
+          1.9952587050133617,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "total": 1.9952587050133617,
+        "elastic_formula_error": 2.220446049250313e-16,
+        "quadrature_doubling_error": 1.3322676295501878e-15
+      },
+      {
+        "x": 0.9,
+        "channel_coefficients_over_4pi_a2": [
+          1.0807514195030086,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "total": 1.0807514195030086,
+        "elastic_formula_error": 2.220446049250313e-16,
+        "quadrature_doubling_error": 3.9968028886505635e-15
+      },
+      {
+        "x": 1,
+        "channel_coefficients_over_4pi_a2": [
+          0.9816843611112663,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "total": 0.9816843611112663,
+        "elastic_formula_error": 5.551115123125783e-16,
+        "quadrature_doubling_error": 4.107825191113079e-15
+      },
+      {
+        "x": 1.2,
+        "channel_coefficients_over_4pi_a2": [
+          0.826475210792484,
+          0.5167368663104203,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "total": 1.3432120771029044,
+        "elastic_formula_error": 6.661338147750939e-16,
+        "quadrature_doubling_error": 4.6629367034256575e-15
+      },
+      {
+        "x": 2,
+        "channel_coefficients_over_4pi_a2": [
+          0.4998322686860497,
+          0.48338367931293796,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "total": 0.9832159479989877,
+        "elastic_formula_error": 9.43689570931383e-16,
+        "quadrature_doubling_error": 6.106226635438361e-15
+      },
+      {
+        "x": 2.5,
+        "channel_coefficients_over_4pi_a2": [
+          0.3999818400280962,
+          0.39568211977118883,
+          0.3405983884923266,
+          0.0,
+          0.0
+        ],
+        "total": 1.1362623482916117,
+        "elastic_formula_error": 1.2212453270876722e-15,
+        "quadrature_doubling_error": 6.5503158452884236e-15
+      },
+      {
+        "x": 3.5,
+        "channel_coefficients_over_4pi_a2": [
+          0.28571404813465323,
+          0.2847380955281668,
+          0.28206083848103897,
+          0.24259812161759606,
+          0.0
+        ],
+        "total": 1.0951111037614552,
+        "elastic_formula_error": 1.5543122344752192e-15,
+        "quadrature_doubling_error": 7.216449660063518e-15
+      },
+      {
+        "x": 4,
+        "channel_coefficients_over_4pi_a2": [
+          0.24999997186620804,
+          0.24938234532720838,
+          0.24852105174987763,
+          0.23994633920523428,
+          0.0
+        ],
+        "total": 0.9878497081485283,
+        "elastic_formula_error": 1.7208456881689926e-15,
+        "quadrature_doubling_error": 7.466249840604178e-15
+      }
+    ],
+    "hydrogen_poisson": {
+      "u": 10.0,
+      "probability_sum_0_to_64": 1.0000000000000022,
+      "mean_N": 10.000000000000025,
+      "mean_threshold_count": 11.000000000000025
+    }
+  },
+  "figures": [
+    {
+      "file": "figures\\ch39-scattering.svg",
+      "png": "research\\ch39-scattering.png",
+      "sha256": "6c9111ca23126d76a3ba31fe7dc048342203279f4db06e31123d15a56ecae994",
+      "definition": "Exact attractive spherical well of range R; a=R[1−tanχ/χ], matched K; contact and effective-range radial models.",
+      "inputs": {
+        "depth_plot": [
+          0.05,
+          3.05,
+          2200
+        ],
+        "pole_exclusion": 0.018,
+        "amplitude_depth": 1.45,
+        "kR": [
+          0.0001,
+          1.2,
+          501
+        ],
+        "a_over_R": -4.681443277907316,
+        "effective_range_over_R": 1.08638813291658
+      },
+      "units": "explicit dimensionless variables in axes",
+      "status": "executed author quantitative construction; independent review pending"
+    },
+    {
+      "file": "figures\\ch39-moderation.svg",
+      "png": "research\\ch39-moderation.png",
+      "sha256": "f3fd0ec6d8a8905ff5f480d2b5b09d80ee97609e7bf902ba400c160126c9f386",
+      "definition": "Exact independent equal-mass stationary-target isotropic model: Poisson count and gamma lethargy densities.",
+      "inputs": {
+        "lethargy_threshold": 10,
+        "plotted_N": [
+          0,
+          26
+        ],
+        "fixed_counts": [
+          5,
+          10,
+          20
+        ],
+        "lethargy_grid": [
+          0,
+          42,
+          1401
+        ],
+        "mean_first_threshold_count": 11
+      },
+      "units": "explicit dimensionless variables in axes",
+      "status": "executed author quantitative construction; independent review pending"
+    },
+    {
+      "file": "figures\\ch39-bound-proton.svg",
+      "png": "research\\ch39-bound-proton.png",
+      "sha256": "927ace9ab92cb8f075a110e2ae2536fd80eab3724708ad7d5fba41c3ae8261fe",
+      "definition": "Stationary first Born oscillator coefficients, not exact full scattering: angular integral of Eq39.23 with F=1, equal masses and ground-state target.",
+      "inputs": {
+        "x": [
+          0.001,
+          4,
+          801
+        ],
+        "channels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "angular_quadrature": 96,
+        "threshold_at_4": "N4 has zero flux exactly at x4; absent below4",
+        "scattering_length_relation": "b=2a"
+      },
+      "units": "explicit dimensionless variables in axes",
+      "status": "executed author quantitative construction; independent review pending"
+    }
+  ]
+}

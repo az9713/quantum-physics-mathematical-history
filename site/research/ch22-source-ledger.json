@@ -1,0 +1,232 @@
+{
+  "chapter": "C22",
+  "access_date": "2026-12-09",
+  "sources": [
+    {
+      "id": "F1926I",
+      "type": "original Italian announcement",
+      "author": [
+        "Enrico Fermi"
+      ],
+      "title": "Sulla quantizzazione del gas perfetto monoatomico",
+      "journal": "Atti della Reale Accademia Nazionale dei Lincei, Rendiconti, Classe di Scienze fisiche, matematiche e naturali",
+      "series": "6",
+      "volume": "3",
+      "year": 1926,
+      "pages": "145-149",
+      "presenter": "Antonio Garbasso",
+      "presentation": "1926-02-07, Lincei institutional chronology; heading confirms presenter",
+      "issue_release": "not established",
+      "doi": null,
+      "url": "https://www.lincei.it/sites/default/files/locandine/RENDICONTI%20FIS.%20ACC.%20LINCEI%203%20(1926).pdf",
+      "inspected_images": [
+        "cover",
+        "145",
+        "146",
+        "147",
+        "148",
+        "149"
+      ],
+      "controlling": {
+        "145": "motivation; correct classical heat capacity",
+        "146-147": "atomic exclusion, trap, oscillator count",
+        "148": "occupation/temperature/local laws, literal erroneous3/2 virial factor eq6",
+        "149": "dilute pressure, heat capacity, entropy"
+      },
+      "reuse": "publicly accessible; no permission to republish facsimiles asserted",
+      "path": "sources\\primary\\ch22_fermi1926_it.pdf",
+      "sha256": "fa1c4365e949f069a1fe76cb9694d4af1a56554ffbd9408c62d75044a74f8306",
+      "bytes": 763936
+    },
+    {
+      "id": "F1926G",
+      "type": "original expanded German paper",
+      "author": [
+        "Enrico Fermi"
+      ],
+      "title": "Zur Quantelung des idealen einatomigen Gases",
+      "journal": "Zeitschrift fuer Physik",
+      "volume": "36",
+      "year": 1926,
+      "pages": "902-912",
+      "receipt": "1926-03-24 printed902",
+      "doi": "10.1007/BF01400221",
+      "url": "https://gilles.montambaux.com/files/histoire-physique/Fermi-1926.pdf",
+      "inspected_images": [
+        902,
+        903,
+        904,
+        905,
+        906,
+        907,
+        908,
+        909,
+        910,
+        911,
+        912
+      ],
+      "controlling": {
+        "902": "receipt and preliminary announcement footnote; literal c=3/2 kT",
+        "904-905": "Pauli/Stoner credit, oscillator model and count",
+        "906-907": "subset multiplicity and smooth variation eq9-12",
+        "908-909": "phase averaging and temperature eq14-22",
+        "910-912": "functions, pressure, dilute and low-T expansions, entropy"
+      },
+      "issue_conflict": {
+        "current_publisher": "November1926",
+        "Sebastiani_Cordella2003_note66": "11May1926",
+        "resolution": "not resolved; do not infer exact public availability"
+      },
+      "reuse": "research copy only; no facsimile embedded",
+      "path": "sources\\primary\\ch22_fermi1926_de.pdf",
+      "sha256": "eb8cf6e40c76dc54f0e7f2640bc93310051cb1f17dec018112269000bdb8152b",
+      "bytes": 487192
+    },
+    {
+      "id": "D1926",
+      "type": "original English paper with later publisher cover",
+      "author": [
+        "P A M Dirac"
+      ],
+      "title": "On the Theory of Quantum Mechanics",
+      "journal": "Proceedings of the Royal Society of London Series A",
+      "volume": "112",
+      "issue": "762",
+      "year": 1926,
+      "pages": "661-677",
+      "receipt": "1926-08-26 printed661",
+      "publication": "1926-10-01 publisher cover",
+      "communicator": "R H Fowler",
+      "doi": "10.1098/rspa.1926.0133",
+      "url": "https://ethw-images.s3.us-east-va.perf.cloud.ovh.us/ethw/0/06/P2_Proc._R._Soc._Lond._A-1926-Dirac-661-77.pdf",
+      "inspected_images": [
+        661,
+        662,
+        667,
+        668,
+        669,
+        670,
+        671,
+        672,
+        673
+      ],
+      "controlling": {
+        "661-662": "receipt/communicator/reduced Planck convention/inability to select statistics",
+        "667-670": "exchange, determinant15, exclusion, Heisenberg added proof note",
+        "671-673": "wave-state measure18, binomial count and variation19, number/energy/EOS"
+      },
+      "unread": "663-666 and674-677 not technically audited here; no full-paper-read claim",
+      "reuse": "publicly accessible research copy; no facsimile embedded",
+      "path": "sources\\primary\\ch22_dirac1926_en.pdf",
+      "sha256": "58cbe5296d716dedb4c617df34e74c9099e06ed74477a4bc6ab782984f2778a4",
+      "bytes": 2220469
+    },
+    {
+      "id": "SC2003",
+      "type": "secondary scholarly study with primary-letter transcription and quoted later recollection",
+      "author": [
+        "Fabio Sebastiani",
+        "Francesco Cordella"
+      ],
+      "title": "Fermi toward Quantum Statistics (1923-1925)",
+      "book": "Proceedings of the International Conference Enrico Fermi and the Universe of Physics",
+      "conference": "Rome29September-2October2001",
+      "publisher": "ENEA",
+      "year": 2003,
+      "pages": "71-96",
+      "isbn": "88-8286-032-9",
+      "url": "https://www.pubblicazioni.enea.it/download.html?catid=3&id=240%3Aproceedings-of-the-international-conference-enrico-fermi-and-the-universe-of-physics&task=download.send",
+      "inspected_images": [
+        71,
+        83,
+        84
+      ],
+      "text_metadata_inspected": [
+        "title pages3-4",
+        "contents7"
+      ],
+      "controlling": {
+        "83-84": "Dirac retrospective account",
+        "84_note62": "Fermi-to-Dirac letter25October1926 transcription citing AHQP59/2",
+        "84_note66": "May date conflicts with publisher"
+      },
+      "limits": [
+        "Letter manuscript not inspected",
+        "Dirac1977 original not inspected",
+        "No emotional characterization adopted",
+        "No contemporary reply inspected"
+      ],
+      "reuse": "research copy; no facsimile embedded",
+      "path": "sources\\primary\\ch22_fermi_conference2001.pdf",
+      "sha256": "f892b1f8dc03db7e46cfcc826966a48400008140ca832c9eeaffca8e374657a6",
+      "bytes": 4076170
+    },
+    {
+      "id": "H1926",
+      "author": [
+        "Werner Heisenberg"
+      ],
+      "title": "Mehrkoerperproblem und Resonanz in der Quantenmechanik",
+      "journal": "Zeitschrift fuer Physik",
+      "volume": "38",
+      "pages": "411-426",
+      "year": 1926,
+      "doi": "10.1007/BF01397160",
+      "receipt": "1926-06-11 publisher metadata",
+      "issue": "June1926 publisher metadata",
+      "status": "publisher metadata only; original technical pages uninspected; identified by Dirac670 note"
+    },
+    {
+      "id": "S1929",
+      "author": [
+        "John C Slater"
+      ],
+      "title": "The Theory of Complex Spectra",
+      "journal": "Physical Review",
+      "volume": "34",
+      "pages": "1293-1322",
+      "year": 1929,
+      "doi": "10.1103/PhysRev.34.1293",
+      "receipt": "1929-06-07",
+      "publication": "1929-11-15",
+      "status": "publisher metadata only; original technical pages uninspected"
+    }
+  ],
+  "access_failures": [
+    {
+      "url": "https://upload.wikimedia.org/wikisource/en/2/29/On_the_Theory_of_Quantum_Mechanics_by_Paul_Dirac_(1926).pdf",
+      "result": "requests403; obtained same paper via ETHW instead"
+    },
+    {
+      "url": "https://as.amphilsoc.org/agents/people/5225?page=2",
+      "result": "web access error; no manuscript read claimed"
+    },
+    {
+      "url": "https://doi.org/10.1007/BF01400221",
+      "result": "web resolver error; direct Springer metadata worked"
+    }
+  ],
+  "primary_errors": [
+    {
+      "source": "F1926G",
+      "page": 902,
+      "literal": "c=3/2 kT called heat capacity",
+      "modern": "3/2 k_B; Italian145 already correct",
+      "erratum": "not located"
+    },
+    {
+      "source": "F1926I",
+      "page": 148,
+      "equation": "6",
+      "literal": "p=3/2 n Lbar",
+      "modern": "p=2/3 n Lbar; German910 eq25 correct",
+      "erratum": "not located"
+    }
+  ],
+  "parent_source_addendum": {
+    "html_sha256": "03ae5896b87d6c1f33cbceedb9db67e4376f27dcf4408e03464312e91c10df00",
+    "Dirac1926": "pp667–670 actual original observable block: row-equality choice on667, closure667–669 and empirical electron selection670, independently reviewed",
+    "Fermi1926": "Vol36 contents VII, issues11–12 closed11May1926; presentation7Feb distinct from public release",
+    "Heisenberg1926": "Vol38 contentsV, issues6–7 closed10Aug1926, received11June; issue closure not delivery"
+  }
+}

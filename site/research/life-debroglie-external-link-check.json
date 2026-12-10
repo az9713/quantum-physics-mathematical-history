@@ -1,0 +1,96 @@
+{
+  "method": "HTTP GET with one-byte range where supported; URL accessibility only, not content verification",
+  "count": 15,
+  "results": [
+    {
+      "url": "https://doi.org/10.1086/383768",
+      "status": 403,
+      "ok": false,
+      "note": "HTTP status only; not content verification"
+    },
+    {
+      "url": "https://isidore.co/misc/Physics%20papers%20and%20books/Biography/Broglie__Louis__Victor_Pierre_.PDF",
+      "status": 206,
+      "ok": true,
+      "note": "HTTP status only; not content verification"
+    },
+    {
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Broglie/",
+      "status": 206,
+      "ok": true,
+      "note": "HTTP status only; not content verification"
+    },
+    {
+      "url": "https://physicstoday.aip.org/news/louis-de-broglie",
+      "status": 200,
+      "ok": true,
+      "note": "HTTP status only; not content verification"
+    },
+    {
+      "url": "https://www.academie-francaise.fr/hommage-prononce-loccasion-du-deces-de-m-le-duc-de-broglie",
+      "status": 200,
+      "ok": true,
+      "note": "HTTP status only; not content verification"
+    },
+    {
+      "url": "https://www.academie-francaise.fr/les-immortels/louis-de-broglie",
+      "status": 200,
+      "ok": true,
+      "note": "HTTP status only; not content verification"
+    },
+    {
+      "url": "https://www.academie-sciences.fr/pdf/dossiers/Broglie/Broglie_od1.htm",
+      "status": 206,
+      "ok": true,
+      "note": "HTTP status only; not content verification"
+    },
+    {
+      "url": "https://www.academie-sciences.fr/pdf/dossiers/Broglie/Broglie_pdf/Broglie_oeuvre.pdf",
+      "status": 200,
+      "ok": true,
+      "note": "HTTP status only; not content verification"
+    },
+    {
+      "url": "https://www.academie-sciences.fr/pdf/dossiers/fonds_pdf/Fonds_Broglie.pdf",
+      "status": 200,
+      "ok": true,
+      "note": "HTTP status only; not content verification"
+    },
+    {
+      "url": "https://www.aps.org/apsnews/2010/10/this-month-in-physics-history",
+      "status": 403,
+      "ok": false,
+      "note": "HTTP status only; not content verification"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/louis-victor-pierre-raymond-de-broglie",
+      "status": 200,
+      "ok": true,
+      "note": "HTTP status only; not content verification"
+    },
+    {
+      "url": "https://www.nevis.columbia.edu/~haas/documents/physics_nobel_lectures/physics22-41-2.pdf",
+      "status": 206,
+      "ok": true,
+      "note": "HTTP status only; not content verification"
+    },
+    {
+      "url": "https://www.nobelprize.org/uploads/2016/04/broglie-lecture.pdf",
+      "status": 206,
+      "ok": true,
+      "note": "HTTP status only; not content verification"
+    },
+    {
+      "url": "https://www.persee.fr/doc/inrp_0298-5632_1989_ant_25_1_8664",
+      "status": 200,
+      "ok": true,
+      "note": "HTTP status only; not content verification"
+    },
+    {
+      "url": "https://www2.assemblee-nationale.fr/sycomore/fiche?legislature=34&num_dept=1251",
+      "status": 206,
+      "ok": true,
+      "note": "HTTP status only; not content verification"
+    }
+  ]
+}

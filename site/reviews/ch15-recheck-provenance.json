@@ -1,0 +1,23 @@
+{
+  "item": "https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1926_36",
+  "download": "https://archive.org/download/zeitschrift-fuer-physik-a-atoms-and-nuclei_1926_36/zeitschrift-fuer-physik-a-atoms-and-nuclei_1926_36.pdf",
+  "metadata": "https://archive.org/metadata/zeitschrift-fuer-physik-a-atoms-and-nuclei_1926_36",
+  "sha1_match": "2856e222e5fbcac26dad05ede0de1e8f2fd68c5a",
+  "volume_sha256": "e99517ad6bb80cf5666efbabdf02182a3636b1ed99f7b399e1e03e230ebba18d",
+  "article_sha256": "d359029a5fc2ef5c15c5e4c2ecb9c5710e317e76c8dd8670722572c9ca789377",
+  "pdf_pages_one_based": [
+    344,
+    371
+  ],
+  "printed": [
+    336,
+    363
+  ],
+  "issue_contents_printed": "V",
+  "issue_contents_pdf_one_based": 5,
+  "extract_raw_image_stream_matches": 28,
+  "grayscale_render_max_difference_72dpi": 1,
+  "pymupdf": "1.27.1",
+  "extraction": "insert_pdf(volume,from_page=343,to_page=370), save(garbage=4,deflate=True)",
+  "limits": "Low contrast scan, PDF derivative reports invalid-jp2-headers. All article pages rendered. Local study only, no rights inference."
+}

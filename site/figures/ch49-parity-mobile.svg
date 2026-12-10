@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 680" role="img" aria-labelledby="title desc">
+<title id="title">Parity reverses momentum but preserves axial spin</title>
+<desc id="desc">A vertically stacked mobile diagram compares a polarized decay with its parity image. Spin is axial and stays upward; momentum is polar and reverses, so J dot p changes sign.</desc>
+<defs><marker id="arrow-blue" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#66c2ff"/></marker><marker id="arrow-gold" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#ffd166"/></marker></defs>
+<rect x="0" y="0" width="500" height="680" rx="18" fill="#111923"/>
+<text x="250" y="40" text-anchor="middle" fill="#f2f5f8" font-family="system-ui,sans-serif" font-size="20" font-weight="700">Prepared decay</text>
+<line x1="250" y1="215" x2="250" y2="73" stroke="#66c2ff" stroke-width="5" marker-end="url(#arrow-blue)"/>
+<line x1="250" y1="215" x2="364" y2="139" stroke="#ffd166" stroke-width="5" marker-end="url(#arrow-gold)"/>
+<circle cx="250" cy="215" r="5" fill="#8896a8"/>
+<text x="250" y="67" text-anchor="middle" fill="#66c2ff" font-family="system-ui,sans-serif" font-size="18" font-weight="600">J (axial)</text>
+<text x="365" y="132" fill="#ffd166" font-family="system-ui,sans-serif" font-size="18" font-weight="600">p (polar)</text>
+<text x="250" y="270" text-anchor="middle" fill="#dce4ec" font-family="system-ui,sans-serif" font-size="18">J · p &gt; 0</text>
+<line x1="30" y1="322" x2="470" y2="322" stroke="#334152" stroke-width="2"/>
+<text x="250" y="365" text-anchor="middle" fill="#f2f5f8" font-family="system-ui,sans-serif" font-size="20" font-weight="700">Parity image</text>
+<line x1="250" y1="545" x2="250" y2="403" stroke="#66c2ff" stroke-width="5" marker-end="url(#arrow-blue)"/>
+<line x1="250" y1="545" x2="136" y2="621" stroke="#ffd166" stroke-width="5" marker-end="url(#arrow-gold)"/>
+<circle cx="250" cy="545" r="5" fill="#8896a8"/>
+<text x="250" y="397" text-anchor="middle" fill="#66c2ff" font-family="system-ui,sans-serif" font-size="18" font-weight="600">J unchanged</text>
+<text x="80" y="638" fill="#ffd166" font-family="system-ui,sans-serif" font-size="18" font-weight="600">−p</text>
+<text x="250" y="665" text-anchor="middle" fill="#dce4ec" font-family="system-ui,sans-serif" font-size="18">J · (−p) &lt; 0</text>
+</svg>

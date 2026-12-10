@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C62-S01 · Gross–Wilczek scalar and quartic flow</title>
+<link rel="stylesheet" href="../book.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],tags:'ams'},svg:{fontCache:'global'}};</script>
+<script defer src="../vendor/mathjax-3.2.2-tex-mml-svg.js"></script>
+<style>
+main{max-width:920px;margin:auto;padding:1rem}
+mjx-container[display="true"]{display:block;max-width:100%;overflow-x:auto;overflow-y:hidden}
+mjx-container[display="true"]>svg{max-width:100%;min-width:0!important;height:auto}
+code{overflow-wrap:anywhere;word-break:break-word}
+figure{margin:1.5rem 0}figure img{width:100%;height:auto}
+.box{padding:1rem;border-left:4px solid #80cbc4;background:#14212b}
+@page{size:A4;margin:14mm;background:#fff}
+@media print{html,body,main{background:#fff!important;background-color:#fff!important;color:#111!important;color-scheme:light!important;min-height:100%}.box{background:#f3f6f8!important;color:#111!important;border-color:#287d78!important}details>*{display:block!important}mjx-container[display="true"]>svg{max-width:100%;height:auto}}
+</style>
+
+<!-- CHAPTER-NAV:head:BEGIN -->
+<link rel="stylesheet" href="../chapter-navigation.css">
+<!-- CHAPTER-NAV:head:END -->
+</head>
+<body data-chapter="62-s01"><main>
+<!-- CHAPTER-NAV:top:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, beginning"><a rel="prev" href="ch62.html">Previous · Chapter 62: Gross and Wilczek: asymptotic freedom</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-index" href="ch62.html">Parent: chapter 62</a><a class="chapter-nav-next" rel="next" href="ch62-s02.html">Next · 62S2. Matter representations and the one-loop coefficient</a></nav>
+<!-- CHAPTER-NAV:top:END -->
+
+<div class="eyebrow">C62 · independent scalar/quartic supplement</div>
+<h1>Gross–Wilczek’s scalar and quartic-coupling flow</h1>
+<p class="lead">The 1973 letter adds one-loop scalar screening to its gauge beta function, then describes a coupled ultraviolet flow for the scalar quartic. This supplement separates what the original pages state from a modern one-loop reconstruction in a specified model. The paper leaves the coefficients \(A,B,C\) unevaluated in its short letter; the values below are derived for one complex fundamental scalar, no other quartic invariant, and \(n_f\) massless fundamental Dirac fermions.</p>
+<nav><a href="ch62.html">Chapter 62</a><a href="#source">Original pages</a><a href="#derivation">Derivation</a><a href="#flow">Trajectory</a><a href="#solutions">Checks</a></nav>
+<div class="box"><strong>Scope.</strong> This is a perturbative, one-loop calculation with dimensional regularization and minimal subtraction. It does not establish a nonperturbative ultraviolet-complete scalar–gauge theory. All displayed running statements assume \(g^2>0\), fixed active matter content, and a regime where the loop expansion is controlled.</div>
+<h2 id="source">1. What the original letter says</h2>
+<p>The source scalar-field normalization differs from the canonical convention used below. For the same complex-field norm and quartic invariant, the printed kinetic prefactor \(1/2\) is made canonical by \(\phi_{GW}=\sqrt2\,\phi\), where \(\phi\) is our canonical field. The quartic coefficients and ratios then obey \(\lambda_{can}=4\lambda_{GW}\) and \(\Gamma_{can}=4\Gamma_{GW}\). This conversion is conditional on identifying the same complex multiplet and invariant; different real-field or trace conventions require their own conversion.</p>
+<p>Under this conditional identification, canonical-flow coefficients map to source-normalized coefficients as \(A_{GW}=4A_{can}\), \(B_{GW}=B_{can}\), and \(C_{GW}=C_{can}/4\). The short letter leaves its \(A,B,C\) symbolic, so these conversion formulas do not provide a numerical source comparison.</p>
+<p>The source’s real-scalar comparison applies when the scalar multiplet carries a real representation and the stated trace convention is used. A single real fundamental multiplet of \(SU(N\ge3)\) is not a representation; the concrete calculation below uses a complex fundamental.</p>
+<p>On printed p. 1344, Gross and Wilczek give the fermion contribution
+\[
+\beta_f(R)=\frac{g^3}{16\pi^2}\frac43 T(R),\qquad
+\operatorname{tr}_R(T^aT^b)=T(R)\delta^{ab}.
+\tag{S01.1}
+\]
+They state that one scalar in a complex representation contributes one-quarter of this term, and one scalar in a real representation one-eighth. They then print a scalar Lagrangian with covariant kinetic term, potential \(-\lambda(\bar\varphi\varphi)^2+V(\varphi)\), and explain that \(V\)'s cubic, quadratic and linear terms do not affect the UV behavior at this stage. They note possible additional gauge-invariant quartics. Their Eq. (11) evolves the running ratio \(\bar\Gamma(\Gamma,t,g^2)\) from the initial ratio \(\Gamma=\lambda/g^2\), with \(\bar\Gamma(\Gamma,0,g^2)=\Gamma\) and \(\bar g(g,0)=g\). It reads
+\[
+\frac{d\bar{\Gamma}(\Gamma,t,g^2)}{dt}
+=\bar{g}^2[A\bar{\Gamma}^2+B\bar{\Gamma}+C],
+\tag{S01.2}
+\]
+neglecting \(g^4\), \(g^4\Gamma\), \(g^4\Gamma^2\), and \(g^4\Gamma^3\) terms. The letter does not evaluate \(A,B,C\) in Eq. (11); its footnote points to a forthcoming full treatment. On p. 1345 it states sufficient sign conditions \(A>0,\ C>0,\ B<0,\ B^2>4AC\), then describes the positive-ratio trajectories below the larger root. It states that vector mesons contribute to the linear and constant coefficients of the ratio flow and tend to stabilize the origin. In the examples discussed, enough fermions are needed to make \(\beta_g\) small; otherwise the running gauge coupling approaches zero too rapidly for the vector contributions to stabilize the scalar couplings. The letter also warns that extra invariant quartics may enlarge the coupled flow. This supplement does not attribute its modern determinant derivation or the model-specific coefficient values to the letter.</p>
+<p>For an integer \(N\ge2\), use canonical modern fields: \(\phi\in\mathbb C^N\) in the fundamental of \(SU(N)\), \(D_\mu=\partial_\mu-igA_\mu^aT^a\), \(\operatorname{tr}(T^aT^b)=\delta^{ab}/2\), and
+\[
+\mathcal L=(D_\mu\phi)^\dagger D^\mu\phi-\lambda(\phi^\dagger\phi)^2+\mathcal L_{\rm gauge}+\mathcal L_{n_f}.
+\tag{S01.3}
+\]
+Here \(\lambda>0\) is the coefficient multiplying exactly \((\phi^\dagger\phi)^2\). Writing \(\phi=(\chi_1+i\chi_2)/\sqrt2\) componentwise gives kinetic term \(\tfrac12[(D\chi_1)^2+(D\chi_2)^2]\) and quartic \(\lambda(\chi^2)^2/4\). Thus one complex multiplet means two real scalar components per complex dimension; its scalar screening contribution is one-quarter of one Dirac multiplet in the same representation. Fundamental completeness,
+\[
+\sum_a(T^a)_{ij}(T^a)_{kl}=\frac12\left(\delta_{il}\delta_{jk}-\frac1N\delta_{ij}\delta_{kl}\right),
+\tag{S01.3a}
+\]
+implies \(\sum_aT^aT^a=C_F\mathbf1\), \(C_F=(N^2-1)/(2N)\). Also, \(SU(N)\) acts transitively on unit fundamental vectors and the only quartic invariant is \((\phi^\dagger\phi)^2\); hence this scalar ansatz is closed under the gauge-generated quartic counterterm. Gross and Wilczek define their RG parameter on p. 1343 as \(t_{GW}=\ln\ell\), where their nonexceptional Euclidean momenta scale as \(P_i=\ell q_i\). Here \(Q=Q_0\ell\), so our \(t=\ln(Q/Q_0)=t_{GW}\) for the same fixed reference momenta. To avoid collision with the quartic coupling \(\lambda\), we write the source dilation factor as \(\ell\).</p>
+<h2 id="derivation">2. Scalar contribution to gauge running</h2>
+<p>The sign and factor of two follow from the Euclidean complex-scalar determinant. For \(D_\mu=\partial_\mu-igA_\mu^aT^a\), write \(\Gamma_s^{(1)}=\operatorname{Tr}\log(K_0+V_1+V_2)\), with \(K_0=-\partial^2+m^2\), \(V_1=igT^a(\partial_\mu A_\mu^a+2A_\mu^a\partial_\mu)\), and \(V_2=g^2A_\mu^aT^aT^bA_\mu^b\). The quadratic expansion is \(\operatorname{Tr}(G V_2)-\tfrac12\operatorname{Tr}(G V_1G V_1)\), where \(G=K_0^{-1}\). In momentum space \(V_1(k+q,k)=-g(2k+q)_\mu T^aA_\mu^a(q)\); the two vertices therefore give a negative bubble, while \(V_2\) gives a positive seagull. Writing the quadratic effective action as \(\tfrac12 A\Pi A\), and using \(\operatorname{tr}_R(T^aT^b)=T(R)\delta^{ab}\), yields precisely \(\Pi=-g^2\mathcal I\) with the bubble-minus-twice-seagull tensor \(\mathcal I\) displayed next.</p>
+<p>Here is the pole calculation behind the parameter weight. Work in Euclidean signature and write \(\int_k=Q^{2\epsilon}\int d^{4-2\epsilon}k/(2\pi)^{4-2\epsilon}\). For external momentum \(q\), define the bubble-minus-twice-seagull tensor
+\[
+\mathcal I_{\mu\nu}^{ab}(q)=T(R)\delta^{ab}\left[\int_k\frac{(2k+q)_\mu(2k+q)_\nu}{k^2(k+q)^2}-2\delta_{\mu\nu}\int_k\frac1{k^2}\right],\qquad \Pi_{\mu\nu}^{ab}=-g^2\mathcal I_{\mu\nu}^{ab},
+\]
+Take nonzero Euclidean q, so the massless bubble has no infrared pole. The seagull is scaleless in dimensional regularization, but retain it in the Ward-identity combination before setting its standalone integral to zero. In the bubble set \(k=\ell-xq\), \(\Delta=x(1-x)q^2\). The numerator becomes \(4\ell_\mu\ell_\nu+(1-2x)^2q_\mu q_\nu\). Rotational invariance gives \(\int_\ell\ell_\mu\ell_\nu F(\ell^2)=\delta_{\mu\nu}\int_\ell\ell^2F/d\). The seagull cancels the \(q\)-independent power-counting term, leaving a transverse tensor; its logarithmic pole is
+\[
+\mathcal I_{\mu\nu}^{ab}(q)\big|_{\rm UV}=\frac{T(R)}{48\pi^2\epsilon}\delta^{ab}(q_\mu q_\nu-q^2\delta_{\mu\nu}),\qquad
+\Pi_{\mu\nu}^{ab}(q)\big|_{\rm UV}=-g^2\mathcal I_{\mu\nu}^{ab}\big|_{\rm UV}
+=\frac{g^2T(R)}{48\pi^2\epsilon}\delta^{ab}(q^2\delta_{\mu\nu}-q_\mu q_\nu).
+\]
+The tensor pole can be checked componentwise. With \(\Delta=x(1-x)q^2\),
+\[
+\left.\int_\ell\frac1{(\ell^2+\Delta)^2}\right|_{\rm pole}=\frac1{16\pi^2\epsilon},\qquad
+\left.\int_\ell\frac{\ell^2}{(\ell^2+\Delta)^2}\right|_{\rm pole}=-\frac{2\Delta}{16\pi^2\epsilon}.
+\]
+The \(q_\mu q_\nu\) term therefore contributes \(+\int_0^1(1-2x)^2dx=+1/3\), while \(4\ell_\mu\ell_\nu/d\) contributes \(-2\int_0^1x(1-x)dx=-1/3\) to \(q^2\delta_{\mu\nu}\). This explicitly gives the transverse tensor above. For nonzero Euclidean \(q\), the bubble has no infrared pole; the displayed seagull is scaleless in massless dimensional regularization and vanishes only after the Ward-identity combination is formed. Here A is the background gauge field in the determinant, so background gauge invariance supplies the Ward identity. The tree inverse propagator is \(q^2\delta_{\mu\nu}-q_\mu q_\nu\), so the loop pole is canceled by \(\delta Z_A=-g^2T(R)/(48\pi^2\epsilon)\). The Ward identity \(Z_gZ_A^{1/2}=1\) gives \(\beta_g^{(s)}=+g^3T(R)/(48\pi^2)=+g^3T(R)/(3\,16\pi^2)\), a screening contribution. This is the scalar loop weight compared with the Dirac result.</p>
+<p>The one-loop scalar polarization consists of the two three-point-vertex bubble and the four-point seagull. Their sum is transverse; the seagull cancels the non-transverse power-counting term. Feynman parametrization of the logarithmic pole leaves
+\[
+\int_0^1(1-2x)^2\,dx=\frac13.
+\tag{S01.4}
+\]
+With the complex-scalar loop sign, the beta-function contribution is \(+g^3T(R)/(3\,16\pi^2)\). The Dirac loop gives \(+4g^3T(R)/(3\,16\pi^2)\), from the corresponding spin trace and parameter weight \(8\int_0^1x(1-x)dx=4/3\). The ratio \(1/4\) reproduces the original statement. A real scalar has half the independent complex-scalar degrees of freedom, hence \(+g^3T(R)/(6\,16\pi^2)\), one-eighth of the Dirac term. These are screening contributions, opposite in sign to the pure gauge anti-screening term.</p>
+<p>Combining the pure-gauge and Dirac terms already derived in C62 with the scalar polarization just computed, for one complex fundamental and \(n_f\) Dirac fundamentals (\(T_F=1/2\)) gives
+\[
+\frac{dg}{dt}=-\frac{b_0g^3}{16\pi^2}+O(g^5),\qquad
+b_0=\frac{11}{3}N-\frac23n_f-\frac16.
+\tag{S01.5}
+\]
+The scalar term is \(-T_F/3=-1/6\) inside \(b_0\); equivalently it appears with positive sign in \(\beta(g)\). The restriction \(b_0>0\) is necessary for the gauge coupling to approach zero in the ultraviolet at this order.</p>
+<h2>3. Quartic beta function from regulated one-loop determinants</h2>
+<p>We derive the one-loop poles in \(d=4-2\epsilon\), with MS subtraction. Use nonexceptional Euclidean external momenta to separate UV from IR poles. Equivalently, in the constant-background determinant calculation, retain an independent infrared regulator and extract only the coefficient of the ultraviolet logarithm before removing it. Set \(\rho=\phi^\dagger\phi>0\), and rotate the scalar background by \(SU(N)\) to \(\phi=\sqrt\rho\,e_1\). This is a computational background choice, not a new physical assumption. In Landau gauge the \(\rho\)-dependent one-loop determinants are \(\frac12\sum_s\operatorname{Tr}\log(-\partial^2+m_s^2)+\frac32\sum_v\operatorname{Tr}\log(-\partial^2+M_v^2)\); the Faddeev–Popov ghosts are massless at \(\bar A=0\) and add no \(\rho^2\) pole. In \(d=4-2\epsilon\), a real boson contributes the local UV pole \(-m^4/(64\pi^2\epsilon)\), equivalently the renormalized logarithm \(m^4\log(m^2/Q^2)/(64\pi^2)\). The factors \(1/2\) for real scalar determinants and \(3/2\) for three vector polarizations are included below.</p>
+<h3>3.1 Scalar loops</h3>
+<p>In \(2N\) real components \(\chi\), the tree potential is \(V=\lambda(\chi^2)^2/4=\lambda\rho^2\). The real scalar Hessian has one radial eigenvalue \(m_r^2=6\lambda\rho\) and \(2N-1\) transverse eigenvalues \(m_t^2=2\lambda\rho\). Hence
+\[
+\sum_{\rm real\ scalars}m_s^4=
+\bigl[36+4(2N-1)\bigr]\lambda^2\rho^2
+=8(N+4)\lambda^2\rho^2.
+\tag{S01.6}
+\]
+A real bosonic determinant contributes \(\frac{m^4}{64\pi^2}\log(m^2/Q^2)\) to the one-loop potential, so its explicit \(Q\)-derivative is \(-m^4/(32\pi^2)\). The RG equation therefore yields the scalar-loop term \((16\pi^2)\beta_\lambda|_{\lambda^2}=\tfrac12\sum m_s^4/(\lambda^2\rho^2)\lambda^2=4(N+4)\lambda^2\). This includes the bubble symmetry factors through the determinant multiplicities and reproduces the \(O(2N)\) result for the chosen normalization.</p>
+<h3>3.2 Mixed gauge–scalar term</h3>
+<p>The wavefunction pole follows from the transverse exchange graph. In Landau gauge, its momentum-dependent numerator after the transverse projector removes the internal-momentum component at the gauge vertex is \(4[p^2-(p\cdot k)^2/k^2]\). The seagull graph is independent of external \(p\), so it contributes no \(p^2\) pole. The bubble integral is
+\[
+\Sigma(p)\big|_{p^2}=4C_Fg^2\int_k\frac{p^2-(p\cdot k)^2/k^2}{k^2(p-k)^2}\bigg|_{p^2\ {\rm pole}}.
+\]
+To isolate the UV logarithm, expand \(1/(p-k)^2=k^{-2}[1+2p\cdot k/k^2+O(p^2/k^2)]\). The numerator is already quadratic in \(p\), so only the first term contributes at order \(p^2\); the odd term averages to zero. Angular averaging gives \(\langle(p\cdot k)^2/k^2\rangle=p^2/d\), hence
+\[
+\Sigma(p)\big|_{p^2,{\rm UV}}=4C_Fg^2p^2\left(1-\frac1d\right)\int_k\frac1{(k^2)^2}=\frac{3C_Fg^2}{16\pi^2\epsilon}p^2+O(\epsilon^0).
+\]
+Evaluate the prefactor at \(d=4\) after extracting the simple pole. An independent IR regulator separates this UV pole from infrared singularities. Define the two-point kernel by \(\Gamma^{(2)}(p)=p^2+\delta Z_\phi p^2-\Sigma_{\rm loop}(p)\). The positive pole above is canceled by \(\delta Z_\phi=+3C_Fg^2/(16\pi^2\epsilon)\), so \(Z_\phi=1+3C_Fg^2/(16\pi^2\epsilon)+O(g^4)\) as in (S01.7); using \(Q\,dg/dQ=-\epsilon g+O(g^3)\) then gives the stated \(\gamma_\phi\).</p>
+<p>In Landau gauge, evaluate the scalar gauge-exchange self-energy with the transverse propagator \((\delta_{\mu\nu}-k_\mu k_\nu/k^2)/k^2\) and scalar vertex \(igT^a(p+p')_\mu\). The four-point seagull is momentum independent and does not alter the \(p^2\) pole. Feynman parametrization of the bubble yields the scalar wavefunction pole
+\[
+Z_\phi=1+\frac{3C_Fg^2}{16\pi^2\epsilon}+O(g^4),\qquad
+\gamma_\phi\equiv\frac12Q\frac{d}{dQ}\log Z_\phi
+=-\frac{3C_Fg^2}{16\pi^2}+O(g^4),
+\tag{S01.7}
+\]
+where the derivative is at fixed bare parameters and \(C_F=(N^2-1)/(2N)\). The sign in \(\gamma_\phi\) includes \(Q\,dg/dQ=-\epsilon g+O(g^3)\) in \(d=4-2\epsilon\). The RG equation for \(V=\lambda\rho^2\) contains \(\beta_\lambda-4\gamma_\phi\lambda\), because \(\phi\partial_\phi V=4V\). The explicit determinant pole has no mixed \(g^2\lambda\) term in this gauge; moving the field anomalous-dimension term gives
+\[
+(16\pi^2)\beta_\lambda|_{g^2\lambda}=-12C_Fg^2\lambda.
+\tag{S01.8}
+\]
+This calculation states the gauge and field-renormalization convention; the final one-loop beta coefficient is gauge independent.</p>
+<h3>3.3 Pure gauge contribution</h3>
+<p>The scalar background gives the real vector mass-squared matrix
+\[
+(M^2)_{ab}=g^2\,\phi^\dagger\{T^a,T^b\}\phi.
+\tag{S01.9}
+\]
+For a fundamental background, \(SU(N)\) breaks to \(SU(N-1)\). There are \(2(N-1)\) massive off-diagonal vectors with \(M^2=g^2\rho/2\), one massive diagonal vector with \(M^2=g^2\rho(N-1)/N\), and \(N^2-2N\) massless vectors. Thus
+\[
+\frac{\operatorname{tr}_{\rm adj}(M^2)^2}{g^4\rho^2}
+=\frac{N-1}{2}+\frac{(N-1)^2}{N^2}
+=\frac{(N-1)(N^2+2N-2)}{2N^2}\equiv K_N.
+\tag{S01.10}
+\]
+Three transverse vector polarizations contribute to the four-dimensional logarithmic determinant. The resulting coefficient is
+\[
+(16\pi^2)\beta_\lambda|_{g^4}=\frac32K_N g^4
+=\frac{3(N-1)(N^2+2N-2)}{4N^2}g^4.
+\tag{S01.11}
+\]
+This determinant is a regulated extraction of the local UV pole; massless unbroken vectors are treated with the separate IR regulator and contribute no \(\rho^2\) term.</p>
+<p>Combining scalar, mixed, and gauge terms gives, for this closed one-invariant model,
+\[
+(16\pi^2)\frac{d\lambda}{dt}
+=4(N+4)\lambda^2-12C_Fg^2\lambda+\frac32K_Ng^4
++O(\lambda^3,g^2\lambda^2,g^4\lambda,g^6).
+\tag{S01.12}
+\]
+The displayed monomials are the possible two-loop coupling orders in the quartic beta function; their coefficients are not calculated here. After \(\lambda=\Gamma g^2\) is substituted in the quotient rule, they produce \(g^4\) times a polynomial in \(\Gamma\) through cubic order. Fermions have no Yukawa coupling in this example, so they enter the quartic ratio flow at this order through \(b_0\) only.</p>
+<h2 id="flow">4. Reduction to Gross–Wilczek’s ratio flow</h2>
+<p>From (S01.5),
+\[
+\frac{d(g^2)}{dt}=-\frac{2b_0g^4}{16\pi^2}+O(g^6).
+\tag{S01.13}
+\]
+Set \(\Gamma=\lambda/g^2\), \(g^2>0\), and \(t=\log(Q/Q_0)\). The quotient rule gives
+\[
+\begin{aligned}
+\frac{d\Gamma}{dt}
+&=\frac{\beta_\lambda}{g^2}-\frac{\lambda}{g^4}\frac{d(g^2)}{dt}\\
+&=\frac{g^2}{16\pi^2}
+\left[4(N+4)\Gamma^2+(2b_0-12C_F)\Gamma+\frac32K_N\right]\\
+&\qquad+O(g^4\,\mathcal P_3(\Gamma)).
+\end{aligned}
+\tag{S01.14}
+\]
+Thus in the source's form \(d\Gamma/dt=g^2[A\Gamma^2+B\Gamma+C]+\cdots\), for this particular model and \(t=\log Q/Q_0\),
+\[
+A=\frac{4(N+4)}{16\pi^2},\qquad
+B=\frac{2b_0-12C_F}{16\pi^2},\qquad
+C=\frac{3K_N/2}{16\pi^2}.
+\tag{S01.15}
+\]
+These are not the unevaluated coefficients of the original letter for its unspecified scalar representations and possible additional quartic invariants.</p>
+<p>The quartic ansatz is closed here: a single commuting complex fundamental has only the invariant \((\phi^\dagger\phi)^2\), and gauge interactions preserve it. To see the invariant statement directly, let \(x,y\in\mathbb C^N\) be unit vectors. Extend each to an orthonormal basis, giving \(W\in U(N)\) with \(Wx=y\). Since \(N\ge2\), choose a unitary \(Q\) fixing \(y\) and acting on the nonzero-dimensional space \(y^\perp\) with determinant \((\det W)^{-1}\). Then \(QW\in SU(N)\) and \(QWx=y\), so \(SU(N)\) acts transitively on the unit sphere. Any invariant real homogeneous quartic is therefore constant, say \(c\), on that sphere; by homogeneity it equals \(c\|\phi\|^4=c(\phi^\dagger\phi)^2\) for every \(\phi\). For a general representation with several independent quartic invariants, \(\lambda\) is a vector of couplings; one scalar \(\Gamma\) and a single quadratic polynomial are insufficient. Yukawa couplings, scalar masses near thresholds, additional matter, and higher-loop terms also enlarge or alter the flow. This is the model-specific restriction required to make Eq. (S01.14) autonomous at one loop.</p>
+<h3>4.1 An explicit UV-stable example</h3>
+<p>Take \(SU(6)\), one complex fundamental scalar, and \(n_f=31\) massless fundamental Dirac fermions without Yukawa couplings. Then
+\[
+C_F=\frac{35}{12},\quad b_0=\frac76>0,\quad
+A_0=40,\quad B_0=-\frac{98}{3},\quad C_0=\frac{115}{24},
+\tag{S01.16}
+\]
+where \(A_0,B_0,C_0\) denote the numerators before the common \(16\pi^2\) factor. The discriminant is
+\[
+B_0^2-4A_0C_0=\frac{2704}{9}>0,\qquad
+\Gamma_-=\frac{23}{120},\quad \Gamma_+=\frac58.
+\tag{S01.17}
+\]
+All signs are verified from the derived coefficients, rather than assumed. The example satisfies the letter's sufficient one-loop sign conditions.</p>
+<p>Write \(P(\Gamma)=A_0\Gamma^2+B_0\Gamma+C_0=A_0(\Gamma-\Gamma_-)(\Gamma-\Gamma_+)\) and define the monotone flow parameter
+\[
+s(t)=\int_0^t\frac{g^2(u)}{16\pi^2}\,du
+=\frac{1}{2b_0}\log\!\left(1+\frac{2b_0g_0^2t}{16\pi^2}\right),
+\quad
+g^2(t)=\frac{g_0^2}{1+2b_0g_0^2t/(16\pi^2)}.
+\tag{S01.18}
+\]
+For \(b_0>0\), \(s(t)\to\infty\) and \(g^2(t)\to0^+\) as \(t\to\infty\). The reduced equation is \(d\Gamma/ds=P(\Gamma)\). If \(0<\Gamma(0)<\Gamma_+\), the vector field points toward \(\Gamma_-\) from either side; uniqueness prevents crossing the fixed point, so \(\Gamma(s)\to\Gamma_->0\) and \(\lambda(t)=\Gamma(t)g^2(t)\to0^+\). \(\Gamma_+\) is the upper separatrix: exactly there the ratio is fixed, below it the positive trajectory remains bounded, and above it the one-loop solution runs to strong coupling at finite \(s\). This last formal blow-up is not a physical singularity claim. If \(b_0\le0\), the stated UV limit \(g^2\to0\) does not follow from this one-loop equation, so the trajectory conclusion is inapplicable.</p>
+<figure><img src="../research/ch62-s01-flow.svg" alt="The derived quartic ratio polynomial has roots at 23 over 120 and 5 over 8. Flow arrows point right below the lower root, left between the roots, and right above the upper root."><figcaption>Normalized one-loop vector field \(P(\Gamma)=40\Gamma^2-(98/3)\Gamma+115/24\) for the derived \(SU(6)\), \(n_f=31\) example. Arrows show increasing \(s\), not a nonperturbative flow.</figcaption></figure>
+<h2 id="solutions">5. Worked checks</h2>
+<details open><summary>1. Recover the scalar-to-fermion screening ratio</summary><p><strong>Solution.</strong> For one complex scalar the Feynman-parameter weight is \(\int_0^1(1-2x)^2dx=1/3\); for one Dirac fermion it is \(8\int_0^1x(1-x)dx=4/3\). Both carry the same \(\operatorname{tr}_R(T^aT^b)\) and coupling factors, so the complex scalar contributes exactly one-quarter; a real scalar is half of a complex scalar and contributes one-eighth.</p></details>
+<details open><summary>2. Check the fundamental-vector mass trace</summary><p><strong>Solution.</strong> For \(N=2\), the three broken generators have \(M^2=g^2\rho/2\), so \(\operatorname{tr}(M^2)^2/(g^4\rho^2)=3/4\); (S01.10) gives \(K_2=3/4\). The quartic gauge coefficient is therefore \(9/8\), matching the direct \(SU(2)\) mass spectrum.</p></details>
+<details open><summary>3. Check the UV root condition</summary><p>For \(SU(6)\), \(n_f=31\), verify \(b_0=7/6\) and \(B_0^2-4A_0C_0=2704/9>0\). The roots are \(23/120\) and \(5/8\); choose any initial \(0<\Gamma_0<5/8\) and use \(d\Gamma/ds=A_0(\Gamma-\Gamma_-)(\Gamma-\Gamma_+)\) to show it tends to \(\Gamma_-\).</p><p><strong>Solution.</strong> \(A_0=40\), \(B_0=-98/3\), \(C_0=115/24\). The discriminant calculation and quadratic formula give the two displayed roots. On \((0,\Gamma_-)\), both factors are negative, so \(d\Gamma/ds>0\); on \((\Gamma_-,\Gamma_+)\) the factors have opposite signs, so \(d\Gamma/ds<0\). Uniqueness keeps the trajectory in its interval and monotone, forcing its limit to be the only fixed point in the closure, \(\Gamma_-\). Since \(b_0>0\), \(g^2\to0^+\), and thus \(\lambda=\Gamma g^2\to0^+\).</p></details>
+<h2>6. Boundaries of the result</h2>
+<ul>
+<li>At \(g=0\), \(\Gamma=\lambda/g^2\) is undefined. The decoupled scalar equation is \(d\lambda/dt=4(N+4)\lambda^2/(16\pi^2)\) at one loop; positive \(\lambda\) grows toward the UV. The Gaussian point \((g^2,\lambda)=(0,0)\) can only be approached along the correlated \(g^2>0,\Gamma=O(1)\) trajectories analyzed above.</li>
+<li>If \(A>0,C>0,B<0\) but \(B^2=4AC\), the two ratio roots coalesce; the sign changes and basin differ from the strict-discriminant case. If \(B^2<4AC\), there are no real fixed ratios. If \(C\le0\), or \(A\le0\), the positivity and stability conclusion in the source does not follow.</li>
+<li>For multiple quartic invariants the beta functions form a coupled system; positivity of a single ratio is not sufficient to show boundedness of the full scalar potential.</li>
+<li>A one-loop attractive ratio does not establish all-orders asymptotic safety or stability. Higher-loop corrections, thresholds, scalar mass terms, nonperturbative effects and the full bounded-from-below conditions need separate control.</li>
+</ul>
+<h2>Sources and limits</h2>
+<ol>
+<li>D. J. Gross and F. Wilczek, “Ultraviolet Behavior of Non-Abelian Gauge Theories,” <em>Physical Review Letters</em> 30 (1973), printed pp. 1343–1345. Original scan: <code>../reviews/ch62-terra-gross-wilczek-original.pdf</code>, SHA-256 <code>fc51fe7db8f9c9db4b39da7c97b022c3bbf84fa0e7bdfe2ac037dac25967da99</code>. Eq. (9), Eq. (10), Eq. (11), continuation and stability qualifications on printed pp. 1344–1345 were visually inspected for this supplement. Its short letter leaves \(A,B,C\) unspecified and points to forthcoming details.</li>
+<li>The scalar determinant and MS coefficients here are an independently derived modern specialization, not a transcription of the original authors' intermediate loop calculation.</li>
+</ol>
+<p class="small">For a general group representation, several quartic invariants, Yukawa couplings or real/complex field content, derive the complete coupled beta-function system afresh. Do not substitute this one-invariant example's coefficients.</p>
+
+<!-- CHAPTER-NAV:bottom:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, end"><a rel="prev" href="ch62.html">Previous · Chapter 62: Gross and Wilczek: asymptotic freedom</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-index" href="ch62.html">Parent: chapter 62</a><a class="chapter-nav-next" rel="next" href="ch62-s02.html">Next · 62S2. Matter representations and the one-loop coefficient</a></nav>
+<!-- CHAPTER-NAV:bottom:END -->
+</main>
+<script>
+(()=>{let saved=null;window.addEventListener('beforeprint',()=>{if(saved!==null)return;saved=Array.from(document.querySelectorAll('details'),d=>[d,d.open]);for(const [d] of saved)d.open=true;});window.addEventListener('afterprint',()=>{if(saved===null)return;for(const [d,wasOpen] of saved)d.open=wasOpen;saved=null;});})();
+</script>
+</body></html>

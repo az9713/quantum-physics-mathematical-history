@@ -1,0 +1,13 @@
+{
+  "sha256_at_checkpoint": "9dd33209c7d279e7d1a4f1c4c0261b40aef7dd685027dc2d70dff24db016f5c7",
+  "checks": {
+    "complex_retarded_integral_error": 1.1430445635548515e-15,
+    "two_creation_matrix_error": 4.163336342344337e-17,
+    "positive_complex_crosswalk_error": 8.881784197001252e-16,
+    "negative_complex_crosswalk_error": 2.220446049250313e-16,
+    "source_recurrence": "first ten cases exactly checked; induction in prose",
+    "angle_average": "exact numerical match in chosen example"
+  },
+  "code": "book/code/ch11-s02-check.py",
+  "status": "author checks, not independent proof"
+}

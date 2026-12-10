@@ -1,0 +1,159 @@
+{
+  "client_date": "2026-12-10",
+  "subagents_launched_or_assigned": 0,
+  "whole_book_complete": false,
+  "six_chapters_complete": false,
+  "bounded_main_review_checkpoint": {
+    "completed": 66,
+    "remaining": 6
+  },
+  "chapters": [
+    {
+      "chapter": 43,
+      "sha256": "6f2484266427a10279105280e2b6a538baa5472bcea5eb00fadacb4de9da84e7",
+      "completed_direct_work": [
+        "Massive integer-spin harmonic projection and positive physical quotient",
+        "Regularized Coulomb Fourier transform; original Bethe manuscript acknowledgment checked"
+      ],
+      "remaining_boundaries": [
+        "Original pair-production prefactor/normalization crosswalk remains unidentified",
+        "Final reader/print gate remains subject to its preserved resource-specific refusal"
+      ],
+      "whole_chapter_complete": false
+    },
+    {
+      "chapter": 44,
+      "sha256": "c4e67d09a45293ad8d4bfdacf3c09c170fbb237fa202a0e8522ca3b248867583",
+      "completed_direct_work": [
+        "Tomonaga-Schwinger integrability and finite ordering-independence proof",
+        "Unitary momentum-packet Jacobian and exclusion of a charge-order repair by that map"
+      ],
+      "remaining_boundaries": [
+        "Original Klein-Nishina charge-factor difference retained without an invented erratum",
+        "Final reader/print gate remains subject to its preserved resource-specific refusal"
+      ],
+      "whole_chapter_complete": false
+    },
+    {
+      "chapter": 46,
+      "sha256": "0575183f1e4cee494f02d474112ae615a637a622dd442d83c984d9c7d14fd1d3",
+      "completed_direct_work": [
+        "Regulated one-loop magnetic form factor, Clifford reduction and regulator limits derived",
+        "Regulator-domain lemma corrects an overly strong earlier source-error inference",
+        "Common-regulator Ward identity, zero-transfer derivative and correlated counterterms derived"
+      ],
+      "remaining_boundaries": [
+        "Complete original section5 tensor/notation crosswalk and page-image collation not completed",
+        "Gell-Mann-Low technical original remained inaccessible; no complete inspection claimed",
+        "Final reader/print gate remains subject to its preserved resource-specific refusal"
+      ],
+      "whole_chapter_complete": false
+    },
+    {
+      "chapter": 55,
+      "sha256": "384eea7574b422ae8444639999998d3473902fabed9e3568ac3b52cc3b4c1892",
+      "completed_direct_work": [
+        "Opposite-axial-charge determinant pairing and paired phase proved in the stated cutoff model",
+        "Index/nonzero-spectrum argument on the trivial torus supplied",
+        "Gap-equation cutoff tuning and nonuniform pole-expansion limit derived"
+      ],
+      "remaining_boundaries": [
+        "Original kinetic/pole convention remains unidentified",
+        "Unpaired phase and unregulated four-fermion continuum are not constructed",
+        "Final reader/print gate remains subject to its preserved resource-specific refusal"
+      ],
+      "whole_chapter_complete": false
+    },
+    {
+      "chapter": 60,
+      "sha256": "e085882c73396266c330bb458873ba62e683d7c8113940b10e9d0e5a8fae6fe9",
+      "completed_direct_work": [
+        "Unique renormalizable conjugate-doublet intertwiner derived",
+        "Original/modern charge, vector and vacuum conventions precisely delimited",
+        "Original p1266 contemporary acknowledgments and tentative renormalization statement checked"
+      ],
+      "remaining_boundaries": [
+        "Original compact Yukawa contraction remains unidentified with the modern alternative",
+        "Final reader/print gate remains subject to its preserved resource-specific refusal"
+      ],
+      "whole_chapter_complete": false
+    },
+    {
+      "chapter": 61,
+      "sha256": "32f75fb87e46e52180759a41bd867ade8e0ee55c879e9cc659da6d214d0feb37",
+      "completed_direct_work": [
+        "Causal numerical-kernel scaling and point-extension proof",
+        "Lorentz covariance correction by an explicit finite cocycle contraction",
+        "Linear insertions and ordinary-source cancellation with ghost signs",
+        "Graded Ward/Legendre signs and proper-insertion triangularity",
+        "Auxiliary/antighost compatibility, canonical transport and all-jet doublet reduction",
+        "Master consistency, conditional loop restoration and nonsingular parameter stability",
+        "Local comparison theorem for two causal prescriptions under its explicit axioms",
+        "Original-source reading coverage corrected from preserved complete reading records",
+        "Current desktop/mobile and actual A4 checks on Chapter61 and its proof volume"
+      ],
+      "remaining_boundaries": [
+        "B12 Minkowski causal construction and common source-normalization match not established",
+        "Localized-interaction to constant-coupling effective-action passage not established",
+        "Mass/parameter coefficient dependence has not been matched to the finite cohomology class",
+        "Full B12 all-orders restoration cannot be certified from the completed conditional algebra"
+      ],
+      "whole_chapter_complete": false
+    }
+  ],
+  "evidence": [
+    {
+      "file": "reviews/six-chapters-current-static-check.json",
+      "sha256": "dad36b4a91800e3c7b44fce2f2a77f24b0f2c1e0c56b767c0fa27313bfba787f"
+    },
+    {
+      "file": "reviews/root-reader-integration-current.json",
+      "sha256": "0ba9e43cdcc0b569bf09a27d9424dc56148e063c227c35a6cd624c98d9058b02"
+    },
+    {
+      "file": "reviews/ch61-direct-reader-check.json",
+      "sha256": "61db3348554f6d12d2b30b64ad6d017930e82a9c9bf049a0f273c0b1c7a33347"
+    },
+    {
+      "file": "reviews/root-six-chapter-exact-checks.json",
+      "sha256": "69c5026e0bf7ee64315199370e26bd8e45541393162752628028a907ce5e1cc7"
+    },
+    {
+      "file": "research/ch61-causal-proof-bindings.json",
+      "sha256": "b81d435a86ae4d69f1310f24c1e7a63f487abfca25f396fc33524d1a81dd2eb7"
+    },
+    {
+      "file": "research/ch61-canonical-root-check.json",
+      "sha256": "9600d0d953f44509f8fd45c056149602a08dbcdb08509aa897b826bddca35f19"
+    },
+    {
+      "file": "research/ch61-doublet-root-check.json",
+      "sha256": "1f2378c07c137b6ca215574bfd9ce581a1db043c14a7b04dadf17f5950af6d25"
+    },
+    {
+      "file": "research/ch61-causal-rank-root-check.json",
+      "sha256": "43487f6f032e036a609b3b86d8ac62144d82c6a127ccc686544a75a21d6aa712"
+    },
+    {
+      "file": "research/ch61-consistency-root-check.json",
+      "sha256": "bc8189d7ab5d783dcaa2bcdb1587e013d933a4a9880c7c93386dc0e5b4894a82"
+    },
+    {
+      "file": "research/ch46-magnetic-moment-root-check.json",
+      "sha256": "60483a960f37661db681b5b4aa00f6bfae03ce4fc88037e324e6ebe2f82f10cb"
+    },
+    {
+      "file": "research/ch46-ward-root-check.json",
+      "sha256": "cb5133861aa26a7fad00f9c654fb29020d3d0248295e102467dad3510cfdeafe"
+    },
+    {
+      "file": "research/ch55-phase-cutoff-root-check.json",
+      "sha256": "be8af7c68dce552cf92290a6a6e6b008982382d80fcf475defa500ec52bf0960"
+    },
+    {
+      "file": "reviews/ch61-combined-cohomology-s02-luna-check-results.json",
+      "sha256": "be9a62a3eff19c79e7673b141c5cc75ef302217cd692fe696072d16b4bc7cc6e"
+    }
+  ],
+  "boundary": "Exact tests corroborate the derivations; they are not a new independent-model review or proof of every analytic hypothesis."
+}

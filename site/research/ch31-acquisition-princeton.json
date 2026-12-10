@@ -1,0 +1,22 @@
+[
+  {
+    "id": "a1952",
+    "url": "https://kirkmcd.princeton.edu/examples/CM/anderson_pr_86_694_52.pdf",
+    "error": "HTTPSConnectionPool(host='kirkmcd.princeton.edu', port=443): Max retries exceeded with url: /examples/CM/anderson_pr_86_694_52.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))"
+  },
+  {
+    "id": "a1950",
+    "url": "https://kirkmcd.princeton.edu/examples/CM/anderson_pr_79_350_50.pdf",
+    "error": "HTTPSConnectionPool(host='kirkmcd.princeton.edu', port=443): Max retries exceeded with url: /examples/CM/anderson_pr_79_350_50.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))"
+  },
+  {
+    "id": "a1959",
+    "url": "https://kirkmcd.princeton.edu/examples/CM/anderson_pr_115_2_59.pdf",
+    "error": "HTTPSConnectionPool(host='kirkmcd.princeton.edu', port=443): Max retries exceeded with url: /examples/CM/anderson_pr_115_2_59.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))"
+  },
+  {
+    "id": "rvb1973",
+    "url": "https://kirkmcd.princeton.edu/examples/CM/anderson_mrb_8_153_73.pdf",
+    "error": "HTTPSConnectionPool(host='kirkmcd.princeton.edu', port=443): Max retries exceeded with url: /examples/CM/anderson_mrb_8_153_73.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))"
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "chapter": "C04",
+  "status": "full_first_draft_awaiting_independent_review",
+  "original_source": "Einstein1916/1917 radiation paper; local Englishscan printed63–77, allimages read",
+  "prerequisites": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "relativity_handling": "Required first-order Lorentz and field tensor input explicitly declared and derived in C04; full exact bridge C08 is optional cross-reference, not an assumed unproved prerequisite.",
+  "sections": [
+    "transition-problem",
+    "canonical-populations",
+    "coefficients",
+    "markov",
+    "kinematics",
+    "drag",
+    "fluctuations",
+    "diffusion",
+    "problems"
+  ],
+  "result_targets": [
+    "canonicalfreeenergy/KLidentity",
+    "weightedEinsteinrelationsandfrequencycondition",
+    "exacttwo-stateMarkovrelaxationandHtheorem",
+    "noinversionforisolatedtwolevelincoherentdriving",
+    "firstorderDoppler/aberration/density conversion",
+    "spectralderivativefrictionandPlanckcancellation",
+    "generalspontaneousrecoilsecondmomentcondition",
+    "directedrecoilunderpositiveradiationenergybound",
+    "controlledOUreconstructionandL1convergence",
+    "exactrelativisticabsorption/emissionrecoil"
+  ],
+  "physical_assumptions": [
+    "twoaveragedlevels/isotropicunpolarizedbath",
+    "canonicalentropyandweightprescription",
+    "incoherentmemorylessrateansatz",
+    "narrowline",
+    "temperature-independentcoefficientsinidealmodel",
+    "Lorentzcovarianceofintervalandclassicalfieldtensor",
+    "heavyatom/nonrelativisticmotion",
+    "smallkickdiffusionclosurewhereused",
+    "uncorrelatedeventdirectionsconditionalhistory",
+    "positivedirectedradiationenergydecompositionfordirectionalitystrengthening"
+  ],
+  "new_notation": {
+    "g_i": "positiveleveldegeneracy",
+    "Delta": "positiveinternalenergygap",
+    "A21": "spontaneousrate",
+    "B12,B21": "density-convention-specificstimulatedrates",
+    "rho": "ordinaryfrequencyenergydensity",
+    "pi": "stationarycanonicallevelprobabilities",
+    "q": "upperpopulationfraction",
+    "kappa": "totallevelrelaxationrate",
+    "D(p||pi)": "relativediscreteentropy",
+    "b": "v/c inlocalboostsection",
+    "R": "linearfrictioncoefficient kg/s",
+    "w": "stationaryabsorptionactivity pertime",
+    "p_gamma": "Delta/c kickscale",
+    "s_squared": "meansquaredspontaneousrecoil",
+    "D_p": "momentumdiffusioncoefficient",
+    "gamma": "R/M translationalrelaxationrate",
+    "delta": "gap/upperrestenergy"
+  },
+  "figure_generator": "../figures/ch04_figures.py",
+  "computed_output": "../code/ch04-results.json",
+  "history_status": "root_source_reading_only_independentreviewpending",
+  "math_status": "root_full_derivation_and_executedchecks_independentreviewpending"
+}

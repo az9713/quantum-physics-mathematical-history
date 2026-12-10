@@ -1,0 +1,25 @@
+# Sector bounds for converted Gaussian mean and covariance
+
+Work in an ordered Schwinger sector with aligned converter blocks as in `b12-converter-taylor-gain-work.md`; assume the positive-χ converted-flow identification and graph-polynomial/Jacobian hypotheses specified there. Let `M=s^L∏_(j<I)t_j^L(S_j)`, and let J(b) be the proper prefix indices where block b occurs. The independently checked tree and unicyclic formulas in `b12-unicyclic-converter-exponents-work.md` express the mean μ_e and covariance C_ef as normalized polynomial numerators divided by U, with U≥M.
+
+For a converter multi-index a define `h_b^mean(a,e)=max(0,ceil((a_b−1_(e∈b))/2))`. Every fixed χ derivative, and any fixed external-p derivative, satisfies
+
+`|∂_χ^a ∂_p^c μ_e| ≤ C_(a,c,K) ∏_(j<I) t_j^[Σ_(b:j∈J(b)) h_b^mean(a,e)]`
+
+uniformly for p in compact K and χ∈[0,1]^F. Indeed a surviving term of the tree numerator has χ_b exponent `2d_b(T)+1_(e∈b)`, so its tree defect is at least h_b^mean. The ordered-sector tree comparison supplies the displayed factors. Differentiating U^−1 cannot spoil them: splitting a_b into b_b derivatives on the numerator and c_b on the denominator gives `ceil(c_b/2)+max(0,ceil((b_b−1_e)/2))≥h_b^mean(a,e)`. Fixed p derivatives only change the linear cut-flow coefficient. For a=0 this gives a uniform bound on μ_e on K.
+
+For covariance choose one of its two line factors e,f and define `h_b^cov(a;e,f)=max(0,ceil((a_b+1_(e∈b)−1_(f∈b))/2))`. Then
+
+`|∂_χ^a C_ef| ≤ C_a α_e^(−1) ∏_(j<I) t_j^[Σ_(b:j∈J(b)) h_b^cov(a;e,f)]`.
+
+For each unicyclic R in the covariance numerator, remove e from its unique cycle to obtain a spanning tree T. The α monomial satisfies `∏_(g∉R)α_g = α_e^(−1)∏_(g∉T)α_g`, and `d_b(R)=d_b(T)−1_(e∈b)`. Thus its χ_b exponent is `2d_b(T)−1_(e∈b)+1_(f∈b)`. If a derivative of order a_b survives, `d_b(T)≥h_b^cov(a;e,f)`. The same denominator-splitting inequality gives the displayed bound, including χ=0 by polynomial continuation. One may interchange e,f and take the better of the two valid estimates; the 1/2 covariance normalization is absorbed into C_a.
+
+There is an additional useful factor when the removed cycle edge e is a bridge of a prefix. Let `B_e={j<I: e is a bridge of S_j}`. For every unicyclic term above, T=R\{e} omits e, so at each j∈B_e the prefix rank deficit of T is at least one **in addition to** the block defects: the prefix rank is its number of bridges plus the sum of its block ranks, and T contains at most all the other bridges. Thus the covariance bound can be sharpened by multiplying its right side by `∏_(j∈B_e)t_j`. Since `α_e^−1=s^−1∏_(j≥index(e))t_j^−1`, this factor cancels the inverse-edge ratio power at every prefix where e is a bridge. It leaves the powers at prefixes where e belongs to a loop-bearing block explicit. This is a combinatorial improvement of the individual covariance bound; it does not by itself assign all numerator powers to decorated blocks or prove the full forest estimate.
+
+Finite Wick expansion and Leibniz's rule now produce explicit termwise sector envelopes for every fixed polynomial numerator and every fixed converter derivative: distribute the derivatives among mean and covariance factors and multiply the displayed factors, including their explicit α_e^−1. This is a uniform estimate, but it is **not yet** the sharp decorated forest theorem. One must show that the explicit inverse edge scales and all derivative distributions are compensated by vertex degrees and Taylor orders in every prefix, including quotient coefficient insertions; cancellation between tensor components or momentum-conservation rearrangements may be needed. The forest-to-converter operator identity and non-aligned minimax induction remain separate prerequisites.
+
+For actual vertex-local momentum factors, the formal incidence model supplies additional boundary multipliers. If a factor at vertex v uses incident edge e, its converted argument is `(D_v/D_e)q_e`; the factor D_v/D_e contains one χ_b exactly when `v∈V(b)` and `e∉b`. For a single mean constituent there is at most one such explicit factor per block; for a single covariance constituent there are at most two. A product from a general vertex-polynomial monomial can have more. The following elementary rule gives a valid bound after these multipliers are included. If an already bounded factor F has χ_b derivative gain h_b(r), and it is multiplied by χ_b^ℓ with ℓ a nonnegative integer, then its r-th derivative has gain at least
+
+`min_(0≤z≤min(ℓ,r)) h_b(r−z)`,
+
+because Leibniz allocates z derivatives to the explicit monomial and all remaining monomial powers are bounded by one on [0,1]. The rule applies independently for each block and preserves all explicit inverse α factors and bridge improvements. For a mean or covariance factor use the corresponding h function above. This gives a finite, fully specified conservative bound for any chosen incidence representation of a vertex polynomial; it still does not prove that the resulting exponent is positive in every sector after all Wick and Taylor derivative allocations.

@@ -1,0 +1,111 @@
+{
+  "subject": "Marcel Grossmann",
+  "relationships": [
+    {
+      "person": "Albert Einstein",
+      "type": "classmate and documented friend; later scientific collaborators",
+      "direction": "mutual where evidenced; paper coauthorship is jointly attributed",
+      "claim_ids": [
+        "MG02",
+        "MG04",
+        "MG05",
+        "MG06",
+        "MG07",
+        "MG08",
+        "MG09"
+      ],
+      "evidence": [
+        "shared ETH section in Sauer's archival reconstruction",
+        "Einstein letter 14 April 1901 via Collected Papers",
+        "1913 original title-page and part headings",
+        "later correspondence summarized by Sauer"
+      ],
+      "limits": "Do not infer that Grossmann secured the patent job alone, originated Einstein's physics, or coauthored the 1913 physical section."
+    },
+    {
+      "person": "Jules Grossmann",
+      "type": "father of Marcel; recommended Einstein to patent-office director according to Einstein's 1901 letter and Sauer's reconstruction",
+      "direction": "Jules to Einstein via recommendation; Marcel is letter addressee and not the recommender",
+      "claim_ids": [
+        "MG05"
+      ],
+      "evidence": [
+        "Einstein to Marcel Grossmann, 14 April 1901, CPAE vol.1 doc.100",
+        "Sauer's notes on the recommendation"
+      ],
+      "limits": "Handwritten original not inspected; do not attribute Jules's action to Marcel."
+    },
+    {
+      "person": "Mileva Marić",
+      "type": "fellow student in the same Zurich section",
+      "direction": "cohort relationship only",
+      "claim_ids": [
+        "MG02"
+      ],
+      "evidence": [
+        "Sauer's reconstruction of ETH section VI A roster"
+      ],
+      "limits": "No private relationship or later influence inferred."
+    },
+    {
+      "person": "Wilhelm Fiedler",
+      "type": "teacher, doctoral adviser, employer and professorial predecessor",
+      "direction": "Fiedler taught/supervised Grossmann; Grossmann later succeeded him",
+      "claim_ids": [
+        "MG03"
+      ],
+      "evidence": [
+        "NDB and Sauer"
+      ],
+      "limits": "No separate personal relationship claim."
+    },
+    {
+      "person": "Hermann Minkowski and other ETH instructors",
+      "type": "lecture teachers whose notes Grossmann prepared",
+      "direction": "Grossmann prepared notes of their lectures",
+      "claim_ids": [
+        "MG04"
+      ],
+      "evidence": [
+        "ETH digital fonds catalogue"
+      ],
+      "limits": "Catalogue describes surviving notebooks; notebooks not all examined."
+    },
+    {
+      "person": "Henri Fehr and Rudolf Fueter",
+      "type": "co-founders of the Swiss Mathematical Society",
+      "direction": "joint founding",
+      "claim_ids": [
+        "MG10"
+      ],
+      "evidence": [
+        "HLS and NDB"
+      ],
+      "limits": "No private friendship inferred."
+    },
+    {
+      "person": "Heinrich Zangger",
+      "type": "physician and Einstein correspondent to whom Grossmann's symptoms were discussed",
+      "direction": "Zangger's opinion reported through correspondence as cited by Sauer",
+      "claim_ids": [
+        "MG13"
+      ],
+      "evidence": [
+        "Sauer, §2 and notes"
+      ],
+      "limits": "No medical diagnosis independently asserted."
+    },
+    {
+      "person": "Anna Keller / Anna Grossmann",
+      "type": "spouse",
+      "direction": "married in 1903",
+      "claim_ids": [
+        "MG12"
+      ],
+      "evidence": [
+        "HLS, NDB, Sauer"
+      ],
+      "limits": "No family life details inferred beyond sourced basic facts."
+    }
+  ]
+}

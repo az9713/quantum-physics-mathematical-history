@@ -1,0 +1,30 @@
+{
+  "author_only": true,
+  "independent_acceptance": "Not claimed",
+  "python": "3.13.5",
+  "sympy": "1.14.0",
+  "manuscript_sha256": "c335dfa5543f7f0560b3a1de449b0f28daf5e3462881ff2240936e9cdc472e52",
+  "vector_blocks_j_zero_through_five_in_half_steps": 30,
+  "exact_commutator_relations": 270,
+  "moments": [
+    {
+      "ell": 0,
+      "moment_factor": "64*n**4/((n - 2)**2*(n + 2)**2)",
+      "symbolic_residual": "0",
+      "domain": "n>2"
+    },
+    {
+      "ell": 1,
+      "moment_factor": "16*n**2/((n - 2)*(n + 2))",
+      "symbolic_residual": "0",
+      "domain": "n>2"
+    },
+    {
+      "ell": 2,
+      "moment_factor": "4*n**2/((n - 2)*(n + 2))",
+      "symbolic_residual": "0",
+      "domain": "n>2"
+    }
+  ],
+  "lyman_moment_residual": "0"
+}

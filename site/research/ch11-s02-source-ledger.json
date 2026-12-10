@@ -1,0 +1,52 @@
+{
+  "sources": [
+    {
+      "source": "KH",
+      "path": "sources/primary/source-access-wave5-kramers-heisenberg1925.pdf",
+      "sha256": "57343e59e254d374d4baed6174bfa4facb4448cbb4f39e6cdcf0af4cca303efc",
+      "actually_viewed": "all printed 681–708",
+      "boundary": "receipt conflict in original contents and first page"
+    },
+    {
+      "source": "Kuhn",
+      "path": "sources/primary/source-access-wave5-kuhn1925.pdf",
+      "sha256": "a63e884d316216385a89f2e5b1d0ec04107f019f6f33bf4b3508cdf72c032c77",
+      "actually_viewed": "all printed 408–412",
+      "boundary": "large-frequency input and low-n extrapolation"
+    },
+    {
+      "source": "Thomas",
+      "path": "sources/primary/source-access-wave5-naturwissenschaften1925-28.pdf",
+      "sha256": "de0ac04d4fde82695e14501ef9da5bdf2170e41ca388e999e8bc19c9aab9d9fc",
+      "actually_viewed": "printed 627 / PDF17",
+      "boundary": "preliminary sole-authored note"
+    },
+    {
+      "source": "Reiche–Thomas",
+      "path": "sources/primary/source-access-wave5-reiche-thomas1925.pdf",
+      "sha256": "65f4b1b7c07d92517b0e0a64b78c06e1eb1045f843b6d78fbb1537f8d5229fa9",
+      "actually_viewed": "all printed 510–525",
+      "boundary": "original joint paper and statistical weights"
+    }
+  ],
+  "missing_original": null,
+  "status": "author draft source pass; independent history review pending",
+  "missing_original_at_author_freeze": "Dirac 1927 dispersion A114 710–728",
+  "recovered_after_first_review": {
+    "source": "Dirac1927dispersion",
+    "printed_pages": "710–728",
+    "volume_url": "https://archive.org/details/dli.ernet.534484",
+    "extract": "research/history-ch44-luna-sources/history-ch44-luna-dirac-dispersion-original-pp710-728.pdf",
+    "extract_sha256": "9d4aedbdc9078449cbebd3392311ca19c3826c19a2085d8b8ee2f85844912739",
+    "one_based_volume_pdf_pages": [
+      775,
+      793
+    ],
+    "zero_based_indices": [
+      774,
+      792
+    ],
+    "source_reviewer_inspection": "all19originalpages",
+    "technical_status": "C44reconstructioninprogress; full phase/detector/normalization comparison not closed"
+  }
+}

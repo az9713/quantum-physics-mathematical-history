@@ -1,0 +1,5 @@
+# Planck 1916 complementary asymmetric-top sector: bounded independent review
+
+**PASS** for `book/research/corpus-planck-luna-1916-asymmetric-top-complementary-work.md`, SHA-256 `92168ab6d24b1c0a558a40717f62160884153675e6785ed26b1aa72f5e5e0e4a`, restricted to J>K>L, 2Ju−v>0>2Ku−v and α>0. I independently checked a<c<b, the positive gap definitions U,V and determinant C₀, the four β/γ sign sectors, the ε-kernel factor and the J-axis p normalization. The same factorization fixes p′ and (C7); an exact rational test of the ABC identity in this complementary region agreed. Source p.412 says the other sector is analogous but does not print these functions; the note correctly identifies (C1)–(C7) as its modern derivation rather than direct source transcription.
+
+This is a standalone-note verdict, not a chapter/reader review. The α<0 counterpart has equal measure; separatrix dynamics, degenerate inertia and endpoint limits remain outside the derivation, as does the physical occupancy question.

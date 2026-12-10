@@ -1,0 +1,67 @@
+{
+  "chapter": "40",
+  "notation": [
+    {
+      "symbol": "s, W",
+      "meaning": "invariant squared energy and positive square root; s=P·P, W=sqrt(s)"
+    },
+    {
+      "symbol": "p*, k*",
+      "meaning": "final and incoming CM momenta; equal only for elastic equal-mass scattering"
+    },
+    {
+      "symbol": "T_lab, E_pi",
+      "meaning": "incident pion kinetic and total lab energies; E_pi=m_pi+T_lab"
+    },
+    {
+      "symbol": "Omega",
+      "meaning": "effective collision volume prescribed externally by the Fermi statistical model"
+    },
+    {
+      "symbol": "Q, h, n_a, g_a",
+      "meaning": "kinetic energy above rest threshold, heavy-particle count, species multiplicity, internal degeneracy in statistical weight"
+    },
+    {
+      "symbol": "theta, vartheta",
+      "meaning": "dimensionless angle and thermal energy k_B T respectively; context distinguishes them"
+    },
+    {
+      "symbol": "f_s, f_+, f_-",
+      "meaning": "s-wave and p-wave J=3/2 and J=1/2 amplitudes in selected finite model"
+    },
+    {
+      "symbol": "eta, delta",
+      "meaning": "elasticity magnitude and real phase in c=eta exp(2 i delta)"
+    },
+    {
+      "symbol": "N, L",
+      "meaning": "number of movable chain masses and fixed-end interval count L=N+1"
+    },
+    {
+      "symbol": "q_j, p_j, r_j",
+      "meaning": "mass position, conjugate momentum, and bond strain q_(j+1)-q_j"
+    },
+    {
+      "symbol": "Q_k, P_k, omega_k",
+      "meaning": "orthonormal sine-mode coordinate, momentum, and harmonic frequency"
+    },
+    {
+      "symbol": "kappa, alpha, beta",
+      "meaning": "linear spring coefficient, cubic-potential coefficient, and optional quartic-potential coefficient"
+    },
+    {
+      "symbol": "R",
+      "meaning": "for chain trapping only, kappa/|alpha|; elsewhere explicitly defined in the equation context"
+    },
+    {
+      "symbol": "E_k/H_2",
+      "meaning": "mode k harmonic energy divided by total harmonic energy, sums to one for H_2>0; does not assign nonlinear interaction energy"
+    }
+  ],
+  "convention_warnings": [
+    "Natural units c=hbar=1 in particle sections; restore cross-section area with (hbar c)^2.",
+    "CM and laboratory rates share only the specified invariant incident-flux convention.",
+    "The historical FPU report's indexing/normalization is not silently identified with L=N+1 modern orthonormal modes.",
+    "The original source table quantities are total pion-hydrogen cross sections, not elastic partial-wave cross sections."
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "contribution": "C07-S01 / BOSE-O02",
+  "status": "author notation map; review pending",
+  "units": "Gaussian electrostatic units in derivations; h has units of action; ℏ=h/(2π).",
+  "notation": [
+    {
+      "symbol": "e",
+      "meaning": "Positive magnitude of electron charge; active electron charge is -e."
+    },
+    {
+      "symbol": "m_e",
+      "meaning": "Electron mass; fixed nucleus/core model unless reduced-mass refinement explicitly noted."
+    },
+    {
+      "symbol": "Z",
+      "meaning": "Nuclear charge in units of e; Z-1 inner electrons give leading residual monopole charge +e."
+    },
+    {
+      "symbol": "Z_c",
+      "meaning": "General residual central charge in units of e; Coulomb formulas replace e² by Z_c e²."
+    },
+    {
+      "symbol": "L_d",
+      "meaning": "Signed axial core dipole strength e Σ_s z_s, with orientation chosen nonnegative; Bose’s parameter L, not angular momentum."
+    },
+    {
+      "symbol": "D",
+      "meaning": "2m_e e L_d; angular separation parameter with dimensions of action squared."
+    },
+    {
+      "symbol": "E,W",
+      "meaning": "Total classical energy E=-W/2 and positive bound parameter W."
+    },
+    {
+      "symbol": "c_1,c_2",
+      "meaning": "Azimuthal momentum (action units) and angular separation constant (action-squared units). Choose c_1≥0 by axis orientation."
+    },
+    {
+      "symbol": "Jφ,Jθ,Jr",
+      "meaning": "Full cycle actions in azimuth, polar and radial coordinates."
+    },
+    {
+      "symbol": "x,P(x),x±,x₃",
+      "meaning": "cosθ; polar squared-momentum cubic; the two physical turning roots and the third cubic root."
+    },
+    {
+      "symbol": "r±",
+      "meaning": "Positive roots of Q(r)=0 for a noncolliding bound radial branch."
+    },
+    {
+      "symbol": "nφ,nθ,nr",
+      "meaning": "Nonnegative integers assigned by the historical action rule; correspond to Bose n₁,n₂,n₃ and are not asserted to be modern quantum numbers. Equations (7.S1.30–31) treat only the nondegenerate perturbative branch nφ>0, nθ>0."
+    },
+    {
+      "symbol": "α,δ",
+      "meaning": "Dimensionless dipole perturbation α=D²/(16ℏ⁴) and leading angular-label-dependent term shift δ; δ is not a measured quantum defect."
+    },
+    {
+      "symbol": "K(m), E(m), Π(n,m)",
+      "meaning": "Complete elliptic integrals in parameter convention, defined by their integral representations in equation 7.S1.16."
+    }
+  ]
+}

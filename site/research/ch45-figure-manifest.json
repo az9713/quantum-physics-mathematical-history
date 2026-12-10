@@ -1,0 +1,19 @@
+{
+  "chapter_sha256": "1b94cb8ed4143f3ef4527c1b1128533ae65ccdc48b08632693be1da897766bb0",
+  "figures": [
+    {
+      "id": "ch45-cpt-figure",
+      "type": "inline-svg",
+      "location": "chapters/ch45.html#cpt",
+      "purpose": "Visualize the common Jost wedge and complex-boost path used in §45.7.",
+      "geometry": "Equation tθ=cosθ t−i sinθ z; zθ=cosθ z−i sinθ t, 0≤θ≤π; z>|t| implies past-timelike imaginary part; transverse half-turn yields −ξ.",
+      "units": "Dimensionless schematic coordinates; no physical length scale claimed.",
+      "limitations": "Schematic path; equations in body define the exact domain. No data or quantitative proportions encoded.",
+      "validation": {
+        "rendered": "Chromium desktop and mobile",
+        "svg_text_clipping": "none; all text bounding boxes inside viewBox",
+        "screenshot": "research/ch45-cpt-figure.png"
+      }
+    }
+  ]
+}

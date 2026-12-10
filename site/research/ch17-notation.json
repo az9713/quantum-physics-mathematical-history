@@ -1,0 +1,15 @@
+{
+  "inner_product": "conjugate-linear first, linear second",
+  "U_mn": "<f_m,e_n>, old to new coefficients",
+  "A_V": "V A V inverse, domain V D(A)",
+  "Fourier": "(2pi hbar)^(-1/2) exp(-ipx/hbar), dx->dp",
+  "epsilon_source": "Jordan h/(2pi i)=-i hbar; distinct from positive Gaussian regulator epsilon",
+  "energy_channels": "sign counting sum and dE; eta_s=sqrt(m/abs(p)) psi_tilde(p_s)",
+  "mixed_measure": "Counting at separate b plus Lebesgue dx",
+  "probability": "State outcome measure distinct from arbitrary reference measure",
+  "units": "Physical x length, p momentum, E energy; figure coordinates dimensionless",
+  "oscillator_scale": "ell=sqrt(hbar/(m omega)) for the physical oscillator identification",
+  "source_spin": "rho_J=sigma_x/2, sigma_J=-sigma_y/2, tau_J=sigma_z/2; components measured in hbar",
+  "sinh_kinetic": "a=sqrt(1+y^2/ell^2); domain V_F H2(dx), not assumed flat H2(dy)",
+  "similarity_scale": "b*b=kappa I preserves all finite Hermitian matrices; b normalized unitary only if kappa=1"
+}

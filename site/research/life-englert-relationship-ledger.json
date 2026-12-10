@@ -1,0 +1,57 @@
+{
+  "edges": [
+    {
+      "from": "François Englert",
+      "to": "Robert Brout",
+      "type": "coauthorship",
+      "direction": "both",
+      "source_ids": [
+        "S05"
+      ],
+      "evidence": "Byline of original PRL paper, pp.321-323."
+    },
+    {
+      "from": "François Englert",
+      "to": "Robert Brout",
+      "type": "scientific collaboration",
+      "direction": "both",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S06"
+      ],
+      "evidence": "Englert retrospective, Nobel lecture, and colleague obituary; personal account retrospective."
+    },
+    {
+      "from": "François Englert",
+      "to": "Robert Brout",
+      "type": "friendship",
+      "direction": "both",
+      "source_ids": [
+        "S01",
+        "S06"
+      ],
+      "evidence": "Explicitly described by Englert in later first-person accounts; not inferred from coauthorship alone."
+    },
+    {
+      "from": "François Englert",
+      "to": "Yoichiro Nambu",
+      "type": "documented intellectual influence",
+      "direction": "Englert reports influence",
+      "source_ids": [
+        "S02"
+      ],
+      "evidence": "Nobel lecture retrospectively says Nambu's work inspired their field-theory direction."
+    },
+    {
+      "from": "François Englert",
+      "to": "Camille and Louise Jourdan; Yvonne Jourdan; priest Warnon",
+      "type": "documented wartime assistance",
+      "direction": "received assistance",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence": "Englert's retrospective names them as helpers; no independent contemporaneous corroboration consulted."
+    }
+  ]
+}

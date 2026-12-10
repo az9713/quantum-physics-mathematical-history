@@ -1,0 +1,49 @@
+{
+  "chapter": "C23",
+  "manuscript_sha256": "1916fe9056022c95cdcca570beb01a8dc10908443e60502372878d97b0c76011",
+  "inner_product": "Antilinear first, linear second",
+  "notation": [
+    {
+      "symbol": "lambda_k",
+      "meaning": "Schmidt weights",
+      "units": "dimensionless;positive,sum1"
+    },
+    {
+      "symbol": "s_plus,s_minus,L,d",
+      "meaning": "Gaussian collective standard deviations,reference length,separation",
+      "units": "length"
+    },
+    {
+      "symbol": "r",
+      "meaning": "s_plus=Lexp(r),s_minus=Lexp(-r)",
+      "units": "dimensionless"
+    },
+    {
+      "symbol": "X,C,P,D",
+      "meaning": "local/cross position and momentum covariances",
+      "units": "X,C length²;P,D momentum²"
+    },
+    {
+      "symbol": "nu,lambda",
+      "meaning": "setting-independent hidden-information measure and variable",
+      "units": "probability measure/model-dependent variable;distinct from Schmidt lambda_k"
+    },
+    {
+      "symbol": "a,b",
+      "meaning": "spin signs in Bell sections; continuous readout values locally named inGaussian section",
+      "units": "dimensionless signs versus declared continuous readout units"
+    },
+    {
+      "symbol": "gamma",
+      "meaning": "environment overlap",
+      "units": "dimensionless complex amplitude"
+    }
+  ],
+  "additional_conventions": {
+    "trace_norm": "Tr sqrt(T* T), without factor1/2; operational trace distance is half this quantity",
+    "Bell_outcomes": "Dimensionless signs ±1; physical spin equals hbar/2 times Pauli matrix",
+    "Fourier": "(2pi hbar)^(-1/2) exp(-ipx/hbar)",
+    "covariance_order": "x_A,p_A,x_B,p_B; real symmetrized covariance; hbar explicit",
+    "hidden_lambda": "Shared model information; distinct from indexed Schmidt weights lambda_k"
+  }
+}

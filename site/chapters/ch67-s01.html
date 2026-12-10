@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>67.S01 · Topology and the local index coefficient</title>
+<link rel="stylesheet" href="../book.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],tags:'ams'},svg:{fontCache:'global'}};</script>
+<script defer src="../vendor/mathjax-3.2.2-tex-mml-svg.js"></script>
+<style>
+@page{size:A4;margin:14mm}
+@media print{:root{color-scheme:light}html,body{background:#fff!important;color:#111!important;height:auto!important;min-height:0!important}main{margin:0!important;height:auto!important;min-height:0!important}figure,details{break-inside:avoid}}
+body{--chapter-number:"67.S01"}figure{margin:1.3rem 0}figure svg{display:block;width:100%;height:auto;max-width:760px;margin:auto}@media(max-width:500px){figure svg text{font-size:28px!important}}.equation{max-width:100%;overflow-x:auto;overflow-y:hidden}.table-scroll{max-width:100%;overflow-x:auto}
+</style>
+
+<!-- CHAPTER-NAV:head:BEGIN -->
+<link rel="stylesheet" href="../chapter-navigation.css">
+<!-- CHAPTER-NAV:head:END -->
+</head>
+<body><main>
+<!-- CHAPTER-NAV:top:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, beginning"><a rel="prev" href="ch67.html">Previous · Chapter 67: The strong CP problem and axions</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-index" href="ch67.html">Parent: chapter 67</a><a class="chapter-nav-next" rel="next" href="ch68.html">Next · Chapter 68: Dense quark matter and color superconductivity</a></nav>
+<!-- CHAPTER-NAV:top:END -->
+
+<div class="eyebrow">Part VIII · Modern fields · Chapter 67 supplement</div>
+<h1>Two proof bridges: winding and the local index coefficient</h1>
+<p class="lead">This supplement fills two proof gaps in Chapter 67. It derives the integer winding reduction for an \(SU(3)\) bundle and derives the flat-space Laplace-type heat-kernel coefficient used by the regulated chiral Jacobian. Every sign below uses the conventions restated here; the chapter’s physical-angle and axion conclusions retain their original conditional scope.</p>
+<nav><a href="../index.html">Book home</a><a href="ch67.html">Chapter 67</a><a href="#topology">Topology</a><a href="#kernel">Heat kernel</a><a href="#solutions">Solutions</a><a href="#limits">Inputs and limits</a></nav>
+
+<h2 id="conventions">67.S01.1 Conventions and exact claims</h2>
+<p>Work in oriented Euclidean four-space with a smooth \(SU(3)\) connection \(\mathcal A=-ig_sA^aT^a\), curvature \(\mathcal F=d\mathcal A+\mathcal A\wedge\mathcal A=-ig_sF^aT^a\), Hermitian generators satisfying \(\operatorname{tr}_{\mathbf3}(T^aT^b)=\delta^{ab}/2\), and \(\widetilde F_{\mu\nu}=\tfrac12\epsilon_{\mu\nu\rho\sigma}F_{\rho\sigma}\), \(\epsilon_{1234}=+1\). For a Laplace-type operator let \(D_\mu\) be a unitary connection, \(\Omega_{\mu\nu}=[D_\mu,D_\nu]\), \(E\) a smooth endomorphism, and \(P=-(D^2+E)\). The heat parameter \(s>0\) has dimension length squared.</p>
+<p>The two results proved here are conditional mathematical statements: (i) for a smooth bundle on \(S^4\), or a finite-action field on \(\mathbb R^4\) with the stated pure-gauge boundary behavior, the normalized charge \(Q=-\frac1{8\pi^2}\int\operatorname{tr}_{\mathbf3}(\mathcal F\wedge\mathcal F)\) is an integer; (ii) the local diagonal heat-kernel parametrix for \(P\) has the \(s^2\) coefficient displayed in (67.S01.11). This coefficient calculation is local and follows formally from the transport recursion. When the parametrix is identified with an actual global heat kernel, assume a semibounded self-adjoint realization with smooth coefficients and sufficient global bounds. The intended Dirac-square application uses the standard self-adjoint covariant Dirac realization on a compact manifold, or boundary/decay conditions that make the heat operator well-defined. Manifolds with boundary, singular fields, and boundary eta contributions are outside the coefficient calculation.</p>
+
+<h2 id="topology">67.S01.2 From the Chern–Simons boundary term to a winding map</h2>
+<p>On each contractible hemisphere of \(S^4\), the bundle is trivial. The northern and southern connection one-forms are related on the equatorial \(S^3\) by a transition function \(h:S^3\to SU(3)\). For any matrix-valued connection \(A\), set \(\mathrm{CS}(A)=\operatorname{tr}(A\wedge dA+\frac23A\wedge A\wedge A)\). Expanding the curvature gives</p>
+<div class="equation">\[
+\begin{aligned}
+d\,\mathrm{CS}(A)
+&=\operatorname{tr}\!\left(dA\wedge dA+\frac23\left(dA\wedge A^2-A\wedge dA\wedge A+A^2\wedge dA\right)\right)\\
+&=\operatorname{tr}\!\left(dA\wedge dA+2dA\wedge A^2\right)\\
+&=\operatorname{tr}\!\left((dA+A^2)\wedge(dA+A^2)\right)
+=\operatorname{tr}(F\wedge F).
+\end{aligned}
+\tag{67.S01.1}
+\]</div>
+<p>The exterior derivative is \(d(A\wedge dA)=dA\wedge dA\) and \(d(A^3)=dA\wedge A^2-A\wedge dA\wedge A+A^2\wedge dA\). Graded cyclicity makes the three cubic traces equal, producing the coefficient 2 in the next line. The last equality follows because \(\operatorname{tr}(A^4)=0\): cyclically moving the first one-form past the other three changes sign while leaving the trace unchanged.</p>
+<p>For the gauge convention \(A^h=h^{-1}Ah+h^{-1}dh\), put \(\omega=h^{-1}dh\), \(B=h^{-1}Ah\), and \(D=h^{-1}(dA)h\); wedges between forms are implicit in the next calculation. Then \(dB=D-\omega B-B\omega\) and \(d\omega=-\omega^2\). Expanding \(\mathrm{CS}(B+\omega)\), using \(\operatorname{tr}B^3=\operatorname{tr}A^3\), and grouping cyclically equivalent terms gives</p>
+<div class="equation">\[
+\begin{aligned}
+\mathrm{CS}(B+\omega)-\mathrm{CS}(A)
+&=\operatorname{tr}\left(\omega D-B\omega^2-\frac13\omega^3\right),\\
+d\operatorname{tr}(\omega B)
+&=\operatorname{tr}\left(-\omega D+B\omega^2\right).
+\end{aligned}
+\tag{67.S01.2a}
+\]</div>
+<p>For clarity, first expand relative to \(\mathrm{CS}(B)\). The mixed terms are \(\operatorname{tr}(\omega dB+2B^2\omega+B\omega^2-\omega^3/3)\); the pure transformed-connection difference is \(\mathrm{CS}(B)-\mathrm{CS}(A)=-2\operatorname{tr}(B^2\omega)\). Substitute \(dB=D-\omega B-B\omega\) and use graded cyclicity to obtain the first line of (67.S01.2a). For its second line, differentiate \(\omega B\): \(d(\omega B)=-\omega^2B-\omega dB=-\omega D+\omega B\omega\), and \(\operatorname{tr}(\omega B\omega)=\operatorname{tr}(B\omega^2)\). Finally \(\operatorname{tr}(\omega B)=\operatorname{tr}(dh\,h^{-1}\wedge A)\). Thus the displayed identity includes and checks the mixed exact-derivative term.</p>
+<div class="equation">\[
+\mathrm{CS}(A^h)-\mathrm{CS}(A)
+=-d\operatorname{tr}(dh\,h^{-1}\wedge A)
+-\frac13\operatorname{tr}(\omega^3).
+\tag{67.S01.2}
+\]</div>
+<p>Combining the two lines of (67.S01.2a) yields the full gauge-transformation identity (67.S01.2), including its mixed exact-derivative term; the special case \(A=0\) also checks the cubic sign. Integrate (67.S01.1) separately over the two hemispheres. Their equator orientations are opposite; the connection-dependent Chern–Simons terms cancel, the exact derivative integrates to zero on closed \(S^3\), and the result is</p>
+<div class="equation">\[
+Q=\pm\nu(h),\qquad
+\nu(h):=-\frac1{24\pi^2}\int_{S^3}\operatorname{tr}_{\mathbf3}(h^{-1}dh)^3.
+\tag{67.S01.3}
+\]</div>
+<p>The overall sign is fixed by the orientation of the equator and transition-map convention; integrality is independent of it.</p>
+
+<figure aria-labelledby="figcap">
+<svg viewBox="0 0 760 230" role="img" aria-labelledby="t d" xmlns="http://www.w3.org/2000/svg">
+<title id="t">Two hemispheres joined by an equatorial transition map</title>
+<desc id="d">Two coordinate patches cover a four-sphere. Their common three-sphere carries a transition function h into SU(3), whose winding equals the normalized curvature integral up to orientation.</desc>
+<rect width="760" height="230" rx="18" fill="#111923"/>
+<path d="M165 54 A105 70 0 0 0 165 194" fill="none" stroke="#63c7d7" stroke-width="5"/>
+<path d="M595 54 A105 70 0 0 1 595 194" fill="none" stroke="#c89be8" stroke-width="5"/>
+<ellipse cx="380" cy="124" rx="128" ry="43" fill="none" stroke="#e9edf3" stroke-width="3" stroke-dasharray="8 7"/>
+<text x="88" y="43" fill="#63c7d7" font-size="22" font-family="sans-serif">North patch</text>
+<text x="552" y="43" fill="#c89be8" font-size="22" font-family="sans-serif">South patch</text>
+<text x="329" y="119" fill="#fff" font-size="20" font-family="sans-serif">equator S³</text>
+<text x="311" y="153" fill="#fff" font-size="18" font-family="sans-serif">h : S³ → SU(3)</text>
+<path d="M223 124 H278" stroke="#e9edf3" stroke-width="2" marker-end="url(#a)"/>
+<path d="M537 124 H482" stroke="#e9edf3" stroke-width="2" marker-end="url(#a)"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="none" stroke="#e9edf3" stroke-width="1.5"/></marker></defs>
+<text x="222" y="215" fill="#bdc7d4" font-size="15" font-family="sans-serif">curvature integral ↔ winding</text>
+</svg>
+<figcaption id="figcap">The hemispheres are contractible trivializing patches; the equatorial map records their mismatch. Schematic only: the drawing is not a coordinate projection of \(S^4\).</figcaption>
+</figure>
+
+<h2 id="degree">67.S01.3 Why the normalized winding is integral</h2>
+<p>First compute the normalized form’s period on the identity map in the subgroup. \(SU(2)\) acts freely and transitively on unit vectors in \(\mathbb C^2\) by its defining representation, so \(SU(2)\cong S^3\). Write \(h^{-1}dh=i\sigma_a\omega^a/2\), where \(\sigma_a\) are Pauli matrices and \(\omega^a\) the left-invariant coframe. Since \(\operatorname{tr}(\sigma_a\sigma_b\sigma_c)=2i\epsilon_{abc}\), direct multiplication gives</p>
+<div class="equation">\[
+\operatorname{tr}_{\mathbf2}(h^{-1}dh)^3
+=\frac32\,\omega^1\wedge\omega^2\wedge\omega^3.
+\tag{67.S01.4}
+\]</div>
+<p>To normalize that form, write \(h=n_0I+i n_a\sigma_a\), with \(n_0^2+n_1^2+n_2^2+n_3^2=1\). Direct multiplication using \(\sigma_a\sigma_b=\delta_{ab}I+i\epsilon_{abc}\sigma_c\) gives \(h^{-1}dh=i\sigma_a\omega^a/2\), where \(\omega/2\) is an orthonormal coframe for the metric induced on the unit sphere in \(\mathbb R^4\). At \(h=I\), tangent vectors are \(i\sigma_a\,dn_a\); left multiplication by \(h^{-1}\) preserves the metric, so the same frame relation holds everywhere. Thus \(\omega^1\wedge\omega^2\wedge\omega^3\) is eight times the round volume form. Its integral in absolute value is \(8\operatorname{Vol}(S^3)=16\pi^2\): the four-dimensional Gaussian integral gives \(\pi^2=\int_{\mathbb R^4}e^{-r^2}d^4x=\operatorname{Vol}(S^3)\int_0^\infty r^3e^{-r^2}dr=\operatorname{Vol}(S^3)/2\). Together with (67.S01.4), the coefficient \(-1/(24\pi^2)\) therefore gives absolute period one on the identity map; choose the equator orientation so its sign is positive. For any smooth \(f:S^3\to S^3\), the degree theorem says \(\int f^*\alpha=(\deg f)\int\alpha\) for a top-degree form \(\alpha\), and \(\deg f\in\mathbb Z\). Its integer content follows by triangulating compatibly, replacing \(f\) by a homotopic simplicial map, and pushing forward the oriented fundamental 3-cycle: the target top-cycle group is generated by its fundamental cycle, so its coefficient is an integer. Integration of a closed top form depends only on that homology class. We need only this integer-period consequence, not the stronger assertion that degree classifies all homotopy classes of maps. Thus the normalized three-form on \(SU(2)\cong S^3\) integrates to an integer on every map.</p>
+<p>To transfer this period normalization to \(SU(3)\), define \(p:SU(3)\to S^5\subset\mathbb C^3\) by \(p(g)=ge_3\). The action is transitive: complete any unit vector to a unitary basis and adjust one phase to make determinant one. The stabilizer of \(e_3\) is \(\{\operatorname{diag}(U,1):U\in SU(2)\}\). Smooth local sections follow by Gram–Schmidt near any fixed unit vector, so this is a locally trivial bundle. We give the path-lifting step explicitly. At \(e_3\), write a tangent vector \(w=(w_1,w_2,i\alpha)\), where \(\alpha\in\mathbb R\). The matrix
+\[
+L(w)=\begin{pmatrix}-i\alpha/2&0&w_1\\0&-i\alpha/2&w_2\\-\bar w_1&-\bar w_2&i\alpha\end{pmatrix}
+\]
+is in \(\mathfrak{su}(3)\) and satisfies \(L(w)e_3=w\). At a general \(v\in S^5\), choose locally a smooth \(s(v)\in SU(3)\) with \(s(v)e_3=v\). The transported map \(L_v(w)=s(v)L(s(v)^{-1}w)s(v)^{-1}\) is a smooth right inverse \(T_vS^5\to\mathfrak{su}(3)\) to \(X\mapsto Xv\), since \(L_v(w)v=s(v)L(s(v)^{-1}w)e_3=w\). For a smooth base path \(v(t)\) and starting lift \(g(0)e_3=v(0)\), solve
+\[
+\dot g(t)=L_{v(t)}(\dot v(t))g(t).
+\]
+Since \(L_v(\dot v)\in\mathfrak{su}(3)\), this ODE preserves \(g(t)\in SU(3)\). Set \(u(t)=g(t)e_3\) and \(A(t)=L_{v(t)}(\dot v(t))\). The lift equation gives \(\dot u=A(t)u\), while the right-inverse identity gives \(\dot v=A(t)v\). Since \(u(0)=v(0)\), uniqueness for this linear ODE proves \(u(t)=v(t)\) throughout. A global smooth right inverse \(L_v\) is obtained from the local ones by a partition of unity, since right inverses form an affine space. Standard finite-dimensional ODE existence and parameter dependence then give the path lifts used next; compactness of \(SU(3)\) prevents finite-time escape.</p>
+<p>We need only one elementary Sard consequence. If a smooth map \(G:M^k\to S^5\) has compact domain of dimension \(k<5\), Sard’s theorem says its image has 5-dimensional measure zero; choose a point \(z\) outside that image. The complement \(S^5\setminus\{z\}\) is diffeomorphic to \(\mathbb R^5\), so contract there to a chosen base value \(b\) whenever \(b\ne z\), fixing \(b\). Continuous maps may first be made constant on a domain collar of their basepoint by a short-geodesic homotopy and then relatively smoothed with that collar fixed. Thus every based map \(S^3\to S^5\) and \(S^4\to S^5\) is based null-homotopic; in particular \(\pi_3(S^5)=\pi_4(S^5)=0\).</p>
+<p>For surjectivity of \(\pi_3(SU(2))\to\pi_3(SU(3))\), represent a class by a smooth based \(g:S^3\to SU(3)\). The smooth map \(pg:S^3\to S^5\) has rank at most three, so choose \(z\notin pg(S^3)\); since \(pg\) takes the basepoint to \(e_3\), \(z\ne e_3\). Contract \(pg\) in \(S^5\setminus\{z\}\cong\mathbb R^5\) to \(e_3\), fixing that value. Lift each path with the ODE above, starting at \(g(x)\). The lift stays fixed at the domain basepoint and ends in the fiber \(SU(2)\), so \(g\) is based homotopic to a map into \(SU(2)\).</p>
+<p>For injectivity, let a smooth based \(f:S^3\to SU(2)\) extend continuously to \(F:D^4\to SU(3)\). Use a radial collar \(S^3\times[0,\epsilon)\) of the boundary. Uniform continuity and compactness let \(\epsilon\) be small enough that \(F(y,r)\) lies in a uniform normal geodesic ball about the smooth boundary value \(f(y)\). Write \(F(y,r)=\exp_{f(y)}v(y,r)\). Choose a smooth radial cutoff \(\chi\) that is zero near \(r=0\) and one near \(r=\epsilon\); replace \(F\) on the collar by \(\exp_{f(y)}(\chi(r)v(y,r))\). The homotopy using the factor \(1-t+t\chi(r)\), \(0\le t\le1\), is fixed on the boundary and makes the map equal to \(f\) on a smaller collar. Now the extension is smooth near the boundary, so the standard relative smooth-approximation theorem, fixing that collar, yields a smooth extension still equal to \(f\) there. Its projection \(pF:D^4\to S^5\) is \(e_3\) on the whole boundary. Sard’s theorem applies because the domain has dimension four; choose \(z\notin pF(D^4)\), necessarily \(z\ne e_3\). Contract the image in \(S^5\setminus\{z\}\cong\mathbb R^5\) to \(e_3\). This gives a smooth base homotopy fixed on the entire boundary. Lift its paths starting from \(F(x)\) by the ODE; every boundary path is constant, so the lift remains \(f(y)\) there. At the endpoint the lifted disk lies in the fiber \(SU(2)\), proving that \(f\) was null-homotopic in \(SU(2)\). The inclusion is injective as well as surjective on \(\pi_3\).</p>
+<p>Consequently every \(h:S^3\to SU(3)\) is homotopic, in \(\pi_3\), to a map through the \(SU(2)\) fiber. The Cartan 3-form \(-\operatorname{tr}_{\mathbf3}(h^{-1}dh)^3/(24\pi^2)\) is closed by the Maurer–Cartan identity and cyclicity; its integral is homotopy invariant. On the embedded \(SU(2)\), the fundamental \(SU(3)\) trace restricts to the defining \(SU(2)\) trace, so (67.S01.4) fixes its period to one. Therefore \(\nu(h)\in\mathbb Z\), and (67.S01.3) proves the stated integrality of \(Q\).</p>
+<div class="notice"><strong>Explicit topology input.</strong> The integer degree theorem for maps \(S^3\to S^3\) is used in its standard homological form and explained by the fundamental-cycle argument above. The local trivialization, homotopy-lifting argument, nullity of \(\pi_3(S^5),\pi_4(S^5)\), and the exactness needed for \(SU(2)\to SU(3)\) are derived here.</div>
+
+<h2 id="kernel">67.S01.4 Heat-kernel transport recursion</h2>
+<p>Let \(H=D^2+E\), so \(e^{-sP}=e^{sH}\), and let \(K(s;x,y)\) solve \((\partial_s-H_x)K=0\) with delta-function initial data. In flat \(d\)-space use</p>
+<div class="equation">\[
+K(s;x,y)=(4\pi s)^{-d/2}e^{-|x-y|^2/(4s)}\sum_{n=0}^\infty s^n u_n(x,y).
+\tag{67.S01.5}
+\]</div>
+<p>Differentiate the Gaussian and collect equal powers of \(s\). Its \(s^{-2}\) and scalar \(s^{-1}\) pieces cancel; the remaining transport equations are</p>
+<div class="equation">\[
+\bigl(n+(x-y)^\mu D_\mu\bigr)u_n(x,y)=H_xu_{n-1}(x,y),\qquad n\ge1,
+\tag{67.S01.6}
+\]</div>
+<p>with \((x-y)^\mu D_\mu u_0=0\) and \(u_0(y,y)=I\). Thus \(u_0(x,y)\) is parallel transport on the straight segment from \(y\) to \(x\). Put \(z_t=y+t(x-y)\) and \(v_n=u_0^{-1}u_n\). Then \( (n+t\partial_t)v_n(t)=u_0(z_t,y)^{-1}(H u_{n-1})(z_t,y)\). Multiplying by \(t^{n-1}\), integrating from 0 to 1, and using regularity at \(t=0\) gives the recursion</p>
+<div class="equation">\[
+u_n(x,y)=u_0(x,y)\int_0^1dt\,t^{n-1}
+u_0(z_t,y)^{-1}(H_xu_{n-1})(z_t,y).
+\tag{67.S01.7}
+\]</div>
+<p>Every coefficient below follows from (67.S01.7) in a local gauge, rather than from a quoted coefficient table.</p>
+
+<h2 id="coefficient">67.S01.5 Deriving all three terms in \(u_2(x,x)\)</h2>
+<h3>The endomorphism-square term</h3>
+<p>Take a flat connection and constant \(E\). Then \(u_0=I\), \(u_1=E\), and (67.S01.7) at \(n=2\) gives \(u_2(x,x)=\int_0^1t\,E^2dt=E^2/2\).</p>
+<h3>The two-derivative term</h3>
+<p>Set \(\Omega=0\), but let \(E(x)\) vary. Equation (67.S01.7) first gives \(u_1(x,0)=\int_0^1 E(tx)dt\). Taylor expand:</p>
+<div class="equation">\[
+u_1(x,0)=E(0)+\frac12x^\mu\partial_\mu E(0)
++\frac16x^\mu x^\nu\partial_\mu\partial_\nu E(0)+O(|x|^3).
+\tag{67.S01.8}
+\]</div>
+<p>At the origin, \(D^2u_1=\partial^2u_1=\frac13\partial^2E\). The \(n=2\) recursion contributes one-half of \(Hu_1\) at coincidence, so the derivative term is \(D^2E/6\). The coefficient is covariant: repeating the same normal-gauge calculation at an arbitrary basepoint replaces ordinary derivatives by \(D_\mu\).</p>
+<h3>The curvature-square term</h3>
+<p>Choose radial gauge about \(y=0\), \(x^\mu A_\mu(x)=0\), and take \(E=0\) and a covariantly constant curvature near the basepoint. Differentiating the radial-gauge condition and integrating along the ray gives</p>
+<div class="equation">\[
+A_\mu(x)=\int_0^1dt\,t x^\nu\Omega_{\nu\mu}(tx)
+=\frac12x^\nu\Omega_{\nu\mu}(0),
+\tag{67.S01.9}
+\]</div>
+<p>Along a radial ray, \(d\Omega/dt=-[x^\rho A_\rho,\Omega]=0\), so the curvature is constant on that ray and the radial-gauge formula is exactly \(A_\mu(x)=x^\nu\Omega_{\nu\mu}(0)/2\). Also \(D_\rho\Omega=0\) implies \([\Omega_{\rho\sigma},\Omega_{\nu\mu}]=0\) by applying \([D_\rho,D_\sigma]\) to \(\Omega_{\nu\mu}\). Along each radial segment \(u_0(x,0)=I\), so \(D_\mu I=A_\mu\), and</p>
+<div class="equation">\[
+D^2I=\partial_\mu A_\mu+A_\mu A_\mu
+=\frac14x^\nu x^\rho\Omega_{\nu\mu}\Omega_{\rho\mu}.
+\tag{67.S01.10}
+\]</div>
+<p>The divergence of the linear radial-gauge term is zero by antisymmetry of \(\Omega_{\nu\mu}\). Substitution in the \(n=1\) recursion yields \(u_1(x,0)=\frac1{12}x^\nu x^\rho\Omega_{\nu\mu}\Omega_{\rho\mu}\). Applying the Laplacian at zero gives \(D^2u_1(0,0)=\Omega_{\mu\nu}\Omega_{\mu\nu}/6\); the \(n=2\) recursion supplies one-half, hence the coefficient is \(\Omega_{\mu\nu}\Omega_{\mu\nu}/12\).</p>
+<h3>Why these are all local terms at this order</h3>
+<p>Universality, gauge covariance and dimension fix the local, endomorphism-valued coefficient of \(s^2\) to be a linear combination of \(E^2\), \(D^2E\), and \(\Omega_{\mu\nu}\Omega_{\mu\nu}\): each has dimension four. A single \(E\) has dimension two and needs two derivatives; one \(\Omega\) has two uncontracted antisymmetric indices; \(D_\mu D_\nu\Omega_{\mu\nu}=\frac12[D_\mu,D_\nu]\Omega_{\mu\nu}=\frac12[\Omega_{\mu\nu},\Omega_{\mu\nu}]=0\). The scalar Laplacian and its recursion are invariant under coordinate reflections, so no epsilon-contracted pseudoscalar is allowed. The recursion composes endomorphisms and covariant derivatives but never closes an internal fiber index, excluding trace-only terms times the identity. No other covariant scalar can be formed at dimension four from \(E,\Omega\) and covariant derivatives. The coefficients are independent, fixed above on separate backgrounds. Thus</p>
+<div class="equation">\[
+\begin{aligned}
+K(s;x,x)&\sim(4\pi s)^{-d/2}
+\Bigl[I+sE\\
+&\quad+s^2\Bigl(\frac12E^2+\frac16D^2E\\
+&\qquad+\frac1{12}\Omega_{\mu\nu}\Omega_{\mu\nu}\Bigr)
++O(s^3)\Bigr].
+\end{aligned}
+\tag{67.S01.11}
+\]</div>
+<p>The flat-space statement is local: boundary terms in an integrated trace vanish for compact support or suitable decay, but the pointwise \(D^2E/6\) term is not silently dropped.</p>
+
+<h2 id="anomaly">67.S01.6 Apply the coefficient to the regulated chiral trace</h2>
+<p>Use the Euclidean conventions of Chapter 67: \((\not D)^2=D^2+E\), \(E=-\frac{ig_s}{2}\gamma_{\mu\nu}F^a_{\mu\nu}T^a\), \(\gamma_{\mu\nu}=\frac12[\gamma_\mu,\gamma_\nu]\), and \(\gamma_5=-\gamma_1\gamma_2\gamma_3\gamma_4\), hence \(\operatorname{tr}_s(\gamma_5\gamma_{\mu\nu}\gamma_{\rho\sigma})=-4\epsilon_{\mu\nu\rho\sigma}\). In the regulated local trace \(\operatorname{tr}_{s,c}[\gamma_5\langle x|e^{(\not D)^2/M^2}|x\rangle]\), the \(I\) term vanishes because \(\operatorname{tr}_s\gamma_5=0\); \(E\) and \(D^2E\) vanish because \(\operatorname{tr}_s(\gamma_5\gamma_{\mu\nu})=0\); and the \(\Omega^2\) term is a spin scalar, so its spin trace with \(\gamma_5\) is zero. Only \(E^2/2\) survives.</p>
+<p>Now use the generator trace and gamma trace explicitly:</p>
+<div class="equation">\[
+\begin{aligned}
+\operatorname{tr}_{s,c}\!\left(\gamma_5\frac{E^2}{2}\right)
+&=\frac12\left(-\frac{g_s^2}{4}\right)
+\left(-4\epsilon_{\mu\nu\rho\sigma}\right)
+F^a_{\mu\nu}F^b_{\rho\sigma}\frac{\delta^{ab}}2\\
+&=+\frac{g_s^2}{4}\epsilon_{\mu\nu\rho\sigma}
+F^a_{\mu\nu}F^a_{\rho\sigma}
+=+\frac{g_s^2}{2}F^a_{\mu\nu}\widetilde F^a_{\mu\nu}.
+\end{aligned}
+\tag{67.S01.12}
+\]</div>
+<p>The \(s^2\) coefficient multiplies \(M^4/(4\pi)^2\) at \(s=M^{-2}\). Therefore the finite large-\(M\) local limit is</p>
+<div class="equation">\[
+\lim_{M\to\infty}\operatorname{tr}_{s,c}\!\left[\gamma_5\langle x|e^{(\not D)^2/M^2}|x\rangle\right]
+=+\frac{g_s^2}{32\pi^2}F^a_{\mu\nu}\widetilde F^a_{\mu\nu}.
+\tag{67.S01.13}
+\]</div>
+<p>The sign is tied to the stated Euclidean \(\gamma_5\), orientation and \(E\) convention; changing one requires changing the corresponding Jacobian and \(\theta\)-shift signs together. This supplies the heat-kernel coefficient used in §67.3; it does not prove nonperturbative anomaly nonrenormalization or boundary-index terms absent from the assumptions.</p>
+
+<h2 id="solutions">67.S01.7 Worked checks</h2>
+<details><summary>Problem 1 — Check the unit period of the normalized three-form</summary><div class="solution"><p>From (67.S01.4), the absolute value of the integral on the identity \(SU(2)\cong S^3\) is \((3/2)(16\pi^2)=24\pi^2\). Therefore the normalized period has absolute value one; choose orientation so the identity has value \(+1\).</p></div></details>
+<details><summary>Problem 2 — Prove the vanishing \(\pi_k(S^5)=0\) for \(k=3,4\)</summary><div class="solution"><p>For a based map, first make it constant on a small domain collar of the basepoint by a short-geodesic homotopy to the basepoint value, then apply relative smooth approximation with that collar fixed and normalize the nearby nonzero vector. Sard’s theorem makes the smooth image measure zero when \(k<5\), so it misses a point. In the complement, which is \(\mathbb R^5\), contract the image to the basepoint value; this fixes the basepoint. Thus each map is based null-homotopic.</p></div></details>
+<details><summary>Problem 3 — Derive the \(D^2E/6\) coefficient</summary><div class="solution"><p>For \(\Omega=0\), (67.S01.7) gives \(u_1(x,0)=\int_0^1 E(tx)dt\). Expand through quadratic order: \(E(0)+x^\mu\partial_\mu E/2+x^\mu x^\nu\partial_\mu\partial_\nu E/6\). Applying \(\partial^2\) at zero gives \(2/6\,\partial^2E=\partial^2E/3\). The \(n=2\) recursion multiplies by \(\int_0^1t\,dt=1/2\), so \(u_2\) contains \(\partial^2E/6\); covariance restores \(D^2E/6\).</p></div></details>
+<details><summary>Problem 4 — Show why only \(E^2\) contributes to the chiral trace</summary><div class="solution"><p>In (67.S01.11), \(I\) and \(\Omega^2\) are spin scalars; \(\operatorname{tr}_s\gamma_5=0\). The matrices \(E\) and \(D^2E\) contain one antisymmetric gamma pair, whose trace with \(\gamma_5\) vanishes. \(E^2\) contains two pairs; with the convention \(\gamma_5=-\gamma_1\gamma_2\gamma_3\gamma_4\), the four-gamma trace is \(-4\epsilon_{\mu\nu\rho\sigma}\). Multiplying \(1/2\) from (E^2/2), \(-g_s^2/4\) from (E^2), \(-4\) from the gamma trace, and \(1/2\) from the generator trace gives \(+g_s^2/4\,\epsilon FF=+g_s^2/2 F\widetilde F\), before the heat-kernel factor \(1/(4\pi)^2\).</p></div></details>
+
+<h2 id="limits">67.S01.8 Inputs, sources, and limits</h2>
+<ul>
+<li>The heat-kernel recursion (67.S01.6)–(67.S01.7), all three coefficients in (67.S01.11), and the regulated gamma/color trace are derived in this supplement. No coefficient table is imported. Existence of the local asymptotic parametrix for smooth elliptic Laplace-type operators is a standard analytic input; the recursion and all coefficients at the order used here are derived.</li>
+<li>The sphere degree theorem is used in its usual homological definition; its integer fundamental-cycle content and the normalized integral are explained in §67.S01.3. Smooth approximation and Sard’s theorem are named standard analysis/topology inputs. The local bundle section and the homotopy-lifting steps needed for the \(SU(2)\to SU(3)\) \(\pi_3\) isomorphism are shown explicitly.</li>
+<li>The exact Chern–Simons gauge-transformation identity is independently checked against the displayed convention in K. Hori, <em>Chern-Simons functional</em>, lecture notes, PDF p.15 (<a href="https://member.ipmu.jp/kentaro.hori/Courses/EPP/pre_lec14.pdf#page=15">public PDF</a>, text read 9 Dec 2026). It is a secondary derivational cross-check, not a historical source and not a premise left in place of the expansion here.</li>
+<li>Primary axion-paper access and historical limits remain in <a href="../research/ch67-source-ledger.md">Chapter 67’s source ledger</a>. This supplement adds no claims about unseen Peccei–Quinn or Weinberg pages.</li>
+</ul>
+<p class="notice"><strong>Scope boundary.</strong> The topological integer result assumes smooth bundles and the specified finite-action/pure-gauge boundary. The index-density calculation assumes smooth flat-space coefficients, a gauge-covariant regulator, and no boundary contributions. It establishes the local one-loop Jacobian coefficient used by Chapter 67, not the full nonperturbative QCD vacuum energy, an all-orders theorem, or a UV-complete axion model.</p>
+<p>See the <a href="../research/ch67-s01-proof-ledger.md">proof ledger</a>, <a href="../research/ch67-s01-source-ledger.md">source ledger</a>, <a href="../research/ch67-s01-equation-ledger.md">equation ledger</a>, <a href="../research/ch67-s01-restart-checkpoint.md">checkpoint</a>, and <a href="../research/ch67-s01-check.py">executed coefficient checks</a>.</p>
+
+<!-- CHAPTER-NAV:bottom:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, end"><a rel="prev" href="ch67.html">Previous · Chapter 67: The strong CP problem and axions</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-index" href="ch67.html">Parent: chapter 67</a><a class="chapter-nav-next" rel="next" href="ch68.html">Next · Chapter 68: Dense quark matter and color superconductivity</a></nav>
+<!-- CHAPTER-NAV:bottom:END -->
+</main><script>(function(){let saved=null;const ds=()=>[...document.querySelectorAll('details')];window.addEventListener('beforeprint',()=>{if(saved!==null)return;saved=ds().map(d=>d.open);ds().forEach(d=>d.open=true)});window.addEventListener('afterprint',()=>{if(saved===null)return;ds().forEach((d,i)=>d.open=!!saved[i]);saved=null})})();</script></body></html>
+

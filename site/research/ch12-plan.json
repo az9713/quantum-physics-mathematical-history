@@ -1,0 +1,625 @@
+{
+  "chapter": "C12",
+  "title": "Born and Jordan: canonical mechanics becomes an algebra",
+  "manuscript": "book/chapters/ch12.html",
+  "date": "2026-12-09",
+  "ownership": "C12 manuscript, ch12-prefixed code/research/figures and unique source files only; shared files and other chapters preserved",
+  "status": {
+    "draft": "complete author manuscript frozen for different-model independent review",
+    "mathematical_proofs": "written at stated polynomial/domain scope; author checked; independent different-model review pending",
+    "computations": "2453 assertions passed in ch12_compute.py; exact finite word checks and finite numerical checks, not an independent proof audit",
+    "historical_sources": "two original German scans and specified documentary/secondary passages inspected; independent historical review pending",
+    "scientific_figures": "three generated SVGs, their raster previews, desktop opening/modes, mobile ordering/window screenshots inspected by author; 1440/390px DOM checks pass without page overflow; scientific independent review pending",
+    "acceptance": "pending independent review; no whole-book or independent certification claimed"
+  },
+  "governing_files": [
+    "EDITOR_DOMAIN.md",
+    "book/spec/book-spec.md",
+    "book/spec/house-style.md",
+    "book/spec/verification-protocol.md",
+    "book/plan/notation.md",
+    "book/plan/chapters.json",
+    "[local-home]/.agents/skills/rigorous-explainer/SKILL.md",
+    "[local-home]/.agents/skills/science-editor/SKILL.md"
+  ],
+  "prerequisites": [
+    {
+      "chapter": "C01",
+      "anchors": [
+        "canonical"
+      ],
+      "used": "accepted entire baseline read in preceding author work; geometric excitation law rederived locally for thermal moments"
+    },
+    {
+      "chapter": "C11",
+      "anchors": [
+        "transition-algebra",
+        "array-domain",
+        "diagonal-commutator",
+        "ladder-domain",
+        "harmonic-energy",
+        "formal-perturbation",
+        "phase-conventions"
+      ],
+      "used": "signed frequencies; finite-support invariant domain; diagonal-only sum-rule consequence; harmonic ladder; polynomial energy; formal perturbation conventions"
+    },
+    {
+      "chapter": "C07",
+      "used": "classical action motivation only; no unproved quantum spectral framework imported"
+    }
+  ],
+  "notation": [
+    {
+      "symbol": "Q,P",
+      "meaning": "position and momentum on a stated common invariant domain",
+      "units": "m; kg m s^-1",
+      "convention": "[Q,P]=+i hbar I"
+    },
+    {
+      "symbol": "W",
+      "meaning": "diagonal energy used to specify signed transition time dependence",
+      "units": "J",
+      "convention": "A_nm(t)=A_nm exp(+i(E_n-E_m)t/hbar)"
+    },
+    {
+      "symbol": "H*",
+      "meaning": "written free action polynomial before canonical quotient",
+      "boundary": "cyclic derivative depends on written free expression"
+    },
+    {
+      "symbol": "H",
+      "meaning": "conserved canonical polynomial generating commutator dynamics",
+      "boundary": "not identified with W without commutant/connectivity hypotheses"
+    },
+    {
+      "symbol": "C_X",
+      "meaning": "free cyclic word derivative: delete and rotate; not a Leibniz derivation"
+    },
+    {
+      "symbol": "partial_X",
+      "meaning": "ordinary scalar-shift/Leibniz derivative; descends to canonical algebra"
+    },
+    {
+      "symbol": "D,D_d",
+      "meaning": "finite-support sequence or finite-occupation common invariant domain; no self-adjoint closure claim"
+    },
+    {
+      "symbol": "J",
+      "meaning": "symplectic matrix in section12.11; angular generator with component index in section12.14",
+      "boundary": "local definitions distinguish contexts"
+    },
+    {
+      "symbol": "L_i",
+      "meaning": "standard orbital Q cross P; source M=P cross Q=-L",
+      "units": "action"
+    },
+    {
+      "symbol": "g,eta",
+      "meaning": "coupling inverse seconds squared; eta=g/omega0^2 dimensionless"
+    },
+    {
+      "symbol": "Gamma",
+      "meaning": "finite mode overlap for a spatial interval; 0<=Gamma<=I",
+      "units": "dimensionless"
+    },
+    {
+      "symbol": "epsilon,nbar",
+      "meaning": "mode excitation energy and thermal mean occupation",
+      "units": "J; dimensionless"
+    }
+  ],
+  "sources": [
+    {
+      "id": "BJ1925",
+      "authors": [
+        "Max Born",
+        "Pascual Jordan"
+      ],
+      "title": "Zur Quantenmechanik",
+      "publication": "Zeitschrift für Physik 34, 858–888 (1925)",
+      "doi": "10.1007/BF01328531",
+      "url": "https://doi.org/10.1007/BF01328531",
+      "local": "book/sources/primary/ch12_born_jordan1925_de.pdf",
+      "sha256": "ef65f74717d80e3aabf6d9793b350b8ab805fdbbe1e5644c4265212a98f22f98",
+      "text": "book/research/ch12_born_jordan1925_de.txt",
+      "edition": "original German 31-page scan, printed858–888",
+      "received": "1925-09-27, original first page",
+      "issue": "December1925 in modern publisher metadata; receipt not relabeled publication day",
+      "inspection": "extracted original text sections matrix calculus, symbolic differentiation, mechanics, energy, oscillator/phases, electromagnetic appendix; exact source image details listed below",
+      "page_images_actually_viewed": [
+        858,
+        864,
+        867,
+        869,
+        870,
+        874,
+        887
+      ],
+      "key_locations": {
+        "cyclic_derivative": "862–865 eqs14–23",
+        "fixed_frequency_variation": "869 eq34",
+        "diagonal_quantum_condition": "870 eq37",
+        "infinite_trace_warning": "870 including bounded-matrix footnote",
+        "full_CCR": "871 eq38 under867 nondegeneracy",
+        "block_energy": "873–874 eqs47–50",
+        "open_phase_question": "881–883",
+        "ordered_Poynting": "885–886 eqs94–96",
+        "dipole_limitations": "887–888 eqs105–108"
+      },
+      "qualification": "formal power series not promoted to convergence theorem; original full-CCR argument requires nondegenerate W; general explicit energy proof is block monomial"
+    },
+    {
+      "id": "BHJ1926",
+      "authors": [
+        "Max Born",
+        "Werner Heisenberg",
+        "Pascual Jordan"
+      ],
+      "title": "Zur Quantenmechanik. II.",
+      "publication": "Zeitschrift für Physik 35, 557–615 (1926)",
+      "doi": "10.1007/BF01379806",
+      "url": "https://doi.org/10.1007/BF01379806",
+      "local": "book/sources/primary/ch12_born_heisenberg_jordan1926_de.pdf",
+      "sha256": "e682adba4321d478d7ab931c8a0e4ed120d24fb44b4e80124584ba37f1eb1c46",
+      "text": "book/research/ch12_born_heisenberg_jordan1926_de.txt",
+      "edition": "original German 59-page scan, printed557–615",
+      "received": "1925-11-16, original first page",
+      "issue": "1926 volume; modern Springer metadata August1926, not used to infer an exact actual publication day",
+      "inspection": "original extracted passages introduction, two derivatives, canonical theory, perturbation/driving, multiDOF, degeneracy, Hermitian forms and continuum, angular structure and magnetic discussion, final field/string calculation",
+      "page_images_actually_viewed": [
+        557,
+        562,
+        565,
+        600,
+        610,
+        614,
+        615
+      ],
+      "key_locations": {
+        "two_derivatives": "561–563",
+        "similarity_conjecture": "565 eq17",
+        "new_cross_CCR": "573–574 eq3",
+        "virial": "576–577",
+        "unbounded_gap": "583 footnote and590 text",
+        "perturbation_third_order": "587–588 eqs19–21",
+        "degenerate_block_and_intensity_sum": "589–590 eqs24–25 and following",
+        "continuous_normalization": "591–595 eqs26–40",
+        "angular": "596–605",
+        "coupled_modes": "606",
+        "mode_statistics": "608–610",
+        "local_string_energy": "611–615 eqs41–55"
+      },
+      "qualification": "general unbounded spectral theorem not proved there; canonical similarities described as conjecturally most general; original continuum/string result not equated with C12 modern number-conserving model"
+    },
+    {
+      "id": "Born1924",
+      "authors": [
+        "Max Born"
+      ],
+      "title": "Über Quantenmechanik",
+      "publication": "Zeitschrift für Physik26,379–395(1924)",
+      "doi": "10.1007/BF01327341",
+      "inspection": "metadata and contemporary cross-citation distinction only; attempted Springer PDF acquisition returned non-PDF access page; no original derivation claimed here",
+      "obligation": "C11 dispersion supplement and later scattering corpus"
+    },
+    {
+      "id": "BJaperiodic1925",
+      "authors": [
+        "Max Born",
+        "Pascual Jordan"
+      ],
+      "title": "Zur Quantentheorie aperiodischer Vorgänge",
+      "publication": "Zeitschrift für Physik33,479–505(1925)",
+      "doi": "10.1007/BF01328329",
+      "inspection": "metadata and C11 original cross-citation distinction; attempted PDF acquisition returned non-PDF access page; not confused with September1925 ZurQM",
+      "obligation": "C11 dispersion supplement/later scattering; adjacent sequel byline not silently guessed"
+    },
+    {
+      "id": "Born1954",
+      "author": "Max Born",
+      "title": "The Statistical Interpretation of Quantum Mechanics",
+      "type": "Nobel lecture, retrospective first-person testimony",
+      "date": "1954-12-11",
+      "locations": "collectionpp259–260",
+      "original_url": "https://www.nobelprize.org/uploads/2018/06/born-lecture.pdf",
+      "inspected_text_url": "https://studylib.net/doc/18169762/max-born---nobel-lecture",
+      "inspection": "accessible transcription inspected; direct official PDF fetch403; official indexed passages corroborate Rosanes and collaboration; no local PDF or facsimile claimed",
+      "claims": [
+        "recollection of learning matrix algebra from Rosanes",
+        "recollection that diagonal agreement came before off-diagonal conjecture",
+        "credit to Jordan",
+        "reported excitement and regret, marked as his retrospective testimony",
+        "reported lost own correspondence; not all letters declared lost"
+      ]
+    },
+    {
+      "id": "Howard2013",
+      "author": "Don Howard",
+      "title": "Quantum Mechanics in Context: Pascual Jordan's1936 Anschauliche Quantentheorie",
+      "publication": "Research and Pedagogy, MPRL Studies2 chapter11(2013)",
+      "doi": "10.34663/9783945561249-12",
+      "url": "https://www.mprl-series.mpg.de/studies/2/12/",
+      "inspection": "sections11.1–11.2 text read",
+      "claims": [
+        "assistant work with Courant and Born",
+        "Rostock appointment",
+        "Nazi Party membership from1933 alongside advocacy of modern/Jewish physics",
+        "competing Nobel-exclusion explanations not treated as established causes"
+      ]
+    },
+    {
+      "id": "Weyl1927",
+      "author": "Hermann Weyl",
+      "title": "Quantenmechanik und Gruppentheorie",
+      "publication": "Zeitschrift für Physik46,1–46(1927)",
+      "doi": "10.1007/BF02055756",
+      "inspection": "metadata verified; original technical pages not inspected; distinct from1928 Gruppentheorie und Quantenmechanik book",
+      "use": "later original-publication trail; C12 comparison defines fully symmetric polynomial ordering locally and proves its result, no quotation/technical claim from uninspected original",
+      "obligation": "later Weyl Fourier/group theory corpus"
+    }
+  ],
+  "result_ledger": [
+    {
+      "id": "C12-R01",
+      "anchor": "cyclic-derivative",
+      "statement": "Finite trace first variation equals cyclic word gradient",
+      "category": "exact finite algebra theorem",
+      "source": "BJ1925pp862–864",
+      "domain": "finite matrices or words with one finite supported variation and locally finite factors",
+      "proof": "fully written"
+    },
+    {
+      "id": "C12-R02",
+      "anchor": "cyclic-euler",
+      "statement": "[P,C_PF]+[Q,C_QF]=0",
+      "category": "exact free-word theorem",
+      "source": "BJ1925eq23p864",
+      "proof": "fully written telescoping rotations"
+    },
+    {
+      "id": "C12-R03",
+      "anchor": "relative-action",
+      "statement": "Relative trace action with fixed finite supported variations yields cyclic Hamilton equations",
+      "category": "modern scoped reconstruction",
+      "domain": "C1 entries, finite-band background, finite polynomial, compact-time finite supported variations",
+      "boundary": "no absolute infinite trace action/CCR deduction",
+      "proof": "fully written finite trace and endpoint argument"
+    },
+    {
+      "id": "C12-R04",
+      "anchor": "full-commutator",
+      "statement": "cyclic dynamics+diagonal sum rule+nondegenerate energies imply fullCCR",
+      "category": "exact conditional theorem",
+      "source": "BJ1925pp867,870–871",
+      "proof": "fully written; explicit degenerate harmonic counterexample included"
+    },
+    {
+      "id": "C12-R05",
+      "anchor": "trace-obstruction",
+      "statement": "finiteNCCR impossible, cutoff boundary flux and oscillator defect",
+      "category": "exact finite theorem/domain explanation",
+      "proof": "fully written; finite matrix checks executed",
+      "boundary": "fixed-vector polynomial exactness not operator-norm convergence"
+    },
+    {
+      "id": "C12-R06",
+      "anchor": "bounded-obstruction",
+      "statement": "two bounded operators cannot have commutatorI",
+      "category": "modern exact conditional theorem",
+      "proof": "fully written factorial norm contradiction",
+      "boundary": "not attributed to1925"
+    },
+    {
+      "id": "C12-R07",
+      "anchor": "canonical-derivatives",
+      "statement": "ordinary scalar-shift derivatives descend toCCR quotient and equal generator commutators",
+      "category": "exact polynomial theorem",
+      "source": "BHJ1926pp561–563",
+      "proof": "fully written induction; cyclic derivative failure counterexample"
+    },
+    {
+      "id": "C12-R08",
+      "anchor": "ordered-basis",
+      "statement": "uniqueQ^aP^b normal form",
+      "category": "modern exact polynomial lemma",
+      "proof": "terminating reorder plus faithful polynomial differential representation/formal exponential",
+      "boundary": "not a normalizable-state construction"
+    },
+    {
+      "id": "C12-R09",
+      "anchor": "born-jordan-ordering",
+      "statement": "block-monomial BornJordan energy and equal endpoint averages",
+      "category": "exact polynomial theorem",
+      "source": "BJ1925p874eqs49–50; BHJ1926p562footnote",
+      "proof": "fully written two-way commutator expansion and dynamics"
+    },
+    {
+      "id": "C12-R10",
+      "anchor": "ordering-not-unique",
+      "statement": "B22−W22=−hbar²I/6",
+      "category": "exact locally defined ordering comparison",
+      "proof": "six words explicitly normal ordered",
+      "boundary": "CCR alone does not select quantization; no historical attribution of Weyl rule to1925"
+    },
+    {
+      "id": "C12-R11",
+      "anchor": "polynomial-extension",
+      "statement": "written cyclic polynomial flow has canonical polynomial energy unique up to scalar in abstract polynomial algebra",
+      "category": "modern constructive extension",
+      "proof": "normal form integration and mixed-derivative compatibility fully written",
+      "boundary": "depends on written freeH*; not representation irreducibility or infinite-series theorem"
+    },
+    {
+      "id": "C12-R12",
+      "anchor": "energy-frequency",
+      "statement": "energy conservation and frequency consistency with connected nondegenerate graph",
+      "category": "exact conditional theorem",
+      "source": "BJ1925pp871–875/BHJ1926pp563–564",
+      "proof": "commutant, stationarity, diagonalization via nondegenerateW, graph propagation; oscillator commutant separately proved",
+      "boundary": "disconnected copies allow independent constants"
+    },
+    {
+      "id": "C12-R13",
+      "anchor": "many-degrees",
+      "statement": "multiDOFCCR as new postulate; tensor ladder constructs it",
+      "category": "model plus exact construction",
+      "source": "BHJ1926pp572–576",
+      "proof": "all mode commutators checked on finite occupation vectors",
+      "boundary": "row/column local finiteness; no arbitrary enumeration uniform-band claim"
+    },
+    {
+      "id": "C12-R14",
+      "anchor": "virial",
+      "statement": "stationary2T=rU for homogeneous coordinate polynomial",
+      "category": "exact conditional theorem",
+      "source": "BHJ1926pp576–577",
+      "proof": "symmetric dilation derivative and monomial Euler identity",
+      "boundary": "Coulomb singular-domain extension deferred"
+    },
+    {
+      "id": "C12-R15",
+      "anchor": "canonical-transformations",
+      "statement": "real linear canonical iffMJM^T=J; invariant-domain similarity preserves algebra",
+      "category": "exact algebra theorem",
+      "source": "BHJ1926p565,574,576",
+      "proof": "bilinear commutator and product cancellation fully written",
+      "boundary": "general similarity not unitary; original most-general conjecture identified"
+    },
+    {
+      "id": "C12-R16",
+      "anchor": "nonlinear-shear",
+      "statement": "P→P+gradF(Q) is canonical and implemented by phase multiplication",
+      "category": "exact explicit model",
+      "domain": "C_c^infinity(R^d) withinL²; real polynomialF",
+      "proof": "cross commutators and direct differentiation",
+      "boundary": "does not claim exponential preserves finite oscillatorD"
+    },
+    {
+      "id": "C12-R17",
+      "anchor": "perturbative-transformations",
+      "statement": "formal canonical diagonalization gives first two perturbative energies; degenerateblock projection",
+      "category": "formal finite-order theorem",
+      "source": "BHJ1926pp565–568,587–589",
+      "proof": "exponential product through second order and block equation fully written",
+      "boundary": "no blanket convergence theorem"
+    },
+    {
+      "id": "C12-R18",
+      "anchor": "third-order",
+      "statement": "third energy coefficient forH0+lambdaV",
+      "category": "formal finite-order theorem",
+      "source": "BHJ1926p588eq21 restricted to noH2,H3",
+      "proof": "intermediate-normalization eigenvector recursion fully written",
+      "checks": "exact residual coefficients in4x4 Hermitian example"
+    },
+    {
+      "id": "C12-R19",
+      "anchor": "spectroscopic-stability",
+      "statement": "sum over unresolved finite degenerate channels basis independent",
+      "category": "exact finite theorem plus conditional intensity interpretation",
+      "source": "BHJ1926p590",
+      "proof": "explicit unitary coefficient contraction",
+      "boundary": "squared amplitude probability interpretation remains additional physics"
+    },
+    {
+      "id": "C12-R20",
+      "anchor": "coupled-modes",
+      "statement": "exact coupled oscillator frequencies/energies and first-excited degenerate split",
+      "category": "exact canonical model plus controlled Taylor comparison",
+      "source": "BHJ1926p606",
+      "proof": "orthogonal rotation and tensor ladder; localTaylor remainder justified",
+      "boundary": "strict stable interval; no representation uniqueness theorem"
+    },
+    {
+      "id": "C12-R21",
+      "anchor": "angular-momentum",
+      "statement": "orbital canonical angular algebra",
+      "category": "exact polynomial theorem",
+      "source": "BHJ1926pp596–598",
+      "proof": "component products fully expanded",
+      "boundary": "source angular sign convention translated"
+    },
+    {
+      "id": "C12-R22",
+      "anchor": "finite-angular-ladder",
+      "statement": "finite Hermitian angular algebra decomposes into j(j+1) ladders with2j integer",
+      "category": "exact finite representation theorem",
+      "source": "BHJ1926pp599–602",
+      "proof": "raising/lowering norms, top/bottom polynomial, complement decomposition",
+      "boundary": "not half-integer orbital interpretation or spin derivation"
+    },
+    {
+      "id": "C12-R23",
+      "anchor": "projection-selection",
+      "statement": "vector component projection rule delta_m=q",
+      "category": "exact matrix-entry theorem",
+      "source": "BHJ1926pp597–598",
+      "proof": "component commutator and eigenvalue difference",
+      "boundary": "full delta_j selection/reduced intensities assigned later explicitly"
+    },
+    {
+      "id": "C12-R24",
+      "anchor": "larmor",
+      "statement": "minimal coupling gives linearLz plus diamagneticB²; formal first-order precession",
+      "category": "model and formal weak-field approximation",
+      "source": "BHJ1926pp605–606",
+      "proof": "ordered expansion/sign calculation",
+      "boundary": "B²neglect not uniform over extendedstates; not anomalousZeeman solution"
+    },
+    {
+      "id": "C12-R25",
+      "anchor": "continuous-labels",
+      "statement": "bounded continuous kernels compose by integral and have transition phase; energy multiplication has no point eigenvectors",
+      "category": "modern exact bounded model",
+      "source_context": "BHJ1926pp590–595",
+      "proof": "CSnorm bounds, absoluteFubini, dominated differentiation, measurezero eigenvector argument",
+      "boundary": "not general spectral theorem or delta-normalization proof"
+    },
+    {
+      "id": "C12-R26",
+      "anchor": "matrix-electrodynamics",
+      "statement": "ordered symmetric Poynting conservation from matrix Maxwell",
+      "category": "exact conditional field identity",
+      "source": "BJ1925pp885–886eqs94–96",
+      "proof": "component divergence and product derivatives, SI coefficient conversion",
+      "boundary": "classical spatial coordinates, product domains; no radiation reaction"
+    },
+    {
+      "id": "C12-R27",
+      "anchor": "dipole-caveat",
+      "statement": "matrix dipole far-zone diagonal power includes bothup/down transitions",
+      "category": "conditional retarded-field model and limitation",
+      "source": "BJ1925pp887–888",
+      "proof": "angular integral and diagonal product fully written",
+      "boundary": "nonzero ground diagonal not spontaneousemission; total trace pair rearrangement cannot assign initial-state power"
+    },
+    {
+      "id": "C12-R28",
+      "anchor": "thermal-moments",
+      "statement": "geometric thermal number moments and exact finite quadratic observable variance",
+      "category": "exact finite-mode theorem",
+      "proof": "geometric derivatives, occupation pairing and single commutator fully written",
+      "boundary": "weighted sums converge; no unweighted trace cyclicity used"
+    },
+    {
+      "id": "C12-R29",
+      "anchor": "spatial-window",
+      "statement": "finite overlapGamma and exact window mean/variance",
+      "category": "exact narrow-band number-conserving model",
+      "proof": "explicit profiles, finite integral, matrixpair counting",
+      "boundary": "constant excitationenergy is narrowbandmodel; fullinstantaneousstringenergy different"
+    },
+    {
+      "id": "C12-R30",
+      "anchor": "window-limit",
+      "statement": "Fourier sum, controlled logarithmic boundary bound, Einstein-form variance in relative limit",
+      "category": "exact controlled limit within model",
+      "proof": "Abel-regulated logarithm, dominated convergence, summable majorant, tail/harmonic bounds",
+      "boundary": "fixed f>0,M→infinity; variance itself diverges; fixedM f→0 different limit"
+    },
+    {
+      "id": "C12-H01",
+      "anchor": "papers-and-people",
+      "statement": "authors, receipt dates, paper scopes and distinction from earlier aperiodic work",
+      "category": "historical claim",
+      "sources": [
+        "BJ1925p858–859",
+        "BHJ1926p557–560",
+        "C11originalcrosscitations"
+      ],
+      "independent_review": "pending"
+    },
+    {
+      "id": "C12-H02",
+      "anchor": "documentary-judgment",
+      "statement": "Born1954 recollections and Jordan scholarly life context",
+      "category": "identified retrospective testimony and secondary documentary history",
+      "sources": [
+        "Born1954pp259–260",
+        "Howard2013sections11.1–11.2"
+      ],
+      "boundary": "no invented dialogue, motives, Nobel-exclusion causal claim or private scene",
+      "independent_review": "pending"
+    }
+  ],
+  "later_obligations_requested_and_acknowledged": [
+    {
+      "target": "C14",
+      "original": "BHJ1926pp580–595",
+      "task": "general unbounded Hermitian/spectral framework; generalized continuous normalization, integrated states and kernel domains; mark original bounded-to-unbounded extrapolation",
+      "coordination": "stable C12 anchors and source details sent directly to C14 author"
+    },
+    {
+      "target": "B05 expandable angular bridge / C19; before first use",
+      "original": "BHJ1926pp602–605",
+      "task": "full vector j→jprime selection and reduced intensity formulas with required angular coupling proofs",
+      "coordination": "parent acknowledged explicit obligation; corrected earlier mistakenC20mapping; C15Stark/intensity may require earlierB05supplement"
+    },
+    {
+      "target": "C17",
+      "task": "DiracJordan general transformation/state theory, representation framework beyond explicit similarities and shear"
+    },
+    {
+      "target": "C29",
+      "original": "BHJ1926pp611–615eqs41–55",
+      "task": "full original local string-energy interference derivation, long-string/large-subinterval limits and sinc approximate identity, counter-rotating terms, zero-point cancellation and regulator; C12modernnumber-conserving window is not a replacement",
+      "coordination": "sent parent exactsource/pages, explicitmanuscriptboundary"
+    },
+    {
+      "target": "C29",
+      "original": "BJ1925pp887–888 and later matter-field papers",
+      "task": "actual atom-radiation coupling, vacuum/spontaneous direction and rates; trace pairing does not prove perstate power"
+    },
+    {
+      "target": "C11 root-owned dispersion supplement and later scattering",
+      "original": "Born1924 and BJJune1925aperiodic",
+      "task": "earlier corpus technical reconstruction and complete adjacent-sequel byline verification"
+    },
+    {
+      "target": "later Weyl corpus",
+      "original": "Weyl1927QuantenmechanikundGruppentheorie",
+      "task": "inspect original technical pages and develop group/Fourier quantization, separate from C12locallyprovedorderingexample"
+    }
+  ],
+  "figures": [
+    {
+      "id": "cutoff-figure",
+      "file": "book/figures/ch12-cutoff.svg",
+      "purpose": "exact finite oscillator commutator boundary and trace compensation",
+      "inputs": "N=4,8,16; a[n-1,n]=sqrt(n)",
+      "units": "dimensionless",
+      "author_preview_inspection": "passed, labels/geometry visually read"
+    },
+    {
+      "id": "modes-figure",
+      "file": "book/figures/ch12-modes.svg",
+      "purpose": "stable normal frequencies and firstexcited splitting vs firstordertangents",
+      "inputs": "eta∈[-0.96,0.96],501points",
+      "units": "omega/omega0 and E/(hbaromega0)",
+      "author_preview_inspection": "passed, labels/no overlap"
+    },
+    {
+      "id": "noise-figure",
+      "file": "book/figures/ch12-fluctuations.svg",
+      "purpose": "controlled spatial boundary correction and linear quantum fluctuation contribution",
+      "inputs": "f=.25,M=2^1..2^12; nbar=.01..10",
+      "units": "dimensionless ratio/variance scaled byepsilon²TrGamma²",
+      "author_preview_inspection": "passed; exactmodel vs classicalGaussian labeled"
+    }
+  ],
+  "documentary_images": {
+    "inserted": [],
+    "lead": "BJ1925firstpage858 or BHJ1926firstpage557 are real printedpublication images already inspected; their scans are accessible via source links",
+    "status": "no extra documentary facsimile inserted because a reusable reproduction basis was not verified for the supplied scans; publisher records point to permission service; no publicaccess=license inference",
+    "provenance": "local source masters supplied by parent; checksums above; page images rendered only as research inspection outputs, not presented as new reusable archive assets",
+    "private_letters": "none inserted or fabricated",
+    "pending": "separate life portraits and rights-cleared relevant archival images remain parent-owned corpus work"
+  },
+  "verification_files": [
+    "book/code/ch12_compute.py",
+    "book/research/ch12-computation-results.json",
+    "book/code/ch12_check.py",
+    "book/research/ch12-author-checks.json"
+  ],
+  "review_handoff": "freeze manuscript after author DOM/visual selfchecks; request different-model mathematical/source review; report exact hash andcounts; no self-declared independent verification"
+}

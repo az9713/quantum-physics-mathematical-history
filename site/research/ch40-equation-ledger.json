@@ -1,0 +1,61 @@
+{
+  "chapter": "40",
+  "equation_numbering": "AMS tags (40.1)-(40.49), in manuscript order. A duplicate-source scan is required after final editing.",
+  "equations": [
+    {
+      "range": "40.1-40.5",
+      "topic": "two-body mass shell; fixed-target invariant; n-pion threshold; energy boost; angular Jacobian",
+      "status": "exact under stated stable future mass-shell and fixed-energy assumptions; singular and endpoint domains stated"
+    },
+    {
+      "range": "40.6-40.10",
+      "topic": "periodic-box momentum counting; fixed-total-momentum quadratic density; massless relativistic shell measure; invariant phase-space recursion",
+      "status": "separate measures and normalization; nonrelativistic quadratic formula excludes massless particles"
+    },
+    {
+      "range": "40.11-40.25",
+      "topic": "Fermi effective-volume prescriptions; constrained heavy recoil factors; sums over multiplicity; Bose/Fermi thermal integrals; energy and pion-only temperature laws",
+      "status": "equations 20/32 accessed-text discrepancies explicitly separated; equilibrium and collision-volume choices are model assumptions"
+    },
+    {
+      "range": "40.26-40.40",
+      "topic": "Pauli algebra; finite s/p spin channels; projector model; differential/integrated amplitudes; unitary completion and optical identity; Breit-Wigner model; auxiliary finite-range p-wave threshold law",
+      "status": "selected finite model, not general relativistic S matrix. 40.39 matching quotient requires nonzero denominator; 40.40 excludes threshold L2 pole"
+    },
+    {
+      "range": "40.41",
+      "topic": "isospin charge-channel amplitudes from ladder-generated Clebsch-Gordan basis",
+      "status": "exact in equal-multiplet-mass and common-flux isospin-symmetry model"
+    },
+    {
+      "range": "40.42",
+      "topic": "detector forward expectation model",
+      "status": "measurement model template; no absent archival response matrix invented"
+    },
+    {
+      "range": "40.43-40.45",
+      "topic": "fixed-end cubic Hamiltonian and canonical orthonormal sine modes",
+      "status": "exact finite classical model; cubic potential unbounded below globally"
+    },
+    {
+      "range": "40.46-40.48",
+      "topic": "cubic/quartic mode equations; finite cubic coupling identity; first-order forced-mode response",
+      "status": "40.46 quartic term is only for separately augmented model; 40.48 has an O_T(alpha^2) remainder for fixed N,T under stated compact-ball and small-alpha hypotheses, not a long-time bound."
+    },
+    {
+      "range": "40.49",
+      "topic": "smaller cubic strain-barrier energy",
+      "status": "exact value kappa^3/(6 alpha^2), alpha nonzero; used in conditional trapping and recurrence theorem"
+    }
+  ],
+  "critical_domains": [
+    "Equations (40.1)-(40.2): incoming versus outgoing p* equality only in elastic equal-mass channel.",
+    "Equation (40.5): branch sum excludes stationary Jacobian point and zero laboratory momentum; accepted-bin integral includes full inverse preimage.",
+    "Equation (40.7): all masses positive, Q>0.",
+    "Equations (40.28)-(40.36): fixed-energy flux-normalized finite angular channel model; incoming k*>0; inclusive measure convention explicit.",
+    "Equation (40.39): bounded real measurable finite-range U, a>0, radial equality a.e., nonzero matching denominator.",
+    "Equation (40.40): u(a,0)+a u'(a,0) nonzero, else exterior B/r zero-energy L2 state and no k^3 claim.",
+    "Equations (40.49) and recurrence proof: alpha nonzero; initial bonds strictly inside R=kappa/|alpha|; E<kappa^3/(6 alpha^2); recurrence region uses 0<E<Ebar."
+  ],
+  "independent_review": "A fresh equation-by-equation review is required on final frozen author hash; prior comments concern evolving draft hashes only."
+}

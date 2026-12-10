@@ -1,0 +1,23 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.2.6",
+  "scipy": "1.16.0",
+  "model": "N=31, q_j=3sin(pi j/32), p=0, m=k=1, alpha=.25",
+  "time": 200.0,
+  "ref": "DOP853 rtol=2e-12 atol=2e-14; numerical reference not rigorous enclosure",
+  "ref_rhs_calls": 4214,
+  "dt": [
+    0.05,
+    0.025,
+    0.0125
+  ],
+  "state_l2_differences_vs_ref": [
+    0.00024351014356061696,
+    6.0874255928200914e-05,
+    1.5218362236725032e-05
+  ],
+  "consecutive_error_ratios": [
+    4.000215523748311,
+    4.0000530268164365
+  ]
+}

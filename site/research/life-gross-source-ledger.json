@@ -1,0 +1,173 @@
+{
+  "artifact": "David J. Gross life portrait source ledger",
+  "ledger_version": 1,
+  "status": "author draft; independent Terra review pending",
+  "reviewer_model_gate": "Different-model historical reviewer requested; not yet reviewed.",
+  "sources": [
+    {
+      "id": "lindau",
+      "citation": "Roberto Lalli, Research Profile — David Gross, Lindau Mediatheque.",
+      "url": "https://mediatheque.lindau-nobel.org/laureates/gross/research-profile",
+      "type": "scholarly retrospective",
+      "read_scope": "Full web article read, sections on family, education, Berkeley S-matrix, Harvard/Princeton, asymptotic freedom and QCD.",
+      "supports": "Birth date/place, parents' names and reported occupations/interests, four children, 1953 family move, Hebrew University/degree, Chew dissertation topic, intellectual transition and scientific narrative.",
+      "limits": "Retrospective article; no family civil records, transcript of interviews, or underlying archival notes reviewed. Not a contemporary source."
+    },
+    {
+      "id": "lindau_cv",
+      "citation": "Lindau Mediatheque, CV — David Gross; biographical prose adapted from NOBELS. Nobel Laureates photographed by Peter Badge (Wiley-VCH, 2008).",
+      "url": "https://www.mediatheque.lindau-nobel.org/laureates/gross/cv",
+      "type": "adapted biographical summary",
+      "read_scope": "Full page read; explicit attribution of text/image to 2008 book read.",
+      "supports": "Reported age-11 proofreading job and book title, along with summary education and work chronology.",
+      "limits": "Not a contemporaneous account; its underlying 2008 book was not inspected."
+    },
+    {
+      "id": "kitp",
+      "citation": "Kavli Institute for Theoretical Physics, David Gross biography and honors.",
+      "url": "https://www.kitp.ucsb.edu/about-us/people/permanent-members/gross",
+      "type": "current institutional biography",
+      "read_scope": "Full page read 9 December 2026.",
+      "supports": "Degrees and years, Harvard fellowship, Princeton appointments, KITP directorship and current affiliation; current honors and APS presidency.",
+      "limits": "Institutional summary; not a personal testimony. Current listed status checked on 9 December 2026."
+    },
+    {
+      "id": "ias",
+      "citation": "Institute for Advanced Study, David Gross scholar page, quoting Nobel Foundation biographical text (2004).",
+      "url": "https://www.ias.edu/scholars/david-gross",
+      "type": "institutional page quoting prize biography",
+      "read_scope": "Full page read; quote on post-QCD research and 1984 heterotic work read.",
+      "supports": "Difficulties achieving controllable analytic solution of QCD; later return to string theory; heterotic collaboration.",
+      "limits": "Underlying Nobel biographical page link was inaccessible in this review; quote accessed through IAS page. Does not support private-life claims."
+    },
+    {
+      "id": "aip",
+      "citation": "American Institute of Physics, oral-history catalogue record for David Gross, interviewer David Zierler, sessions 15 June, 8 and 29 July, 19 August and 8 September 2020.",
+      "url": "https://history.aip.org/history/catalog/icos/47486.html",
+      "type": "catalogue record only",
+      "read_scope": "Full catalogue description read.",
+      "supports": "Existence, interviewer, session dates, and stated subject coverage of the interview.",
+      "limits": "Transcript and audio were not accessed. Not cited as first-person evidence for specific episodes."
+    },
+    {
+      "id": "grosslecture",
+      "citation": "David J. Gross, The Discovery of Asymptotic Freedom and the Emergence of QCD, Nobel lecture, 8 December 2004.",
+      "url": "https://www.nobelprize.org/uploads/2024/10/gross-lecture-1.pdf",
+      "type": "first-person retrospective lecture",
+      "read_scope": "Full searchable lecture text read online; no page image personally inspected for this portrait.",
+      "supports": "Gross's retrospective of 1960s field culture, research sequence and community context.",
+      "limits": "Participant memory written more than thirty years after discovery; not treated as complete or neutral history."
+    },
+    {
+      "id": "prl-gw",
+      "citation": "David J. Gross and Frank Wilczek, Ultraviolet Behavior of Non-Abelian Gauge Theories, Physical Review Letters 30(26), 1343–1346 (1973), DOI 10.1103/PhysRevLett.30.1343.",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.30.1343",
+      "type": "original publication",
+      "read_scope": "Publisher metadata and searchable text of printed p. 1343 read; no page image visually inspected. Remaining pages not read for this portrait.",
+      "supports": "Byline, title, received date 27 April 1973, publication date 25 June 1973, abstract claim about ultraviolet behavior and Bjorken scaling.",
+      "limits": "Direct publisher PDF download returned HTTP 403; no local copy or visual page inspection. Technical derivation not reconstructed here."
+    },
+    {
+      "id": "prl-p",
+      "citation": "H. David Politzer, Reliable Perturbative Results for Strong Interactions?, Physical Review Letters 30(26), 1346–1349 (1973), DOI 10.1103/PhysRevLett.30.1346.",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.30.1346",
+      "type": "original independent paper",
+      "read_scope": "Publisher metadata and searchable first-page text read; no page image visually inspected.",
+      "supports": "Politzer byline and Harvard affiliation, receipt date 3 May 1973, independent paper and short abstract claim.",
+      "limits": "Direct publisher PDF download returned HTTP 403; no local copy or visual page inspection. Used only to establish a distinct contemporary publication; no collaboration inferred."
+    },
+    {
+      "id": "prd-gw1",
+      "citation": "David J. Gross and Frank Wilczek, Asymptotically Free Gauge Theories. I, Physical Review D 8, 3633–3652 (1973), DOI 10.1103/PhysRevD.8.3633.",
+      "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.8.3633",
+      "type": "original publication",
+      "read_scope": "APS metadata and abstract read.",
+      "supports": "Full publication title, coauthors, volume/page/year and broad stated scope.",
+      "limits": "Full article not read for this portrait."
+    },
+    {
+      "id": "prd-gw2",
+      "citation": "David J. Gross and Frank Wilczek, Asymptotically Free Gauge Theories. II, Physical Review D 9, 980–993 (1974), DOI 10.1103/PhysRevD.9.980.",
+      "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.9.980",
+      "type": "original publication",
+      "read_scope": "APS metadata and abstract read.",
+      "supports": "Installment title, coauthors, year and publication details.",
+      "limits": "Full article not read for this portrait."
+    },
+    {
+      "id": "heterotic",
+      "citation": "David J. Gross, Jeffrey A. Harvey, Emil Martinec, and Ryan Rohm, Heterotic String, Physical Review Letters 54(6), 502–505 (1985), DOI 10.1103/PhysRevLett.54.502.",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.54.502",
+      "type": "original publication",
+      "read_scope": "Publisher metadata and searchable text of printed p. 502 read; no page image visually inspected for this portrait.",
+      "supports": "Four-author byline, title, received 21 November 1984, publication date 11 February 1985 and abstracted construction/gauge groups.",
+      "limits": "Direct publisher PDF download returned HTTP 403; no local copy or visual page inspection. Technical details and later companion papers not examined here."
+    },
+    {
+      "id": "nobel",
+      "citation": "Nobel Foundation, 2004 Physics Prize award record.",
+      "url": "https://www.nobelprize.org/prizes/physics/2004/summary/",
+      "type": "official award record",
+      "read_scope": "Award rationale and laureate list read.",
+      "supports": "Joint award to Gross, Wilczek and Politzer for discovery of asymptotic freedom in strong interactions.",
+      "limits": "Award language is not a complete attribution history."
+    },
+    {
+      "id": "pollecture",
+      "citation": "H. David Politzer, The Dilemma of Attribution, Nobel lecture, 8 December 2004.",
+      "url": "https://www.politzer.caltech.edu/NOBEL_LECTURE.pdf",
+      "type": "first-person retrospective lecture",
+      "read_scope": "Full lecture searchable text read.",
+      "supports": "A laureate's explicit account of attribution and broader scientific community.",
+      "limits": "Participant retrospective; does not independently resolve every priority question."
+    },
+    {
+      "id": "head",
+      "citation": "Leadership Spotlight — Professor David Gross, The HEAD Foundation, interviewer Xiong Chi, 14 October 2017.",
+      "url": "https://digest.headfoundation.org/2017/10/14/leadership-spotlight-professor-david-gross/",
+      "type": "first-person interview",
+      "read_scope": "Full interview text read; family influence and research/work sections consulted.",
+      "supports": "Gross's retrospective account of dinner discussion, parents' intellectual influence and his father's encouragement.",
+      "limits": "Interview occurred decades after childhood; claims are his recollections, not contemporaneous records."
+    },
+    {
+      "id": "aps",
+      "citation": "American Physical Society, PRL 50-year milestone page: asymptotic freedom.",
+      "url": "https://journals.aps.org/prl/50years/milestones",
+      "type": "institutional retrospective",
+      "read_scope": "Relevant passage read.",
+      "supports": "Separate Princeton and Harvard locations, Wilczek as Gross's graduate student, prize context.",
+      "limits": "Later retrospective; original paper records control bibliographic claims."
+    }
+  ],
+  "unresolved_conflicts": [
+    {
+      "topic": "Princeton professor promotion",
+      "accounts": [
+        {
+          "source": "kitp",
+          "claim": "Professor in 1973"
+        },
+        {
+          "source": "lindau_cv",
+          "claim": "Professor in 1971"
+        }
+      ],
+      "treatment": "Portrait preserves both dates; no appointment record consulted."
+    },
+    {
+      "topic": "KITP director start",
+      "accounts": [
+        {
+          "source": "kitp",
+          "claim": "Director 1997–2012"
+        },
+        {
+          "source": "lindau_cv",
+          "claim": "Director 1996–2012"
+        }
+      ],
+      "treatment": "Narrative uses current KITP chronology and flags the one-year disagreement; no appointment record consulted."
+    }
+  ]
+}

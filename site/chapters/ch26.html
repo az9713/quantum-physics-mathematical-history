@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>26. Born–Oppenheimer: electrons, nuclei and molecular geometry</title><link rel="stylesheet" href="../book.css">
+<style>@media print{body[data-chapter="26"] mjx-container:not([display="true"]){overflow:visible;max-width:none}}</style>
+<script>window.MathJax={loader:{load:['[tex]/boldsymbol']},tex:{packages:{'[+]':['boldsymbol']},inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],tags:'ams'},svg:{fontCache:'global'}};</script><script defer src="../vendor/mathjax-3.2.2-tex-mml-svg.js"></script>
+<!-- CHAPTER-NAV:head:BEGIN -->
+<link rel="stylesheet" href="../chapter-navigation.css">
+<!-- CHAPTER-NAV:head:END -->
+</head><body data-chapter="26"><main>
+<!-- CHAPTER-NAV:top:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, beginning"><a rel="prev" href="ch25.html">Previous · Chapter 25: Born&#x27;s crystals: quantum lattice dynamics</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-next" rel="next" href="ch27.html">Next · Chapter 27: The statistical atom and a semiclassical limit</a></nav>
+<!-- CHAPTER-NAV:top:END -->
+
+<div class="eyebrow">Part III · Quantum molecules · Chapter 26</div>
+<h1>Born–Oppenheimer: electrons, nuclei and molecular geometry</h1>
+<p class="lead">An electronic transition can produce a band containing many vibrational and rotational lines. A useful molecular theory must explain their different energy scales and their intensities. The large nuclear mass supplies a small parameter, but it does not make the electronic wave independent of nuclear position. Its derivatives produce both transitions between electronic states and a geometry that survives within one state.</p>
+<nav><a href="../index.html">Book home</a><a href="../plan.html">Dependencies</a><a href="#contents">Contents</a><a href="#sources">Sources</a></nav>
+<p class="small" id="review-status">Author draft. Source, analytic, numerical, visual and independent-review statuses are separate in the <a href="../research/ch26-ledger.json">chapter ledger</a>. The finite-model error bound proved here is not a uniform error theorem for every Coulomb molecule.</p>
+<div class="toc" id="contents"><strong>Contents</strong><ol>
+<li><a href="#documents">The joint paper and its actual program</a></li><li><a href="#model">A molecular Hamiltonian and its domains</a></li><li><a href="#coupled">Exact coupled electronic channels</a></li><li><a href="#regularity">What a spectral gap buys</a></li><li><a href="#geometry">Projection, connection and geometric potential</a></li><li><a href="#fourth-root">The original fourth-root expansion</a></li><li><a href="#hierarchy">Solvability through fourth order</a></li><li><a href="#diatomic">A normalized diatomic calculation</a></li><li><a href="#anharmonic">Fourth-order vibrational corrections</a></li><li><a href="#rotation">Electronic angular motion in the rotor equation</a></li><li><a href="#intensity">Franck–Condon amplitudes</a></li><li><a href="#centrifugal">The alternative rotating equilibrium</a></li><li><a href="#controlled">A controlled molecular grid approximation</a></li><li><a href="#crossing">An avoided crossing solved explicitly</a></li><li><a href="#phase">A conical intersection and a molecular phase</a></li><li><a href="#limits">Limits and vocabulary</a></li><li><a href="#problems">Problems with complete solutions</a></li><li><a href="#sources">Original-publication trail</a></li>
+</ol></div>
+
+<h2 id="documents">26.1 The joint paper and its actual program</h2>
+<p>Max Born and Robert Oppenheimer's “Zur Quantentheorie der Molekeln” treats electronic, vibrational and rotational terms as successive parts of one expansion. The paper records receipt on 25 August 1927. Its opening names Born and Heisenberg's 1924 molecular treatment as an older-quantum precursor and explains why a different expansion parameter is necessary. It also acknowledges Pascual Jordan's helpful discussions. These statements document collaboration and an intellectual problem; they do not assign each calculation privately to one coauthor. <a href="#ref-bo">[1, pp. 457–458, 484]</a></p>
+<p>Oppenheimer had joined Born's Göttingen research environment and completed his doctorate there in 1927. Bethe's later biographical memoir recounts Born's invitation and the spring doctorate. That is retrospective testimony, distinct from the contemporary joint paper. The American Institute of Physics identifies Born as Oppenheimer's doctoral adviser and preserves the institutional setting. Neither source is a warrant to invent a private conversation, friendship, or division of labor. <a href="#ref-bethe">[2, pp. 176–178]</a> <a href="#ref-aip">[3]</a></p>
+<p>The original paper does more than freeze the nuclei. It derives an equilibrium condition, harmonic nuclear motion, a rotational equation involving electronic angular moments, and successive electronic, vibrational and rotational dipole integrals. It then gives a second treatment of a diatomic molecule that starts from a rotating nuclear configuration. Its authors explicitly set aside electronic degeneracies and do not work beyond fourth order. On p. 480 they mark a classical substitution for electronic angular averages as requiring quantum scrutiny. A modern account must preserve these limits. <a href="#ref-bo">[1, §§2–8]</a></p>
+<p>Three constructions will be kept distinct. The 1927 expansion is a formal stationary perturbation argument. The exact electronic-channel identities below are changes of representation under stated regularity conditions. The approximation theorem in <a href="#controlled">§26.13</a> is a fully proved finite molecular model with explicit error bounds. The later names Born–Huang and Berry identify later developments; they are not terminology or theorems attributed retrospectively to 1927.</p>
+
+<h2 id="model">26.2 A molecular Hamiltonian and its domains</h2>
+<p>Take \(N_e\) electrons of mass \(m_e&gt;0\) and charge \(-e\), and \(N_K\) point nuclei with masses \(M_A&gt;0\), charges \(Z_Ae\), and \(Z_A&gt;0\). Write \(r=(\boldsymbol r_1,\ldots,\boldsymbol r_{N_e})\), \(R=(\boldsymbol R_1,\ldots,\boldsymbol R_{N_K})\). Every position has units meters. In SI units the scalar, nonrelativistic, instantaneous-Coulomb model is</p>
+\[H=T_K+H_e(R),\quad T_K=-\sum_A\frac{\hbar^2}{2M_A}\Delta_{R_A},\tag{26.1}\]
+\[\begin{split}H_e(R)={}&-\sum_i\frac{\hbar^2}{2m_e}\Delta_{r_i}
++\frac{e^2}{4\pi\epsilon_0}\left[\sum_{i&lt;j}\frac1{|\boldsymbol r_i-\boldsymbol r_j|}-\sum_{i,A}\frac{Z_A}{|\boldsymbol r_i-\boldsymbol R_A|}+\sum_{A&lt;B}\frac{Z_AZ_B}{|\boldsymbol R_A-\boldsymbol R_B|}\right].\end{split}\tag{26.2}\]
+<p>The last term belongs to the clamped-nuclei energy surface here. Some conventions keep it separate; either convention gives the same nuclear force after it is restored. We use the Hilbert-space inner product linear in the second entry. A normalized full wave obeys \(\int dR\int dr\,|\Psi(r,R)|^2=1\). Spin can be appended as a finite index and electronic antisymmetry imposed in a fixed spin-permutation sector. Neither radiation, relativistic corrections nor finite nuclear size is included.</p>
+<div class="prop" id="molecular-domain"><strong>Proposition 26.1 — the full-space scalar domain.</strong> For finitely many particles, (26.1)–(26.2), before fixing any nuclear position, defines a self-adjoint operator on \(H^2(\mathbb R^{3(N_e+N_K)})\), bounded below. Smooth functions with compact support in the full configuration space form a graph core. For fixed, mutually distinct nuclei, the electronic operator has domain \(H^2(\mathbb R^{3N_e})\) and the same properties. These domain statements do not prove an isolated electronic eigenvalue at every configuration.</div>
+<div class="proof"><p>For one pair, make an orthogonal linear change from its two three-dimensional positions to a multiple of their difference and an orthogonal center variable. The pair separation is a nonzero constant times the length \(x\) of the difference variable. Apply the <a href="ch15.html#hardy">three-dimensional Hardy inequality</a> to that variable for almost every choice of all other coordinates, and integrate. This gives \(\|V_{ab}f\|\le C_{ab}\|\nabla f\|\), where the finite constant includes the charge and the coordinate factor. A particle against a fixed nucleus uses the translated variable \(\boldsymbol r_i-\boldsymbol R_A\) instead. Finitely summing gives \(\|Vf\|\le C\|\nabla f\|+C_0\|f\|\); \(C_0\) includes the fixed nuclear repulsion in the clamped problem.</p>
+<p>The Fourier multiplier for the free kinetic energy is a positive quadratic form \(t(k)\) with \(c|k|^2\le t(k)\le C'|k|^2\), for positive constants \(c,C'\). Thus its domain is \(H^2\), and \(\|\nabla f\|^2\le c^{-1}\|f\|\|Tf\|\). The inequality \(2uv\le a u^2+a^{-1}v^2\) then gives \(\|Vf\|\le b\|Tf\|+c_b\|f\|\) for every \(b&gt;0\). The multidimensional Fourier realization and smooth core follow coordinate by coordinate from <a href="ch14.html#plancherel-theorem">Chapter 14</a>, or from the explicit <a href="ch15.html#free-three-dimensional">three-dimensional bridge in Chapter 15</a>: weak derivatives correspond to the multipliers \((ik)^\alpha\); cutoffs and smoothing approximate all derivatives of order at most two. Products repeat the argument in any finite dimension.</p>
+<p>Choose \(b&lt;1\). The bounds \(\|Hf\|\le(1+b)\|Tf\|+c_b\|f\|\) and \((1-b)\|Tf\|\le\|Hf\|+c_b\|f\|\) give equivalent graph norms, hence closedness and the core. For sufficiently large real \(|y|\), \(\|V(T-iy)^{-1}\|\le b+c_b/|y|&lt;1\). A Neumann series inverts \(I+V(T-iy)^{-1}\), so both \(H-iy\) and \(H+iy\) are onto. If \(u\in D(H^*)\), solve \((H-iy)v=(H^*-iy)u\); then \(u-v\in\ker(H^*-iy)=\operatorname{ran}(H+iy)^\perp=0\). This proves self-adjointness. Finally \(\langle f,Tf\rangle\ge c\|\nabla f\|^2\), while the potential form is bounded in absolute value by \(C\|f\|\|\nabla f\|+C_0\|f\|^2\). Completing the square gives a finite lower bound. ∎</p></div>
+<p>The full molecular center of mass can be separated by an invertible linear coordinate change, as in <a href="ch15.html#two-body">the exact two-body calculation</a>. An electronic coordinate measured from a moving nuclear center can introduce mixed kinetic terms. Equations (26.1)–(26.2) deliberately use laboratory Cartesian coordinates, where the kinetic split written above is exact. Merely replacing \(m_e\) by one reduced mass is not an exact many-electron center-of-mass reduction.</p>
+<p>To prove smooth-band and approximation statements without hiding a Coulomb regularity theorem, we will also use a regular electronic model: \(H_e(R)\) is a Hermitian \(q\times q\) matrix, \(q&lt;\infty\), whose entries have the stated number of continuous derivatives on a specified nuclear region. It may represent a chosen electronic calculation, but it is a separate mathematical model. Its component norm replaces the \(dr\) integral. Smoothness of the Coulomb differential expression as a function of \(R\) in operator norm is not assumed.</p>
+
+<h2 id="coupled">26.3 Exact coupled electronic channels</h2>
+<p>In the regular model choose a \(C^2\) orthonormal electronic eigenbasis \(\phi_a(R)\in\mathbb C^q\), \(a=1,\ldots,q\), on a local nuclear region. Write \(H_e\phi_a=E_a\phi_a\), \(\phi_a^\dagger\phi_b=\delta_{ab}\). Define nuclear amplitudes \(\chi_a(R)=\phi_a(R)^\dagger\Psi(R)\). Pointwise completeness gives</p>
+\[\Psi(R)=\sum_a\phi_a(R)\chi_a(R),\qquad \|\Psi\|^2=\int\sum_a|\chi_a(R)|^2dR.\tag{26.3}\]
+<p>This is exact and need not be a product state. In a Coulomb electronic space the bound eigenvectors alone are generally not complete: ionization channels require continuous spectral components. Formula (26.3) remains a conditional identity for a complete differentiable frame with convergence of the first two differentiated expansions in the relevant norm. Otherwise one must use spectral projections, generalized continuous channels, or an explicitly truncated model. A discrete sum over bound states is not silently asserted to span the physical electronic space.</p>
+<div class="prop" id="coupled-equations"><strong>Proposition 26.2 — exact channel equations.</strong> On compactly supported \(C^2\) nuclear amplitudes in this regular frame, define \(\boldsymbol d^A_{ab}=\langle\phi_a,\nabla_A\phi_b\rangle\) and \(\tau^A_{ab}=\langle\phi_a,\Delta_A\phi_b\rangle\), with units \(\mathrm{m^{-1}}\), \(\mathrm{m^{-2}}\). The stationary equation \(H\Psi=\mathcal E\Psi\) becomes</div>
+\[\sum_b\left\{-\sum_A\frac{\hbar^2}{2M_A}\left[\delta_{ab}\Delta_A+2\boldsymbol d^A_{ab}\cdot\nabla_A+\tau^A_{ab}\right]+E_a\delta_{ab}\right\}\chi_b=\mathcal E\chi_a.\tag{26.4}\]
+<div class="proof"><p>For each coordinate, the product rule gives \(\Delta_A(\phi_b\chi_b)=\phi_b\Delta_A\chi_b+2(\nabla_A\phi_b)\cdot\nabla_A\chi_b+(\Delta_A\phi_b)\chi_b\). Multiply by \(\phi_a^\dagger\), sum over \(b\), and use orthonormality and the eigenvalue relation. This proves (26.4). Differentiating \(\langle\phi_a,\phi_b\rangle=\delta_{ab}\) gives \(d_{ab,\alpha}=-d^*_{ba,\alpha}\). Completeness gives \(\partial_\alpha\phi_b=\sum_c\phi_c d_{cb,\alpha}\). Differentiating again and projecting yields</p>
+\[\tau_{ab}=\sum_\alpha\left[\partial_\alpha d_{ab,\alpha}+\sum_c d_{ac,\alpha}d_{cb,\alpha}\right].\tag{26.5}\]
+<p>Here the coordinates \(\alpha\) are restricted to the selected nucleus for \(\tau^A\). Thus its kinetic operator is \(-\hbar^2(\nabla_A+d^A)^2/(2M_A)\). The antisymmetry of \(d\), together with integration by parts, makes this expression symmetric on the transformed compact test domain. On a coordinate patch \(\mathcal U\), multiplication by the basis matrix is unitary from \(L^2(\mathcal U;\mathbb C^q)\) onto itself. It transports any specified self-adjoint realization on that patch, including its boundary domain, to a unitarily equivalent realization. A unitary map of the entire molecular space requires a globally defined complete frame, or compatible patch transformations and their domains; a local frame alone does not provide it. Derivative formulas on tests do not choose a new domain. ∎</p></div>
+<p>For example, if the basis is independent of \(R\), both couplings vanish and the electronic channels decouple exactly. If \(H_e(R)\) changes its eigenvectors, nuclear kinetic energy differentiates them. Setting those derivatives to zero is an approximation with a physical regime to justify. Small \(1/M_A\) alone gives no uniform operator-norm bound on an unbounded derivative acting on arbitrary nuclear states.</p>
+
+<h2 id="regularity">26.4 What a spectral gap buys</h2>
+<div class="lem" id="smooth-projection"><strong>Lemma 26.1 — local regularity of a regular isolated band.</strong> Let the finite Hermitian matrix \(H_e(R)\) be \(C^k\), \(k\ge2\). Select a continuous eigenvalue branch \(E(R)\), simple and separated from all other eigenvalues by \(g&gt;0\) on the region considered. On each connected component this is equivalent to selecting a fixed increasingly ordered eigenvalue index and imposing that simplicity and gap. Locally \(E\) and a normalized eigenvector \(\phi\) are \(C^k\). The projection \(P=|\phi\rangle\langle\phi|\) is independent of its phase. With \(Q=I-P\),</div>
+\[Q\partial_\alpha\phi=-[Q(H_e-E)Q]^{-1}Q(\partial_\alpha H_e)\phi,\quad
+\|Q\partial_\alpha\phi\|\le\frac{\|\partial_\alpha H_e\|}{g},\quad
+\partial_\alpha E=\langle\phi,(\partial_\alpha H_e)\phi\rangle.\tag{26.6}\]
+<div class="proof"><p>Fix \(R_0\) and a circle in the complex energy plane centered at \(E(R_0)\) with radius smaller than \(g/2\). For a sufficiently small neighborhood, \(z-H_e(R)\) is invertible on that circle. Indeed write its inverse as \([I-(z-H_e(R_0))^{-1}(H_e(R)-H_e(R_0))]^{-1}(z-H_e(R_0))^{-1}\) and use a uniformly convergent Neumann series when the factor norm is less than one. The contour projection constructed next has locally constant rank, which identifies the selected eigenvalue without assuming differentiable eigenvectors. Define \(P(R)=(2\pi i)^{-1}\oint(z-H_e(R))^{-1}dz\). Diagonalization at each \(R\) and the elementary integrals of \(1/(z-E_j)\) show this is an orthogonal spectral projection. Its trace is a continuous integer, hence locally constant and equal to its value one at \(R_0\). It therefore selects exactly one simple eigenvalue in this neighborhood.</p>
+<p>The inverse identity differentiates to \(\partial_\alpha(z-H_e)^{-1}=(z-H_e)^{-1}(\partial_\alpha H_e)(z-H_e)^{-1}\). Iteration gives continuous derivatives through order \(k\), uniformly on the fixed contour, so \(P\) is \(C^k\). The vector \(P(R)\phi(R_0)\) stays nonzero near \(R_0\); division by its positive norm gives a normalized \(C^k\) eigenvector. The identity \(E=\langle\phi,H_e\phi\rangle\) now makes \(E\) itself \(C^k\). Differentiate \(H_e\phi=E\phi\). Taking its inner product with \(\phi\) cancels the two \(E\langle\phi,\partial\phi\rangle\) terms and gives the last formula in (26.6). Applying \(Q\) instead gives the first. The complementary eigenvalues of \(Q(H_e-E)Q\) have absolute value at least \(g\), so its inverse has norm at most \(1/g\). ∎</p></div>
+<p>A fixed ordered index supplies the continuity required by the lemma. For a Hermitian \(q\times q\) matrix \(A\), its \(j\)th increasing eigenvalue equals
+\(\min_{\dim V=j}\max_{\|u\|=1,u\in V}\langle u,Au\rangle\).
+The span of the first \(j\) eigenvectors attains the upper bound; every \(j\)-dimensional \(V\) intersects the span of eigenvectors \(j,\ldots,q\), giving the lower bound. Each unit Rayleigh quotient changes by at most \(\|A-B\|\), hence
+\(|\lambda_j(A)-\lambda_j(B)|\le\|A-B\|\).
+A continuous simple branch has locally constant ordered index because its positive gap prevents a crossing; that index is constant on each connected component. Without a consistent selection the lemma would be false: for \(H_e=\operatorname{diag}(0,1)\), selecting zero on one side of a point and one on the other preserves simplicity and a unit gap but produces a discontinuous selected projection. In the contour proof, continuity keeps the prescribed branch inside the selected circle after shrinking the neighborhood, so the constructed rank-one projection belongs to that branch.</p>
+<p>For distinct simple channels, the same differentiation gives \(d_{ab,\alpha}=\langle\phi_a,(\partial_\alpha H_e)\phi_b\rangle/(E_b-E_a)\), \(a\ne b\). A small gap can therefore amplify derivative couplings. The lemma proves local smoothness, not a global single-valued choice around every loop. At an actual degeneracy it makes no assertion about differentiating an individual eigenvector. A whole isolated cluster may have a smooth projection even when eigenvalues within it coincide.</p>
+
+<h2 id="geometry">26.5 Projection, connection and geometric potential</h2>
+<p>Retain \(s\le q\) orthonormal columns in a \(q\times s\) matrix \(\Phi(R)\). They span an isolated electronic subspace, with projection \(P=\Phi\Phi^\dagger\), complement \(Q\), and energy matrix \(\mathsf E=\Phi^\dagger H_e\Phi\). Put \(\Psi=\Phi\chi\), where \(\chi(R)\in\mathbb C^s\). The projected Hamiltonian is \(\Phi^\dagger H\Phi\); it need not leave the retained subspace dynamically invariant.</p>
+<div class="prop" id="projected-geometry"><strong>Proposition 26.3 — exact compressed kinetic energy and gauge covariance.</strong> Define the Hermitian connection matrices and nonnegative geometric potential by</div>
+\[\mathsf A^A_\alpha=i\hbar\Phi^\dagger\partial_{A\alpha}\Phi,
+\quad \mathsf G=\sum_{A,\alpha}\frac{\hbar^2}{2M_A}(\partial_{A\alpha}\Phi)^\dagger Q(\partial_{A\alpha}\Phi).
+\tag{26.7}\]
+\[H_P=\sum_A\frac{(-i\hbar\nabla_A-\mathsf A^A)^2}{2M_A}+\mathsf E+\mathsf G.\tag{26.8}\]
+<p>The connection has units momentum and \(\mathsf G\) has units energy. Under a \(C^2\) unitary change of retained frame \(\Phi'=\Phi U\), the same full state has \(\chi'=U^\dagger\chi\), and</p>
+\[\mathsf A'_\alpha=U^\dagger\mathsf A_\alpha U+i\hbar U^\dagger\partial_\alpha U,
+\quad \mathsf G'=U^\dagger\mathsf G U,
+\quad \mathsf E'=U^\dagger\mathsf E U,
+\quad H'_P\chi'=U^\dagger H_P\chi.\tag{26.9}\]
+<div class="proof"><p>Write \(d_\alpha=\Phi^\dagger\partial_\alpha\Phi\), so \(d_\alpha^\dagger=-d_\alpha\). Differentiating \(d_\alpha\) gives \(\Phi^\dagger\partial_\alpha^2\Phi=\partial_\alpha d_\alpha-(\partial_\alpha\Phi)^\dagger\partial_\alpha\Phi\). Insert \(I=P+Q\) between the derivatives. The \(P\) part is \(d_\alpha^\dagger d_\alpha=-d_\alpha^2\). Thus the last expression equals \(\partial_\alpha d_\alpha+d_\alpha^2-(\partial_\alpha\Phi)^\dagger Q\partial_\alpha\Phi\). Substituting into the product-rule compression gives \(-\hbar^2(\partial_\alpha+d_\alpha)^2/(2M_A)\) plus the positive \(Q\) term. Since \(-i\hbar(\partial_\alpha+d_\alpha)=-i\hbar\partial_\alpha-\mathsf A_\alpha\), this proves (26.8). Positivity follows from \(v^\dagger\mathsf Gv=\sum\hbar^2\|Q(\partial\Phi)v\|^2/(2M_A)\ge0\).</p>
+<p>The product rule gives \(d'_\alpha=U^\dagger d_\alpha U+U^\dagger\partial_\alpha U\), hence the connection law. Since \(Q\Phi=0\), \(Q\partial(\Phi U)=Q(\partial\Phi)U\); this proves the law for \(\mathsf G\). The energy law follows by matrix multiplication. Finally differentiate \(U^\dagger U=I\) to get \(\partial U^\dagger=-U^\dagger(\partial U)U^\dagger\). Substituting this and the connection law into \( (-i\hbar\partial-\mathsf A')U^\dagger\chi\) cancels the differentiated \(U^\dagger\), leaving \(U^\dagger(-i\hbar\partial-\mathsf A)\chi\). Apply the identity twice for the square and add the other terms. This proves gauge covariance on test amplitudes, and on the transported domains. ∎</p></div>
+<p>For one state, \(A_\alpha=i\hbar\langle\phi,\partial_\alpha\phi\rangle\) and \(G=\sum\hbar^2\|Q\partial_\alpha\phi\|^2/(2M_A)\). Replacing \(\phi\) by \(e^{i\theta}\phi\) changes \(A_\alpha\) to \(A_\alpha-\hbar\partial_\alpha\theta\), and \(\chi\) to \(e^{-i\theta}\chi\). The full product is unchanged. The nonnegative \(G\), often called the diagonal Born–Oppenheimer correction, measures electronic variation perpendicular to the retained state. For a complete \(q\)-column frame \(Q=0\), so \(G=0\): geometry then resides in the full matrix connection. A truncated frame produces \(G\) precisely because some electronic directions have been excluded.</p>
+<p>One may also see the scalar formula directly in the kinetic quadratic form. Decompose \(\partial(\phi\chi)=\phi(\partial\chi+\langle\phi,\partial\phi\rangle\chi)+(Q\partial\phi)\chi\). The two terms are orthogonal. Their squared norms sum to \(|(\partial-iA/\hbar)\chi|^2+\|Q\partial\phi\|^2|\chi|^2\). This identity proves that the geometric term is present in the variational energy before any integration by parts or choice of gauge.</p>
+
+<h3 id="matrix-holonomy">What is invariant around a loop</h3>
+<p>For a retained space of dimension \(s&gt;1\), the loop transporter is a matrix rather than a scalar phase. Along a piecewise \(C^1\) path \(R(t)\), define
+\(\mathsf A_t=\sum_\alpha\mathsf A_\alpha(R(t))\dot R^\alpha(t)\)
+and let \(\mathcal W'(t)=(i/\hbar)\mathsf A_t\mathcal W(t)\), \(\mathcal W(0)=I_s\). This is parallel transport for \(\partial-i\mathsf A/\hbar\). For a continuous bounded matrix coefficient on a compact interval, successive substitution produces a uniformly convergent series: its \(n\)th iterated integral has norm at most \(M^nt^n/n!\), where \(M=\sup\|\mathsf A_t\|/\hbar\). Iterating the integral equation for a difference proves uniqueness by the same factorial bound. Differentiating \(\mathcal W^\dagger\mathcal W\) gives zero because \(\mathsf A_t\) is Hermitian, so the transporter is unitary.</p>
+<p>Under a frame change \(U(t)\), differentiate
+\(\widetilde{\mathcal W}(t)=U(t)^\dagger\mathcal W(t)U(0)\).
+Using \((U^\dagger)'=-U^\dagger U'U^\dagger\) and (26.9) gives
+\(\widetilde{\mathcal W}'=(i/\hbar)\mathsf A'_t\widetilde{\mathcal W}\)
+with identity initial value. Uniqueness proves this transformation law. On a closed loop with a single-valued gauge \(U(T)=U(0)\), it follows that
+\(\widetilde{\mathcal W}(T)=U(0)^\dagger\mathcal W(T)U(0)\).
+Only its conjugacy class, including its eigenvalues and trace, is invariant; individual matrix entries are frame dependent. For \(s=1\), conjugation is trivial and the scalar loop factor is invariant. Compatible transition matrices must be included when the path uses several patches.</p>
+
+<h2 id="fourth-root">26.6 The original fourth-root expansion</h2>
+<p>In this section only, preserve the 1927 notation: \(m=m_e\), \(M\) is a representative nuclear mass, \(\kappa=(m/M)^{1/4}\), and \(M_l=M/\mu_l=m/(\kappa^4\mu_l)\), where the dimensionless \(\mu_l\) remain of order one. The original \(\mu_l\) is not a diatomic reduced mass. Its electronic coordinates are \(x\), nuclear Cartesian coordinates \(X\), internal nuclear shape coordinates \(\xi_i\), and translation/orientation coordinates \(\vartheta_a\). The eigenvalue is \(W\), the clamped electronic eigenvalue \(V_n(\xi)\), and its normalized eigenfunction \(\varphi_n(x;\xi,\vartheta)\). The source uses \(h^2/(8\pi^2m)=\hbar^2/(2m)\). <a href="#ref-bo">[1, pp. 459–463, equations (1)–(18)]</a></p>
+\[H=H_0+\kappa^4H_1,\quad H_0=T_E+U,\quad
+H_1=-\frac{\hbar^2}{2m}\sum_{l,\alpha}\mu_l\partial_{X_{l\alpha}}^2,
+\quad (H_0-V_n)\varphi_n=0. \tag{26.10}\]
+<p>The potential \(U\) includes all particle interactions. Born and Oppenheimer state that they do not use its particular Coulomb form in the formal expansion. They assume the clamped problem solved and its selected eigenvalue simple. Their comment about indistinguishable-electron degeneracy concerns the then-used unsymmetrized state description. In a modern prescribed fermionic symmetry sector, particle indistinguishability does not by itself force every electronic eigenvalue to be multiple. Actual orbital and spin degeneracies still require a cluster treatment.</p>
+<p>Why the fourth root? Suppose a nondegenerate minimum has curvature of electronic size. A nuclear wave localized in a displacement of order \(\kappa^a\) has a kinetic scale \(\kappa^4(\kappa^{-a})^2=\kappa^{4-2a}\); its quadratic restoring energy has scale \(\kappa^{2a}\). Equating them gives \(4-2a=2a\), hence \(a=1\). Thus displacement is of order \(\kappa\), and vibrational energy of order \(\kappa^2\). Rotational derivatives for fixed angular quantum numbers are of order one, so rotational energy starts at \(\kappa^4\). This balance presupposes a quadratic minimum; a flat or quartic minimum changes the exponents.</p>
+<p>Write the displacement as \(\xi+\kappa\zeta\), where \(\xi\) is now a fixed candidate equilibrium and \(\zeta\) the scaled vibrational coordinate. Then \(\partial/\partial(\xi+\kappa\zeta)=\kappa^{-1}\partial_\zeta\). The nuclear differential expression decomposes as \(H_1=H_{\xi\xi}+H_{\xi\vartheta}+H_{\vartheta\vartheta}\): respectively two, one and zero derivatives with respect to internal coordinates. All lower derivative terms follow the same coordinate-change rule. Taylor expansion of their coefficients gives the original hierarchy</p>
+\[\begin{split}
+H={}&H_0^0+\kappa H_0^{(1)}
++\kappa^2\bigl(H_0^{(2)}+H_{\xi\xi}^0\bigr)\\
+&+\kappa^3\bigl(H_0^{(3)}+H_{\xi\xi}^{(1)}+H_{\xi\vartheta}^0\bigr)\\
+&+\kappa^4\bigl(H_0^{(4)}+H_{\xi\xi}^{(2)}
++H_{\xi\vartheta}^{(1)}+H_{\vartheta\vartheta}^0\bigr)+\cdots,
+\end{split}\tag{26.11}\]
+\[H_0^{(j)}=\frac1{j!}(\zeta\cdot\partial_\xi)^jH_0,\qquad
+V_n^{(j)}=\frac1{j!}(\zeta\cdot\partial_\xi)^jV_n. \tag{26.12}\]
+<p>Each superscript denotes the coefficient, including its factorial, rather than the derivative alone. Equation (26.11) is the content of the original (29)–(33), pp. 465–466. It exposes why nuclear kinetic energy, although multiplied by \(\kappa^4\) before rescaling, contributes already at second order.</p>
+<div class="prop" id="formal-recursion"><strong>Proposition 26.4 — coefficient identities for the original formal series.</strong> Call the five operator coefficients in (26.11) \(L_0,\ldots,L_4\). Substitute \(\psi=\sum_{j\ge0}\kappa^j\psi^{(j)}\), \(W=\sum_{j\ge0}\kappa^jW^{(j)}\). Equality of formal coefficients through order four is equivalent to
+\[(L_0-W^{(0)})\psi^{(j)}
+=\sum_{a=1}^j(W^{(a)}-L_a)\psi^{(j-a)},\quad 0\le j\le4, \tag{26.13}\]
+with an empty sum at zero. No convergence or uniform remainder follows from this algebraic statement.</div>
+<div class="proof"><p>Multiply the two series. The coefficient of \(\kappa^j\) in \(H\psi\) is \(\sum_{a=0}^jL_a\psi^{(j-a)}\); the coefficient in \(W\psi\) is the same sum with \(L_a\) replaced by \(W^{(a)}\). Move the \(a=0\) terms to the left. Explicitly, the right sides are zero at \(j=0\), \((W^{(1)}-L_1)\psi^0\) at \(j=1\), that term on \(\psi^{(1)}\) plus \((W^{(2)}-L_2)\psi^0\) at \(j=2\), then respectively three and four such terms. These are the five original equations (35a–e). ∎</p></div>
+
+<h2 id="hierarchy">26.7 Solvability through fourth order</h2>
+<p>Let \(P_n^0\) project onto \(\varphi_n^0=\varphi_n(x;\xi,\vartheta)\) at the reference shape, and \(Q_n^0=I-P_n^0\). To solve \((H_0^0-V_n^0)u=f\), its \(P_n^0\) component must vanish. On the complementary space, an isolated gap gives \(u_Q=[Q_n^0(H_0^0-V_n^0)Q_n^0]^{-1}f_Q\). This elementary solvability condition is the repeated step in the original argument. The remaining \(P\) component of \(u\) is determined only at a later order.</p>
+<h3 id="electronic-elimination">All electronic eliminations through fourth order</h3>
+<p>The operator coefficients hidden in a solvability argument can be written without omitting the electronic sums. Put \(P=P_n^0\), \(Q=I-P\), and \(S=Q[Q(L_0-V_n^0)Q]^{-1}Q\); \(S\) is zero on \(P\). Work formally on a common smooth test domain where every displayed composition is defined. A gap bounds the electronic inverse, but does not bound the nuclear derivatives in those compositions. In a finite electronic model it is a smooth matrix inverse. Projecting \((H-W)\psi=0\) onto \(Q\) and solving gives</p>
+\[
+Q\psi=-[Q(H-W)Q]^{-1}QHP\,P\psi,\qquad
+\{P(H-W)P-PHQ[Q(H-W)Q]^{-1}QHP\}P\psi=0.
+\]
+<p>This follows by substituting the solved \(Q\) equation into the \(P\) equation; the minus sign is fixed by that substitution. At a stationary configuration \(PL_1P=0\), write \(W=V_n^0+\kappa^2\lambda_2+\kappa^3\lambda_3+\kappa^4\lambda_4+\cdots\). The complementary inverse, to the order needed, is</p>
+\[
+[Q(H-W)Q]^{-1}
+=S-\kappa SL_1S+
+\kappa^2\{SL_1SL_1S-S(L_2-\lambda_2)S\}+\cdots.
+\]
+<p>Multiplying this expression by
+\(Q(H-W)Q=Q(L_0-V_n^0)Q+\kappa QL_1Q+\kappa^2Q(L_2-\lambda_2)Q+\cdots\)
+checks its coefficients: the first-order terms are \(-QL_1S+QL_1S=0\); the second-order terms are
+\(QL_1SL_1S-Q(L_2-\lambda_2)S-QL_1SL_1S+Q(L_2-\lambda_2)S=0\).
+There is no assumption of a convergent inverse expansion in nuclear operator norm.</p>
+<p>Insert the two off-diagonal factors
+\(PHQ=\kappa PL_1Q+\kappa^2PL_2Q+\kappa^3PL_3Q+\cdots\)
+and its reverse into the Schur equation. Collecting each coefficient yields the following operators on the retained electronic line:</p>
+\[
+\begin{split}
+K_2={}&PL_2P-PL_1SL_1P,\\
+K_3={}&PL_3P-PL_1SL_2P-PL_2SL_1P+PL_1SL_1SL_1P,\\
+K_4(\lambda_2)={}&PL_4P-PL_1SL_3P-PL_3SL_1P-PL_2SL_2P\\
+&+PL_2SL_1SL_1P+PL_1SL_2SL_1P+PL_1SL_1SL_2P\\
+&-PL_1SL_1SL_1SL_1P-\lambda_2PL_1S^2L_1P.
+\end{split}
+\]
+<p>For example, the three positive fourth-order products arise respectively from orders \(2+1+1\), \(1+2+1\), and \(1+1+2\) in the left coupling, inverse correction and right coupling. The last term comes from the \(-\lambda_2\) in the inverse's second coefficient. It must be retained: an energy-dependent eliminated equation has a normalization correction. These formulas give the full ordered algebra behind the original grouped \(F\)'s, including differentiation of intermediate electronic factors if \(L_j\) differentiates them. In a complete discrete electronic model, each \(S\) is \(\sum_{a\ne n}|\varphi_a^0\rangle(V_a^0-V_n^0)^{-1}\langle\varphi_a^0|\), so the formulas also specify every electronic denominator and summation. For a Coulomb continuum, \(S\) means the complementary spectral inverse, not an unproved complete bound-state sum.</p>
+<p>The formal nuclear equation divided by \(\kappa^2\) is
+\([K_2+\kappa K_3+\kappa^2K_4(\lambda_2)+\cdots]P\psi
+=[\lambda_2+\kappa\lambda_3+\kappa^2\lambda_4+\cdots]P\psi\).
+Identifying \(P\psi=\varphi_n^0\chi\) transports these operators to nuclear amplitudes. Thus the coefficients used below are explicitly determined from (26.11); they are not unspecified perturbations. The dependence on the chosen \(\lambda_2\) is understood in (26.18).</p>
+<p>At order zero, \(\psi^0=\varphi_n^0\chi_n^0(\zeta,\vartheta)\), \(W^0=V_n^0\). The first-order equation projected onto \(\varphi_n^0\) reads \((V_n^{(1)}-W^{(1)})\chi_n^0=0\). To verify the diagonal \(V_n^{(1)}\), differentiate \(H_0\varphi_n=V_n\varphi_n\) in the direction \(\zeta\), multiply by \(\varphi_n^*\), and cancel the differentiated eigenvector terms. This is exactly the diagonal case of (26.6). A nonzero localized oscillator-type amplitude cannot be supported only on a proper affine hyperplane: such a hyperplane has Lebesgue measure zero. A linear function of \(\zeta\) therefore cannot equal a constant wherever that amplitude is nonzero unless all its coefficients vanish. Consequently</p>
+\[\partial_{\xi_i}V_n(\xi)=0,\qquad W^{(1)}=0. \tag{26.14}\]
+<p>This is the source's equilibrium condition (40), p. 467. It selects a stationary point. Stationarity alone does not imply an extremum: \(V(\xi)=\xi^3\) has \(V'(0)=0\) but changes sign across zero. The positive-definite Hessian condition below selects the nondegenerate local minimum needed for the harmonic expansion. For a simple electronic state the complementary first correction is \(\chi_n^0\varphi_n^{(1)}\), where
+\(Q\varphi_n^{(1)}=-[Q(H_0^0-V_n^0)Q]^{-1}QH_0^{(1)}\varphi_n^0\).
+One may add \(\chi_n^{(1)}\varphi_n^0\). The source retains this undetermined nuclear amplitude in its equation (42).</p>
+<p>At second order, differentiate the electronic equation twice, using coefficient rather than derivative notation:
+\((H_0^0-V_n^0)\varphi_n^{(2)}+H_0^{(1)}\varphi_n^{(1)}+(H_0^{(2)}-V_n^{(2)})\varphi_n^0=0\), since \(V_n^{(1)}=0\). Projection gives
+\(\langle\varphi_n^0,H_0^{(2)}\varphi_n^0+H_0^{(1)}\varphi_n^{(1)}\rangle=V_n^{(2)}\).
+Thus the electronic mixing in the second-order solvability condition reconstructs the Hessian of the actual electronic energy surface, rather than just the expectation of the second potential derivative. Equation (26.13) now gives</p>
+\[\left[H_{\xi\xi}^0+\frac12\sum_{ij}\zeta_i\zeta_j
+\partial_{\xi_i}\partial_{\xi_j}V_n-W_{ns}^{(2)}\right]\chi_n^0=0.
+\tag{26.15}\]
+<p>At a regular configuration take the positive inverse-mass matrix \(B\) so \(H_{\xi\xi}^0=-(\hbar^2/2)\partial_\zeta^{\mathsf T}B\partial_\zeta\), and put \(K=\operatorname{Hess}V_n\). If \(K\) is positive definite, diagonalize the real symmetric matrix \(B^{1/2}KB^{1/2}\) as \(O\,\operatorname{diag}(\Omega_j^2)O^{\mathsf T}\), \(\Omega_j&gt;0\). Each \(q_j\) has units square-root kilograms times meters. The change \(\zeta=B^{1/2}Oq\) changes the kinetic expression to \(-\hbar^2\sum_j\partial_{q_j}^2/2\) and the potential to \(\sum_j\Omega_j^2q_j^2/2\). Its constant Jacobian is absorbed by the square-root normalization factor. The <a href="ch13.html#separable-oscillators">complete product oscillator construction</a> therefore yields</p>
+\[W_{ns}^{(2)}=\sum_j\hbar\Omega_j(s_j+\tfrac12),\quad
+\chi_n^0=\sum_{s\in I_\lambda}\sigma_{ns}^0(\zeta)\rho_{ns}^0(\vartheta),\qquad
+I_\lambda=\{s:W_{ns}^{(2)}=\lambda\}. \tag{26.16}\]
+<p>Different integer tuples can have the same harmonic energy \(\lambda\). The sum in (26.16) is the general kernel vector at that energy; the independent placement amplitudes \(\rho_{ns}^0\) are not yet selected. It becomes a single product only if the vibrational eigenvalue is simple or a further calculation selects a rank-one combination. Positive frequencies make \(I_\lambda\) finite: if the total energy is bounded above, each nonnegative integer \(s_j\) is bounded above separately.</p>
+<p>A negative Hessian direction gives an inverted quadratic potential, with no confining harmonic ladder in that direction. A zero Hessian direction gives no positive harmonic frequency and invalidates this localization scale. Translation and rotation were already separated from these internal coordinates; their zero restoring forces must not be counted as vibrational instabilities. For a nonlinear \(N_K\)-nucleus configuration there are \(3N_K-6\) internal shape coordinates; a linear configuration has a different local count.</p>
+<p>For clarity about the nuclear measure, if a smooth positive coordinate Jacobian is \(J(\xi,\vartheta)\), multiplication of the nuclear wave by \(J^{1/2}\) is unitary from \(L^2(J\,d\xi\,d\vartheta)\) to flat measure. The product rule gives \(J^{1/2}\partial_iJ^{-1/2}=\partial_i-\tfrac12\partial_i\log J\). Applying this identity twice transports each second derivative, including its lower derivative terms. Expanding the resulting smooth coefficients at \(\xi+\kappa\zeta\) retains the parity count: at third order each displacement or vibrational derivative contributes an odd factor in total. This explains the fixed-measure convention used in the next equations; the Jacobian terms are retained in \(K_3,K_4\), not discarded.</p>
+<p>First suppose the selected harmonic vibrational eigenvalue is simple. At third order the source's eliminated electronic equation has the form
+\((K_2-W_s^{(2)})\chi^{(1)}=(W^{(3)}-K_3)\chi^0\), where \(K_2\) is the harmonic operator in (26.15). Its \(K_3\) contains cubic displacement terms, first variations of the kinetic metric, and mixed internal/placement derivatives. Every such term is odd under simultaneous \(\zeta\mapsto-\zeta\), \(\partial_\zeta\mapsto-\partial_\zeta\). For a normalized harmonic state of definite parity, write the parity operator as \((\Pi f)(\zeta)=f(-\zeta)\). Since \(\Pi K_3\Pi=-K_3\) and \(\Pi\sigma_s=\pm\sigma_s\), changing variables gives
+\(\langle\sigma_s,K_3\sigma_s\rangle=-\langle\sigma_s,K_3\sigma_s\rangle=0\).
+Projection thus gives \(W^{(3)}=0\), and the orthogonal correction is</p>
+\[\chi^{(1)}=\sum_{t:\,W_t^{(2)}\ne W_s^{(2)}}
+\sigma_t^0\,\frac{\langle\sigma_t^0,K_3\sigma_s^0\rangle}
+{W_s^{(2)}-W_t^{(2)}}\,\rho^0+\sigma_s^0\rho^{(1)}.
+\tag{26.17}\]
+<p>This is the scalar mechanism of the source's (55)–(58), pp. 470–471. Equations (26.17)–(26.18) below require the simple vibrational level just specified. Even when \(K_3\) vanishes within a multiple level, the kernel freedom in (26.17) must be replaced by the whole sum in (26.16). The degenerate calculation is proved below. The diagonal parity argument alone does not settle a resonance containing both parities. For frequencies \(\Omega_2=2\Omega_1\), the states \(|2,0\rangle\) and \(|0,1\rangle\) are degenerate with opposite total parity. A cubic term \(a q_1^2q_2\) has matrix element \(a(\ell_1^2/\sqrt2)(\ell_2/\sqrt2)=a\ell_1^2\ell_2/2\), with \(\ell_j=\sqrt{\hbar/\Omega_j}\). Its two-dimensional matrix has eigenvalues plus and minus the absolute value of that element. These give third-order splitting. The original broad disappearance statement needs this modern qualification.</p>
+<p>For the same simple vibrational level, project the fourth-order equation after substituting (26.17). In a self-adjoint fixed-measure nuclear representation the remaining equation is</p>
+\[\left\{\langle\sigma_s,K_4\sigma_s\rangle
++\sum_{t\ne s}\frac{\langle\sigma_s,K_3\sigma_t\rangle
+\langle\sigma_t,K_3\sigma_s\rangle}{W_s^{(2)}-W_t^{(2)}}
+-W_{nsr}^{(4)}\right\}\rho_{nsr}^0=0. \tag{26.18}\]
+<div class="proof"><p>The scaled effective nuclear equation is
+\([K_2+\kappa K_3+\kappa^2K_4+\cdots](\chi^0+\kappa\chi^{(1)}+\kappa^2\chi^{(2)}+\cdots)
+=(W_s^{(2)}+\kappa^2W^{(4)}+\cdots)(\chi^0+\kappa\chi^{(1)}+\cdots)\).
+At order \(\kappa^2\), rearrange to
+\((K_2-W_s^{(2)})\chi^{(2)}=(W^{(4)}-K_4)\chi^0-K_3\chi^{(1)}\).
+Its inner product with \(\sigma_s\) annihilates the left side. The \(\sigma_s\rho^{(1)}\) term contributes zero because the diagonal \(K_3\) is zero. Every remaining term is the displayed sum, with its written operator order if its entries act on \(\vartheta\). This proves the simple-level formal identity. ∎</p></div>
+<h3 id="degenerate-vibrations">The full degenerate third- and fourth-order equations</h3>
+<p>Keep a multiple harmonic energy \(\lambda_2=\lambda\), and let \(\Pi\) project onto all the modes in \(I_\lambda\), tensored with the placement space. Put
+\(\mathcal R_\lambda=(I-\Pi)(K_2-\lambda)^{-1}(I-\Pi)\).
+Every inverse compressed by a projection in this subsection means the inverse restricted to its indicated complementary subspace, extended by zero on the kernel; it is not an inverse on the whole Hilbert space. There is a positive gap to the other harmonic energies: finitely many integer tuples have energies in any bounded interval, so no finite harmonic energy is an accumulation point. The complete harmonic expansion therefore defines this inverse with norm at most the reciprocal of that gap, acting trivially on placement variables. All following coefficients and compositions are formal on a common domain preserved by the indicated projections and inverses.</p>
+<div class="prop" id="degenerate-solvability"><strong>Degenerate coefficient solvability.</strong> Define
+\[
+\mathcal B_3=\Pi K_3\Pi,\qquad
+\mathcal C_4=\Pi K_4(\lambda)\Pi-\Pi K_3\mathcal R_\lambda K_3\Pi.
+\]
+If placement variables remain, specify a self-adjoint realization of \(\mathcal B_3\) on \(\Pi\mathcal H\); its entries may be differential operators, not ordinary numbers. Choose an isolated eigenvalue \(\lambda_3\), its whole projection \(\Gamma\le\Pi\), and a bounded complementary inverse
+\(\mathcal T_3=(\Pi-\Gamma)(\mathcal B_3-\lambda_3)^{-1}(\Pi-\Gamma)\).
+When \(\mathcal B_3=0\), take \(\lambda_3=0\), \(\Gamma=\Pi\), \(\mathcal T_3=0\), without requiring a nonexistent complementary gap. For a normalized leading vector \(u_0\), coefficient solvability through fourth order is equivalent to
+\[
+u_0\in\operatorname{ran}\Gamma,\qquad
+\Gamma\mathcal C_4\Gamma u_0=\lambda_4u_0.
+\]
+The general first correction consistent with these equations is
+\[
+u_1=-\mathcal R_\lambda K_3u_0+
+\mathcal T_3(\lambda_4-\mathcal C_4)u_0+w_1,\qquad
+w_1\in\operatorname{ran}\Gamma,
+\]
+subject to the common-domain conditions. When placement is finite and the indicated coefficients are symmetric on their common domain, the compressed \(\mathcal B_3,\mathcal C_4\) on \(\operatorname{ran}\Pi\) are finite Hermitian matrices. Their spectral selections follow by diagonalization; the harmonic operator \(K_2\) and its complementary inverse still act on an infinite vibrational space. In an unbounded placement problem their realizations and solvability are additional hypotheses; this coefficient statement does not prove a new spectral theorem for those differential operators.</div>
+<div class="proof"><p>Write the scaled coefficient equation as
+\((K_2+\kappa K_3+\kappa^2K_4)(u_0+\kappa u_1+\kappa^2u_2)
+=(\lambda+\kappa\lambda_3+\kappa^2\lambda_4)(u_0+\kappa u_1+\kappa^2u_2)\)
+through degree two. Its degree-zero equation is \((K_2-\lambda)u_0=0\), hence \(\Pi u_0=u_0\). The next equation is
+\((K_2-\lambda)u_1=(\lambda_3-K_3)u_0\).
+Projection with \(\Pi\) gives \(\mathcal B_3u_0=\lambda_3u_0\). Projection with \(I-\Pi\), followed by \(\mathcal R_\lambda\), gives
+\((I-\Pi)u_1=-\mathcal R_\lambda K_3u_0\).
+Thus \(u_1=-\mathcal R_\lambda K_3u_0+v_1\), with the entire \(v_1\in\operatorname{ran}\Pi\) still available.</p>
+<p>The next coefficient is
+\((K_2-\lambda)u_2=(\lambda_3-K_3)u_1+(\lambda_4-K_4)u_0\).
+Insert the expression for \(u_1\) and project with \(\Pi\). Since \(\Pi\mathcal R_\lambda=0\), its right side becomes
+\((\lambda_3-\mathcal B_3)v_1+(\lambda_4-\mathcal C_4)u_0\).
+It must vanish, so
+\((\mathcal B_3-\lambda_3)v_1=(\lambda_4-\mathcal C_4)u_0\).
+Applying \(\Gamma\) annihilates the left side and yields the displayed fourth-order eigen-equation. Conversely that equation makes the right side orthogonal to \(\operatorname{ran}\Gamma\), and the assumed inverse gives
+\(v_1=\mathcal T_3(\lambda_4-\mathcal C_4)u_0+w_1\).
+The remaining degree-two equation is then solved by
+\[
+u_2=\mathcal R_\lambda(I-\Pi)
+[(\lambda_3-K_3)u_1+(\lambda_4-K_4)u_0]+v_2,\quad
+v_2\in\operatorname{ran}\Pi.
+\]
+This proves necessity and sufficiency of the formal coefficient conditions. Normalization of the full formal series constrains the scalar parallel part of \(w_1\), for example \(2\operatorname{Re}\langle u_0,u_1\rangle=0\) at first order; it does not reduce an entire degenerate kernel to one mode. ∎</p></div>
+<p>In particular, if \(\Pi K_3\Pi=0\), every leading vector in the degenerate space remains eligible at third order. At fourth order its amplitudes obey the full matrix equation with entries</p>
+\[
+(\mathcal C_4)_{ss'}=
+\langle\sigma_s,K_4(\lambda)\sigma_{s'}\rangle+
+\sum_{t\notin I_\lambda}
+\frac{\langle\sigma_s,K_3\sigma_t\rangle
+\langle\sigma_t,K_3\sigma_{s'}\rangle}{\lambda-W_t^{(2)}}.
+\]
+<p>The entries retain their order as operators on placement variables. Same-parity degeneracy makes \(\Pi K_3\Pi=0\) by the parity proof, but does not make this fourth-order matrix diagonal. If \(\mathcal B_3\) instead has several eigenvalues, first select its whole \(\lambda_3\) eigenspace and compress \(\mathcal C_4\) to that space, exactly as the proof prescribes.</p>
+<p><strong>A degenerate zero-\(K_3\) block that mixes at fourth order.</strong> Take finite matrices
+\(K_2=\operatorname{diag}(\lambda,\lambda,\lambda+g)\), \(g&gt;0\),
+\(K_3=\begin{pmatrix}0&amp;0&amp;t\\0&amp;0&amp;t\\t&amp;t&amp;0\end{pmatrix}\), real \(t\ne0\), and \(K_4=0\).
+On the first two coordinates \(\Pi K_3\Pi=0\), but
+\(\mathcal C_4=-(t^2/g)\begin{pmatrix}1&amp;1\\1&amp;1\end{pmatrix}\).
+Its normalized eigenvectors are \((1,1)/\sqrt2\) and \((1,-1)/\sqrt2\), with fourth coefficients \(-2t^2/g\) and zero. Neither coordinate vector is the shifted leading eigenstate. The antisymmetric state is an exact eigenvector of \(K_2+\kappa K_3\) at \(\lambda\). In the symmetric-plus-third-coordinate block the matrix is
+\(\begin{pmatrix}\lambda&amp;\sqrt2\kappa t\\\sqrt2\kappa t&amp;\lambda+g\end{pmatrix}\),
+whose determinant equation gives the lower energy
+\(\lambda+(g-\sqrt{g^2+8\kappa^2t^2})/2\).
+Rationalizing its shift gives \(-4\kappa^2t^2/(g+\sqrt{g^2+8\kappa^2t^2})=-2\kappa^2t^2/g+O(\kappa^4)\). Multiplication by the outer \(\kappa^2\) restores the claimed fourth-order molecular coefficient. This finite example verifies the full-kernel mechanism even when every third-order matrix element within the level vanishes.</p>
+<p>In the original notation the corresponding equation (69), p. 473, is
+\(\{F_{nnss}^{(4,4)}+(F_{nn}^{(4,3)}S_{ns}^{(1)})_{ss}-W^{(4)}\}\rho_{ns}^0=0\).
+Their \(S^{(1)}\) is the vibrational denominator sum in the simple-level equation (26.17). The product displayed here expands the superscript-\((1)\) shorthand defined by their (68); it is not a diplomatic transcription of (69). Formula (26.18) reconstructs the simple-level solvability mechanism in a fixed measure. The degenerate matrix calculation above is the required modern extension.</p>
+<div class="note" id="source-signs"><strong>The grouped source formulas contain conflicting signs.</strong> The inspected (54b), p. 470, and (66), p. 472, print a minus before \(H_0^{(2)}\); the line after (55) prints \(H_{\xi\xi}^0-V_n^{(2)}-W^{(2)}\). Those signs do not follow from (35), (44)–(45). The adopted positive restoring sign can be checked without relying on those grouped formulas. In (35d), after \(W^{(1)}=0\), the terms multiplying the undetermined first nuclear correction project as
+\[
+(W^{(2)}-H_{\xi\xi}^0-\langle\varphi_n^0,H_0^{(2)}\varphi_n^0\rangle
+-\langle\varphi_n^0,H_0^{(1)}\varphi_n^{(1)}\rangle)\chi^{(1)}
+=(W^{(2)}-H_{\xi\xi}^0-V_n^{(2)})\chi^{(1)}.
+\]
+Moving that coefficient to the left gives \(H_{\xi\xi}^0+V_n^{(2)}-W^{(2)}\), as in (26.15). The corresponding parenthesis on the right side of (63), p. 472, prints a plus before \(H_{\xi\xi}^0\), whereas (35e) requires a minus there. We use the explicitly derived coefficient recurrence and Schur products, while retaining these literal discrepancies as source evidence. No cause, external erratum or novelty is inferred.</div>
+<p>The \(K_4\) term contains rotation, electronic angular corrections and vibrational anharmonicity. Thus “rotation is fourth order” does not mean “every fourth-order term is rotational.” For a simple vibrational level with vanishing third coefficient, only at this order is \(\rho^0\) selected, so one needs the calculation through fourth order even to determine the complete leading wave. The original summarizes this as</p>
+\[\psi_{nsr}^0=\varphi_n^0\,\sigma_{ns}^0\,\rho_{nsr}^0,\qquad
+W_{nsr}=V_n^0+\kappa^2W_{ns}^{(2)}+\kappa^4W_{nsr}^{(4)}+\cdots.
+\tag{26.19}\]
+<p>The product and energy formula are source equations (72)–(73), p. 474, and describe the simple vibrational branch reconstructed above. In a multiple level the leading wave is the full sum (26.16), the third coefficient can split, and the fourth coefficient requires the degenerate projected equation. The source's omitted terms and its nonresonant disappearance of orders one and three are formal assertions. They do not prove convergence of the complete molecular series.</p>
+
+<h2 id="diatomic">26.8 A normalized diatomic calculation</h2>
+<p>Return to modern notation. Let \(\mu_N=M_1M_2/(M_1+M_2)\) be the nuclear reduced mass, \(R&gt;0\) the separation, and \(R_0&gt;0\) a minimum of a selected electronic surface \(E(R)\). Write \(K=E''(R_0)&gt;0\). After the nuclear relative center is removed, a scalar surface model with no electronic angular dependence has radial-angular Hamiltonian
+\(-\hbar^2[\partial_R^2+2\partial_R/R+\Delta_{S^2}/R^2]/(2\mu_N)+E(R)\).
+For \(\Psi_N=R^{-1}u(R)Y_{jm}(\Omega)\), direct differentiation gives</p>
+\[H_j u=-\frac{\hbar^2}{2\mu_N}u''
++\left[E(R)+\frac{\hbar^2j(j+1)}{2\mu_NR^2}\right]u,\quad
+\int_0^\infty|u|^2dR=1,\quad u(0)=0. \tag{26.20}\]
+<p>The boundary condition \(u(0)=0\) in (26.20) is a separately specified regular Dirichlet endpoint realization of this scalar radial model, imposed when the trace exists. Neither normalization nor the product-rule calculation implies it: \(u(R)=e^{-R}\) has finite norm but a nonzero trace at zero. The regular kinetic form can be specified by closing compactly supported smooth half-line functions in the \(H^1\) norm. Its trace is zero. Indeed, for \(u\in H^1(0,L)\), writing \(u(0)=u(x)-\int_0^xu'(t)dt\), squaring with \(|a+b|^2\le2|a|^2+2|b|^2\), and averaging over \(x\) gives
+\(|u(0)|^2\le2L^{-1}\|u\|_{L^2(0,L)}^2+2L\|u'\|_{L^2(0,L)}^2\).
+Thus the zero trace passes continuously to that closure. Appropriate potential-form hypotheses are also required for a full radial realization; no universal collision-endpoint theorem is inferred for an arbitrary electronic surface.</p>
+<p>The \(R^2dR\,d\Omega\) measure cancels \(R^{-2}\) in the wave, and the \(2\partial_R/R\) term cancels the derivative of \(1/R\). The scalar spherical harmonic normalization and \(j(j+1)\) eigenvalue are proved in <a href="ch15.html#rotor-spectrum">Chapter 15</a>. A narrow vibration allows a local whole-line harmonic model in \(x=R-R_0\), with \(E(R)=E_0+Kx^2/2\) and the rotation coefficient evaluated at \(R_0\). This is an explicitly changed model: a whole-line oscillator is not an exact half-line molecular solution.</p>
+\[\begin{gathered}
+\omega=\sqrt{K/\mu_N},\qquad \ell=\sqrt{\hbar/(\mu_N\omega)},\\
+u_v(x)=\frac{H_v(x/\ell)e^{-x^2/(2\ell^2)}}{\pi^{1/4}\sqrt{\ell\,2^vv!}},\\
+E_{vj}=E_0+\hbar\omega(v+\tfrac12)+B_{\rm rot}j(j+1),\qquad
+B_{\rm rot}=\frac{\hbar^2}{2\mu_NR_0^2}.
+\end{gathered}\tag{26.21}\]
+<p>Here \(v=0,1,\ldots\), \(j=0,1,\ldots\), \(-j\le m\le j\). Orthogonality and completeness of the \(u_v\) follow from <a href="ch13.html#hermite-completeness">the proved Hermite basis</a> after \(x=\ell\eta\). Products with normalized \(Y_{jm}\) have unit norm in the whole-line times sphere model. The ground variance is \(\langle x^2\rangle=\ell^2/2\): using \(\int e^{-\eta^2}d\eta=\sqrt\pi\), integration of \((\eta e^{-\eta^2})'\) gives \(\int\eta^2e^{-\eta^2}d\eta=\sqrt\pi/2\). Hence \(\ell\propto\mu_N^{-1/4}\), \(\hbar\omega\propto\mu_N^{-1/2}\), and \(B_{\rm rot}\propto\mu_N^{-1}\), for a mass-independent surface and equilibrium. These are conditional isotope scalings, before mass-dependent electronic corrections.</p>
+<p>The ground probability assigned to the unphysical region \(R&lt;0\) by the whole-line local oscillator is \(\tfrac12\operatorname{erfc}(R_0/\ell)\). For \(a=R_0/\ell&gt;0\), \(\int_a^\infty e^{-t^2}dt\le e^{-a^2}/(2a)\), because \(t/a\ge1\) and \(\int_a^\infty t e^{-t^2}dt=e^{-a^2}/2\). Thus the missing probability is at most \(e^{-a^2}/(2a\sqrt\pi)\). This is a tail estimate for the displayed model, not by itself an eigenvalue-error estimate for (26.20).</p>
+<p>For the illustrative, prescribed parameters \(\mu_N=1\,\mathrm{u}\), \(K=500\,\mathrm{N\,m^{-1}}\), \(R_0=1\,\text{Å}\), the saved calculation gives \(\hbar\omega=0.36118210\,\mathrm{eV}\), \(B_{\rm rot}=0.0020900796\,\mathrm{eV}\), and \(\ell/R_0=0.10758044\). These are synthetic model values, not fitted measurements of a named molecule. Fig. 26.1 shows how doubling both nuclear masses changes the two spacings.</p>
+<figure id="fig-scales"><a href="../figures/ch26-scales.svg"><img src="../figures/ch26-scales.svg" alt="Calculated vibrational and rotational energy ladders for two prescribed isotope masses, with common energy units and a separate rotational enlargement"></a><figcaption>Electronic-surface model (26.21), \(K=500\,\mathrm{N\,m^{-1}}\), \(R_0=1\,\text{Å}\), \(\mu_N=1\) or \(2\,\mathrm u\). The left panel uses eV above the same surface minimum; the right enlarges the rotor scale in meV above each vibrational level. The vibrational gap decreases by \(1/\sqrt2\), while the rotational coefficient decreases by \(1/2\). Neither electronic shifts nor anharmonicity is included.</figcaption></figure>
+<div class="note"><strong>A literal source discrepancy.</strong> The original p. 478, (87) and its following oscillator equation, gives
+\(a=(8\pi^2m/(h^2\mu))W^{(2)}\),
+\(b=(8\pi^2m/(2h^2\mu))V_n''\), and \(a/\sqrt b=2s+1\). Multiplication gives
+\(W^{(2)}=(s+\tfrac12)\hbar\sqrt{(\mu/m)V_n''}\).
+Since \(\kappa^4\mu/m=1/M_1+1/M_2\), its physical ordinary frequency is
+\(\nu_0=(2\pi)^{-1}\sqrt{(1/M_1+1/M_2)V_n''}\).
+Equation (86) itself appears to omit the minus sign before its energy term in the inspected scan, so the frequency recomputation uses the explicit definitions (87) and their following oscillator equation. The printed line immediately before (88) and equation (89) instead contain \(1/(4\pi)\). Equation (111), p. 483, repeats that factor. The scan and the recomputation are distinct evidence; no cause, separate erratum, or priority for noticing this discrepancy is asserted. Formula (26.21) uses the recomputed oscillator frequency.</div>
+
+<h2 id="anharmonic">26.9 Fourth-order vibrational corrections</h2>
+<p>The first anharmonic energy occurs at the same formal mass order as low rotation. A one-coordinate model makes every term explicit. Use the original scaled coordinate \(\zeta\), a constant reference mass \(m_0&gt;0\), and \(\Omega&gt;0\). Put
+\(K_2=-\hbar^2\partial_\zeta^2/(2m_0)+m_0\Omega^2\zeta^2/2\),
+\(K_3=a\zeta^3\), \(K_4=b\zeta^4+G_0+H_{\rm rot,0}\).
+Here \(a=E'''(R_0)/6\), \(b=E''''(R_0)/24\); \(G_0\) is the constant geometric coefficient at equilibrium, and the last term acts on orientation. These coefficients have their corresponding energy-per-length powers. The actual surface-model energy is \(E_0+\kappa^2K_2+\kappa^3K_3+\kappa^4K_4+\cdots\). This is a formal local expansion; an unstable cubic polynomial alone is not a globally confining potential.</p>
+<div class="prop" id="anharmonic-coefficient"><strong>Proposition 26.5 — the nonresonant one-mode fourth coefficient.</strong> Let \(\ell_0=\sqrt{\hbar/(m_0\Omega)}\), \(v\ge0\). For the preceding formal model the vibrational part of \(W^{(4)}\) is
+\[G_0+\frac{3b\ell_0^4}{4}(2v^2+2v+1)
+-\frac{a^2\ell_0^6}{8\hbar\Omega}(30v^2+30v+11). \tag{26.22}\]
+The rotational eigenvalue must be added. A variable mass metric or additional electronic terms must be included in \(K_3,K_4\), rather than dropped into this special formula.</div>
+<div class="proof"><p>Let \(A,A^\dagger\) denote the normalized oscillator ladder, so \(\zeta=(\ell_0/\sqrt2)(A+A^\dagger)\), \(A|v\rangle=\sqrt v\,|v-1\rangle\). Applying this relation twice gives
+\(\zeta^2|v\rangle=(\ell_0^2/2)[\sqrt{v(v-1)}|v-2\rangle+(2v+1)|v\rangle+\sqrt{(v+1)(v+2)}|v+2\rangle]\).
+Its squared norm is \(\ell_0^4[v(v-1)+(2v+1)^2+(v+1)(v+2)]/4=3\ell_0^4(2v^2+2v+1)/4\). Since \(\zeta\) is symmetric on these polynomial-Gaussian modes, this norm is \(\langle v|\zeta^4|v\rangle\).</p>
+<p>Applying \(\zeta\) once more to the displayed \(\zeta^2|v\rangle\) gives the four coefficients of \(\zeta^3|v\rangle\), each multiplied by \(\ell_0^3/(2\sqrt2)\):
+\(\sqrt{v(v-1)(v-2)}\) at \(v-3\);
+\(3v\sqrt v\) at \(v-1\);
+\(3(v+1)\sqrt{v+1}\) at \(v+1\);
+and \(\sqrt{(v+1)(v+2)(v+3)}\) at \(v+3\).
+Terms with negative indices are absent. Their denominators in (26.18) are \(3\hbar\Omega,\hbar\Omega,-\hbar\Omega,-3\hbar\Omega\), respectively. The cubic contribution is consequently</p>
+\[\frac{a^2\ell_0^6}{8\hbar\Omega}
+\left[\frac{v(v-1)(v-2)}3+9v^3-9(v+1)^3
+-\frac{(v+1)(v+2)(v+3)}3\right].\]
+<p>The first and last terms sum to \(-3v^2-3v-2\); the middle pair gives \(-27v^2-27v-9\). This yields the last term in (26.22). All sums are finite because a cubic connects only those four oscillator modes. Add the quartic expectation and the constant \(G_0\). ∎</p></div>
+<p>For the ground state the quartic shift is \(3b\ell_0^4/4\), positive when \(b&gt;0\), zero when \(b=0\), and negative when \(b&lt;0\), while the cubic second-order shift is \(-11a^2\ell_0^6/(8\hbar\Omega)\). The negative sign follows because every state coupled to the ground state has higher harmonic energy. The general excited-state polynomial comes from cancellation of both positive and negative denominators. This supplies an explicit instance of the vibrational corrections grouped into the original fourth-order operator.</p>
+
+<h2 id="rotation">26.10 Electronic angular motion in the rotor equation</h2>
+<p>The original diatomic calculation does not generally reduce to a bare scalar rotor. In its notation \(\xi\) is separation, \(\vartheta,\omega\) are polar and azimuthal angles, \(\kappa^4=m/(M_1+M_2)\), and \(\mu=(M_1+M_2)^2/(M_1M_2)\). Thus \(\kappa^4\mu/m=1/\mu_N\). Define
+\(\Delta_0=\partial_\vartheta^2+\cot\vartheta\,\partial_\vartheta+\sin^{-2}\vartheta\,\partial_\omega^2\).
+Its leading angular coefficient is obtained by acting on the electronic wave as well as the nuclear amplitude:
+\((H_{\vartheta\vartheta}^0)_{nn}f=-\hbar^2\mu/(2m\xi^2)\langle\varphi_n^0,\Delta_0(\varphi_n^0 f)\rangle\).
+This is their (70), (84), and (90), pp. 473, 477–479.</p>
+<p>To translate their angular symbols without confusing an average with its square, set
+\(\overline\Theta_n=\langle\varphi_n,\partial_\vartheta\varphi_n\rangle\),
+\(\overline\Omega_n=\langle\varphi_n,\partial_\omega\varphi_n\rangle\),
+\(\overline{\Theta_n^2}=\langle\varphi_n,\partial_\vartheta^2\varphi_n\rangle\), and
+\(\overline{\Omega_n^2}=\langle\varphi_n,\partial_\omega^2\varphi_n\rangle\).
+The overline-with-square symbols here denote second-derivative matrix elements, not the squares of \(\overline\Theta_n,\overline\Omega_n\). The source relates them to angular momenta with factors of \(h/(2\pi i)\) and \(-h^2/(4\pi^2)\). Product differentiation gives the angular bracket</p>
+\[\begin{split}
+\langle\varphi_n,\Delta_0(\varphi_n f)\rangle={}&
+\partial_\vartheta^2 f+2\overline\Theta_n\,\partial_\vartheta f+
+\overline{\Theta_n^2}f+\cot\vartheta(\partial_\vartheta f+\overline\Theta_n f)\\
+&+\frac1{\sin^2\vartheta}
+[\partial_\omega^2 f+2\overline\Omega_n\,\partial_\omega f+
+\overline{\Omega_n^2}f].
+\end{split}\tag{26.23}\]
+<p>This is the actual coefficient structure of their equation (92). The remaining fourth-order vibrational terms are collected into their \(C_{ns}\). Equation (26.23) follows by the two derivatives on each product; it requires no classical replacement for the electronic motion.</p>
+<p>The difference between a second moment and a squared mean has a precise modern meaning. If a local electronic rotation is \(\varphi(\theta)=e^{-i\theta J/\hbar}\varphi_0\), with a fixed finite Hermitian matrix \(J\), or a self-adjoint operator \(J\) and normalized \(\varphi_0\in D(J^2)\), then \(\partial_\theta\varphi=-iJ\varphi/\hbar\). Therefore
+\(\langle\partial_\theta\varphi,Q\partial_\theta\varphi\rangle
+=(\langle J^2\rangle-\langle J\rangle^2)/\hbar^2\).
+This follows by subtracting the projected norm
+\(|\langle\varphi,\partial_\theta\varphi\rangle|^2=\langle J\rangle^2/\hbar^2\)
+from \(\|\partial_\theta\varphi\|^2=\langle J^2\rangle/\hbar^2\).
+For the unbounded case the spectral calculus preserves \(D(J^2)\) under \(e^{-i\theta J/\hbar}\). The inequality
+\(|(e^{-it\lambda/\hbar}-1)/t|\le|\lambda|/\hbar\), followed by dominated convergence in the squared spectral norm, proves the first strong derivative. Applying the same argument to \(J\varphi_0\in D(J)\) proves the second. Thus both derivatives and
+\(\langle J^2\rangle=\langle\varphi,J^2\varphi\rangle=\|J\varphi\|^2\)
+used above are defined. The variance is nonnegative by its squared-norm form. It becomes part of \(G\) in (26.7). A replacement \(\langle J^2\rangle\mapsto\langle J\rangle^2\) discards it.</p>
+<p>Born and Oppenheimer emphasize that their equation differs from Kramers and Pauli's rotating-top ansatz by precisely such square-mean distinctions. They then estimate the averages by a classical rotating-vector construction on p. 480, and explicitly say that this result needs a strict quantum check. We retain their exact product-rule equation and identify the classical substitution as heuristic. In the special model with an orientation-independent electronic state the four derivative coefficients vanish, and the familiar \(j(j+1)\) rotor in (26.21) follows. It is a special case of the projected theory.</p>
+<p>Their classical average can be reconstructed explicitly. Use \(\Theta_{\rm cl},\Omega_{\rm cl}\) for the classical angular components, distinguished from the derivative integrals in (26.23) by the source's action factors. For fixed components \(L,M,N\) and an auxiliary axial angle \(\gamma\), write
+\(\Theta_{\rm cl}=L\cos\gamma-M\sin\gamma\) and
+\(\Omega_{\rm cl}=L\sin\vartheta\sin\gamma+M\sin\vartheta\cos\gamma+N\cos\vartheta\).
+Use the uniform mean \((2\pi)^{-1}\int_0^{2\pi}d\gamma\). Integrating sines and cosines gives zero first means, zero mixed mean \(\langle\sin\gamma\cos\gamma\rangle=0\), and second means \(\langle\sin^2\gamma\rangle=\langle\cos^2\gamma\rangle=1/2\). Expanding each square therefore gives
+\[
+\langle\Theta_{\rm cl}\rangle=0,\quad\langle\Omega_{\rm cl}\rangle=N\cos\vartheta,\quad
+\langle\Theta_{\rm cl}^2\rangle=\tfrac12(L^2+M^2),\quad
+\langle\Omega_{\rm cl}^2\rangle=\tfrac12(L^2+M^2)\sin^2\vartheta+N^2\cos^2\vartheta.
+\]
+These are the classical averages preceding original (93). Identifying them with quantum electronic angular matrix elements is an extra heuristic step, not proved by the trigonometric integration. The source also sets aside the opposite axial-angular-momentum degeneracy on p. 476. Neither this averaging nor that omission solves the general degenerate electronic problem.</p>
+
+<h2 id="intensity">26.11 Franck–Condon amplitudes</h2>
+<p>Line positions are energy differences. Line strengths require a transition operator and its matrix element. In the electric-dipole model take
+\(\boldsymbol D=e\sum_AZ_A\boldsymbol R_A-e\sum_i\boldsymbol r_i\).
+For electronic channels \(a,b\), define
+\(\boldsymbol\mu_{ba}(R)=\langle\phi_b(R),\boldsymbol D\phi_a(R)\rangle_e\).
+The nuclear term is proportional to \(\delta_{ba}\), because it is constant in the electronic integration. For an electronic transition \(b\ne a\), it therefore drops out of this off-diagonal element whenever that electronic matrix element exists. Relating the full dipole matrix element to a reduced nuclear integral requires an additional integrability condition.</p>
+<p id="dipole-domain">Take measurable normalized product states \(\Psi_a(r,R)=\phi_a(r;R)\chi_a(R)\) and \(\Psi_b(r,R)=\phi_b(r;R)\chi_b(R)\). For a Cartesian component \(D_\gamma\), the multiplication-operator domain is
+\(D(D_\gamma)=\{\Psi\in L^2:D_\gamma\Psi\in L^2\}\).
+A sufficient operator hypothesis is \(\Psi_a\in D(D_\gamma)\); equivalently,
+\(\int|\chi_a(R)|^2\|D_\gamma(R)\phi_a(R)\|_e^2dR&lt;\infty\).
+An alternative, sufficient for an integral-defined sesquilinear form, is
+\(M_{ba,\gamma}(R)=\int|\phi_b(r;R)^*D_\gamma(r,R)\phi_a(r;R)|dr\) and
+\(\int|\chi_b\chi_a|M_{ba,\gamma}dR&lt;\infty\).
+Assume one of these conditions for each component, and that the electronic element defining \(\mu_{ba,\gamma}\) exists almost everywhere on the relevant nuclear support. Then</p>
+\[\boldsymbol{\mathcal D}_{b v'j'm',\,a vjm}
+=\int dR\,\chi_{b v'j'm'}(R)^*
+\boldsymbol\mu_{ba}(R)\chi_{a vjm}(R). \tag{26.24}\]
+<div class="proof"><p>Under the operator hypothesis, Cauchy–Schwarz in the full configuration space gives
+\(\int|\Psi_b^*D_\gamma\Psi_a|\,dr\,dR\le\|\Psi_b\|\,\|D_\gamma\Psi_a\|&lt;\infty\).
+Under the alternative hypothesis, Tonelli's theorem applied to the nonnegative absolute integrand gives that same absolute integral as
+\(\int|\chi_b\chi_a|M_{ba,\gamma}dR&lt;\infty\).
+Fubini's theorem therefore permits the electronic integration first. Pull the nuclear amplitudes out of that integral to obtain (26.24), component by component. In the first case it equals the operator matrix element \(\langle\Psi_b,D_\gamma\Psi_a\rangle\); in the second it defines the stated integral form, without asserting \(D_\gamma\Psi_a\in L^2\). If only the already reduced function \(\mu_{ba,\gamma}\) is bounded, Cauchy–Schwarz proves
+\(\int|\chi_b\mu_{ba,\gamma}\chi_a|dR\le\|\mu_{ba,\gamma}\|_\infty\|\chi_b\|\|\chi_a\|\).
+That establishes the reduced integral's existence, but does not establish the preceding interchange or a full unbounded-dipole operator matrix element. ∎</p></div>
+<p><strong>A counterexample to the weaker condition.</strong> Use dimensionless toy coordinates \(R&gt;1\), \(x\in\mathbb R\), \(D=x\). At each \(R\) set
+\(\phi_a=(\sqrt2R)^{-1}1_{[-R^2,R^2]}(x)\),
+\(\phi_b=R^{-1}\cos(\pi x/R^2)1_{[-R^2,R^2]}(x)\), and
+\(\chi_a=\chi_b=1/R\).
+The electronic waves have norms one: their squared integrals are \(2R^2/(2R^2)=1\) and \(R^{-2}\int_{-R^2}^{R^2}\cos^2(\pi x/R^2)dx=1\). They are orthogonal because the cosine integral is zero. Both nuclear waves have squared integral \(\int_1^\infty R^{-2}dR=1\). Oddness gives the reduced element \(\mu_{ba}(R)=\int\phi_b^*x\phi_a\,dx=0\), hence a bounded reduced function. Nevertheless, with \(y=x/R^2\),
+\(M_{ba}(R)=R^2\int_{-1}^1|y\cos(\pi y)|dy/\sqrt2=\sqrt2R^2/\pi\).
+The last integral equals \(2/\pi\): split at \(y=1/2\), use evenness, and the antiderivative \(y\sin(\pi y)/\pi+\cos(\pi y)/\pi^2\). Therefore the full absolute integral is
+\(\int_1^\infty R^{-2}M_{ba}(R)dR=(\sqrt2/\pi)\int_1^\infty dR=\infty\).
+Also \(\|D\Psi_a\|^2=\int_1^\infty R^{-2}(R^4/3)dR=\infty\). The zero reduced integral is thus not an operator matrix element justified by the original domain claim.</p>
+<p>Resolving admissible nuclear waves into vibrational and rotational factors performs two more integrals, with the same absolute-integrability requirement for any interchange. This is the successive \(x,\zeta,\vartheta\) matrix formation of original (75)–(77), p. 475. It uses nuclear eigenfunctions from two different electronic surfaces. Orthogonality within one surface does not set their cross-surface overlap to zero.</p>
+<p>The Condon approximation replaces the electronic transition dipole by a constant over the occupied vibrational region. Its squared vibrational overlap is called a Franck–Condon factor. To compute one family exactly, use equal whole-line harmonic curvatures and masses, with equilibrium displacement \(\Delta\). The initial vibrational ground wave is \(u_0(x)\); the final \(v\)th wave is \(u_v(x-\Delta)\), using the same \(\ell\) as (26.21). Let \(S=\Delta^2/(2\ell^2)\). Then</p>
+\[C_v=\int_{\mathbb R}u_v(x-\Delta)u_0(x)\,dx
+=e^{-S/2}\frac{(-\Delta/(\sqrt2\ell))^v}{\sqrt{v!}},
+\qquad |C_v|^2=e^{-S}\frac{S^v}{v!}. \tag{26.25}\]
+<div class="proof"><p>The normalized prefactor of the integral is \(1/[\sqrt\pi\,\ell\sqrt{2^vv!}]\). Set \(y=(x-\Delta/2)/\ell\). The product Gaussian is
+\(\exp[-y^2-\Delta^2/(4\ell^2)]\).
+The Hermite generating identity
+\(\sum_{v\ge0}H_v(z)t^v/v!=\exp(2zt-t^2)\)
+follows by Taylor-expanding \(e^{-(z-t)^2}\) and the Rodrigues formula proved in Chapter 13. Multiply the integral by this generating series with \(z=y-\Delta/(2\ell)\). On every disk \(|t|\le T\), the absolute integrand and its differentiated integrands are bounded by a polynomial in \(|y|\) times
+\(\exp[-y^2+2T|y|+T|\Delta|/\ell+T^2]\), which is integrable by completing the square on each half-line. Thus the integrated generating function is entire and coefficients may be extracted under the integral. For real \(t\), completing the square gives \(\int e^{-y^2+2ty}dy=\sqrt\pi e^{t^2}\); the real substitution \(y-t\) justifies the shift. Both sides are entire in complex \(t\), by the preceding bound and the power series of \(e^{t^2}\). Their equality on the real line implies equality everywhere by the identity theorem. This establishes the complex Gaussian identity used here, rather than shifting an integration contour without justification. The resulting integral is</p>
+\[\int e^{-y^2}e^{2t(y-\Delta/(2\ell))-t^2}dy
+=\sqrt\pi\,e^{-t\Delta/\ell}.\]
+<p>Its coefficient of \(t^v/v!\) is \(\sqrt\pi(-\Delta/\ell)^v\). Combining the prefactors gives \(C_v\). Squaring yields (26.25), and \(\sum_{v\ge0}|C_v|^2=e^{-S}\sum S^v/v!=1\). For \(\Delta=0\), only \(v=0\) remains. For \(S&gt;0\), the ratio of consecutive factors is \(S/(v+1)\), so the most intense overlaps lie near \(v=S\), with two equal maxima when \(S\) is a positive integer. ∎</p></div>
+<p>For \(S=2\), the first five factors are \(0.13533528,0.27067057,0.27067057,0.18044704,0.09022352\). They sum to \(0.94734698\); the remaining \(0.05265302\) lies at higher \(v\). Fig. 26.2 compares this progression with \(S=0.2\). These are normalized overlap weights. Observed emission or absorption strengths also contain transition-frequency factors, rotational/polarization factors and initial-state populations. The 1927 discussion gives the overlap mechanism while crediting Franck and Condon; it does not supply all those experimental inputs for a chosen molecule. <a href="#ref-bo">[1, pp. 458, 475–476]</a></p>
+<figure id="fig-overlap"><a href="../figures/ch26-franck-condon.svg"><img src="../figures/ch26-franck-condon.svg" alt="Normalized displaced-oscillator vibrational overlap probabilities for displacement parameters 0.2 and 2"></a><figcaption>Exact whole-line equal-curvature Franck–Condon factors \(e^{-S}S^v/v!\), \(v=0,\ldots,12\). \(S=\Delta^2/(2\ell^2)\) is dimensionless; the vertical axis is probability per final vibrational index. The omitted tails above \(v=12\) are reported in the reproducibility output. A shifted equilibrium changes which nuclear modes overlap, even with a constant electronic transition dipole.</figcaption></figure>
+
+<h2 id="centrifugal">26.12 The alternative rotating equilibrium</h2>
+<p>The original section 8 first separates a spherical harmonic in its (97)–(98). That product separation requires more than the fact that the radial nuclear kinetic coefficient is angle independent. In a model \(H_e=H_e(\xi)\) acting on an electronic space independent of the orientation \(\Omega\), substitution of \(\Psi=Y_{jm}(\Omega)\psi_j(x,\xi)\) gives
+\(\Delta_{S^2}(Y_{jm}\psi_j)=-j(j+1)Y_{jm}\psi_j\), while radial derivatives and \(H_e\) act only on \(\psi_j\). Projection onto the normalized \(Y_{jm}\) then yields a closed radial-electronic equation with centrifugal term \(\hbar^2j(j+1)/(2\mu_N\xi^2)\). This proves separation in that model. In laboratory electron coordinates a general clamped Coulomb potential depends on the nuclear axis, so \(H_0\psi_j\) need not be independent of \(\Omega\). Changing to rotating electron coordinates introduces angular derivative couplings instead, represented by (26.23). Thus (97) is not asserted as a general exact product separation for orientation-dependent electronic states. The scalar model used below satisfies the additional assumption explicitly.</p>
+<p>The last section of the original paper treats rotation before vibration. In the scalar diatomic model (26.20), fix \(j\) and define
+\(\beta=\hbar^2j(j+1)/\mu_N\), with units energy times length squared. The effective potential is \(E(R)+\beta/(2R^2)\). Its stationary radius \(R_j\) solves</p>
+\[E'(R_j)-\frac{\beta}{R_j^3}=0. \tag{26.26}\]
+<p>This is equality between the electronic restoring force and the outward centrifugal force. It reconstructs the rotating-equilibrium mechanism of original (99), (105)–(107), pp. 481–483, in the stated scalar sector. The original rotation quantum number is \(r\), its rotation energy is called \(R\), and our \(\beta\) is their \(\beta\). Those original letters have a different scope from modern separation \(R\).</p>
+<div class="note" id="source-kappa-power"><strong>A conflicting printed mass power.</strong> In the inspected p. 481, (99), the first numerator reads \(h^2\mu\kappa^2\), while its second expression is \(h^2r(r+1)/(8\pi^2J)\). Original (95) gives \(J=m\xi^2/(\mu\kappa^4)=\mu_N\xi^2\). Substituting that definition into the second expression gives
+\[
+\frac{h^2}{8\pi^2J}r(r+1)
+=\frac{h^2\mu\kappa^4}{8\pi^2m\xi^2}r(r+1),
+\]
+so the two printed sides are inconsistent. The \(\kappa^4\) value also agrees with (98), (106), and the nuclear kinetic scaling. The reconstruction uses this consistent fourth power, while preserving the literal \(\kappa^2\) as a source discrepancy.</div>
+<div class="prop" id="stretching"><strong>Proposition 26.6 — small-rotation stretching in a smooth surface model.</strong> If \(E\) is \(C^4\) near \(R_0&gt;0\), \(E'(R_0)=0\), \(K=E''(R_0)&gt;0\), then for sufficiently small \(\beta\ge0\) there is a unique nearby solution \(R_j=R_0+\delta\). Writing \(C=E'''(R_0)\), its expansion is</div>
+\[\begin{split}
+\delta={}&\frac{\beta}{KR_0^3}
+-\left(\frac3{K^2R_0^7}+\frac{C}{2K^3R_0^6}\right)\beta^2+O(\beta^3),\\
+\min_{\rm local}\left[E(R)+\frac\beta{2R^2}\right]
+={}&E_0+\frac\beta{2R_0^2}-\frac{\beta^2}{2KR_0^6}+O(\beta^3).
+\end{split}\tag{26.27}\]
+<div class="proof"><p>Choose a small closed interval around \(R_0\) on which \(R&gt;0\) and \(E''\ge K/2\). For \(\beta\ge0\), the derivative in \(R\) of the left side of (26.26) is \(E''+3\beta/R^4\ge K/2\). For sufficiently small \(\beta\) the values at the two endpoints have opposite signs by continuity from \(\beta=0\). The intermediate value theorem and strict monotonicity give existence and uniqueness. The mean value theorem also gives \(|\delta|\le C_1\beta\), since the residual at \(R_0\) is \(-\beta/R_0^3\).</p>
+<p>Taylor expansion with bounded derivatives gives
+\(0=K\delta+C\delta^2/2-\beta/R_0^3+3\beta\delta/R_0^4+O(\delta^3+\beta\delta^2)\).
+Put \(\delta=a_1\beta+a_2\beta^2\). The first coefficient gives \(Ka_1=R_0^{-3}\). The second gives \(Ka_2+Ca_1^2/2+3a_1/R_0^4=0\), proving the displayed \(a_2\). The resulting residual is \(O(\beta^3)\); strict derivative lower bound \(K/2\) bounds the difference between this approximate root and the exact root by \(O(\beta^3)\). This proves the remainder, not only its formal coefficients.</p>
+<p>Expand the effective energy:
+\(E_0+K\delta^2/2+\beta/(2R_0^2)-\beta\delta/R_0^3+O(\delta^3+\beta\delta^2)\).
+Substituting \(a_1\) gives the quadratic correction
+\(\beta^2/(2KR_0^6)-\beta^2/(KR_0^6)=-\beta^2/(2KR_0^6)\).
+The second derivative remains positive, so the root is the local minimum. ∎</p></div>
+<p>The small vibration around \(R_j\) has curvature \(E''(R_j)+3\beta/R_j^4\) and frequency
+\(\omega_j=\sqrt{[E''(R_j)+3\beta/R_j^4]/\mu_N}\).
+This follows by taking the second derivative of the same effective potential. It explains the rotation dependence of the oscillator used in original (109)–(112). For fixed \(j\), \(\beta=O(\kappa^4)\); the stretching energy in (26.27) is \(O(\kappa^8)\). If \(j\) grows as the mass grows, that order counting changes. One must state which quantum numbers remain fixed when taking a mass limit.</p>
+
+<h2 id="controlled">26.13 A controlled molecular grid approximation</h2>
+<p>A formal series supplies coefficients. An approximation theorem must bound a difference for a stated class of states. We prove one for a finite nuclear grid and finite electronic space, including its operator domain automatically. It is a molecular model in which nuclear kinetic couplings are small compared with a separated electronic band. Its constants explain why increasing grid resolution or approaching a crossing can destroy a bound.</p>
+<p>Let \(R_j\), \(j=1,\ldots,N\), be nuclear sites, with \(N\ge1\), \(q\ge2\), and \(\mathcal H=\mathbb C^N\otimes\mathbb C^q\) with norm squared \(\sum_j\|\Psi_j\|^2\). Let \(D=\operatorname{diag}(H_e(R_1),\ldots,H_e(R_N))\). Each electronic matrix has a selected normalized ground vector \(\phi_j\), energy \(E_j\), and all other eigenvalues at least \(E_c\). Suppose \(\max_jE_j=E_v&lt;E_c\). A Hermitian nuclear kinetic matrix \(K\), with units energy, acts on site labels; \(K\otimes I_q\) will be denoted \(K\) as well. Put</p>
+\[\begin{gathered}
+H_\eta=D+\eta K,\qquad k=\|K\|,\\
+P=\sum_j|j,\phi_j\rangle\langle j,\phi_j|,\qquad Q=I-P,\\
+A=PH_\eta P,\qquad C=QH_\eta Q,\qquad B=QH_\eta P.
+\end{gathered}\tag{26.28}\]
+<p>The dimensionless \(\eta\ge0\) may be the ratio of a reference nuclear mass to the actual mass. The isometry \(J:\mathbb C^N\to P\mathcal H\) is \((J\chi)_j=\phi_j\chi_j\). Its compressed surface Hamiltonian is the exact finite matrix</p>
+\[(J^\dagger A J)_{jl}=E_j\delta_{jl}+\eta K_{jl}\langle\phi_j,\phi_l\rangle.\tag{26.29}\]
+<p>Electronic overlaps on hopping links are the grid counterpart of the derivative connection and geometric correction. Setting every overlap to one is an additional approximation. Under \(\phi_j\mapsto e^{i\theta_j}\phi_j\), the overlaps acquire \(e^{-i\theta_j}e^{i\theta_l}\), and (26.29) is conjugated by the diagonal unitary on \(\chi\); its energies are unchanged.</p>
+<div class="thm" id="finite-bo-bound"><strong>Theorem 26.1 — explicit stationary and finite-time errors.</strong> Assume \(g_0=E_c-E_v&gt;2\eta k\), and write \(a=E_v+\eta k\), \(c=E_c-\eta k\), \(\Delta=c-a&gt;0\), \(b=\|B\|\le\eta k\). List the \(N\) eigenvalues \(\alpha_j\) of \(A\) increasingly and all eigenvalues \(\lambda_j\) of \(H_\eta\) increasingly, including multiplicity. Exactly \(N\) eigenvalues lie below \(c\), and
+\[\alpha_j-\frac{2b^2}{\Delta}\le\lambda_j\le\alpha_j\quad(1\le j\le N),\qquad
+\|Q\Psi\|\le\frac b\Delta\|P\Psi\|\tag{26.30}\]
+for any low-band eigenvector \(\Psi\). For any unit \(\chi\in\mathbb C^N\) and real \(t\),
+\[\left\|e^{-itH_\eta/\hbar}J\chi-J e^{-itJ^\dagger A J/\hbar}\chi\right\|
+\le\frac{|t|b}{\hbar}.\tag{26.31}\]
+The energy error is \(O(\eta^2)\), electronic leakage amplitude \(O(\eta)\), for fixed grid and fixed positive limiting gap. Equation (26.31) is a finite-time bound, not uniform as \(|t|\to\infty\).</div>
+<div class="proof"><p><strong>The variational comparison.</strong> For a Hermitian \(d\times d\) matrix \(T\) with increasing eigenvalues \(\nu_j\), diagonalization shows
+\(\nu_j=\min_{\dim S=j}\max_{\|u\|=1,u\in S}\langle u,Tu\rangle\).
+The span of the first \(j\) eigenvectors attains the upper bound. Any \(j\)-dimensional \(S\) intersects the span of eigenvectors \(j,\ldots,d\) nontrivially because the dimensions sum to \(d+1\); a unit vector in the intersection has Rayleigh quotient at least \(\nu_j\). This proves the other inequality. Reversing the two spans proves
+\(\nu_j=\max_{\dim S=d-j+1}\min_{\|u\|=1,u\in S}\langle u,Tu\rangle\).
+Thus operator order implies ordered eigenvalue order, and a norm-\(r\) perturbation moves each ordered eigenvalue by at most \(r\), since every unit Rayleigh quotient moves by at most \(r\).</p>
+<p><strong>Gap and counting.</strong> On \(P\mathcal H\), \(A\le aI\), because \(D\le E_v\) there and \(\eta K\le\eta k\). On \(Q\mathcal H\), \(C\ge cI\). The first \(j\) eigenvectors of \(A\) are an allowed trial subspace for \(H_\eta\), giving \(\lambda_j\le\alpha_j\). Hence \(\lambda_N\le a&lt;c\). Applying max–min for \(\lambda_{N+1}\) to the \((d-N)\)-dimensional subspace \(Q\mathcal H\) gives \(\lambda_{N+1}\ge c\). Exactly \(N\) eigenvalues lie below \(c\).</p>
+<p><strong>Energy error.</strong> Write a vector as \(u+v\), \(u=Pu\), \(v=Qv\). For every \(\delta&gt;0\),
+\(2|\langle v,Bu\rangle|\le2b\|u\|\|v\|\le(b^2/\delta)\|u\|^2+\delta\|v\|^2\).
+Consequently \(H_\eta\ge\operatorname{diag}(A-b^2/\delta,C-\delta)\). Choose \(\delta=\Delta/2\). The lower-right block is at least \(c-\Delta/2=a+\Delta/2&gt;a\), while every eigenvalue of the upper block is at most \(a\). The first \(N\) eigenvalues of that block diagonal matrix are precisely \(\alpha_j-2b^2/\Delta\). Operator-order min–max gives the lower bound.</p>
+<p><strong>Leakage.</strong> Projection of the eigenvalue equation onto \(Q\) gives \((C-\lambda)Q\Psi=-BP\Psi\). Since \(\lambda\le a\), diagonalization bounds the inverse of \(C-\lambda\) by \(1/(c-a)=1/\Delta\). Taking norms proves (26.30). Substitution back gives the exact eliminated equation
+\([A-B^\dagger(C-\lambda)^{-1}B]P\Psi=\lambda P\Psi\).
+Its correction is negative with norm at most \(b^2/\Delta\). The proved ordered-eigenvalue bound uses the slightly looser factor two and requires no differentiability of eigenvalue branches.</p>
+<p><strong>Time error.</strong> Finite Hermitian matrix exponentials are differentiable and unitary, by their power series and diagonalization. Set \(A_0=J^\dagger A J\). Differentiate \(F(s)=e^{-i(t-s)H_\eta/\hbar}J e^{-isA_0/\hbar}\). The result is
+\(F'(s)=(i/\hbar)e^{-i(t-s)H_\eta/\hbar}(H_\eta J-JA_0)e^{-isA_0/\hbar}\).
+The middle residual has range in \(Q\) and norm \(b\). Integrate between zero and \(t\), reversing limits for negative \(t\), and take norms. This proves (26.31). ∎</p></div>
+<p>For a second-difference kinetic energy on \(N\) equally spaced nuclear sites, with zero exterior boundary values, take \(K=t_0\operatorname{tridiag}(-1,2,-1)\), \(t_0=\hbar^2/(2M_0h_R^2)\). The sine vectors \(\sqrt{2/(N+1)}\sin(jl\pi/(N+1))\) have eigenvalues \(2t_0[1-\cos(l\pi/(N+1))]\): insert the sine and use \(\sin((j+1)x)+\sin((j-1)x)=2\sin(jx)\cos x\). The normalization follows from \(2\sin^2u=1-\cos2u\) and the finite geometric sum \(\sum_{j=0}^Ne^{2\pi ilj/(N+1)}=0\) for \(1\le l\le N\). Distinct eigenvalues make the \(N\) normalized eigenvectors orthogonal and complete. Hence \(k=2t_0[1+\cos(\pi/(N+1))]&lt;4t_0\).</p>
+<p>The bound is useful on a fixed grid and limited configuration region. As \(h_R\to0\), \(k\) grows like \(h_R^{-2}\); the condition can fail even when a continuum low-energy approximation is good. A pointwise electronic gap need not imply \(E_c&gt;E_v\) over a large region: ranges of two surfaces can overlap. A continuum theorem needs momentum or energy localization, regular projections in a common domain, propagation control and a remainder estimate. Those hypotheses are not consequences of the phrase “the nuclei are heavy.”</p>
+
+<h2 id="crossing">26.14 An avoided crossing solved explicitly</h2>
+<p>Use a fixed orthonormal two-state electronic basis and
+\(H_e(x)=\alpha x\,\sigma_z+\delta\,\sigma_x\), where
+\(\sigma_z=\begin{pmatrix}1&amp;0\\0&amp;-1\end{pmatrix}\),
+\(\sigma_x=\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}\).
+The displacement \(x\) is a length, \(\alpha&gt;0\) an energy per length, and \(\delta&gt;0\) an energy. This electronic model alone is not a binding molecular potential; a finite interval or added confining scalar surface specifies nuclear binding.</p>
+<p>The determinant of \(H_e-EI\) is \(E^2-\alpha^2x^2-\delta^2\). Set \(\rho(x)=\sqrt{\alpha^2x^2+\delta^2}\) and choose \(0&lt;\theta(x)&lt;\pi\) with \(\cos\theta=\alpha x/\rho\), \(\sin\theta=\delta/\rho\). The normalized eigenvectors are</p>
+\[\phi_+=\binom{\cos(\theta/2)}{\sin(\theta/2)},\quad
+\phi_-=\binom{-\sin(\theta/2)}{\cos(\theta/2)},\quad
+E_\pm=\pm\rho,\quad \theta'=-\frac{\alpha\delta}{\rho^2}.\tag{26.32}\]
+<div class="proof"><p>The norms are one and the inner product zero by the sine/cosine identities. Multiplying
+\(H_e/\rho=\cos\theta\,\sigma_z+\sin\theta\,\sigma_x\)
+into each vector, the half-angle addition identities give eigenvalues plus and minus one. Differentiating \(\cos\theta=\alpha x/\rho\) gives
+\(-\sin\theta\,\theta'=\alpha\delta^2/\rho^3\).
+Since \(\sin\theta=\delta/\rho&gt;0\), division proves the derivative formula. ∎</p></div>
+<p>Write \(c(x)=\theta'(x)/2\). Since \(\phi_+'=c\phi_-\), \(\phi_-'=-c\phi_+\), the derivative matrix is
+\(d=\begin{pmatrix}0&amp;-c\\c&amp;0\end{pmatrix}\)
+and \(d'+d^2=\begin{pmatrix}-c^2&amp;-c'\\c'&amp;-c^2\end{pmatrix}\).
+The exact kinetic energy is \(-\hbar^2(\partial_x+d)^2/(2M)\). Its compressed lower block is</p>
+\[H_-=-\frac{\hbar^2}{2M}\partial_x^2-\rho+G_-,\quad
+A_-=0,\quad G_-=\frac{\hbar^2\alpha^2\delta^2}{8M\rho^4},\quad
+|d_{+,-}|=\frac{\alpha\delta}{2(\alpha^2x^2+\delta^2)}.\tag{26.33}\]
+<p>The off-diagonal kinetic terms contain both \(2c\partial_x\) and \(c'\). Dropping only one breaks the squared-connection identity. The minimum gap is \(2\delta\); at zero, \(|d_{+,-}|=\alpha/(2\delta)\) and \(G_-=\hbar^2\alpha^2/(8M\delta^2)\). For \(\alpha=1\,\mathrm{eV\,\text{Å}^{-1}}\), \(\delta=0.2\,\mathrm{eV}\), \(M=1\,\mathrm u\), the gap is \(0.4\,\mathrm{eV}\), the maximum coupling \(2.5\,\text{Å}^{-1}\), and \(G_-(0)=0.0130630\,\mathrm{eV}\). Fig. 26.3 displays the gap dependence. Shrinking the gap can overcome the small inverse mass.</p>
+<figure id="fig-crossing"><a href="../figures/ch26-crossing.svg"><img src="../figures/ch26-crossing.svg" alt="Two electronic avoided-crossing energies and derivative-coupling peaks for gaps 0.4 and 0.1 electronvolt"></a><figcaption>Model (26.32)–(26.33), \(\alpha=1\,\mathrm{eV\,\text{Å}^{-1}}\), \(\delta=0.20\) or \(0.05\,\mathrm{eV}\). The coupling has units inverse Å and peaks at \(\alpha/(2\delta)\). Its width is of order \(\delta/\alpha\). Electronic curves are not measured molecular surfaces. The geometric potential uses the separately declared nuclear mass.</figcaption></figure>
+<p>For the finite theorem's numerical example sample \(x_j=-2+0.2j\) Å, \(j=0,\ldots,20\), and add \([\rho(x)+k_sx^2/2]I\), \(k_s=0.01\,\mathrm{eV\,\text{Å}^{-2}}\). The lower surface is then \(k_sx^2/2\), with \(E_v=0.02\,\mathrm{eV}\); the upper is \(k_sx^2/2+2\rho\), with \(E_c=0.4\,\mathrm{eV}\). Use \(\delta=0.2\,\mathrm{eV}\), \(M_0=10000m_e\) and the Dirichlet second-difference matrix. The saved computation compares all 21 compressed-band energies with the lowest 21 full energies and verifies (26.30) for \(\eta=1,1/2,1/4,1/8\). Its mass and confinement differ from the \(1\,\mathrm u\) geometric-potential illustration.</p>
+<p>At \(\eta=1\), the sufficient gap bound is \(\Delta=0.30418816\,\mathrm{eV}\), and the actual off-diagonal norm is \(b=0.0053794012\,\mathrm{eV}\). The largest of the 21 computed energy errors is \(0.0123008\,\mathrm{meV}\), below the proved bound \(0.190264\,\mathrm{meV}\). The largest discarded-to-retained component ratio is \(0.00542614\), below \(b/\Delta=0.01768445\). The theorem bounds a complete finite band, while the numerical comparison shows how conservative these constants are in this model.</p>
+<p>At \(\delta=0\), the fixed-basis channels are diagonal and cross. The lower eigenvalue \(-|\alpha x|\) has a derivative jump at zero. An individually labeled lower eigenvector cannot be chosen continuously across zero. The full two-state subspace remains regular. The singularity lies in the one-surface choice, not in the original matrix.</p>
+
+<h2 id="phase">26.15 A conical intersection and a molecular phase</h2>
+<p>Let two nuclear coordinates be \(X=\rho_0\cos\theta\), \(Y=\rho_0\sin\theta\), with fixed radius \(\rho_0&gt;0\). The electronic matrix \(H_e(X,Y)=g(X\sigma_z+Y\sigma_x)\), \(g&gt;0\) in energy per length, has a conical degeneracy only at the origin. On the circle put \(b=g\rho_0&gt;0\). The energies are \(\pm b\), and a normalized real lower eigenvector is \(\phi_-(\theta)=(-\sin(\theta/2),\cos(\theta/2))^{\mathsf T}\). It is smooth along the interval, with \(\langle\phi_-,\phi_-'\rangle=0\), \(\|\phi_-'\|^2=1/4\), but \(\phi_-(2\pi)=-\phi_-(0)\).</p>
+<p>A single-valued molecular wave \(\Psi=\phi_-\chi\) therefore requires \(\chi(\theta+2\pi)=-\chi(\theta)\) in this real gauge. For angular moment of inertia \(I&gt;0\), put \(a=\hbar^2/(2I)\). The compressed operator is</p>
+\[H_{\rm low}=-a\partial_\theta^2-b+\frac a4,\quad
+\chi_k=\frac{e^{ik\theta}}{\sqrt{2\pi}},\quad k\in\mathbb Z+\tfrac12,\quad
+\mathcal E_k^{P}=-b+a(k^2+\tfrac14).\tag{26.34}\]
+<div class="proof"><p>The connection is zero and the geometric potential is \(a/4\). The antiperiodic conditions on the operator domain are
+\(\chi(2\pi)=-\chi(0)\), \(\chi'(2\pi)=-\chi'(0)\).
+The unit-norm modes \(e^{ik\theta}/\sqrt{2\pi}\) obey them for half-integer \(k\). Multiplication by \(e^{-i\theta/2}\) maps this space and domain to the periodic circle. Fourier completeness proves completeness here, and the coefficient domain \(\sum k^4|c_k|^2&lt;\infty\) gives self-adjointness by the adjoint coefficient test of Chapters 13–15. Differentiation gives the energy formula. ∎</p></div>
+<p>A globally periodic complex electronic frame is \(\widetilde\phi_-=e^{i\theta/2}\phi_-\). The gauge law gives \(\widetilde A=-\hbar/2\) and periodic \(\widetilde\chi=e^{-i\theta/2}\chi\). The kinetic energies are \(a(m+1/2)^2\), \(m\in\mathbb Z\), again with \(G=a/4\). The loop factor is
+\(\exp[(i/\hbar)\int_0^{2\pi}\widetilde A\,d\theta]=e^{-i\pi}=-1\).
+A smooth single-valued phase on the circle changes the integral by an integer multiple of \(2\pi\hbar\), since its endpoint phase changes by \(2\pi n\); it cannot remove this minus sign. A local choice \(A=0\) retains the effect in its boundary condition.</p>
+<p>The historical trail belongs to later work: Herzberg and Longuet-Higgins's 1963 surface-intersection paper, Mead and Truhlar's 1979 nuclear vector-potential treatment and its 1983 erratum, and Berry's 1984 general phase paper. Berry explicitly cites molecular predecessors. This solved model does not attribute connection terminology or a geometric-phase theorem to 1927. <a href="#ref-hlh">[7]</a> <a href="#ref-mt">[8]</a> <a href="#ref-berry">[9, pp. 45–49]</a></p>
+<p>Fig. 26.4 shows the sign change without introducing any phase convention at the degenerate point.</p>
+<figure id="fig-phase"><a href="../figures/ch26-phase.svg"><img src="../figures/ch26-phase.svg" alt="Two real normalized electronic eigenvector components along a nuclear circle; the electronic vector reverses sign after one complete nuclear circuit"></a><figcaption>Real lower electronic eigenvector on the circle around the conical degeneracy. The horizontal coordinate is the nuclear angle divided by π; the vertical amplitudes are dimensionless. The vector starts at (0,1) and ends at (0,−1), with unit norm at every angle. These endpoints represent the same electronic ray but force an antiperiodic nuclear amplitude in this gauge. The nuclear loop is at positive radius and never passes through the degeneracy.</figcaption></figure>
+<h3 id="exact-ring">The full two-component ring, without an adiabatic assertion</h3>
+<p>The ring model has an exact solution that tests the projection. On periodic two-component waves take
+\(H_{\rm ring}=-a\partial_\theta^2I_2+b(\cos\theta\,\sigma_z+\sin\theta\,\sigma_x)\).
+Let
+\(U(\theta)=e^{-i\theta\sigma_y/2}
+=\begin{pmatrix}\cos(\theta/2)&amp;-\sin(\theta/2)\\\sin(\theta/2)&amp;\cos(\theta/2)\end{pmatrix}\),
+where \(\sigma_y=\begin{pmatrix}0&amp;-i\\i&amp;0\end{pmatrix}\).
+Multiplication gives \(U^\dagger H_eU=b\sigma_z\) and
+\(U^\dagger(-i\partial_\theta)U=-i\partial_\theta-\sigma_y/2\).
+Because \(U(2\pi)=-I\), \(y=U^\dagger\Psi\) is antiperiodic. On the Fourier mode with half-integer \(k\), the exact block is</p>
+\[h_k=a(k^2+\tfrac14)I_2-ak\sigma_y+b\sigma_z,\quad
+\mathcal E_{k,\pm}=a(k^2+\tfrac14)\pm L_k,\quad
+L_k=\sqrt{b^2+a^2k^2}.\tag{26.35}\]
+<p>Indeed \((-ak\sigma_y+b\sigma_z)^2=(a^2k^2+b^2)I\), since the cross anticommutator is zero. The determinant has roots \(\pm L_k\). A normalized lower eigenvector and physical wave are</p>
+\[v_{k,-}=\binom{-iak/\sqrt{2L_k(L_k+b)}}{\sqrt{(L_k+b)/(2L_k)}},
+\quad \Psi_{k,-}(\theta)=\frac1{\sqrt{2\pi}}U(\theta)e^{ik\theta}v_{k,-}.\tag{26.36}\]
+<p>The first row of \((b\sigma_z-ak\sigma_y+L_kI)v=0\) is
+\((b+L_k)v_1+iakv_2=0\), which the displayed vector satisfies. Its squared norm is
+\(a^2k^2/[2L_k(L_k+b)]+(L_k+b)/(2L_k)=1\),
+using \(a^2k^2=L_k^2-b^2\). Substitution proves the second row too. Two minus signs at \(\theta+2\pi\) make \(\Psi\) periodic. Unitarity of \(U\) and the normalized Fourier factor give unit norm. Both eigenvectors in each block and every half-integer \(k\) form a complete basis, because the antiperiodic Fourier decomposition is complete. The square-summable energy-weighted coefficients define the self-adjoint domain. The potential is bounded; graph comparison and the nonreal Neumann inverse argument identify this domain with periodic \(H^2\).</p>
+<p>The compressed lower energy exceeds the exact lower energy by</p>
+\[0\le\mathcal E_k^{P}-\mathcal E_{k,-}
+=L_k-b=\frac{a^2k^2}{L_k+b}\le\frac{a^2k^2}{2b}.\tag{26.37}\]
+<p>The probability in the discarded upper electronic component is</p>
+\[\left|(v_{k,-})_1\right|^2
+=\frac12(1-b/L_k)=\frac{a^2k^2}{2L_k(L_k+b)}
+\le\frac{a^2k^2}{4b^2}.\tag{26.38}\]
+<p>These are controlled errors in a regular nuclear model, at each specified angular index. They show the inverse-gap dependence and failure of uniformity for arbitrarily large \(|k|\). For \(a=1\,\mathrm{meV}\), \(b=100\,\mathrm{meV}\), \(k=1/2\), the error is \(0.0012499922\,\mathrm{meV}\), and the upper-state probability is \(0.0000062498828\). The sign boundary effect persists even when the energy correction is small. No individual electronic eigenvector was differentiated at the conical point \(\rho_0=0\), outside the circle.</p>
+
+<h2 id="limits">26.16 What the separation captures and what it misses</h2>
+<p>The method explains why one electronic surface supports nuclear vibrational and rotational structure, why isotope changes affect their scales differently, and why transition strengths depend on overlaps of waves from different surfaces. The exact channel equations explain what a single-surface approximation discards. Projection retains a connection and a positive geometric term; a global sign condition can survive a large local gap.</p>
+<p>The mathematical boundaries are specific. The 1927 expansion assumes smooth selected electronic data, a stable quadratic minimum, and suitable nonresonant nuclear states. It does not resolve the full electronic degeneracy problem. The finite-grid theorem proves stationary and finite-time estimates on a fixed grid with globally separated band ranges. The exact ring gives a second controlled regular model. Neither theorem establishes a uniform approximation for all nuclear momenta, all times, all Coulomb configurations or dissociation thresholds. At collisions, ionization thresholds, conical intersections, resonant vibrations and high rotation, additional analysis or coupled surfaces are required.</p>
+<p>Electron spin, electronic antisymmetry, identical-nucleus permutation symmetry, radiation and relativistic effects belong to the physical specification, not to an algebraic mass expansion alone. A fixed electronic symmetry sector can remove an artificial labeling degeneracy; it cannot remove a physical crossing. Nuclear exchange may restrict allowed rotational states. The scalar unrestricted rotor above deliberately does not impose those species-dependent restrictions.</p>
+<div class="table-scroll"><table><thead><tr><th>Term</th><th>Meaning in this chapter</th><th>Limit</th></tr></thead><tbody>
+<tr><td>Electronic surface</td><td>An eigenvalue \(E_a(R)\) of a clamped-nuclei Hamiltonian, including nuclear repulsion here</td><td>May meet other surfaces or a continuum</td></tr>
+<tr><td>Adiabatic basis</td><td>A locally chosen electronic eigenbasis depending on nuclear coordinates</td><td>Does not itself imply slow or transition-free dynamics</td></tr>
+<tr><td>Derivative coupling</td><td>\(\langle\phi_a,\partial_R\phi_b\rangle\), units inverse length</td><td>Individual-band formula needs regularity and isolation</td></tr>
+<tr><td>Connection</td><td>\(A=i\hbar\Phi^\dagger d\Phi\), transforming by (26.9)</td><td>Frame dependent; scalar loop factor is invariant; a matrix loop transforms by conjugation, so its conjugacy class is invariant</td></tr>
+<tr><td>Geometric potential</td><td>Positive \(G=\sum\hbar^2(\partial\Phi)^\dagger Q(\partial\Phi)/(2M)\)</td><td>Exact in compression, not proof that compression is accurate</td></tr>
+<tr><td>Original \(\kappa\)</td><td>\((m/M)^{1/4}\), with dimensionless \(\mu_l=M/M_l\)</td><td>Not the modern nuclear reduced mass \(\mu_N\)</td></tr>
+<tr><td>\(W^{(j)},V_n^{(j)}\)</td><td>Original mass-series coefficient and displacement-series coefficient</td><td>Different expansions; superscripts include Taylor factorials</td></tr>
+<tr><td>Franck–Condon factor</td><td>Squared vibrational overlap under a stated electronic-dipole approximation</td><td>Not an entire measured line intensity</td></tr>
+</tbody></table></div>
+
+<h2 id="problems">26.17 Problems with complete solutions</h2>
+<div class="problem" id="problem-flat"><strong>Problem 26.1 — a flat minimum changes the small parameter.</strong> In dimensionless electronic units take \(H_\kappa=-\kappa^4\partial_x^2+c x^{2p}\), \(c&gt;0\), integer \(p\ge1\). Find the nuclear length and energy scalings by an exact unitary dilation.
+<details><summary>Complete solution</summary><p>Put \(x=\kappa^\gamma y\) and \(u(x)=\kappa^{-\gamma/2}v(y)\), so \(\int|u|^2dx=\int|v|^2dy\). The kinetic coefficient becomes \(\kappa^{4-2\gamma}\), the potential coefficient \(\kappa^{2p\gamma}\). Equality requires \(4-2\gamma=2p\gamma\), so \(\gamma=2/(p+1)\). Thus the dilated operator is exactly \(\kappa^{4p/(p+1)}[-\partial_y^2+c y^{2p}]\) on the transported domain. Every spectral energy scales by that factor. For \(p=1\), length is \(\kappa\), energy \(\kappa^2\). For a quartic minimum \(p=2\), length is \(\kappa^{2/3}\), energy \(\kappa^{8/3}\); an integer series in the original \(\kappa\) need not have the same structure.</p></details></div>
+<div class="problem" id="problem-gauge"><strong>Problem 26.2 — a harmless local phase.</strong> Start with the real lower state of the avoided crossing. Replace it by \(e^{i\lambda x}\phi_-\), with real \(\lambda\) in inverse meters. Compute \(A'\), \(G'\), and the transformed nuclear wave and kinetic operator.
+<details><summary>Complete solution</summary><p>Initially \(A=0\), \(G=\hbar^2\theta'^2/(8M)\). The gauge law gives \(A'=-\hbar\lambda\), \(G'=G\), \(\chi'=e^{-i\lambda x}\chi\). Direct differentiation gives
+\(( -i\hbar\partial_x+\hbar\lambda)e^{-i\lambda x}\chi=e^{-i\lambda x}(-i\hbar\partial_x)\chi\).
+Applying it twice proves identical kinetic energies and the complete conjugation law. The derivative of the electronic phase contributes only along \(\phi\); \(Q\) kills it, explaining \(G'=G\).</p></details></div>
+<div class="problem" id="problem-resonance"><strong>Problem 26.3 — why a zero odd diagonal is insufficient.</strong> For two oscillators with \(\Omega_2=2\Omega_1\), find the third-order eigenvalues in the resonant span of \(|2,0\rangle,|0,1\rangle\) for \(K_3=a q_1^2q_2\). Use masses one in the normal coordinates.
+<details><summary>Complete solution</summary><p>The unperturbed energies agree: \(\hbar\Omega_1(2+1/2)+2\hbar\Omega_1(0+1/2)=7\hbar\Omega_1/2\), and \(\hbar\Omega_1/2+2\hbar\Omega_1(1+1/2)=7\hbar\Omega_1/2\). Each diagonal matrix element vanishes by parity. Put \(\ell_j=\sqrt{\hbar/\Omega_j}\). From \(q=(\ell/\sqrt2)(A+A^\dagger)\), \(\langle2|q_1^2|0\rangle=\ell_1^2/\sqrt2\), \(\langle0|q_2|1\rangle=\ell_2/\sqrt2\). The off-diagonal element is \(z=a\ell_1^2\ell_2/2\). For real \(a\), the matrix is \(\begin{pmatrix}0&amp;z\\z&amp;0\end{pmatrix}\); its normalized eigenvectors are the symmetric and antisymmetric combinations, with eigenvalues \(z,-z\). The full molecular energies split by \(2\kappa^3|z|\) at this order. Parity sets diagonal entries to zero, not this whole degenerate matrix.</p></details></div>
+<div class="problem" id="problem-weights"><strong>Problem 26.4 — normalization and width of an overlap progression.</strong> For (26.25), compute the mean and variance of the final index \(v\). What happens when the nuclear mass is doubled while the displacement and surface curvature remain fixed?
+<details><summary>Complete solution</summary><p>The exponential series gives \(\sum vp_v=e^{-S}S\sum_{w\ge0}S^w/w!=S\). Similarly \(\sum v(v-1)p_v=S^2\), so \(\sum v^2p_v=S^2+S\), and the variance is \(S\). Since \(\ell\propto\mu_N^{-1/4}\), doubling mass makes \(\ell^2\) smaller by \(1/\sqrt2\), hence \(S\) larger by \(\sqrt2\). The final-index mean and variance both increase by \(\sqrt2\); the oscillator energy spacing decreases by \(1/\sqrt2\). This statement holds within the equal-curvature Condon model.</p></details></div>
+<div class="problem" id="problem-grid"><strong>Problem 26.5 — the accuracy of a band compression.</strong> In energy units eV let \(E_v=0.05\), \(E_c=1\), \(\eta k=0.02\), and the actual off-diagonal norm \(b=0.003\). Give the theorem's energy and mixing bounds. How can a fine grid defeat the same estimate?
+<details><summary>Complete solution</summary><p>Here \(\Delta=1-0.05-2(0.02)=0.91\,\mathrm{eV}\). Thus \(\alpha_j-\lambda_j\le2(0.003)^2/0.91=0.0000197802198\,\mathrm{eV}\). The component ratio is at most \(0.003/0.91=0.0032967033\); its squared ratio is at most \(0.0000108682526\). For a normalized state, \(q^2\le r^2p^2\) with \(p^2+q^2=1\) gives the slightly sharper \(q^2\le r^2/(1+r^2)\). At fixed mass a second-difference kinetic norm grows as \(h_R^{-2}\). Refining the grid can violate \(E_c-E_v&gt;2\eta k\). The theorem then makes no assertion, even though a low-momentum continuum state could still be well approximated.</p></details></div>
+<div class="problem" id="problem-ring"><strong>Problem 26.6 — an omitted geometric scalar changes a leading energy.</strong> For the conical ring, compare the lowest projected energy with a calculation retaining the half-integer boundary condition but dropping \(G\). Explain why the sign effect is not evidence of an actual electron spin.
+<details><summary>Complete solution</summary><p>The smallest \(k^2\) is \(1/4\), at \(k=\pm1/2\). Formula (26.34) gives \(-b+a/2\). Omitting \(G=a/4\) gives \(-b+a/4\), smaller by \(a/4\). This is the same inverse-inertia order as the retained kinetic term, so a large mass does not justify dropping it relative to that term. The electronic space was an abstract two-state space with Hamiltonian \(g(X\sigma_z+Y\sigma_x)\); no physical electron-spin variable or spin-statistics postulate was introduced. The sign is the holonomy of an electronic eigenline around a conical degeneracy in nuclear configuration space. The complete molecular wave is periodic.</p></details></div>
+
+<h2 id="sources">26.18 Original-publication trail and documentary notes</h2>
+<ol class="references">
+<li id="ref-bo">M. Born and R. Oppenheimer, “Zur Quantentheorie der Molekeln,” <i>Annalen der Physik</i>, fourth series <b>84</b>, no. 20 (1927), 457–484; cumulative volume <b>389</b>, issue 20. <a href="https://doi.org/10.1002/andp.19273892002">doi:10.1002/andp.19273892002</a>. <a href="https://archive.org/details/sim_annalen-der-physik_1927_84_20">Internet Archive complete issue</a>; <a href="../publication-notes.html?artifact=research%2Fch26-born-oppenheimer1927.pdf">local original-language article extracted from that issue</a>. All 28 article page images inspected. Opening program and precursor credit pp. 457–458; Jordan acknowledgment p. 458 footnote; masses and notation pp. 459–461, (1)–(12); clamped problem and degeneracy restriction p. 462, (13)–(15); derivative identities pp. 463–464, (16)–(26); mass-series hierarchy pp. 465–466, (27)–(35); equilibrium pp. 467–468, (36)–(44); harmonic and odd-order argument pp. 468–471, (45)–(58); fourth-order solvability pp. 472–474, (63)–(73); dipole matrices pp. 475–476, (74)–(77); diatomic coefficients pp. 477–478, (78)–(90); electronic angular derivatives and explicitly qualified classical substitute pp. 479–480, (91)–(94); alternate rotating-equilibrium expansion pp. 481–484, (95)–(112a). Receipt 25 August 1927 appears on p. 484. The January 1927 date in the DOI record precedes receipt and cannot establish the date of public availability. The literal frequency discrepancy on pp. 478 and 483 is discussed in <a href="#diatomic">§26.8</a>; no separate correction has been established here.</li>
+<li id="ref-bethe">H. A. Bethe, “J. Robert Oppenheimer,” <i>Biographical Memoirs</i> <b>71</b> (National Academy of Sciences, 1997), 175–218; <a href="https://www.nasonline.org/wp-content/uploads/2024/06/oppenheimer-j-robert.pdf">NAS scan</a>. The scan identifies a reprint from <i>Biographical Memoirs of Fellows of the Royal Society</i> <b>14</b> (1968), 391–416, <a href="https://doi.org/10.1098/rsbm.1968.0016">doi:10.1098/rsbm.1968.0016</a>. The DOI record lists “J. Robert Oppenheimer, 1904–1967,” pp. 390–416. The starting page 391 above follows the NAS reprint credit. Accessed NAS text pp. 176–178 for education, Born's invitation and the joint molecular work; retrospective testimony, not a 1927 letter. No facsimile is reproduced under an assumed license.</li>
+<li id="ref-aip">American Institute of Physics, Niels Bohr Library &amp; Archives, <a href="https://www.aip.org/library/behind-the-scenes-at-the-oppenheimer-fireside-chat">“Behind-the-Scenes at the Oppenheimer Fireside Chat”</a>, section “Notes from Göttingen: Max Born Lecture Notes.” Institutional account identifies Born's adviser role and Oppenheimer's 1926–1927 Göttingen setting; associated Max Born Lecture Notebooks Collection, AR 1999-6. The account and catalogue context were inspected; a full archival notebook or correspondence collation is not claimed. This short episode does not replace the book's separate full-life portrait obligations for Born and Oppenheimer.</li>
+<li id="ref-precursor">M. Born and W. Heisenberg, “Zur Quantentheorie der Molekeln,” <i>Annalen der Physik</i>, fourth series <b>74</b> (1924), 1–31; cumulative <b>379</b>, issue 9, <a href="https://doi.org/10.1002/andp.19243790902">doi:10.1002/andp.19243790902</a>. Publisher metadata verified; the 1927 authors' comparison is inspected on their pp. 457–458. The 1924 argument is not independently reconstructed in this chapter. The 1927 paper cites a separate rotating-molecule precursor on pp. 459, 481 and 483. Max Born and Erich Hückel, “Zur Quantentheorie mehratomiger Molekeln,” <i>Physikalische Zeitschrift</i> <b>24</b> (1923), 1–12, is identified in the <a href="https://www.deutsche-biographie.de/dbo072222.html">Hückel bibliography</a> and the <a href="https://ftp.math.utah.edu/pub/bibnet/authors/b/born-max.pdf#page=50">Born bibliography</a>. The two earlier studies cited on p. 458 are H. A. Kramers, “Über die Quantelung rotierender Moleküle,” <i>Zeitschrift für Physik</i> <b>13</b> (1923), 343–350, and H. A. Kramers and W. Pauli, “Zur Theorie der Bandenspektren,” ibid., 351–367, per <a href="https://www.lorentz.leidenuniv.nl/IL-publications/Kramers.html">Leiden’s bibliography</a>. The titles and ranges here come from bibliographies. The comparison on p. 479 is Born and Oppenheimer’s own. The three 1923 originals still require technical collation.</li>
+<li id="ref-bh">Max Born and Kun Huang, <i>Dynamical Theory of Crystal Lattices</i> (Oxford: Clarendon Press, 1954), xii + 420 pp., International Series of Monographs on Physics. <a href="https://ndlsearch.ndl.go.jp/books/R100000002-I000006137916">National Diet Library edition record</a>. Original-book metadata only; a full technical reading of its adiabatic chapter is not claimed. The exact moving electronic-basis expansion above is a modern derivation; calling it a Born–Huang expansion does not make it text copied from the joint 1927 paper.</li>
+<li id="ref-bf">M. Born and V. Fock, “Beweis des Adiabatensatzes,” <i>Zeitschrift für Physik</i> <b>51</b> (1928), 165–180, <a href="https://doi.org/10.1007/BF01343193">doi:10.1007/BF01343193</a>. Separate time-adiabatic publication, not the stationary molecular expansion of 1927. Publisher metadata and accessible original OCR of opening p. 165 were inspected; complete page-image collation and reproduction of its proof are not claimed. Its opening cites Born, “Das Adiabatenprinzip in der Quantenmechanik,” <i>Zeitschrift für Physik</i> <b>40</b>, 167–192, <a href="https://doi.org/10.1007/BF01400360">doi:10.1007/BF01400360</a>, using 1926. The original volume’s contents p. IV records closure of nos. 3–4 on 6 December 1926. Born’s p. 167 gives receipt on 16 October 1926. The DOI record assigns March 1927. Neither receipt nor closure fixes the first day readers could obtain the issue. Only the contents and selected article pages (167, 190, 192) were inspected for this check. Full proof collation remains open. The proved estimates here use direct block-matrix and exact-ring calculations, not an invocation of either original theorem.</li>
+<li id="ref-hlh">G. Herzberg and H. C. Longuet-Higgins, “Intersection of potential energy surfaces in polyatomic molecules,” <i>Discussions of the Faraday Society</i> <b>35</b> (1963), 77–82, <a href="https://doi.org/10.1039/DF9633500077">doi:10.1039/DF9633500077</a>. Publisher metadata verified; Berry's original pp. 45 and 50 identify the molecular sign-change precedent. The 1963 original has not been fully inspected here; the two-state conical example is proved directly above.</li>
+<li id="ref-mt">C. Alden Mead and Donald G. Truhlar, “On the determination of Born–Oppenheimer nuclear motion wave functions including complications due to conical intersections and identical nuclei,” <i>Journal of Chemical Physics</i> <b>70</b> (1979), 2284–2296, <a href="https://doi.org/10.1063/1.437734">doi:10.1063/1.437734</a>; same authors, “Erratum: …,” <b>78</b> (1983), 6344, <a href="https://doi.org/10.1063/1.445492">doi:10.1063/1.445492</a>. <a href="https://truhlar.chem.umn.edu/publications/journal-articles/1968-1979">Author bibliography</a> verifies the erratum and the 1989 reprint in <i>Geometric Phases in Physics</i>, pp. 90–103. The original abstract and metadata establish the nuclear vector-potential subject; neither full original nor erratum content is claimed inspected. The independent model proofs here do not depend on their uncollated equations.</li>
+<li id="ref-berry">M. V. Berry, “Quantal phase factors accompanying adiabatic changes,” <i>Proceedings of the Royal Society of London A</i> <b>392</b> (1984), 45–57, <a href="https://doi.org/10.1098/rspa.1984.0023">doi:10.1098/rspa.1984.0023</a>; <a href="https://michaelberryphysics.wordpress.com/wp-content/uploads/2013/07/berry120.pdf">author-hosted original scan</a>, <a href="../publication-notes.html?artifact=research%2Fch26-berry1984.pdf">local inspection copy</a>. Actual page images pp. 45–50 and 57 inspected: phase integral (4)–(10), relation to Mead–Truhlar and Simon p. 48, two-level matrix (12) and real sign change (19). Received 13 June 1983 is printed on p. 45. The ring solution is our reconstruction, not an assertion that Berry supplied this particular nuclear Hamiltonian.</li>
+<li id="ref-fc">Original intensity trail cited by the 1927 paper: J. Franck and E. G. Dymond, “Elementary processes of photochemical reactions,” <i>Transactions of the Faraday Society</i> <b>21</b> (publisher volume year 1926), 536–542, <a href="https://doi.org/10.1039/TF9262100536">doi:10.1039/TF9262100536</a>. The Born–Oppenheimer citation says Franck and 1925; the publisher credits both Franck and Dymond and labels the volume 1926. These bibliographic conventions are recorded rather than silently equated. Edward Condon, “A Theory of Intensity Distribution in Band Systems,” <i>Physical Review</i> <b>28</b> (1926), 1182–1201, <a href="https://doi.org/10.1103/PhysRev.28.1182">doi:10.1103/PhysRev.28.1182</a>, received 8 November and published 1 December 1926 per APS. E. U. Condon, “Coupling of Electronic and Nuclear Motions in Diatomic Molecules,” <i>PNAS</i> <b>13</b> (1927), 462–466, <a href="https://doi.org/10.1073/pnas.13.6.462">doi:10.1073/pnas.13.6.462</a>. These originals' metadata and the 1927 joint paper's explicit credit are verified; full original-page technical collation remains open. The displaced-oscillator integral (26.25) is explicitly derived here and not attributed verbatim to one of these uncollated papers.</li>
+</ol>
+<p class="small">Constants used in the model calculations are the <a href="https://physics.nist.gov/cuu/Constants/Table/allascii.txt">NIST 2022 CODATA values</a>, including the atomic mass constant and electron mass; Planck action and elementary charge use their exact SI definitions. The <a href="../research/ch26-ledger.json">claim, source and notation ledger</a>, <a href="../research/ch26-remaining-obligations.md">remaining obligations</a>, <a href="../code/ch26_compute.py">executable calculations</a> and <a href="../code/ch26-results.json">actual outputs</a> separate selected original coverage from complete scientist-corpus coverage. Original research page images are linked as evidence; no synthetic historical documents are used. All plotted models are declared calculations, not empirical molecular data.</p>
+<nav><a href="ch15.html#rotor">Hydrogen and rotors</a><a href="../index.html">Book home</a><a href="../plan.html">Later quantum chemistry</a></nav>
+<script>const solutionStates=new Map();window.addEventListener('beforeprint',()=>{document.querySelectorAll('.problem details').forEach(d=>{solutionStates.set(d,d.open);d.open=true;});});window.addEventListener('afterprint',()=>{for(const[d,open]of solutionStates)d.open=open;solutionStates.clear();});</script>
+
+<!-- CHAPTER-NAV:bottom:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, end"><a rel="prev" href="ch25.html">Previous · Chapter 25: Born&#x27;s crystals: quantum lattice dynamics</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-next" rel="next" href="ch27.html">Next · Chapter 27: The statistical atom and a semiclassical limit</a></nav>
+<!-- CHAPTER-NAV:bottom:END -->
+</main></body></html>

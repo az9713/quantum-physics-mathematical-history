@@ -1,0 +1,9 @@
+# C50 evaluated gamma cascade: independent bounded review
+
+PASS for the added dominant-cascade model in `book/chapters/ch50.html`, SHA-256 `ed525313a9e396a3de70088e00c9679c15096e87be0c6934e1b5c31b800229d4`. This is a modern ideal forward model, not a reconstruction of the 1957 detector calibration or its P≈0.6 inference.
+
+I independently checked maximal-coupling binomial Clebsch–Gordan normalization, both unobserved-state traces, the Wigner-d angular normalization and the even-moment definitions. A separate exact SymPy Clebsch–Gordan/Wigner calculation (`book/reviews/ch50-gamma-terra-exact.py`) verifies both line kernels for all eleven pure parent magnetic states at three exact polar cosines; these determine the displayed even degree-four angular polynomial. Their coefficients and equality agree with (50.20). The field-sign degeneracy, normalization, nonnegativity and specified pure-E2/allowed-GT limits are consistent.
+
+I independently read the [NNDC ENSDF 60Co decay record](https://www.nndc.bnl.gov/nudat3/getdecaydataset.jsp?dsid=60co+bM+decay+%281925.28+d%29&nucleus=60NI): the 2012 evaluation cut, parent and daughter spins, 99.88(3)% beta feeding, line energies, E2(+M3) mixing, and pure E2 assignment agree. It also lists a weak 347.14 keV competing line and nonzero internal conversion; the successor now explicitly excludes both. No original 1953 calibration pages or finite-detector integration are claimed.
+
+Independent Chromium at 1440/390: 381 MathJax containers, no math/page errors, broken images or document overflow, and 24 unique IDs with no broken local links. The 390px cascade figure is focusable and ArrowRight moves its horizontal scrollbar; I inspected both panels. Actual A4 12/10 mm print is 20 pages; I visually checked pages 5–7. A separate mixed-state print check restored all eight disclosures and included all eight solutions. Exact detector acceptance, the 1953 calibration, and the M3/competing-branch corrections remain open.

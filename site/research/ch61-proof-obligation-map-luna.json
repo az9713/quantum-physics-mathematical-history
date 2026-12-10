@@ -1,0 +1,434 @@
+{
+  "schema_version": 1,
+  "artifact": "C61 proof-obligation and claim-evidence map",
+  "author": "Luna",
+  "status": "traceability map; not a proof or acceptance claim",
+  "chapter": {
+    "path": "book/chapters/ch61.html",
+    "current_sha256": "926d2fb3fa06e31a268f4237823929f7eb2c914aa91e7e8ec7fe02080df6643e",
+    "current_bytes": 87663,
+    "science_sha256": "3ab52748447368c81738b1ebfd4df86c30dd4c4bfb1c4825f8941cb59666112b",
+    "science_bytes": 86561,
+    "nav_manifest": "book/research/chapter-navigation-manifest.json",
+    "nav_manifest_sha256": "",
+    "nav_scope": "three root-managed CHAPTER-NAV blocks; preserve them",
+    "chapter_current_state": "book/research/ch61-current-state.json",
+    "current_state_note": "checkpoint predates current navigation/source-ledger bytes; source-ledger digest embedded there is stale"
+  },
+  "evidence": {
+    "classical_and_history_review": {
+      "path": "book/reviews/ch61-mathematics.md",
+      "sha256": "c301aba827da819e71cd939ba678d4f39beca289e1553752726f9a32258010ce"
+    },
+    "history_review": {
+      "path": "book/reviews/ch61-history.md",
+      "sha256": "442a80486cf7e1dbd2dfbf01f4afb43d74c49cdd691261681a0c7240c36a17e7"
+    },
+    "multileg_tree_note": {
+      "path": "book/research/ch61-multileg-et-proof.md",
+      "sha256": "a95ced7f6f559096f56f7ed8b632754db897dcf17bf40bcfe744c11803b379d8"
+    },
+    "multileg_integrated_review_hash": "fc4fd1d30adec92f26fb438bccc6bb4d12fb3b82805b507748339b9b57c671f8",
+    "st_counterterm_note": {
+      "path": "book/research/ch61-st-counterterm-component.md",
+      "sha256": "db1b4cbe7230dc713c512ee389044e4dbab282d093f04f3ccddf8c7537ece860"
+    },
+    "st_counterterm_review": {
+      "path": "book/reviews/ch61-st-counterterm-terra-review.md",
+      "sha256": "9ba160ec2830ad20ce554e5af59de272a7b25ed6a80c6f79447df96cae67959e"
+    },
+    "finite_regulator_note": {
+      "path": "book/research/ch61-finite-regulator-ward-identity.md",
+      "sha256": "e2849597f8711ff40134fc9d5f9ffd0070c7d119fa50cd2d7ff075d29507b1ab"
+    },
+    "finite_regulator_review": {
+      "path": "book/reviews/ch61-finite-regulator-ward-terra-review.md",
+      "sha256": "4d4feebc2689bdd2a70043ab328a4c33fd5dd79c0c98ad98a58a320d0c245800"
+    },
+    "invariant_operator_note": {
+      "path": "book/research/ch61-gauge-invariant-counterterm-basis.md",
+      "sha256": "64dccf7f64912381076bdd5a2e08031ffaf090b450ee73ab209a4b50ec777d6b"
+    },
+    "invariant_operator_review": {
+      "path": "book/reviews/ch61-invariant-operator-basis-terra-review.md",
+      "sha256": "a3036415651d3fbbed3120fd8627bbf8e4ec074e3177b3621cedfb799fb733104"
+    },
+    "xi1_b12_note": {
+      "path": "book/research/ch61-xi1-b12-reduction.md",
+      "sha256": "4f5fd37a34334c149fe6b8a6d38793c83b79420d628eff06a9da1dd488d7ced0"
+    },
+    "b12_snapshot": {
+      "path": "book/research/b12-forest-proof-freeze-cdeca895.html",
+      "sha256": "cdeca89533685a833c6390754c8a4e9cd6f00c1af2a1e2c67b09e5ea1ff3acb6"
+    },
+    "xi1_b12_review": {
+      "path": "book/reviews/ch61-xi1-b12-reduction-terra-review.md",
+      "sha256": "a04850bb1ad2533c71e8381c1af8ef467e74957088ae6dea26aac7ea03d08fa3"
+    },
+    "compact_xi_note": {
+      "path": "book/research/ch61-compact-xi-b12-extension.md",
+      "sha256": "643bc723d849898fd0701510ec992492364f80647a72bdb9a0ffac718e9f5f21"
+    },
+    "compact_xi_review": {
+      "path": "book/reviews/ch61-compact-xi-b12-terra-review.md",
+      "sha256": "d7dbc5de58c89c4f2ba32bd8c3cce6e76cb39c9bde8cbb89f2ef8fc97fa26723"
+    },
+    "global_momentum_note": {
+      "path": "book/research/ch61-global-momentum-bound.md",
+      "sha256": "bf20ec3fd1213f00d1602030af6e6a800005ae4d0a3ee1179a706fbe9cf16e4a"
+    },
+    "global_momentum_review": {
+      "path": "book/reviews/ch61-global-momentum-bound-terra-review.md",
+      "sha256": "538e6825670bf03c00535ffcc916fd9032b15c0567da722142ee0971edfaabc1"
+    },
+    "source_locality_note": {
+      "path": "book/research/ch61-source-insertion-locality.md",
+      "sha256": "df558f5a07b2ab0038e189c812ed318b0855eb9dbdeda1e5375975c90b530176"
+    },
+    "source_locality_review": {
+      "path": "book/reviews/ch61-source-insertion-locality-terra-review.md",
+      "sha256": "da34eefc4abde5c6b2efd0960a1b27a9fe8e671d51bcf3b2d6fbf9188925dd21"
+    },
+    "nested_source_note": {
+      "path": "book/research/ch61-source-insertion-nested-example.md",
+      "sha256": "695228a4cb48c58376b9ad7aaaeb206cded7dd2663bc7d6404de94165c717f4c"
+    },
+    "nested_source_review": {
+      "path": "book/reviews/ch61-source-nested-terra-audit.md",
+      "sha256": "bdff5a9333dba79de21a3673d8a981dba40f2517972679bbc14aed0b105d7209"
+    },
+    "field_only_review": {
+      "path": "book/reviews/ch61-field-only-luna-review.md",
+      "sha256": "a3f96cd64e0c47939239bc6d08ec2599d9993fe568ab496e5593dd540400d76a"
+    },
+    "finite_source_note": {
+      "path": "book/research/ch61-antifield-finite-basis-luna-work.md",
+      "sha256": "a1f753aba43b0c720a3a8b2466c7f4bac7e68d900eeecf6cc09ad8396ad4f34a"
+    },
+    "finite_source_review": {
+      "path": "book/reviews/ch61-antifield-terra-review.md",
+      "sha256": "e03e39bcba6000827f31c9607719398f337e09279de42b290a79dd7e63c1234c"
+    },
+    "combined_cohomology_candidate": {
+      "path": "book/research/ch61-combined-finite-cohomology-terra-work.md",
+      "sha256": "ca40264159a29858a71bd1ee55049b28196239c7a9976f0bb792215aafdbd0b0"
+    },
+    "combined_cohomology_freeze_manifest": {
+      "path": "book/research/ch61-combined-terra-freeze-ca40-v2/freeze-manifest.json",
+      "sha256": "e39e48891a3e21910d6dcff95840792aa996afc6c2e7f664e2c44ef6ee5c21e9"
+    },
+    "combined_review_luna": {
+      "path": "book/reviews/ch61-combined-finite-cohomology-luna-review.md",
+      "sha256": "adb3cbdad7a3cab8fd13ace480ec81b78d924adf2f6982d27cf41c3ede73f908"
+    },
+    "combined_review_s02": {
+      "path": "book/reviews/ch61-combined-cohomology-s02-luna-review.md",
+      "sha256": "d20dd987cdca65abed287d8d369b3d6c89a0e6435c6fc992629651aab d6a3a"
+    },
+    "brs1974_read": {
+      "path": "book/research/ch61-brs1974-full-read.md",
+      "sha256": "5a93854d6d7e6a4d38b47d29ebbd47647c9f78534cfde42280eef43592c28103"
+    },
+    "tyutin_translation_read": {
+      "path": "book/research/ch61-tyutin-translation-2008-full-read.md",
+      "sha256": "7dbf981c9dc007c44d20c97772f523c8758265d4997afb7713889978161d740d"
+    },
+    "historical_credit_review": {
+      "path": "book/reviews/ch61-historical-credit-terra-review.md",
+      "sha256": "e639deb5c5254310ec349ae858ec523b04eebdaaccf6b1cf054f4301f95ff2a3"
+    },
+    "source_ledger": {
+      "path": "book/research/ch61-source-ledger.md",
+      "sha256": "e3d34855dd5e19aea29357a5c84a090a24c3c3552407480abe206ed76381a323"
+    }
+  },
+  "claims": [
+    {
+      "id": "C61-01",
+      "section": "61.1-61.2",
+      "summary": "Classical broken SU(2) model, masses/mixing, Rxi gauge, FP determinant, BRST differential and gauge-fixing fermion.",
+      "status": "derived_within_stated_classical_model; bounded_review",
+      "evidence": [
+        "classical_and_history_review",
+        "history_review"
+      ],
+      "not_established": [
+        "quantum measure invariance",
+        "QAP",
+        "anomaly freedom"
+      ]
+    },
+    {
+      "id": "C61-02",
+      "section": "61.3",
+      "summary": "Source-extended classical Slavnov identity under an invariant measure/regulator hypothesis, linearized classical algebra, one F-squared closed direction.",
+      "status": "bounded_classical_algebra_and_one_restricted_counterterm_direction",
+      "evidence": [
+        "st_counterterm_note",
+        "st_counterterm_review",
+        "finite_regulator_note",
+        "finite_regulator_review",
+        "invariant_operator_note",
+        "invariant_operator_review"
+      ],
+      "not_established": [
+        "construction of a suitable field-theory regulator",
+        "complete source-extended H0/H1",
+        "QAP",
+        "quantum anomaly classification",
+        "full stability"
+      ]
+    },
+    {
+      "id": "C61-03",
+      "section": "61.3",
+      "summary": "Selected connected multi-leg tree equivalence relation in xi=1, including B contacts, BRST-closed representatives, connected-tree pole/LSZ and hard-energy remainder.",
+      "status": "bounded_conditional_tree_theorem",
+      "evidence": [
+        "multileg_tree_note",
+        "multileg_integrated_review_hash"
+      ],
+      "hypotheses": [
+        "tree level",
+        "xi=1",
+        "massive selected model",
+        "BRST-invariant tree measure and asymptotic-state/LSZ assumptions",
+        "isolated simple poles and generic nonexceptional routing",
+        "hard fixed-angle region; bounded non-longitudinal external spectators"
+      ],
+      "not_established": [
+        "general xi",
+        "loops",
+        "all orders"
+      ]
+    },
+    {
+      "id": "C61-04",
+      "section": "61.4-61.5",
+      "summary": "Global O(4) scalar tree amplitude and Cartesian/polar agreement, coupled-channel eigenvalues, necessary tree partial-wave criterion.",
+      "status": "derived_in_declared_scalar_and_high_energy_limits; bounded_review",
+      "evidence": [
+        "classical_and_history_review"
+      ],
+      "not_established": [
+        "full finite-gauge-coupling vector amplitude equality",
+        "rigorous exclusion of physical masses",
+        "loop unitarity limits"
+      ]
+    },
+    {
+      "id": "C61-05",
+      "section": "61.6 xi=1 graph theorem",
+      "summary": "Fixed finite connected 1PI massive graph convergence and local Taylor subtraction via finite component reduction to B12's exact forest theorem.",
+      "status": "conditional_interface_PASS",
+      "evidence": [
+        "xi1_b12_note",
+        "b12_snapshot",
+        "xi1_b12_review"
+      ],
+      "hypotheses": [
+        "B12 complete-independent-boundary inside-first fixed-original-alpha compatible-forest theorem",
+        "positive masses",
+        "fixed graph",
+        "stated finite polynomial numerators and source marks"
+      ],
+      "not_established": [
+        "infinite series convergence",
+        "QAP",
+        "conventional BPHZ equivalence",
+        "standard-prescription equivalence",
+        "gauge-preserving regulator"
+      ]
+    },
+    {
+      "id": "C61-06",
+      "section": "61.6 compact positive xi",
+      "summary": "Uniform fixed connected-1PI graphwise convergence on compact positive xi under the split-line forest/cutoff scheme.",
+      "status": "conditional_bounded_PASS",
+      "evidence": [
+        "compact_xi_note",
+        "compact_xi_review"
+      ],
+      "hypotheses": [
+        "compact xi interval bounded away from zero",
+        "positive mass lower bound",
+        "independent cutoffs on the split denominators",
+        "B12 fixed-original-alpha scheme"
+      ],
+      "not_established": [
+        "unsplit Rxi forest equivalence",
+        "conventional BPHZ equivalence",
+        "1PI-reducible/disconnected extension",
+        "general xi loop ET",
+        "QAP"
+      ]
+    },
+    {
+      "id": "C61-07",
+      "section": "61.6 source/momentum bounds",
+      "summary": "Global external/source momentum polynomial bound plus finite-cutoff source-locality and nested quotient-chain-rule example.",
+      "status": "conditional_bounded_corollaries_and_example",
+      "evidence": [
+        "global_momentum_note",
+        "global_momentum_review",
+        "source_locality_note",
+        "source_locality_review",
+        "nested_source_note",
+        "nested_source_review"
+      ],
+      "hypotheses": [
+        "exact B12 fixed-graph identities and joint sector majorants",
+        "complete boundary momenta",
+        "specified Schwartz tests or covered momentum smearing"
+      ],
+      "not_established": [
+        "QAP",
+        "cutoff-limit locality of quantum breakings",
+        "complete source cohomology"
+      ]
+    },
+    {
+      "id": "C61-08",
+      "section": "61.6 conditional renormalization paragraph",
+      "summary": "Order-by-order Slavnov restoration induction, conditional on QAP/locality, nilpotence, trivial relevant H1/anomaly obstruction, and H0 stability.",
+      "status": "conditional_proof_only; central theorem_open",
+      "evidence": [
+        "st_counterterm_note",
+        "combined_cohomology_candidate",
+        "combined_review_luna",
+        "combined_review_s02"
+      ],
+      "assumptions": [
+        "QAP for actual scheme",
+        "full-complex consistency/nilpotence",
+        "full gauge-fixed H1(s|d) anomaly/exactness theorem",
+        "full source-extended H0(s|d) stability theorem; counterterm normalization",
+        "scheme/hypotheses match"
+      ],
+      "not_established": [
+        "all-orders C61 renormalizability theorem"
+      ]
+    },
+    {
+      "id": "C61-09",
+      "section": "61.7-61.9",
+      "summary": "Experimental numeric illustrations, historical narrative, and six fully worked reader solutions.",
+      "status": "bounded_calculations_and_source-specific_history; not_evidence_for_QAP",
+      "evidence": [
+        "classical_and_history_review",
+        "history_review",
+        "historical_credit_review"
+      ],
+      "not_established": [
+        "experimental derivation of theory premises",
+        "full source corpus collation",
+        "all-orders theorem"
+      ]
+    },
+    {
+      "id": "C61-10",
+      "section": "external finite cohomology result; not yet integrated as a theorem into C61",
+      "summary": "Combined finite minimal source/field relative complex gives H1(A)=0 and stated H0(A) generators for a restricted translation-invariant scalar-only polynomial subcomplex.",
+      "status": "two_independent_bounded_mathematics_PASSES; gaugefixed_bridge_open",
+      "evidence": [
+        "finite_source_note",
+        "finite_source_review",
+        "field_only_review",
+        "combined_cohomology_candidate",
+        "combined_cohomology_freeze_manifest",
+        "combined_review_luna",
+        "combined_review_s02"
+      ],
+      "scope": [
+        "minimal antifields only",
+        "no antighost/b nonminimal sector",
+        "no gauge-fixing canonical-shift bridge",
+        "translation-invariant",
+        "proper Lorentz/SU2 invariant polynomial subcomplex",
+        "dimension four and ghost numbers zero/one",
+        "fixed nonzero g rescaled representative",
+        "nonnegative polynomial lambda/v grade; no inverse parameters/fields/momenta"
+      ],
+      "not_established": [
+        "gauge-fixed/nonminimal cohomology",
+        "QAP",
+        "global SU2 anomaly",
+        "regulator covariance",
+        "quantum local breaking existence",
+        "all-orders restoration"
+      ]
+    }
+  ],
+  "central_open_theorem": {
+    "statement": "All-orders Slavnov-Taylor restoration and counterterm stability for the chosen gauge-fixed massive SU(2) model in a precisely specified subtraction/regulator prescription.",
+    "must_prove_or_import_with_matching_hypotheses": [
+      "QAP/locality: actual subtracted effective action's first ST breaking is an integrated local polynomial with gh=1 and cohomological dimension <=4, satisfying consistency.",
+      "Gauge-fixing bridge: canonical gauge-fermion/source shift and nonminimal (antighost,b) doublet reduction in the full local relative complex, with the actual dimension/ghost/coefficient restrictions.",
+      "Full H1(s|d): classify the complete gauge-fixed source-extended anomaly space at the QAP bound; prove relevant breakings exact or impose a correctly scoped anomaly-free hypothesis; address global SU(2) anomaly separately.",
+      "Full H0(s|d) stability: classify every invariant local counterterm modulo d and equations of motion, proving it is an allowed parameter/field/source redefinition plus BRST-exact gauge-fixing/source variation.",
+      "Scheme match: connect the graphwise B12 fixed-alpha/split-line results to the prescription used in the induction; prove conventional BPHZ equivalence only if claiming it.",
+      "Then apply the existing order-by-order nilpotent ST induction using the above exact theorem inputs."
+    ],
+    "grading_relation": "d_sym=d_cohom+gh variablewise; s has symmetric degree 1 and cohomological degree 0. gh=0 counterterm <=4 in both; gh=1 breaking with d_cohom<=4 may have d_sym<=5.",
+    "current_partial_input": "The finite combined minimal source/field result is H1(A)=0 in its bounded subcomplex, but neither independent PASS covers the nonminimal/gauge-fixing bridge. It cannot yet be substituted for full H1(s|d)."
+  },
+  "source_access": [
+    {
+      "source": "Becchi-Rouet-Stora July 1974 preprint 74/P.634, Strasbourg 1975 reproduction",
+      "record": "book/research/ch61-brs1974-full-read.md",
+      "record_sha256": "5a93854d6d7e6a4d38b47d29ebbd47647c9f78534cfde42280eef43592c28103",
+      "access": "all reproduced article page images, printed pp.243-296/PDF pp.2-55",
+      "supports": "Abelian Higgs-Kibble program and its stated formal perturbative framework; explicit postponement of non-Abelian algebra",
+      "does_not_support": "C61 non-Abelian all-orders QAP/cohomology; equivalence to C61/B12 prescription"
+    },
+    {
+      "source": "Becchi-Rouet-Stora 1976 CMP article",
+      "access": "publisher abstract/metadata; full content purchase-gated and direct open returned internal access error; no alternate copy used",
+      "supports": "bounded report of abstract scope only",
+      "does_not_support": "full technical proof collation"
+    },
+    {
+      "source": "Tyutin 1975 Lebedev preprint No.39",
+      "record": "book/research/ch61-tyutin-translation-2008-full-read.md",
+      "record_sha256": "7dbf981c9dc007c44d20c97772f523c8758265d4997afb7713889978161d740d",
+      "access": "all 22 pages of the 2008 English arXiv translation inspected; Russian 1975 original not located/inspected",
+      "supports": "translation's operator Ward identity and gauge-parameter statement for non-renormalized gauge-invariant Green functions",
+      "does_not_support": "all-orders renormalization/QAP/cohomology; direct original-Russian page claims"
+    },
+    {
+      "source": "Taylor 1971, Slavnov 1972, Zinn-Justin, BV 1981 and proceedings source trail",
+      "record": "book/reviews/ch61-historical-credit-terra-review.md",
+      "record_sha256": "e639deb5c5254310ec349ae858ec523b04eebdaaccf6b1cf054f4301f95ff2a3",
+      "access": "bounded metadata/abstract/proceedings/retrospective review; five full originals not collated",
+      "supports": "qualified chronology and source distinction",
+      "does_not_support": "full original-page theorem attribution"
+    },
+    {
+      "source": "1964 Higgs/Brout-Englert/GHK, Weinberg 1967, Salam-Ward 1964, Salam 1968, FP 1967, Veltman 1968, LQT 1977",
+      "record": "book/reviews/ch61-history.md",
+      "record_sha256": "442a80486cf7e1dbd2dfbf01f4afb43d74c49cdd691261681a0c7240c36a17e7",
+      "access": "mixed bounded publisher, indexed, abstract and selected page-image inspections; specific denial and uninspected-page caveats remain in report",
+      "supports": "only the exact bounded claims in reviewer report",
+      "does_not_support": "complete source-corpus technical reconstruction"
+    }
+  ],
+  "known_integration_deltas": [
+    {
+      "file": "book/chapters/ch61.html",
+      "issue": "BRS 1974 bibliography still says printed pp.243-295/53 pages and only title/opening read; complete read note establishes printed pp.243-296, PDF pp.2-55, all reproduced article page images inspected."
+    },
+    {
+      "file": "book/chapters/ch61.html",
+      "issue": "Tyutin line still says only opening of 2008 English translation was read; full translation pp.1-22 are now inspected; Russian 1975 original remains uninspected."
+    },
+    {
+      "file": "book/research/ch61-current-state.json",
+      "issue": "checkpoint candidate digest is the science-only 3ab527... while current reader includes nav blocks; embedded source-ledger SHA is stale against the live source-ledger file."
+    },
+    {
+      "file": "book/chapters/ch61.html",
+      "issue": "The independently twice-reviewed finite minimal combined cohomology result is not integrated into the reader; if integrated later, retain its minimal-complex restriction and unproved gauge-fixed/nonminimal bridge."
+    }
+  ],
+  "review_boundary": "No full C61 or all-orders theorem acceptance is implied. Exact per-artifact hashes bind bounded component reviews and limitations, not the unproved joins."
+}

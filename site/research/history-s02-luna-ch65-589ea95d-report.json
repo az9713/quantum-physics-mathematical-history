@@ -1,0 +1,472 @@
+{
+  "html_sha256": "589ea95dc1aa1f2bfcaac98698741cdf99058662e1a9b57b398a7b2355e94b04",
+  "viewports": [
+    {
+      "viewport": 1440,
+      "document": 1440,
+      "main": {
+        "left": 260,
+        "right": 1180,
+        "width": 920
+      },
+      "math": 225,
+      "mathErrors": [],
+      "images": [
+        {
+          "src": "../figures/ch65-matching.svg",
+          "loaded": true,
+          "naturalWidth": 960
+        },
+        {
+          "src": "../figures/ch65-pion-partial.svg",
+          "loaded": true,
+          "naturalWidth": 672
+        }
+      ],
+      "figures": [
+        {
+          "rect": {
+            "left": 288,
+            "right": 1152,
+            "width": 864
+          },
+          "image": {
+            "left": 288,
+            "right": 1152,
+            "width": 864,
+            "scrollWidth": 864,
+            "clientWidth": 864
+          }
+        },
+        {
+          "rect": {
+            "left": 288,
+            "right": 1152,
+            "width": 864
+          },
+          "image": {
+            "left": 288,
+            "right": 1152,
+            "width": 864,
+            "scrollWidth": 864,
+            "clientWidth": 864
+          }
+        }
+      ],
+      "width": 1440
+    },
+    {
+      "viewport": 390,
+      "document": 390,
+      "main": {
+        "left": 0,
+        "right": 390,
+        "width": 390
+      },
+      "math": 225,
+      "mathErrors": [],
+      "images": [
+        {
+          "src": "../figures/ch65-matching.svg",
+          "loaded": true,
+          "naturalWidth": 960
+        },
+        {
+          "src": "../figures/ch65-pion-partial.svg",
+          "loaded": true,
+          "naturalWidth": 672
+        }
+      ],
+      "figures": [
+        {
+          "rect": {
+            "left": 18,
+            "right": 372,
+            "width": 354
+          },
+          "image": {
+            "left": 18,
+            "right": 698,
+            "width": 680,
+            "scrollWidth": 680,
+            "clientWidth": 354
+          }
+        },
+        {
+          "rect": {
+            "left": 18,
+            "right": 372,
+            "width": 354
+          },
+          "image": {
+            "left": 18,
+            "right": 698,
+            "width": 680,
+            "scrollWidth": 680,
+            "clientWidth": 354
+          }
+        }
+      ],
+      "width": 390
+    }
+  ],
+  "print": {
+    "pdf_sha256": "677388c62a35e3ce0a4b94029fcf2f93e9e8eef51b5cad9d9aff64918061796d",
+    "page_count": 14,
+    "page_geometry_and_text_bounds": [
+      {
+        "page": 1,
+        "size_pt": [
+          595.9199829101562,
+          842.8800048828125
+        ],
+        "word_count": 182,
+        "outside_word_boxes": 0,
+        "bbox_extents_pt": [
+          28.5,
+          35.908592224121094,
+          564.997802734375,
+          711.9105224609375
+        ],
+        "edge_clearance_pt": {
+          "left": 28.5,
+          "top": 35.908592224121094,
+          "right": 30.92218017578125,
+          "bottom": 130.969482421875
+        }
+      },
+      {
+        "page": 2,
+        "size_pt": [
+          595.9199829101562,
+          842.8800048828125
+        ],
+        "word_count": 356,
+        "outside_word_boxes": 0,
+        "bbox_extents_pt": [
+          28.5,
+          34.576171875,
+          566.0532836914062,
+          786.9105224609375
+        ],
+        "edge_clearance_pt": {
+          "left": 28.5,
+          "top": 34.576171875,
+          "right": 29.86669921875,
+          "bottom": 55.969482421875
+        }
+      },
+      {
+        "page": 3,
+        "size_pt": [
+          595.9199829101562,
+          842.8800048828125
+        ],
+        "word_count": 272,
+        "outside_word_boxes": 0,
+        "bbox_extents_pt": [
+          28.5,
+          37.91767120361328,
+          567.56591796875,
+          698.4105224609375
+        ],
+        "edge_clearance_pt": {
+          "left": 28.5,
+          "top": 37.91767120361328,
+          "right": 28.35406494140625,
+          "bottom": 144.469482421875
+        }
+      },
+      {
+        "page": 4,
+        "size_pt": [
+          595.9199829101562,
+          842.8800048828125
+        ],
+        "word_count": 192,
+        "outside_word_boxes": 0,
+        "bbox_extents_pt": [
+          28.5,
+          261.8165588378906,
+          564.6341552734375,
+          761.4105224609375
+        ],
+        "edge_clearance_pt": {
+          "left": 28.5,
+          "top": 261.8165588378906,
+          "right": 31.28582763671875,
+          "bottom": 81.469482421875
+        }
+      },
+      {
+        "page": 5,
+        "size_pt": [
+          595.9199829101562,
+          842.8800048828125
+        ],
+        "word_count": 420,
+        "outside_word_boxes": 0,
+        "bbox_extents_pt": [
+          28.5,
+          37.91767120361328,
+          565.3045043945312,
+          759.9105224609375
+        ],
+        "edge_clearance_pt": {
+          "left": 28.5,
+          "top": 37.91767120361328,
+          "right": 30.615478515625,
+          "bottom": 82.969482421875
+        }
+      },
+      {
+        "page": 6,
+        "size_pt": [
+          595.9199829101562,
+          842.8800048828125
+        ],
+        "word_count": 322,
+        "outside_word_boxes": 0,
+        "bbox_extents_pt": [
+          28.5,
+          37.91767120361328,
+          566.0400390625,
+          716.4105224609375
+        ],
+        "edge_clearance_pt": {
+          "left": 28.5,
+          "top": 37.91767120361328,
+          "right": 29.87994384765625,
+          "bottom": 126.469482421875
+        }
+      },
+      {
+        "page": 7,
+        "size_pt": [
+          595.9199829101562,
+          842.8800048828125
+        ],
+        "word_count": 258,
+        "outside_word_boxes": 0,
+        "bbox_extents_pt": [
+          28.5,
+          34.576171875,
+          566.7669677734375,
+          754.6605224609375
+        ],
+        "edge_clearance_pt": {
+          "left": 28.5,
+          "top": 34.576171875,
+          "right": 29.15301513671875,
+          "bottom": 88.219482421875
+        }
+      },
+      {
+        "page": 8,
+        "size_pt": [
+          595.9199829101562,
+          842.8800048828125
+        ],
+        "word_count": 335,
+        "outside_word_boxes": 0,
+        "bbox_extents_pt": [
+          28.5,
+          37.91767120361328,
+          567.3152465820312,
+          657.9105224609375
+        ],
+        "edge_clearance_pt": {
+          "left": 28.5,
+          "top": 37.91767120361328,
+          "right": 28.604736328125,
+          "bottom": 184.969482421875
+        }
+      },
+      {
+        "page": 9,
+        "size_pt": [
+          595.9199829101562,
+          842.8800048828125
+        ],
+        "word_count": 230,
+        "outside_word_boxes": 0,
+        "bbox_extents_pt": [
+          28.5,
+          377.3165588378906,
+          566.4877319335938,
+          783.9105224609375
+        ],
+        "edge_clearance_pt": {
+          "left": 28.5,
+          "top": 377.3165588378906,
+          "right": 29.4322509765625,
+          "bottom": 58.969482421875
+        }
+      },
+      {
+        "page": 10,
+        "size_pt": [
+          595.9199829101562,
+          842.8800048828125
+        ],
+        "word_count": 327,
+        "outside_word_boxes": 0,
+        "bbox_extents_pt": [
+          28.5,
+          37.91767120361328,
+          567.515380859375,
+          710.4105224609375
+        ],
+        "edge_clearance_pt": {
+          "left": 28.5,
+          "top": 37.91767120361328,
+          "right": 28.40460205078125,
+          "bottom": 132.469482421875
+        }
+      },
+      {
+        "page": 11,
+        "size_pt": [
+          595.9199829101562,
+          842.8800048828125
+        ],
+        "word_count": 324,
+        "outside_word_boxes": 0,
+        "bbox_extents_pt": [
+          28.5,
+          34.576171875,
+          566.5105590820312,
+          780.1605224609375
+        ],
+        "edge_clearance_pt": {
+          "left": 28.5,
+          "top": 34.576171875,
+          "right": 29.409423828125,
+          "bottom": 62.719482421875
+        }
+      },
+      {
+        "page": 12,
+        "size_pt": [
+          595.9199829101562,
+          842.8800048828125
+        ],
+        "word_count": 298,
+        "outside_word_boxes": 0,
+        "bbox_extents_pt": [
+          28.5,
+          37.91767120361328,
+          567.1151733398438,
+          728.3677978515625
+        ],
+        "edge_clearance_pt": {
+          "left": 28.5,
+          "top": 37.91767120361328,
+          "right": 28.8048095703125,
+          "bottom": 114.51220703125
+        }
+      },
+      {
+        "page": 13,
+        "size_pt": [
+          595.9199829101562,
+          842.8800048828125
+        ],
+        "word_count": 360,
+        "outside_word_boxes": 0,
+        "bbox_extents_pt": [
+          28.5,
+          34.576171875,
+          565.9803466796875,
+          801.1605224609375
+        ],
+        "edge_clearance_pt": {
+          "left": 28.5,
+          "top": 34.576171875,
+          "right": 29.93963623046875,
+          "bottom": 41.719482421875
+        }
+      },
+      {
+        "page": 14,
+        "size_pt": [
+          595.9199829101562,
+          842.8800048828125
+        ],
+        "word_count": 281,
+        "outside_word_boxes": 0,
+        "bbox_extents_pt": [
+          28.5,
+          37.91767120361328,
+          565.2147827148438,
+          524.4105224609375
+        ],
+        "edge_clearance_pt": {
+          "left": 28.5,
+          "top": 37.91767120361328,
+          "right": 30.7052001953125,
+          "bottom": 318.469482421875
+        }
+      }
+    ],
+    "solution_text_checks": {
+      "1. How far from the heavy pole?": true,
+      "2. An allowed coefficient can vanish.": true,
+      "3. Evaluate the threshold coefficients.": true,
+      "4. A symmetry test for the soft limit.": true,
+      "The relative error is": true,
+      "Higher derivative and loop terms need not vanish": true,
+      "The signs follow from the isospin eigenvalues": true,
+      "not a fit, uncertainty estimate or precision prediction": true,
+      "cannot be inferred from this example alone": true
+    },
+    "per_page_text_chars": [
+      1287,
+      2290,
+      1732,
+      1198,
+      2825,
+      2107,
+      1647,
+      2146,
+      1455,
+      2114,
+      2184,
+      2060,
+      2266,
+      2154
+    ],
+    "contains_figure_captions": [
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "solution_open_state": "C65 solutions are ordinary paragraphs; their full text is checked in the generated PDF."
+  },
+  "screen_worked": {
+    "heading": "65.9 Worked problems",
+    "problem_and_solution_paragraphs": [
+      "1. How far from the heavy pole? For \n𝑞\n2\n=\n𝑀\n2\n/\n4\n, compare the exact dimensionless kernel to N=1 and compute its error.",
+      "Solution. The exact kernel is \n𝑀\n2\n/\n(\n𝑀\n2\n−\n𝑞\n2\n)\n=\n4\n/\n3\n; the two retained terms are \n1\n+\n1\n/\n4\n=\n5\n/\n4\n. Their difference is \n1\n/\n12\n, equal to \n𝑧\n2\n/\n(\n1\n−\n𝑧\n)\n at \n𝑧\n=\n1\n/\n4\n. The relative error is \n(\n1\n/\n12\n)\n/\n(\n4\n/\n3\n)\n=\n1\n/\n16\n. This is a property of this geometric tree kernel at this point, not an estimate for an unspecified loop amplitude.",
+      "2. An allowed coefficient can vanish. In the heavy model, compare the leading \n𝜙\n4\n amplitude with an EFT written as \n−\n𝜆\ne\nf\nf\n𝜙\n4\n/\n4\n!\n. Can the matched coefficient vanish?",
+      "Solution. Equation (65.4) changes the Lagrangian coefficient by \n+\n𝑔\n2\n/\n(\n8\n𝑀\n2\n)\n=\n+\n3\n𝑔\n2\n/\n(\n24\n𝑀\n2\n)\n; thus \n𝜆\ne\nf\nf\n=\n𝜆\n−\n3\n𝑔\n2\n/\n𝑀\n2\n. The three heavy channels in (65.5) give the same constant amplitude \n−\n𝜆\n+\n3\n𝑔\n2\n/\n𝑀\n2\n=\n−\n𝜆\ne\nf\nf\n. The coefficient vanishes if the model parameters satisfy \n𝜆\n=\n3\n𝑔\n2\n/\n𝑀\n2\n; the symmetry does not forbid that matching relation. Higher derivative and loop terms need not vanish.",
+      "3. Evaluate the threshold coefficients. Use illustrative parameters \n𝑚\n=\n140\nMeV\n, \n𝐹\n=\n92\nMeV\n, and compute (65.17).",
+      "Solution. Substitution gives \n𝑎\n0\n0\n=\n0.161242\n, \n𝑎\n0\n2\n=\n−\n0.046069\n, and \n𝑎\n1\n1\n=\n0.030713\n, dimensionless in the convention (65.16). The signs follow from the isospin eigenvalues: at threshold \n𝑇\n0\n=\n7\n𝑚\n2\n/\n𝐹\n2\n and \n𝑇\n2\n=\n−\n2\n𝑚\n2\n/\n𝐹\n2\n; the P-wave coefficient comes from \n∫\n−\n1\n1\n𝑧\n2\n𝑑\n𝑧\n=\n2\n/\n3\n. Executed calculation and output. The chosen inputs are a numerical illustration, not a fit, uncertainty estimate or precision prediction.",
+      "4. A symmetry test for the soft limit. With m=0 and all four momenta on shell and conserved, show the tree amplitude vanishes if \n𝑝\n1\n→\n0\n, and explain why the same argument is not a fixed-mass real-particle limit.",
+      "Solution. Conservation gives \n𝑝\n2\n+\n𝑝\n3\n+\n𝑝\n4\n→\n0\n; using \n𝑝\n𝑖\n2\n=\n0\n, the invariants \n𝑠\n=\n(\n𝑝\n1\n+\n𝑝\n2\n)\n2\n, \n𝑡\n=\n(\n𝑝\n1\n+\n𝑝\n3\n)\n2\n, and \n𝑢\n=\n(\n𝑝\n1\n+\n𝑝\n4\n)\n2\n all tend to zero. Each term in (65.12)–(65.13) is then zero. For fixed positive m, \n𝑝\n1\n2\n=\n𝑚\n2\n excludes a real limit \n𝑝\n1\n𝜇\n→\n0\n. The extension of a soft relation to that regime requires an explicit analytic continuation or an ordered chiral limit and cannot be inferred from this example alone."
+    ]
+  },
+  "browser": "159.0.8154.58",
+  "page_errors": []
+}

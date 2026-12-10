@@ -1,0 +1,20 @@
+{
+  "target_html_sha256": "3769c1e4d27bf11cf3e79de1aaf54494dd80675b6770a63b34a64ba949a743d4",
+  "collision": {
+    "v_n_prime": "(-2*M*m*v/(M + m) + m*v)/m",
+    "V_prime": "2*m*v/(M + m)",
+    "dP_dM": "2*m**2*v/(M + m)**2",
+    "dEnergyFraction_dM": "4*m*(-M + m)/(M + m)**3"
+  },
+  "barrier": {
+    "matching_verified": true,
+    "transfer_T_verified": true
+  },
+  "poynting_si_sign_coefficients": {
+    "E_dot_dE": "0",
+    "B_dot_dB": "0",
+    "J_dot_E": "0"
+  },
+  "uncertainty_gaussian_product": "hbar/2",
+  "scope": "Symbolic checks supplement the displayed derivations; source claims were compared separately against page images."
+}

@@ -1,0 +1,93 @@
+{
+  "chapter": "C38",
+  "owner": "author_ch17",
+  "status": "Complete selected-scope manuscript; bounded independent math/history PASS at18d24e4b",
+  "html_sha256": "18d24e4b491f381fdb4e1ee0369edd44b24666de8638998ef1adc754732deaa1",
+  "sections": [
+    {
+      "anchor": "contents",
+      "title": "Contents"
+    },
+    {
+      "anchor": "evidence",
+      "title": "38.1 A spectrum measures an energy distribution, not a complete decay"
+    },
+    {
+      "anchor": "kinematics",
+      "title": "38.2 An unobserved pair permits a continuous electron energy"
+    },
+    {
+      "anchor": "finite-model",
+      "title": "38.3 A finite weak Hamiltonian creates a pair"
+    },
+    {
+      "anchor": "finite-time",
+      "title": "38.4 Finite-time unitary dynamics is not a decay law"
+    },
+    {
+      "anchor": "rate-limit",
+      "title": "38.5 A continuum coefficient emerges in a specified order of limits"
+    },
+    {
+      "anchor": "spin-sums",
+      "title": "38.6 A spin sum must include its normalization and current"
+    },
+    {
+      "anchor": "spectrum",
+      "title": "38.7 The allowed spectrum and the approximations it uses"
+    },
+    {
+      "anchor": "coulomb",
+      "title": "38.8 The Coulomb factor requires a continuum normalization"
+    },
+    {
+      "anchor": "finite-radius",
+      "title": "38.9 An exact extended-charge model and the limits of the allowed prescription"
+    },
+    {
+      "anchor": "endpoint",
+      "title": "38.10 Endpoints and Kurie plots are inverse problems"
+    },
+    {
+      "anchor": "original",
+      "title": "38.11 Reconstructing Fermi's argument without changing its conventions silently"
+    },
+    {
+      "anchor": "history",
+      "title": "38.12 The experiments, letter and research setting"
+    },
+    {
+      "anchor": "problems",
+      "title": "38.13 Problems with complete solutions"
+    },
+    {
+      "anchor": "notation",
+      "title": "38.14 Notation, units and interfaces"
+    },
+    {
+      "anchor": "sources",
+      "title": "38.15 Original sources, editions and remaining work"
+    }
+  ],
+  "results": "research/ch38-ledger.json",
+  "sources": "research/ch38-source-ledger.json",
+  "remaining": "research/ch38-remaining-corpus-work.json",
+  "dependencies": [
+    "C20 actual freeClifford/angular results only",
+    "C14 actual spectral theorem",
+    "C29 finiteCAR convention locally reproved",
+    "C31 actual finiteSU2 addition proof",
+    "C42 compatiblefreebox convention; no unfinished theorem imported"
+  ],
+  "interfaces": [
+    "finite-model",
+    "dyson-bound",
+    "rate-limit",
+    "kinematics",
+    "radial-measure",
+    "radial-operator",
+    "fermi-factor",
+    "finite-radius",
+    "vector-selection"
+  ]
+}

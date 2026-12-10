@@ -1,0 +1,393 @@
+{
+  "scope": "bounded field/ghost polynomial calculations only; excludes full source-extended cohomology, QAP and all-orders claims",
+  "files": [
+    {
+      "path": "book/reviews/ch61-terra-boxc_phi2-common-basis.json",
+      "sha256": "c98fc22c3d9485e084606913df83e9a0d659fc6d10e5cc955e1ed247c666f0d5"
+    },
+    {
+      "path": "book/reviews/ch61-terra-brst-generator-nilpotency-check.py",
+      "sha256": "9519f1015bc66c2587c1ff03471d3f7021077860bddae9bcc3233fac2191f864"
+    },
+    {
+      "path": "book/reviews/ch61-terra-c_divW_phi2-common-basis.json",
+      "sha256": "b37d6e98f0724bc837c40105127c699aeb5ab76e330559633ac1714293c44633"
+    },
+    {
+      "path": "book/reviews/ch61-terra-c_dphi_dphi-common-basis.json",
+      "sha256": "35b591456ed15d993931ca6afaa17e589d312c9d01554fa858599c9235582e5e"
+    },
+    {
+      "path": "book/reviews/ch61-terra-c_phi_boxphi-common-basis.json",
+      "sha256": "9561b60062a6a7614c96a94f3ebcf8025be49bc3bfa96d871f23b3c0cedb9e6a"
+    },
+    {
+      "path": "book/reviews/ch61-terra-c_W_phi_dphi-common-basis.json",
+      "sha256": "e3127527b5cf863d0624f3230d2b30564d4e3fa3af30145596b29426da25f04b"
+    },
+    {
+      "path": "book/reviews/ch61-terra-cd3w-block-certificate.json",
+      "sha256": "a5daba996bcb33dde5fe06f7149698ff2fe91c2ef470cf219247ba05782bc2b3"
+    },
+    {
+      "path": "book/reviews/ch61-terra-cd3w-block-check.py",
+      "sha256": "e370ca4212c51f6a28e5c7ac5652876e973e595bdf00d00340b5203064c945a8"
+    },
+    {
+      "path": "book/reviews/ch61-terra-cdwdw-block-certificate.json",
+      "sha256": "8a43a1c1ddf42d8848bf0b887932a7111e2733f73f9c7266ad4b4a8304a2e8f8"
+    },
+    {
+      "path": "book/reviews/ch61-terra-cdwdw-block-check.py",
+      "sha256": "23f7af3b1416867151f3d47c0ebf40da6c4a5321bb30cb6c3f5d2ca19585f790"
+    },
+    {
+      "path": "book/reviews/ch61-terra-cdwphi2-invariant-certificate.json",
+      "sha256": "53a5bc09d77a8613a4bc2b759d8d3b3c1f48a23bb5d454a01a67aacffcc6a153"
+    },
+    {
+      "path": "book/reviews/ch61-terra-cdwphi2-invariant-check.py",
+      "sha256": "b0e461877c6408a466b1b9cafe61a60446ff25e983e41386d2997da7a89f098f"
+    },
+    {
+      "path": "book/reviews/ch61-terra-ce-spin1-check.py",
+      "sha256": "c99485086de819f2a868621c3846c4be6f5ac5f0e98d7d8f4574841297ae63dd"
+    },
+    {
+      "path": "book/reviews/ch61-terra-color-rank5-certificate.json",
+      "sha256": "8500c69afc57b16b6edbb0a34c6a420904927912f3f86b9e7ba89b47d0b51118"
+    },
+    {
+      "path": "book/reviews/ch61-terra-color-rank5-check.py",
+      "sha256": "e25394c88f18c72f61c26434cf7326fae51ee4437b536d3dbcc1c9cd84a2f0c6"
+    },
+    {
+      "path": "book/reviews/ch61-terra-cphi2-ordered-invariant-certificate.json",
+      "sha256": "637ab38477fbb7ee73f01d1b2af7aba7669e0b94e4c847308297048978fc1bc6"
+    },
+    {
+      "path": "book/reviews/ch61-terra-cphi2-ordered-invariant-check.py",
+      "sha256": "b5ef4a3ce8e8b629d555f27669bede3c00b4e9853962ee0df7be82390a8300fd"
+    },
+    {
+      "path": "book/reviews/ch61-terra-cphi2-symmetric-invariant-certificate.json",
+      "sha256": "4cb9c7c9135c7e4f2a82849e1cdd2021145eac322934012751867c3a71f48e85"
+    },
+    {
+      "path": "book/reviews/ch61-terra-cphi2-symmetric-invariant-check.py",
+      "sha256": "3b5fc1cafbcf759d46382c28819ed7e2543b27841e1a9a1aa4131d236d11bbc3"
+    },
+    {
+      "path": "book/reviews/ch61-terra-cw2dw-block-certificate.json",
+      "sha256": "3eb0ec2120fb724e8af2c837f360790981362a04a823dda393e622fbee3ce431"
+    },
+    {
+      "path": "book/reviews/ch61-terra-cw2dw-block-check.py",
+      "sha256": "40e44ea9e47ed4cda38b9c78935a9748d55dc0bd28a1acea351a36a01f4abb44"
+    },
+    {
+      "path": "book/reviews/ch61-terra-cw4-block-certificate.json",
+      "sha256": "3a6b5f148c635d73ed0ec36d996e93ac80a96a404415cf576ede701f20e7c19f"
+    },
+    {
+      "path": "book/reviews/ch61-terra-cw4-block-check.py",
+      "sha256": "b626601854ecd64091c30f3159e0d88777c4d9990c79ec59e4d324e1ab6f88de"
+    },
+    {
+      "path": "book/reviews/ch61-terra-cwd2w-block-certificate.json",
+      "sha256": "3f875fd30a2d14c7bcfdec39334ddafd7d68520a97e1f8cc130470d9815c35a3"
+    },
+    {
+      "path": "book/reviews/ch61-terra-cwd2w-block-check.py",
+      "sha256": "e821590be69242a3a054b160e41b7f4aba50ea47ea8a4bf8b4aace807a3b78bf"
+    },
+    {
+      "path": "book/reviews/ch61-terra-cwphidphi-invariant-certificate.json",
+      "sha256": "31313094f2975eafd66107ade35c03f416a4507f6b222974e7eff9d4a6e126e4"
+    },
+    {
+      "path": "book/reviews/ch61-terra-cwphidphi-invariant-check.py",
+      "sha256": "8f2ed9f9230f4f7aed5428764ef1a6ecc10ba130e508434efaf9d5cb72d6cb78"
+    },
+    {
+      "path": "book/reviews/ch61-terra-cwwphi2-common-basis.json",
+      "sha256": "c1ed5ca0e03deb766a61f0e53c775627c9dc5e8927bebbf3616f32a39190671b"
+    },
+    {
+      "path": "book/reviews/ch61-terra-cwwphi2-invariant-certificate.json",
+      "sha256": "e85b3bc31f33d18888e1a242cda88f7ea1d40168af7cd383f6bdf6df00b83586"
+    },
+    {
+      "path": "book/reviews/ch61-terra-cwwphi2-invariant-check.py",
+      "sha256": "a2befc785b4327caf87f4a248178b9d71e963f239e5b19aaa05da1fe92632e5a"
+    },
+    {
+      "path": "book/reviews/ch61-terra-dc_phi_dphi-common-basis.json",
+      "sha256": "6ebf0a686be1ba27730e6aa0a2e278620da2a95e4d9f67932456313ec6a7e79a"
+    },
+    {
+      "path": "book/reviews/ch61-terra-dc_W_phi2-common-basis.json",
+      "sha256": "273d1354fea9dd71e535bc955bbe818557378be37d72181924033a18881ee30f"
+    },
+    {
+      "path": "book/reviews/ch61-terra-divW_phi2-ghost0-common-basis.json",
+      "sha256": "cb0aebf903a1595876284f9b3c2c027695c6ecac3419637892682d0dbaff3607"
+    },
+    {
+      "path": "book/reviews/ch61-terra-divW_phi2-ghost0-invariant-certificate.json",
+      "sha256": "9cbbb62e00fe2ab26396810e5129d353f871e8d9048de31d373902a5dd4ce518"
+    },
+    {
+      "path": "book/reviews/ch61-terra-dphi_dphi-ghost0-common-basis.json",
+      "sha256": "c5ae8e33c835e67f30d2bc634cf665a7e575d09e1cb494ce82ef13422aaa6629"
+    },
+    {
+      "path": "book/reviews/ch61-terra-dphi_dphi-ghost0-invariant-certificate.json",
+      "sha256": "eae98ca08b72779948c3379cc66fdc9526f867cad827e3d7a34b59d69ba96618"
+    },
+    {
+      "path": "book/reviews/ch61-terra-export-current-bases.py",
+      "sha256": "e89bacafcd2052c671651b48c7a19bd34a918292bb59620eedc3fb4b71154030"
+    },
+    {
+      "path": "book/reviews/ch61-terra-export-cwwphi2.py",
+      "sha256": "50ecbb7dc873e7f69f195c806bbf8bd9e35d04398ea9e0ac10afa24f6d44cc6b"
+    },
+    {
+      "path": "book/reviews/ch61-terra-export-ghost2-currents.py",
+      "sha256": "ebb0f04db0cc95806f6d34480a1ae9f8a1187bfb7c845e1bdbf7a034bb33a989"
+    },
+    {
+      "path": "book/reviews/ch61-terra-export-low-gauge-bases.py",
+      "sha256": "9f4ce213a365adc641cbefbef07cbec750d7ebd8073f785b599c9e434af7d83f"
+    },
+    {
+      "path": "book/reviews/ch61-terra-export-low-gauge-currents.py",
+      "sha256": "5efe1669faba37c19e3ab8e13361eee11bd996f431f8313cc7e5ebecfd0c5b0a"
+    },
+    {
+      "path": "book/reviews/ch61-terra-export-mixed-derivative-bases.py",
+      "sha256": "66660953a1c40c1d07615c402019293ec7c774eb195cdc03181694573e24e167"
+    },
+    {
+      "path": "book/reviews/ch61-terra-export-mixed-ghost0-bases.py",
+      "sha256": "7431e377f00bcc735ef25fd45347c8ca7eeece97b8bb8991851df6cea7e25f93"
+    },
+    {
+      "path": "book/reviews/ch61-terra-export-puregauge-bases.py",
+      "sha256": "5ddacf06b801fdf3e3a1926c122bf1467850e248a16c6a03007e9c1cdcfe9f0e"
+    },
+    {
+      "path": "book/reviews/ch61-terra-export-scalar-bases.py",
+      "sha256": "e7cf8e35d11663ecc64d9c0d1804dde3b36f5f793ac1e4819998b6c047aca60c"
+    },
+    {
+      "path": "book/reviews/ch61-terra-finite-block-proofs.md",
+      "sha256": "45c5086e61850ae983a0a6931b641de53bbf68a52984edfe9af394be0893061f"
+    },
+    {
+      "path": "book/reviews/ch61-terra-low-gauge-ghost0-common-basis.json",
+      "sha256": "715748abb2e0136e6193062afca5ff1d6296c25cb65d3d69fec6462bf95cdcd7"
+    },
+    {
+      "path": "book/reviews/ch61-terra-low-gauge-ghost1-common-basis.json",
+      "sha256": "abd258e6fd2ca3a52c45a4142c10657d4f06884a5bb9e86af4c7e1433df48dfb"
+    },
+    {
+      "path": "book/reviews/ch61-terra-low-gauge-ghost1-common-currents.json",
+      "sha256": "6929f60b6431e582cbe16b80f819dd72109e8d4f2b52ae62e42a20321978a21a"
+    },
+    {
+      "path": "book/reviews/ch61-terra-low-gauge-ghost2-common-currents.json",
+      "sha256": "2f1586e4aa2bff0d1a54cb53561e3faa8b61dfd4bc3c81cc212b4967061ee56c"
+    },
+    {
+      "path": "book/reviews/ch61-terra-mixed-div0-certificate.json",
+      "sha256": "8a598d5ead856f0420133336d05508736f69ebc292cba214a4f8697be6a2eda2"
+    },
+    {
+      "path": "book/reviews/ch61-terra-mixed-div0-check.py",
+      "sha256": "7e2278fec893306f7b68b19169f5d46710a30818c76234a17dc9bb90d27084d3"
+    },
+    {
+      "path": "book/reviews/ch61-terra-mixed-div1-check.py",
+      "sha256": "777e9eb99e52e76f53f37f5a97ce059efdfa396894056804f3be67d113f0dac7"
+    },
+    {
+      "path": "book/reviews/ch61-terra-mixed-gamma0-certificate.json",
+      "sha256": "2547bcc07916200d01d51cb5fb0074f26832ce57ec8d5957a3a4eb239d96ea65"
+    },
+    {
+      "path": "book/reviews/ch61-terra-mixed-gamma0-check.py",
+      "sha256": "b00e7cb7c187bb8673ee6c82e9579d37563da979ce758b3567e90e1afccc1b5f"
+    },
+    {
+      "path": "book/reviews/ch61-terra-mixed-ghost0-common-currents.json",
+      "sha256": "c971f453cd85604a770df43b9d86a3ed06e6cc3471125d378300f0e3d17cd962"
+    },
+    {
+      "path": "book/reviews/ch61-terra-mixed-ghost0-invariant-check.py",
+      "sha256": "8b262155eb84814f71a9513c5f5907624a1458743787afc03d1cd8dd6054385c"
+    },
+    {
+      "path": "book/reviews/ch61-terra-mixed-ghost1-common-currents.json",
+      "sha256": "a24629994fa41faf7635e32f618da67720f91cd4c31c36efe571a82a84fb1105"
+    },
+    {
+      "path": "book/reviews/ch61-terra-mixed-ghost2-common-currents.json",
+      "sha256": "dfac1232d9c7c64b6448d9ba5d55d479be23091b1caea202f999213b08e10b11"
+    },
+    {
+      "path": "book/reviews/ch61-terra-mixed-h0-certificate.json",
+      "sha256": "f1c19b97a9fee2ff46b5147783a6e478265e3d911ebb93383440d6eea7488ff8"
+    },
+    {
+      "path": "book/reviews/ch61-terra-mixed-h1-certificate.json",
+      "sha256": "60b0ed455d196e49976e59d888a352dcc8bf3e05240c3059d3919d465508c244"
+    },
+    {
+      "path": "book/reviews/ch61-terra-mixed-h1-check.py",
+      "sha256": "26964eb5d3a413718b27c0e290fefd01cebab2d005d69a239c86ecdb591947bf"
+    },
+    {
+      "path": "book/reviews/ch61-terra-oneghost-gauge-certificate.json",
+      "sha256": "f3dbc0d11ebb01f81f23a070344477c544f828c12ae8a2e7d1cfb83de6d00677"
+    },
+    {
+      "path": "book/reviews/ch61-terra-oneghost-gauge-check.py",
+      "sha256": "d752ab3ad73f872e16545e4feb300917b05b97d4b04cb91166fadc01d7181279"
+    },
+    {
+      "path": "book/reviews/ch61-terra-phi_boxphi-ghost0-common-basis.json",
+      "sha256": "bdd3cd368821981a074aab5c559cab6ec714ac7db3d1ac15700dbce6bdc1b899"
+    },
+    {
+      "path": "book/reviews/ch61-terra-phi_boxphi-ghost0-invariant-certificate.json",
+      "sha256": "f1647e645bbf9deed7fb6932d18fcfe6917ba42a6e2f956e76304600dfcedaea"
+    },
+    {
+      "path": "book/reviews/ch61-terra-puregauge-ghost0-common-basis.json",
+      "sha256": "e461371ba2b06bc382f558cf0f5c6eb5cce6274eb8001ebb99bb82e2258c87a6"
+    },
+    {
+      "path": "book/reviews/ch61-terra-puregauge-ghost0-common-currents.json",
+      "sha256": "810c6bab629602b09732f05e52eb4d0fe8c24832eb0e5a35e2eba89ce872f86e"
+    },
+    {
+      "path": "book/reviews/ch61-terra-puregauge-ghost1-common-basis.json",
+      "sha256": "d39878340d7e71f3a16cca594c79d365b30a24e2f5b14562a7a1bd0cd9934c7f"
+    },
+    {
+      "path": "book/reviews/ch61-terra-puregauge-ghost1-common-currents.json",
+      "sha256": "a17ba5f3803cc81f1f0aae6352144946eaf18314c77f0cde557834537aee119b"
+    },
+    {
+      "path": "book/reviews/ch61-terra-puregauge-ghost2-common-currents.json",
+      "sha256": "e469bbf7e561d64d97162cbe8ff4c3f3949ff606ad03fa1377e276b152690fab"
+    },
+    {
+      "path": "book/reviews/ch61-terra-puregauge-h1-certificate.json",
+      "sha256": "747e1d3c3465728f0b311457b2fd28720acf438277a1882c32dbfaad7eb1acca"
+    },
+    {
+      "path": "book/reviews/ch61-terra-puregauge-h1-check.py",
+      "sha256": "d9e80a13d7e6f8c14b5031fb9a0d3443e791910f652a4ca382ce0b21c246093f"
+    },
+    {
+      "path": "book/reviews/ch61-terra-puregauge-s-map-certificate.json",
+      "sha256": "060aabfd746c65b1c88b317613d3fcc5b1c5e69098254f67ae04e94a1bc1ec8f"
+    },
+    {
+      "path": "book/reviews/ch61-terra-puregauge-s-map-check.py",
+      "sha256": "504c855d685a362d6d6b2a849f4cb4b999212c657286a1b585fcde6cf80db0d8"
+    },
+    {
+      "path": "book/reviews/ch61-terra-scalar-degree0-ce-certificate.json",
+      "sha256": "1ed1900cf0652d69dc53f90b0a4af81a38d643699efb9a416803e411bcdbde3a"
+    },
+    {
+      "path": "book/reviews/ch61-terra-scalar-degree1-ce-certificate.json",
+      "sha256": "7127a3a4272e0977cb2603787aa153f879221344add72ed393bda3ec5dff1c04"
+    },
+    {
+      "path": "book/reviews/ch61-terra-scalar-degree2-ce-certificate.json",
+      "sha256": "3d0102b2f0f2c5c5640fe18b9330c6f2833e4fe6a793db18e11f7089a654e30d"
+    },
+    {
+      "path": "book/reviews/ch61-terra-scalar-degree3-ce-certificate.json",
+      "sha256": "383c5fd30800fcea5e3dff4b83ca1e8e9f5762080560c5eee701808acc06c581"
+    },
+    {
+      "path": "book/reviews/ch61-terra-scalar-derivative-ghost0-check.py",
+      "sha256": "a70f5fad16800f5e659e4a7d0dae54a660cbeb5772f395258cdb9248b68f4ead"
+    },
+    {
+      "path": "book/reviews/ch61-terra-scalar-lowdegree-ce-check.py",
+      "sha256": "145d05c8d8833e8fe6534c4f1b884e21b3a950b7fde05e18f500f9a675688b20"
+    },
+    {
+      "path": "book/reviews/ch61-terra-scalar0-ghost0-common-basis.json",
+      "sha256": "1d0ee9de17364de096008d9360b666f7492793460b20f068ab39b61eeccd0502"
+    },
+    {
+      "path": "book/reviews/ch61-terra-scalar0-ghost1-common-basis.json",
+      "sha256": "ec9c0896cbf9df6ed731723eb3850b06e18f02ccac51cfb12f8313f30ec2d690"
+    },
+    {
+      "path": "book/reviews/ch61-terra-scalar2-ghost0-common-basis.json",
+      "sha256": "043cbc32373cd67be7a1df1f5a0c451e6df5363ef048cde5fe8b46c0020ba8d5"
+    },
+    {
+      "path": "book/reviews/ch61-terra-scalar2-ghost1-common-basis.json",
+      "sha256": "a018878f4ee157270ef8d03051787934f7924be0bd2620af801e91ed03a064c3"
+    },
+    {
+      "path": "book/reviews/ch61-terra-scalar4-ce-certificate.json",
+      "sha256": "9d7f2c5d96b5c566f14f1e11c0b772ef4c2634ec8714ec070598bf13f1ccba00"
+    },
+    {
+      "path": "book/reviews/ch61-terra-scalar4-ce-check.py",
+      "sha256": "a3803ded2e8c23d9257cbdb6bd9ea83c4e8d0ad873008b91fd05dcd867ed939d"
+    },
+    {
+      "path": "book/reviews/ch61-terra-scalar4-ghost0-common-basis.json",
+      "sha256": "9da7c7061d2d8f5c7a38880e35470024b8683e566718d1906bc61ec840677871"
+    },
+    {
+      "path": "book/reviews/ch61-terra-scalar4-ghost1-common-basis.json",
+      "sha256": "a951534349243e210fa2f89746289a0370bc967d0cb3a2bf43817db89a6a0247"
+    },
+    {
+      "path": "book/reviews/ch61-terra-twoghost-gauge-certificate.json",
+      "sha256": "eafe9664cbc288863d5bc56a6aa309a353d8179fa8d0bc87532620eb1f730b48"
+    },
+    {
+      "path": "book/reviews/ch61-terra-twoghost-gauge-check.py",
+      "sha256": "2bc9e427bc83fd1e7799c3ec5c8121322a76946f370a9a39c35ac6b30fe0f0aa"
+    },
+    {
+      "path": "book/reviews/ch61-terra-W_phi_dphi-ghost0-common-basis.json",
+      "sha256": "9e658b8e962d79e2026bbc758684123c884a47f68155b1c38de295eb8d00edfa"
+    },
+    {
+      "path": "book/reviews/ch61-terra-W_phi_dphi-ghost0-invariant-certificate.json",
+      "sha256": "9eaefde5709a8b3dd0168b8955cd7005bf2c912278a04bc1b5f7a30df8ecace6"
+    },
+    {
+      "path": "book/reviews/ch61-terra-WW_phi2-ghost0-common-basis.json",
+      "sha256": "173a3c0c7fa37a4edcb0673d5941808a17f5184c1aba5c069866ecccbd3cf108"
+    },
+    {
+      "path": "book/reviews/ch61-terra-WW_phi2-ghost0-invariant-certificate.json",
+      "sha256": "61394508fa75aaadaefc37098707237e7385864c1a3b00f112d37cc290494378"
+    },
+    {
+      "path": "book/reviews/ch61-terra-zeroghost-gauge-certificate.json",
+      "sha256": "c6f00b1dea28e15b9dc347bf3cf496ec16396053b214f55d99c5f76abf6bd549"
+    },
+    {
+      "path": "book/reviews/ch61-terra-zeroghost-gauge-check.py",
+      "sha256": "9923c651f897517a23e9d22abbb082b6641936c8686021db3989c87507b46b8b"
+    }
+  ]
+}

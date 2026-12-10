@@ -1,0 +1,1204 @@
+{
+  "scope": "Exact opening-chapter proof nodes plus explicitly provisional later chapter result targets. Planned targets are not accepted proofs.",
+  "opening_results": [
+    {
+      "id": "R01-MEASURE",
+      "kind": "definition",
+      "statement": "For ν>0 and T>0, ρ_ν(ν,T)dν is radiation energy per volume in a frequency interval. U(ν,T) is mean resonator energy. These are different quantities.",
+      "depends_on": [],
+      "symbols": [
+        "rho_nu",
+        "nu",
+        "T",
+        "U"
+      ],
+      "status": "written_and_independently_reviewed_with_stated_premises",
+      "chapter": "C01",
+      "source_status": "original sources inspected; actual chapter reviewed",
+      "mathematical_review": "../reviews/ch01-mathematics.md"
+    },
+    {
+      "id": "R01-OCT",
+      "kind": "conditional_derivation",
+      "statement": "For U>0 and a,b>0, S''(U)=-a/[U(U+b)] and the boundary S'(U)→0 as U→∞ imply S'(U)=(a/b)ln(1+b/U). With S'=1/T, U=b/[exp(b/(aT))-1].",
+      "depends_on": [
+        "R01-MEASURE"
+      ],
+      "symbols": [
+        "U",
+        "S",
+        "a",
+        "b",
+        "T"
+      ],
+      "status": "written_and_independently_reviewed_with_stated_premises",
+      "chapter": "C01",
+      "source_status": "original sources inspected; actual chapter reviewed",
+      "mathematical_review": "../reviews/ch01-mathematics.md"
+    },
+    {
+      "id": "R01-COUNT",
+      "kind": "theorem",
+      "statement": "For integers N≥1,P≥0, the number of ordered N-tuples of nonnegative integers summing to P is W_N(P)=binom(P+N-1,P).",
+      "depends_on": [],
+      "symbols": [
+        "N",
+        "P",
+        "W",
+        "n_i"
+      ],
+      "status": "written_and_independently_reviewed_with_stated_premises",
+      "chapter": "C01",
+      "source_status": "original sources inspected; actual chapter reviewed",
+      "mathematical_review": "../reviews/ch01-mathematics.md"
+    },
+    {
+      "id": "R01-LOGFACT",
+      "kind": "lemma",
+      "statement": "For integer n≥1, ln(n!)=n ln n-n+1+r_n with 0≤r_n≤ln n; prove by unit-interval integral bounds.",
+      "depends_on": [],
+      "symbols": [
+        "n",
+        "r_n"
+      ],
+      "status": "written_and_independently_reviewed_with_stated_premises",
+      "chapter": "C01",
+      "source_status": "original sources inspected; actual chapter reviewed",
+      "mathematical_review": "../reviews/ch01-mathematics.md"
+    },
+    {
+      "id": "R01-ENTROPY",
+      "kind": "conditional_limit",
+      "statement": "Assume S_N=k_B ln W_N(P), ε>0 fixed, and P/N→y>0. Then S_N/N→k_B[(1+y)ln(1+y)-y ln y]. The count is exact, entropy identification physical, and limit controlled.",
+      "depends_on": [
+        "R01-COUNT",
+        "R01-LOGFACT"
+      ],
+      "symbols": [
+        "S_N",
+        "k_B",
+        "epsilon",
+        "y",
+        "N",
+        "P"
+      ],
+      "status": "written_and_independently_reviewed_with_stated_premises",
+      "chapter": "C01",
+      "source_status": "original sources inspected; actual chapter reviewed",
+      "mathematical_review": "../reviews/ch01-mathematics.md"
+    },
+    {
+      "id": "R01-TEMP",
+      "kind": "conditional_derivation",
+      "statement": "For U=εx>0 and limiting entropy S(U)=k_B[(1+U/ε)ln(1+U/ε)-(U/ε)ln(U/ε)], S'=1/T gives U=ε/[exp(ε/(k_BT))-1] and S''=-k_B/[U(U+ε)]<0.",
+      "depends_on": [
+        "R01-ENTROPY"
+      ],
+      "symbols": [
+        "U",
+        "epsilon",
+        "k_B",
+        "T",
+        "S"
+      ],
+      "status": "written_and_independently_reviewed_with_stated_premises",
+      "chapter": "C01",
+      "source_status": "original sources inspected; actual chapter reviewed",
+      "mathematical_review": "../reviews/ch01-mathematics.md"
+    },
+    {
+      "id": "R01-SCALE",
+      "kind": "conditional_derivation",
+      "statement": "If ε(ν)>0 and S(U,ν)=k_B f(U/ε(ν)), where f(y)=(1+y)ln(1+y)-y ln y is strictly increasing for y>0, requiring S(tU,tν)=S(U,ν) for all t,U,ν>0 forces ε(ν)=hν for one constant h>0.",
+      "depends_on": [
+        "R01-ENTROPY"
+      ],
+      "symbols": [
+        "epsilon",
+        "nu",
+        "h",
+        "S",
+        "U",
+        "t"
+      ],
+      "status": "written_and_independently_reviewed_with_stated_premises",
+      "chapter": "C01",
+      "source_status": "original sources inspected; actual chapter reviewed",
+      "mathematical_review": "../reviews/ch01-mathematics.md"
+    },
+    {
+      "id": "R01-MODES",
+      "kind": "conditional_limit",
+      "statement": "In a periodic Maxwell cube of side L, nonzero wavevectors (2π/L)n have two transverse polarizations. At fixed ν>0, mode count below ν divided by L³ tends to 8πν³/(3c³); interval counts define density g(ν)=8πν²/c³.",
+      "depends_on": [
+        "R01-MEASURE"
+      ],
+      "symbols": [
+        "L",
+        "n_vector",
+        "c",
+        "nu",
+        "g"
+      ],
+      "status": "written_and_independently_reviewed_with_stated_premises",
+      "chapter": "C01",
+      "source_status": "original sources inspected; actual chapter reviewed",
+      "mathematical_review": "../reviews/ch01-mathematics.md"
+    },
+    {
+      "id": "R01-SPECTRUM",
+      "kind": "conditional_model_result",
+      "statement": "Assign thermal excitation energy U=hν/[exp(hν/(k_BT))-1] to each mode in the continuum reconstruction. Then ρ_ν=8πhν³/[c³(exp(hν/(k_BT))-1)]. This mode assignment is a physical modeling premise, not a pure counting theorem.",
+      "depends_on": [
+        "R01-TEMP",
+        "R01-SCALE",
+        "R01-MODES"
+      ],
+      "symbols": [
+        "rho_nu",
+        "U",
+        "h",
+        "nu",
+        "c",
+        "k_B",
+        "T"
+      ],
+      "status": "written_and_independently_reviewed_with_stated_premises",
+      "chapter": "C01",
+      "source_status": "original sources inspected; actual chapter reviewed",
+      "mathematical_review": "../reviews/ch01-mathematics.md"
+    },
+    {
+      "id": "R01-JACOBIAN",
+      "kind": "theorem",
+      "statement": "For vacuum λ=c/ν and nonnegative spectral energy measure, ρ_λ(λ,T)=ρ_ν(c/λ,T)c/λ²=8πhc/[λ⁵(exp(hc/(λk_BT))-1)].",
+      "depends_on": [
+        "R01-SPECTRUM"
+      ],
+      "symbols": [
+        "lambda",
+        "rho_lambda",
+        "rho_nu",
+        "c",
+        "h",
+        "k_B",
+        "T"
+      ],
+      "status": "written_and_independently_reviewed_with_stated_premises",
+      "chapter": "C01",
+      "source_status": "original sources inspected; actual chapter reviewed",
+      "mathematical_review": "../reviews/ch01-mathematics.md"
+    },
+    {
+      "id": "R01-LIMITS",
+      "kind": "conditional_asymptotic",
+      "statement": "For x=hν/(k_BT)>0, U/(k_BT)=x/(e^x-1)→1 as x→0 and U/(hνe^-x)→1 as x→∞. The continuum equipartition spectrum has an unbounded ultraviolet integral.",
+      "depends_on": [
+        "R01-SPECTRUM"
+      ],
+      "symbols": [
+        "x",
+        "h",
+        "nu",
+        "k_B",
+        "T",
+        "U"
+      ],
+      "status": "written_and_independently_reviewed_with_stated_premises",
+      "chapter": "C01",
+      "source_status": "original sources inspected; actual chapter reviewed",
+      "mathematical_review": "../reviews/ch01-mathematics.md"
+    },
+    {
+      "id": "R01-CANONICAL",
+      "kind": "conditional_model_result",
+      "statement": "Assume levels E_n=nε, n≥0, and canonical weights q^n with q=e^-βε∈(0,1). Prove Z=(1-q)^-1 and mean excitation energy εq/(1-q), using nonnegative double sums.",
+      "depends_on": [
+        "R01-TEMP"
+      ],
+      "symbols": [
+        "E_n",
+        "epsilon",
+        "beta",
+        "q",
+        "Z"
+      ],
+      "status": "written_and_independently_reviewed_with_stated_premises",
+      "chapter": "C01",
+      "source_status": "original sources inspected; actual chapter reviewed",
+      "mathematical_review": "../reviews/ch01-mathematics.md"
+    }
+  ],
+  "later_result_targets": [
+    {
+      "id": "R02-TARGET",
+      "chapter": "C02",
+      "statement": "In the Wien regime, at fixed monochromatic energy E and frequency ν, ΔS=(k_B E/hν)ln(V₂/V₁); the inference E/hν counts effective quanta only under the stated analogy.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C01"
+      ],
+      "bridge_prerequisites": []
+    },
+    {
+      "id": "R03-TARGET",
+      "chapter": "C03",
+      "statement": "For independent oscillators with x=hν/(k_BT), C_V=3Nk_B x²e^x/(e^x-1)²; its derivation depends on the oscillator model, not a complete crystal theory.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C01"
+      ],
+      "bridge_prerequisites": []
+    },
+    {
+      "id": "R04-TARGET",
+      "chapter": "C04",
+      "statement": "For degeneracies g₁,g₂ and spectral energy density per hertz, g₁B₁₂=g₂B₂₁ and A₂₁/B₂₁=8πhν³/c³, under the defined rate model.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C01",
+        "C02"
+      ],
+      "bridge_prerequisites": []
+    },
+    {
+      "id": "R05-TARGET",
+      "chapter": "C05",
+      "statement": "For a nonrelativistic repulsive Coulomb potential κ/r, dσ/dΩ=(κ/(4E))²csc⁴(θ/2), with E and θ in the center-of-mass convention.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C01"
+      ],
+      "bridge_prerequisites": [
+        "B01"
+      ]
+    },
+    {
+      "id": "R06-TARGET",
+      "chapter": "C06",
+      "statement": "With reduced mass μ and L=nℏ in a Coulomb potential, E_n=-μZ²e⁴/[2(4πε₀)²ℏ²n²]; this is conditional on Bohr's model.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C02",
+        "C05"
+      ],
+      "bridge_prerequisites": []
+    },
+    {
+      "id": "R07-TARGET",
+      "chapter": "C07",
+      "statement": "For the one-dimensional harmonic oscillator, J=∮p dq=E/ν; an action quantization J=nh yields E=nhν before later zero-point corrections.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C06"
+      ],
+      "bridge_prerequisites": []
+    },
+    {
+      "id": "R08-TARGET",
+      "chapter": "C08",
+      "statement": "For η=diag(1,-1,-1,-1), ΛᵀηΛ=η preserves c²dt²-dx²-dy²-dz²; boosts and p_μp^μ=m²c² are derived under stated symmetry assumptions.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [],
+      "bridge_prerequisites": [
+        "B01"
+      ]
+    },
+    {
+      "id": "R09-TARGET",
+      "chapter": "C09",
+      "statement": "With E=ℏω and p=ℏk for a free massive particle, v_g=dω/dk=pc²/E and v_phase=ω/k=E/p, so their product is c².",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C06",
+        "C08"
+      ],
+      "bridge_prerequisites": []
+    },
+    {
+      "id": "R10-TARGET",
+      "chapter": "C10",
+      "statement": "For an ideal Bose gas with ε_p=p²/(2m), n_ex=λ_T⁻³g_{3/2}(z); condensation in the thermodynamic limit follows when z↑1 and the excited density saturates.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C01",
+        "C03"
+      ],
+      "bridge_prerequisites": [
+        "B02",
+        "B07"
+      ]
+    },
+    {
+      "id": "R11-TARGET",
+      "chapter": "C11",
+      "statement": "Composition A_nm B_mk sums over the intermediate index m, and generally AB≠BA; the original oscillator construction must be checked order by order.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C07",
+        "C09"
+      ],
+      "bridge_prerequisites": []
+    },
+    {
+      "id": "R12-TARGET",
+      "chapter": "C12",
+      "statement": "No finite-dimensional matrices X,P satisfy [X,P]=iℏI; on the finite-particle span, oscillator ladder operators satisfy [a,a†]=I.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C11"
+      ],
+      "bridge_prerequisites": [
+        "B03"
+      ]
+    },
+    {
+      "id": "R13-TARGET",
+      "chapter": "C13",
+      "statement": "For a real potential and sufficiently regular ψ, iℏ∂_tψ=(-ℏ²Δ/2m+V)ψ implies ∂_t|ψ|²+∇·[(ℏ/m)Im(ψ*∇ψ)]=0.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C09"
+      ],
+      "bridge_prerequisites": [
+        "B03",
+        "B04"
+      ]
+    },
+    {
+      "id": "R14-TARGET",
+      "chapter": "C14",
+      "statement": "A self-adjoint Hamiltonian generates unitary time evolution through its spectral measure; the selected theorem version and its prerequisites receive full proof.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C12",
+        "C13"
+      ],
+      "bridge_prerequisites": [
+        "B03",
+        "B06"
+      ]
+    },
+    {
+      "id": "R15-TARGET",
+      "chapter": "C15",
+      "statement": "For the nonrelativistic Coulomb Hamiltonian, bound energies depend on principal n with angular degeneracies that follow from the stated symmetry and domain.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C06",
+        "C12",
+        "C13",
+        "C14"
+      ],
+      "bridge_prerequisites": [
+        "B03",
+        "B05"
+      ]
+    },
+    {
+      "id": "R16-TARGET",
+      "chapter": "C16",
+      "statement": "Under specified short-range conditions, the first Born amplitude is proportional to the Fourier transform of V; its squared modulus gives a differential cross section only with the derived flux normalization.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C05",
+        "C13",
+        "C14"
+      ],
+      "bridge_prerequisites": [
+        "B04",
+        "B09"
+      ]
+    },
+    {
+      "id": "R17-TARGET",
+      "chapter": "C17",
+      "statement": "Unitary U preserves inner products and probabilities while A transforms to UAU⁻¹ on transformed domains; generalized eigenkernels require distributional interpretation.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C12",
+        "C14",
+        "C16"
+      ],
+      "bridge_prerequisites": [
+        "B04"
+      ]
+    },
+    {
+      "id": "R18-TARGET",
+      "chapter": "C18",
+      "statement": "For suitable ψ in the domains of AB and BA, ΔA²ΔB²≥|⟨[A,B]⟩|²/4; domain and covariance qualifications are explicit.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C14",
+        "C17"
+      ],
+      "bridge_prerequisites": [
+        "B03"
+      ]
+    },
+    {
+      "id": "R19-TARGET",
+      "chapter": "C19",
+      "statement": "For σ_iσ_j=δ_ijI+iε_ijkσ_k, S_i=ℏσ_i/2 satisfies the angular-momentum algebra; antisymmetry forbids duplicate one-particle states.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C14",
+        "C15"
+      ],
+      "bridge_prerequisites": [
+        "B05",
+        "B06"
+      ]
+    },
+    {
+      "id": "R20-TARGET",
+      "chapter": "C20",
+      "statement": "For {γ^μ,γ^ν}=2η^{μν}I, (iℏcγ^μ∂_μ-mc²)ψ=0 implies the Klein–Gordon relation componentwise in the free case.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C08",
+        "C14",
+        "C19"
+      ],
+      "bridge_prerequisites": [
+        "B03",
+        "B05"
+      ]
+    },
+    {
+      "id": "R21-TARGET",
+      "chapter": "C21",
+      "statement": "For a uniform transverse magnetic field, track curvature gives p_perp=|q|BR, while charge sign also needs field orientation and traversal direction.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C05",
+        "C08",
+        "C20"
+      ],
+      "bridge_prerequisites": []
+    },
+    {
+      "id": "R22-TARGET",
+      "chapter": "C22",
+      "statement": "For noninteracting fermionic levels, mean occupancy is 1/[exp(β(ε-μ))+1]; the exclusion principle fixes the 0/1 occupation alternatives.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C10",
+        "C14",
+        "C19"
+      ],
+      "bridge_prerequisites": [
+        "B02",
+        "B06",
+        "B07"
+      ]
+    },
+    {
+      "id": "R23-TARGET",
+      "chapter": "C23",
+      "statement": "For a trace-preserving local quantum operation on subsystem A, the unconditioned reduced state on B is unchanged; Bell bounds require a separate specified hidden-variable model.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C14",
+        "C17",
+        "C18",
+        "C19"
+      ],
+      "bridge_prerequisites": [
+        "B06"
+      ]
+    },
+    {
+      "id": "R24-TARGET",
+      "chapter": "C24",
+      "statement": "Unitary entanglement and a partial trace yield a reduced mixture but do not alone imply a single selected outcome; the exact finite model is proved.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C14",
+        "C23"
+      ],
+      "bridge_prerequisites": [
+        "B06"
+      ]
+    },
+    {
+      "id": "R25-TARGET",
+      "chapter": "C25",
+      "statement": "For a positive-semidefinite mass-weighted dynamical matrix D(q), eigenvalues are squared angular frequencies ω_s(q)²; zero modes and negative eigenvalues require separate treatment.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C03",
+        "C12",
+        "C13"
+      ],
+      "bridge_prerequisites": [
+        "B07"
+      ]
+    },
+    {
+      "id": "R26-TARGET",
+      "chapter": "C26",
+      "statement": "Expanding Ψ=Σχ_a(R)φ_a(r;R) produces derivative couplings; neglecting them is an approximation, not an exact separation.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C13",
+        "C14",
+        "C15"
+      ],
+      "bridge_prerequisites": [
+        "B09"
+      ]
+    },
+    {
+      "id": "R27-TARGET",
+      "chapter": "C27",
+      "statement": "In three dimensions with spin degeneracy two, n=p_F³/(3π²ℏ³), with local-density assumptions explicit.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C15",
+        "C22"
+      ],
+      "bridge_prerequisites": [
+        "B09"
+      ]
+    },
+    {
+      "id": "R28-TARGET",
+      "chapter": "C28",
+      "statement": "For two spin-half degrees of freedom, eigenvalues of S₁·S₂ are ℏ²/4 and -3ℏ²/4 in triplet and singlet sectors.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C19",
+        "C22"
+      ],
+      "bridge_prerequisites": [
+        "B05"
+      ]
+    },
+    {
+      "id": "R29-TARGET",
+      "chapter": "C29",
+      "statement": "A specified ordered spin chain maps to fermionic operators through parity strings; prove every anticommutation relation and boundary qualification.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C14",
+        "C19",
+        "C22"
+      ],
+      "bridge_prerequisites": [
+        "B06"
+      ]
+    },
+    {
+      "id": "R30-TARGET",
+      "chapter": "C30",
+      "statement": "Ideal Bose/Fermi gas thermodynamics follows from products over levels; interacting systems require additional approximations and cannot inherit the ideal spectrum unchanged.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C10",
+        "C22",
+        "C29"
+      ],
+      "bridge_prerequisites": [
+        "B02",
+        "B07"
+      ]
+    },
+    {
+      "id": "R31-TARGET",
+      "chapter": "C31",
+      "statement": "In the half-filled two-site Hubbard model for |t|≪U, the leading antiferromagnetic exchange is J=4t²/U under the specified spin convention.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C28",
+        "C29"
+      ],
+      "bridge_prerequisites": [
+        "B09"
+      ]
+    },
+    {
+      "id": "R32-TARGET",
+      "chapter": "C32",
+      "statement": "A controlled low-energy reduction of the Anderson model yields a Kondo exchange under specified charge-excitation gaps; logarithmic flow has a finite validity regime.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C22",
+        "C29",
+        "C31"
+      ],
+      "bridge_prerequisites": [
+        "B09"
+      ]
+    },
+    {
+      "id": "R33-TARGET",
+      "chapter": "C33",
+      "statement": "For a precisely specified one-dimensional random operator, state and prove the chosen localization theorem; do not generalize its hypotheses to all disorder models.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C13",
+        "C16",
+        "C29"
+      ],
+      "bridge_prerequisites": [
+        "B03",
+        "B08"
+      ]
+    },
+    {
+      "id": "R34-TARGET",
+      "chapter": "C34",
+      "statement": "For positive Z, E[ln Z]≤ln E[Z]; the distinction between quenched and annealed free energies follows with the stated temperature convention.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C28",
+        "C33"
+      ],
+      "bridge_prerequisites": [
+        "B07",
+        "B08"
+      ]
+    },
+    {
+      "id": "R35-TARGET",
+      "chapter": "C35",
+      "statement": "For a finite Ising graph with nonnegative pair couplings J_ij≥0 and a uniform complex magnetic-field variable z=exp(-2βh), the zeros of the field polynomial lie on |z|=1; prove the selected finite-graph circle theorem. Separately reconstruct Yang's zero-field spontaneous magnetization for the infinite square-lattice nearest-neighbor model.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C10",
+        "C22",
+        "C28"
+      ],
+      "bridge_prerequisites": [
+        "B02",
+        "B07"
+      ]
+    },
+    {
+      "id": "R36-TARGET",
+      "chapter": "C36",
+      "statement": "For the chosen R(u), verify R₁₂(u-v)R₁₃(u-w)R₂₃(v-w)=R₂₃(v-w)R₁₃(u-w)R₁₂(u-v) with all spaces and parameters defined.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C19",
+        "C22",
+        "C29"
+      ],
+      "bridge_prerequisites": []
+    },
+    {
+      "id": "R37-TARGET",
+      "chapter": "C37",
+      "statement": "For canonical {f,g,h}=∇f·(∇g×∇h), the flow ẋ=∇H₁×∇H₂ conserves H₁,H₂ and preserves volume under stated smoothness.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C08"
+      ],
+      "bridge_prerequisites": []
+    },
+    {
+      "id": "R38-TARGET",
+      "chapter": "C38",
+      "statement": "For allowed beta decay with a negligibly light neutrino, the leading spectrum is proportional to F(Z,E)pE(E₀-E)² under stated matrix-element assumptions.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C20",
+        "C21",
+        "C29"
+      ],
+      "bridge_prerequisites": [
+        "B09"
+      ]
+    },
+    {
+      "id": "R39-TARGET",
+      "chapter": "C39",
+      "statement": "In the s-wave low-energy limit, the scattering amplitude is determined by the scattering length up to effective-range corrections, with the relevant limit made explicit.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C05",
+        "C16",
+        "C38"
+      ],
+      "bridge_prerequisites": []
+    },
+    {
+      "id": "R40-TARGET",
+      "chapter": "C40",
+      "statement": "A finite nonlinear-chain simulation can exhibit recurrence for specified parameters; this is a reproducible numerical result, not a theorem of universal nonthermalization.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C16",
+        "C29",
+        "C38"
+      ],
+      "bridge_prerequisites": []
+    },
+    {
+      "id": "R41-TARGET",
+      "chapter": "C41",
+      "statement": "For an invertible second-class constraint matrix C_ab, the Dirac bracket eliminates those constraints on the reduced surface under regularity assumptions.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C08",
+        "C14",
+        "C29"
+      ],
+      "bridge_prerequisites": []
+    },
+    {
+      "id": "R42-TARGET",
+      "chapter": "C42",
+      "statement": "For the free Klein–Gordon field, the Pauli–Jordan commutator vanishes at spacelike separation, with distributional and smearing conventions explicit.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C08",
+        "C14",
+        "C20",
+        "C29",
+        "C41"
+      ],
+      "bridge_prerequisites": [
+        "B04"
+      ]
+    },
+    {
+      "id": "R43-TARGET",
+      "chapter": "C43",
+      "statement": "State a precise spin–statistics theorem for a selected axiom system, then supply its full proof; free-field examples remain preliminary cases.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C19",
+        "C20",
+        "C42"
+      ],
+      "bridge_prerequisites": [
+        "B04",
+        "B11"
+      ]
+    },
+    {
+      "id": "R44-TARGET",
+      "chapter": "C44",
+      "statement": "Wick's theorem is proved for the chosen Gaussian vacuum/operator setting; perturbative expansions are not asserted convergent.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C16",
+        "C38",
+        "C42",
+        "C43"
+      ],
+      "bridge_prerequisites": [
+        "B04",
+        "B09",
+        "B12"
+      ]
+    },
+    {
+      "id": "R45-TARGET",
+      "chapter": "C45",
+      "statement": "For A∘B=(AB+BA)/2, prove commutativity and the Jordan identity; the selected CPT theorem has a separate explicit proof obligation.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C14",
+        "C17",
+        "C42",
+        "C43",
+        "C44"
+      ],
+      "bridge_prerequisites": [
+        "B04",
+        "B11"
+      ]
+    },
+    {
+      "id": "R46-TARGET",
+      "chapter": "C46",
+      "statement": "For renormalized amplitudes, the chosen Callan–Symanzik equation follows from bare-parameter independence after the regulator/scheme assumptions are stated.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C44"
+      ],
+      "bridge_prerequisites": [
+        "B09",
+        "B12"
+      ]
+    },
+    {
+      "id": "R47-TARGET",
+      "chapter": "C47",
+      "statement": "In the selected electromagnetic convention, single-valued patch transition phases impose Dirac charge quantization; no physical discovery of monopoles is implied.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C08",
+        "C17",
+        "C41"
+      ],
+      "bridge_prerequisites": [
+        "B05",
+        "B10"
+      ]
+    },
+    {
+      "id": "R48-TARGET",
+      "chapter": "C48",
+      "statement": "For D_μ=∂_μ-igA_μ, [D_μ,D_ν]=-igF_μν with F_μν=∂_μA_ν-∂_νA_μ-ig[A_μ,A_ν].",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C19",
+        "C41",
+        "C42",
+        "C46",
+        "C47"
+      ],
+      "bridge_prerequisites": [
+        "B05",
+        "B10",
+        "B12"
+      ]
+    },
+    {
+      "id": "R49-TARGET",
+      "chapter": "C49",
+      "statement": "The correlation J·p changes sign under spatial parity because J is axial and p polar; a nonzero controlled coefficient is parity-sensitive.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C19",
+        "C20",
+        "C38",
+        "C43"
+      ],
+      "bridge_prerequisites": []
+    },
+    {
+      "id": "R50-TARGET",
+      "chapter": "C50",
+      "statement": "For the defined experiment, the parity-odd angular coefficient is inferred from polarization-dependent count asymmetry with response corrections.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C21",
+        "C23",
+        "C38",
+        "C49"
+      ],
+      "bridge_prerequisites": []
+    },
+    {
+      "id": "R51-TARGET",
+      "chapter": "C51",
+      "statement": "P_L=(1-γ⁵)/2 and P_R=(1+γ⁵)/2 are orthogonal projectors; massive-particle helicity is frame-dependent while chirality is a field representation property.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C20",
+        "C38",
+        "C44",
+        "C49",
+        "C50"
+      ],
+      "bridge_prerequisites": []
+    },
+    {
+      "id": "R52-TARGET",
+      "chapter": "C52",
+      "statement": "In the specified NJL approximation, a self-consistent mass solution obeys a regulator-dependent gap equation; its existence is not proof of a UV-complete theory.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C29",
+        "C43",
+        "C44",
+        "C48"
+      ],
+      "bridge_prerequisites": [
+        "B07"
+      ]
+    },
+    {
+      "id": "R53-TARGET",
+      "chapter": "C53",
+      "statement": "A broken exact continuous global symmetry yields the stated massless spectral consequence under the selected locality, vacuum and spectrum hypotheses.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C42",
+        "C45",
+        "C48",
+        "C52"
+      ],
+      "bridge_prerequisites": [
+        "B07"
+      ]
+    },
+    {
+      "id": "R54-TARGET",
+      "chapter": "C54",
+      "statement": "In a specified charged-condensate effective model, coupling to the electromagnetic field changes the gapless neutral phase mode and produces a finite penetration scale.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C29",
+        "C31",
+        "C46",
+        "C48",
+        "C53"
+      ],
+      "bridge_prerequisites": []
+    },
+    {
+      "id": "R55-TARGET",
+      "chapter": "C55",
+      "statement": "For the stated gauge–scalar model, the quadratic action has a massive-vector spectrum after proper constraint treatment; gauge-dependent expectation values are not standalone physical order parameters.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C48",
+        "C52",
+        "C53",
+        "C54"
+      ],
+      "bridge_prerequisites": []
+    },
+    {
+      "id": "R56-TARGET",
+      "chapter": "C56",
+      "statement": "For φ=(v+h)/√2 in the chosen Abelian model, the quadratic spectrum has m_A=gv and m_h²=2λv², with canonical kinetic normalization.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C41",
+        "C48",
+        "C53",
+        "C55"
+      ],
+      "bridge_prerequisites": []
+    },
+    {
+      "id": "R57-TARGET",
+      "chapter": "C57",
+      "statement": "For flavor SU(3), 3⊗3̄=8⊕1 and 3⊗3⊗3=10⊕8⊕8⊕1, with explicit construction.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C19",
+        "C22",
+        "C38"
+      ],
+      "bridge_prerequisites": [
+        "B05"
+      ]
+    },
+    {
+      "id": "R58-TARGET",
+      "chapter": "C58",
+      "statement": "The stated constituent assignments reproduce specified meson/baryon charges; this algebraic success does not establish a binding force.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C57"
+      ],
+      "bridge_prerequisites": [
+        "B05"
+      ]
+    },
+    {
+      "id": "R59-TARGET",
+      "chapter": "C59",
+      "statement": "Color singlets in 3⊗3̄ and 3⊗3⊗3 have explicit invariant contractions; flavor and color are different SU(3) actions.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C43",
+        "C46",
+        "C48",
+        "C57",
+        "C58"
+      ],
+      "bridge_prerequisites": [
+        "B05"
+      ]
+    },
+    {
+      "id": "R60-TARGET",
+      "chapter": "C60",
+      "statement": "In the stated tree-level SU(2)_L×U(1)_Y model, M_W=gv/2, M_Z=v√(g²+g'²)/2 and the photon is massless.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C48",
+        "C49",
+        "C51",
+        "C56"
+      ],
+      "bridge_prerequisites": [
+        "B05"
+      ]
+    },
+    {
+      "id": "R61-TARGET",
+      "chapter": "C61",
+      "statement": "Tree-level longitudinal-vector amplitudes exhibit the specified Higgs-sector cancellations; this check is separate from an all-orders renormalizability proof.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C44",
+        "C45",
+        "C46",
+        "C48",
+        "C56",
+        "C60"
+      ],
+      "bridge_prerequisites": [
+        "B12"
+      ]
+    },
+    {
+      "id": "R62-TARGET",
+      "chapter": "C62",
+      "statement": "For SU(N_c) with n_f fundamental Dirac flavors, β(g)=-(g³/16π²)(11N_c/3-2n_f/3)+O(g⁵), with stated conventions and no extra matter.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C44",
+        "C46",
+        "C48",
+        "C59"
+      ],
+      "bridge_prerequisites": [
+        "B12"
+      ]
+    },
+    {
+      "id": "R63-TARGET",
+      "chapter": "C63",
+      "statement": "The one-loop solution defines a scheme-dependent Λ parameter; its appearance does not validate perturbation theory at Q≈Λ.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C46",
+        "C59",
+        "C62"
+      ],
+      "bridge_prerequisites": [
+        "B12"
+      ]
+    },
+    {
+      "id": "R64-TARGET",
+      "chapter": "C64",
+      "statement": "A perturbative negative beta function alone implies no confinement theorem; any claimed long-distance result must specify its separate hypotheses and proof status.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C59",
+        "C62",
+        "C63"
+      ],
+      "bridge_prerequisites": []
+    },
+    {
+      "id": "R65-TARGET",
+      "chapter": "C65",
+      "statement": "At a stated EFT order, choose an independent operator basis modulo integration by parts, equations of motion and other stated redundancies; allowed basis coefficients are independent parameters unless additional symmetry or matching constraints relate them, and may vanish.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C44",
+        "C46",
+        "C52",
+        "C57",
+        "C60"
+      ],
+      "bridge_prerequisites": [
+        "B12"
+      ]
+    },
+    {
+      "id": "R66-TARGET",
+      "chapter": "C66",
+      "statement": "In two spatial dimensions, exchange paths are classified by braids rather than only permutations; the chosen Abelian phase representation is constructed explicitly.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C19",
+        "C22",
+        "C29",
+        "C47"
+      ],
+      "bridge_prerequisites": []
+    },
+    {
+      "id": "R67-TARGET",
+      "chapter": "C67",
+      "statement": "In the specified effective theory, an axion field shifts the effective CP angle; minimization is conditional on the derived potential.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C47",
+        "C59",
+        "C62",
+        "C65"
+      ],
+      "bridge_prerequisites": [
+        "B10"
+      ]
+    },
+    {
+      "id": "R68-TARGET",
+      "chapter": "C68",
+      "statement": "At asymptotically large chemical potential, the selected weak-coupling pairing calculation has explicitly stated accuracy; it is not a precise neutron-star equation of state.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C29",
+        "C52",
+        "C59",
+        "C62",
+        "C65"
+      ],
+      "bridge_prerequisites": []
+    },
+    {
+      "id": "R69-TARGET",
+      "chapter": "C69",
+      "statement": "For a specified vacuum spherical ansatz, derive the Schwarzschild exterior geometry and invariant curvature under fixed conventions; do not claim a universal quantum-gravity theory.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C08",
+        "C20",
+        "C42"
+      ],
+      "bridge_prerequisites": [
+        "B10"
+      ]
+    },
+    {
+      "id": "R70-TARGET",
+      "chapter": "C70",
+      "statement": "The stated string model's spectrum and consistency conditions are derived under explicit worldsheet and quantization assumptions; no claim of empirical confirmation follows.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C37",
+        "C41",
+        "C42",
+        "C46",
+        "C48",
+        "C69"
+      ],
+      "bridge_prerequisites": [
+        "B10"
+      ]
+    },
+    {
+      "id": "R71-TARGET",
+      "chapter": "C71",
+      "statement": "For the chosen unified gauge group and representations, derive the charge embedding explicitly; mathematical consistency does not establish physical realization.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C46",
+        "C48",
+        "C60",
+        "C61",
+        "C65"
+      ],
+      "bridge_prerequisites": []
+    },
+    {
+      "id": "R72-TARGET",
+      "chapter": "C72",
+      "statement": "For the specified Born–Infeld normalization, derive the nonlinear electrostatic field and finite classical point-charge energy under its boundary conditions.",
+      "status": "research_target_must_be_refined_before_drafting",
+      "depends_on_chapters": [
+        "C08",
+        "C16",
+        "C41",
+        "C46"
+      ],
+      "bridge_prerequisites": []
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "chapter": "C17",
+  "html_sha256": "4004debaac5ab4d32223952495082d0afc290cfd11f748c2f8309a498381ad42",
+  "status": "Author repairs implemented; independent mathematical repair recheck reported passed",
+  "independent_mathematics": {
+    "agent": "/root/review_ch18_math",
+    "model": "gpt-6.2-astra",
+    "status": "PASS within documented mathematical scope at the stated hash",
+    "reviewer_report": "reviews/ch17-mathematics.md",
+    "evidence_message": "At 4004debaac5ab4d32223952495082d0afc290cfd11f748c2f8309a498381ad42 the new phase, spin, corrected S(y,z), singularity, kinetic, Hermiticity and graphic content all pass my independent review, including new SVG rerender and symbolic tests.",
+    "scope": "Reviewer findings and actual substantive repairs, together with reviewer original argument/source inspection; not a complete lifetime corpus or every long-paper formula collation",
+    "result_file": "reviews/ch17-review-results-4004debaac.json"
+  },
+  "independent_history": {
+    "status": "Separate historical acceptance remains with root routing; mathematical repair recheck does not replace it"
+  },
+  "repairs": [
+    {
+      "id": "C17-F01",
+      "anchor": "similarity-hermiticity",
+      "change": "Full finite matrix-unit proof: all Hermitian A preserved iff b*b=kappa I, kappa>0; b=2I counterexample; normalized unitary condition distinguished; Dirac628 described as sufficient condition"
+    },
+    {
+      "id": "C17-F02",
+      "anchor": "transformed-kinetic",
+      "change": "Full transported H2 domain, complete square product-rule expansion, sinh coefficients, positivity by integration by parts, graph-core extension and separated L2 terms proved"
+    },
+    {
+      "id": "C17-F03",
+      "anchor": "jordan-point-source",
+      "change": "Original515 equation3 inverted with minus in written order; printed6 plus compared literally. Original V=-epsilon log sqrt(s) inserted to derive symmetric momentum and verify original3/5, without cause/novelty claim"
+    },
+    {
+      "id": "C17-F04",
+      "anchor": "jordan-ordered-exponential",
+      "change": "Set a e0=0 and c complex; source516 contradiction correctly uses alpha reciprocal, not T reciprocal; ladder alpha range excludes vacuum, so P0 alpha=0 is consistent; complex s range example v_m=s^m added"
+    },
+    {
+      "id": "C17-F05",
+      "anchor": "scattering-interface",
+      "change": "Correct Theorem16.9 in section16.10; fixed total E stays scalar; internal/kinetic/momentum mixing and permutation/degenerate-block exceptions stated; squared flux norm distinguished"
+    },
+    {
+      "id": "C17-F06",
+      "anchor": "mixed",
+      "change": "Squared direct-sum norm corrected; physical oscillator ell=sqrt(hbar/(m omega)) fixed before claiming exact C13 identification"
+    },
+    {
+      "id": "C17-F07",
+      "anchor": "polynomial-obstruction",
+      "change": "All three [X2,P3] terms and their reorder coefficients now explicit"
+    },
+    {
+      "id": "C17-F08",
+      "anchor": "jordan-phase-conventions",
+      "change": "Original JN inverse coordinate/momentum phase, J27I forward momentum/coordinate phase, J27II canonical-pair plus phase and explicit7 sign warning separated"
+    },
+    {
+      "id": "C17-F09",
+      "anchor": "jordan-long-papers",
+      "change": "Original832 phi/psi-star and published II1 correction phi-star/psi displayed explicitly; restored scheme(1;W,t) stated; source spin matrices displayed with half scale and negative standard sigma-y convention"
+    },
+    {
+      "id": "C17-F10",
+      "anchor": "history",
+      "change": "JSTOR issue-date metadata sheets and modern publisher front matter distinguished from original facsimile issue covers"
+    },
+    {
+      "id": "C17-F11",
+      "anchor": "interference-figure",
+      "change": "Legend moved entirely above axes; generation asserts legend bottom above axes top; SVG and desktop/mobile rerenders inspected and independently rechecked"
+    }
+  ],
+  "author_checks": {
+    "math_segments": 804,
+    "numbered_equations": 38,
+    "additional_derivations": "Unnumbered proof displays mapped in plan.additional_derived_statements",
+    "local_links": 109,
+    "widths": [
+      1440,
+      390
+    ],
+    "math_errors": 0,
+    "document_overflow": false,
+    "failed_images_requests_page_errors": 0,
+    "print_width": 794,
+    "print_display_overflow": 0,
+    "print_pdf_pages": 29,
+    "solutions_opened_and_original_states_restored": 6,
+    "symbolic_residuals": "Nine zero residuals, including general kinetic square and Jordan515 correct inverse/start plus literal-plus discrepancy check",
+    "figure_legend": "Above data; geometric no-overlap assertion passed"
+  },
+  "acceptance_boundary": "No author self-acceptance; root integrates separate independent mathematical and historical review states"
+}

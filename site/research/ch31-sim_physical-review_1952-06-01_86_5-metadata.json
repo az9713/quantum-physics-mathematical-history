@@ -1,0 +1,1675 @@
+{
+  "alternate_locations": {
+    "servers": [
+      {
+        "server": "dn760002.eu.archive.org",
+        "dir": "/0/items/sim_physical-review_1952-06-01_86_5"
+      },
+      {
+        "server": "dn790008.ca.archive.org",
+        "dir": "/0/items/sim_physical-review_1952-06-01_86_5"
+      }
+    ],
+    "workable": [
+      {
+        "server": "dn760002.eu.archive.org",
+        "dir": "/0/items/sim_physical-review_1952-06-01_86_5"
+      },
+      {
+        "server": "dn790008.ca.archive.org",
+        "dir": "/0/items/sim_physical-review_1952-06-01_86_5"
+      }
+    ]
+  },
+  "created": 1796821436,
+  "d1": "ia601400.us.archive.org",
+  "d2": "ia801400.us.archive.org",
+  "dir": "/20/items/sim_physical-review_1952-06-01_86_5",
+  "files": [
+    {
+      "name": "__ia_thumb.jpg",
+      "source": "original",
+      "mtime": "1780119811",
+      "size": "5659",
+      "md5": "a23c717ee7bb5fa65265960fb186e1d6",
+      "crc32": "6bfbabd7",
+      "sha1": "1c518597f0ad5bbbd84e626e9d7115d85c3deca8",
+      "format": "Item Tile",
+      "rotation": "0"
+    },
+    {
+      "name": "header/header_0000.jp2",
+      "source": "original",
+      "mtime": "1626503415",
+      "size": "1304937",
+      "md5": "e839d50055012314c30b6f3fb201a134",
+      "crc32": "b962e56e",
+      "sha1": "41684aff309409185b01265e4163fbcb8649b341",
+      "format": "JPEG 2000"
+    },
+    {
+      "name": "sim_physical-review_1952-06-01_86_5.pdf",
+      "source": "derivative",
+      "pdf_module_version": "0.0.23",
+      "format": "Text PDF",
+      "original": "sim_physical-review_1952-06-01_86_5_page_numbers.json",
+      "mtime": "1710107573",
+      "size": "36571167",
+      "md5": "df5b76f62539ad356c772e9bdcbfa98b",
+      "crc32": "14268097",
+      "sha1": "e18a6ffd6a85373c8d7c35050410791ce4ff4e98"
+    },
+    {
+      "name": "sim_physical-review_1952-06-01_86_5_archive.torrent",
+      "source": "metadata",
+      "btih": "58077b17da6f5fb7c72c4139ac810f9eb0d29fbf",
+      "mtime": "1780119812",
+      "size": "12867",
+      "md5": "5b2bb305dd42b37ac3f17bd7d91ea514",
+      "crc32": "c0be5946",
+      "sha1": "88a2b888478a94c0b2aa59ccfde96d30095e9b78",
+      "format": "Archive BitTorrent"
+    },
+    {
+      "name": "sim_physical-review_1952-06-01_86_5_chocr.html.gz",
+      "source": "derivative",
+      "ocr": "tesseract 5.0.0-alpha-20201231-10-g1236",
+      "ocr_parameters": "-l eng",
+      "ocr_module_version": "0.0.13",
+      "ocr_detected_script": "Latin",
+      "ocr_detected_script_conf": "1.0000",
+      "ocr_detected_lang": "en",
+      "ocr_detected_lang_conf": "1.0000",
+      "format": "chOCR",
+      "original": "sim_physical-review_1952-06-01_86_5_jp2.zip",
+      "mtime": "1626506782",
+      "size": "10466801",
+      "md5": "b771e343d6cc58dbce42377e9d510bca",
+      "crc32": "a2c1af33",
+      "sha1": "ab5b3bf7a851b98c8eb07157eec2fcefda4a9642"
+    },
+    {
+      "name": "sim_physical-review_1952-06-01_86_5_djvu.txt",
+      "source": "derivative",
+      "format": "DjVuTXT",
+      "original": "sim_physical-review_1952-06-01_86_5_djvu.xml",
+      "mtime": "1626506952",
+      "size": "780888",
+      "md5": "02fada0d8a263bc49c45fcbc907e86ab",
+      "crc32": "5b3fe52c",
+      "sha1": "0dfbb834af52ecb398b97fc6f15d3e93bfccd634"
+    },
+    {
+      "name": "sim_physical-review_1952-06-01_86_5_djvu.xml",
+      "source": "derivative",
+      "format": "Djvu XML",
+      "original": "sim_physical-review_1952-06-01_86_5_hocr.html",
+      "mtime": "1626506882",
+      "size": "10213198",
+      "md5": "1d7508e8710ab4e47d5038ed7f86ca83",
+      "crc32": "bb722ccc",
+      "sha1": "93742c5bdbbd292e13a2da34be29f402524a202c"
+    },
+    {
+      "name": "sim_physical-review_1952-06-01_86_5_docling.json.gz",
+      "source": "original",
+      "mtime": "1780119745",
+      "size": "629940",
+      "md5": "1751f5a16ea0f21f7790f514be731fe3",
+      "crc32": "fd22026d",
+      "sha1": "b5c28899438cb95cdfa4ebddcbb2b9992ccc4518",
+      "format": "Docling"
+    },
+    {
+      "name": "sim_physical-review_1952-06-01_86_5_files.xml",
+      "source": "original",
+      "format": "Metadata",
+      "md5": "918b68cdbd0ed235ce6d273d322c3407",
+      "summation": "md5"
+    },
+    {
+      "name": "sim_physical-review_1952-06-01_86_5_frame-md.json",
+      "source": "original",
+      "mtime": "1626503409",
+      "size": "233",
+      "md5": "d73b04a1d219747832ff63dfd4471c90",
+      "crc32": "f1faa10d",
+      "sha1": "3dd7326d018e9afc2731b8b3bb60128605561bec",
+      "format": "JSON"
+    },
+    {
+      "name": "sim_physical-review_1952-06-01_86_5_hocr.html",
+      "source": "derivative",
+      "hocr_char_to_word_module_version": "1.0.0",
+      "hocr_char_to_word_hocr_version": "1.1.2",
+      "ocr_parameters": "-l eng",
+      "ocr_module_version": "0.0.13",
+      "ocr_detected_script": "Latin",
+      "ocr_detected_script_conf": "1.0000",
+      "ocr_detected_lang": "en",
+      "ocr_detected_lang_conf": "1.0000",
+      "format": "hOCR",
+      "original": "sim_physical-review_1952-06-01_86_5_chocr.html.gz",
+      "mtime": "1626506845",
+      "size": "19368903",
+      "md5": "2f7f6e1305bfbb68f1e3b7a0817bb05f",
+      "crc32": "3319eb10",
+      "sha1": "125ad11212d9918f905385be0a22f78fb8a7b3cf"
+    },
+    {
+      "name": "sim_physical-review_1952-06-01_86_5_hocr_pageindex.json.gz",
+      "source": "derivative",
+      "hocr_pageindex_module_version": "1.0.0",
+      "hocr_pageindex_hocr_version": "1.1.0",
+      "format": "OCR Page Index",
+      "original": "sim_physical-review_1952-06-01_86_5_hocr.html",
+      "mtime": "1626506911",
+      "size": "2030",
+      "md5": "a1438996960c7f2ba19927345d79002b",
+      "crc32": "b846402f",
+      "sha1": "15626de0e02ac195de4e74f9d7593a3519719c60"
+    },
+    {
+      "name": "sim_physical-review_1952-06-01_86_5_hocr_searchtext.txt.gz",
+      "source": "derivative",
+      "hocr_fts_text_module_version": "1.1.0",
+      "hocr_fts_text_hocr_version": "1.1.0",
+      "word_conf_0_10": "2782",
+      "word_conf_11_20": "1033",
+      "word_conf_21_30": "1273",
+      "word_conf_31_40": "1388",
+      "word_conf_41_50": "1437",
+      "word_conf_51_60": "1440",
+      "word_conf_61_70": "1381",
+      "word_conf_71_80": "1684",
+      "word_conf_81_90": "3731",
+      "word_conf_91_100": "110151",
+      "format": "OCR Search Text",
+      "original": "sim_physical-review_1952-06-01_86_5_hocr.html",
+      "mtime": "1626506939",
+      "size": "275132",
+      "md5": "535247a9bf521e3e5e3f61fcc050f9fc",
+      "crc32": "7e715fa9",
+      "sha1": "f34eca7c055b85a1b915bacbd04831e26767c842"
+    },
+    {
+      "name": "sim_physical-review_1952-06-01_86_5_itemimage.png",
+      "source": "original",
+      "mtime": "1626503407",
+      "size": "744457",
+      "md5": "de1c1dfd086c6badac97d5fb78eef058",
+      "crc32": "848c544e",
+      "sha1": "f1b5689155fcff7ef33b54f2aff3e960b050bfad",
+      "format": "Item Image"
+    },
+    {
+      "name": "sim_physical-review_1952-06-01_86_5_jp2.zip",
+      "source": "original",
+      "mtime": "1626503396",
+      "size": "128951835",
+      "md5": "27ef03767e500b711e9f96cb9b803874",
+      "crc32": "f21cf6e0",
+      "sha1": "c29c73a5bc850bc3cc8e9893aa85cb6bc520b2a7",
+      "preview-image": "n0",
+      "format": "Single Page Processed JP2 ZIP",
+      "filecount": "162"
+    },
+    {
+      "name": "sim_physical-review_1952-06-01_86_5_meta.sqlite",
+      "source": "original",
+      "mtime": "1780119780",
+      "size": "40960",
+      "md5": "a98335855bbc5748ac7336dcd94c1848",
+      "crc32": "b9058618",
+      "sha1": "aa45f3b1078b1ec1bf5eceae28f37588a8c80dfc",
+      "format": "Metadata"
+    },
+    {
+      "name": "sim_physical-review_1952-06-01_86_5_meta.xml",
+      "source": "original",
+      "mtime": "1771057753",
+      "size": "3115",
+      "md5": "29b328f46433c3dbedaefea2e97dcaa4",
+      "crc32": "3509730d",
+      "sha1": "fc57e2fef98af1496a121aa14c29096c3fd626aa",
+      "format": "Metadata"
+    },
+    {
+      "name": "sim_physical-review_1952-06-01_86_5_page_numbers.json",
+      "source": "derivative",
+      "hocr_pagenumber_module_version": "1.0.5",
+      "hocr_pagenumber_hocr_version": "1.1.54",
+      "hocr_pagenumber_confidence": "83",
+      "format": "Page Numbers JSON",
+      "original": "sim_physical-review_1952-06-01_86_5_hocr.html",
+      "mtime": "1710106675",
+      "size": "27519",
+      "md5": "55cba0ba0a673f4b11bc35654cd170c5",
+      "crc32": "dae00872",
+      "sha1": "4f2f5214d4cfe10a27f3c01d83e699193f556b0a"
+    },
+    {
+      "name": "sim_physical-review_1952-06-01_86_5_rotations.json",
+      "source": "original",
+      "mtime": "1626503412",
+      "size": "9729",
+      "md5": "3f6afc44d7e1e7c3627da8dad8e7bd09",
+      "crc32": "717ac5d8",
+      "sha1": "2f32805b5bb508c380a860f0a8ce49487189225a",
+      "format": "JSON"
+    },
+    {
+      "name": "sim_physical-review_1952-06-01_86_5_scandata.xml",
+      "source": "derivative",
+      "format": "Scandata",
+      "original": "sim_physical-review_1952-06-01_86_5_djvu.xml",
+      "mtime": "1710106675",
+      "size": "57640",
+      "md5": "99a66c662aecfa8c7f445c729a068d52",
+      "crc32": "fe4de777",
+      "sha1": "c77cff1ec773d931aced514b8421507dc211bf5a"
+    }
+  ],
+  "files_count": 20,
+  "frame-md": {
+    "header": {
+      "right_to_left": null,
+      "frame_start": 7616,
+      "frame_end": 7616
+    },
+    "issue": {
+      "right_to_left": null,
+      "frame_start": 8611,
+      "frame_cover": 8611,
+      "frame_end": 8692,
+      "cover_reverse_handedness": false,
+      "split_start_frame": false
+    }
+  },
+  "item_last_updated": 1780119813,
+  "item_size": 209467010,
+  "metadata": {
+    "identifier": "sim_physical-review_1952-06-01_86_5",
+    "adaptive_ocr": "true",
+    "auditor": "[email omitted]",
+    "betterpdf": "true",
+    "boxid": "IA1630514",
+    "canister": "IA1630514-03",
+    "collection": [
+      "pub_physical-review",
+      "sim_microfilm",
+      "periodicals"
+    ],
+    "contrast_max": "241",
+    "contrast_min": "61",
+    "contributor": "Internet Archive",
+    "copies": "3",
+    "date": "1952-06-01",
+    "derive_version": "0.0.19",
+    "description": "The Physical Review 1952-06-01: <a href=\"https://archive.org/search.php?query=sim_pubid%3A38014%20AND%20volume%3A86\" rel=\"ugc nofollow\">Volume 86</a>, Issue 5.<br />Digitized from <a href=\"https://archive.org/details/sim_raw_scan_IA1630514-03/page/n1470\" rel=\"ugc nofollow\">IA1630514-03</a>.<br />Previous issue: <a href=\"https://archive.org/details/sim_physical-review_1952-05-15_86_4\" rel=\"ugc nofollow\">sim_physical-review_1952-05-15_86_4</a>.<br />Next issue: <a href=\"https://archive.org/details/sim_physical-review_1952-06-15_86_6\" rel=\"ugc nofollow\">sim_physical-review_1952-06-15_86_6</a>.",
+    "issn": "0031-899X",
+    "issue": "5",
+    "language": "English",
+    "mediatype": "texts",
+    "metadata_operator": "[email omitted]",
+    "next_item": "sim_physical-review_1952-06-15_86_6",
+    "ppi": "400",
+    "previous_item": "sim_physical-review_1952-05-15_86_4",
+    "pub_type": "Scholarly Journals",
+    "publisher": "American Institute of Physics",
+    "scanner": "SCAN02.cebu.archive.org",
+    "scanningcenter": "cebu",
+    "sim_pubid": "38014",
+    "software_version": "nextStar 4.5.0.20626",
+    "source": [
+      "IA1630514-03",
+      "microfilm"
+    ],
+    "subject": [
+      "Mathematical & Physical Sciences",
+      "Scholarly Journals",
+      "microfilm"
+    ],
+    "title": "The Physical Review  1952-06-01: Vol 86 Iss 5",
+    "volume": "86",
+    "uploader": "[email omitted]",
+    "publicdate": "2021-07-17 06:30:06",
+    "addeddate": "2021-07-17 06:30:06",
+    "identifier-access": "http://archive.org/details/sim_physical-review_1952-06-01_86_5",
+    "identifier-ark": "ark:/13960/t00123g1w",
+    "imagecount": "162",
+    "ocr": "tesseract 5.0.0-alpha-20201231-10-g1236",
+    "ocr_parameters": "-l eng",
+    "ocr_module_version": "0.0.13",
+    "ocr_detected_script": "Latin",
+    "ocr_detected_script_conf": "1.0000",
+    "ocr_detected_lang": "en",
+    "ocr_detected_lang_conf": "1.0000",
+    "page_number_confidence": "83",
+    "foldoutcount": "0",
+    "page_number_module_version": "1.0.5",
+    "pdf_module_version": "0.0.23"
+  },
+  "page_numbers": {
+    "identifier": "sim_physical-review_1952-06-01_86_5",
+    "format-version": "2",
+    "archive-hocr-tools-version": "1.1.54",
+    "confidence": 83,
+    "pages": [
+      {
+        "leafNum": 0,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 1,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 2,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 3,
+        "confidence": 62,
+        "pageNumber": "664",
+        "pageProb": 52,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 4,
+        "confidence": 77,
+        "pageNumber": "665",
+        "pageProb": 67,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 5,
+        "confidence": 74,
+        "pageNumber": "666",
+        "pageProb": 64,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 6,
+        "confidence": 86,
+        "pageNumber": "667",
+        "pageProb": 76,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 7,
+        "confidence": 77,
+        "pageNumber": "668",
+        "pageProb": 67,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 8,
+        "confidence": 85,
+        "pageNumber": "669",
+        "pageProb": 75,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 9,
+        "confidence": 78,
+        "pageNumber": "670",
+        "pageProb": 68,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 10,
+        "confidence": 86,
+        "pageNumber": "671",
+        "pageProb": 76,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 11,
+        "confidence": 79,
+        "pageNumber": "672",
+        "pageProb": 69,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 12,
+        "confidence": null,
+        "pageNumber": "673",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 13,
+        "confidence": null,
+        "pageNumber": "674",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 14,
+        "confidence": 89,
+        "pageNumber": "675",
+        "pageProb": 79,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 15,
+        "confidence": 80,
+        "pageNumber": "676",
+        "pageProb": 70,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 16,
+        "confidence": null,
+        "pageNumber": "677",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 17,
+        "confidence": null,
+        "pageNumber": "678",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 18,
+        "confidence": 92,
+        "pageNumber": "679",
+        "pageProb": 82,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 19,
+        "confidence": null,
+        "pageNumber": "680",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 20,
+        "confidence": null,
+        "pageNumber": "681",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 21,
+        "confidence": null,
+        "pageNumber": "682",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 22,
+        "confidence": null,
+        "pageNumber": "683",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 23,
+        "confidence": null,
+        "pageNumber": "684",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 24,
+        "confidence": null,
+        "pageNumber": "685",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 25,
+        "confidence": 80,
+        "pageNumber": "686",
+        "pageProb": 70,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 26,
+        "confidence": null,
+        "pageNumber": "687",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 27,
+        "confidence": 80,
+        "pageNumber": "688",
+        "pageProb": 70,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 28,
+        "confidence": 91,
+        "pageNumber": "689",
+        "pageProb": 81,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 29,
+        "confidence": 81,
+        "pageNumber": "690",
+        "pageProb": 71,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 30,
+        "confidence": null,
+        "pageNumber": "691",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 31,
+        "confidence": null,
+        "pageNumber": "692",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 32,
+        "confidence": null,
+        "pageNumber": "693",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 33,
+        "confidence": null,
+        "pageNumber": "694",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 34,
+        "confidence": 84,
+        "pageNumber": "695",
+        "pageProb": 74,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 35,
+        "confidence": 81,
+        "pageNumber": "696",
+        "pageProb": 71,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 36,
+        "confidence": 83,
+        "pageNumber": "697",
+        "pageProb": 73,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 37,
+        "confidence": null,
+        "pageNumber": "698",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 38,
+        "confidence": 82,
+        "pageNumber": "699",
+        "pageProb": 72,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 39,
+        "confidence": 78,
+        "pageNumber": "700",
+        "pageProb": 68,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 40,
+        "confidence": 86,
+        "pageNumber": "701",
+        "pageProb": 76,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 41,
+        "confidence": null,
+        "pageNumber": "702",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 42,
+        "confidence": 89,
+        "pageNumber": "703",
+        "pageProb": 79,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 43,
+        "confidence": 82,
+        "pageNumber": "704",
+        "pageProb": 72,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 44,
+        "confidence": 88,
+        "pageNumber": "705",
+        "pageProb": 78,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 45,
+        "confidence": 84,
+        "pageNumber": "706",
+        "pageProb": 74,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 46,
+        "confidence": null,
+        "pageNumber": "707",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 47,
+        "confidence": 82,
+        "pageNumber": "708",
+        "pageProb": 72,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 48,
+        "confidence": 83,
+        "pageNumber": "709",
+        "pageProb": 73,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 49,
+        "confidence": 81,
+        "pageNumber": "710",
+        "pageProb": 71,
+        "wordConf": 95
+      },
+      {
+        "leafNum": 50,
+        "confidence": null,
+        "pageNumber": "711",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 51,
+        "confidence": null,
+        "pageNumber": "712",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 52,
+        "confidence": 88,
+        "pageNumber": "713",
+        "pageProb": 78,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 53,
+        "confidence": 81,
+        "pageNumber": "714",
+        "pageProb": 71,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 54,
+        "confidence": null,
+        "pageNumber": "715",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 55,
+        "confidence": 83,
+        "pageNumber": "716",
+        "pageProb": 73,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 56,
+        "confidence": 85,
+        "pageNumber": "717",
+        "pageProb": 75,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 57,
+        "confidence": 83,
+        "pageNumber": "718",
+        "pageProb": 73,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 58,
+        "confidence": 84,
+        "pageNumber": "719",
+        "pageProb": 74,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 59,
+        "confidence": 82,
+        "pageNumber": "720",
+        "pageProb": 72,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 60,
+        "confidence": null,
+        "pageNumber": "721",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 61,
+        "confidence": null,
+        "pageNumber": "722",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 62,
+        "confidence": 88,
+        "pageNumber": "723",
+        "pageProb": 78,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 63,
+        "confidence": 83,
+        "pageNumber": "724",
+        "pageProb": 73,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 64,
+        "confidence": 86,
+        "pageNumber": "725",
+        "pageProb": 76,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 65,
+        "confidence": 85,
+        "pageNumber": "726",
+        "pageProb": 75,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 66,
+        "confidence": null,
+        "pageNumber": "727",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 67,
+        "confidence": null,
+        "pageNumber": "728",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 68,
+        "confidence": null,
+        "pageNumber": "729",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 69,
+        "confidence": 82,
+        "pageNumber": "730",
+        "pageProb": 72,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 70,
+        "confidence": null,
+        "pageNumber": "731",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 71,
+        "confidence": 85,
+        "pageNumber": "732",
+        "pageProb": 75,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 72,
+        "confidence": 85,
+        "pageNumber": "733",
+        "pageProb": 75,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 73,
+        "confidence": 82,
+        "pageNumber": "734",
+        "pageProb": 72,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 74,
+        "confidence": 87,
+        "pageNumber": "735",
+        "pageProb": 77,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 75,
+        "confidence": 78,
+        "pageNumber": "736",
+        "pageProb": 68,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 76,
+        "confidence": 87,
+        "pageNumber": "737",
+        "pageProb": 77,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 77,
+        "confidence": 80,
+        "pageNumber": "738",
+        "pageProb": 70,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 78,
+        "confidence": 82,
+        "pageNumber": "739",
+        "pageProb": 72,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 79,
+        "confidence": null,
+        "pageNumber": "740",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 80,
+        "confidence": 85,
+        "pageNumber": "741",
+        "pageProb": 75,
+        "wordConf": 95
+      },
+      {
+        "leafNum": 81,
+        "confidence": 84,
+        "pageNumber": "742",
+        "pageProb": 74,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 82,
+        "confidence": 86,
+        "pageNumber": "743",
+        "pageProb": 76,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 83,
+        "confidence": 83,
+        "pageNumber": "744",
+        "pageProb": 73,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 84,
+        "confidence": null,
+        "pageNumber": "745",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 85,
+        "confidence": 79,
+        "pageNumber": "746",
+        "pageProb": 69,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 86,
+        "confidence": 80,
+        "pageNumber": "747",
+        "pageProb": 70,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 87,
+        "confidence": null,
+        "pageNumber": "748",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 88,
+        "confidence": null,
+        "pageNumber": "749",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 89,
+        "confidence": null,
+        "pageNumber": "750",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 90,
+        "confidence": null,
+        "pageNumber": "751",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 91,
+        "confidence": 84,
+        "pageNumber": "752",
+        "pageProb": 74,
+        "wordConf": 95
+      },
+      {
+        "leafNum": 92,
+        "confidence": null,
+        "pageNumber": "753",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 93,
+        "confidence": null,
+        "pageNumber": "754",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 94,
+        "confidence": null,
+        "pageNumber": "755",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 95,
+        "confidence": 88,
+        "pageNumber": "756",
+        "pageProb": 78,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 96,
+        "confidence": 86,
+        "pageNumber": "757",
+        "pageProb": 76,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 97,
+        "confidence": 83,
+        "pageNumber": "758",
+        "pageProb": 73,
+        "wordConf": 95
+      },
+      {
+        "leafNum": 98,
+        "confidence": null,
+        "pageNumber": "759",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 99,
+        "confidence": 80,
+        "pageNumber": "760",
+        "pageProb": 70,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 100,
+        "confidence": null,
+        "pageNumber": "761",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 101,
+        "confidence": 95,
+        "pageNumber": "762",
+        "pageProb": 85,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 102,
+        "confidence": null,
+        "pageNumber": "763",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 103,
+        "confidence": null,
+        "pageNumber": "764",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 104,
+        "confidence": null,
+        "pageNumber": "765",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 105,
+        "confidence": 81,
+        "pageNumber": "766",
+        "pageProb": 71,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 106,
+        "confidence": 84,
+        "pageNumber": "767",
+        "pageProb": 74,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 107,
+        "confidence": 84,
+        "pageNumber": "768",
+        "pageProb": 74,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 108,
+        "confidence": 85,
+        "pageNumber": "769",
+        "pageProb": 75,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 109,
+        "confidence": 81,
+        "pageNumber": "770",
+        "pageProb": 71,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 110,
+        "confidence": 83,
+        "pageNumber": "771",
+        "pageProb": 73,
+        "wordConf": 94
+      },
+      {
+        "leafNum": 111,
+        "confidence": 80,
+        "pageNumber": "772",
+        "pageProb": 70,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 112,
+        "confidence": null,
+        "pageNumber": "773",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 113,
+        "confidence": 84,
+        "pageNumber": "774",
+        "pageProb": 74,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 114,
+        "confidence": null,
+        "pageNumber": "775",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 115,
+        "confidence": null,
+        "pageNumber": "776",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 116,
+        "confidence": null,
+        "pageNumber": "777",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 117,
+        "confidence": null,
+        "pageNumber": "778",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 118,
+        "confidence": null,
+        "pageNumber": "779",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 119,
+        "confidence": null,
+        "pageNumber": "780",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 120,
+        "confidence": 87,
+        "pageNumber": "781",
+        "pageProb": 77,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 121,
+        "confidence": null,
+        "pageNumber": "782",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 122,
+        "confidence": null,
+        "pageNumber": "783",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 123,
+        "confidence": 81,
+        "pageNumber": "784",
+        "pageProb": 71,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 124,
+        "confidence": null,
+        "pageNumber": "785",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 125,
+        "confidence": 83,
+        "pageNumber": "786",
+        "pageProb": 73,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 126,
+        "confidence": null,
+        "pageNumber": "787",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 127,
+        "confidence": null,
+        "pageNumber": "788",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 128,
+        "confidence": null,
+        "pageNumber": "789",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 129,
+        "confidence": null,
+        "pageNumber": "790",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 130,
+        "confidence": 85,
+        "pageNumber": "791",
+        "pageProb": 75,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 131,
+        "confidence": null,
+        "pageNumber": "792",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 132,
+        "confidence": 88,
+        "pageNumber": "793",
+        "pageProb": 78,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 133,
+        "confidence": 88,
+        "pageNumber": "794",
+        "pageProb": 78,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 134,
+        "confidence": 86,
+        "pageNumber": "795",
+        "pageProb": 76,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 135,
+        "confidence": 82,
+        "pageNumber": "796",
+        "pageProb": 72,
+        "wordConf": 95
+      },
+      {
+        "leafNum": 136,
+        "confidence": null,
+        "pageNumber": "797",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 137,
+        "confidence": 82,
+        "pageNumber": "798",
+        "pageProb": 72,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 138,
+        "confidence": 85,
+        "pageNumber": "799",
+        "pageProb": 75,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 139,
+        "confidence": 84,
+        "pageNumber": "800",
+        "pageProb": 74,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 140,
+        "confidence": 85,
+        "pageNumber": "801",
+        "pageProb": 75,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 141,
+        "confidence": 86,
+        "pageNumber": "802",
+        "pageProb": 76,
+        "wordConf": 95
+      },
+      {
+        "leafNum": 142,
+        "confidence": 78,
+        "pageNumber": "803",
+        "pageProb": 68,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 143,
+        "confidence": 81,
+        "pageNumber": "804",
+        "pageProb": 71,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 144,
+        "confidence": null,
+        "pageNumber": "805",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 145,
+        "confidence": 82,
+        "pageNumber": "806",
+        "pageProb": 72,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 146,
+        "confidence": 86,
+        "pageNumber": "807",
+        "pageProb": 76,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 147,
+        "confidence": null,
+        "pageNumber": "808",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 148,
+        "confidence": 83,
+        "pageNumber": "809",
+        "pageProb": 73,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 149,
+        "confidence": 79,
+        "pageNumber": "810",
+        "pageProb": 69,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 150,
+        "confidence": null,
+        "pageNumber": "811",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 151,
+        "confidence": 79,
+        "pageNumber": "812",
+        "pageProb": 69,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 152,
+        "confidence": null,
+        "pageNumber": "813",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 153,
+        "confidence": null,
+        "pageNumber": "814",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 154,
+        "confidence": 83,
+        "pageNumber": "815",
+        "pageProb": 73,
+        "wordConf": 95
+      },
+      {
+        "leafNum": 155,
+        "confidence": null,
+        "pageNumber": "816",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 156,
+        "confidence": 87,
+        "pageNumber": "817",
+        "pageProb": 77,
+        "wordConf": 94
+      },
+      {
+        "leafNum": 157,
+        "confidence": null,
+        "pageNumber": "818",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 158,
+        "confidence": 90,
+        "pageNumber": "819",
+        "pageProb": 80,
+        "wordConf": 96
+      },
+      {
+        "leafNum": 159,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 160,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 161,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      }
+    ]
+  },
+  "rotations": {
+    "issue": {
+      "mean": -0.5869911238115759,
+      "std": 0.3844292203289694,
+      "lh_mean": -0.7297285056207361,
+      "lh_std": 0.44983811412471386,
+      "rh_mean": -0.44606054430379743,
+      "rh_std": 0.23222956818706209
+    },
+    "pages": {
+      "sim_physical-review_1952-06-01_86_5_0000.jp2": null,
+      "sim_physical-review_1952-06-01_86_5_0001.jp2": null,
+      "sim_physical-review_1952-06-01_86_5_0002.jp2": -0.423589,
+      "sim_physical-review_1952-06-01_86_5_0003.jp2": -1.462474,
+      "sim_physical-review_1952-06-01_86_5_0004.jp2": -0.175016,
+      "sim_physical-review_1952-06-01_86_5_0005.jp2": -1.408634,
+      "sim_physical-review_1952-06-01_86_5_0006.jp2": -0.249037,
+      "sim_physical-review_1952-06-01_86_5_0007.jp2": -1.435892,
+      "sim_physical-review_1952-06-01_86_5_0008.jp2": -0.145878,
+      "sim_physical-review_1952-06-01_86_5_0009.jp2": -1.066297,
+      "sim_physical-review_1952-06-01_86_5_0010.jp2": -0.173874,
+      "sim_physical-review_1952-06-01_86_5_0011.jp2": -1.680691,
+      "sim_physical-review_1952-06-01_86_5_0012.jp2": -0.363851,
+      "sim_physical-review_1952-06-01_86_5_0013.jp2": -0.743752,
+      "sim_physical-review_1952-06-01_86_5_0014.jp2": -0.491776,
+      "sim_physical-review_1952-06-01_86_5_0015.jp2": -0.765994,
+      "sim_physical-review_1952-06-01_86_5_0016.jp2": -0.836735,
+      "sim_physical-review_1952-06-01_86_5_0017.jp2": -0.587325,
+      "sim_physical-review_1952-06-01_86_5_0018.jp2": -0.410749,
+      "sim_physical-review_1952-06-01_86_5_0019.jp2": -1.214572,
+      "sim_physical-review_1952-06-01_86_5_0020.jp2": -0.481257,
+      "sim_physical-review_1952-06-01_86_5_0021.jp2": -0.843595,
+      "sim_physical-review_1952-06-01_86_5_0022.jp2": -0.50331,
+      "sim_physical-review_1952-06-01_86_5_0023.jp2": -0.685851,
+      "sim_physical-review_1952-06-01_86_5_0024.jp2": -0.541362,
+      "sim_physical-review_1952-06-01_86_5_0025.jp2": -0.994557,
+      "sim_physical-review_1952-06-01_86_5_0026.jp2": -0.868538,
+      "sim_physical-review_1952-06-01_86_5_0027.jp2": -0.562818,
+      "sim_physical-review_1952-06-01_86_5_0028.jp2": -0.765012,
+      "sim_physical-review_1952-06-01_86_5_0029.jp2": -0.344949,
+      "sim_physical-review_1952-06-01_86_5_0030.jp2": -0.704002,
+      "sim_physical-review_1952-06-01_86_5_0031.jp2": -0.661107,
+      "sim_physical-review_1952-06-01_86_5_0032.jp2": -0.786663,
+      "sim_physical-review_1952-06-01_86_5_0033.jp2": -0.845607,
+      "sim_physical-review_1952-06-01_86_5_0034.jp2": -0.226057,
+      "sim_physical-review_1952-06-01_86_5_0035.jp2": -0.684283,
+      "sim_physical-review_1952-06-01_86_5_0036.jp2": -0.074508,
+      "sim_physical-review_1952-06-01_86_5_0037.jp2": -0.916805,
+      "sim_physical-review_1952-06-01_86_5_0038.jp2": 0.152322,
+      "sim_physical-review_1952-06-01_86_5_0039.jp2": -1.212906,
+      "sim_physical-review_1952-06-01_86_5_0040.jp2": -0.037022,
+      "sim_physical-review_1952-06-01_86_5_0041.jp2": -1.052444,
+      "sim_physical-review_1952-06-01_86_5_0042.jp2": -0.131588,
+      "sim_physical-review_1952-06-01_86_5_0043.jp2": -1.004841,
+      "sim_physical-review_1952-06-01_86_5_0044.jp2": -0.363826,
+      "sim_physical-review_1952-06-01_86_5_0045.jp2": -0.495987,
+      "sim_physical-review_1952-06-01_86_5_0046.jp2": -0.434567,
+      "sim_physical-review_1952-06-01_86_5_0047.jp2": -0.714943,
+      "sim_physical-review_1952-06-01_86_5_0048.jp2": -0.322026,
+      "sim_physical-review_1952-06-01_86_5_0049.jp2": -0.577866,
+      "sim_physical-review_1952-06-01_86_5_0050.jp2": -0.478762,
+      "sim_physical-review_1952-06-01_86_5_0051.jp2": -1.103301,
+      "sim_physical-review_1952-06-01_86_5_0052.jp2": -0.490112,
+      "sim_physical-review_1952-06-01_86_5_0053.jp2": -0.84485,
+      "sim_physical-review_1952-06-01_86_5_0054.jp2": -0.440327,
+      "sim_physical-review_1952-06-01_86_5_0055.jp2": -0.295057,
+      "sim_physical-review_1952-06-01_86_5_0056.jp2": -0.61887,
+      "sim_physical-review_1952-06-01_86_5_0057.jp2": -0.098197,
+      "sim_physical-review_1952-06-01_86_5_0058.jp2": -0.747033,
+      "sim_physical-review_1952-06-01_86_5_0059.jp2": -0.095689,
+      "sim_physical-review_1952-06-01_86_5_0060.jp2": -0.918372,
+      "sim_physical-review_1952-06-01_86_5_0061.jp2": -0.13745,
+      "sim_physical-review_1952-06-01_86_5_0062.jp2": -0.642466,
+      "sim_physical-review_1952-06-01_86_5_0063.jp2": -0.162904,
+      "sim_physical-review_1952-06-01_86_5_0064.jp2": -0.74011,
+      "sim_physical-review_1952-06-01_86_5_0065.jp2": -0.215448,
+      "sim_physical-review_1952-06-01_86_5_0066.jp2": -0.281456,
+      "sim_physical-review_1952-06-01_86_5_0067.jp2": -0.680837,
+      "sim_physical-review_1952-06-01_86_5_0068.jp2": -0.123277,
+      "sim_physical-review_1952-06-01_86_5_0069.jp2": -1.828713,
+      "sim_physical-review_1952-06-01_86_5_0070.jp2": -0.19754,
+      "sim_physical-review_1952-06-01_86_5_0071.jp2": -0.984068,
+      "sim_physical-review_1952-06-01_86_5_0072.jp2": -0.358074,
+      "sim_physical-review_1952-06-01_86_5_0073.jp2": -0.72106,
+      "sim_physical-review_1952-06-01_86_5_0074.jp2": -0.272084,
+      "sim_physical-review_1952-06-01_86_5_0075.jp2": -1.094109,
+      "sim_physical-review_1952-06-01_86_5_0076.jp2": -0.281808,
+      "sim_physical-review_1952-06-01_86_5_0077.jp2": -0.837622,
+      "sim_physical-review_1952-06-01_86_5_0078.jp2": -0.39644,
+      "sim_physical-review_1952-06-01_86_5_0079.jp2": -0.568644,
+      "sim_physical-review_1952-06-01_86_5_0080.jp2": -0.532305,
+      "sim_physical-review_1952-06-01_86_5_0081.jp2": -0.590405,
+      "sim_physical-review_1952-06-01_86_5_0082.jp2": -0.147757,
+      "sim_physical-review_1952-06-01_86_5_0083.jp2": -1.026993,
+      "sim_physical-review_1952-06-01_86_5_0084.jp2": -0.284147,
+      "sim_physical-review_1952-06-01_86_5_0085.jp2": -1.023911,
+      "sim_physical-review_1952-06-01_86_5_0086.jp2": -0.47736,
+      "sim_physical-review_1952-06-01_86_5_0087.jp2": -0.806736,
+      "sim_physical-review_1952-06-01_86_5_0088.jp2": -0.580594,
+      "sim_physical-review_1952-06-01_86_5_0089.jp2": -0.836501,
+      "sim_physical-review_1952-06-01_86_5_0090.jp2": -0.616829,
+      "sim_physical-review_1952-06-01_86_5_0091.jp2": -0.591337,
+      "sim_physical-review_1952-06-01_86_5_0092.jp2": -0.913997,
+      "sim_physical-review_1952-06-01_86_5_0093.jp2": -0.507135,
+      "sim_physical-review_1952-06-01_86_5_0094.jp2": -0.632995,
+      "sim_physical-review_1952-06-01_86_5_0095.jp2": -0.609138,
+      "sim_physical-review_1952-06-01_86_5_0096.jp2": -0.634278,
+      "sim_physical-review_1952-06-01_86_5_0097.jp2": -0.895464,
+      "sim_physical-review_1952-06-01_86_5_0098.jp2": -0.357405,
+      "sim_physical-review_1952-06-01_86_5_0099.jp2": -0.605587,
+      "sim_physical-review_1952-06-01_86_5_0100.jp2": -0.150869,
+      "sim_physical-review_1952-06-01_86_5_0101.jp2": -1.273966,
+      "sim_physical-review_1952-06-01_86_5_0102.jp2": -0.149529,
+      "sim_physical-review_1952-06-01_86_5_0103.jp2": -0.960195,
+      "sim_physical-review_1952-06-01_86_5_0104.jp2": -0.168936,
+      "sim_physical-review_1952-06-01_86_5_0105.jp2": -0.536991,
+      "sim_physical-review_1952-06-01_86_5_0106.jp2": -0.155019,
+      "sim_physical-review_1952-06-01_86_5_0107.jp2": -0.323164,
+      "sim_physical-review_1952-06-01_86_5_0108.jp2": -0.507,
+      "sim_physical-review_1952-06-01_86_5_0109.jp2": -1.006756,
+      "sim_physical-review_1952-06-01_86_5_0110.jp2": -0.544992,
+      "sim_physical-review_1952-06-01_86_5_0111.jp2": -0.792173,
+      "sim_physical-review_1952-06-01_86_5_0112.jp2": -0.566998,
+      "sim_physical-review_1952-06-01_86_5_0113.jp2": -0.414414,
+      "sim_physical-review_1952-06-01_86_5_0114.jp2": -0.521526,
+      "sim_physical-review_1952-06-01_86_5_0115.jp2": -0.662566,
+      "sim_physical-review_1952-06-01_86_5_0116.jp2": -0.608122,
+      "sim_physical-review_1952-06-01_86_5_0117.jp2": 0.48017956158258135,
+      "sim_physical-review_1952-06-01_86_5_0118.jp2": -0.384933,
+      "sim_physical-review_1952-06-01_86_5_0119.jp2": -0.645962,
+      "sim_physical-review_1952-06-01_86_5_0120.jp2": -0.467829,
+      "sim_physical-review_1952-06-01_86_5_0121.jp2": -0.228237,
+      "sim_physical-review_1952-06-01_86_5_0122.jp2": -0.827258,
+      "sim_physical-review_1952-06-01_86_5_0123.jp2": 0.160945,
+      "sim_physical-review_1952-06-01_86_5_0124.jp2": -0.966567,
+      "sim_physical-review_1952-06-01_86_5_0125.jp2": -0.41979,
+      "sim_physical-review_1952-06-01_86_5_0126.jp2": -0.717738,
+      "sim_physical-review_1952-06-01_86_5_0127.jp2": -0.276644,
+      "sim_physical-review_1952-06-01_86_5_0128.jp2": -0.629563,
+      "sim_physical-review_1952-06-01_86_5_0129.jp2": -0.490269,
+      "sim_physical-review_1952-06-01_86_5_0130.jp2": -0.555615,
+      "sim_physical-review_1952-06-01_86_5_0131.jp2": -0.879835,
+      "sim_physical-review_1952-06-01_86_5_0132.jp2": -0.43742,
+      "sim_physical-review_1952-06-01_86_5_0133.jp2": -0.551958,
+      "sim_physical-review_1952-06-01_86_5_0134.jp2": -0.377074,
+      "sim_physical-review_1952-06-01_86_5_0135.jp2": -0.573076,
+      "sim_physical-review_1952-06-01_86_5_0136.jp2": -0.350738,
+      "sim_physical-review_1952-06-01_86_5_0137.jp2": -0.476196,
+      "sim_physical-review_1952-06-01_86_5_0138.jp2": -0.290924,
+      "sim_physical-review_1952-06-01_86_5_0139.jp2": -0.097992,
+      "sim_physical-review_1952-06-01_86_5_0140.jp2": -0.464567,
+      "sim_physical-review_1952-06-01_86_5_0141.jp2": 0.716941,
+      "sim_physical-review_1952-06-01_86_5_0142.jp2": -0.370367,
+      "sim_physical-review_1952-06-01_86_5_0143.jp2": -1.138409,
+      "sim_physical-review_1952-06-01_86_5_0144.jp2": -0.260711,
+      "sim_physical-review_1952-06-01_86_5_0145.jp2": -0.645433,
+      "sim_physical-review_1952-06-01_86_5_0146.jp2": -0.544971,
+      "sim_physical-review_1952-06-01_86_5_0147.jp2": -1.182444,
+      "sim_physical-review_1952-06-01_86_5_0148.jp2": -0.610863,
+      "sim_physical-review_1952-06-01_86_5_0149.jp2": -0.286989,
+      "sim_physical-review_1952-06-01_86_5_0150.jp2": -0.07633,
+      "sim_physical-review_1952-06-01_86_5_0151.jp2": -1.565783,
+      "sim_physical-review_1952-06-01_86_5_0152.jp2": -0.624565,
+      "sim_physical-review_1952-06-01_86_5_0153.jp2": -1.146467,
+      "sim_physical-review_1952-06-01_86_5_0154.jp2": -0.363173,
+      "sim_physical-review_1952-06-01_86_5_0155.jp2": -1.40326,
+      "sim_physical-review_1952-06-01_86_5_0156.jp2": -0.705323,
+      "sim_physical-review_1952-06-01_86_5_0157.jp2": -1.172574,
+      "sim_physical-review_1952-06-01_86_5_0158.jp2": -0.316944,
+      "sim_physical-review_1952-06-01_86_5_0159.jp2": null,
+      "sim_physical-review_1952-06-01_86_5_0160.jp2": null,
+      "sim_physical-review_1952-06-01_86_5_0161.jp2": null
+    }
+  },
+  "server": "ia801400.us.archive.org",
+  "uniq": 2116501234,
+  "workable_servers": [
+    "ia801400.us.archive.org",
+    "ia601400.us.archive.org"
+  ]
+}

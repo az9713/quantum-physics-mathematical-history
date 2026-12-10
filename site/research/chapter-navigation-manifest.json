@@ -1,0 +1,1486 @@
+{
+  "version": 1,
+  "index_sha256": "959b134574827b0bdc7e7211a3e6c4ade23e6d6e97ff7b7571727aacc3fe2649",
+  "css_sha256": "703593cb1cd1deb6582afe55ab717ea3618c2b075a1d4a23725ea5049ed3fcd4",
+  "history_target_exists": true,
+  "count": 92,
+  "main_count": 72,
+  "supplement_count": 20,
+  "rows": [
+    {
+      "file": "ch01.html",
+      "kind": "main",
+      "chapter": 1,
+      "supplement": null,
+      "pre_sha256": "bbe0ff30df3516621229280b796a8295467be1eecf1695e8e664159dff502469",
+      "post_sha256": "54e9f3b6557b4b604513834bd66b1ca47c3e805db9c58fbfdc5b3f7955ea672e",
+      "science_sha256": "bbe0ff30df3516621229280b796a8295467be1eecf1695e8e664159dff502469",
+      "pre_bytes": 49403,
+      "post_bytes": 50957,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"../index.html\">Previous · Index</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch02.html\">Next · Chapter 2: Einstein: what radiation’s entropy reveals</a><div class=\"chapter-nav-supplements\"><a href=\"ch01-s01.html\">Supplement · 1-S01. Planck after 1900: emission, phase space and statistical dynamics</a><a href=\"ch01-s02.html\">Supplement · 1-S02. Planck, 1923–1927: fluctuations, statistics and light quanta</a></div></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"../index.html\">Previous · Index</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch02.html\">Next · Chapter 2: Einstein: what radiation’s entropy reveals</a><div class=\"chapter-nav-supplements\"><a href=\"ch01-s01.html\">Supplement · 1-S01. Planck after 1900: emission, phase space and statistical dynamics</a><a href=\"ch01-s02.html\">Supplement · 1-S02. Planck, 1923–1927: fluctuations, statistics and light quanta</a></div></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch01-s01.html",
+      "kind": "supplement",
+      "chapter": 1,
+      "supplement": 1,
+      "pre_sha256": "825ff06d302750f0a93d0958fbc14549ee1313b55905de25c0f2d125dd619e67",
+      "post_sha256": "a818c64f23685177c207e8befb5d3852bbcd55f953dfee4ef9d1b26e9337c836",
+      "science_sha256": "825ff06d302750f0a93d0958fbc14549ee1313b55905de25c0f2d125dd619e67",
+      "pre_bytes": 106653,
+      "post_bytes": 107931,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch01.html\">Previous · Chapter 1: Planck: an equation before a quantum theory</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch01.html\">Parent: chapter 1</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch01-s02.html\">Next · 1-S02. Planck, 1923–1927: fluctuations, statistics and light quanta</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch01.html\">Previous · Chapter 1: Planck: an equation before a quantum theory</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch01.html\">Parent: chapter 1</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch01-s02.html\">Next · 1-S02. Planck, 1923–1927: fluctuations, statistics and light quanta</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch01-s02.html",
+      "kind": "supplement",
+      "chapter": 1,
+      "supplement": 2,
+      "pre_sha256": "3d053b3a67aedb93fdd7ad556517c1d5ef086366f950e2abd0d6ca2f907ca007",
+      "post_sha256": "84f635853646a1350a0e0f6386e728c93a3e612019f71adb943c4b568e1e6930",
+      "science_sha256": "3d053b3a67aedb93fdd7ad556517c1d5ef086366f950e2abd0d6ca2f907ca007",
+      "pre_bytes": 29802,
+      "post_bytes": 31088,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch01-s01.html\">Previous · 1-S01. Planck after 1900: emission, phase space and statistical dynamics</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch01.html\">Parent: chapter 1</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch02.html\">Next · Chapter 2: Einstein: what radiation’s entropy reveals</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch01-s01.html\">Previous · 1-S01. Planck after 1900: emission, phase space and statistical dynamics</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch01.html\">Parent: chapter 1</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch02.html\">Next · Chapter 2: Einstein: what radiation’s entropy reveals</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch02.html",
+      "kind": "main",
+      "chapter": 2,
+      "supplement": null,
+      "pre_sha256": "851bcf868ec062e11751e5fba7c8ee6acb106b1f61cf8fbd105c4e4deb861eea",
+      "post_sha256": "91815f03ce0f8c98ec39355371feae3cb316332c6aa2f0911613e41601ea7511",
+      "science_sha256": "851bcf868ec062e11751e5fba7c8ee6acb106b1f61cf8fbd105c4e4deb861eea",
+      "pre_bytes": 77018,
+      "post_bytes": 78166,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch01.html\">Previous · Chapter 1: Planck: an equation before a quantum theory</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch03.html\">Next · Chapter 3: Atoms made countable: Brownian motion and quantum specific heats</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch01.html\">Previous · Chapter 1: Planck: an equation before a quantum theory</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch03.html\">Next · Chapter 3: Atoms made countable: Brownian motion and quantum specific heats</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch03.html",
+      "kind": "main",
+      "chapter": 3,
+      "supplement": null,
+      "pre_sha256": "9794f9e2aa8936600f08378dadd17dc130c99fe89abdcdf6e2d2b17fa266f706",
+      "post_sha256": "5b629b7d55bbadd81de5ae4c18e32a6becfd599692cf4f4c13d18e23d4e54d26",
+      "science_sha256": "9794f9e2aa8936600f08378dadd17dc130c99fe89abdcdf6e2d2b17fa266f706",
+      "pre_bytes": 76798,
+      "post_bytes": 77900,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch02.html\">Previous · Chapter 2: Einstein: what radiation’s entropy reveals</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch04.html\">Next · Chapter 4: Einstein: radiation as a kinetic process</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch02.html\">Previous · Chapter 2: Einstein: what radiation’s entropy reveals</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch04.html\">Next · Chapter 4: Einstein: radiation as a kinetic process</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch04.html",
+      "kind": "main",
+      "chapter": 4,
+      "supplement": null,
+      "pre_sha256": "baf5164c0f5ccaf7a03be3a29abdbc07acd8ab4e89b3f617e0f8285f47a2755f",
+      "post_sha256": "a306062959487f84b9c6daad5f386c70f36ecd2d7c8c6550d9c0b5d67e6a2991",
+      "science_sha256": "baf5164c0f5ccaf7a03be3a29abdbc07acd8ab4e89b3f617e0f8285f47a2755f",
+      "pre_bytes": 44582,
+      "post_bytes": 45766,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch03.html\">Previous · Chapter 3: Atoms made countable: Brownian motion and quantum specific heats</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch05.html\">Next · Chapter 5: Rutherford: transformations, scattering, and the nuclear atom</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch03.html\">Previous · Chapter 3: Atoms made countable: Brownian motion and quantum specific heats</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch05.html\">Next · Chapter 5: Rutherford: transformations, scattering, and the nuclear atom</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch05.html",
+      "kind": "main",
+      "chapter": 5,
+      "supplement": null,
+      "pre_sha256": "f62d47c88cf2435e0a74e46ff6d9f29341f86b8765e0c33ddc806d87b5f7e3ac",
+      "post_sha256": "29509a59402638fb47db3e1ecc1dfb8017f1bb9041d15d5d04006af3d515979f",
+      "science_sha256": "f62d47c88cf2435e0a74e46ff6d9f29341f86b8765e0c33ddc806d87b5f7e3ac",
+      "pre_bytes": 81559,
+      "post_bytes": 82693,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch04.html\">Previous · Chapter 4: Einstein: radiation as a kinetic process</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch06.html\">Next · Chapter 6: Bohr’s atom: a successful model with incompatible premises</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch04.html\">Previous · Chapter 4: Einstein: radiation as a kinetic process</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch06.html\">Next · Chapter 6: Bohr’s atom: a successful model with incompatible premises</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch06.html",
+      "kind": "main",
+      "chapter": 6,
+      "supplement": null,
+      "pre_sha256": "5ebc51bc85163be1a5e63edf7b8567283c8db7b895129290df66434e0d046232",
+      "post_sha256": "a044204b2f1b92534c45fa0833924819c790b241fa6634caf17e3065ea6fcf64",
+      "science_sha256": "5ebc51bc85163be1a5e63edf7b8567283c8db7b895129290df66434e0d046232",
+      "pre_bytes": 100086,
+      "post_bytes": 101506,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch05.html\">Previous · Chapter 5: Rutherford: transformations, scattering, and the nuclear atom</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch07.html\">Next · Chapter 7: Actions and the limits of the old quantum theory</a><div class=\"chapter-nav-supplements\"><a href=\"ch06-s01.html\">Supplement · 6.S1 Bohr&#x27;s coupled rings and unequal nuclei</a></div></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch05.html\">Previous · Chapter 5: Rutherford: transformations, scattering, and the nuclear atom</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch07.html\">Next · Chapter 7: Actions and the limits of the old quantum theory</a><div class=\"chapter-nav-supplements\"><a href=\"ch06-s01.html\">Supplement · 6.S1 Bohr&#x27;s coupled rings and unequal nuclei</a></div></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch06-s01.html",
+      "kind": "supplement",
+      "chapter": 6,
+      "supplement": 1,
+      "pre_sha256": "f29f38f7c01e818c75abd9d7a599b4b3991c3af5e2bb1ed2dbd20214077df321",
+      "post_sha256": "ba592f32dd021b630288bd2d8a8d422f2189180af9d37dd1ee8cb2a8b4e0615c",
+      "science_sha256": "f29f38f7c01e818c75abd9d7a599b4b3991c3af5e2bb1ed2dbd20214077df321",
+      "pre_bytes": 13776,
+      "post_bytes": 15060,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch06.html\">Previous · Chapter 6: Bohr’s atom: a successful model with incompatible premises</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch06.html\">Parent: chapter 6</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch07.html\">Next · Chapter 7: Actions and the limits of the old quantum theory</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch06.html\">Previous · Chapter 6: Bohr’s atom: a successful model with incompatible premises</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch06.html\">Parent: chapter 6</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch07.html\">Next · Chapter 7: Actions and the limits of the old quantum theory</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch07.html",
+      "kind": "main",
+      "chapter": 7,
+      "supplement": null,
+      "pre_sha256": "6644a6f21351052f90fbda0f89e04a0fc61164d02287447defe63f55cf17d06c",
+      "post_sha256": "288b79b3c5048fc600bd1a443a78002fb45b00fece645d5389d36d2234ac33de",
+      "science_sha256": "6644a6f21351052f90fbda0f89e04a0fc61164d02287447defe63f55cf17d06c",
+      "pre_bytes": 76893,
+      "post_bytes": 78339,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch06.html\">Previous · Chapter 6: Bohr’s atom: a successful model with incompatible premises</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch08.html\">Next · Chapter 8: Relativity for quantum physics: Einstein and Minkowski</a><div class=\"chapter-nav-supplements\"><a href=\"ch07-s01.html\">Supplement · 7.S1 · Bose’s 1920 dipole-core model of spectral terms</a></div></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch06.html\">Previous · Chapter 6: Bohr’s atom: a successful model with incompatible premises</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch08.html\">Next · Chapter 8: Relativity for quantum physics: Einstein and Minkowski</a><div class=\"chapter-nav-supplements\"><a href=\"ch07-s01.html\">Supplement · 7.S1 · Bose’s 1920 dipole-core model of spectral terms</a></div></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch07-s01.html",
+      "kind": "supplement",
+      "chapter": 7,
+      "supplement": 1,
+      "pre_sha256": "53fbe956847989d23d8bdf75b5b00f4cd0c86940411c9db37236ed2cf9603e3c",
+      "post_sha256": "6603928a74a655e3b533b7a927c001fcf3d9e92a6eed8637f79aff1a62edbdc7",
+      "science_sha256": "53fbe956847989d23d8bdf75b5b00f4cd0c86940411c9db37236ed2cf9603e3c",
+      "pre_bytes": 36227,
+      "post_bytes": 37499,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch07.html\">Previous · Chapter 7: Actions and the limits of the old quantum theory</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch07.html\">Parent: chapter 7</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch08.html\">Next · Chapter 8: Relativity for quantum physics: Einstein and Minkowski</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch07.html\">Previous · Chapter 7: Actions and the limits of the old quantum theory</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch07.html\">Parent: chapter 7</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch08.html\">Next · Chapter 8: Relativity for quantum physics: Einstein and Minkowski</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch08.html",
+      "kind": "main",
+      "chapter": 8,
+      "supplement": null,
+      "pre_sha256": "e24f9cb0662b5efd81fd4a8a6d60a1048993764381b9d9accaac0f9e3e2dcaa0",
+      "post_sha256": "387ccf5d0b87f6f2e5f129621019cf87f7ecc99f535be3ac944a2de91bf279ad",
+      "science_sha256": "e24f9cb0662b5efd81fd4a8a6d60a1048993764381b9d9accaac0f9e3e2dcaa0",
+      "pre_bytes": 80130,
+      "post_bytes": 81270,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch07.html\">Previous · Chapter 7: Actions and the limits of the old quantum theory</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch09.html\">Next · Chapter 9: De Broglie: phase harmony and the wave nature of matter</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch07.html\">Previous · Chapter 7: Actions and the limits of the old quantum theory</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch09.html\">Next · Chapter 9: De Broglie: phase harmony and the wave nature of matter</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch09.html",
+      "kind": "main",
+      "chapter": 9,
+      "supplement": null,
+      "pre_sha256": "452b21e0dcaa4e214e241721d8102795bc70ba31afb105d60159ac9524685be1",
+      "post_sha256": "5f2b3b8e8cc1f001eb5f0b24f5f4885a762661929aa2af4db58a3c58bb39b5c9",
+      "science_sha256": "452b21e0dcaa4e214e241721d8102795bc70ba31afb105d60159ac9524685be1",
+      "pre_bytes": 94748,
+      "post_bytes": 95906,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch08.html\">Previous · Chapter 8: Relativity for quantum physics: Einstein and Minkowski</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch10.html\">Next · Chapter 10: Bose and Einstein: counting indistinguishable excitations</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch08.html\">Previous · Chapter 8: Relativity for quantum physics: Einstein and Minkowski</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch10.html\">Next · Chapter 10: Bose and Einstein: counting indistinguishable excitations</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch10.html",
+      "kind": "main",
+      "chapter": 10,
+      "supplement": null,
+      "pre_sha256": "3b9cd53a02f305b83afdcb7b65f3fa95ead730b23c31847895a161ec8615d751",
+      "post_sha256": "c5b9263e195c0f3cd29cbf08ed7538d8c9d469270f6cd6a01852a46f96ce5bbe",
+      "science_sha256": "3b9cd53a02f305b83afdcb7b65f3fa95ead730b23c31847895a161ec8615d751",
+      "pre_bytes": 100789,
+      "post_bytes": 101911,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch09.html\">Previous · Chapter 9: De Broglie: phase harmony and the wave nature of matter</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch11.html\">Next · Chapter 11: Heisenberg: a mechanics of transitions</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch09.html\">Previous · Chapter 9: De Broglie: phase harmony and the wave nature of matter</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch11.html\">Next · Chapter 11: Heisenberg: a mechanics of transitions</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch11.html",
+      "kind": "main",
+      "chapter": 11,
+      "supplement": null,
+      "pre_sha256": "65d220c8f131ea00fca8a160ffdd3065d02c80fb5f0186eca5b6cb3b9d710379",
+      "post_sha256": "f76e95219b63774595d9b5d26c1b024a16bd457824778f51fd1e35aa2728fbba",
+      "science_sha256": "65d220c8f131ea00fca8a160ffdd3065d02c80fb5f0186eca5b6cb3b9d710379",
+      "pre_bytes": 61322,
+      "post_bytes": 62932,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch10.html\">Previous · Chapter 10: Bose and Einstein: counting indistinguishable excitations</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch12.html\">Next · Chapter 12: Born and Jordan: canonical mechanics becomes an algebra</a><div class=\"chapter-nav-supplements\"><a href=\"ch11-s01.html\">Supplement · 11-S01 · From dispersion to quantum scattering</a><a href=\"ch11-s02.html\">Supplement · 11-S02 · Dispersion and the original quantum sums</a></div></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch10.html\">Previous · Chapter 10: Bose and Einstein: counting indistinguishable excitations</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch12.html\">Next · Chapter 12: Born and Jordan: canonical mechanics becomes an algebra</a><div class=\"chapter-nav-supplements\"><a href=\"ch11-s01.html\">Supplement · 11-S01 · From dispersion to quantum scattering</a><a href=\"ch11-s02.html\">Supplement · 11-S02 · Dispersion and the original quantum sums</a></div></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch11-s01.html",
+      "kind": "supplement",
+      "chapter": 11,
+      "supplement": 1,
+      "pre_sha256": "0e4f86279bdaab34a11e506a316f6c2ded67ffce2ae6adc9312cf5a285050297",
+      "post_sha256": "3f944a7defc026133e06f26bdac86923d8ea69d7d33d7037b3bd6ab35672a8ed",
+      "science_sha256": "0e4f86279bdaab34a11e506a316f6c2ded67ffce2ae6adc9312cf5a285050297",
+      "pre_bytes": 61231,
+      "post_bytes": 62465,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch11.html\">Previous · Chapter 11: Heisenberg: a mechanics of transitions</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch11.html\">Parent: chapter 11</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch11-s02.html\">Next · 11-S02 · Dispersion and the original quantum sums</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch11.html\">Previous · Chapter 11: Heisenberg: a mechanics of transitions</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch11.html\">Parent: chapter 11</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch11-s02.html\">Next · 11-S02 · Dispersion and the original quantum sums</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch11-s02.html",
+      "kind": "supplement",
+      "chapter": 11,
+      "supplement": 2,
+      "pre_sha256": "f10d102aeff2f3fc530b4bbcd62ce623259555bfae1c9cf053260dcdc7e437de",
+      "post_sha256": "1ccd63441a3e209a0788d38124fff9a0bcd6cc50e1eff143d4d0cef96ea928ae",
+      "science_sha256": "f10d102aeff2f3fc530b4bbcd62ce623259555bfae1c9cf053260dcdc7e437de",
+      "pre_bytes": 54896,
+      "post_bytes": 56158,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch11-s01.html\">Previous · 11-S01 · From dispersion to quantum scattering</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch11.html\">Parent: chapter 11</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch12.html\">Next · Chapter 12: Born and Jordan: canonical mechanics becomes an algebra</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch11-s01.html\">Previous · 11-S01 · From dispersion to quantum scattering</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch11.html\">Parent: chapter 11</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch12.html\">Next · Chapter 12: Born and Jordan: canonical mechanics becomes an algebra</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch12.html",
+      "kind": "main",
+      "chapter": 12,
+      "supplement": null,
+      "pre_sha256": "987f88f8fe6eaf07cd7a30b7e875f5f9977b59254dd7bb699a7f848569edc05f",
+      "post_sha256": "8e00421e01acbec578f6de5c9892deb7f297f887c5d8bfcafec4203ca710579b",
+      "science_sha256": "987f88f8fe6eaf07cd7a30b7e875f5f9977b59254dd7bb699a7f848569edc05f",
+      "pre_bytes": 104466,
+      "post_bytes": 105610,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch11.html\">Previous · Chapter 11: Heisenberg: a mechanics of transitions</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch13.html\">Next · Chapter 13: Schrödinger&#x27;s wave equation: a variational route to spectra</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch11.html\">Previous · Chapter 11: Heisenberg: a mechanics of transitions</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch13.html\">Next · Chapter 13: Schrödinger&#x27;s wave equation: a variational route to spectra</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch13.html",
+      "kind": "main",
+      "chapter": 13,
+      "supplement": null,
+      "pre_sha256": "41684ff02d696e4c1da5c4d7a9bc1ce01f41bb69620cc415b8a46b4f02f0fa17",
+      "post_sha256": "adcd53f6215bcc80571cb1bbe3881213f8798f1377e39f29b35959d20f3016f8",
+      "science_sha256": "41684ff02d696e4c1da5c4d7a9bc1ce01f41bb69620cc415b8a46b4f02f0fa17",
+      "pre_bytes": 111246,
+      "post_bytes": 112406,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch12.html\">Previous · Chapter 12: Born and Jordan: canonical mechanics becomes an algebra</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch14.html\">Next · Chapter 14: States, observables and spectra: the mathematical bridge</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch12.html\">Previous · Chapter 12: Born and Jordan: canonical mechanics becomes an algebra</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch14.html\">Next · Chapter 14: States, observables and spectra: the mathematical bridge</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch14.html",
+      "kind": "main",
+      "chapter": 14,
+      "supplement": null,
+      "pre_sha256": "0d8e0d44187be9f90a0f351a5293059a897565149642efd83d911ab7887b6a45",
+      "post_sha256": "9d96ef4c83fc0bdd734771ad5edfe539bee7bc31a321616730b977f27f981535",
+      "science_sha256": "0d8e0d44187be9f90a0f351a5293059a897565149642efd83d911ab7887b6a45",
+      "pre_bytes": 135915,
+      "post_bytes": 137071,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch13.html\">Previous · Chapter 13: Schrödinger&#x27;s wave equation: a variational route to spectra</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch15.html\">Next · Chapter 15: Hydrogen beyond Bohr: Schrödinger and Pauli</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch13.html\">Previous · Chapter 13: Schrödinger&#x27;s wave equation: a variational route to spectra</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch15.html\">Next · Chapter 15: Hydrogen beyond Bohr: Schrödinger and Pauli</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch15.html",
+      "kind": "main",
+      "chapter": 15,
+      "supplement": null,
+      "pre_sha256": "c335dfa5543f7f0560b3a1de449b0f28daf5e3462881ff2240936e9cdc472e52",
+      "post_sha256": "e2cf9b03fc1a23c85c4ad5bffd221d7326a6a300867c6acdd43e8a5d3bd4749f",
+      "science_sha256": "c335dfa5543f7f0560b3a1de449b0f28daf5e3462881ff2240936e9cdc472e52",
+      "pre_bytes": 129224,
+      "post_bytes": 130654,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch14.html\">Previous · Chapter 14: States, observables and spectra: the mathematical bridge</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch16.html\">Next · Chapter 16: Born&#x27;s scattering theory and the meaning of an amplitude</a><div class=\"chapter-nav-supplements\"><a href=\"ch15-s01.html\">Supplement · 15.S1 Bose&#x27;s hydrogen integral equation</a></div></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch14.html\">Previous · Chapter 14: States, observables and spectra: the mathematical bridge</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch16.html\">Next · Chapter 16: Born&#x27;s scattering theory and the meaning of an amplitude</a><div class=\"chapter-nav-supplements\"><a href=\"ch15-s01.html\">Supplement · 15.S1 Bose&#x27;s hydrogen integral equation</a></div></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch15-s01.html",
+      "kind": "supplement",
+      "chapter": 15,
+      "supplement": 1,
+      "pre_sha256": "445be0d551c005cc1698a4fae839488b21a5831dbce0d5474a186743448e35de",
+      "post_sha256": "7247699af65b1d56e149e150641dacc509b02eaff204be330779fab03cb6b1b5",
+      "science_sha256": "445be0d551c005cc1698a4fae839488b21a5831dbce0d5474a186743448e35de",
+      "pre_bytes": 20951,
+      "post_bytes": 22235,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch15.html\">Previous · Chapter 15: Hydrogen beyond Bohr: Schrödinger and Pauli</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch15.html\">Parent: chapter 15</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch16.html\">Next · Chapter 16: Born&#x27;s scattering theory and the meaning of an amplitude</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch15.html\">Previous · Chapter 15: Hydrogen beyond Bohr: Schrödinger and Pauli</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch15.html\">Parent: chapter 15</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch16.html\">Next · Chapter 16: Born&#x27;s scattering theory and the meaning of an amplitude</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch16.html",
+      "kind": "main",
+      "chapter": 16,
+      "supplement": null,
+      "pre_sha256": "155a803a5e9e87ed9bcc8048977e5a29a371be913a3c47f906e209055bca3cbd",
+      "post_sha256": "4d17b531e583d06c5a6b25a0f969e4d50363bce2fe06c4e78b0c5209396d5a4e",
+      "science_sha256": "155a803a5e9e87ed9bcc8048977e5a29a371be913a3c47f906e209055bca3cbd",
+      "pre_bytes": 112825,
+      "post_bytes": 113985,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch15.html\">Previous · Chapter 15: Hydrogen beyond Bohr: Schrödinger and Pauli</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch17.html\">Next · Chapter 17: Dirac and Jordan: transformation theory and quantum representations</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch15.html\">Previous · Chapter 15: Hydrogen beyond Bohr: Schrödinger and Pauli</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch17.html\">Next · Chapter 17: Dirac and Jordan: transformation theory and quantum representations</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch17.html",
+      "kind": "main",
+      "chapter": 17,
+      "supplement": null,
+      "pre_sha256": "4004debaac5ab4d32223952495082d0afc290cfd11f748c2f8309a498381ad42",
+      "post_sha256": "186284264f1ddb060ce1b61b6864922d23df3466cf50da5dee2aec9987df7681",
+      "science_sha256": "4004debaac5ab4d32223952495082d0afc290cfd11f748c2f8309a498381ad42",
+      "pre_bytes": 104747,
+      "post_bytes": 105947,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch16.html\">Previous · Chapter 16: Born&#x27;s scattering theory and the meaning of an amplitude</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch18.html\">Next · Chapter 18: Heisenberg&#x27;s uncertainty: theorem, measurement and interpretation</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch16.html\">Previous · Chapter 16: Born&#x27;s scattering theory and the meaning of an amplitude</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch18.html\">Next · Chapter 18: Heisenberg&#x27;s uncertainty: theorem, measurement and interpretation</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch18.html",
+      "kind": "main",
+      "chapter": 18,
+      "supplement": null,
+      "pre_sha256": "e3415d3cdbf21ecd5534ab000d4d6cc00c7dcd97a5026573441f61ad63a54c0c",
+      "post_sha256": "2282aef072e31726f16d2c2d1d1e7c01a1b5ad951fd6358ff67915b43465eeb2",
+      "science_sha256": "e3415d3cdbf21ecd5534ab000d4d6cc00c7dcd97a5026573441f61ad63a54c0c",
+      "pre_bytes": 86315,
+      "post_bytes": 87487,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch17.html\">Previous · Chapter 17: Dirac and Jordan: transformation theory and quantum representations</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch19.html\">Next · Chapter 19: Pauli: two-valuedness, electron spin and exclusion</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch17.html\">Previous · Chapter 17: Dirac and Jordan: transformation theory and quantum representations</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch19.html\">Next · Chapter 19: Pauli: two-valuedness, electron spin and exclusion</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch19.html",
+      "kind": "main",
+      "chapter": 19,
+      "supplement": null,
+      "pre_sha256": "01f295eecd1a1020b786df7a1a715463866972a5390cb8f930537dbf149f263b",
+      "post_sha256": "7ab912b9325d1d911035776c17112e918242314b4a67e1c94e4e84268d8abe78",
+      "science_sha256": "01f295eecd1a1020b786df7a1a715463866972a5390cb8f930537dbf149f263b",
+      "pre_bytes": 86176,
+      "post_bytes": 87390,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch18.html\">Previous · Chapter 18: Heisenberg&#x27;s uncertainty: theorem, measurement and interpretation</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch20.html\">Next · Chapter 20: Dirac&#x27;s electron: relativistic quantum mechanics and its limits</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch18.html\">Previous · Chapter 18: Heisenberg&#x27;s uncertainty: theorem, measurement and interpretation</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch20.html\">Next · Chapter 20: Dirac&#x27;s electron: relativistic quantum mechanics and its limits</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch20.html",
+      "kind": "main",
+      "chapter": 20,
+      "supplement": null,
+      "pre_sha256": "328c804a71da6805de3ad330973781e41d8e57c18334e1e035162a384cdf6a22",
+      "post_sha256": "22d30050c8f79b2d0a3631aab94d675740da52397b9ecebfe4b66371bb1c6653",
+      "science_sha256": "328c804a71da6805de3ad330973781e41d8e57c18334e1e035162a384cdf6a22",
+      "pre_bytes": 129029,
+      "post_bytes": 130183,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch19.html\">Previous · Chapter 19: Pauli: two-valuedness, electron spin and exclusion</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch21.html\">Next · Chapter 21: Carl Anderson: positrons, muons and inference from a track</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch19.html\">Previous · Chapter 19: Pauli: two-valuedness, electron spin and exclusion</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch21.html\">Next · Chapter 21: Carl Anderson: positrons, muons and inference from a track</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch21.html",
+      "kind": "main",
+      "chapter": 21,
+      "supplement": null,
+      "pre_sha256": "eda39711a0e69163f694856f0a2ecdd5d31cef49b13e475dbd0da913fb4463bf",
+      "post_sha256": "34e6ad60913bcbc2c64ce562451503d3fdfbd8e8025e251c5c02abbb46c70060",
+      "science_sha256": "eda39711a0e69163f694856f0a2ecdd5d31cef49b13e475dbd0da913fb4463bf",
+      "pre_bytes": 109704,
+      "post_bytes": 110892,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch20.html\">Previous · Chapter 20: Dirac&#x27;s electron: relativistic quantum mechanics and its limits</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch22.html\">Next · Chapter 22: Fermi and Dirac: statistics of indistinguishable fermions</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch20.html\">Previous · Chapter 20: Dirac&#x27;s electron: relativistic quantum mechanics and its limits</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch22.html\">Next · Chapter 22: Fermi and Dirac: statistics of indistinguishable fermions</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch22.html",
+      "kind": "main",
+      "chapter": 22,
+      "supplement": null,
+      "pre_sha256": "03ae5896b87d6c1f33cbceedb9db67e4376f27dcf4408e03464312e91c10df00",
+      "post_sha256": "75da2d31cdc52c1159880fa4495061ba95d52ccde1dfffb834bbc98c2eb310a5",
+      "science_sha256": "03ae5896b87d6c1f33cbceedb9db67e4376f27dcf4408e03464312e91c10df00",
+      "pre_bytes": 80278,
+      "post_bytes": 81456,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch21.html\">Previous · Chapter 21: Carl Anderson: positrons, muons and inference from a track</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch23.html\">Next · Chapter 23: Einstein, Bohr and Schrödinger: completeness and entanglement</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch21.html\">Previous · Chapter 21: Carl Anderson: positrons, muons and inference from a track</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch23.html\">Next · Chapter 23: Einstein, Bohr and Schrödinger: completeness and entanglement</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch23.html",
+      "kind": "main",
+      "chapter": 23,
+      "supplement": null,
+      "pre_sha256": "1916fe9056022c95cdcca570beb01a8dc10908443e60502372878d97b0c76011",
+      "post_sha256": "f57b0a4cf1cfa4fcf9da9e5f592f9691393de6c26d0de305050c1f1aecfb0612",
+      "science_sha256": "1916fe9056022c95cdcca570beb01a8dc10908443e60502372878d97b0c76011",
+      "pre_bytes": 103155,
+      "post_bytes": 104331,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch22.html\">Previous · Chapter 22: Fermi and Dirac: statistics of indistinguishable fermions</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch24.html\">Next · Chapter 24: Measurement as dynamics: what the early theory left unresolved</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch22.html\">Previous · Chapter 22: Fermi and Dirac: statistics of indistinguishable fermions</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch24.html\">Next · Chapter 24: Measurement as dynamics: what the early theory left unresolved</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch24.html",
+      "kind": "main",
+      "chapter": 24,
+      "supplement": null,
+      "pre_sha256": "36a078122fed76a8dc96f89fb5ff104324f13519592f638890775676c0db54e0",
+      "post_sha256": "a1f1add84bd9bcaeca45484128f43300e99f72220efcd44d4ed6a04aa02dd453",
+      "science_sha256": "36a078122fed76a8dc96f89fb5ff104324f13519592f638890775676c0db54e0",
+      "pre_bytes": 138280,
+      "post_bytes": 139434,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch23.html\">Previous · Chapter 23: Einstein, Bohr and Schrödinger: completeness and entanglement</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch25.html\">Next · Chapter 25: Born&#x27;s crystals: quantum lattice dynamics</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch23.html\">Previous · Chapter 23: Einstein, Bohr and Schrödinger: completeness and entanglement</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch25.html\">Next · Chapter 25: Born&#x27;s crystals: quantum lattice dynamics</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch25.html",
+      "kind": "main",
+      "chapter": 25,
+      "supplement": null,
+      "pre_sha256": "a8ae0d05619b3fd97e59cc7897b4e1ee915be07c5d59bc591cb43712b9b1a0b2",
+      "post_sha256": "636be3fc6a961a96ee8eca02e97b2c4e40c146f9cba6cf557c1ba42cab7e0d20",
+      "science_sha256": "a8ae0d05619b3fd97e59cc7897b4e1ee915be07c5d59bc591cb43712b9b1a0b2",
+      "pre_bytes": 94199,
+      "post_bytes": 95381,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch24.html\">Previous · Chapter 24: Measurement as dynamics: what the early theory left unresolved</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch26.html\">Next · Chapter 26: Born–Oppenheimer: electrons, nuclei and molecular geometry</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch24.html\">Previous · Chapter 24: Measurement as dynamics: what the early theory left unresolved</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch26.html\">Next · Chapter 26: Born–Oppenheimer: electrons, nuclei and molecular geometry</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch26.html",
+      "kind": "main",
+      "chapter": 26,
+      "supplement": null,
+      "pre_sha256": "e03f116a89456d8f6843d190ca8e3d6d1418085f1c1859444c8a024359934799",
+      "post_sha256": "674e3b5f95b6b657cc503126831f6a0506ae4524e097abfbc67a509769a71c30",
+      "science_sha256": "e03f116a89456d8f6843d190ca8e3d6d1418085f1c1859444c8a024359934799",
+      "pre_bytes": 115373,
+      "post_bytes": 116495,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch25.html\">Previous · Chapter 25: Born&#x27;s crystals: quantum lattice dynamics</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch27.html\">Next · Chapter 27: The statistical atom and a semiclassical limit</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch25.html\">Previous · Chapter 25: Born&#x27;s crystals: quantum lattice dynamics</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch27.html\">Next · Chapter 27: The statistical atom and a semiclassical limit</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch27.html",
+      "kind": "main",
+      "chapter": 27,
+      "supplement": null,
+      "pre_sha256": "1148f1ffb7bd9ce092f544cad6fc473b6fd3b68f996ece13187d5ff26969d95f",
+      "post_sha256": "a08e868f803ef21895ddcaf37e818fd4a7527a9fbaae4262c426ee090d9bbfd9",
+      "science_sha256": "1148f1ffb7bd9ce092f544cad6fc473b6fd3b68f996ece13187d5ff26969d95f",
+      "pre_bytes": 118060,
+      "post_bytes": 119200,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch26.html\">Previous · Chapter 26: Born–Oppenheimer: electrons, nuclei and molecular geometry</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch28.html\">Next · Chapter 28: Heisenberg exchange and quantum magnetism</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch26.html\">Previous · Chapter 26: Born–Oppenheimer: electrons, nuclei and molecular geometry</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch28.html\">Next · Chapter 28: Heisenberg exchange and quantum magnetism</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch28.html",
+      "kind": "main",
+      "chapter": 28,
+      "supplement": null,
+      "pre_sha256": "3ec74257c5037991ff1baaca46bc06b02fd6fc9302844a0f729578400c54849f",
+      "post_sha256": "1c66f7a4d90a1c1574f41946e24bda7bac00e8f6007051119811435aad034550",
+      "science_sha256": "3ec74257c5037991ff1baaca46bc06b02fd6fc9302844a0f729578400c54849f",
+      "pre_bytes": 101882,
+      "post_bytes": 103020,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch27.html\">Previous · Chapter 27: The statistical atom and a semiclassical limit</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch29.html\">Next · Chapter 29: Jordan, Wigner and the algebra of many-particle fields</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch27.html\">Previous · Chapter 27: The statistical atom and a semiclassical limit</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch29.html\">Next · Chapter 29: Jordan, Wigner and the algebra of many-particle fields</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch29.html",
+      "kind": "main",
+      "chapter": 29,
+      "supplement": null,
+      "pre_sha256": "c7f7b095f80d0a431f58aa29f072f9167c26d0d6fb554c9bd82daffffc3ca963",
+      "post_sha256": "3ee9e9ce52f0b9ed53c52465f929b9327d5feb2176cb28b28c0ab151c6d0976e",
+      "science_sha256": "c7f7b095f80d0a431f58aa29f072f9167c26d0d6fb554c9bd82daffffc3ca963",
+      "pre_bytes": 136488,
+      "post_bytes": 137656,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch28.html\">Previous · Chapter 28: Heisenberg exchange and quantum magnetism</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch30.html\">Next · Chapter 30: Quantum gases revisited: distinguishability, condensation and correlations</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch28.html\">Previous · Chapter 28: Heisenberg exchange and quantum magnetism</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch30.html\">Next · Chapter 30: Quantum gases revisited: distinguishability, condensation and correlations</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch30.html",
+      "kind": "main",
+      "chapter": 30,
+      "supplement": null,
+      "pre_sha256": "30051da941d15cae8f5300d3d54ff4fbcff7f6af7aaf4d1eb58bdb5b35c25310",
+      "post_sha256": "96dd66634a2f5a31be34b30d18a7f80b6a0b9810ca1394f8ef2ccc13bb528b9e",
+      "science_sha256": "30051da941d15cae8f5300d3d54ff4fbcff7f6af7aaf4d1eb58bdb5b35c25310",
+      "pre_bytes": 113663,
+      "post_bytes": 114843,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch29.html\">Previous · Chapter 29: Jordan, Wigner and the algebra of many-particle fields</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch31.html\">Next · Chapter 31: Anderson: superexchange, local moments and quantum antiferromagnets</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch29.html\">Previous · Chapter 29: Jordan, Wigner and the algebra of many-particle fields</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch31.html\">Next · Chapter 31: Anderson: superexchange, local moments and quantum antiferromagnets</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch31.html",
+      "kind": "main",
+      "chapter": 31,
+      "supplement": null,
+      "pre_sha256": "b9c49b76e68b1fcb67d806793277b2c695984577d725fea369bfca1262fbbb2e",
+      "post_sha256": "f94f392cf6ab5a96166d7e16630a148f72fb64c82d100e9462c4ea1d565ae61c",
+      "science_sha256": "b9c49b76e68b1fcb67d806793277b2c695984577d725fea369bfca1262fbbb2e",
+      "pre_bytes": 98740,
+      "post_bytes": 99930,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch30.html\">Previous · Chapter 30: Quantum gases revisited: distinguishability, condensation and correlations</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch32.html\">Next · Chapter 32: The Anderson impurity, the Kondo problem and scaling</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch30.html\">Previous · Chapter 30: Quantum gases revisited: distinguishability, condensation and correlations</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch32.html\">Next · Chapter 32: The Anderson impurity, the Kondo problem and scaling</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch32.html",
+      "kind": "main",
+      "chapter": 32,
+      "supplement": null,
+      "pre_sha256": "402ecce8422ba94133443b1d9b9ffe7a7bbaf674d3f3892b20a53f566a07a639",
+      "post_sha256": "63941d7920c59599f9fc065f5a8ba16371b13e9b8d60ab0c86a0e12cab76dc5a",
+      "science_sha256": "402ecce8422ba94133443b1d9b9ffe7a7bbaf674d3f3892b20a53f566a07a639",
+      "pre_bytes": 136934,
+      "post_bytes": 138136,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch31.html\">Previous · Chapter 31: Anderson: superexchange, local moments and quantum antiferromagnets</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch33.html\">Next · Chapter 33: Anderson localization: disorder, resolvents and transport scaling</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch31.html\">Previous · Chapter 31: Anderson: superexchange, local moments and quantum antiferromagnets</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch33.html\">Next · Chapter 33: Anderson localization: disorder, resolvents and transport scaling</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch33.html",
+      "kind": "main",
+      "chapter": 33,
+      "supplement": null,
+      "pre_sha256": "fe948f0e7affb1590ff47d89e2d23bb9ee01ad69f9a3db179d0cf7a054da0b0b",
+      "post_sha256": "44723c8d6e2101d299e65a43aa3b052303ff2a3648976e71e875091dae258ce2",
+      "science_sha256": "fe948f0e7affb1590ff47d89e2d23bb9ee01ad69f9a3db179d0cf7a054da0b0b",
+      "pre_bytes": 102788,
+      "post_bytes": 103892,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch32.html\">Previous · Chapter 32: The Anderson impurity, the Kondo problem and scaling</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch34.html\">Next · Chapter 34: Edwards–Anderson spin glasses</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch32.html\">Previous · Chapter 32: The Anderson impurity, the Kondo problem and scaling</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch34.html\">Next · Chapter 34: Edwards–Anderson spin glasses</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch34.html",
+      "kind": "main",
+      "chapter": 34,
+      "supplement": null,
+      "pre_sha256": "6e2c320c6e7c9d10f5fc96d42d94311cdde8abb29c544075b7ce7f5810137332",
+      "post_sha256": "06e54f85e5dba601c8c034876f9a4b7a60489eeaa868437633c916c78e660972",
+      "science_sha256": "6e2c320c6e7c9d10f5fc96d42d94311cdde8abb29c544075b7ce7f5810137332",
+      "pre_bytes": 109285,
+      "post_bytes": 110477,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch33.html\">Previous · Chapter 33: Anderson localization: disorder, resolvents and transport scaling</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch35.html\">Next · Chapter 35: Lee and Yang: zeros, phase transitions and exact magnetization</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch33.html\">Previous · Chapter 33: Anderson localization: disorder, resolvents and transport scaling</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch35.html\">Next · Chapter 35: Lee and Yang: zeros, phase transitions and exact magnetization</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch35.html",
+      "kind": "main",
+      "chapter": 35,
+      "supplement": null,
+      "pre_sha256": "6d4a350a747f5bffe1aa884a76db16dd4f15cc1fe7f8ecab4ca8b886c0fe1b05",
+      "post_sha256": "b5aa16271530a90bbf45fb61e7d5bac4da93b08cc0556625d4ecfef29d90e156",
+      "science_sha256": "6d4a350a747f5bffe1aa884a76db16dd4f15cc1fe7f8ecab4ca8b886c0fe1b05",
+      "pre_bytes": 118312,
+      "post_bytes": 119430,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch34.html\">Previous · Chapter 34: Edwards–Anderson spin glasses</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch36.html\">Next · Chapter 36: Yang’s integrable systems and the Yang–Baxter structure</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch34.html\">Previous · Chapter 34: Edwards–Anderson spin glasses</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch36.html\">Next · Chapter 36: Yang’s integrable systems and the Yang–Baxter structure</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch36.html",
+      "kind": "main",
+      "chapter": 36,
+      "supplement": null,
+      "pre_sha256": "ba802a68fe1be488bc83128bd1f158a275010d3c802dba12e7fc1163bff1d557",
+      "post_sha256": "44b18f213bbcd32d6cf45ab3ed4a6f6bf7b53f956a7b844d96f9d639eb00644c",
+      "science_sha256": "ba802a68fe1be488bc83128bd1f158a275010d3c802dba12e7fc1163bff1d557",
+      "pre_bytes": 115447,
+      "post_bytes": 116587,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch35.html\">Previous · Chapter 35: Lee and Yang: zeros, phase transitions and exact magnetization</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch37.html\">Next · Chapter 37: Nambu: generalized Hamiltonian dynamics</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch35.html\">Previous · Chapter 35: Lee and Yang: zeros, phase transitions and exact magnetization</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch37.html\">Next · Chapter 37: Nambu: generalized Hamiltonian dynamics</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch37.html",
+      "kind": "main",
+      "chapter": 37,
+      "supplement": null,
+      "pre_sha256": "1264049b8b3afb2be64c4d9c3f6baf4a27cc5ffc61a2e4a5f4b4bee7dbe298e8",
+      "post_sha256": "113deaf2cef8782d5fca0278ed821d96a3b886e379b7ee609603e5e729e7e48c",
+      "science_sha256": "1264049b8b3afb2be64c4d9c3f6baf4a27cc5ffc61a2e4a5f4b4bee7dbe298e8",
+      "pre_bytes": 101571,
+      "post_bytes": 102745,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch36.html\">Previous · Chapter 36: Yang’s integrable systems and the Yang–Baxter structure</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch38.html\">Next · Chapter 38: Pauli&#x27;s neutrino and Fermi&#x27;s theory of beta decay</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch36.html\">Previous · Chapter 36: Yang’s integrable systems and the Yang–Baxter structure</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch38.html\">Next · Chapter 38: Pauli&#x27;s neutrino and Fermi&#x27;s theory of beta decay</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch38.html",
+      "kind": "main",
+      "chapter": 38,
+      "supplement": null,
+      "pre_sha256": "18d24e4b491f381fdb4e1ee0369edd44b24666de8638998ef1adc754732deaa1",
+      "post_sha256": "d7d89c5ff38d54a875be34edc5bc7450c3805d4282ac8944b52b311b69b16765",
+      "science_sha256": "18d24e4b491f381fdb4e1ee0369edd44b24666de8638998ef1adc754732deaa1",
+      "pre_bytes": 134113,
+      "post_bytes": 135277,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch37.html\">Previous · Chapter 37: Nambu: generalized Hamiltonian dynamics</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch39.html\">Next · Chapter 39: Fermi&#x27;s neutron physics: scattering, moderation and quantum inference</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch37.html\">Previous · Chapter 37: Nambu: generalized Hamiltonian dynamics</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch39.html\">Next · Chapter 39: Fermi&#x27;s neutron physics: scattering, moderation and quantum inference</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch39.html",
+      "kind": "main",
+      "chapter": 39,
+      "supplement": null,
+      "pre_sha256": "08a456bc3f0756377f9fbc0fd44abe2d9972e1aad8cabff9b94fb9711054a4c9",
+      "post_sha256": "d6d0feb1163b77e726e38cfc74bc430d7881b5d49ac221512577d82f8c408881",
+      "science_sha256": "08a456bc3f0756377f9fbc0fd44abe2d9972e1aad8cabff9b94fb9711054a4c9",
+      "pre_bytes": 134116,
+      "post_bytes": 135356,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch38.html\">Previous · Chapter 38: Pauli&#x27;s neutrino and Fermi&#x27;s theory of beta decay</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch40.html\">Next · Chapter 40: Fermi&#x27;s later laboratories: scattering, statistical production and nonlinear recurrence</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch38.html\">Previous · Chapter 38: Pauli&#x27;s neutrino and Fermi&#x27;s theory of beta decay</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch40.html\">Next · Chapter 40: Fermi&#x27;s later laboratories: scattering, statistical production and nonlinear recurrence</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch40.html",
+      "kind": "main",
+      "chapter": 40,
+      "supplement": null,
+      "pre_sha256": "eac48fbec6191f274d3658fc415096f00db339bdad4551eba7c53004f2b99376",
+      "post_sha256": "a2f233c015527a5360774a6f2f6c7da55372584a889e0cd9e39cadc6b58deb28",
+      "science_sha256": "eac48fbec6191f274d3658fc415096f00db339bdad4551eba7c53004f2b99376",
+      "pre_bytes": 92858,
+      "post_bytes": 94078,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch39.html\">Previous · Chapter 39: Fermi&#x27;s neutron physics: scattering, moderation and quantum inference</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch41.html\">Next · Chapter 41: Dirac constraints: quantization when coordinates contain redundancy</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch39.html\">Previous · Chapter 39: Fermi&#x27;s neutron physics: scattering, moderation and quantum inference</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch41.html\">Next · Chapter 41: Dirac constraints: quantization when coordinates contain redundancy</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch41.html",
+      "kind": "main",
+      "chapter": 41,
+      "supplement": null,
+      "pre_sha256": "58eb3a03d66145c884e7e81961aadbe8e60e9a341aae7f2aa0cd5d089ab9c2e3",
+      "post_sha256": "daf3ad9b6a087dc75ea12711526f17780250fd6a0f5083235730c0fa11286d7e",
+      "science_sha256": "58eb3a03d66145c884e7e81961aadbe8e60e9a341aae7f2aa0cd5d089ab9c2e3",
+      "pre_bytes": 91601,
+      "post_bytes": 92857,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch40.html\">Previous · Chapter 40: Fermi&#x27;s later laboratories: scattering, statistical production and nonlinear recurrence</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch42.html\">Next · Chapter 42: Free relativistic fields: from particles to local quantum operators</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch40.html\">Previous · Chapter 40: Fermi&#x27;s later laboratories: scattering, statistical production and nonlinear recurrence</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch42.html\">Next · Chapter 42: Free relativistic fields: from particles to local quantum operators</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch42.html",
+      "kind": "main",
+      "chapter": 42,
+      "supplement": null,
+      "pre_sha256": "c9b4675975ae602f83840837c0624548063f9416a84271dab70ed1c88a434549",
+      "post_sha256": "2822381225908ecbe67a8b4aac8a8bc1418c0e4eeebf7eecbdd2030e400ad18e",
+      "science_sha256": "c9b4675975ae602f83840837c0624548063f9416a84271dab70ed1c88a434549",
+      "pre_bytes": 163823,
+      "post_bytes": 165005,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch41.html\">Previous · Chapter 41: Dirac constraints: quantization when coordinates contain redundancy</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch43.html\">Next · Chapter 43: Dirac fields and Pauli&#x27;s spin–statistics problem</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch41.html\">Previous · Chapter 41: Dirac constraints: quantization when coordinates contain redundancy</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch43.html\">Next · Chapter 43: Dirac fields and Pauli&#x27;s spin–statistics problem</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch43.html",
+      "kind": "main",
+      "chapter": 43,
+      "supplement": null,
+      "pre_sha256": "6c91d852b45718c23d0f3d7b6edcf668ffff51e8176879205144e78c2b739a15",
+      "post_sha256": "987b3b61c8fa2e149dc62b9a83646a0edbd38eed7760be201da2f759a9fd459d",
+      "science_sha256": "6c91d852b45718c23d0f3d7b6edcf668ffff51e8176879205144e78c2b739a15",
+      "pre_bytes": 167095,
+      "post_bytes": 168297,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch42.html\">Previous · Chapter 42: Free relativistic fields: from particles to local quantum operators</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch44.html\">Next · Chapter 44: Interactions, scattering and the mathematical content of diagrams</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch42.html\">Previous · Chapter 42: Free relativistic fields: from particles to local quantum operators</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch44.html\">Next · Chapter 44: Interactions, scattering and the mathematical content of diagrams</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch44.html",
+      "kind": "main",
+      "chapter": 44,
+      "supplement": null,
+      "pre_sha256": "dbf9278fc3556456658e0d25fd9a7459989476e4b1280ab4f4b4febb28d6f6e7",
+      "post_sha256": "48f193e19e19a592cb0a1d6495684ebea0cd555f9f4b9a25ca677f5206beab07",
+      "science_sha256": "dbf9278fc3556456658e0d25fd9a7459989476e4b1280ab4f4b4febb28d6f6e7",
+      "pre_bytes": 102754,
+      "post_bytes": 103894,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch43.html\">Previous · Chapter 43: Dirac fields and Pauli&#x27;s spin–statistics problem</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch45.html\">Next · Chapter 45: Jordan’s observable algebras, axioms and CPT</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch43.html\">Previous · Chapter 43: Dirac fields and Pauli&#x27;s spin–statistics problem</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch45.html\">Next · Chapter 45: Jordan’s observable algebras, axioms and CPT</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch45.html",
+      "kind": "main",
+      "chapter": 45,
+      "supplement": null,
+      "pre_sha256": "a0d037b3c9a2b208b3d4af27c215d5dcda95dcd86f595d94461bf43429b17278",
+      "post_sha256": "75f51946dfeef3ade6d5d60f4d22d50b1307bfc882db4908fb4609353c4674fa",
+      "science_sha256": "a0d037b3c9a2b208b3d4af27c215d5dcda95dcd86f595d94461bf43429b17278",
+      "pre_bytes": 50842,
+      "post_bytes": 52304,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch44.html\">Previous · Chapter 44: Interactions, scattering and the mathematical content of diagrams</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch46.html\">Next · Chapter 46: Renormalization, Pauli–Villars and the scale of a quantum theory</a><div class=\"chapter-nav-supplements\"><a href=\"ch45-s01.html\">Supplement · 45 supplement · Jordan algebra classification</a></div></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch44.html\">Previous · Chapter 44: Interactions, scattering and the mathematical content of diagrams</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch46.html\">Next · Chapter 46: Renormalization, Pauli–Villars and the scale of a quantum theory</a><div class=\"chapter-nav-supplements\"><a href=\"ch45-s01.html\">Supplement · 45 supplement · Jordan algebra classification</a></div></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch45-s01.html",
+      "kind": "supplement",
+      "chapter": 45,
+      "supplement": 1,
+      "pre_sha256": "d8a117a1b6b27f3b6f78cb04fb0dac7f6c5e690f98afe9d422477d3b2de83e4a",
+      "post_sha256": "2e50d14451b070c89af97f348c12fc114ee1896db8dfba0c071020573c15451f",
+      "science_sha256": "d8a117a1b6b27f3b6f78cb04fb0dac7f6c5e690f98afe9d422477d3b2de83e4a",
+      "pre_bytes": 44430,
+      "post_bytes": 45728,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch45.html\">Previous · Chapter 45: Jordan’s observable algebras, axioms and CPT</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch45.html\">Parent: chapter 45</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch46.html\">Next · Chapter 46: Renormalization, Pauli–Villars and the scale of a quantum theory</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch45.html\">Previous · Chapter 45: Jordan’s observable algebras, axioms and CPT</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch45.html\">Parent: chapter 45</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch46.html\">Next · Chapter 46: Renormalization, Pauli–Villars and the scale of a quantum theory</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch46.html",
+      "kind": "main",
+      "chapter": 46,
+      "supplement": null,
+      "pre_sha256": "c39be82886cef9dbabdc64c61a050008bc3455e50421b97617cadbe02d9fb2b8",
+      "post_sha256": "507ec96d5daa091246be2df83704ca9b819dc908584e23736e539ae5e88261b0",
+      "science_sha256": "c39be82886cef9dbabdc64c61a050008bc3455e50421b97617cadbe02d9fb2b8",
+      "pre_bytes": 39488,
+      "post_bytes": 40616,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch45.html\">Previous · Chapter 45: Jordan’s observable algebras, axioms and CPT</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch47.html\">Next · Chapter 47: Dirac monopoles and the geometry of quantum phase</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch45.html\">Previous · Chapter 45: Jordan’s observable algebras, axioms and CPT</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch47.html\">Next · Chapter 47: Dirac monopoles and the geometry of quantum phase</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch47.html",
+      "kind": "main",
+      "chapter": 47,
+      "supplement": null,
+      "pre_sha256": "ef8bece88863e19c91e4d888e5a4b03a7fcc05e0a3007422ed2e0007a5a95a4a",
+      "post_sha256": "ae7ed42f25f3c8cbf4699a6104a25d55929bf99f0e229f7571728c002d6b8331",
+      "science_sha256": "ef8bece88863e19c91e4d888e5a4b03a7fcc05e0a3007422ed2e0007a5a95a4a",
+      "pre_bytes": 39106,
+      "post_bytes": 40528,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch46.html\">Previous · Chapter 46: Renormalization, Pauli–Villars and the scale of a quantum theory</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch48.html\">Next · Chapter 48: Yang and Mills: local internal symmetry becomes dynamics</a><div class=\"chapter-nav-supplements\"><a href=\"ch47-s01.html\">Supplement · 47 supplement · Monopole harmonics</a></div></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch46.html\">Previous · Chapter 46: Renormalization, Pauli–Villars and the scale of a quantum theory</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch48.html\">Next · Chapter 48: Yang and Mills: local internal symmetry becomes dynamics</a><div class=\"chapter-nav-supplements\"><a href=\"ch47-s01.html\">Supplement · 47 supplement · Monopole harmonics</a></div></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch47-s01.html",
+      "kind": "supplement",
+      "chapter": 47,
+      "supplement": 1,
+      "pre_sha256": "4e1f9227d2bf72e800e9295bce488a18654fd9b432f946d3c10379c27ac4170d",
+      "post_sha256": "1653b7063286d68f70b22b97af8c380388472e24d5bec4a0dabb5fca11f11464",
+      "science_sha256": "4e1f9227d2bf72e800e9295bce488a18654fd9b432f946d3c10379c27ac4170d",
+      "pre_bytes": 21614,
+      "post_bytes": 22898,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch47.html\">Previous · Chapter 47: Dirac monopoles and the geometry of quantum phase</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch47.html\">Parent: chapter 47</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch48.html\">Next · Chapter 48: Yang and Mills: local internal symmetry becomes dynamics</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch47.html\">Previous · Chapter 47: Dirac monopoles and the geometry of quantum phase</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch47.html\">Parent: chapter 47</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch48.html\">Next · Chapter 48: Yang and Mills: local internal symmetry becomes dynamics</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch48.html",
+      "kind": "main",
+      "chapter": 48,
+      "supplement": null,
+      "pre_sha256": "a10746beb2b3bc087aff6c506af1d84500e4e2cef812b068e6a910d84f51a8b6",
+      "post_sha256": "51b7d9b13155900070df79a2553e1fb5c3bab608649102fad2d9fb49805e815c",
+      "science_sha256": "a10746beb2b3bc087aff6c506af1d84500e4e2cef812b068e6a910d84f51a8b6",
+      "pre_bytes": 25928,
+      "post_bytes": 27080,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch47.html\">Previous · Chapter 47: Dirac monopoles and the geometry of quantum phase</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch49.html\">Next · Chapter 49: Lee and Yang: turning parity into an experimental question</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch47.html\">Previous · Chapter 47: Dirac monopoles and the geometry of quantum phase</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch49.html\">Next · Chapter 49: Lee and Yang: turning parity into an experimental question</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch49.html",
+      "kind": "main",
+      "chapter": 49,
+      "supplement": null,
+      "pre_sha256": "f33d383e52f05372dbd7a35afb5bd99263b511a40930ca7e06cdabec849e5e5b",
+      "post_sha256": "70c7c6f1eb2f7c2368d51e44b92078f893e670f87c7208ad4307771b9f02b601",
+      "science_sha256": "f33d383e52f05372dbd7a35afb5bd99263b511a40930ca7e06cdabec849e5e5b",
+      "pre_bytes": 53956,
+      "post_bytes": 55126,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch48.html\">Previous · Chapter 48: Yang and Mills: local internal symmetry becomes dynamics</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch50.html\">Next · Chapter 50: Wu’s experiments: weak handedness and quantum correlations</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch48.html\">Previous · Chapter 48: Yang and Mills: local internal symmetry becomes dynamics</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch50.html\">Next · Chapter 50: Wu’s experiments: weak handedness and quantum correlations</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch50.html",
+      "kind": "main",
+      "chapter": 50,
+      "supplement": null,
+      "pre_sha256": "55927ece138603fc8022e0af2533229fb0e1f93f0cb7076da5077b547147ea89",
+      "post_sha256": "e4bbb5dba83c43a1b5ac27fe6f419f73f644ad1083ddda8c54586046cb02194e",
+      "science_sha256": "55927ece138603fc8022e0af2533229fb0e1f93f0cb7076da5077b547147ea89",
+      "pre_bytes": 59608,
+      "post_bytes": 60806,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch49.html\">Previous · Chapter 49: Lee and Yang: turning parity into an experimental question</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch51.html\">Next · Chapter 51: Weak interactions after Fermi: chirality, universality and the Lee model</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch49.html\">Previous · Chapter 49: Lee and Yang: turning parity into an experimental question</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch51.html\">Next · Chapter 51: Weak interactions after Fermi: chirality, universality and the Lee model</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch51.html",
+      "kind": "main",
+      "chapter": 51,
+      "supplement": null,
+      "pre_sha256": "1eae23f8170564e5307b12dbec66ddcc41d0ec6f14f05522cfd6f4272d88b38a",
+      "post_sha256": "2ff7aa5796a66eaa5e93db43d924fe54c250405a4a8da4f77be488cc808c41d9",
+      "science_sha256": "1eae23f8170564e5307b12dbec66ddcc41d0ec6f14f05522cfd6f4272d88b38a",
+      "pre_bytes": 43955,
+      "post_bytes": 45133,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch50.html\">Previous · Chapter 50: Wu’s experiments: weak handedness and quantum correlations</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch52.html\">Next · Chapter 52: Nambu: superconductivity, chiral symmetry and dynamical mass</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch50.html\">Previous · Chapter 50: Wu’s experiments: weak handedness and quantum correlations</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch52.html\">Next · Chapter 52: Nambu: superconductivity, chiral symmetry and dynamical mass</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch52.html",
+      "kind": "main",
+      "chapter": 52,
+      "supplement": null,
+      "pre_sha256": "7515fd61a4da3a4a7f95890aaeeb2bea40b65d542ba75e9738966361f0263d01",
+      "post_sha256": "bc32449db87d8cb7091e07ff50c6a35b09e88839f5aa08cd49a655ecbacb17ac",
+      "science_sha256": "7515fd61a4da3a4a7f95890aaeeb2bea40b65d542ba75e9738966361f0263d01",
+      "pre_bytes": 27442,
+      "post_bytes": 28606,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch51.html\">Previous · Chapter 51: Weak interactions after Fermi: chirality, universality and the Lee model</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch53.html\">Next · Chapter 53: Goldstone: the theorem and its hypotheses</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch51.html\">Previous · Chapter 51: Weak interactions after Fermi: chirality, universality and the Lee model</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch53.html\">Next · Chapter 53: Goldstone: the theorem and its hypotheses</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch53.html",
+      "kind": "main",
+      "chapter": 53,
+      "supplement": null,
+      "pre_sha256": "7ba24b4f40ee25058a6512d4fa0a268f3a3a1c2e9cf6d5237776f78bcb0be6ac",
+      "post_sha256": "4812d82ec61730cf24aba313c150495663ccd6d284cc8ae56bc0fae8e1400e2d",
+      "science_sha256": "7ba24b4f40ee25058a6512d4fa0a268f3a3a1c2e9cf6d5237776f78bcb0be6ac",
+      "pre_bytes": 40930,
+      "post_bytes": 42112,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch52.html\">Previous · Chapter 52: Nambu: superconductivity, chiral symmetry and dynamical mass</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch54.html\">Next · Chapter 54: Anderson: charged collective modes, superconductivity and mass</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch52.html\">Previous · Chapter 52: Nambu: superconductivity, chiral symmetry and dynamical mass</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch54.html\">Next · Chapter 54: Anderson: charged collective modes, superconductivity and mass</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch54.html",
+      "kind": "main",
+      "chapter": 54,
+      "supplement": null,
+      "pre_sha256": "d0a1d8d1b6bb0357af368cc289969b4d865bf96ab6957bda5988c1ca92880a68",
+      "post_sha256": "760884cdc246e1a38e66df0deb8b85f195ce1f0e2d1c405905a2bc45f6f27cc0",
+      "science_sha256": "d0a1d8d1b6bb0357af368cc289969b4d865bf96ab6957bda5988c1ca92880a68",
+      "pre_bytes": 43592,
+      "post_bytes": 45146,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch53.html\">Previous · Chapter 53: Goldstone: the theorem and its hypotheses</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch55.html\">Next · Chapter 55: Englert and Brout: a relativistic route to massive vector particles</a><div class=\"chapter-nav-supplements\"><a href=\"ch54-s01.html\">Supplement · 54.S1 Anderson: disorder and pairing</a><a href=\"ch54-s02.html\">Supplement · 54.S2 Anisotropic pairing in helium-3</a></div></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch53.html\">Previous · Chapter 53: Goldstone: the theorem and its hypotheses</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch55.html\">Next · Chapter 55: Englert and Brout: a relativistic route to massive vector particles</a><div class=\"chapter-nav-supplements\"><a href=\"ch54-s01.html\">Supplement · 54.S1 Anderson: disorder and pairing</a><a href=\"ch54-s02.html\">Supplement · 54.S2 Anisotropic pairing in helium-3</a></div></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch54-s01.html",
+      "kind": "supplement",
+      "chapter": 54,
+      "supplement": 1,
+      "pre_sha256": "829ed7c7d193aaca1532282c12ae0376688d9d9d1fccb392047bc76982ced40b",
+      "post_sha256": "9ddbb79e7d88b7328aa56ae3df05a42c3dbf088cc1801a1c9feaf4fc26a88f9e",
+      "science_sha256": "829ed7c7d193aaca1532282c12ae0376688d9d9d1fccb392047bc76982ced40b",
+      "pre_bytes": 20135,
+      "post_bytes": 21391,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch54.html\">Previous · Chapter 54: Anderson: charged collective modes, superconductivity and mass</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch54.html\">Parent: chapter 54</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch54-s02.html\">Next · 54.S2 Anisotropic pairing in helium-3</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch54.html\">Previous · Chapter 54: Anderson: charged collective modes, superconductivity and mass</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch54.html\">Parent: chapter 54</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch54-s02.html\">Next · 54.S2 Anisotropic pairing in helium-3</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch54-s02.html",
+      "kind": "supplement",
+      "chapter": 54,
+      "supplement": 2,
+      "pre_sha256": "0307a15d5702053aa0f009373c50912c09840b6b35a7e272fd1e0a2a5b5c847a",
+      "post_sha256": "9705610e74204d0a7c1ed5d435e223f92a908f1b529d569bed6176b4d710c8eb",
+      "science_sha256": "0307a15d5702053aa0f009373c50912c09840b6b35a7e272fd1e0a2a5b5c847a",
+      "pre_bytes": 17373,
+      "post_bytes": 18637,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch54-s01.html\">Previous · 54.S1 Anderson: disorder and pairing</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch54.html\">Parent: chapter 54</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch55.html\">Next · Chapter 55: Englert and Brout: a relativistic route to massive vector particles</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch54-s01.html\">Previous · 54.S1 Anderson: disorder and pairing</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch54.html\">Parent: chapter 54</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch55.html\">Next · Chapter 55: Englert and Brout: a relativistic route to massive vector particles</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch55.html",
+      "kind": "main",
+      "chapter": 55,
+      "supplement": null,
+      "pre_sha256": "3160c5ffd4d1612024130013b6205dd750afd1c281de13fecec4bbd8092adae8",
+      "post_sha256": "5fd9ae76abe03f2ace525d708e5360f6a5b6531838118c1fcbb7174071260cda",
+      "science_sha256": "3160c5ffd4d1612024130013b6205dd750afd1c281de13fecec4bbd8092adae8",
+      "pre_bytes": 49580,
+      "post_bytes": 50782,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch54.html\">Previous · Chapter 54: Anderson: charged collective modes, superconductivity and mass</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch56.html\">Next · Chapter 56: Higgs and the other 1964 papers: spectrum, scalar and gauge redundancy</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch54.html\">Previous · Chapter 54: Anderson: charged collective modes, superconductivity and mass</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch56.html\">Next · Chapter 56: Higgs and the other 1964 papers: spectrum, scalar and gauge redundancy</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch56.html",
+      "kind": "main",
+      "chapter": 56,
+      "supplement": null,
+      "pre_sha256": "fb3d1a57a3d3ccdda415a03a9bb28cc3c7fb70f3639964952508f13344c8ed1a",
+      "post_sha256": "d8a29ea60d8e627224abdb6fa0cd18fdb6eddfd23cdbf81ed5017fe33a4c5d5d",
+      "science_sha256": "fb3d1a57a3d3ccdda415a03a9bb28cc3c7fb70f3639964952508f13344c8ed1a",
+      "pre_bytes": 28023,
+      "post_bytes": 29217,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch55.html\">Previous · Chapter 55: Englert and Brout: a relativistic route to massive vector particles</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch57.html\">Next · Chapter 57: Gell-Mann: strangeness, flavor symmetry and the Eightfold Way</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch55.html\">Previous · Chapter 55: Englert and Brout: a relativistic route to massive vector particles</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch57.html\">Next · Chapter 57: Gell-Mann: strangeness, flavor symmetry and the Eightfold Way</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch57.html",
+      "kind": "main",
+      "chapter": 57,
+      "supplement": null,
+      "pre_sha256": "13d99255222e9f7442008af25f8d9a9c48d31668ef07cf84fa5c38c38d730cc5",
+      "post_sha256": "a1303b31c27def040327ec7fe778a810b1f7228b5cac9002f28c0c61c4bdf2a7",
+      "science_sha256": "13d99255222e9f7442008af25f8d9a9c48d31668ef07cf84fa5c38c38d730cc5",
+      "pre_bytes": 35398,
+      "post_bytes": 36914,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch56.html\">Previous · Chapter 56: Higgs and the other 1964 papers: spectrum, scalar and gauge redundancy</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch58.html\">Next · Chapter 58: Zweig and Gell-Mann: constituents before a complete dynamical theory</a><div class=\"chapter-nav-supplements\"><a href=\"ch57-s01.html\">Supplement · 57.S01. First-order flavor mass operators: completeness and limits</a></div></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch56.html\">Previous · Chapter 56: Higgs and the other 1964 papers: spectrum, scalar and gauge redundancy</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch58.html\">Next · Chapter 58: Zweig and Gell-Mann: constituents before a complete dynamical theory</a><div class=\"chapter-nav-supplements\"><a href=\"ch57-s01.html\">Supplement · 57.S01. First-order flavor mass operators: completeness and limits</a></div></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch57-s01.html",
+      "kind": "supplement",
+      "chapter": 57,
+      "supplement": 1,
+      "pre_sha256": "d3f3dc2d53ecc47a7dd011b6ad67215b57ef3a15e6892e42fe2fcd29fc5c1d3b",
+      "post_sha256": "75aec720ff3faf119ce65cc99e26aa6ec7ad70d582aafab34446c6ddb35f8166",
+      "science_sha256": "d3f3dc2d53ecc47a7dd011b6ad67215b57ef3a15e6892e42fe2fcd29fc5c1d3b",
+      "pre_bytes": 35685,
+      "post_bytes": 37017,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch57.html\">Previous · Chapter 57: Gell-Mann: strangeness, flavor symmetry and the Eightfold Way</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch57.html\">Parent: chapter 57</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch58.html\">Next · Chapter 58: Zweig and Gell-Mann: constituents before a complete dynamical theory</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch57.html\">Previous · Chapter 57: Gell-Mann: strangeness, flavor symmetry and the Eightfold Way</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch57.html\">Parent: chapter 57</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch58.html\">Next · Chapter 58: Zweig and Gell-Mann: constituents before a complete dynamical theory</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch58.html",
+      "kind": "main",
+      "chapter": 58,
+      "supplement": null,
+      "pre_sha256": "b7952538b41c63eef8ed446d3429142853747ad49805f194b7e2b55e1b050563",
+      "post_sha256": "d37e083c5bdf429accddc8e18fb11d79b77791d33e35bcb4ffd5cfbad3ca7867",
+      "science_sha256": "b7952538b41c63eef8ed446d3429142853747ad49805f194b7e2b55e1b050563",
+      "pre_bytes": 37878,
+      "post_bytes": 39062,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch57.html\">Previous · Chapter 57: Gell-Mann: strangeness, flavor symmetry and the Eightfold Way</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch59.html\">Next · Chapter 59: Color, currents and QCD: from classification to gauge dynamics</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch57.html\">Previous · Chapter 57: Gell-Mann: strangeness, flavor symmetry and the Eightfold Way</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch59.html\">Next · Chapter 59: Color, currents and QCD: from classification to gauge dynamics</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch59.html",
+      "kind": "main",
+      "chapter": 59,
+      "supplement": null,
+      "pre_sha256": "fc46b576577a2788849821580f2a858cbcdb5d303ea08d876402645bbf6d1a60",
+      "post_sha256": "04617fc7c432f74ee6291dd538af3deb5eaa78cc267046d1ad13e7a400e82617",
+      "science_sha256": "fc46b576577a2788849821580f2a858cbcdb5d303ea08d876402645bbf6d1a60",
+      "pre_bytes": 22445,
+      "post_bytes": 23609,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch58.html\">Previous · Chapter 58: Zweig and Gell-Mann: constituents before a complete dynamical theory</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch60.html\">Next · Chapter 60: Weinberg and Salam: the electroweak synthesis</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch58.html\">Previous · Chapter 58: Zweig and Gell-Mann: constituents before a complete dynamical theory</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch60.html\">Next · Chapter 60: Weinberg and Salam: the electroweak synthesis</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch60.html",
+      "kind": "main",
+      "chapter": 60,
+      "supplement": null,
+      "pre_sha256": "aa1465fc3b5651ecc5b922d1870a5f973541e52eb354cd29e6f73a1d18350447",
+      "post_sha256": "fb8e3743916f66222c6b1e56572b50a6036f523e74bdb8e3bec35cdcc3dae163",
+      "science_sha256": "aa1465fc3b5651ecc5b922d1870a5f973541e52eb354cd29e6f73a1d18350447",
+      "pre_bytes": 37806,
+      "post_bytes": 38956,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch59.html\">Previous · Chapter 59: Color, currents and QCD: from classification to gauge dynamics</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch61.html\">Next · Chapter 61: Quantum consistency of broken gauge theories</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch59.html\">Previous · Chapter 59: Color, currents and QCD: from classification to gauge dynamics</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch61.html\">Next · Chapter 61: Quantum consistency of broken gauge theories</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch61.html",
+      "kind": "main",
+      "chapter": 61,
+      "supplement": null,
+      "pre_sha256": "3ab52748447368c81738b1ebfd4df86c30dd4c4bfb1c4825f8941cb59666112b",
+      "post_sha256": "926d2fb3fa06e31a268f4237823929f7eb2c914aa91e7e8ec7fe02080df6643e",
+      "science_sha256": "3ab52748447368c81738b1ebfd4df86c30dd4c4bfb1c4825f8941cb59666112b",
+      "pre_bytes": 86561,
+      "post_bytes": 87663,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch60.html\">Previous · Chapter 60: Weinberg and Salam: the electroweak synthesis</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch62.html\">Next · Chapter 62: Gross and Wilczek: asymptotic freedom</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch60.html\">Previous · Chapter 60: Weinberg and Salam: the electroweak synthesis</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch62.html\">Next · Chapter 62: Gross and Wilczek: asymptotic freedom</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch62.html",
+      "kind": "main",
+      "chapter": 62,
+      "supplement": null,
+      "pre_sha256": "237b4255aa5fed5ff912817e2c120a8ea2c93d52fd15f6400efd20e67586f137",
+      "post_sha256": "cd2f12f87ed0d4042449a61402cd8c78001194a9670cd2edf7fe13748426fd9e",
+      "science_sha256": "237b4255aa5fed5ff912817e2c120a8ea2c93d52fd15f6400efd20e67586f137",
+      "pre_bytes": 34661,
+      "post_bytes": 36269,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch61.html\">Previous · Chapter 61: Quantum consistency of broken gauge theories</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch63.html\">Next · Chapter 63: Politzer&#x27;s independent calculation and the QCD scale</a><div class=\"chapter-nav-supplements\"><a href=\"ch62-s01.html\">Supplement · C62-S01 · Gross–Wilczek scalar and quartic flow</a><a href=\"ch62-s02.html\">Supplement · 62S2. Matter representations and the one-loop coefficient</a></div></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch61.html\">Previous · Chapter 61: Quantum consistency of broken gauge theories</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch63.html\">Next · Chapter 63: Politzer&#x27;s independent calculation and the QCD scale</a><div class=\"chapter-nav-supplements\"><a href=\"ch62-s01.html\">Supplement · C62-S01 · Gross–Wilczek scalar and quartic flow</a><a href=\"ch62-s02.html\">Supplement · 62S2. Matter representations and the one-loop coefficient</a></div></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch62-s01.html",
+      "kind": "supplement",
+      "chapter": 62,
+      "supplement": 1,
+      "pre_sha256": "b5630c7eb38322f584b66aad2c4ad95f661709bc70a18c2dff3b7f54a4e381b5",
+      "post_sha256": "1a89e501de3f9b931644eb034682b4c9e44763864cf8c481e1fbcbd35afae488",
+      "science_sha256": "b5630c7eb38322f584b66aad2c4ad95f661709bc70a18c2dff3b7f54a4e381b5",
+      "pre_bytes": 26227,
+      "post_bytes": 27473,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch62.html\">Previous · Chapter 62: Gross and Wilczek: asymptotic freedom</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch62.html\">Parent: chapter 62</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch62-s02.html\">Next · 62S2. Matter representations and the one-loop coefficient</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch62.html\">Previous · Chapter 62: Gross and Wilczek: asymptotic freedom</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch62.html\">Parent: chapter 62</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch62-s02.html\">Next · 62S2. Matter representations and the one-loop coefficient</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch62-s02.html",
+      "kind": "supplement",
+      "chapter": 62,
+      "supplement": 2,
+      "pre_sha256": "f2a034bc3c84eaa216a4b8799db5fdde5df62eaf685c4c3551889299ce7acb2a",
+      "post_sha256": "5cce3ea75a03e3c12e1e26cd498831e8acf0e59ce131fcbb048715f969d64c2c",
+      "science_sha256": "f2a034bc3c84eaa216a4b8799db5fdde5df62eaf685c4c3551889299ce7acb2a",
+      "pre_bytes": 15129,
+      "post_bytes": 16401,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch62-s01.html\">Previous · C62-S01 · Gross–Wilczek scalar and quartic flow</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch62.html\">Parent: chapter 62</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch63.html\">Next · Chapter 63: Politzer&#x27;s independent calculation and the QCD scale</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch62-s01.html\">Previous · C62-S01 · Gross–Wilczek scalar and quartic flow</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch62.html\">Parent: chapter 62</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch63.html\">Next · Chapter 63: Politzer&#x27;s independent calculation and the QCD scale</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch63.html",
+      "kind": "main",
+      "chapter": 63,
+      "supplement": null,
+      "pre_sha256": "839b4ee094ac35d3be530388029b60931bafa084bd2909ca5e58d02330fef25f",
+      "post_sha256": "14fdf9012197d21ca7cedd803f3c1016c2e2b66aebf68a44a130daf74d90f9af",
+      "science_sha256": "839b4ee094ac35d3be530388029b60931bafa084bd2909ca5e58d02330fef25f",
+      "pre_bytes": 18338,
+      "post_bytes": 19490,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch62.html\">Previous · Chapter 62: Gross and Wilczek: asymptotic freedom</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch64.html\">Next · Chapter 64: Confinement, mass gap and the limits of the short-distance calculation</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch62.html\">Previous · Chapter 62: Gross and Wilczek: asymptotic freedom</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch64.html\">Next · Chapter 64: Confinement, mass gap and the limits of the short-distance calculation</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch64.html",
+      "kind": "main",
+      "chapter": 64,
+      "supplement": null,
+      "pre_sha256": "a4f40d5a8bff2280b2b6b53f43bdfe1f06cc27f789ef487fda791a560b705e71",
+      "post_sha256": "df7c11e58fc0539261736e402df7e64c94d5285b4777ef71ddd977e243cc042a",
+      "science_sha256": "a4f40d5a8bff2280b2b6b53f43bdfe1f06cc27f789ef487fda791a560b705e71",
+      "pre_bytes": 23034,
+      "post_bytes": 24188,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch63.html\">Previous · Chapter 63: Politzer&#x27;s independent calculation and the QCD scale</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch65.html\">Next · Chapter 65: Effective theories, soft limits and chiral dynamics</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch63.html\">Previous · Chapter 63: Politzer&#x27;s independent calculation and the QCD scale</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch65.html\">Next · Chapter 65: Effective theories, soft limits and chiral dynamics</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch65.html",
+      "kind": "main",
+      "chapter": 65,
+      "supplement": null,
+      "pre_sha256": "589ea95dc1aa1f2bfcaac98698741cdf99058662e1a9b57b398a7b2355e94b04",
+      "post_sha256": "18838a66a94edc078f7e84da4e904b0ff93f7eda6ce37acc810a7bcafbf73bb8",
+      "science_sha256": "589ea95dc1aa1f2bfcaac98698741cdf99058662e1a9b57b398a7b2355e94b04",
+      "pre_bytes": 39771,
+      "post_bytes": 41315,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch64.html\">Previous · Chapter 64: Confinement, mass gap and the limits of the short-distance calculation</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch66.html\">Next · Chapter 66: Wilczek: anyons and quantum topology</a><div class=\"chapter-nav-supplements\"><a href=\"ch65-s01.html\">Supplement · 65.S01 — A pion loop, calculated</a><a href=\"ch65-s02.html\">Supplement · 65.S02 — Pion scattering with mass</a></div></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch64.html\">Previous · Chapter 64: Confinement, mass gap and the limits of the short-distance calculation</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch66.html\">Next · Chapter 66: Wilczek: anyons and quantum topology</a><div class=\"chapter-nav-supplements\"><a href=\"ch65-s01.html\">Supplement · 65.S01 — A pion loop, calculated</a><a href=\"ch65-s02.html\">Supplement · 65.S02 — Pion scattering with mass</a></div></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch65-s01.html",
+      "kind": "supplement",
+      "chapter": 65,
+      "supplement": 1,
+      "pre_sha256": "77ac0705a5a9d3c390aada4d068d0273759c996df38d64976736aa9e7b9a4416",
+      "post_sha256": "8c15d16a292f2ea72224aa755e5c8b928ec0e352a29c267ec5caf1e3270f6fda",
+      "science_sha256": "77ac0705a5a9d3c390aada4d068d0273759c996df38d64976736aa9e7b9a4416",
+      "pre_bytes": 19367,
+      "post_bytes": 20599,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch65.html\">Previous · Chapter 65: Effective theories, soft limits and chiral dynamics</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch65.html\">Parent: chapter 65</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch65-s02.html\">Next · 65.S02 — Pion scattering with mass</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch65.html\">Previous · Chapter 65: Effective theories, soft limits and chiral dynamics</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch65.html\">Parent: chapter 65</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch65-s02.html\">Next · 65.S02 — Pion scattering with mass</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch65-s02.html",
+      "kind": "supplement",
+      "chapter": 65,
+      "supplement": 2,
+      "pre_sha256": "d47754da98a1f31d55a7d7699c949314ee50b0511553d258327a5168d68bbc5e",
+      "post_sha256": "b560ad9e8c7c7edfd64b2bf6662e25c591e2d2e56149c4f4a5042db93e9deb9f",
+      "science_sha256": "d47754da98a1f31d55a7d7699c949314ee50b0511553d258327a5168d68bbc5e",
+      "pre_bytes": 21206,
+      "post_bytes": 22404,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch65-s01.html\">Previous · 65.S01 — A pion loop, calculated</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch65.html\">Parent: chapter 65</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch66.html\">Next · Chapter 66: Wilczek: anyons and quantum topology</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch65-s01.html\">Previous · 65.S01 — A pion loop, calculated</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch65.html\">Parent: chapter 65</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch66.html\">Next · Chapter 66: Wilczek: anyons and quantum topology</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch66.html",
+      "kind": "main",
+      "chapter": 66,
+      "supplement": null,
+      "pre_sha256": "6acad01ba7a758bcd83651fbf1c5ebcc1ce3b0e205bfd5cfc5b7348201c98f15",
+      "post_sha256": "5810bd9e2a7382296c47659a78d13623b26ddbb10514232a059d01b664ed2fb6",
+      "science_sha256": "6acad01ba7a758bcd83651fbf1c5ebcc1ce3b0e205bfd5cfc5b7348201c98f15",
+      "pre_bytes": 41722,
+      "post_bytes": 43094,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch65.html\">Previous · Chapter 65: Effective theories, soft limits and chiral dynamics</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch67.html\">Next · Chapter 67: The strong CP problem and axions</a><div class=\"chapter-nav-supplements\"><a href=\"ch66-s01.html\">Supplement · 66-S01. Configuration spaces and braid statistics</a></div></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch65.html\">Previous · Chapter 65: Effective theories, soft limits and chiral dynamics</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch67.html\">Next · Chapter 67: The strong CP problem and axions</a><div class=\"chapter-nav-supplements\"><a href=\"ch66-s01.html\">Supplement · 66-S01. Configuration spaces and braid statistics</a></div></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch66-s01.html",
+      "kind": "supplement",
+      "chapter": 66,
+      "supplement": 1,
+      "pre_sha256": "cf2642c3e1bdf2c404bfc16e55424753e20c4f205b2b1b0f6e1754c440266b13",
+      "post_sha256": "ca5988b052d5015af1c46b1195168167c42b965954d2472729b9c4f9531ea97a",
+      "science_sha256": "cf2642c3e1bdf2c404bfc16e55424753e20c4f205b2b1b0f6e1754c440266b13",
+      "pre_bytes": 22852,
+      "post_bytes": 24062,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch66.html\">Previous · Chapter 66: Wilczek: anyons and quantum topology</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch66.html\">Parent: chapter 66</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch67.html\">Next · Chapter 67: The strong CP problem and axions</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch66.html\">Previous · Chapter 66: Wilczek: anyons and quantum topology</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch66.html\">Parent: chapter 66</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch67.html\">Next · Chapter 67: The strong CP problem and axions</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch67.html",
+      "kind": "main",
+      "chapter": 67,
+      "supplement": null,
+      "pre_sha256": "dbd0171bee5a59bffc490edac762d906a16d97a286cce39583459b7121504724",
+      "post_sha256": "19197cad9a01cd90eb19d87adb5d695c98af4f40c10b24a691c975fafd46f4d9",
+      "science_sha256": "dbd0171bee5a59bffc490edac762d906a16d97a286cce39583459b7121504724",
+      "pre_bytes": 37688,
+      "post_bytes": 39060,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch66.html\">Previous · Chapter 66: Wilczek: anyons and quantum topology</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch68.html\">Next · Chapter 68: Dense quark matter and color superconductivity</a><div class=\"chapter-nav-supplements\"><a href=\"ch67-s01.html\">Supplement · 67.S01 · Topology and the local index coefficient</a></div></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch66.html\">Previous · Chapter 66: Wilczek: anyons and quantum topology</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch68.html\">Next · Chapter 68: Dense quark matter and color superconductivity</a><div class=\"chapter-nav-supplements\"><a href=\"ch67-s01.html\">Supplement · 67.S01 · Topology and the local index coefficient</a></div></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch67-s01.html",
+      "kind": "supplement",
+      "chapter": 67,
+      "supplement": 1,
+      "pre_sha256": "099ef23a818e119e4ef15a758b8ac511700bcc553b9259f03a04990e50456f25",
+      "post_sha256": "8d71e264b4147cccc28279d771bebd0806e3dccff89dcbebff1bb79b68a441cf",
+      "science_sha256": "099ef23a818e119e4ef15a758b8ac511700bcc553b9259f03a04990e50456f25",
+      "pre_bytes": 28026,
+      "post_bytes": 29256,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch67.html\">Previous · Chapter 67: The strong CP problem and axions</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch67.html\">Parent: chapter 67</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch68.html\">Next · Chapter 68: Dense quark matter and color superconductivity</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch67.html\">Previous · Chapter 67: The strong CP problem and axions</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch67.html\">Parent: chapter 67</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch68.html\">Next · Chapter 68: Dense quark matter and color superconductivity</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch68.html",
+      "kind": "main",
+      "chapter": 68,
+      "supplement": null,
+      "pre_sha256": "975a65f8014c986f87ba54679c060065d197de987245dda4a0d772693ec576f0",
+      "post_sha256": "f1e1d063bb573a20286885671731cbfe261df41c3e47f7339a6d21bf01f43157",
+      "science_sha256": "975a65f8014c986f87ba54679c060065d197de987245dda4a0d772693ec576f0",
+      "pre_bytes": 20154,
+      "post_bytes": 21514,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch67.html\">Previous · Chapter 67: The strong CP problem and axions</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch69.html\">Next · Chapter 69: Relativistic geometry supporting the quantum story</a><div class=\"chapter-nav-supplements\"><a href=\"ch68-s01.html\">Supplement · 68.S1 Screened gluons and the pairing kernel</a></div></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch67.html\">Previous · Chapter 67: The strong CP problem and axions</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch69.html\">Next · Chapter 69: Relativistic geometry supporting the quantum story</a><div class=\"chapter-nav-supplements\"><a href=\"ch68-s01.html\">Supplement · 68.S1 Screened gluons and the pairing kernel</a></div></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch68-s01.html",
+      "kind": "supplement",
+      "chapter": 68,
+      "supplement": 1,
+      "pre_sha256": "c4ebaf16165e76e61c59fba4d342385dffe0d4cc2298fb968ffd6e1fef96a39b",
+      "post_sha256": "68a77456cffdaabf74826166c3a9fafb7688bea408f2d04f0893171d59cfbac3",
+      "science_sha256": "c4ebaf16165e76e61c59fba4d342385dffe0d4cc2298fb968ffd6e1fef96a39b",
+      "pre_bytes": 22499,
+      "post_bytes": 23765,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch68.html\">Previous · Chapter 68: Dense quark matter and color superconductivity</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch68.html\">Parent: chapter 68</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch69.html\">Next · Chapter 69: Relativistic geometry supporting the quantum story</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch68.html\">Previous · Chapter 68: Dense quark matter and color superconductivity</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch68.html\">Parent: chapter 68</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch69.html\">Next · Chapter 69: Relativistic geometry supporting the quantum story</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch69.html",
+      "kind": "main",
+      "chapter": 69,
+      "supplement": null,
+      "pre_sha256": "f5698a94bd3dae45735a85ec860e486abe925d37ef1eafcc5cf6c4dd3bc40621",
+      "post_sha256": "7fb88b2fdb4c7b5a62387cb5e6255d660c7b9c56d11a92120774f17bed0e81be",
+      "science_sha256": "f5698a94bd3dae45735a85ec860e486abe925d37ef1eafcc5cf6c4dd3bc40621",
+      "pre_bytes": 23230,
+      "post_bytes": 24388,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch68.html\">Previous · Chapter 68: Dense quark matter and color superconductivity</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch70.html\">Next · Chapter 70: Nambu&#x27;s string dynamics and Gross&#x27;s quantum extensions</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch68.html\">Previous · Chapter 68: Dense quark matter and color superconductivity</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch70.html\">Next · Chapter 70: Nambu&#x27;s string dynamics and Gross&#x27;s quantum extensions</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch70.html",
+      "kind": "main",
+      "chapter": 70,
+      "supplement": null,
+      "pre_sha256": "ea2331532671ebe289b4def115ef0d6163840d44def1609d57a6cf994d2d0cdd",
+      "post_sha256": "e8d42e7be1d720a1727e8a41368584198913d16046473c050591cab0115f1434",
+      "science_sha256": "ea2331532671ebe289b4def115ef0d6163840d44def1609d57a6cf994d2d0cdd",
+      "pre_bytes": 30902,
+      "post_bytes": 32340,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch69.html\">Previous · Chapter 69: Relativistic geometry supporting the quantum story</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch71.html\">Next · Chapter 71: Salam’s wider quantum-field programs and unification</a><div class=\"chapter-nav-supplements\"><a href=\"ch70-s01.html\">Supplement · C70-S01. Why the covariant string has no negative-norm states</a></div></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch69.html\">Previous · Chapter 69: Relativistic geometry supporting the quantum story</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch71.html\">Next · Chapter 71: Salam’s wider quantum-field programs and unification</a><div class=\"chapter-nav-supplements\"><a href=\"ch70-s01.html\">Supplement · C70-S01. Why the covariant string has no negative-norm states</a></div></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch70-s01.html",
+      "kind": "supplement",
+      "chapter": 70,
+      "supplement": 1,
+      "pre_sha256": "c92eab4599e8577b71adab163f8c056b54612a772014380b9300886e9fa9bd52",
+      "post_sha256": "d457ad7bc753f717bfe34f5283bc858225e0ad002f32d4c46bb892cddc614a17",
+      "science_sha256": "c92eab4599e8577b71adab163f8c056b54612a772014380b9300886e9fa9bd52",
+      "pre_bytes": 44239,
+      "post_bytes": 45549,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch70.html\">Previous · Chapter 70: Nambu&#x27;s string dynamics and Gross&#x27;s quantum extensions</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch70.html\">Parent: chapter 70</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch71.html\">Next · Chapter 71: Salam’s wider quantum-field programs and unification</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch70.html\">Previous · Chapter 70: Nambu&#x27;s string dynamics and Gross&#x27;s quantum extensions</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-index\" href=\"ch70.html\">Parent: chapter 70</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch71.html\">Next · Chapter 71: Salam’s wider quantum-field programs and unification</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch71.html",
+      "kind": "main",
+      "chapter": 71,
+      "supplement": null,
+      "pre_sha256": "254d84841e4c957fa1cfba00c1ca7043a9528de215bb60381ab92272f7b66471",
+      "post_sha256": "717b8de87400c550811282177f2fe1f7f9b519b0853fce1240513aef34aef79e",
+      "science_sha256": "254d84841e4c957fa1cfba00c1ca7043a9528de215bb60381ab92272f7b66471",
+      "pre_bytes": 32297,
+      "post_bytes": 33477,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch70.html\">Previous · Chapter 70: Nambu&#x27;s string dynamics and Gross&#x27;s quantum extensions</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch72.html\">Next · Chapter 72: Born–Infeld fields and the quantum questions they raise</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch70.html\">Previous · Chapter 70: Nambu&#x27;s string dynamics and Gross&#x27;s quantum extensions</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"ch72.html\">Next · Chapter 72: Born–Infeld fields and the quantum questions they raise</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    },
+    {
+      "file": "ch72.html",
+      "kind": "main",
+      "chapter": 72,
+      "supplement": null,
+      "pre_sha256": "dea5151907d68b148b4afe01eaec9788e1478fb9efed5f44f6375ae1cccf5f8e",
+      "post_sha256": "6e079bac635a03d4268d0f1c439e6e575e25a8e44f293448e8ae27490450e8eb",
+      "science_sha256": "dea5151907d68b148b4afe01eaec9788e1478fb9efed5f44f6375ae1cccf5f8e",
+      "pre_bytes": 32194,
+      "post_bytes": 33234,
+      "blocks": {
+        "head": "\n<!-- CHAPTER-NAV:head:BEGIN -->\n<link rel=\"stylesheet\" href=\"../chapter-navigation.css\">\n<!-- CHAPTER-NAV:head:END -->\n",
+        "top": "\n<!-- CHAPTER-NAV:top:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, beginning\"><a rel=\"prev\" href=\"ch71.html\">Previous · Chapter 71: Salam’s wider quantum-field programs and unification</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"../index.html\">Next · Index</a></nav>\n<!-- CHAPTER-NAV:top:END -->\n",
+        "bottom": "\n<!-- CHAPTER-NAV:bottom:BEGIN -->\n<nav class=\"chapter-nav\" aria-label=\"Chapter navigation, end\"><a rel=\"prev\" href=\"ch71.html\">Previous · Chapter 71: Salam’s wider quantum-field programs and unification</a><a class=\"chapter-nav-index\" href=\"../index.html\">Index</a><a class=\"chapter-nav-index\" href=\"../history.html\">History &amp; lives</a><a class=\"chapter-nav-next\" rel=\"next\" href=\"../index.html\">Next · Index</a></nav>\n<!-- CHAPTER-NAV:bottom:END -->\n"
+      }
+    }
+  ],
+  "original_css_sha256": "703593cb1cd1deb6582afe55ab717ea3618c2b075a1d4a23725ea5049ed3fcd4",
+  "current_css_sha256": "77b72eb3c54de32e46d73b0239cb8077753fab29eede03f2187d03af2227fc68",
+  "css_successor_note": "Print-only successor hides navigation; HTML blocks and chapter rows unchanged."
+}

@@ -1,0 +1,82 @@
+{
+  "scope": "one undifferentiated adjoint ghost and one third gauge-field derivative, dimension 4 ghost 1",
+  "raw_component_dimension": 720,
+  "spanning_contractions": 4,
+  "invariant_rank": 1,
+  "pivot_columns": [
+    0
+  ],
+  "gram": [
+    [
+      "48",
+      "48",
+      "48",
+      "0"
+    ],
+    [
+      "48",
+      "48",
+      "48",
+      "0"
+    ],
+    [
+      "48",
+      "48",
+      "48",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "rref": [
+    [
+      "1",
+      "1",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "nullspace": [
+    [
+      "-1",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "-1",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "cohomology_claim": false
+}

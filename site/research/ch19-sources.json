@@ -1,0 +1,226 @@
+{
+  "access_date": "2026-12-09",
+  "corpus_status": "selected sources only; not complete Pauli or spectroscopy corpus",
+  "sources": [
+    {
+      "id": "P25X",
+      "original": "W. Pauli jr., Über den Zusammenhang des Abschlusses der Elektronengruppen im Atom mit der Komplexstruktur der Spektren, ZPhys31(1925)765–783",
+      "doi": "10.1007/BF02980631",
+      "edition": "original German issue scan",
+      "file": "ch19-pauli1925-exclusion.pdf",
+      "images_inspected": [
+        765,
+        775,
+        776,
+        777
+      ],
+      "text_read": "selected passages; full complex-atom tables not reconstructed",
+      "receipt": "1925-01-16",
+      "original_page_to_pdf": "original p765 = PDF1",
+      "sha256": "c630ceb2745e327f5e8a33752199067ae4ff412f4283a48dce7d057131b5994f",
+      "bytes": 1013059,
+      "rights": "retrieved for source inspection; redistribution license not established; not embedded as chapter facsimile",
+      "independent_history_review": "pending"
+    },
+    {
+      "id": "P25Z",
+      "original": "W. Pauli jr., Über den Einfluß der Geschwindigkeitsabhängigkeit der Elektronenmasse auf den Zeemaneffekt, ZPhys31(1925)373–385",
+      "doi": "10.1007/BF02980592",
+      "edition": "original German article extracted from IA whole-volume scan",
+      "file": "ch19-pauli1925-zeeman-de.pdf",
+      "images_inspected": [
+        373,
+        377,
+        378,
+        379,
+        382,
+        383,
+        385
+      ],
+      "text_read": "all13 pages; controlling equations verified in images",
+      "receipt": "1924-12-02",
+      "original_page_to_pdf": "original p373 = PDF1",
+      "source_discrepancy": "p379 Ba Zeff55 y=.924; model alpha1/137 recomputation .9158766214. No cause or erratum established.",
+      "sha256": "83d6fba8d5116e5cd5a2fadbf0ed013bce6c983543d3e4f831ebd02c01621cc8",
+      "bytes": 590290,
+      "rights": "retrieved for source inspection; redistribution license not established; not embedded as chapter facsimile",
+      "independent_history_review": "pending"
+    },
+    {
+      "id": "UG25",
+      "original": "G.E.Uhlenbeck and S.Goudsmit, Ersetzung der Hypothese vom unmechanischen Zwang durch eine Forderung bezüglich des inneren Verhaltens jedes einzelnen Elektrons, Naturwissenschaften13(1925)953–954",
+      "doi": "10.1007/BF01558878",
+      "edition": "original German issue-page scan",
+      "file": "ch19-ug1925.pdf",
+      "images_inspected": [
+        953,
+        954
+      ],
+      "author_date": "1925-10-17",
+      "issue_date": "1925-11-20",
+      "scope": "intrinsic rotation proposal; anomalous ratio demand; superluminal sphere caveat; appended Ehrenfest statement",
+      "sha256": "cae98bcb2a0da6cc3057f52d8e8e8c3316ea593004cfb7318ab9f073074106d0",
+      "bytes": 317479,
+      "rights": "retrieved for source inspection; redistribution license not established; not embedded as chapter facsimile",
+      "independent_history_review": "pending"
+    },
+    {
+      "id": "UG26",
+      "original": "G.E.Uhlenbeck and S.Goudsmit, Spinning Electrons and the Structure of Spectra, Nature117(1926)264–265",
+      "doi": "10.1038/117264a0",
+      "edition": "original two-page letter extracted from IA digitizedissue",
+      "file": "ch19-ug1926-original.pdf",
+      "images_inspected": [
+        264,
+        265
+      ],
+      "letter_date": "December1925",
+      "issue_date": "1926-02-20",
+      "scope": "both originalimages:screening/spindoublet distinction,preliminaryfactor2discrepancy,acknowledgments,adjacentBohrcommentary datedJanuary1926;initialaccessfailureclosed",
+      "sha256": "486d0b6d7a9fefb0e9215715ebe971436409f0d3b8fbf91351f01e3c379d13be",
+      "bytes": 679707,
+      "rights": "retrieved for source inspection; redistribution license not established; not embedded as chapter facsimile",
+      "independent_history_review": "pending"
+    },
+    {
+      "id": "T26",
+      "original": "L.H.Thomas, The Motion of the Spinning Electron, Nature117(1926)514",
+      "doi": "10.1038/117514a0",
+      "edition": "original English page scan",
+      "file": "ch19-thomas1926.pdf",
+      "images_inspected": [
+        514
+      ],
+      "letter_date": "1926-02-20",
+      "issue_date": "1926-04-10",
+      "scope": "all source page; A–C, boost rotation, dated acknowledgments; not complete relativistic proof in C19",
+      "sha256": "6888aa6d75549470004b1267f07ca25ea2948e3b0ee349aa305830e00409bc33",
+      "bytes": 1570306,
+      "rights": "retrieved for source inspection; redistribution license not established; not embedded as chapter facsimile",
+      "independent_history_review": "pending"
+    },
+    {
+      "id": "P27",
+      "original": "W.Pauli jr., Zur Quantenmechanik des magnetischen Elektrons, ZPhys43(1927)601–623",
+      "doi": "10.1007/BF01397326",
+      "edition": "original German from IA43",
+      "file": "ch19-pauli1927-de.pdf",
+      "images_inspected": [
+        601,
+        608,
+        614,
+        618,
+        623
+      ],
+      "receipt": "1927-05-03",
+      "issue_close_note": "volume contents PDF10 says issue9/10 abgeschlossen12July1927; not equated to public availability; catalogue September not silently adopted",
+      "original_page_to_pdf": "original p601=PDF1",
+      "scope": "amplitudes,3prime matrices,CayleyKlein rotation,coupled Coulomb equation,exchange and final qualification",
+      "sha256": "9bacdb2e70b558cd7199bb51d6c4ebaf0bce9323d6d184a8a3769f56aba92b1d",
+      "bytes": 1210456,
+      "rights": "retrieved for source inspection; redistribution license not established; not embedded as chapter facsimile",
+      "independent_history_review": "pending"
+    },
+    {
+      "id": "P27EN",
+      "original": "P27",
+      "edition": "D.H.Delphenich English translation; separate20page pagination",
+      "file": "ch19-pauli1927-en.pdf",
+      "images_inspected": [
+        1,
+        6,
+        7,
+        12,
+        16,
+        20
+      ],
+      "text_read": [
+        1,
+        6,
+        7,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scope": "translation supplement; never relabeled German inspection",
+      "sha256": "530d134e8b85dd37f1787a22c448ac2248c6301dbb42e0cc50805607764ab736",
+      "bytes": 153381,
+      "rights": "retrieved for source inspection; redistribution license not established; not embedded as chapter facsimile",
+      "independent_history_review": "pending"
+    },
+    {
+      "id": "BM29",
+      "original": "S.N.Bose and S.K.Mukherjee, Beryllium Spectrum in the Region λ3367–1964, PhilMag ser7 vol7(1929)197–200 platesII/III",
+      "doi": "10.1080/14786440108564728",
+      "edition": "1994 collected-paper reprint, not original journal inspection",
+      "file": "bose-corpus-audit-volume.pdf",
+      "pdf_pages_images_inspected": [
+        146,
+        147,
+        148,
+        149,
+        150
+      ],
+      "printed_reprint_pages": [
+        138,
+        139,
+        140,
+        141,
+        142
+      ],
+      "scope": "allfiveimages,sourceconditions,TableI/II and plates; no rawplate reduction or invented variance",
+      "sha256": "dc3eeb1ea57ef7306c0a8626ce98e0f7eb3cb6231ad59725ad6649f5186fde81",
+      "bytes": 13477684,
+      "rights": "retrieved for source inspection; redistribution license not established; not embedded as chapter facsimile",
+      "independent_history_review": "pending"
+    },
+    {
+      "id": "L21I",
+      "original": "A.Landé, Über den anomalen Zeemaneffekt(TeilI),ZPhys5(1921)231–241",
+      "edition": "German original scan UniversityTübingen",
+      "file": "ch19-lande1921-I.pdf",
+      "images_inspected": [
+        231,
+        235,
+        240,
+        241
+      ],
+      "receipt": "1921-04-16",
+      "scope": "e=mg(8),doubletfactor11prime,qualitative14intensitymodel; no exact modernspin interpretation attributed",
+      "sha256": "7e1e502aae17c8f058e09748c9343da4c77fdd292f02ee31d4c95c94efbfbe9f",
+      "bytes": 528518,
+      "rights": "retrieved for source inspection; redistribution license not established; not embedded as chapter facsimile",
+      "independent_history_review": "pending"
+    },
+    {
+      "id": "L21II",
+      "original": "A.Landé, Über den anomalen Zeemaneffekt(II.Teil),ZPhys7(1921)398–405",
+      "edition": "German original IA7 extraction",
+      "file": "ch19-lande1921-II.pdf",
+      "images_inspected": [
+        398
+      ],
+      "receipt": "1921-10-05",
+      "scope": "opening modifiedprecession assumptions and PartI correction only; later tables andmagnetomechanics not technically reconstructed",
+      "sha256": "f89ff8c97acbb1325efc1f25f9887a8ee447928f5e0b8e15d770511adb29025a",
+      "bytes": 423721,
+      "rights": "retrieved for source inspection; redistribution license not established; not embedded as chapter facsimile",
+      "independent_history_review": "pending"
+    }
+  ],
+  "acquisition_records": [
+    "ch19-downloads.json",
+    "ch19-zphys31-metadata.json",
+    "ch19-zphys43-metadata.json",
+    "ch19-zphys7-metadata.json",
+    "ch19-crossref.json",
+    "ch19-ug1926-original-metadata.json"
+  ],
+  "memory": "No relevant MEMORY.md hits; no memory-derived historical assertions"
+}

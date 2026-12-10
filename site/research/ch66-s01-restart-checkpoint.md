@@ -1,0 +1,11 @@
+# C66-S01 author checkpoint
+
+Ownership: supplement HTML and uniquely prefixed research/code/figure artifacts only. Author Terra; independent Luna review required. Full sources and reader checks not yet complete; no PASS.
+
+New source: Fox–Neuwirth, “The Braid Groups,” Mathematica Scandinavica 10 (1962), 119–126, DOI 10.7146/math.scand.a-10518. Official publisher PDF https://journals.msp.org/mscand/article/download/2675/2674/2706 retrieved HTTP 200; personally rendered and viewed printed pp.119–126. pp.119–120 describe their cell method and state its general proof briefly; pp.120–122 define ordered coordinate cells, quotient and collision locus; pp.122–126 derive braid generators, disjoint-pair and triple-coordinate relations. Do not claim the authors gave detailed proof of their general cell theorem: p.119 explicitly describes that as briefly communicated and planned for later publication. Publisher source PDF and rendered images are research evidence only, not embedded or republished to reader.
+
+Proposed modern proof route: finite arrangement of equalities x_i=x_j, y_i=y_j, collisions removed; quotient x-sorted strata by S_N. Generic loops cross codim-one x-tie strata; generic homotopies meet codim-two disjoint-pair or triple-x strata, and avoid all higher strata by relative PL perturbation. Disjoint crossings commute, triple crossings yield the braid relation, crossing a wall backwards gives inverse; impose each via explicit local 2D transverse disks. Need explicitly justify density/relative fixed-boundary perturbation with finite triangulation/vertex choices, completeness of local combinatorics, and how all six triple y-order cases give equivalent signed relations. Preserve these as unresolved until done and independently checked.
+
+Leinaas–Myrheim 1977 original pages: access denied, no alternative sought; metadata only. Wilczek PRL49 1982 original pp.957–959 previously personally inspected; p.958 charge-flux result, p.959 no full many-anyon construction. Wilczek PRL48 authorization restriction not bypassed. Review/source trail bounded to actual versions.
+
+C61 multi-leg ET: requested proof artifact from Luna39, awaiting candidate; independently assess actual graph/contact/LSZ before any gate change.

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 930" role="img" aria-labelledby="mtitle mdesc">
+<title id="mtitle">One-loop asymptotic freedom and running coupling, mobile layout</title>
+<desc id="mdesc">Stacked panels show the SU(3) gauge and fermion beta coefficient contributions, followed by an illustrative fixed-five-flavor running coupling.</desc>
+<style>text{font-family:system-ui,Segoe UI,Arial,sans-serif;fill:#17212b}.title{font-size:18px;font-weight:700}.ptitle{font-size:15px;font-weight:700}.tick{font-size:12px}.label{font-size:12px}.small{font-size:11px}</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="195" y="30" text-anchor="middle" class="title">Gauge antiscreening and running</text>
+<text x="20" y="66" class="ptitle">SU(3): beta0=11−2n_f/3</text>
+<line x1="70" y1="315.00" x2="360" y2="315.00" stroke="#d7dce2"/>
+<text x="58" y="320.00" text-anchor="end" class="tick">-12</text>
+<line x1="70" y1="260.00" x2="360" y2="260.00" stroke="#d7dce2"/>
+<text x="58" y="265.00" text-anchor="end" class="tick">-6</text>
+<line x1="70" y1="205.00" x2="360" y2="205.00" stroke="#d7dce2"/>
+<text x="58" y="210.00" text-anchor="end" class="tick">0</text>
+<line x1="70" y1="150.00" x2="360" y2="150.00" stroke="#d7dce2"/>
+<text x="58" y="155.00" text-anchor="end" class="tick">6</text>
+<line x1="70" y1="95.00" x2="360" y2="95.00" stroke="#d7dce2"/>
+<text x="58" y="100.00" text-anchor="end" class="tick">12</text>
+<line x1="70.00" y1="95" x2="70.00" y2="315" stroke="#d7dce2"/>
+<text x="70.00" y="342" text-anchor="middle" class="tick">0</text>
+<line x1="118.33" y1="95" x2="118.33" y2="315" stroke="#d7dce2"/>
+<text x="118.33" y="342" text-anchor="middle" class="tick">3</text>
+<line x1="166.67" y1="95" x2="166.67" y2="315" stroke="#d7dce2"/>
+<text x="166.67" y="342" text-anchor="middle" class="tick">6</text>
+<line x1="215.00" y1="95" x2="215.00" y2="315" stroke="#d7dce2"/>
+<text x="215.00" y="342" text-anchor="middle" class="tick">9</text>
+<line x1="263.33" y1="95" x2="263.33" y2="315" stroke="#d7dce2"/>
+<text x="263.33" y="342" text-anchor="middle" class="tick">12</text>
+<line x1="311.67" y1="95" x2="311.67" y2="315" stroke="#d7dce2"/>
+<text x="311.67" y="342" text-anchor="middle" class="tick">15</text>
+<line x1="360.00" y1="95" x2="360.00" y2="315" stroke="#d7dce2"/>
+<text x="360.00" y="342" text-anchor="middle" class="tick">18</text>
+<path d="M70,95V315H360" fill="none" stroke="#172b4d" stroke-width="2"/>
+<g>
+<polyline points="70.00,104.17 360.00,104.17" fill="none" stroke="#4477aa" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="70.00,205.00 360.00,315.00" fill="none" stroke="#cc6677" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="70.00,104.17 360.00,214.17" fill="none" stroke="#228833" stroke-width="3"/>
+<line x1="335.83" y1="95" x2="335.83" y2="315" stroke="#aa3377" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="70.00" cy="104.17" r="2.8" fill="#228833"/>
+<circle cx="86.11" cy="110.28" r="2.8" fill="#228833"/>
+<circle cx="102.22" cy="116.39" r="2.8" fill="#228833"/>
+<circle cx="118.33" cy="122.50" r="2.8" fill="#228833"/>
+<circle cx="134.44" cy="128.61" r="2.8" fill="#228833"/>
+<circle cx="150.56" cy="134.72" r="2.8" fill="#228833"/>
+<circle cx="166.67" cy="140.83" r="2.8" fill="#228833"/>
+<circle cx="182.78" cy="146.94" r="2.8" fill="#228833"/>
+<circle cx="198.89" cy="153.06" r="2.8" fill="#228833"/>
+<circle cx="215.00" cy="159.17" r="2.8" fill="#228833"/>
+<circle cx="231.11" cy="165.28" r="2.8" fill="#228833"/>
+<circle cx="247.22" cy="171.39" r="2.8" fill="#228833"/>
+<circle cx="263.33" cy="177.50" r="2.8" fill="#228833"/>
+<circle cx="279.44" cy="183.61" r="2.8" fill="#228833"/>
+<circle cx="295.56" cy="189.72" r="2.8" fill="#228833"/>
+<circle cx="311.67" cy="195.83" r="2.8" fill="#228833"/>
+<circle cx="327.78" cy="201.94" r="2.8" fill="#228833"/>
+<circle cx="343.89" cy="208.06" r="2.8" fill="#228833"/>
+<circle cx="360.00" cy="214.17" r="2.8" fill="#228833"/>
+<circle cx="335.83" cy="205.00" r="4.3" fill="#aa3377"/>
+</g>
+<text x="215.0" y="362" text-anchor="middle" class="label">n_f (massless Dirac flavors)</text>
+<text x="22" y="205.0" transform="rotate(-90 22 205.0)" text-anchor="middle" class="label">beta0</text>
+<text x="360" y="88" text-anchor="end" class="small">zero at n_f=16.5</text>
+<line x1="28" y1="392" x2="48" y2="392" stroke="#4477aa" stroke-width="3" stroke-dasharray="6 4"/><text x="54" y="396" class="small">gauge +11</text>
+<line x1="160" y1="392" x2="180" y2="392" stroke="#cc6677" stroke-width="3" stroke-dasharray="6 4"/><text x="186" y="396" class="small">fermions −2n_f/3</text>
+<line x1="28" y1="416" x2="48" y2="416" stroke="#228833" stroke-width="3"/><text x="54" y="420" class="small">total 11−2n_f/3</text>
+<text x="20" y="475" class="ptitle">Fixed n_f=5: illustrative running</text>
+<text x="20" y="497" class="small">mu0=10 GeV, alpha_s(mu0)=0.18; no threshold matching</text>
+<line x1="70" y1="740.00" x2="360" y2="740.00" stroke="#d7dce2"/>
+<text x="58" y="745.00" text-anchor="end" class="tick">0.00</text>
+<line x1="70" y1="685.00" x2="360" y2="685.00" stroke="#d7dce2"/>
+<text x="58" y="690.00" text-anchor="end" class="tick">0.05</text>
+<line x1="70" y1="630.00" x2="360" y2="630.00" stroke="#d7dce2"/>
+<text x="58" y="635.00" text-anchor="end" class="tick">0.10</text>
+<line x1="70" y1="575.00" x2="360" y2="575.00" stroke="#d7dce2"/>
+<text x="58" y="580.00" text-anchor="end" class="tick">0.15</text>
+<line x1="70" y1="520.00" x2="360" y2="520.00" stroke="#d7dce2"/>
+<text x="58" y="525.00" text-anchor="end" class="tick">0.20</text>
+<line x1="70.00" y1="520" x2="70.00" y2="740" stroke="#d7dce2"/>
+<text x="70.00" y="767" text-anchor="middle" class="tick">1</text>
+<line x1="102.22" y1="520" x2="102.22" y2="740" stroke="#d7dce2"/>
+<text x="102.22" y="767" text-anchor="middle" class="tick">2</text>
+<line x1="198.89" y1="520" x2="198.89" y2="740" stroke="#d7dce2"/>
+<text x="198.89" y="767" text-anchor="middle" class="tick">5</text>
+<line x1="360.00" y1="520" x2="360.00" y2="740" stroke="#d7dce2"/>
+<text x="360.00" y="767" text-anchor="middle" class="tick">10</text>
+<path d="M70,520V740H360" fill="none" stroke="#172b4d" stroke-width="2"/>
+<polyline points="70.00,542.00 72.90,545.68 75.80,548.95 78.70,551.88 81.60,554.53 84.50,556.94 87.40,559.15 90.30,561.19 93.20,563.07 96.10,564.83 99.00,566.46 101.90,568.00 104.80,569.44 107.70,570.79 110.60,572.07 113.50,573.29 116.40,574.44 119.30,575.53 122.20,576.57 125.10,577.57 128.00,578.52 130.90,579.43 133.80,580.30 136.70,581.14 139.60,581.94 142.50,582.72 145.40,583.46 148.30,584.18 151.20,584.88 154.10,585.55 157.00,586.20 159.90,586.82 162.80,587.43 165.70,588.02 168.60,588.59 171.50,589.15 174.40,589.69 177.30,590.21 180.20,590.72 183.10,591.22 186.00,591.70 188.90,592.18 191.80,592.64 194.70,593.08 197.60,593.52 200.50,593.95 203.40,594.36 206.30,594.77 209.20,595.17 212.10,595.56 215.00,595.94 217.90,596.31 220.80,596.68 223.70,597.03 226.60,597.38 229.50,597.73 232.40,598.06 235.30,598.39 238.20,598.72 241.10,599.03 244.00,599.35 246.90,599.65 249.80,599.95 252.70,600.25 255.60,600.54 258.50,600.82 261.40,601.10 264.30,601.38 267.20,601.65 270.10,601.91 273.00,602.18 275.90,602.43 278.80,602.69 281.70,602.94 284.60,603.18 287.50,603.42 290.40,603.66 293.30,603.90 296.20,604.13 299.10,604.36 302.00,604.58 304.90,604.80 307.80,605.02 310.70,605.24 313.60,605.45 316.50,605.66 319.40,605.87 322.30,606.07 325.20,606.27 328.10,606.47 331.00,606.67 333.90,606.86 336.80,607.05 339.70,607.24 342.60,607.43 345.50,607.61 348.40,607.79 351.30,607.97 354.20,608.15 357.10,608.33 360.00,608.50" fill="none" stroke="#4477aa" stroke-width="3"/>
+<circle cx="70.00" cy="542.00" r="4" fill="#4477aa"/>
+<circle cx="360.00" cy="608.50" r="4" fill="#4477aa"/>
+<text x="215.0" y="787" text-anchor="middle" class="label">Q/mu0 (dimensionless)</text>
+<text x="22" y="630.0" transform="rotate(-90 22 630.0)" text-anchor="middle" class="label">alpha_s(Q)</text>
+<text x="20" y="840" class="small">One-loop illustration, not experimental data.</text>
+<text x="20" y="860" class="small">Fixed active-flavor count; threshold matching omitted.</text>
+</svg>

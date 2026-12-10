@@ -1,0 +1,114 @@
+{
+  "portrait": "Abdus Salam",
+  "edges": [
+    {
+      "from": "Abdus Salam",
+      "to": "Choudhary Muhammad Hussain",
+      "kind": "parent-child",
+      "direction": "father; teacher/education official",
+      "sources": [
+        "s-kibble",
+        "s-ictp-essay"
+      ],
+      "basis": "Kibble memoir and Salam's edited retrospective."
+    },
+    {
+      "from": "Abdus Salam",
+      "to": "Amtul Hafeez Begum",
+      "kind": "spouses",
+      "direction": "married in 1949; four children reported by Kibble",
+      "sources": [
+        "s-kibble"
+      ],
+      "basis": "Colleague-authored memoir; family details attributed to it."
+    },
+    {
+      "from": "Abdus Salam",
+      "to": "Louise Johnson",
+      "kind": "spouses and scientific colleagues",
+      "direction": "married in London in 1968; molecular biophysicist",
+      "sources": [
+        "s-kibble",
+        "s-english-heritage"
+      ],
+      "basis": "Kibble and later English Heritage account; no private correspondence consulted."
+    },
+    {
+      "from": "Abdus Salam",
+      "to": "six children",
+      "kind": "parent-child",
+      "direction": "four with Amtul Hafeez Begum, two with Louise Johnson",
+      "sources": [
+        "s-kibble",
+        "s-english-heritage"
+      ],
+      "basis": "Family structure supported by scholarly memoir and later institutional account; no private records used."
+    },
+    {
+      "from": "Abdus Salam",
+      "to": "Nicholas Kemmer",
+      "kind": "mentor",
+      "direction": "directed him toward theoretical field-theory problems",
+      "sources": [
+        "s-kibble"
+      ],
+      "basis": "Kibble's memoir."
+    },
+    {
+      "from": "Abdus Salam",
+      "to": "Paul Matthews",
+      "kind": "collaborator/colleague",
+      "direction": "research collaborators, Cambridge and later Imperial group",
+      "sources": [
+        "s-kibble",
+        "s-scalar"
+      ],
+      "basis": "Scholarly memoir and publication record; only cited paper metadata inspected."
+    },
+    {
+      "from": "Abdus Salam",
+      "to": "John C. Ward",
+      "kind": "coauthor/collaborator",
+      "direction": "coauthored work on electromagnetic and weak interactions",
+      "sources": [
+        "s-salam-ward-1959",
+        "s-salam-ward-1964",
+        "s-kibble"
+      ],
+      "basis": "Byline metadata and Kibble; no friendship/mentorship inferred from coauthorship."
+    },
+    {
+      "from": "Abdus Salam",
+      "to": "Paulo Budinich",
+      "kind": "institution-building collaborator",
+      "direction": "worked together on the creation of ICTP",
+      "sources": [
+        "s-kibble",
+        "s-ictp-history"
+      ],
+      "basis": "Institutional and colleague history; no undocumented private relationship claimed."
+    },
+    {
+      "from": "Abdus Salam",
+      "to": "Tom W. B. Kibble",
+      "kind": "colleague and biographer",
+      "direction": "Kibble joined Salam's Imperial group and wrote later memoir",
+      "sources": [
+        "s-kibble"
+      ],
+      "basis": "Kibble's own account."
+    },
+    {
+      "from": "Abdus Salam",
+      "to": "Sheldon Glashow and Steven Weinberg",
+      "kind": "independent and convergent electroweak contributors",
+      "direction": "shared 1979 Nobel award; no single joint paper implied",
+      "sources": [
+        "s-nobel-award",
+        "s-salam-lecture",
+        "s-weinberg-1967"
+      ],
+      "basis": "Official award, participant retrospective, and Weinberg article bibliographic/page-scan evidence."
+    }
+  ]
+}

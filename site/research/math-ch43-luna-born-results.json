@@ -1,0 +1,62 @@
+{
+  "scope": "independent finite checks; analytic endpoint/matching proof reviewed separately",
+  "four_original_paths": {
+    "cases": 300,
+    "max_abs_scaled_difference": 6.5052130349130266e-18,
+    "all_pass": true
+  },
+  "phase_space_crosswalk": {
+    "box_equals_covariant": true,
+    "transverse_jacobian_factor": true
+  },
+  "exact_coulomb_angular_integral": {
+    "cases": 100,
+    "max_relative_error": "1.09010722248361e-14",
+    "all_pass": true
+  },
+  "matched_moments": {
+    "int_X": "1/6",
+    "int_X_log_X": "-5/18",
+    "radial_trace": "2/3",
+    "radial_log": "13/18",
+    "all_pass": true
+  },
+  "cutoff_powers": {
+    "30": {
+      "kappa_max": 1.6937398569067421e-15,
+      "error_terms": [
+        7.579674604760541e-08,
+        1.915048903801729e-16,
+        6.383496346005763e-18,
+        0.03333333333333333,
+        5.433577014397723e-06,
+        1.881676423158921e-18
+      ]
+    },
+    "100": {
+      "kappa_max": 1e-20,
+      "error_terms": [
+        3.720075976020836e-36,
+        1.3838965267367376e-73,
+        1.3838965267367376e-75,
+        0.01,
+        5.605170185988092e-08,
+        1e-24
+      ]
+    }
+  },
+  "eq56_literal_normalization": {
+    "source_prefactor_after_natural_units": "e_G^2/(8*pi^3)",
+    "specified_box_prefactor": "e_G^4/(16*pi^3)",
+    "source_to_box_formal_ratio": "2/e_G^2",
+    "interpretation": "conditional comparison only; no source error cause inferred"
+  },
+  "chapter_html_sha256": "77a5ce4acd0e9fb18e2f29df1b8fef44ec1c26438dc92ee41cbb4b88d69bbdbe",
+  "source_p729_image_sha256": "3693860f1f379782a855fdf5facc1d9c75e7d218464fb66f2fe7a937ea343e89",
+  "source_p730_image_sha256": "4aebcadc1ac4313f40183e050b44385b2d2506cb00ced1556229ea2ed7265eaf",
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.2.6",
+  "sympy": "1.14.0",
+  "scipy": "1.16.0",
+  "platform": "Windows-11-10.0.26300-SP0"
+}

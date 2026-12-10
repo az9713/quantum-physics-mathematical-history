@@ -1,0 +1,153 @@
+{
+  "subject": "Marcel (Marcel Hans) Grossmann",
+  "claims": [
+    {
+      "id": "MG01",
+      "claim": "Born Budapest 9 April 1878; died Zurich 7 September 1936; family names and status summarized from Swiss/German biographical references.",
+      "sources": [
+        "s-hls",
+        "s-ndb"
+      ],
+      "evidence": "full entry text",
+      "status": "bounded-reference-supported",
+      "limit": "No civil registry records were consulted; HLS and NDB differ in the form of the mother's name."
+    },
+    {
+      "id": "MG02",
+      "claim": "Family moved from Budapest to Basel; secondary schooling Basel 1893–96; entered Zurich Polytechnic in 1896 with Einstein and Marić in the same section.",
+      "sources": [
+        "s-hls",
+        "s-sauer"
+      ],
+      "evidence": "full HLS text; Sauer's full article including cited matriculation reconstruction",
+      "status": "source-supported-with-scope",
+      "limit": "No original matriculation files or private student correspondence inspected for this portrait."
+    },
+    {
+      "id": "MG03",
+      "claim": "Diploma 1900; assistant to Wilhelm Fiedler; taught in Frauenfeld/Basel; Zurich doctorate 1902; ETH professorship from 1907.",
+      "sources": [
+        "s-hls",
+        "s-ndb",
+        "s-sauer"
+      ],
+      "evidence": "full HLS/NDB entries and Sauer biography",
+      "status": "bounded-reference-supported",
+      "limit": "Original personnel and degree records not directly inspected."
+    },
+    {
+      "id": "MG04",
+      "claim": "ETH catalogue lists Grossmann's worked lecture notebooks, own geometry notes, reports, credentials, and correspondence; Sauer reports Einstein borrowed notes for exam preparation.",
+      "sources": [
+        "s-eth-fonds",
+        "s-sauer"
+      ],
+      "evidence": "ETH fonds metadata and full Sauer text",
+      "status": "catalogue-plus-secondary",
+      "limit": "Underlying notebooks and correspondence were not read; catalogue presence is not content inspection."
+    },
+    {
+      "id": "MG05",
+      "claim": "14 April 1901 Einstein letter thanks Grossmann and asks him to thank Jules for his recommendation; recommendation was Jules's, not Marcel's.",
+      "sources": [
+        "s-cpae-correspondence",
+        "s-sauer"
+      ],
+      "evidence": "scholarly correspondence-edition identification and Sauer's account/footnotes",
+      "status": "published-primary-via-edition",
+      "limit": "Handwritten letter image not inspected; exact wording is mediated by the published edition."
+    },
+    {
+      "id": "MG06",
+      "claim": "Einstein dedicated his 1905 doctoral thesis to Grossmann, sought his 1908 advice, and Grossmann participated in the institutional process returning Einstein to ETH.",
+      "sources": [
+        "s-sauer",
+        "s-cpae-biblio"
+      ],
+      "evidence": "Sauer's full article and its correspondence citations; CPAE bibliography metadata",
+      "status": "scholarly-reconstruction",
+      "limit": "Underlying dedication and letters not independently inspected; formal appointment belonged to ETH bodies."
+    },
+    {
+      "id": "MG07",
+      "claim": "1913 Entwurf title page and part openings assign physical part to Einstein and mathematical part to Grossmann.",
+      "sources": [
+        "s-entwurf"
+      ],
+      "evidence": "visual inspection of title page, printed p.3, printed p.23",
+      "status": "direct-primary-page-inspection",
+      "limit": "Only selected pages visually inspected; does not settle all questions about intellectual input or private discussion."
+    },
+    {
+      "id": "MG08",
+      "claim": "1913 offprint / volume citation and distinct 1914 covariance paper publication trail.",
+      "sources": [
+        "s-entwurf",
+        "s-cpae-biblio",
+        "s-sauer",
+        "s-1914"
+      ],
+      "evidence": "offprint title-page inspection; bibliographic entries; Sauer's full publication history",
+      "status": "mixed-page-and-metadata",
+      "limit": "1914 article page images not inspected. Volume year and issue appearance date are explicitly distinguished."
+    },
+    {
+      "id": "MG09",
+      "claim": "Entwurf is a historically important provisional gravity theory but not Einstein's final 1915 generally covariant theory; authorship roles are not reduced to a savior/assistant narrative.",
+      "sources": [
+        "s-entwurf",
+        "s-sauer"
+      ],
+      "evidence": "primary authorship pages and modern scholarly history",
+      "status": "bounded-historical-interpretation",
+      "limit": "Portrait does not present a technical reconstruction or resolve all scholarly interpretations of collaboration."
+    },
+    {
+      "id": "MG10",
+      "claim": "Grossmann worked on geometry education and textbooks, co-founded Swiss Mathematical Society in 1910, president 1916–17, and supported a science-based school route.",
+      "sources": [
+        "s-hls",
+        "s-ndb",
+        "s-sauer"
+      ],
+      "evidence": "full reference entries and Sauer's review of publications/public arguments",
+      "status": "reference-and-secondary-supported",
+      "limit": "No complete publication corpus audit or all original pedagogical texts inspected."
+    },
+    {
+      "id": "MG11",
+      "claim": "Grossmann participated in Swiss national-unity/public activity and helped found/edit Neue Schweizer Zeitung from 1918.",
+      "sources": [
+        "s-hls",
+        "s-sauer"
+      ],
+      "evidence": "HLS entry and Sauer's full account with cited newspaper records",
+      "status": "reference-and-secondary-supported",
+      "limit": "No full newspaper run or private political papers examined."
+    },
+    {
+      "id": "MG12",
+      "claim": "Married Anna Keller in 1903; son and daughter, identified by Sauer as Marcel Hans and Elsbeth with birth years 1904 and 1909.",
+      "sources": [
+        "s-hls",
+        "s-ndb",
+        "s-sauer"
+      ],
+      "evidence": "reference entries and Sauer's account",
+      "status": "bounded-reference-supported",
+      "limit": "No family correspondence, diaries, or civil records examined."
+    },
+    {
+      "id": "MG13",
+      "claim": "Einstein reported neurological symptoms in 1925; Zangger later offered a multiple-sclerosis opinion; ETH leaves and retirement in 1927 are reported by Sauer.",
+      "sources": [
+        "s-sauer",
+        "s-hls",
+        "s-ndb"
+      ],
+      "evidence": "Sauer's cited correspondence and ETH administrative archival references, cross-checked against reference dates",
+      "status": "carefully-attributed-secondary-and-record-citation",
+      "limit": "No medical records or underlying ETH decision images inspected; diagnosis is not independently asserted."
+    }
+  ]
+}

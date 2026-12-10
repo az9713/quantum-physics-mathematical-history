@@ -1,0 +1,61 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.2.6",
+    "scipy": "1.16.0"
+  },
+  "units": "dimensionless, hbar=1",
+  "tolerance": "quadrature epsabs/epsrel=3e-10",
+  "conditional_checks": [
+    {
+      "outcome": -1.2,
+      "density": 0.1387587646461778,
+      "mean": -0.8907175825476351,
+      "variance": 0.23389482819835097,
+      "momentum_mean": 0.31331018975107516,
+      "momentum_variance": 1.1063806990290068,
+      "rank_one_projection_probability": 0.645794503133704,
+      "max_moment_residual": 1.237633077038603e-16
+    },
+    {
+      "outcome": 0.1,
+      "density": 0.31611394451477137,
+      "mean": 0.15799045327231845,
+      "variance": 0.23389482819835097,
+      "momentum_mean": 0.7899956605783266,
+      "momentum_variance": 1.1063806990290068,
+      "rank_one_projection_probability": 0.7782233135234711,
+      "max_moment_residual": 1.5765166949677223e-13
+    },
+    {
+      "outcome": 1.4,
+      "density": 0.23340086662277942,
+      "mean": 1.2066984890922718,
+      "variance": 0.23389482819835097,
+      "momentum_mean": 1.2666811314055781,
+      "momentum_variance": 1.1063806990290068,
+      "rank_one_projection_probability": 0.2577583332173897,
+      "max_moment_residual": 2.3592239273284576e-16
+    }
+  ],
+  "joint_projection": {
+    "q_route": 0.4076201448858633,
+    "m_route": 0.4076201448858632,
+    "absolute_residual": 1.1102230246251565e-16
+  },
+  "non_schwartz_shear": {
+    "norm": 1.0000000000000002,
+    "x_second_moment": 1.0000000000000002,
+    "p_second_moment": 0.5000000000000001,
+    "B_second_moment": 1.1400000000000001,
+    "max_derivative_residual": 6.912220929388409e-11
+  },
+  "kennard_reconstruction": {
+    "q_i": 1.6,
+    "phase_beta": 0.3,
+    "mean_p_after_conjugation": 0.7,
+    "r_after_conjugation": -1.536,
+    "width_product_squared": 3.359296,
+    "formula": 3.3592960000000005
+  }
+}

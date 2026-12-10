@@ -1,0 +1,64 @@
+{
+  "source_equations": "Planck, Zur Hypothese der Quantenemission (1911), printed pp.724-725, equations (2)-(4) and original schematic; all nine paper page images inspected",
+  "status": "new explanatory schematic, not source facsimile or data plot",
+  "model": "U=n epsilon+p; constant positive absorption drift; emission may occur only at thresholds n epsilon and removes the oscillator full current energy to U=0",
+  "trajectory_points_dimensionless": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      6,
+      2
+    ]
+  ],
+  "event_thresholds_n": [
+    2,
+    2
+  ],
+  "non_events_n": [
+    1,
+    1,
+    1
+  ],
+  "axes": {
+    "horizontal": "t divided by time epsilon/v",
+    "vertical": "U/epsilon"
+  },
+  "parameters": {
+    "epsilon": "positive energy unit; scaled to 1",
+    "v": "positive absorption rate; time scaled by epsilon/v"
+  },
+  "generator": "corpus-planck-luna-1911-model-figure.py",
+  "output": "corpus-planck-luna-1911-emission-model.svg",
+  "output_sha256": "f44052848131167cbe2c434211d15fe0a0c4382f04b80f5ffdd529b24885703a",
+  "python": "3.13.5"
+}

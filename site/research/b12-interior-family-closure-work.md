@@ -1,0 +1,11 @@
+# Interior family closure at the maximal non-aligned edge (working proof)
+
+Use the ordered graph and family S of `b12-quotient-family-closure-work.md`, with the same prefix-union and intersection closure hypotheses. A disk means a loop-bearing 1PI bridge block of a prefix. Let τ be the largest edge index occurring in any non-disk member of S, and let s∈S be a non-disk member containing τ. Then s⊂P_τ. Define the interior family `S_in={u∈S: u⊊s, τ∉u}`, with the edge order induced from G.
+
+The family of s's proper members eligible under the minimax partition—those not containing τ or those that are disks—is exactly S_in. Indeed if a disk u contains τ, it is a block of some P_l with l≥τ. Because s⊂P_τ⊂P_l and s is connected and bridgeless, every edge of s belongs to one block of P_l. The common edge τ forces that block to be u; hence s⊆u, so u cannot be a proper subset of s. The reverse inclusion is immediate.
+
+For prefix-union closure, choose u₁,…,u_n∈S_in and an induced interior prefix `s∩P_j`. Put `W=∪u_i∪(s∩P_j)` and let K be maximal 1PI in W. If j≥τ then s⊆P_j, W=s and K=s. If j<τ, put `W₀=∪u_i∪P_j`. This set omits τ, so it is not Λ. Extend K to a maximal 1PI set A in W₀; original prefix-union closure gives A∈S. Because K is maximal in W, it is also maximal 1PI in A∩s, so the original intersection closure applied to A,s∈S gives K∈S. Moreover τ∉W, so K avoids τ and is a proper subset of s. Hence K∈S_in. Thus every maximal interior 1PI part of a union with an induced prefix belongs to `S_in∪{s}`.
+
+For intersection closure, if u₁,u₂∈S_in then every maximal 1PI part of u₁∩u₂ lies in S by the original closure, is properly contained in s, and avoids τ; hence it lies in S_in. This proves the two set-family closure properties for the internal graph. It also shows τ is absent from its family, a strict reduction of the maximally indexed non-disk obstruction in the minimax scheme.
+
+The proof expands the internal closure argument on visually inspected Volkov 2023 slide 152. It is purely graph/set combinatorics. The forest-operator factorization, the external quotient case, the precise induction measure in every branch, Taylor coefficient estimates and common-routing claims require separate proof.

@@ -1,0 +1,3 @@
+# C61: targeted independent source check of BRS 1974 proceedings reproduction
+
+Reviewed `book/research/ch61-brs1974-full-read.md`, SHA-256 `5a93854d6d7e6a4d38b47d29ebbd47647c9f78534cfde42280eef43592c28103`. I personally inspected printed pp.245, 272 and 273 in the identified local proceedings reproduction. The all-orders program is described for the Abelian model on p.245; p.272 explicitly defers more refined non-Abelian treatment; Appendix I on p.273 identifies itself as classical and shows the extra term and transformation. The report does not confuse this reproduction with later journal pagination or claim that it completes C61's non-Abelian all-orders proof. The full 54-page image collation is author-reported, not independently repeated by this reviewer.

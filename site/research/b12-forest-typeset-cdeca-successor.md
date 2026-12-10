@@ -1,0 +1,7 @@
+# B12 proof companion: expanded typesetting
+
+The predecessor `f58a3ea218501dc78192c98ad01c56c546ae7e2853831b163e93623839c2bc30` is preserved as `b12-forest-proof-freeze-f58a3ea2.html`. The current live/snapshot `b12-forest-proof-freeze-cdeca895.html` has SHA-256 `cdeca89533685a833c6390754c8a4e9cd6f00c1af2a1e2c67b09e5ea1ff3acb6`. Main B12 remains SHA `146601d12d082f1e34a61c3a5cc7783238dc7329afcf661827d6d43ceeadc318`.
+
+This successor renders additional explicitly mapped key graph, Gaussian, converter, Taylor and scale-transfer expressions as LaTeX, and typesets the frequently used interior/exterior cycle-set names in prose. The proof, theorem hypotheses and source boundaries are unchanged. `book/code/b12-forest-math-map.py` is the reviewable exact plaintext-to-TeX map; the generator, per-expression count and indexed-atom inventory are `book/code/b12-build-forest-proof.py`, `b12-forest-proof-math-map.json` and `b12-forest-proof-math-atoms.json`. Prior source component hashes remain in `b12-forest-proof-inputs.json`. Independent review must check the rendered mathematics against those sources, not infer correctness from successful rendering.
+
+Author Chromium 159: 1440/390 outer widths, links/IDs and page/MathJax error checks pass; 507 companion MathJax containers. The 41-page A4 export has minimum word margins 28.21 pt horizontal, 34.58 top, 38.72 bottom; focused desktop/mobile sections and the typeset print contact were inspected. Main B12 retains 403 formulas and 15 print pages. Independent transcription and reader/print binding is requested.

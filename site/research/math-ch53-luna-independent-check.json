@@ -1,0 +1,31 @@
+{
+  "chapter_sha256": "17a41fa8a704a38cd52a993691b16e77e237ec8ef20085f1cce53ea1c5c23ae8",
+  "checks": {
+    "O_n_classical_hessian": "diag(2 lambda v^2, 0, ..., 0)",
+    "antisymmetric_generator": "T^T=-T; T eta is the projection of u orthogonal to eta",
+    "massless_gaussian_norm": "1",
+    "massless_gaussian_f0": "sqrt(2)/(2*sqrt(pi)*epsilon)",
+    "finite_periodic_one_magnon_spectra": [
+      {
+        "N": 3,
+        "max_eigenvalue_error": 8.881784197001252e-16
+      },
+      {
+        "N": 4,
+        "max_eigenvalue_error": 4.440892098500626e-16
+      },
+      {
+        "N": 7,
+        "max_eigenvalue_error": 1.3322676295501878e-15
+      },
+      {
+        "N": 12,
+        "max_eigenvalue_error": 1.7763568394002505e-15
+      }
+    ],
+    "all_real_x_quadratic_dispersion_remainder": "abs(1-cos(x)-x^2/2) <= abs(x)^4/24",
+    "one_real_scalar_source_fragment": "critical equation and minimum curvature match",
+    "explicit_breaking_current_divergence": "-epsilon*phi2"
+  },
+  "scope": "independent algebraic/numerical spot checks; not a proof of the orbit-disintegration theorem or of the inaccessible 1961 paper"
+}

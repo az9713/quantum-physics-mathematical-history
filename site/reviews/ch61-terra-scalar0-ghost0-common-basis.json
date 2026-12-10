@@ -1,0 +1,14 @@
+{
+  "schema": "sorted even/odd jets; jet=[species, component tuple, sorted derivative tuple]; rational coefficient",
+  "basis_polynomials": [
+    [
+      {
+        "even_jets": [],
+        "odd_jets": [],
+        "coefficient": "1"
+      }
+    ]
+  ],
+  "exact_basis_rank": 1,
+  "component_keys": 1
+}

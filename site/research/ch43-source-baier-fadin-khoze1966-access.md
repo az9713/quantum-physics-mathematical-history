@@ -1,0 +1,5 @@
+# Baier–Fadin–Khoze 1966 source-access record
+
+V. N. Baier, V. S. Fadin and V. A. Khoze, “Electromagnetic Pair Production,” *Soviet Physics JETP* 23 (1966), starting p. 104, original Russian article *Zh. Eksp. Teor. Fiz.* 50, 156–168 (January 1966), submitted 9 July 1965. Public English translated source: https://jetp.ras.ru/cgi-bin/dn/e_023_01_0104.pdf . Access 2026-12-09 through web indexed, page-delimited PDF text; local Windows request failed DNS and screenshot endpoint was unavailable. The original page images were NOT inspected and no local PDF/hash exists.
+
+Indexed p.107 text explicitly gives (2.22) fermion αr₀²[(28/9)ln(2x₁/(mμ))−218/27], and (2.23) scalar αr₀²[(4/9)ln(2x₁/(mμ))−26/27], and says the target-rest results agree with pair creation in a Coulomb field. Definitions, precise limiting orders, scalar multiplicity and source normalization require original-page verification and independent audit before concluding equivalence with PW1934. PW1934 p729–730 prints scalar coefficients four times those and same quoted fermion coefficients; chapter describes comparison conditionally, does not present 1934 4/7 as established physical ratio.

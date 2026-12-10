@@ -1,0 +1,12 @@
+{
+  "input": "(x^2+y^2+z^2)^2",
+  "literal": "p-r^2 Delta p/16",
+  "literal_result": "-x**4/4 - x**2*y**2/2 - x**2*z**2/2 - y**4/4 - y**2*z**2/2 - z**4/4",
+  "literal_trace": "-5*x**2 - 5*y**2 - 5*z**2",
+  "stf_result": "0",
+  "harmonic_input_check": "(x+i y)^4 is harmonic and unchanged by the single-trace map",
+  "assumption": "literal symmetrized expression on unrestricted rank-four tensors; p=r^4 lies outside Fierz physical STF domain, so this does not refute his restricted construction; full kernel review pending",
+  "sympy": "1.14.0",
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0"
+}

@@ -1,0 +1,162 @@
+{
+  "status": "executed_author_calculation_independent_review_pending",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.2.6",
+    "scipy": "1.16.0",
+    "matplotlib": "3.9.3",
+    "mpmath": "1.3.0"
+  },
+  "units": "Explicit dimensionless variables; physical conversions in captions",
+  "figures": [
+    {
+      "id": "13.1",
+      "file": "workspace\\book\\figures\\ch13-oscillator-tails.svg",
+      "model": "Normalized Hermite modes n=0,1,2",
+      "variables": "xi=x/ell; ell=sqrt(hbar/(m*omega)); plotted density=ell*abs(u)^2",
+      "turning_points": [
+        1.0,
+        1.7320508075688772,
+        2.23606797749979
+      ],
+      "exterior_weights": [
+        0.15729920705028505,
+        0.1116102250947126,
+        0.09506943488572629
+      ],
+      "checks": "infinite-domain quadrature normalization and tails"
+    },
+    {
+      "id": "13.2",
+      "file": "workspace\\book\\figures\\ch13-box-current.svg",
+      "model": "Equal normalized amplitudes in Dirichlet modes n=1,2",
+      "variables": "xi=x/L; tau=E1*t/hbar; R=L*abs(psi)^2; J=hbar*j/E1",
+      "integration_points": 4001,
+      "times": [
+        0,
+        0.5235987755982988,
+        1.0471975511965976
+      ],
+      "norms": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "left_weights": [
+        0.9244131815784064,
+        0.5,
+        0.07558681842159358
+      ],
+      "left_weights_exact": [
+        0.9244131815783876,
+        0.5,
+        0.07558681842161241
+      ],
+      "max_midpoint_flux": 1.2732395447351628,
+      "checks": "norm, left integral, wall flux, exact midpoint flux"
+    },
+    {
+      "id": "13.3",
+      "file": "workspace\\book\\figures\\ch13-perturbation.svg",
+      "model": "Dirichlet box plus epsilon W0 cos(2 pi x/L)",
+      "variables": "dimensionless g=epsilon*W0/E1; energies divided by E1",
+      "N_plot": 18,
+      "g_range": [
+        -0.3,
+        0.3
+      ],
+      "points": 121,
+      "high_precision_decimal_digits": 70,
+      "high_precision_checks": [
+        {
+          "g": "-0.3",
+          "N": 12,
+          "mu": "1.147134459650066724403430962487755378751479235866174473270896282417035",
+          "full_residual_squared": "1.762925912220866120943745447662036949161562243594670714391995641280561e-26",
+          "residual_lower_bound_width": "1.020291145955623548217367068876321153065362522993845945404529751706326e-26",
+          "perturbation_error": "0.00005304034993327559656903751224462124852076413382552672910371758296467136",
+          "universal_error_bound": "0.015"
+        },
+        {
+          "g": "-0.1",
+          "N": 12,
+          "mu": "1.04968554290054025536718181399095739201072241935769211402560397912759",
+          "full_residual_squared": "3.184343107775694624485709683695015333063670634892892805823165966657312e-32",
+          "residual_lower_bound_width": "1.744544944237069958095125449022526657919709798776317327044925329016772e-32",
+          "perturbation_error": "0.000001957099459744632818186009042607989277580642307885974396020872410071453",
+          "universal_error_bound": "0.0005555555555555555555555555555555555555555555555555555555555555555555556"
+        },
+        {
+          "g": "0.1",
+          "N": 12,
+          "mu": "0.9496894489640348414735905261086417088554787948308712788067032043174568",
+          "full_residual_squared": "3.054397268666080043358499275814634536892841853298178524322916465796937e-32",
+          "residual_lower_bound_width": "1.58644394641819180231163982769762585480524053516848258541046668947715e-32",
+          "perturbation_error": "0.000001948964034841473590526108641708855478794830871278806703204317456775351",
+          "universal_error_bound": "0.0005555555555555555555555555555555555555555555555555555555555555555555556"
+        },
+        {
+          "g": "0.3",
+          "N": 12,
+          "mu": "0.8472398830616094845456230007777679798499442650481317277982226455140769",
+          "full_residual_squared": "1.555899460759645943742879814165316029452517772018613155530231277195372e-26",
+          "residual_lower_bound_width": "7.672995675192673071939215606660189802243217734041351649117644464803767e-27",
+          "perturbation_error": "0.0000523830616094845456230007777679798499442650481317277982226455140769228",
+          "universal_error_bound": "0.015"
+        }
+      ],
+      "qualification": "Residual theorem exact; evaluations are floating point, not outward-rounded intervals"
+    },
+    {
+      "id": "13.4",
+      "file": "workspace\\book\\figures\\ch13-pulse.svg",
+      "model": "Real cosine field, dipole coupling in Dirichlet interval",
+      "variables": "Omega*=hbar*Omega/E1; tau=E1*t/hbar; g=epsilon*q*E0*L/E1",
+      "pulse_tau": 12.0,
+      "g": 0.01,
+      "r": 0.06,
+      "norm_remainder_bound": 0.0018365465453596339,
+      "points": 1201,
+      "finite_basis_checks": [
+        {
+          "omega_star": 2.5,
+          "P2_N12": 4.169834416970266e-07,
+          "P2_N24": 4.1698344170299426e-07,
+          "P2_first_order": 4.1705963096248665e-07,
+          "N12_N24_weight_difference": 5.967664750761766e-18,
+          "amplitude_difference": 6.711298818902751e-08,
+          "rhs_evaluations": [
+            7010,
+            17030
+          ]
+        },
+        {
+          "omega_star": 3.0,
+          "P2_N12": 0.00011771159015328461,
+          "P2_N24": 0.00011771159015330352,
+          "P2_first_order": 0.00011771626001954754,
+          "N12_N24_weight_difference": 1.8905775382715984e-17,
+          "amplitude_difference": 2.1691749013228954e-07,
+          "rhs_evaluations": [
+            7046,
+            17066
+          ]
+        },
+        {
+          "omega_star": 3.5,
+          "P2_N12": 2.211039317670226e-07,
+          "P2_N24": 2.2110393176279902e-07,
+          "P2_first_order": 2.2117143809098573e-07,
+          "N12_N24_weight_difference": 4.2235709728059585e-18,
+          "amplitude_difference": 8.201880655184611e-08,
+          "rhs_evaluations": [
+            7058,
+            17090
+          ]
+        }
+      ],
+      "qualification": "Shaded error bound pertains to the full bounded model; finite-basis dots are numerical cross-checks, not exact full-system solutions"
+    }
+  ],
+  "finite_commutator_max_error": 1.7763568394002505e-15
+}

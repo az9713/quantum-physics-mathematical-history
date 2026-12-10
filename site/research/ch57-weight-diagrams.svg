@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1120" viewBox="0 0 1000 1120">
+<rect width="100%" height="100%" fill="#101820"/>
+<style>text{font-family:Arial,sans-serif;fill:#f5f1e8}.axis{stroke:#90a4b3;stroke-width:1}.grid{stroke:#334754;stroke-width:1}.point{fill:#ffcc66;stroke:#101820;stroke-width:2}.state{font-size:17px}.title{font-size:22px;font-weight:bold}.small{font-size:14px;fill:#c7d5df}</style>
+<text class="title" x="85" y="105">Meson octet</text>
+<line class="grid" x1="160" y1="334.2" x2="810" y2="334.2"/>
+<text class="small" x="125" y="339.2">-1</text>
+<line class="grid" x1="160" y1="252.5" x2="810" y2="252.5"/>
+<text class="small" x="125" y="257.5">0</text>
+<line class="grid" x1="160" y1="170.8" x2="810" y2="170.8"/>
+<text class="small" x="125" y="175.8">1</text>
+<line class="grid" x1="160.0" y1="130" x2="160.0" y2="375"/>
+<text class="small" x="151.0" y="397">-1.5</text>
+<line class="grid" x1="268.3" y1="130" x2="268.3" y2="375"/>
+<text class="small" x="259.3" y="397">-1</text>
+<line class="grid" x1="376.7" y1="130" x2="376.7" y2="375"/>
+<text class="small" x="367.7" y="397">-0.5</text>
+<line class="grid" x1="485.0" y1="130" x2="485.0" y2="375"/>
+<text class="small" x="476.0" y="397">0</text>
+<line class="grid" x1="593.3" y1="130" x2="593.3" y2="375"/>
+<text class="small" x="584.3" y="397">0.5</text>
+<line class="grid" x1="701.7" y1="130" x2="701.7" y2="375"/>
+<text class="small" x="692.7" y="397">1</text>
+<line class="grid" x1="810.0" y1="130" x2="810.0" y2="375"/>
+<text class="small" x="801.0" y="397">1.5</text>
+<line class="axis" x1="160" y1="375" x2="810" y2="375"/>
+<line class="axis" x1="160" y1="130" x2="160" y2="375"/>
+<text class="small" x="475.0" y="419">I3</text>
+<text class="small" x="96" y="252.5" transform="rotate(-90 96,252.5)">Y</text>
+<circle class="point" cx="593.3" cy="170.8" r="6"/>
+<text class="state" x="602.3" y="160.8">K+</text>
+<circle class="point" cx="376.7" cy="170.8" r="6"/>
+<text class="state" x="385.7" y="160.8">K0</text>
+<circle class="point" cx="701.7" cy="252.5" r="6"/>
+<text class="state" x="710.7" y="242.5">pi+</text>
+<circle class="point" cx="485.0" cy="252.5" r="6"/>
+<text class="state" x="494.0" y="241.5">pi0</text>
+<circle class="point" cx="268.3" cy="252.5" r="6"/>
+<text class="state" x="277.3" y="242.5">pi-</text>
+<circle class="point" cx="485.0" cy="252.5" r="6"/>
+<text class="state" x="494.0" y="271.5">eta8</text>
+<circle class="point" cx="593.3" cy="334.2" r="6"/>
+<text class="state" x="602.3" y="324.2">Kbar0</text>
+<circle class="point" cx="376.7" cy="334.2" r="6"/>
+<text class="state" x="385.7" y="324.2">K-</text>
+<text class="title" x="85" y="445">Baryon octet</text>
+<line class="grid" x1="160" y1="674.2" x2="810" y2="674.2"/>
+<text class="small" x="125" y="679.2">-1</text>
+<line class="grid" x1="160" y1="592.5" x2="810" y2="592.5"/>
+<text class="small" x="125" y="597.5">0</text>
+<line class="grid" x1="160" y1="510.8" x2="810" y2="510.8"/>
+<text class="small" x="125" y="515.8">1</text>
+<line class="grid" x1="160.0" y1="470" x2="160.0" y2="715"/>
+<text class="small" x="151.0" y="737">-1.5</text>
+<line class="grid" x1="268.3" y1="470" x2="268.3" y2="715"/>
+<text class="small" x="259.3" y="737">-1</text>
+<line class="grid" x1="376.7" y1="470" x2="376.7" y2="715"/>
+<text class="small" x="367.7" y="737">-0.5</text>
+<line class="grid" x1="485.0" y1="470" x2="485.0" y2="715"/>
+<text class="small" x="476.0" y="737">0</text>
+<line class="grid" x1="593.3" y1="470" x2="593.3" y2="715"/>
+<text class="small" x="584.3" y="737">0.5</text>
+<line class="grid" x1="701.7" y1="470" x2="701.7" y2="715"/>
+<text class="small" x="692.7" y="737">1</text>
+<line class="grid" x1="810.0" y1="470" x2="810.0" y2="715"/>
+<text class="small" x="801.0" y="737">1.5</text>
+<line class="axis" x1="160" y1="715" x2="810" y2="715"/>
+<line class="axis" x1="160" y1="470" x2="160" y2="715"/>
+<text class="small" x="475.0" y="759">I3</text>
+<text class="small" x="96" y="592.5" transform="rotate(-90 96,592.5)">Y</text>
+<circle class="point" cx="593.3" cy="510.8" r="6"/>
+<text class="state" x="602.3" y="500.8">p</text>
+<circle class="point" cx="376.7" cy="510.8" r="6"/>
+<text class="state" x="385.7" y="500.8">n</text>
+<circle class="point" cx="701.7" cy="592.5" r="6"/>
+<text class="state" x="710.7" y="582.5">Sigma+</text>
+<circle class="point" cx="485.0" cy="592.5" r="6"/>
+<text class="state" x="497.0" y="582.5">Sigma0</text>
+<circle class="point" cx="268.3" cy="592.5" r="6"/>
+<text class="state" x="277.3" y="582.5">Sigma-</text>
+<circle class="point" cx="485.0" cy="592.5" r="6"/>
+<text class="state" x="497.0" y="611.5">Lambda</text>
+<circle class="point" cx="593.3" cy="674.2" r="6"/>
+<text class="state" x="602.3" y="664.2">Xi0</text>
+<circle class="point" cx="376.7" cy="674.2" r="6"/>
+<text class="state" x="385.7" y="664.2">Xi-</text>
+<text class="title" x="85" y="785">Baryon decuplet</text>
+<line class="grid" x1="160" y1="1024.4" x2="810" y2="1024.4"/>
+<text class="small" x="125" y="1029.4">-2</text>
+<line class="grid" x1="160" y1="963.1" x2="810" y2="963.1"/>
+<text class="small" x="125" y="968.1">-1</text>
+<line class="grid" x1="160" y1="901.9" x2="810" y2="901.9"/>
+<text class="small" x="125" y="906.9">0</text>
+<line class="grid" x1="160" y1="840.6" x2="810" y2="840.6"/>
+<text class="small" x="125" y="845.6">1</text>
+<line class="grid" x1="241.2" y1="810" x2="241.2" y2="1055"/>
+<text class="small" x="232.2" y="1077">-1.5</text>
+<line class="grid" x1="322.5" y1="810" x2="322.5" y2="1055"/>
+<text class="small" x="313.5" y="1077">-1</text>
+<line class="grid" x1="403.8" y1="810" x2="403.8" y2="1055"/>
+<text class="small" x="394.8" y="1077">-0.5</text>
+<line class="grid" x1="485.0" y1="810" x2="485.0" y2="1055"/>
+<text class="small" x="476.0" y="1077">0</text>
+<line class="grid" x1="566.2" y1="810" x2="566.2" y2="1055"/>
+<text class="small" x="557.2" y="1077">0.5</text>
+<line class="grid" x1="647.5" y1="810" x2="647.5" y2="1055"/>
+<text class="small" x="638.5" y="1077">1</text>
+<line class="grid" x1="728.8" y1="810" x2="728.8" y2="1055"/>
+<text class="small" x="719.8" y="1077">1.5</text>
+<line class="axis" x1="160" y1="1055" x2="810" y2="1055"/>
+<line class="axis" x1="160" y1="810" x2="160" y2="1055"/>
+<text class="small" x="475.0" y="1099">I3</text>
+<text class="small" x="96" y="932.5" transform="rotate(-90 96,932.5)">Y</text>
+<circle class="point" cx="728.8" cy="840.6" r="6"/>
+<text class="state" x="737.8" y="830.6">Delta++</text>
+<circle class="point" cx="566.2" cy="840.6" r="6"/>
+<text class="state" x="575.2" y="830.6">Delta+</text>
+<circle class="point" cx="403.8" cy="840.6" r="6"/>
+<text class="state" x="412.8" y="830.6">Delta0</text>
+<circle class="point" cx="241.2" cy="840.6" r="6"/>
+<text class="state" x="250.2" y="830.6">Delta-</text>
+<circle class="point" cx="647.5" cy="901.9" r="6"/>
+<text class="state" x="656.5" y="891.9">Sigma*+</text>
+<circle class="point" cx="485.0" cy="901.9" r="6"/>
+<text class="state" x="494.0" y="891.9">Sigma*0</text>
+<circle class="point" cx="322.5" cy="901.9" r="6"/>
+<text class="state" x="331.5" y="891.9">Sigma*-</text>
+<circle class="point" cx="566.2" cy="963.1" r="6"/>
+<text class="state" x="575.2" y="953.1">Xi*0</text>
+<circle class="point" cx="403.8" cy="963.1" r="6"/>
+<text class="state" x="412.8" y="953.1">Xi*-</text>
+<circle class="point" cx="485.0" cy="1024.4" r="6"/>
+<text class="state" x="494.0" y="1014.4">Omega-</text>
+</svg>

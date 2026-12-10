@@ -1,0 +1,43 @@
+{
+  "subject": "Chien-Shiung Wu",
+  "embedded_images": [],
+  "decision": "No image is embedded. Publicly viewable does not establish reuse rights; no image has both an inspected rights grant and an author-verified identity appropriate to this page.",
+  "candidates": [
+    {
+      "id": "radcliffe-speech-scan",
+      "description": "Partial scanned typescript of Wu's Radcliffe address; every page image inspected.",
+      "source_url": "https://www.physics.columbia.edu/sites/default/files/content/Radcliffe%20%28part%201%29%20%281%29.pdf",
+      "identity_status": "Speech text identifies Wu as speaker and the 40th-anniversary context; typed scan with handwriting, no shelfmark visible.",
+      "provenance_status": "Hosted by Columbia Physics; precise archival provenance not supplied in the file.",
+      "rights_status": "Reuse license not verified.",
+      "action": "Link only; do not reproduce image."
+    },
+    {
+      "id": "parity-paper-pages",
+      "description": "Original Physical Review pages 1413–1415 with Wu et al.'s parity report.",
+      "source_url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.105.1413",
+      "identity_status": "Title, authors, journal issue and page numbers verified from publisher record and page images.",
+      "provenance_status": "Publisher's journal scan; pages also locally inspected through C50 source bundle.",
+      "rights_status": "Portrait does not have a separate image-reuse permission record.",
+      "action": "Link to the article and chapter; no facsimile image embedded."
+    },
+    {
+      "id": "shaknov-paper-page",
+      "description": "Original Physical Review p. 136 showing Wu and Shaknov's annihilation-photon correlation report.",
+      "source_url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.77.136",
+      "identity_status": "Byline, title and date verified from publisher metadata and original page image.",
+      "provenance_status": "Publisher's original journal page image; locally inspected in the C50 source bundle.",
+      "rights_status": "Portrait does not have separate image-reuse permission.",
+      "action": "Link only; no facsimile embedded."
+    },
+    {
+      "id": "nps-1958-photo",
+      "description": "Photo captioned as Wu at Columbia in 1958; NPS credits Smithsonian collections.",
+      "source_url": "https://home.nps.gov/people/dr-chien-shiung-wu-the-first-lady-of-physics.htm",
+      "identity_status": "Caption and credit read; pixels not independently inspected.",
+      "provenance_status": "Smithsonian photo credit repeated by NPS; underlying catalog record not checked.",
+      "rights_status": "NPS page provides no reuse grant for this portrait.",
+      "action": "Not embedded; link only if useful."
+    }
+  ]
+}

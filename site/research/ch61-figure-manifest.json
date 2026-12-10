@@ -1,0 +1,76 @@
+{
+  "chapter": "C61",
+  "figure_id": "Figure 61.1",
+  "scientific_claim": "In the global O(4) scalar tree model, derivative contact and radial-mode exchange cancel their linear high-energy growth; their sum tends to -1 when A(s) is divided by m_h^2/v^2.",
+  "model": "g=0 global O(4) linear sigma model; tree level; no gauge exchange; s-channel tree pole excluded.",
+  "definitions": {
+    "x": "s/m_h^2",
+    "normalized_contact": "x",
+    "normalized_exchange": "-x^2/(x-1)",
+    "normalized_sum": "-x/(x-1)",
+    "excluded_intervals": "open interval (0.85,1.15) around x=1; boundary samples x=0.85 and x=1.15 are included in the plotted arrays"
+  },
+  "numeric_inputs": {
+    "v_gev": 246.22,
+    "v_note": "illustrative electroweak scale input, rounded",
+    "mh_cms_2012_gev": 125.3,
+    "mh_note": "CMS 2012 journal-layout abstract central mass, not a current world average"
+  },
+  "precision": "IEEE-754 binary64; analytical expressions evaluated directly",
+  "environment": {
+    "python": "3.x",
+    "numpy": "2.2.6",
+    "matplotlib": "3.9.3"
+  },
+  "analytical_checks": {
+    "x_0_5": "C=0.5,H=0.5,T=1",
+    "x_2": "C=2,H=-4,T=-2",
+    "x_8": "C=8,H=-64/7,T=-8/7",
+    "high_energy": "x-x^2/(x-1)=-x/(x-1) -> -1"
+  },
+  "executed_numerical_checks": {
+    "at_x_0_5": {
+      "contact": 0.5,
+      "higgs": 0.5,
+      "total": 1.0
+    },
+    "at_x_2": {
+      "contact": 2.0,
+      "higgs": -4.0,
+      "total": -2.0
+    },
+    "at_x_8": {
+      "contact": 8.0,
+      "higgs": -9.142857142857142,
+      "total": -1.1428571428571428
+    },
+    "high_energy_limit_total": -1.0,
+    "high_energy_leading_contact_plus_higgs": 0.0,
+    "quartic_coupling_for_cms_2012_mass": 0.1294867982318453,
+    "largest_tree_partial_wave_for_cms_2012_mass": 0.01545634800280581,
+    "tree_partial_wave_criterion": 0.5,
+    "coupled_channel_mass_bound_over_v": 2.8944050182330705,
+    "illustrative_mass_bound_GeV_at_v_246_22": 712.6604035893466,
+    "one_sided_gaussian_tail_z5_0": 2.8665157187919455e-07,
+    "one_sided_gaussian_tail_z5_9": 1.817507863099436e-09
+  },
+  "outputs": {
+    "code": {
+      "path": "book/code/ch61-scattering.py",
+      "sha256": "43be3454bc72bad36e807e8dfc676a14c123ca87d4a831dfc162d3588c7e6366"
+    },
+    "data": {
+      "path": "book/research/ch61-scattering-data.json",
+      "sha256": "8236f7c07058b7320d23248b72454f28b9123f3a44e3b5afa0075fcf267194b5"
+    },
+    "svg": {
+      "path": "book/figures/ch61-scalar-cancellation.svg",
+      "sha256": "e32250e27b3f806abd8ddb1fe3d4f6b6594cd887da7d718067cf932696a819a4"
+    },
+    "png": {
+      "path": "book/figures/ch61-scalar-cancellation.png",
+      "sha256": "a7f29c91cd32ca03a355a7bee07bea34d7441bc22d516c6305f97ccbb9d28f2d"
+    }
+  },
+  "visual_inspection": "Author inspected PNG at native 1660x990 and printed PDF page containing the complete SVG plot; curves do not bridge the pole exclusion interval, axis/legend labels are visible."
+}

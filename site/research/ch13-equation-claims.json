@@ -1,0 +1,862 @@
+[
+  {
+    "id": "C13.E1",
+    "number": "13.1",
+    "anchor": "motivation",
+    "statement_tex": "\\frac{|\\boldsymbol\\nabla S|^2}{2m}+V=E.\\tag{13.1}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E2",
+    "number": "13.2",
+    "anchor": "motivation",
+    "statement_tex": "\\frac{K^2}{2m}|\\boldsymbol\\nabla u|^2+(V-E)u^2=0.\\tag{13.2}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E3",
+    "number": "13.3",
+    "anchor": "motivation",
+    "statement_tex": "i\\hbar\\partial_t\\psi=\\hbar\\omega\\psi,\n\\qquad -\\frac{\\hbar^2}{2m}\\Delta\\psi\n=\\frac{\\hbar^2|\\boldsymbol k|^2}{2m}\\psi.\\tag{13.3}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E4",
+    "number": "13.4",
+    "anchor": "motivation",
+    "statement_tex": "i\\hbar\\partial_t\\psi=\\left(-\\frac{\\hbar^2}{2m}\\Delta+V\\right)\\psi.\n\\tag{13.4}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E5",
+    "number": "13.5",
+    "anchor": "motivation",
+    "statement_tex": " -\\frac{\\hbar^2}{2m}\\Delta u+Vu=Eu.\\tag{13.5}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E6",
+    "number": "13.6",
+    "anchor": "variation",
+    "statement_tex": "\\langle u,v\\rangle=\\int_0^L u(x)^*v(x)\\,dx,\n\\quad \\|u\\|^2=\\langle u,u\\rangle,\n\\quad \\mathcal Q[u]=\\int_0^L\\bigl(\\alpha|u'|^2+V|u|^2\\bigr)\\,dx.\n\\tag{13.6}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E7",
+    "number": "13.7",
+    "anchor": "variation",
+    "statement_tex": "\\mathcal R[u]=\\frac{\\mathcal Q[u]}{\\|u\\|^2}\\tag{13.7}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E8",
+    "number": "13.8",
+    "anchor": "variation",
+    "statement_tex": "-\\alpha u''+Vu=Eu,\\qquad E=\\mathcal R[u]\\in\\mathbb R.\\tag{13.8}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E9",
+    "number": "13.9",
+    "anchor": "variation",
+    "statement_tex": "\\left.\\frac{d\\mathcal R[u+s\\eta]}{ds}\\right|_{s=0}\n=\\frac{2}{\\|u\\|^2}\\operatorname{Re}\\int_0^L\n\\bigl(\\alpha u'^*\\eta'+(V-E)u^*\\eta\\bigr)dx.\\tag{13.9}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E10",
+    "number": "13.10",
+    "anchor": "boundaries",
+    "statement_tex": "\\mathcal Q_\\kappa[u]=\\mathcal Q[u]\n+\\alpha\\bigl(\\kappa_0|u(0)|^2+\\kappa_L|u(L)|^2\\bigr).\n\\tag{13.10}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E11",
+    "number": "13.11",
+    "anchor": "boundaries",
+    "statement_tex": "2\\alpha\\operatorname{Re}\\left[\n\\bigl(u'(L)^*+\\kappa_Lu(L)^*\\bigr)\\eta(L)\n+\\bigl(-u'(0)^*+\\kappa_0u(0)^*\\bigr)\\eta(0)\\right].\\tag{13.11}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E12",
+    "number": "13.12",
+    "anchor": "boundaries",
+    "statement_tex": "u'(0)=\\kappa_0u(0),\\qquad u'(L)=-\\kappa_Lu(L).\n\\tag{13.12}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E13",
+    "number": "13.13",
+    "anchor": "boundaries",
+    "statement_tex": "\\langle u,(-\\alpha v''+Vv)\\rangle\n-\\langle(-\\alpha u''+Vu),v\\rangle\n=\\alpha\\bigl[u'^*v-u^*v'\\bigr]_{0}^{L}.\\tag{13.13}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E14",
+    "number": "13.14",
+    "anchor": "completion",
+    "statement_tex": "|\\langle f,g\\rangle|\\le\\|f\\|\\|g\\|.\n\\tag{13.14}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E15",
+    "number": "13.15",
+    "anchor": "completion",
+    "statement_tex": "|\\langle f_n,g_n\\rangle-\\langle f_m,g_m\\rangle|\n\\le\\|f_n-f_m\\|\\|g_n\\|+\\|f_m\\|\\|g_n-g_m\\|.\\tag{13.15}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E16",
+    "number": "13.16",
+    "anchor": "completion",
+    "statement_tex": "\\|f-f_j\\|\\le\\sum_{k=j}^{\\infty}2^{-k},\\tag{13.16}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E17",
+    "number": "13.17",
+    "anchor": "box",
+    "statement_tex": "u_n(x)=\\sqrt{\\frac2L}\\sin\\frac{n\\pi x}{L},\\qquad\nE_n=\\alpha\\left(\\frac{n\\pi}{L}\\right)^2,\n\\qquad n=1,2,\\ldots.\\tag{13.17}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E18",
+    "number": "13.18",
+    "anchor": "box",
+    "statement_tex": "f=\\sum_{n=1}^{\\infty}c_nu_n,\\qquad\nc_n=\\langle u_n,f\\rangle,\\qquad\n\\|f\\|^2=\\sum_{n=1}^{\\infty}|c_n|^2.\n\\tag{13.18}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E19",
+    "number": "13.19",
+    "anchor": "box",
+    "statement_tex": "K_N(s)=\\frac1{N+1}\\left|\\sum_{j=0}^{N}e^{ijs}\\right|^2\n=\\sum_{k=-N}^{N}\\left(1-\\frac{|k|}{N+1}\\right)e^{iks}.\n\\tag{13.19}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E20",
+    "number": "13.20",
+    "anchor": "box",
+    "statement_tex": "K_N(s)=\\frac1{N+1}\n\\frac{\\sin^2((N+1)s/2)}{\\sin^2(s/2)}\n\\le\\frac1{(N+1)\\sin^2(\\delta/2)}\n\\quad(\\delta\\le|s|\\le\\pi),\\tag{13.20}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E21",
+    "number": "13.21",
+    "anchor": "box",
+    "statement_tex": "G_N(\\theta)=\\frac1{2\\pi}\\int_{-\\pi}^{\\pi}\nK_N(s)G(\\theta-s)ds.\\tag{13.21}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E22",
+    "number": "13.22",
+    "anchor": "box",
+    "statement_tex": "\\sup_\\theta|G_N(\\theta)-G(\\theta)|\n\\le\\omega_G(\\delta)+\n\\frac{2\\|G\\|_\\infty}{(N+1)\\sin^2(\\delta/2)}.\\tag{13.22}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E23",
+    "number": "13.23",
+    "anchor": "box",
+    "statement_tex": "\\|f-P_Nf\\|^2=\\|f\\|^2-\\sum_{n=1}^N|c_n|^2.\n\\tag{13.23}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E24",
+    "number": "13.24",
+    "anchor": "box",
+    "statement_tex": "\\mathcal Q[u]=\\alpha\\int_0^L|u'|^2dx\n\\ge E_1\\|u\\|^2.\\tag{13.24}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E25",
+    "number": "13.25",
+    "anchor": "operator",
+    "statement_tex": "\\begin{split}\nD(H_0)&=\\left\\{f=\\sum c_nu_n:\\sum E_n^2|c_n|^2&lt;\\infty\\right\\},\\\\\nH_0f&=\\sum_{n=1}^{\\infty}E_nc_nu_n.\n\\end{split}\\tag{13.25}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E26",
+    "number": "13.26",
+    "anchor": "operator",
+    "statement_tex": "f\\in C^1[0,L],\\quad f'\\text{ absolutely continuous},\\quad\nf''\\in\\mathcal H(0,L),\\quad f(0)=f(L)=0.\\tag{13.26}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E27",
+    "number": "13.27",
+    "anchor": "operator",
+    "statement_tex": "\\sum k_n|c_n|\n\\le\\left(\\sum k_n^4|c_n|^2\\right)^{1/2}\n\\left(\\sum k_n^{-2}\\right)^{1/2}&lt;\\infty.\\tag{13.27}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E28",
+    "number": "13.28",
+    "anchor": "operator",
+    "statement_tex": "\\sup_{0\\le x\\le L}\\left|\\int_0^x(g_N-g)(s)ds\\right|\n\\le\\sqrt L\\|g_N-g\\|.\\tag{13.28}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E29",
+    "number": "13.29",
+    "anchor": "operator",
+    "statement_tex": "\\langle u_n,f''\\rangle=-k_n^2\\langle u_n,f\\rangle.\n\\tag{13.29}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E30",
+    "number": "13.30",
+    "anchor": "operator",
+    "statement_tex": "D(\\mathfrak q_0)=\\left\\{f=\\sum c_nu_n:\\sum E_n|c_n|^2&lt;\\infty\\right\\},\n\\qquad \\mathfrak q_0[f]=\\sum E_n|c_n|^2.\\tag{13.30}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E31",
+    "number": "13.31",
+    "anchor": "operator",
+    "statement_tex": "H=H_0+W,\\qquad D(H)=D(H_0),\\tag{13.31}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E32",
+    "number": "13.32",
+    "anchor": "oscillator",
+    "statement_tex": "\\ell=\\sqrt{\\frac{\\hbar}{m\\omega}},\\quad \\xi=\\frac{x}{\\ell},\n\\quad u(x)=\\ell^{-1/2}\\phi(\\xi),\\quad\nH_{\\mathrm{osc}}=\\hbar\\omega\\,\\mathsf h,\n\\quad \\mathsf h=\\frac12\\left(-\\frac{d^2}{d\\xi^2}+\\xi^2\\right).\n\\tag{13.32}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E33",
+    "number": "13.33",
+    "anchor": "oscillator",
+    "statement_tex": "a=\\frac1{\\sqrt2}\\left(\\xi+\\frac{d}{d\\xi}\\right),\n\\qquad a^\\dagger=\\frac1{\\sqrt2}\\left(\\xi-\\frac{d}{d\\xi}\\right).\n\\tag{13.33}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E34",
+    "number": "13.34",
+    "anchor": "oscillator",
+    "statement_tex": "\\mathsf h=a^\\dagger a+\\frac12,\n\\qquad \\phi_0(\\xi)=\\pi^{-1/4}e^{-\\xi^2/2},\n\\qquad a\\phi_0=0.\\tag{13.34}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E35",
+    "number": "13.35",
+    "anchor": "oscillator",
+    "statement_tex": "\\phi_n=\\frac{(a^\\dagger)^n}{\\sqrt{n!}}\\phi_0.\n\\quad\\text{Then}\\quad\n\\mathsf h\\phi_n=\\left(n+\\frac12\\right)\\phi_n,\n\\quad \\langle\\phi_n,\\phi_m\\rangle=\\delta_{nm}.\n\\tag{13.35}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E36",
+    "number": "13.36",
+    "anchor": "oscillator",
+    "statement_tex": "\\phi_n(\\xi)=\\frac{H_n(\\xi)e^{-\\xi^2/2}}\n{\\pi^{1/4}\\sqrt{2^nn!}},\\qquad\nH_{n+1}=2\\xi H_n-H_n',\\quad H_0=1.\n\\tag{13.36}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E37",
+    "number": "13.37",
+    "anchor": "oscillator",
+    "statement_tex": "H_0=1,\\quad H_1=2\\xi,\\quad H_2=4\\xi^2-2,\n\\quad H_3=8\\xi^3-12\\xi.\\tag{13.37}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E38",
+    "number": "13.38",
+    "anchor": "hermite",
+    "statement_tex": "F(z)=\\int_{\\mathbb R}f(\\xi)e^{-\\xi^2/2}e^{z\\xi}d\\xi.\n\\tag{13.38}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E39",
+    "number": "13.39",
+    "anchor": "hermite",
+    "statement_tex": "\\gamma_s(x)=\\frac{e^{-x^2/(4s)}}{\\sqrt{4\\pi s}}\n=\\frac1{2\\pi}\\int_{\\mathbb R}e^{-sk^2}e^{ikx}dk.\n\\tag{13.39}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E40",
+    "number": "13.40",
+    "anchor": "hermite",
+    "statement_tex": "(g*\\gamma_s)(x)\n=\\frac1{2\\pi}\\int e^{-sk^2}e^{ikx}\\widehat g(k)dk=0.\n\\tag{13.40}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E41",
+    "number": "13.41",
+    "anchor": "hermite",
+    "statement_tex": "D(\\mathsf h)=\\left\\{\\phi=\\sum_{n=0}^{\\infty}c_n\\phi_n:\n\\sum_{n=0}^{\\infty}(n+\\tfrac12)^2|c_n|^2&lt;\\infty\\right\\},\n\\quad \\mathsf h\\phi=\\sum_{n=0}^{\\infty}(n+\\tfrac12)c_n\\phi_n.\n\\tag{13.41}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E42",
+    "number": "13.42",
+    "anchor": "hermite",
+    "statement_tex": "\\langle\\eta,\\mathsf h\\phi\\rangle\n=\\left\\langle\\frac{-\\eta''+\\xi^2\\eta}{2},\\phi\\right\\rangle.\n\\tag{13.42}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E43",
+    "number": "13.43",
+    "anchor": "hermite",
+    "statement_tex": "(H-z)^{-1}f=\\sum_n\\frac{c_n}{\\mathcal E_n-z}v_n,\n\\qquad \\|(H-z)^{-1}\\|\\le d_z^{-1}.\\tag{13.43}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E44",
+    "number": "13.44",
+    "anchor": "hermite",
+    "statement_tex": "u_{\\boldsymbol n}(\\boldsymbol x)=\\prod_{j=1}^d\n\\ell_j^{-1/2}\\phi_{n_j}(x_j/\\ell_j),\\qquad\nE_{\\boldsymbol n}=\\sum_{j=1}^d\\hbar\\omega_j(n_j+\\tfrac12),\n\\quad n_j\\ge0.\\tag{13.44}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E45",
+    "number": "13.45",
+    "anchor": "hermite",
+    "statement_tex": "g_d(N)=\\binom{N+d-1}{d-1}.\\tag{13.45}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E46",
+    "number": "13.46",
+    "anchor": "evolution",
+    "statement_tex": "U_0(t)f=\\sum_n c_ne^{-i\\mathcal E_nt/\\hbar}v_n,\n\\qquad t\\in\\mathbb R.\\tag{13.46}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E47",
+    "number": "13.47",
+    "anchor": "evolution",
+    "statement_tex": "i\\hbar\\frac{d}{dt}U_0(t)f=H_0U_0(t)f,\n\\quad U_0(0)f=f.\\tag{13.47}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E48",
+    "number": "13.48",
+    "anchor": "evolution",
+    "statement_tex": "\\|U_0(t)f-U_0(s)f\\|^2\n=\\sum_n|e^{-i\\mathcal E_n(t-s)/\\hbar}-1|^2|c_n|^2.\n\\tag{13.48}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E49",
+    "number": "13.49",
+    "anchor": "evolution",
+    "statement_tex": "L|\\psi(x,t)|^2=\n\\sin^2(\\pi\\xi)+\\sin^2(2\\pi\\xi)\n+2\\sin(\\pi\\xi)\\sin(2\\pi\\xi)\\cos(3\\tau).\n\\tag{13.49}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E50",
+    "number": "13.50",
+    "anchor": "evolution",
+    "statement_tex": "\\int_0^{L/2}|\\psi(x,t)|^2dx\n=\\frac12+\\frac4{3\\pi}\\cos(3\\tau).\n\\tag{13.50}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E51",
+    "number": "13.51",
+    "anchor": "current",
+    "statement_tex": "\\rho=|\\psi|^2,\\qquad\n\\boldsymbol j=\\frac{\\hbar}{m}\\operatorname{Im}\n(\\psi^*\\boldsymbol\\nabla\\psi).\n\\tag{13.51}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E52",
+    "number": "13.52",
+    "anchor": "current",
+    "statement_tex": "\\partial_t\\rho+\\boldsymbol\\nabla\\cdot\\boldsymbol j=0.\n\\tag{13.52}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E53",
+    "number": "13.53",
+    "anchor": "current",
+    "statement_tex": "\\partial_t|\\psi|^2\n=\\frac{i\\alpha}{\\hbar}(\\psi^*\\Delta\\psi-\\psi\\Delta\\psi^*)\n=-\\frac{2\\alpha}{\\hbar}\\operatorname{Im}(\\psi^*\\Delta\\psi).\n\\tag{13.53}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E54",
+    "number": "13.54",
+    "anchor": "current",
+    "statement_tex": "\\partial_t\\rho+\\boldsymbol\\nabla\\cdot\\boldsymbol j\n=\\frac{2}{\\hbar}\\operatorname{Im}V\\,\\rho.\\tag{13.54}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E55",
+    "number": "13.55",
+    "anchor": "current",
+    "statement_tex": "J(\\xi,\\tau)=\\frac2{\\pi^2}\n\\left[\\sin(2\\pi\\xi)\\,\\pi\\cos(\\pi\\xi)\n-\\sin(\\pi\\xi)\\,2\\pi\\cos(2\\pi\\xi)\\right]\\sin(3\\tau).\n\\tag{13.55}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E56",
+    "number": "13.56",
+    "anchor": "current",
+    "statement_tex": "\\mathbb P(X\\in B)=\\int_B|\\psi(\\boldsymbol x,t)|^2d^dx.\n\\tag{13.56}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E57",
+    "number": "13.57",
+    "anchor": "perturbation",
+    "statement_tex": "R_0f=\\sum_{n\\ge2}\\frac{\\langle u_n,f\\rangle}{E_n-E_1}u_n,\n\\qquad \\|R_0f\\|\\le\\frac{\\|f\\|}{\\Delta}.\n\\tag{13.57}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E58",
+    "number": "13.58",
+    "anchor": "perturbation",
+    "statement_tex": "a=\\frac{|\\varepsilon|M}{\\Delta}\\le\\frac18,\\tag{13.58}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E59",
+    "number": "13.59",
+    "anchor": "perturbation",
+    "statement_tex": "E(\\varepsilon)=E_1+\\varepsilon W_{11}\n-\\varepsilon^2\\sum_{n\\ge2}\\frac{|W_{n1}|^2}{E_n-E_1}\n+\\mathcal R_3,\\qquad\n|\\mathcal R_3|\\le\\frac{5|\\varepsilon|^3M^3}{\\Delta^2},\n\\tag{13.59}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E60",
+    "number": "13.60",
+    "anchor": "perturbation",
+    "statement_tex": "\\|\\eta\\|\\le2a,\\qquad\n\\|\\eta+\\varepsilon R_0QWu\\|\\le5a^2.\n\\tag{13.60}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E61",
+    "number": "13.61",
+    "anchor": "perturbation",
+    "statement_tex": "d=\\varepsilon\\langle u,W(u+\\eta)\\rangle,\n\\qquad \\eta=R_0\\bigl[d\\eta-\\varepsilon QW(u+\\eta)\\bigr].\n\\tag{13.61}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E62",
+    "number": "13.62",
+    "anchor": "perturbation",
+    "statement_tex": "\\|F(\\eta)\\|\\le a(1+r)^2\\le\\frac9{32}&lt;\\frac12,\n\\qquad\n\\|F(\\eta)-F(\\zeta)\\|\\le a(2+2r)\\|\\eta-\\zeta\\|\n\\le\\frac38\\|\\eta-\\zeta\\|.\n\\tag{13.62}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E63",
+    "number": "13.63",
+    "anchor": "perturbation",
+    "statement_tex": "\\langle f,H_\\varepsilon f\\rangle\n\\ge\\left(E_1+\\frac34\\Delta-|\\varepsilon|M\\right)\\|f\\|^2\n\\ge\\left(E_1+\\frac58\\Delta\\right)\\|f\\|^2.\n\\tag{13.63}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E64",
+    "number": "13.64",
+    "anchor": "perturbation",
+    "statement_tex": "\\begin{split}\n\\frac{E(\\varepsilon)}{E_1}\n&=1-\\frac g2-\\frac{g^2}{32}+r_3,\n\\qquad g=\\frac{\\varepsilon W_0}{E_1},\\\\\n|r_3|&\\le\\frac59|g|^3,\\qquad |g|\\le\\frac38,\n\\qquad\n\\eta=-\\frac g{16}u_3+\\text{a norm error at most }\\frac59g^2.\n\\end{split}\\tag{13.64}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E65",
+    "number": "13.65",
+    "anchor": "perturbation",
+    "statement_tex": "\\mu-\\frac{r^2}{B-\\mu}\\le E(\\varepsilon)\\le\\mu.\n\\tag{13.65}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E66",
+    "number": "13.66",
+    "anchor": "perturbation",
+    "statement_tex": "\\|(H_\\varepsilon-B)v\\|^2\n+(B-E)\\langle v,(H_\\varepsilon-B)v\\rangle\\ge0\\tag{13.66}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E67",
+    "number": "13.67",
+    "anchor": "driving",
+    "statement_tex": "i\\hbar\\dot b(t)=\\varepsilon B(t)b(t),\\qquad\nB(t)=U_0(-t)W(t)U_0(t),\\qquad \\|B(t)\\|\\le M_0.\n\\tag{13.67}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E68",
+    "number": "13.68",
+    "anchor": "driving",
+    "statement_tex": "\\begin{split}\nX(t)&=I+\\sum_{n=1}^{\\infty}K_n(t),\\\\\nK_n(t)&=\\left(-\\frac{i\\varepsilon}{\\hbar}\\right)^n\n\\int_{0&lt;s_n&lt;\\cdots&lt;s_1&lt;t}\nB(s_1)\\cdots B(s_n)\\,ds_n\\cdots ds_1,\\\\\n\\|K_n(t)\\|&\\le\\frac{r(t)^n}{n!},\\qquad\nr(t)=\\frac{|\\varepsilon|M_0t}{\\hbar}.\n\\end{split}\\tag{13.68}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E69",
+    "number": "13.69",
+    "anchor": "driving",
+    "statement_tex": "\\|f'\\|\\le\\frac{\\pi}{2L}\\|f\\|_D,\n\\qquad\n\\|W(t)f\\|_D\\le\n\\left(M_0+\\frac L\\pi M_1+\\frac{L^2}{\\pi^2}M_2\\right)\\|f\\|_D.\n\\tag{13.69}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E70",
+    "number": "13.70",
+    "anchor": "driving",
+    "statement_tex": "W(x,t)=w(x)\\cos(\\Omega t),\\qquad\nw(x)=-q\\mathcal E_0(x-L/2),\\qquad\nM_0=\\frac{|q|\\mathcal E_0L}{2}.\n\\tag{13.70}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E71",
+    "number": "13.71",
+    "anchor": "driving",
+    "statement_tex": "A_{n1}^{(1)}(t)=-\\frac{i\\varepsilon w_{n1}}{\\hbar}\n\\int_0^t e^{i\\omega_{n1}s}\\cos(\\Omega s)ds,\n\\quad \\omega_{n1}=\\frac{E_n-E_1}{\\hbar},\\quad\nw_{n1}=\\langle u_n,w u_1\\rangle.\n\\tag{13.71}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E72",
+    "number": "13.72",
+    "anchor": "driving",
+    "statement_tex": "\\begin{split}\nA_{n1}^{(1)}(t)&=-\\frac{i\\varepsilon w_{n1}}{2\\hbar}\n\\bigl[F_t(\\omega_{n1}+\\Omega)+F_t(\\omega_{n1}-\\Omega)\\bigr],\\\\\nF_t(\\delta)&=\\int_0^t e^{i\\delta s}ds\n=t\\,e^{i\\delta t/2}\\operatorname{sinc}(\\delta t/2),\n\\end{split}\\tag{13.72}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E73",
+    "number": "13.73",
+    "anchor": "driving",
+    "statement_tex": "\\left||A_{n1}(t)|^2-|A_{n1}^{(1)}(t)|^2\\right|\n\\le2|A_{n1}^{(1)}(t)|R+R^2.\n\\tag{13.73}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E74",
+    "number": "13.74",
+    "anchor": "driving",
+    "statement_tex": "\\langle u_2,xu_1\\rangle\n=\\frac1L\\int_0^L x\\left[\\cos\\frac{\\pi x}{L}-\\cos\\frac{3\\pi x}{L}\\right]dx\n=-\\frac{16L}{9\\pi^2},\n\\qquad w_{21}=\\frac{16q\\mathcal E_0L}{9\\pi^2}.\n\\tag{13.74}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E75",
+    "number": "13.75",
+    "anchor": "gauge",
+    "statement_tex": "\\boldsymbol\\pi=-i\\hbar\\boldsymbol\\nabla-q\\boldsymbol A,\n\\qquad\ni\\hbar\\partial_t\\psi=\n\\left(\\frac{\\boldsymbol\\pi^2}{2m}+q\\varphi+V_0\\right)\\psi.\n\\tag{13.75}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E76",
+    "number": "13.76",
+    "anchor": "gauge",
+    "statement_tex": "\\boldsymbol A'=\\boldsymbol A+\\boldsymbol\\nabla\\chi,\n\\quad \\varphi'=\\varphi-\\partial_t\\chi,\n\\quad \\psi'=e^{iq\\chi/\\hbar}\\psi.\n\\tag{13.76}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E77",
+    "number": "13.77",
+    "anchor": "gauge",
+    "statement_tex": "\\boldsymbol j_A=\\frac1m\\operatorname{Re}(\\psi^*\\boldsymbol\\pi\\psi)\n=\\frac{\\hbar}{m}\\operatorname{Im}(\\psi^*\\boldsymbol\\nabla\\psi)\n-\\frac qm\\boldsymbol A|\\psi|^2\n\\tag{13.77}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E78",
+    "number": "13.78",
+    "anchor": "gauge",
+    "statement_tex": "i\\hbar\\partial_t\\psi'\n=e^{iq\\chi/\\hbar}\\bigl(i\\hbar\\partial_t\\psi-q\\partial_t\\chi\\,\\psi\\bigr).\n\\tag{13.78}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E79",
+    "number": "13.79",
+    "anchor": "gauge",
+    "statement_tex": "\\boldsymbol\\pi^2\\psi=-\\hbar^2\\Delta\\psi\n+iq\\hbar\\bigl((\\boldsymbol\\nabla\\cdot\\boldsymbol A)\\psi\n+2\\boldsymbol A\\cdot\\boldsymbol\\nabla\\psi\\bigr)\n+q^2|\\boldsymbol A|^2\\psi.\n\\tag{13.79}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E80",
+    "number": "13.80",
+    "anchor": "matrices",
+    "statement_tex": "Q=\\frac{\\ell}{\\sqrt2}(a+a^\\dagger),\\qquad\nP=\\frac{i\\hbar}{\\sqrt2\\ell}(a^\\dagger-a).\n\\tag{13.80}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E81",
+    "number": "13.81",
+    "anchor": "matrices",
+    "statement_tex": "\\begin{split}\nQ_{mn}&=\\frac{\\ell}{\\sqrt2}\n\\bigl(\\sqrt n\\,\\delta_{m,n-1}+\\sqrt{n+1}\\,\\delta_{m,n+1}\\bigr),\\\\\nP_{mn}&=\\frac{i\\hbar}{\\sqrt2\\ell}\n\\bigl(\\sqrt{n+1}\\,\\delta_{m,n+1}-\\sqrt n\\,\\delta_{m,n-1}\\bigr).\n\\end{split}\\tag{13.81}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E82",
+    "number": "13.82",
+    "anchor": "matrices",
+    "statement_tex": "(Q_H(t))_{mn}=e^{i(E_m-E_n)t/\\hbar}Q_{mn},\n\\qquad \\dot Q_H=\\frac{i}{\\hbar}[H_{\\mathrm{osc}},Q_H]=\\frac{P_H}{m},\n\\qquad \\dot P_H=-m\\omega^2Q_H.\n\\tag{13.82}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E83",
+    "number": "13.83",
+    "anchor": "matrices",
+    "statement_tex": "[a_N,a_N^\\dagger]=I_N-N\\Pi_{N-1},\n\\qquad [Q_N,P_N]=i\\hbar(I_N-N\\Pi_{N-1}),\n\\tag{13.83}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E84",
+    "number": "13.84",
+    "anchor": "problems",
+    "statement_tex": "v_0=L^{-1/2},\\qquad v_n=\\sqrt{2/L}\\cos(n\\pi x/L),\\quad\nE_n=\\alpha(n\\pi/L)^2\\quad(n\\ge1),\\qquad E_0=0.\n\\tag{13.84}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E85",
+    "number": "13.85",
+    "anchor": "problems",
+    "statement_tex": "E_{r,s}=\\hbar\\omega\\left[(r+\\tfrac12)\\sqrt{1+\\epsilon}\n+(s+\\tfrac12)\\sqrt{1-\\epsilon}\\right],\\qquad r,s=0,1,\\ldots .\n\\tag{13.85}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  },
+  {
+    "id": "C13.E86",
+    "number": "13.86",
+    "anchor": "problems",
+    "statement_tex": "c(t)=e^{-i\\delta t/2}\\left[I\\cos\\frac{\\kappa t}{\\hbar}\n-i\\frac K\\kappa\\sin\\frac{\\kappa t}{\\hbar}\\right]\\binom10,\n\\qquad |a_2(t)|^2=\\frac{v^2}{v^2+(\\hbar\\delta/2)^2}\n\\sin^2\\!\\left(\\frac{t}{\\hbar}\\sqrt{v^2+(\\hbar\\delta/2)^2}\\right).\n\\tag{13.86}",
+    "hypotheses": "stated in containing section and linked proposition; exact scoped statement in manuscript",
+    "category": "see local model, exact theorem, approximation or numerical qualification",
+    "author_status": "draft complete",
+    "independent_review": "pending"
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "author_only": true,
+  "precision": "float64",
+  "schur_coefficient": [
+    {
+      "q": 0.1,
+      "lambda_over_q2": 2.876612656011729,
+      "coefficient": 2.8775
+    },
+    {
+      "q": 0.03,
+      "lambda_over_q2": 2.87742063971421,
+      "coefficient": 2.8775
+    },
+    {
+      "q": 0.01,
+      "lambda_over_q2": 2.8774911870492597,
+      "coefficient": 2.8775
+    },
+    {
+      "q": 0.003,
+      "lambda_over_q2": 2.8774992068841465,
+      "coefficient": 2.8775
+    }
+  ],
+  "three_dimensional_acoustic": [
+    {
+      "rho": 0.1,
+      "lambda_over_rho2": 0.3997433684911768
+    },
+    {
+      "rho": 0.03,
+      "lambda_over_rho2": 0.39997690028465493
+    },
+    {
+      "rho": 0.01,
+      "lambda_over_rho2": 0.39999743333639204
+    },
+    {
+      "rho": 0.003,
+      "lambda_over_rho2": 0.39999976900760414
+    }
+  ],
+  "expected_3d_c2": 0.4,
+  "trap_peak_residual": -2.7755575615628914e-17,
+  "trap_inverse": [
+    {
+      "T_K": 200.0,
+      "true_rate": 0.001388794386496402,
+      "inferred_rate": 0.0013887943864964026,
+      "relative_error": 4.440892098500626e-16
+    },
+    {
+      "T_K": 230.0,
+      "true_rate": 0.03620892328900339,
+      "inferred_rate": 0.03620892328900338,
+      "relative_error": 2.220446049250313e-16
+    },
+    {
+      "T_K": 250.0,
+      "true_rate": 0.2061153622438558,
+      "inferred_rate": 0.2061153622438554,
+      "relative_error": 1.887379141862766e-15
+    }
+  ],
+  "two_ramp_recovered_A_K": 5000.0,
+  "quadrature": "scipy quad epsabs1e-12, epsrel1e-11 or stricter; tail to350K negligible for these inputs"
+}

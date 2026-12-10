@@ -1,0 +1,76 @@
+{
+  "artifact": "book/lives/fermi.html",
+  "artifact_sha256": "36ea52ea1efa4b460ef249ee7574cdc313980f5d59f82ad2d329f7d3f9b58b43",
+  "independent_historical_review": "PASS at exact artifact hash; see book/reviews/life-fermi-history.md",
+  "scope_limits": [
+    "does not certify every source as a contemporary original",
+    "does not complete the lifetime scientific publication audit",
+    "no archival image embedded; reproduction rights not asserted"
+  ],
+  "checks": {
+    "desktop_css_px": 1440,
+    "mobile_css_px": 390,
+    "print_pages_letter": 20,
+    "local_link_check": "pass",
+    "duplicate_ids": 0,
+    "embedded_images": 0,
+    "browser_errors": 0
+  },
+  "files": [
+    {
+      "path": "book/lives/fermi.html",
+      "sha256": "36ea52ea1efa4b460ef249ee7574cdc313980f5d59f82ad2d329f7d3f9b58b43",
+      "bytes": 83618
+    },
+    {
+      "path": "book/research/life-fermi-event-ledger.json",
+      "sha256": "4dbb05995db319720dba5129e84e0b156b74aa734b17024d2e363aa5fc786815",
+      "bytes": 81108
+    },
+    {
+      "path": "book/research/life-fermi-claim-ledger.json",
+      "sha256": "60a353b00ddf7ed556955cdcad534de9dfc0b8638f6f1ad5f52d244c2cd7491a",
+      "bytes": 93435
+    },
+    {
+      "path": "book/research/life-fermi-source-ledger.json",
+      "sha256": "63bd8d9e07b22a5a7f8199d74f311bfe15b833a3beeeb01df6ffdd7fb4bdd3fb",
+      "bytes": 40609
+    },
+    {
+      "path": "book/research/life-fermi-relationship-ledger.json",
+      "sha256": "181826f1f18f5d5fb4444d9a40d04f11812c98fe870b9ac5e0b5d63b46690e9a",
+      "bytes": 8899
+    },
+    {
+      "path": "book/research/life-fermi-image-ledger.json",
+      "sha256": "38d1465462356fcf7b824dbd155687070adf992af40afdf8dce2d595185b465f",
+      "bytes": 2540
+    },
+    {
+      "path": "book/research/life-fermi-static-link-check.json",
+      "sha256": "0518ff2e642d2195f3b64a6e66e9bc13d38e879fb6344a2586efae3d385cfc7b",
+      "bytes": 1110
+    },
+    {
+      "path": "book/research/life-fermi-check-print.pdf",
+      "sha256": "80f9ba6dab77229146021f706328522a3a1eae4c41c4b57f68f165ca46284c3b",
+      "bytes": 313659
+    },
+    {
+      "path": "book/research/life-fermi-check-desktop-1440.png",
+      "sha256": "03ddbe66a93b8bad4c853e6da64a95500c9df174aefee1797be8039b6d0abb7b",
+      "bytes": 2606327
+    },
+    {
+      "path": "book/research/life-fermi-check-mobile-390.png",
+      "sha256": "bfcd17aba92ecdb95fefcd8f36dde358206c79d1f33f6fa9eaabbfc53567b846",
+      "bytes": 2636347
+    },
+    {
+      "path": "book/reviews/life-fermi-history.md",
+      "sha256": "9e0ccc8a0b38dee3b4006397b280f306e02cfafba64b64ea6bb1e7a654f5cf69",
+      "bytes": 4933
+    }
+  ]
+}

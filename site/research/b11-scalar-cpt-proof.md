@@ -1,0 +1,13 @@
+# B11 scalar CPT / wrong-statistics proof candidate — scratch, not accepted
+
+Assume the functional axioms of B11.6. For n≥2, scalar wedge inversion B11.5 gives w_a(ξ)=w_a(−ξ). Every consecutive sum of ξ_j in the common right wedge is also in it and is spacelike. Thus any pair of the original points, and of their reflections, is spacelike separated. By adjacent local swaps,
+
+w_{a1...an}(ξ1,...,ξ_{n−1}) = w_{an...a1}(ξ_{n−1},...,ξ1)
+
+on the wedge. Both holomorphic functions F_a(z1,...,z_{n−1}) and F_{a_rev}(z_{n−1},...,z1) are in the SAME backward product tube, with the B11.1 bounds. Their difference has zero boundary on that wedge; B11.2 makes it zero throughout the tube and hence their boundaries agree on all real test functions. n=0,1 are trivial. This is the reversed/reflected Wightman identity; do not compare F(z) to F(−z) in one tube.
+
+On the Borchers test algebra let (RF)_{a1...an}(x1,...,xn)=conjugate[F_{a1...an}(−x1,...,−xn)]. R is antilinear, preserves order of products, fixes the unit and R²=1. For any two finite test-algebra elements, expand <RF,RG>=W((RF)* RG), change all integration variables x→−x and apply the globally proved Wightman reversed-order identity to each W_{n+m}. This gives every mixed Gram identity <RF,RG>=<G,F>, not just equality of norms. Thus R maps the GNS null ideal to itself; Θ[F]=[RF] is well-defined and anti-isometric, Θ²=1 gives surjectivity, and it extends antiunitarily. ΘΩ=Ω. On the common polynomial domain, Θ φ_a(f) Θ^{-1}=φ_a(overline{f(−·)}). Closability is already in the GNS lemma; no equality of operator-adjoint domains is claimed. Verify covariance/group action and all sesquilinear signs independently.
+
+Wrong-sign scalar: replace bosonic locality by the assumption W2(x1,x2)+W2(x2,x1)=0 for spacelike separation. The scalar inversion lemma (which needs only covariance/spectral support) gives w2(ξ)=w2(−ξ) on a nonempty common wedge. Thus w2 vanishes there and B11.2 forces its tube function and entire boundary distribution to vanish. Positivity implies ||φ(f)Ω||²=W2(f*⊗f)=0, so φ(f)Ω=0 for all f. Then W_n(f1⊗...⊗fn)=<φ(overline f1)Ω, φ(f2)...φ(fn)Ω>=0 for n≥1. Schwartz tensor-product density and continuity imply all W_n with n≥1 vanish. Every positive-degree polynomial vector has zero norm, W0=1 and hence the GNS space is the vacuum line and every field is zero. This is a nonfree single-Hermitian-scalar theorem; it says nothing yet about arbitrary (A,B) spin, charged fields, gauge positivity, or an interacting model construction.
+
+Pending: independently verify functional GNS reconstruction, complex-boost endpoint variable-cone lemma and all distribution products; T3/T4/endpoint B11.5 have bounded Luna reviews on prior hashes, with unit fix pending narrow recheck.

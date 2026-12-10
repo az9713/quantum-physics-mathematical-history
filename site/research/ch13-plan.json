@@ -1,0 +1,504 @@
+{
+  "chapter": "C13",
+  "title": "Schrödinger's wave equation: a variational route to spectra",
+  "status": "complete_author_draft_frozen_for_independent_review",
+  "ownership": "C13 manuscript, research, code, figures, unique ch13 original sources only",
+  "scope": "Concrete interval and oscillator spectral constructions; no unproved general spectral theorem",
+  "manuscript": "book/chapters/ch13.html",
+  "source_masters": "book/research/ch13-source-masters.json",
+  "source_inspection": {
+    "original_i": {
+      "text": "opening variational argument, Weyl acknowledgment, conclusion and later correction note",
+      "images_actually_viewed": [
+        361,
+        362,
+        363,
+        376
+      ]
+    },
+    "original_ii": {
+      "text": "opening qualification; oscillator normalization and energies; separability, degeneracy, and Fues acknowledgment",
+      "images_actually_viewed": [
+        489,
+        515,
+        516,
+        518,
+        519
+      ],
+      "rendered_not_claimed_viewed": [
+        490,
+        510
+      ]
+    },
+    "original_iii": {
+      "text": "opening pp437–439 and selected formal perturbation/degeneracy passages",
+      "images_actually_viewed": [
+        440,
+        441,
+        442,
+        448,
+        449
+      ]
+    },
+    "original_iv": {
+      "text": "time equation, continuous-spectrum caution and Weyl acknowledgment, relativistic-magnetic formula, continuity and interpretation",
+      "images_actually_viewed": [
+        112,
+        113,
+        124,
+        133,
+        137,
+        138,
+        139
+      ]
+    },
+    "original_equivalence": {
+      "text": "intellectual-source acknowledgment, ordered expressions, complete-basis assumption, integration by parts and matrix elements",
+      "images_actually_viewed": [
+        735,
+        737,
+        738,
+        739
+      ]
+    },
+    "closing_receipt_dates": {
+      "access": "actual original extracted closing-page text; I376 and IV139 also visually inspected",
+      "pages": {
+        "i": 376,
+        "ii": 527,
+        "iii": 490,
+        "iv": 139,
+        "equivalence": 756
+      }
+    },
+    "publisher_metadata": {
+      "checked": [
+        "10.1002/andp.19263840404",
+        "10.1002/andp.19263840602",
+        "10.1002/andp.19263851302",
+        "10.1002/andp.19263861802",
+        "10.1002/andp.19263840804"
+      ],
+      "scope": "DOI, journal volume and pages; no invented calendar publication dates"
+    },
+    "coverage_limit": "Selected source passages read; no all-page collation or complete historical corpus certification",
+    "bibliography": {
+      "url": "https://zbphysik.univie.ac.at/ausstellung/schroedinger/ebibliographie/publications.htm",
+      "inspected": "A52–A59; A62–A64"
+    },
+    "archive_route": "https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/material.html",
+    "1928_translation": {
+      "file": "book/research/ch13-schrodinger1928-translation.pdf",
+      "status": "image-only acquired; no reading claimed; web transcription challenge not bypassed"
+    }
+  },
+  "proof_nodes": [
+    {
+      "id": "C13.P1",
+      "number": "13.1",
+      "anchor": "variational-proposition",
+      "statement": "Constrained complex Rayleigh first variation iff classical stationary equation",
+      "category": "exact conditional theorem in the specified model",
+      "hypotheses_domain": "C2 Dirichlet nonzero u; continuous real V",
+      "complete_argument": "classical variation, bump test, integration by parts",
+      "equations": "13.1–13.9",
+      "source_relation": "modern reconstruction; original paper context cited locally",
+      "author_status": "complete argument supplied and checked; not independent verification",
+      "independent_review": "pending",
+      "known_boundary": "No general spectral theorem, arbitrary-potential mode basis, or universal representation claim; see local text and scope map"
+    },
+    {
+      "id": "C13.P2",
+      "number": "13.2",
+      "anchor": "sine-completeness",
+      "statement": "Sine modes complete with Parseval and onto coefficient map",
+      "category": "exact conditional theorem in the specified model",
+      "hypotheses_domain": "completion of Cc(0,L) under square-integral norm",
+      "complete_argument": "positive Fejer kernel near/far bound and finite orthogonal projection",
+      "equations": "13.14–13.24",
+      "source_relation": "modern reconstruction; original paper context cited locally",
+      "author_status": "complete argument supplied and checked; not independent verification",
+      "independent_review": "pending",
+      "known_boundary": "No general spectral theorem, arbitrary-potential mode basis, or universal representation claim; see local text and scope map"
+    },
+    {
+      "id": "C13.P3",
+      "number": "13.3",
+      "anchor": "box-domain-proposition",
+      "statement": "Closed self-adjoint diagonal Hamiltonian equals stated differential domain",
+      "category": "exact conditional theorem in the specified model",
+      "hypotheses_domain": "sum E_n squared times coefficient squared finite; Dirichlet endpoints",
+      "complete_argument": "coefficient limits, adjoint test, uniform derivative convergence, AC integral",
+      "equations": "13.25–13.29",
+      "source_relation": "modern reconstruction; original paper context cited locally",
+      "author_status": "complete argument supplied and checked; not independent verification",
+      "independent_review": "pending",
+      "known_boundary": "No general spectral theorem, arbitrary-potential mode basis, or universal representation claim; see local text and scope map"
+    },
+    {
+      "id": "C13.P4",
+      "number": "13.4",
+      "anchor": "bounded-potential-proposition",
+      "statement": "Bounded real continuous multiplication preserves self-adjoint domain",
+      "category": "exact conditional theorem in the specified model",
+      "hypotheses_domain": "real W continuous on closed interval, finite maximum M",
+      "complete_argument": "subtract bounded term in adjoint identity",
+      "equations": "13.30–13.31",
+      "source_relation": "modern reconstruction; original paper context cited locally",
+      "author_status": "complete argument supplied and checked; not independent verification",
+      "independent_review": "pending",
+      "known_boundary": "No general spectral theorem, arbitrary-potential mode basis, or universal representation claim; see local text and scope map"
+    },
+    {
+      "id": "C13.P5",
+      "number": "13.5",
+      "anchor": "oscillator-ladder",
+      "statement": "Normalized Hermite modes and real simple nodes",
+      "category": "exact conditional theorem in the specified model",
+      "hypotheses_domain": "positive m and omega; polynomial Gaussian common domain",
+      "complete_argument": "commutators, Gaussian integral, raising induction, polynomial orthogonality sign test",
+      "equations": "13.32–13.37",
+      "source_relation": "modern reconstruction; original paper context cited locally",
+      "author_status": "complete argument supplied and checked; not independent verification",
+      "independent_review": "pending",
+      "known_boundary": "No general spectral theorem, arbitrary-potential mode basis, or universal representation claim; see local text and scope map"
+    },
+    {
+      "id": "C13.P6",
+      "number": "13.6",
+      "anchor": "hermite-completeness",
+      "statement": "Complete Hermite basis; concrete self-adjoint oscillator; spectral exhaustion",
+      "category": "exact conditional theorem in the specified model",
+      "hypotheses_domain": "completion of Cc(real line); explicit weighted coefficient domain",
+      "complete_argument": "Gaussian moment generating transform, Gaussian approximate identity, finite projections, explicit resolvent",
+      "equations": "13.38–13.45",
+      "source_relation": "modern reconstruction; original paper context cited locally",
+      "author_status": "complete argument supplied and checked; not independent verification",
+      "independent_review": "pending",
+      "known_boundary": "No general spectral theorem, arbitrary-potential mode basis, or universal representation claim; see local text and scope map"
+    },
+    {
+      "id": "C13.P7",
+      "number": "13.7",
+      "anchor": "evolution-proposition",
+      "statement": "Unitary strongly continuous evolution; strong derivative iff operator domain",
+      "category": "exact conditional theorem in the specified model",
+      "hypotheses_domain": "proved interval or oscillator discrete basis and diagonal domain",
+      "complete_argument": "finite coefficient identities and square-summable tail domination",
+      "equations": "13.46–13.50",
+      "source_relation": "modern reconstruction; original paper context cited locally",
+      "author_status": "complete argument supplied and checked; not independent verification",
+      "independent_review": "pending",
+      "known_boundary": "No general spectral theorem, arbitrary-potential mode basis, or universal representation claim; see local text and scope map"
+    },
+    {
+      "id": "C13.P8",
+      "number": "13.8",
+      "anchor": "continuity-proposition",
+      "statement": "Local conservation law and zero wall flux",
+      "category": "exact conditional theorem in the specified model",
+      "hypotheses_domain": "real potential; stated smoothness, or Dirichlet graph-domain weak formulation",
+      "complete_argument": "equation minus conjugate, divergence product rule, finite-mode approximation",
+      "equations": "13.51–13.56",
+      "source_relation": "modern reconstruction; original paper context cited locally",
+      "author_status": "complete argument supplied and checked; not independent verification",
+      "independent_review": "pending",
+      "known_boundary": "No general spectral theorem, arbitrary-potential mode basis, or universal representation claim; see local text and scope map"
+    },
+    {
+      "id": "C13.P9",
+      "number": "13.9",
+      "anchor": "perturbation-proposition",
+      "statement": "Actual unique nearby ground state and explicit third-order remainder",
+      "category": "exact conditional theorem in the specified model",
+      "hypotheses_domain": "bounded real W, a=abs(epsilon)M/Delta <=1/8",
+      "complete_argument": "contraction iterates, projected equation, error estimates, complement energy bound",
+      "equations": "13.57–13.64",
+      "source_relation": "modern reconstruction; original paper context cited locally",
+      "author_status": "complete argument supplied and checked; not independent verification",
+      "independent_review": "pending",
+      "known_boundary": "No general spectral theorem, arbitrary-potential mode basis, or universal representation claim; see local text and scope map"
+    },
+    {
+      "id": "C13.P10",
+      "number": "13.10",
+      "anchor": "driven-evolution",
+      "statement": "Unitary interaction Dyson solution and domain-preserving original evolution",
+      "category": "exact conditional theorem in the specified model",
+      "hypotheses_domain": "finite time; real C2_x W with W,Wprime,Wsecond norm continuous and bounded",
+      "complete_argument": "ordered simplex factorial, complete-norm integral, uniqueness, backward inverse, graph estimates",
+      "equations": "13.67–13.74",
+      "source_relation": "modern reconstruction; original paper context cited locally",
+      "author_status": "complete argument supplied and checked; not independent verification",
+      "independent_review": "pending",
+      "known_boundary": "No general spectral theorem, arbitrary-potential mode basis, or universal representation claim; see local text and scope map"
+    },
+    {
+      "id": "C13.P11",
+      "number": "13.11",
+      "anchor": "gauge-proposition",
+      "statement": "Minimal-coupling gauge covariance and invariant current",
+      "category": "exact conditional theorem in the specified model",
+      "hypotheses_domain": "charged scalar model; real smooth potentials and gauge phase; smooth solution",
+      "complete_argument": "ordered momentum product and time product rules; conjugate subtraction",
+      "equations": "13.75–13.79",
+      "source_relation": "modern reconstruction; original paper context cited locally",
+      "author_status": "complete argument supplied and checked; not independent verification",
+      "independent_review": "pending",
+      "known_boundary": "No general spectral theorem, arbitrary-potential mode basis, or universal representation claim; see local text and scope map"
+    },
+    {
+      "id": "C13.P12",
+      "number": "13.12",
+      "anchor": "matrix-correspondence",
+      "statement": "Wave and matrix ordered-polynomial equivalence on invariant finite Hermite domain",
+      "category": "exact conditional theorem in the specified model",
+      "hypotheses_domain": "finite Hermite combinations; no maximal-domain or all-representation claim",
+      "complete_argument": "ladder matrix elements and invariance; finite sums for every product",
+      "equations": "13.80–13.83",
+      "source_relation": "modern reconstruction; original paper context cited locally",
+      "author_status": "complete argument supplied and checked; not independent verification",
+      "independent_review": "pending",
+      "known_boundary": "No general spectral theorem, arbitrary-potential mode basis, or universal representation claim; see local text and scope map"
+    }
+  ],
+  "corpus_obligations": [
+    {
+      "source": "Part I",
+      "contribution": "full Coulomb radial and angular argument, including original singular-endpoint method",
+      "destination": "C15 extension",
+      "status": "explicit_later_obligation_not_complete"
+    },
+    {
+      "source": "Part II",
+      "contribution": "full rotor/angular separation; multidimensional oscillator scope to reconcile",
+      "destination": "C15 angular analysis; C13 separable oscillator where proved",
+      "status": "separable oscillator complete here; rotor/angular remains explicit later obligation"
+    },
+    {
+      "source": "Part III",
+      "contribution": "general stationary perturbation mechanism",
+      "destination": "C13 bounded interval construction",
+      "status": "complete in stated bounded nondegenerate ground-state scope; not unrestricted original applications"
+    },
+    {
+      "source": "Part III",
+      "contribution": "full hydrogen Stark splitting, degeneracy and line intensities",
+      "destination": "C15 extension; parent informed",
+      "status": "explicit_later_obligation_not_complete"
+    },
+    {
+      "source": "Part IV",
+      "contribution": "driven evolution, resonance, arbitrary perturbation",
+      "destination": "C13 with stated bounded-model scope",
+      "status": "complete in stated regular bounded interval scope; not arbitrary singular or continuous-spectrum model"
+    },
+    {
+      "source": "Part IV",
+      "contribution": "continuous spectrum and scattering probabilities",
+      "destination": "C14/C16",
+      "status": "explicit_later_obligation_not_complete"
+    },
+    {
+      "source": "Part IV",
+      "contribution": "relativistic-magnetic generalization",
+      "destination": "C20 supporting Klein–Gordon bridge; minimal nonrelativistic gauge calculation C13",
+      "status": "explicit_later_obligation_not_complete"
+    },
+    {
+      "source": "equivalence paper",
+      "contribution": "matrix correspondence on explicit common core",
+      "destination": "C13",
+      "status": "complete exact invariant finite Hermite domain construction"
+    },
+    {
+      "source": "equivalence paper",
+      "contribution": "general representations and unbounded operator domains",
+      "destination": "C14/C17",
+      "status": "explicit_later_obligation_not_complete"
+    },
+    {
+      "source": "1926 A58; 1927 A62–A64",
+      "contribution": "micro–macro packet, Compton effect, matter-wave energy–momentum, energy exchange",
+      "destination": "corpus audit beyond initial four-paper chapter; not silently counted complete",
+      "status": "inventory_only_further_source_research_required"
+    }
+  ],
+  "notation": {
+    "alpha": "hbar squared divided by 2m; J m^2; local C13, not fine-structure constant",
+    "inner_product": "integral f* g; linear in second argument",
+    "time_phase": "exp(-i E t/hbar)",
+    "H_space": "completion of continuous compactly supported functions under square-integral norm",
+    "H0_domain": "sum E_n^2 |c_n|^2 finite; proven equivalent Dirichlet C1/AC derivative domain",
+    "probability": "separate physical postulate, not deduced from norm conservation",
+    "units": "SI unless a dimensionless variable is explicitly defined",
+    "oscillator_length": "ell=sqrt(hbar/(m omega)); phi dimensionless, physical u=phi/sqrt(ell)",
+    "box_variables": "xi=x/L; tau=E1 t/hbar; E1=hbar^2 pi^2/(2mL^2)",
+    "current_variables": "R=L abs(psi)^2; J=hbar j/E1",
+    "cosine_potential_g": "epsilon W0/E1, dimensionless, abs(g)<=3/8",
+    "dipole_pulse_g": "epsilon q E0 L/E1, a different dimensionless field parameter explicitly distinguished",
+    "gauge": "pi=-i hbar grad-q A; Anew=A+grad chi; phinew=phi-chi_t; psinew=exp(i q chi/hbar)psi",
+    "oscillator_indices": "n>=0; interval indices n>=1",
+    "two_level_coupling": "v positive energy, not dimensionless perturbation g"
+  },
+  "checks": {
+    "author_mathematical": "all stated arguments checked by drafter, not independent",
+    "mathematical_review": "pending",
+    "historical_review": "pending",
+    "scientific_figures": "All four executed PNG figures actually viewed; all four 390px left/right browser captures and desktop opening/pulse capture actually viewed; final padding repair passed SVG geometry checks",
+    "rendering": "Passed at 1440px and390px: 854 math containers, zero errors, no document overflow, all images loaded, 79 local links valid. Browser report retains exact tested SHA; later receipt-wording-only delta explicitly recorded in freeze metadata",
+    "print": "all six open solutions present in print; PDF retained",
+    "structural_check": "86 sequential numbered equation tags; 52 unique IDs; balanced delimiters/braces; exact local anchors",
+    "source_checksums": "All five original PDF masters match saved SHA256 and page counts",
+    "status": "Author checks completed; independent acceptance pending"
+  },
+  "unresolved": [
+    "Independent mathematical and historical/source reviews remain pending",
+    "Explicit future corpus obligations in scope map are not counted complete",
+    "No general spectral theorem or arbitrary-potential complete basis is established here",
+    "No full original-page transcription/collation claim; selected exact passages checked",
+    "No embedded authentic document image; conditional image request does not require one"
+  ],
+  "drafting_model": "not exposed in runtime; do not infer a model ID",
+  "independent_review_required": {
+    "mathematics": "gpt-6.1-sol per protocol; pending",
+    "history_sources": "gpt-6.2-astra per protocol; pending",
+    "acceptance": "not yet accepted"
+  },
+  "auxiliary_proofs": [
+    {
+      "id": "C13.A1",
+      "anchor": "completion",
+      "claim": "completion is complete and has a concrete almost-everywhere function representative",
+      "argument": "Cauchy representatives and summable subsequence differences; Cauchy–Schwarz and Fatou"
+    },
+    {
+      "id": "C13.A2",
+      "anchor": "boundaries",
+      "claim": "real Robin endpoint conditions follow from endpoint functional; Green identity proves symmetry",
+      "argument": "endpoint first variation and two integrations by parts",
+      "limit": "Robin self-adjoint classification not claimed"
+    },
+    {
+      "id": "C13.A3",
+      "anchor": "separable-oscillators",
+      "claim": "product Hermite completeness and degeneracy",
+      "argument": "Fubini, section membership from summable Cc approximation, induction; separator counting"
+    },
+    {
+      "id": "C13.A4",
+      "anchor": "residual-bound",
+      "claim": "full-residual two-sided ground energy estimate",
+      "argument": "complement lower bound and nonnegative shifted squared norm"
+    },
+    {
+      "id": "C13.A5",
+      "anchor": "dipole-pulse",
+      "claim": "two-frequency finite-time first-order transition and norm/weight remainder",
+      "argument": "exact time integral, both frequency terms, Dyson tail, square difference"
+    },
+    {
+      "id": "C13.A6",
+      "anchor": "truncation",
+      "claim": "finite canonical-commutator defect equals top-state projection",
+      "argument": "basis action and trace check"
+    }
+  ],
+  "model_postulates": [
+    {
+      "id": "C13.M1",
+      "anchor": "motivation",
+      "claim": "local scalar nonrelativistic wave equation with real potential and stated boundaries",
+      "status": "model; not derived solely from classical mechanics"
+    },
+    {
+      "id": "C13.M2",
+      "anchor": "born-postulate",
+      "claim": "position probability is square-amplitude integral",
+      "status": "physical interpretation additional to conservation"
+    },
+    {
+      "id": "C13.M3",
+      "anchor": "dipole-pulse",
+      "claim": "energy-measurement modal weights are squared coefficients in the stated basis",
+      "status": "additional measurement postulate"
+    },
+    {
+      "id": "C13.M4",
+      "anchor": "gauge",
+      "claim": "minimal electromagnetic coupling",
+      "status": "additional physical model assumption"
+    }
+  ],
+  "computations": {
+    "script": "book/code/ch13_compute.py",
+    "results": "book/code/ch13-results.json",
+    "status": "executed author calculation; assertions passed",
+    "figures": 4,
+    "precision": "double precision plots/integration/ODE; 70-decimal mpmath eigensystem cross-checks at four couplings",
+    "tolerances": {
+      "box_norm": 2e-12,
+      "box_left_integral": 2e-11,
+      "oscillator_quad_epsabs": 1e-12,
+      "ode_rtol": 2e-10,
+      "ode_atol": 2e-12,
+      "ode_norm_check": 2e-09,
+      "galerkin_double_mp_difference": 2e-12
+    },
+    "numerical_limit": "finite approximations and floating-point residual evaluations are not outward-rounded interval proofs"
+  },
+  "solutions": [
+    {
+      "id": "C13.X1",
+      "anchor": "problem-neumann",
+      "status": "complete solution written; independent review pending"
+    },
+    {
+      "id": "C13.X2",
+      "anchor": "problem-domains",
+      "status": "complete solution written; independent review pending"
+    },
+    {
+      "id": "C13.X3",
+      "anchor": "problem-degenerate",
+      "status": "complete solution written; independent review pending"
+    },
+    {
+      "id": "C13.X4",
+      "anchor": "problem-gauge",
+      "status": "complete solution written; independent review pending"
+    },
+    {
+      "id": "C13.X5",
+      "anchor": "problem-rabi",
+      "status": "complete solution written; independent review pending"
+    },
+    {
+      "id": "C13.X6",
+      "anchor": "problem-cutoff",
+      "status": "complete solution written; independent review pending"
+    }
+  ],
+  "metrics": {
+    "word_tokens_including_math": 16526,
+    "sections": 17,
+    "numbered_equations": 86,
+    "propositions": 12,
+    "solved_problems": 6,
+    "figures": 4,
+    "references": 7
+  },
+  "source_claims_ledger": "book/research/ch13-source-claims.json",
+  "equation_claims_ledger": "book/research/ch13-equation-claims.json",
+  "freeze": {
+    "manuscript_sha256": "53fdcbe43b84395c415bb1386fa118ef4c3cbd97f1b1b847a99d7d573aae16d8",
+    "date_utc": "2026-12-09T08:09:52.141595+00:00",
+    "mathematical_text_previous_frozen_sha256": "77579aa528407611a3c484a889bdf31a9b06d4db55b44e48eeae6f9bc6e2c002",
+    "delta": "Only equivalent-paper narrative clarified receipt 18 March, rather than implying publication month; mathematics unchanged",
+    "independent_reviews": "pending; parent notified of both hashes"
+  },
+  "figure_ledger": "book/research/ch13-figures.json",
+  "author_check_report": "book/research/ch13-validation.json",
+  "independent_history_review": "bounded_pass; reviews/ch13-history.md",
+  "independent_mathematical_review": "bounded_pass; reviews/ch13-mathematics.md"
+}

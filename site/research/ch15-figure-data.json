@@ -1,0 +1,57 @@
+{
+  "radial": [
+    {
+      "n": 1,
+      "ell": 0,
+      "quadrature_norm": 1.0000000000000004,
+      "quadrature_error_estimate": 1.3633027301237863e-10,
+      "tail_beyond_20a": 3.572864087053659e-15,
+      "tail_error_estimate": 1.097771296492795e-17
+    },
+    {
+      "n": 2,
+      "ell": 0,
+      "quadrature_norm": 1.0000000000000002,
+      "quadrature_error_estimate": 1.4047354709638943e-09,
+      "tail_beyond_20a": 4.1678587399523e-05,
+      "tail_error_estimate": 7.798136384670132e-11
+    },
+    {
+      "n": 2,
+      "ell": 1,
+      "quadrature_norm": 1.0000000000000002,
+      "quadrature_error_estimate": 3.5144379579557345e-10,
+      "tail_beyond_20a": 1.6944743841412177e-05,
+      "tail_error_estimate": 7.25252599711124e-09
+    }
+  ],
+  "radial_grid": [
+    0,
+    20,
+    2001
+  ],
+  "stark": {
+    "upper_n": 3,
+    "lower_n": 2,
+    "equal_upper_populations": true,
+    "population_convention": "Unit incoherent weight per upper substate; divide by 9 for normalized n=3 mixture",
+    "common_unit": "11943936/6103515625",
+    "axis_positions": [
+      -8,
+      -6,
+      -5,
+      -4,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+    ]
+  }
+}

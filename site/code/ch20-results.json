@@ -1,0 +1,285 @@
+{
+  "environment": {
+    "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.2.6",
+    "scipy": "1.16.0",
+    "matplotlib": "3.9.3"
+  },
+  "units": "Dimensionless M=m=c=hbar=1, unless figure axes specify ratios",
+  "tolerances": {
+    "matrix_atol": 1e-12,
+    "quad_epsabs": 2e-10,
+    "radial_relative_residual": 1e-09
+  },
+  "clifford_max_error": 0.0,
+  "charge_conjugation_max_error": 0.0,
+  "bose1939_tables": {
+    "within_error": 0,
+    "cross_error": 0.0,
+    "identity_counterexample_trace": 4,
+    "minus_identity_counterexample_trace": -4
+  },
+  "spinor_checks": [
+    {
+      "p_over_mc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_error": 0.0
+    },
+    {
+      "p_over_mc": [
+        0.2,
+        -0.4,
+        0.7
+      ],
+      "max_error": 2.406355105363583e-16
+    },
+    {
+      "p_over_mc": [
+        2.0,
+        3.0,
+        -1.0
+      ],
+      "max_error": 4.996103468171025e-16
+    }
+  ],
+  "radial_checks": [
+    {
+      "g": 0.1,
+      "kappa": -1,
+      "nr": 0,
+      "E_over_M": 0.99498743710662,
+      "norm": 0.9999999999922807,
+      "quad_error": 1.1252846765508195e-08,
+      "moment": -0.7474937185476609,
+      "moment_formula": -0.7474937185533099,
+      "moment_error": 5.6490367938977215e-12,
+      "max_radial_relative_residual": 1.6244997714694492e-16
+    },
+    {
+      "g": 0.1,
+      "kappa": -1,
+      "nr": 1,
+      "E_over_M": 0.9987460731103327,
+      "norm": 0.9999999999989978,
+      "quad_error": 1.4035299145120916e-08,
+      "moment": -0.7493730365544635,
+      "moment_formula": -0.7493730365551663,
+      "moment_error": 7.027711745877241e-13,
+      "max_radial_relative_residual": 3.0453371869728993e-15
+    },
+    {
+      "g": 0.1,
+      "kappa": 1,
+      "nr": 1,
+      "E_over_M": 0.9987460731103327,
+      "norm": 1.0000000000001978,
+      "quad_error": 1.2807558249983328e-10,
+      "moment": 0.2493730365554635,
+      "moment_formula": 0.24937303655516635,
+      "moment_error": 2.9715119254092315e-13,
+      "max_radial_relative_residual": 2.806480942973036e-13
+    },
+    {
+      "g": 0.1,
+      "kappa": -2,
+      "nr": 0,
+      "E_over_M": 0.998749217771909,
+      "norm": 1.0000000000038085,
+      "quad_error": 1.157759874103638e-08,
+      "moment": -1.2487492177716462,
+      "moment_formula": -1.248749217771909,
+      "moment_error": 2.6290081223123707e-13,
+      "max_radial_relative_residual": 4.80383246241026e-16
+    },
+    {
+      "g": 0.1,
+      "kappa": 2,
+      "nr": 2,
+      "E_over_M": 0.9996872555384282,
+      "norm": 0.9999999999999991,
+      "quad_error": 2.430115283646184e-12,
+      "moment": 0.7496872555383063,
+      "moment_formula": 0.7496872555384282,
+      "moment_error": 1.219024881038422e-13,
+      "max_radial_relative_residual": 6.344095816519422e-12
+    },
+    {
+      "g": 0.4,
+      "kappa": -1,
+      "nr": 0,
+      "E_over_M": 0.916515138991168,
+      "norm": 1.0000000000000056,
+      "quad_error": 4.082815419081953e-09,
+      "moment": -0.7082575694860634,
+      "moment_formula": -0.7082575694955839,
+      "moment_error": 9.520495503068105e-12,
+      "max_radial_relative_residual": 1.534721509718994e-16
+    },
+    {
+      "g": 0.4,
+      "kappa": -1,
+      "nr": 1,
+      "E_over_M": 0.9789063129307033,
+      "norm": 1.00000000000003,
+      "quad_error": 4.717840229595538e-09,
+      "moment": -0.7394531564640934,
+      "moment_formula": -0.7394531564653517,
+      "moment_error": 1.2583267761101524e-12,
+      "max_radial_relative_residual": 4.558857170206554e-16
+    },
+    {
+      "g": 0.4,
+      "kappa": 1,
+      "nr": 1,
+      "E_over_M": 0.9789063129307033,
+      "norm": 1.0000000000071805,
+      "quad_error": 1.97163896320518e-09,
+      "moment": 0.23945315646502216,
+      "moment_formula": 0.23945315646535165,
+      "moment_error": 3.2948643813313083e-13,
+      "max_radial_relative_residual": 4.705302534566117e-15
+    },
+    {
+      "g": 0.4,
+      "kappa": -2,
+      "nr": 0,
+      "E_over_M": 0.9797958971132712,
+      "norm": 1.0000000000021956,
+      "quad_error": 1.8782404588452475e-09,
+      "moment": -1.2297958971131997,
+      "moment_formula": -1.2297958971132712,
+      "moment_error": 7.149836278586008e-14,
+      "max_radial_relative_residual": 2.2328197551775075e-16
+    },
+    {
+      "g": 0.4,
+      "kappa": 2,
+      "nr": 2,
+      "E_over_M": 0.9949361530051241,
+      "norm": 1.0000000000000921,
+      "quad_error": 1.0097288697006075e-10,
+      "moment": 0.7449361530051377,
+      "moment_formula": 0.7449361530051241,
+      "moment_error": 1.3655743202889425e-14,
+      "max_radial_relative_residual": 7.239803507493764e-15
+    }
+  ],
+  "sonine_mixed_overlaps": [
+    {
+      "polynomial_degree_n": 1,
+      "source_energy_N_B": 2.0,
+      "a": 2.0,
+      "required_actual": [
+        4.000000000000002,
+        0.0
+      ],
+      "formula": [
+        4.0,
+        0.0
+      ],
+      "different_overlap_n_vs_n_minus2": 0.0,
+      "different_overlap_formula": 0.0
+    },
+    {
+      "polynomial_degree_n": 2,
+      "source_energy_N_B": 3.0,
+      "a": 2.0,
+      "required_actual": [
+        6.32455532033676,
+        4.000000000000002
+      ],
+      "formula": [
+        6.324555320336759,
+        4.0
+      ],
+      "different_overlap_n_vs_n_minus2": 1.414213562373095,
+      "different_overlap_formula": 1.4142135623730951
+    },
+    {
+      "polynomial_degree_n": 3,
+      "source_energy_N_B": 3.85,
+      "a": 1.7,
+      "required_actual": [
+        8.270429251218403,
+        6.131883886686115
+      ],
+      "formula": [
+        8.270429251254134,
+        6.131883886702357
+      ],
+      "different_overlap_n_vs_n_minus2": 2.4494897427839186,
+      "different_overlap_formula": 2.449489742783178
+    },
+    {
+      "polynomial_degree_n": 5,
+      "source_energy_N_B": 6.4,
+      "a": 2.8,
+      "required_actual": [
+        13.266499161424203,
+        11.171392035016495
+      ],
+      "formula": [
+        13.2664991614216,
+        11.171392035015153
+      ],
+      "different_overlap_n_vs_n_minus2": 4.47213595499785,
+      "different_overlap_formula": 4.47213595499958
+    }
+  ],
+  "sigmar_identity_max_error": 7.468261590855958e-16,
+  "dipole_example_angular_strengths": [
+    {
+      "s": -1,
+      "kappa_final": 1,
+      "strength": 0.22222222222222066
+    },
+    {
+      "s": -1,
+      "kappa_final": -2,
+      "strength": 0.11111111111111033
+    },
+    {
+      "s": 0,
+      "kappa_final": 1,
+      "strength": 0.11111111111111258
+    },
+    {
+      "s": 0,
+      "kappa_final": -2,
+      "strength": 0.22222222222222526
+    },
+    {
+      "s": 1,
+      "kappa_final": 1,
+      "strength": 0.0
+    },
+    {
+      "s": 1,
+      "kappa_final": -2,
+      "strength": 0.333333333333331
+    }
+  ],
+  "mixed_field_angular_max_error": 1.7763569987134953e-15,
+  "landau_ladders_and_blocks_max_error": 4.884981308350689e-15,
+  "zeeman_formula_max_error": 1.7763568394002505e-15,
+  "figures": [
+    {
+      "file": "figures\\ch20-dispersion.svg",
+      "samples": 441,
+      "model": "E/M=±sqrt(1+x²); 1+x²/2−x⁴/8",
+      "sha256": "da2940c336bcf11a10239714f26ff59a7f20ffca845ed4c881cd8aa82bfb525a",
+      "status": "generated; rendered inspection separately recorded"
+    },
+    {
+      "file": "figures\\ch20-zeeman.svg",
+      "samples": 801,
+      "model": "eq20.44 l=1 mj=.5 Ea=-.5 Eb=.5",
+      "sha256": "01ffc9901fcc54209e84bc87596dd0be51b7514239a531fcae9fdaac4546f4cc",
+      "status": "generated; rendered inspection separately recorded"
+    }
+  ]
+}

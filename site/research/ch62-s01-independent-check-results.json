@@ -1,0 +1,58 @@
+{
+  "chapter_sha256": "c710db3977cbf75978955634ae2050276bfe5312e8a1c867ae6a601c0b3efa1d",
+  "checks": {
+    "scalar_to_Dirac_screening_complex": "1/4",
+    "scalar_to_Dirac_screening_real": "1/8",
+    "fundamental_mass_trace_matches_spectrum_for_N": [
+      2,
+      3,
+      6
+    ],
+    "SU2_quartic_gauge_coefficient": "9/8",
+    "SU6_nf31_coefficients": {
+      "CF": "35/12",
+      "K": "115/36",
+      "b0": "7/6",
+      "A0": "40",
+      "B0": "-98/3",
+      "C0": "115/24",
+      "discriminant": "2704/9",
+      "roots": [
+        "23/120",
+        "5/8"
+      ]
+    },
+    "positive_trajectory_RK4_from_0.1": [
+      0.1916666666666587,
+      20.00009999996673
+    ],
+    "positive_trajectory_RK4_from_0.4": [
+      0.1916666666666747,
+      20.00009999996673
+    ],
+    "flow_signs": "P positive below lower root, negative between roots, positive above upper root",
+    "figure_arrow_intervals": {
+      "roots_x": [
+        218.42592592592592,
+        531.3888888888889
+      ],
+      "arrows": [
+        [
+          140.0,
+          185.0
+        ],
+        [
+          440.0,
+          320.0
+        ],
+        [
+          565.0,
+          640.0
+        ]
+      ],
+      "valid": "right below lower root; left between roots; right above upper root"
+    }
+  },
+  "flow_svg_sha256": "35400f0b524ad7dc301616ff4cc11aa1e26448dd882883b08cb89e9166876d84",
+  "scope": "algebraic and numerical checks of the stated one-loop single-quartic SU(N) fundamental specialization; not an all-orders or nonperturbative stability result"
+}

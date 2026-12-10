@@ -1,0 +1,1328 @@
+{
+  "person": "Niels Bohr",
+  "manuscript": "book/lives/bohr.html",
+  "status": "full_life_portrait_bounded_documentary_review_passed",
+  "scope": "Full-life portrait; C06 remains technical authority for1913trilogy",
+  "source_access_limits": [
+    "C05/C06 manuscripts and ledgers consulted; source scope retained",
+    "Margrethe oral-history endpoints blocked with HTTP 403; claims rely on identified scholarly publication and letter passages, not unread transcript",
+    "Collected Works biographical opening, Nature Slater abstract, and fission abstract inspected through publicly indexed text",
+    "Formato 2016 PDF acquired; pp. 1–2 and 38–43 read; transcription quoted in scholarly study, originals not collated",
+    "Nobel biography full text acquired and read; includes later additions and date errors not adopted",
+    "Nobel 1922 lecture PDF acquired; opening and relevant classical-theory discussion text checked",
+    "Nishina 73-page PDF acquired; printed pp. 38–39 read by text extraction; no image collation",
+    "1941 archive introduction, draft translation, and cover descriptions read; no verbatim archive quotation or image reuse",
+    "No embedded image or falsevisualverificationclaim"
+  ],
+  "sources": [
+    {
+      "number": 1,
+      "id": "s-sketch",
+      "citation": "“Niels Bohr: Biographical Sketch,” in Collected Works 1, Early Work (1905–1911) (1972), opening family paragraphs. Publicly indexed passage inspected; archive's edition guide identifies the volume.",
+      "urls": [
+        "https://www.sciencedirect.com/science/article/pii/S1876050308700069",
+        "https://nbarchive.ku.dk/publications/bcw/"
+      ]
+    },
+    {
+      "number": 2,
+      "id": "s-home",
+      "citation": "Niels Bohr Institute, historical-sites guide , Bredgade 62 entry, English text. Family home, Christian's laboratory, student surface-tension work, and 1909 paper. Guide gives prize year 1907; precise award-year discrepancy with other biographies not resolved here.",
+      "urls": [
+        "https://nbi.ku.dk/hhh/historiske_steder/fysikvidenskaben/fysiktur_box/fysiktur_folder.pdf"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "s-nobel-bio",
+      "citation": "Nobel Foundation, Niels Bohr biographical account , educational opening and later family/death paragraphs. Award-era account with later additions; its inclusion of 1962 events does not make them statements written in 1922.",
+      "urls": [
+        "https://www.nobelprize.org/prizes/physics/1922/bohr/biographical/"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "s-mactutor",
+      "citation": "J. J. O'Connor and E. F. Robertson, Niels Bohr, MacTutor History of Mathematics . Family, school, thesis, grant, and appointments. Its compressed accounts of quantum debates are not adopted as proof of a winner.",
+      "urls": [
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Bohr_Niels/"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "s-love",
+      "citation": "Savannah Gignac, “Love, Literature, and the Quantum Atom,” AIP (12 February 2014), describing Finn Aaserud and J. L. Heilbron's 2013 edition. Engagement, correspondence, marriage, and excerpt of Bohr's letter; no quotation of Goethe's poem reproduced here.",
+      "urls": [
+        "https://www.aip.org/library/love-literature-and-the-quantum-atom"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "s-writing",
+      "citation": "Megan PS Formato, Writing the Atom: Niels and Margrethe Bohr and the Construction of Quantum Theory , Harvard dissertation (2016), pp. 1–2, 38–43. Local master . Margrethe to Sophie Nørlund, 15 January 1911, p. 41 n. 7; Betty Schultz interview, 17 May 1963, p. 1 n. 3. Manuscripts and later testimony distinguished.",
+      "urls": [
+        "https://dash.harvard.edu/entities/publication/73120379-0d9c-6bd4-e053-0100007fdf3b",
+        "../research/life-bohr-formato2016.pdf"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "s-rutherford-memory",
+      "citation": "N. Bohr, Rutherford Memorial Lecture 1958, elaborated text , Proceedings of the Physical Society 78 (1961), 1083–1115; pp. 1083–1085 and 1090–1092. Rutherford's letter dated 20 March 1913 is reproduced within the reminiscence. DOI 10.1088/0370-1328/78/6/301 .",
+      "urls": [
+        "https://studyres.com/doc/4220184/the-rutherford-memorial-lecture-1958-reminiscences",
+        "https://doi.org/10.1088/0370-1328/78/6/301"
+      ]
+    },
+    {
+      "number": 8,
+      "id": "s-1912-letters",
+      "citation": "Bohr to Harald, 12 June, 19 June, and 13 July 1912, excerpts in MacTutor , Manchester section. Contemporary wording transmitted through a later historical account; no autograph collation claimed.",
+      "urls": [
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Bohr_Niels/"
+      ]
+    },
+    {
+      "number": 9,
+      "id": "s-trilogy",
+      "citation": "N. Bohr, “On the Constitution of Atoms and Molecules,” Philosophical Magazine 26 (1913), Part I, 1–25 , Part II, 476–502 , Part III, 857–875 . Original Niels Bohr Archive scans and exact technical passage map in Chapter 6 ; journal issues distinct from dated closings.",
+      "urls": [
+        "../sources/primary/bohr1913_part1_original.pdf",
+        "../sources/primary/bohr1913_part2_original.pdf",
+        "../sources/primary/bohr1913_part3_original.pdf",
+        "../chapters/ch06.html#references"
+      ]
+    },
+    {
+      "number": 10,
+      "id": "s-appointments",
+      "citation": "N. Kemmer, RSE obituary of Niels Bohr , Royal Society of Edinburgh Year Book (1964), 10–14, Manchester/Copenhagen appointment paragraphs; MacTutor also reproduces the 10 March 1914 petition for a chair.",
+      "urls": [
+        "https://mathshistory.st-andrews.ac.uk/Obituaries/Bohr_Niels_RSE_Obituary/"
+      ]
+    },
+    {
+      "number": 11,
+      "id": "s-institute",
+      "citation": "Niels Bohr Institute, history of the institute (18 July 2012), opening, 1918 approval, March 1921 inauguration, and family-accommodation caption. Original official name distinguished from the 1965 renaming.",
+      "urls": [
+        "https://nbi.ku.dk/english/www/niels/bohr/institutet"
+      ]
+    },
+    {
+      "number": 12,
+      "id": "s-carlsberg-support",
+      "citation": "Carlsberg Foundation, “The Architecture of the Atom—and Two Nobel Prizes” (2026), support for the institute and continued research. Funders' retrospective institutional account; not used as a complete financial ledger.",
+      "urls": [
+        "https://carlsbergfondet.dk/en/150th-anniversary/the-architecture-of-the-atom-and-two-nobel-prizes/"
+      ]
+    },
+    {
+      "number": 13,
+      "id": "s-nobel",
+      "citation": "Nobel Foundation, 1922 Physics award record ; N. Bohr, “The Structure of the Atom,” Nobel lecture, 11 December 1922 . Local master , opening pp. 7–8 and discussion of classical electrodynamics. Award category, citation, and dated lecture distinguished.",
+      "urls": [
+        "https://www.nobelprize.org/prizes/physics/1922/summary/",
+        "https://www.nobelprize.org/uploads/2018/06/bohr-lecture.pdf",
+        "../research/life-bohr-nobel1922.pdf"
+      ]
+    },
+    {
+      "number": 14,
+      "id": "s-residence",
+      "citation": "Niels Bohr Institute, Carlsberg Honorary Residence historical account (6 August 2009). Jacobsen's bequest, selection, upkeep, and residence 1932–1962. This specialized entry and the foundation's account control over a different NBI page's 1931 move date.",
+      "urls": [
+        "https://nbi.ku.dk/english/www/historical_sites/physical_science/the_carlsberg_honorary_residence/"
+      ]
+    },
+    {
+      "number": 15,
+      "id": "s-bks",
+      "citation": "N. Bohr, H. A. Kramers, and J. C. Slater, “The Quantum Theory of Radiation,” Philosophical Magazine 47 (1924), 785–802, DOI 10.1080/14786442408565262 . D. H. Delphenich translation of the German version , Zeitschrift für Physik 24, 69–87; statistical conservation and virtual radiation proposal.",
+      "urls": [
+        "https://doi.org/10.1080/14786442408565262",
+        "https://www.neo-classical-physics.info/uploads/3/4/3/6/34363841/bohr_kramers_slater_-_radiation.pdf"
+      ]
+    },
+    {
+      "number": 16,
+      "id": "s-slater",
+      "citation": "J. C. Slater, “The Nature of Radiation,” Nature 116 (1 August 1925), 278. Contemporary discussion of the Bothe–Geiger and Compton experiments and their conflict with BKS; publicly indexed text inspected.",
+      "urls": [
+        "https://www.nature.com/articles/116278a0"
+      ]
+    },
+    {
+      "number": 17,
+      "id": "s-como",
+      "citation": "N. Bohr, “The Quantum Postulate and the Recent Development of Atomic Theory,” Nature 121 (14 April 1928), 580–590; opening and note identifying the 16 September 1927 Como lecture. Original printed-text scan , text inspected; no new image collation claimed.",
+      "urls": [
+        "https://doi.org/10.1038/121580a0",
+        "https://informationphilosopher.com/solutions/scientists/bohr/Como_Nature.pdf"
+      ]
+    },
+    {
+      "number": 18,
+      "id": "s-einstein-letters",
+      "citation": "Collected Papers of Albert Einstein 13, documents 386 and 421 , German/English texts: Bohr to Einstein, 11 November 1922; Einstein to Bohr, 10 January 1923. Archive numbers 8 073 and 89 896. Printed transcription, not autograph images.",
+      "urls": [
+        "https://www.einstein.caltech.edu/documents/27041/nobel-ae-bohr.pdf"
+      ]
+    },
+    {
+      "number": 19,
+      "id": "s-epr",
+      "citation": "N. Bohr, “Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?” Physical Review 48 (15 October 1935), 696–702; abstract states the proposed response to EPR. The original EPR paper is Physical Review 47, 777–780 (1935). No claim here to have settled the later debate.",
+      "urls": [
+        "https://doi.org/10.1103/PhysRev.48.696"
+      ]
+    },
+    {
+      "number": 20,
+      "id": "s-casimir",
+      "citation": "H. B. G. Casimir recollection excerpt in MacTutor, Niels Bohr , following the complementarity section. Games, sports, and light conversation as relaxation; retrospective testimony.",
+      "urls": [
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Bohr_Niels/"
+      ]
+    },
+    {
+      "number": 21,
+      "id": "s-family-record",
+      "citation": "Nobel biographical account [3], family paragraph; Niels Bohr Archive, B930, Casimir, Niels, Christian, Hans, and Ernest at Tisvilde, catalogued 1930 . Catalogue identification inspected; image itself uncollated. Catalogue's stated age 18 for Christian conflicts with the 1916 birth and July 1934 accident; age omitted.",
+      "urls": [
+        "https://arkiv.dk/en/vis/6013392"
+      ]
+    },
+    {
+      "number": 22,
+      "id": "s-christian",
+      "citation": "Betty Schultz to Yoshio Nishina, 5 July 1934, Nishina Memorial Foundation published correspondence selection , printed pp. 38–39 (PDF pp. 40–41). Local master ; typed text extraction inspected. The letter's contemporary account is distinguished from later accident reconstructions.",
+      "urls": [
+        "https://www.nishina-mf.or.jp/wp/wp-content/uploads/2020/03/OCR_nkz-20.pdf",
+        "../research/life-bohr-nishina-letters.pdf"
+      ]
+    },
+    {
+      "number": 23,
+      "id": "s-harald-child",
+      "citation": "Vejlemuseerne/Kulturmuseet, Harald Bohr profile (updated 29 August 2025), based on institutional records and family letters. Placement, Margrethe's 1932 letter, care, and June 1938 illness/death. Danish text read; no quotation of its period diagnostic language or independent modern diagnosis.",
+      "urls": [
+        "https://www.kulturmuseet.dk/tidligere-udstillinger/slotte-til-idioter/persongalleri/harald/"
+      ]
+    },
+    {
+      "number": 24,
+      "id": "s-levi",
+      "citation": "Rebecka Mähring, “The Extraordinary Life and Science of Hilde Levi,” APS News (14 November 2023), arrival and institute-work paragraphs. Draws on oral histories and Hilde Levi Collection, Niels Bohr Archive. Includes the Federation of University Women's role, research, and gendered labor.",
+      "urls": [
+        "https://www.aps.org/apsnews/2023/11/hilde-levi"
+      ]
+    },
+    {
+      "number": 25,
+      "id": "s-1941-edition",
+      "citation": "Niels Bohr Archive, 2002 introduction to documents concerning the 1941 Bohr–Heisenberg meeting ; document descriptions . Dating, draft status, hands, later greetings, and cautions. Publication terms do not grant general image or quotation permission; this portrait paraphrases and links.",
+      "urls": [
+        "https://nba-old.nbi.dk/papers/introduction.htm",
+        "https://nba-old.nbi.dk/papers/docs/cover.html"
+      ]
+    },
+    {
+      "number": 26,
+      "id": "s-1941-draft",
+      "citation": "Niels Bohr Archive, Document 1, English translation , late 1957/early 1958 unsent draft, three pages, in Aage Petersen's handwriting. Bohr's recollection, not a 1941 transcript; no verbatim quotation reproduced.",
+      "urls": [
+        "https://nba-old.nbi.dk/papers/docs/d01tra.htm"
+      ]
+    },
+    {
+      "number": 27,
+      "id": "s-war-career",
+      "citation": "Atomic Heritage Foundation/Nuclear Museum, Niels Bohr profile , opening war-career paragraphs. Sweden, Britain, US, consultant role, and pseudonym. Compressed timeline errors or unsupported claims elsewhere are not adopted.",
+      "urls": [
+        "https://ahf.nuclearmuseum.org/ahf/profile/niels-bohr/"
+      ]
+    },
+    {
+      "number": 28,
+      "id": "s-fission",
+      "citation": "N. Bohr and J. A. Wheeler, “The Mechanism of Nuclear Fission,” Physical Review 56 (1 September 1939), 426–450. Authorship, date, and theoretical scope verified from journal abstract; no independent technical rederivation in this portrait.",
+      "urls": [
+        "https://doi.org/10.1103/PhysRev.56.426"
+      ]
+    },
+    {
+      "number": 29,
+      "id": "s-los-alamos",
+      "citation": "Alex Wellerstein, “What Did Bohr Do at Los Alamos?” (11 May 2015), technical-work discussion and notes 4–8. Bacher interview dated 30 July 1984, Caltech papers box 48 folder 5; wartime laboratory documents separately identified.",
+      "urls": [
+        "https://blog.nuclearsecrecy.com/2015/05/11/bohr-at-los-alamos/"
+      ]
+    },
+    {
+      "number": 30,
+      "id": "s-churchill-letter",
+      "citation": "N. Bohr to W. S. Churchill, 22 May 1944, Nuclear Museum primary-document transcription . Anglo-American collaboration and future international consequences; dated contemporary letter.",
+      "urls": [
+        "https://ahf.nuclearmuseum.org/ahf/key-documents/bohr-letter-churchill/"
+      ]
+    },
+    {
+      "number": 31,
+      "id": "s-hyde-park",
+      "citation": "Aide-mémoire initialed by Roosevelt and Churchill, Hyde Park, September 1944 , Foreign Relations of the United States, Conference at Quebec , document 299, paragraphs 1–3 and editorial note 2. Policy record, not evidence that Bohr leaked information.",
+      "urls": [
+        "https://history.state.gov/historicaldocuments/frus1944Quebec/d299"
+      ]
+    },
+    {
+      "number": 32,
+      "id": "s-open-letter",
+      "citation": "N. Bohr, Open Letter to the United Nations, 9 June 1950 , published J. H. Schultz, Copenhagen; reprinted Bulletin of the Atomic Scientists 6(7), 213–217, 219. Science History Institute booklet record confirms identity; access is distinct from permission to reproduce a facsimile.",
+      "urls": [
+        "https://www.atomicarchive.com/resources/documents/deterrence/bohr-un-letter.html",
+        "https://archives.sciencehistory.org/repositories/3/resources/197"
+      ]
+    },
+    {
+      "number": 33,
+      "id": "s-frus1950",
+      "citation": "R. Gordon Arneson, memorandum of conversation, 26 June 1950, and attached Danish aide-mémoire of 21 June , FRUS 1950 I, document 25, pp. 76–79. Speaker attribution retained, including ambassador's report of Bohr's position on Stockholm Appeal.",
+      "urls": [
+        "https://history.state.gov/historicaldocuments/frus1950v01/d25"
+      ]
+    },
+    {
+      "number": 34,
+      "id": "s-cern",
+      "citation": "CERN, Theory Division's Copenhagen history , timeline entry for 1 October 1957. Group began 1952; Bohr led until September 1954; Christian Møller succession and staged move to Geneva.",
+      "urls": [
+        "https://timeline.web.cern.ch/closure-cerns-theoretical-study-division-copenhagen"
+      ]
+    },
+    {
+      "number": 35,
+      "id": "s-peace-prize",
+      "citation": "Dwight D. Eisenhower, presentation remarks for first Atoms for Peace Award , 24 October 1957. Contemporary ceremonial statement. UN Secretary-General's selection statement , 13 March 1957, is earlier than the presentation.",
+      "urls": [
+        "https://www.presidency.ucsb.edu/documents/remarks-the-presentation-professor-niels-henrik-david-bohr-the-first-atoms-for-peace-award",
+        "https://digitallibrary.un.org/record/3993120/files/SG_569-EN.pdf"
+      ]
+    },
+    {
+      "number": 36,
+      "id": "s-archive-gift",
+      "citation": "Niels Bohr Archive, Annual Report 2005 , general remarks, p. 1: Margrethe's deed of gift and the archive's 1985 institutional settlement. AIP, “Family Stories in the Archives” , identifies her 1963 interview and participants; direct interview access blocked in this author session.",
+      "urls": [
+        "https://nbarchive.ku.dk/doc/Annual_Report-2005.pdf",
+        "https://www.aip.org/library/ex-libris-universum/family-stories-in-the-archives"
+      ]
+    },
+    {
+      "number": 37,
+      "id": "s-family-catalogue",
+      "citation": "AIP International Catalog of Sources, Niels Bohr family correspondence , held at the Niels Bohr Archive. Describes letters by several family members; catalogue evidence for holdings only.",
+      "urls": [
+        "https://history.aip.org/history/catalog/icos/3840.html"
+      ]
+    }
+  ],
+  "life_events": [
+    {
+      "id": "B01",
+      "date": "1885",
+      "claim": "Birth, parents, and class position",
+      "section": "childhood",
+      "sources": [
+        1,
+        3
+      ],
+      "evidence_type": "later scholarly biography and Nobel biography",
+      "exact_locator": "Biographical Sketch opening family paragraphs; Nobel opening",
+      "passage_support": "7 October Copenhagen; Christian physiologist, Ellen Adler; prosperous intellectual household",
+      "limits": "No causal inference from favorable upbringing to later discovery"
+    },
+    {
+      "id": "B02",
+      "date": "childhood",
+      "claim": "Jenny, Niels, and Harald",
+      "section": "childhood",
+      "sources": [
+        1,
+        4
+      ],
+      "evidence_type": "scholarly biographical reconstruction",
+      "exact_locator": "MacTutor opening family paragraphs",
+      "passage_support": "Three siblings and university-connected home",
+      "limits": "No dialogue or mental state invented"
+    },
+    {
+      "id": "B03",
+      "date": "1886–1911",
+      "claim": "Home and laboratory access",
+      "section": "childhood",
+      "sources": [
+        2
+      ],
+      "evidence_type": "institutional historical guide",
+      "exact_locator": "Bredgade 62 entry, English paragraphs",
+      "passage_support": "Family home tied to father’s appointment; physiology laboratory behind house; student experiment",
+      "limits": "Access explained concretely, not as innate ingenuity"
+    },
+    {
+      "id": "B04",
+      "date": "student years / 1909",
+      "claim": "Surface-tension research and publication",
+      "section": "childhood",
+      "sources": [
+        2
+      ],
+      "evidence_type": "institutional history with original-paper identification",
+      "exact_locator": "Bredgade guide, experimental-work paragraph",
+      "passage_support": "Student work on oscillating liquid jets; 1909 journal publication",
+      "limits": "Guide 1907 prize vs MacTutor 1906 discrepancy; prize year omitted; Nobel biography 1908 publication not followed"
+    },
+    {
+      "id": "B05",
+      "date": "1903–1911",
+      "claim": "Education and teachers",
+      "section": "childhood",
+      "sources": [
+        3,
+        4
+      ],
+      "evidence_type": "later biographies",
+      "exact_locator": "Nobel educational opening; MacTutor university paragraphs",
+      "passage_support": "Gammelholm, Copenhagen; masters1909 doctorate1911; Christiansen; Høffding discussions",
+      "limits": "Nobel commemorative genius wording is analyzed rather than adopted"
+    },
+    {
+      "id": "B06",
+      "date": "school and adult years",
+      "claim": "Harald relationship and football",
+      "section": "childhood",
+      "sources": [
+        4
+      ],
+      "evidence_type": "biography quoting acquaintances and correspondence",
+      "exact_locator": "MacTutor school/brothers paragraphs",
+      "passage_support": "Close brothers; both football players; Harald Olympic team",
+      "limits": "Niels not said to play for Denmark nationally"
+    },
+    {
+      "id": "B07",
+      "date": "February–May1911",
+      "claim": "Father death and thesis dedication",
+      "section": "childhood",
+      "sources": [
+        4
+      ],
+      "evidence_type": "biography identifying thesis",
+      "exact_locator": "MacTutor thesis paragraph",
+      "passage_support": "Father died before defense; thesis dedicated to him; classical metals limitations",
+      "limits": "No loss-caused-quantum-discovery claim"
+    },
+    {
+      "id": "B08",
+      "date": "1910–1912",
+      "claim": "Engagement and marriage",
+      "section": "margrethe",
+      "sources": [
+        5
+      ],
+      "evidence_type": "letter-edition account in AIP",
+      "exact_locator": "AIP Gignac article opening",
+      "passage_support": "1910 engagement; letters while in England; August1912 marriage",
+      "limits": "No imaginary Margrethe response to Bohr’s affectionate letter"
+    },
+    {
+      "id": "B09",
+      "date": "England correspondence",
+      "claim": "Literature and shared plans",
+      "section": "margrethe",
+      "sources": [
+        5
+      ],
+      "evidence_type": "primary letter excerpt through edition discussion",
+      "exact_locator": "Gignac paragraphs surrounding Goethe excerpt",
+      "passage_support": "Literature and appeal for shared active life",
+      "limits": "Excerpt exact date not supplied by AIP page; date not invented; no Goethe reproduction"
+    },
+    {
+      "id": "B10",
+      "date": "15January1911",
+      "claim": "Margrethe’s own report of transcription",
+      "section": "margrethe",
+      "sources": [
+        6
+      ],
+      "evidence_type": "contemporary letter in scholarly edition",
+      "exact_locator": "Formato p41 n7, Margrethe to Sophie Nørlund",
+      "passage_support": "Transcription for Niels and discussion of intelligibility with Harald",
+      "limits": "Not a claim that handwriting establishes authorship of equations"
+    },
+    {
+      "id": "B11",
+      "date": "career writing practices",
+      "claim": "Margrethe in drafts and revision",
+      "section": "margrethe",
+      "sources": [
+        6
+      ],
+      "evidence_type": "scholarly manuscript and oral-history study",
+      "exact_locator": "Formato pp38–43, especially p39",
+      "passage_support": "Reading, dictation, manuscript work; evidence from handwriting and later family accounts",
+      "limits": "Different evidential forms identified; no hidden-coauthor claim"
+    },
+    {
+      "id": "B12",
+      "date": "1963 remembering earlier work",
+      "claim": "Betty Schultz retyping",
+      "section": "margrethe",
+      "sources": [
+        6
+      ],
+      "evidence_type": "oral history quoted by later scholarly study",
+      "exact_locator": "Formato pp1–2 n3, interview17May1963",
+      "passage_support": "Repeated revision after manuscript seemed complete",
+      "limits": "Later recollection, not contemporary labor time sheet"
+    },
+    {
+      "id": "B13",
+      "date": "1911–1912",
+      "claim": "Carlsberg grant, Cambridge, Manchester",
+      "section": "england",
+      "sources": [
+        4
+      ],
+      "evidence_type": "biography and dated letters",
+      "exact_locator": "MacTutor grant/Thomson/Manchester paragraphs",
+      "passage_support": "Travel grant; Cambridge arrangement not sustained; Manchester1912",
+      "limits": "No neat hindsight plan toward1913 trilogy"
+    },
+    {
+      "id": "B14",
+      "date": "1958/1961 remembering1911–1912",
+      "claim": "Rutherford dinner and experimental introduction",
+      "section": "england",
+      "sources": [
+        7
+      ],
+      "evidence_type": "retrospective first-person memorial lecture",
+      "exact_locator": "Bohr pp1083–1085",
+      "passage_support": "Dinner1911, subsequent arrangement, Geiger/Makower/Marsden course",
+      "limits": "Lecture1958 expanded1961, not contemporary journal"
+    },
+    {
+      "id": "B15",
+      "date": "June–July1912",
+      "claim": "Preliminary progress to Harald",
+      "section": "england",
+      "sources": [
+        8
+      ],
+      "evidence_type": "contemporary letters excerpted in biography",
+      "exact_locator": "12June19June13July1912 letters in MacTutor",
+      "passage_support": "Enthusiasm and incomplete calculations/manuscript delay",
+      "limits": "Not every1913 postulate presumed already present"
+    },
+    {
+      "id": "B16",
+      "date": "1913",
+      "claim": "Trilogy issue dates and scope",
+      "section": "atom",
+      "sources": [
+        9
+      ],
+      "evidence_type": "original scientific publications",
+      "exact_locator": "PartI1–25 July; PartII476–502 September; PartIII857–875 November; PartI closing",
+      "passage_support": "Atoms,molecules,spectra,nuclei,stability;5April closing vsJulyissue",
+      "limits": "C06 controls technical interpretation; no modern complete atom projected back"
+    },
+    {
+      "id": "B17",
+      "date": "1913",
+      "claim": "Acknowledgments and incompatible premises",
+      "section": "atom",
+      "sources": [
+        9
+      ],
+      "evidence_type": "contemporary papers",
+      "exact_locator": "PartI1–15 and PartsII/III",
+      "passage_support": "Rutherford Planck Einstein Nicholson; conditional mechanics plus quantum restrictions",
+      "limits": "Does not claim a self-consistent electrodynamic replacement"
+    },
+    {
+      "id": "B18",
+      "date": "20March1913",
+      "claim": "Rutherford letter",
+      "section": "atom",
+      "sources": [
+        7
+      ],
+      "evidence_type": "contemporary letter reproduced in later memoir",
+      "exact_locator": "Bohr1961 pp1090–1092",
+      "passage_support": "Spectral praise and objection to transition frequency",
+      "limits": "Publication communicator distinct from endorsement of assumptions"
+    },
+    {
+      "id": "B19",
+      "date": "1914–1916",
+      "claim": "Seeking chair and return to Manchester",
+      "section": "atom",
+      "sources": [
+        10,
+        4
+      ],
+      "evidence_type": "near-contemporary obituary and petition excerpt",
+      "exact_locator": "Kemmer appointment paragraphs; MacTutor10March1914petition",
+      "passage_support": "Manchester then Copenhagen professor1916",
+      "limits": "Institutional work separate from scientific recognition"
+    },
+    {
+      "id": "B20",
+      "date": "1918–1921",
+      "claim": "Institute approval and opening",
+      "section": "institute",
+      "sources": [
+        11
+      ],
+      "evidence_type": "institutional historical account",
+      "exact_locator": "NBI opening/approval/dedication paragraphs",
+      "passage_support": "Approval1918, March1921opening; prior facilities inadequate",
+      "limits": "Administrative appointment1920 not conflated with1921opening"
+    },
+    {
+      "id": "B21",
+      "date": "1921 onward",
+      "claim": "Family accommodation",
+      "section": "institute",
+      "sources": [
+        11
+      ],
+      "evidence_type": "institutional catalogue/history caption",
+      "exact_locator": "NBI family photograph caption",
+      "passage_support": "Niels Margrethe sons in first-floor accommodation",
+      "limits": "No inference of particular conversation from photograph"
+    },
+    {
+      "id": "B22",
+      "date": "institute development",
+      "claim": "Foundation support",
+      "section": "institute",
+      "sources": [
+        12
+      ],
+      "evidence_type": "funder institutional history",
+      "exact_locator": "Carlsberg architecture article support paragraph",
+      "passage_support": "Foundation supported founding and ongoing research",
+      "limits": "Not presented as complete budget or sole funder"
+    },
+    {
+      "id": "B23",
+      "date": "1922",
+      "claim": "Nobel recognition and lecture",
+      "section": "institute",
+      "sources": [
+        13
+      ],
+      "evidence_type": "official award record and primary lecture",
+      "exact_locator": "1922award; lecture11December1922 opening pp7–8",
+      "passage_support": "Atomic structure and radiation recognition; survey within evolving program",
+      "limits": "Prize does not validate unsuccessful ring/molecular proposals"
+    },
+    {
+      "id": "B24",
+      "date": "1932–1962",
+      "claim": "Honorary residence and conditions",
+      "section": "institute",
+      "sources": [
+        14
+      ],
+      "evidence_type": "specialized institutional history",
+      "exact_locator": "NBI residence entry bequest/selection/upkeep paragraphs",
+      "passage_support": "Life occupancy; academy selection; foundation upkeep",
+      "limits": "Not property gift for Nobel;1932 preferred over conflicting generalNBI1931"
+    },
+    {
+      "id": "B25",
+      "date": "1924–1925",
+      "claim": "BKS hypothesis and experimental correction",
+      "section": "conversation",
+      "sources": [
+        15,
+        16
+      ],
+      "evidence_type": "contemporary theory and coauthor letter",
+      "exact_locator": "BKS statistical conservation proposal; SlaterNature116p278",
+      "passage_support": "Exact individual conservation relaxed; coincidence/direction tests contradicted",
+      "limits": "No inference that all Bohr ideas failed or all later theory follows directly"
+    },
+    {
+      "id": "B26",
+      "date": "1927–1928",
+      "claim": "Como lecture and published paper",
+      "section": "conversation",
+      "sources": [
+        17
+      ],
+      "evidence_type": "primary paper opening and footnote",
+      "exact_locator": "Nature121580–590, opening and note1",
+      "passage_support": "September1927lecture, April1928paper; classical language and quantum phenomena",
+      "limits": "Complementarity not projected unchanged into1913"
+    },
+    {
+      "id": "B27",
+      "date": "1922–1923",
+      "claim": "Einstein regard and congratulations",
+      "section": "conversation",
+      "sources": [
+        18
+      ],
+      "evidence_type": "contemporary letters in documentary edition",
+      "exact_locator": "CPAE13docs386/421,11Nov1922/10Jan1923",
+      "passage_support": "Warm language; appreciation and regard",
+      "limits": "Not proof of quantum-interpretive agreement; no autograph collation"
+    },
+    {
+      "id": "B28",
+      "date": "1935",
+      "claim": "Bohr’s EPR response",
+      "section": "conversation",
+      "sources": [
+        19
+      ],
+      "evidence_type": "primary paper abstract",
+      "exact_locator": "PhysicalReview48p696abstract,15October1935",
+      "passage_support": "Contests EPR reality criterion; claims completeness within scope",
+      "limits": "Author’s argument, not editorial declaration that later debate settled"
+    },
+    {
+      "id": "B29",
+      "date": "working practice",
+      "claim": "Repeated drafts and time demands",
+      "section": "conversation",
+      "sources": [
+        6
+      ],
+      "evidence_type": "scholarly archival reconstruction",
+      "exact_locator": "Formato introduction1–2 and chapter2",
+      "passage_support": "Drafting cost time of family, secretary, and colleagues",
+      "limits": "No medical diagnosis, nor all revisions presumed improvements"
+    },
+    {
+      "id": "B30",
+      "date": "later recollection",
+      "claim": "Casimir on relaxation",
+      "section": "family",
+      "sources": [
+        20
+      ],
+      "evidence_type": "retrospective participant testimony",
+      "exact_locator": "MacTutor Casimir excerpt following complementarity",
+      "passage_support": "Crosswords,sport,light discussion",
+      "limits": "No universal account of every day"
+    },
+    {
+      "id": "B31",
+      "date": "family years",
+      "claim": "Six sons and Tisvilde setting",
+      "section": "family",
+      "sources": [
+        3,
+        21
+      ],
+      "evidence_type": "official biography and archive catalogue",
+      "exact_locator": "Nobel family paragraph; NBA B930catalogue",
+      "passage_support": "Six sons; catalogue identifies Casimir,Niels,several sons,Tisvilde1930",
+      "limits": "No unviewed-image claims or imagined conversation; catalogue age conflict omitted"
+    },
+    {
+      "id": "B32",
+      "date": "5July1934",
+      "claim": "Schultz reports Christian’s death",
+      "section": "family",
+      "sources": [
+        22
+      ],
+      "evidence_type": "contemporary typed letter in later published selection",
+      "exact_locator": "Printed38–39 PDF40–41; signatureBettySchultz",
+      "passage_support": "Sailing accident; planned walking holiday; search; travel canceled; familyTisvilde",
+      "limits": "No later reconstruction, exact dialogue, age18 error, or theory-causing-grief claim"
+    },
+    {
+      "id": "B33",
+      "date": "1932–1938",
+      "claim": "Young Harald’s care and death",
+      "section": "family",
+      "sources": [
+        23
+      ],
+      "evidence_type": "museum study of institutional records/family letters",
+      "exact_locator": "VejleHaraldpage placement,Margrethe1932letter,illness/deathparagraphs",
+      "passage_support": "Child required extensive care; Brejning; died1938",
+      "limits": "Period dehumanizing classifications not adopted; doctor’s mind-reading not treated as fact"
+    },
+    {
+      "id": "B34",
+      "date": "1934",
+      "claim": "Hilde Levi arrival",
+      "section": "occupation",
+      "sources": [
+        24
+      ],
+      "evidence_type": "historical account using oral histories and papers",
+      "exact_locator": "Mähring, APS, arrival paragraph",
+      "passage_support": "Doctorate completed; Federation of University Women arranged with Bohr; research with Franck and Hevesy",
+      "limits": "Levi and organization credited as agents, not passive rescue"
+    },
+    {
+      "id": "B35",
+      "date": "Copenhagen work",
+      "claim": "Levi research and gendered labor",
+      "section": "occupation",
+      "sources": [
+        24
+      ],
+      "evidence_type": "oral-history-based scholarly account",
+      "exact_locator": "APS research and secretary/helper paragraphs",
+      "passage_support": "Research plus typing, calls, and serving; later varied career",
+      "limits": "Opportunity did not remove unequal expectations"
+    },
+    {
+      "id": "B36",
+      "date": "1941 / 1957–1962 / 2002",
+      "claim": "Heisenberg visit and later records",
+      "section": "occupation",
+      "sources": [
+        25
+      ],
+      "evidence_type": "archival documentary edition",
+      "exact_locator": "NBA introduction paragraphs 1–15; cover descriptions",
+      "passage_support": "September 1941 visit; unsent drafts later; released 2002",
+      "limits": "No contemporary transcript claimed; no archive quotations or images reused"
+    },
+    {
+      "id": "B37",
+      "date": "1957/1958 recalling 1941",
+      "claim": "Bohr disputes Jungk/Heisenberg account",
+      "section": "occupation",
+      "sources": [
+        26
+      ],
+      "evidence_type": "unsent retrospective draft in assistant’s hand",
+      "exact_locator": "Document 1, English translation, pp. 1–2",
+      "passage_support": "Understood serious German weapons work; distinguishes feasibility knowledge from reaction to race",
+      "limits": "Bohr’s vivid-memory assertion not proof of exact recollection"
+    },
+    {
+      "id": "B38",
+      "date": "1961 contacts",
+      "claim": "Later greeting and response",
+      "section": "occupation",
+      "sources": [
+        25
+      ],
+      "evidence_type": "documentary catalogue and transmitted letter",
+      "exact_locator": "Cover documents 2–5; introduction birthday discussion",
+      "passage_support": "Birthday drafts and Heisenberg response; continuing contact",
+      "limits": "Contact does not resolve 1941 disagreement or establish secret pact"
+    },
+    {
+      "id": "B39",
+      "date": "1943–1945",
+      "claim": "Escape and weapons consultancy",
+      "section": "weapons",
+      "sources": [
+        27
+      ],
+      "evidence_type": "institutional historical profile",
+      "exact_locator": "Nuclear Museum opening war paragraphs",
+      "passage_support": "Sweden, Britain, US; British connection; Los Alamos, Nicholas Baker",
+      "limits": "No invented escape dialogue, oxygen-mask anecdote, or exact contested dates"
+    },
+    {
+      "id": "B40",
+      "date": "1939",
+      "claim": "Bohr–Wheeler fission paper",
+      "section": "weapons",
+      "sources": [
+        28
+      ],
+      "evidence_type": "primary scientific paper abstract",
+      "exact_locator": "Physical Review 56, 426–450, 1 September 1939, abstract",
+      "passage_support": "Joint theoretical mechanism account",
+      "limits": "Not credited with sole discovery; no technical rederivation claimed"
+    },
+    {
+      "id": "B41",
+      "date": "wartime; 1984 recollection",
+      "claim": "Technical contribution at Los Alamos",
+      "section": "weapons",
+      "sources": [
+        29
+      ],
+      "evidence_type": "historian synthesis of wartime documents and later interview",
+      "exact_locator": "Wellerstein technical discussion and notes 4–8; Bacher, 30 July 1984",
+      "passage_support": "Consultation including neutron initiator; laboratory history and colloquium records",
+      "limits": "No counterfactual indispensability or purely moral role"
+    },
+    {
+      "id": "B42",
+      "date": "22 May 1944",
+      "claim": "Letter to Churchill",
+      "section": "weapons",
+      "sources": [
+        30
+      ],
+      "evidence_type": "contemporary letter transcription",
+      "exact_locator": "Nuclear Museum letter, 22 May 1944",
+      "passage_support": "Anglo-American work and international consequences",
+      "limits": "Concern before public bomb use did not cancel participation"
+    },
+    {
+      "id": "B43",
+      "date": "September 1944",
+      "claim": "Hyde Park policy and suspicions",
+      "section": "weapons",
+      "sources": [
+        31
+      ],
+      "evidence_type": "contemporary state policy record",
+      "exact_locator": "FRUS, Quebec, document 299, paragraphs 1–3, note 2",
+      "passage_support": "Secrecy continued; inquiries about Bohr leakage risk",
+      "limits": "Not proof he actually leaked; 18/19 date discrepancy retained"
+    },
+    {
+      "id": "B44",
+      "date": "9 June 1950",
+      "claim": "Open Letter",
+      "section": "open-world",
+      "sources": [
+        32
+      ],
+      "evidence_type": "primary public letter",
+      "exact_locator": "Opening, self-account, final openness appeal",
+      "passage_support": "Reciprocal information and security; international-order argument",
+      "limits": "Not proof of feasibility or unanimous reception"
+    },
+    {
+      "id": "B45",
+      "date": "21/26 June 1950",
+      "claim": "Diplomatic reception",
+      "section": "open-world",
+      "sources": [
+        33
+      ],
+      "evidence_type": "contemporary conversation memorandum and annex",
+      "exact_locator": "FRUS 1950 I, document 25, pp. 76–79",
+      "passage_support": "Initiative without prior consultation; Danish cabinet support; US practical reservations",
+      "limits": "Speakers distinguished; not all politicians assigned one position"
+    },
+    {
+      "id": "B46",
+      "date": "June 1950, reported",
+      "claim": "Stockholm Appeal position",
+      "section": "open-world",
+      "sources": [
+        33
+      ],
+      "evidence_type": "diplomat’s contemporary report",
+      "exact_locator": "Arneson memorandum, Stockholm paragraph",
+      "passage_support": "Ambassador reports Bohr refused to sign",
+      "limits": "Not direct Bohr letter, nor all peace campaigns equated"
+    },
+    {
+      "id": "B47",
+      "date": "1952–1957",
+      "claim": "CERN Copenhagen theory group",
+      "section": "later",
+      "sources": [
+        34
+      ],
+      "evidence_type": "official institutional timeline",
+      "exact_locator": "CERN closure entry, 1 October 1957",
+      "passage_support": "Began 1952; Bohr led until September 1954; Møller succession; staged move to Geneva",
+      "limits": "No sole CERN founder claim"
+    },
+    {
+      "id": "B48",
+      "date": "1957",
+      "claim": "Atoms for Peace Award",
+      "section": "later",
+      "sources": [
+        35
+      ],
+      "evidence_type": "contemporary official remarks",
+      "exact_locator": "Eisenhower, 24 October 1957; UN selection statement, 13 March",
+      "passage_support": "First award presentation and ceremonial values",
+      "limits": "Honor is not universal ethical verdict"
+    },
+    {
+      "id": "B49",
+      "date": "18 November 1962",
+      "claim": "Death",
+      "section": "later",
+      "sources": [
+        3
+      ],
+      "evidence_type": "official Nobel biographical record, later addition",
+      "exact_locator": "Nobel final death sentence",
+      "passage_support": "Died in Copenhagen",
+      "limits": "No clinical cause or fictional last conversation"
+    },
+    {
+      "id": "B50",
+      "date": "1963; 1985",
+      "claim": "Margrethe interviews and archive gift",
+      "section": "later",
+      "sources": [
+        36
+      ],
+      "evidence_type": "archive institutional report and interview catalogue",
+      "exact_locator": "Annual Report 2005, general remarks; AIP family archives article",
+      "passage_support": "1963 interview; deed of gift secured independent archive in 1985",
+      "limits": "Direct oral history blocked; not claimed fully read"
+    },
+    {
+      "id": "B51",
+      "date": "surviving holdings",
+      "claim": "Family correspondence breadth",
+      "section": "later",
+      "sources": [
+        37
+      ],
+      "evidence_type": "archival finding aid",
+      "exact_locator": "AIP ICOS 3840, scope",
+      "passage_support": "Margrethe, Ellen, Jenny, and other relatives represented",
+      "limits": "Holdings do not establish unread letter contents"
+    }
+  ],
+  "relationships": [
+    {
+      "person": "Christian Bohr and Ellen Adler",
+      "documented_role": "parents; laboratory/educational access",
+      "sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "events": [
+        "B01",
+        "B03",
+        "B05",
+        "B07"
+      ],
+      "limit": "No intimacy or motive inferred merely from coauthorship or common address"
+    },
+    {
+      "person": "Jenny and Harald Bohr",
+      "documented_role": "siblings; Harald correspondent and mathematician",
+      "sources": [
+        1,
+        4,
+        8
+      ],
+      "events": [
+        "B02",
+        "B06",
+        "B15"
+      ],
+      "limit": "No intimacy or motive inferred merely from coauthorship or common address"
+    },
+    {
+      "person": "Margrethe Nørlund Bohr",
+      "documented_role": "partner, writer, reader, manuscript worker, mother, later archival donor",
+      "sources": [
+        5,
+        6,
+        23,
+        25,
+        36
+      ],
+      "events": [
+        "B08",
+        "B09",
+        "B10",
+        "B11",
+        "B21",
+        "B31",
+        "B33",
+        "B50"
+      ],
+      "limit": "No intimacy or motive inferred merely from coauthorship or common address"
+    },
+    {
+      "person": "Sophie Nørlund",
+      "documented_role": "Margrethe’s mother and letter recipient",
+      "sources": [
+        6
+      ],
+      "events": [
+        "B10"
+      ],
+      "limit": "No intimacy or motive inferred merely from coauthorship or common address"
+    },
+    {
+      "person": "Betty Schultz",
+      "documented_role": "secretary, manuscript worker, author of letter to Nishina",
+      "sources": [
+        6,
+        22
+      ],
+      "events": [
+        "B12",
+        "B32"
+      ],
+      "limit": "No intimacy or motive inferred merely from coauthorship or common address"
+    },
+    {
+      "person": "Christian Christiansen and Harald Høffding",
+      "documented_role": "teacher and family intellectual circle",
+      "sources": [
+        3,
+        4
+      ],
+      "events": [
+        "B05"
+      ],
+      "limit": "No intimacy or motive inferred merely from coauthorship or common address"
+    },
+    {
+      "person": "J. J. Thomson",
+      "documented_role": "Cambridge supervisor whose setting did not become sustained apprenticeship",
+      "sources": [
+        3,
+        4
+      ],
+      "events": [
+        "B13"
+      ],
+      "limit": "No intimacy or motive inferred merely from coauthorship or common address"
+    },
+    {
+      "person": "Ernest Rutherford",
+      "documented_role": "Manchester mentor, critic, publication communicator, later remembered friend",
+      "sources": [
+        7,
+        9,
+        10
+      ],
+      "events": [
+        "B14",
+        "B16",
+        "B18",
+        "B19"
+      ],
+      "limit": "No intimacy or motive inferred merely from coauthorship or common address"
+    },
+    {
+      "person": "Geiger, Makower, Marsden",
+      "documented_role": "radioactivity methods instructors in later recollection",
+      "sources": [
+        7
+      ],
+      "events": [
+        "B14"
+      ],
+      "limit": "No intimacy or motive inferred merely from coauthorship or common address"
+    },
+    {
+      "person": "Kramers and Slater",
+      "documented_role": "coauthors of radiation proposal; Slater later records experimental conflict",
+      "sources": [
+        15,
+        16
+      ],
+      "events": [
+        "B25"
+      ],
+      "limit": "No intimacy or motive inferred merely from coauthorship or common address"
+    },
+    {
+      "person": "Albert Einstein",
+      "documented_role": "warm contemporary correspondence and substantive disagreement",
+      "sources": [
+        18,
+        19
+      ],
+      "events": [
+        "B27",
+        "B28"
+      ],
+      "limit": "No intimacy or motive inferred merely from coauthorship or common address"
+    },
+    {
+      "person": "Hendrik Casimir",
+      "documented_role": "colleague, later witness, and summer-house catalogue identification",
+      "sources": [
+        20,
+        21
+      ],
+      "events": [
+        "B30",
+        "B31"
+      ],
+      "limit": "No intimacy or motive inferred merely from coauthorship or common address"
+    },
+    {
+      "person": "Six sons, especially Christian and young Harald",
+      "documented_role": "family members with distinct lives, plans, and care needs",
+      "sources": [
+        3,
+        21,
+        22,
+        23
+      ],
+      "events": [
+        "B31",
+        "B32",
+        "B33"
+      ],
+      "limit": "No intimacy or motive inferred merely from coauthorship or common address"
+    },
+    {
+      "person": "Yoshio Nishina",
+      "documented_role": "recipient of Schultz’s contemporary report; international network contact",
+      "sources": [
+        22
+      ],
+      "events": [
+        "B32"
+      ],
+      "limit": "No intimacy or motive inferred merely from coauthorship or common address"
+    },
+    {
+      "person": "Hilde Levi, Franck, Hevesy, Federation of University Women",
+      "documented_role": "refugee assistance and separately credited scientific work",
+      "sources": [
+        24
+      ],
+      "events": [
+        "B34",
+        "B35"
+      ],
+      "limit": "No intimacy or motive inferred merely from coauthorship or common address"
+    },
+    {
+      "person": "Heisenberg and Weizsäcker",
+      "documented_role": "former collaborators visiting occupied country; later disagreement",
+      "sources": [
+        25,
+        26
+      ],
+      "events": [
+        "B36",
+        "B37",
+        "B38"
+      ],
+      "limit": "No intimacy or motive inferred merely from coauthorship or common address"
+    },
+    {
+      "person": "John Wheeler",
+      "documented_role": "joint fission theory author",
+      "sources": [
+        28
+      ],
+      "events": [
+        "B40"
+      ],
+      "limit": "No intimacy or motive inferred merely from coauthorship or common address"
+    },
+    {
+      "person": "Aage Bohr and Los Alamos colleagues",
+      "documented_role": "technical consultation context; Aage also handwriting in laterdrafts",
+      "sources": [
+        25,
+        29
+      ],
+      "events": [
+        "B36",
+        "B41"
+      ],
+      "limit": "No intimacy or motive inferred merely from coauthorship or common address"
+    },
+    {
+      "person": "Churchill, Roosevelt, Danish and US diplomats",
+      "documented_role": "political addressees and constrained reception",
+      "sources": [
+        30,
+        31,
+        33
+      ],
+      "events": [
+        "B42",
+        "B43",
+        "B45",
+        "B46"
+      ],
+      "limit": "No intimacy or motive inferred merely from coauthorship or common address"
+    },
+    {
+      "person": "Christian Møller and CERN colleagues",
+      "documented_role": "postwar institutional cooperation",
+      "sources": [
+        34
+      ],
+      "events": [
+        "B47"
+      ],
+      "limit": "No intimacy or motive inferred merely from coauthorship or common address"
+    }
+  ],
+  "document_images": [
+    {
+      "id": "B-image-1941-drafts",
+      "record": "https://nba-old.nbi.dk/papers/docs/cover.html",
+      "identity": "Archive describes original draft pages, hands, transcriptions, translations",
+      "rights": "Archive explicitly requires written permission to publish quotations; no image reuse license established",
+      "visual_check": "Transcriptions and catalogue only, no facsimile collation",
+      "embedded": false,
+      "crop": null,
+      "alt": null,
+      "transcription": null,
+      "translation": null
+    },
+    {
+      "id": "B-image-Nishina-letter",
+      "record": "https://www.nishina-mf.or.jp/wp/wp-content/uploads/2020/03/OCR_nkz-20.pdf",
+      "local_master": "book/research/life-bohr-nishina-letters.pdf",
+      "identity": "Typed Schultz letter5July1934 printed38–39; extraction/signaturechecked",
+      "rights": "No facsimile reuse license established",
+      "visual_check": "Text extraction only; no claimedvisualinspection",
+      "embedded": false,
+      "crop": null,
+      "alt": null,
+      "transcription": null,
+      "translation": null,
+      "sha256": "6cb18e8146f6bba13f68a87c15d4711df4ffee272b0a85c769f9d4891b4827d0"
+    },
+    {
+      "id": "B-image-Tisvilde",
+      "record": "https://arkiv.dk/en/vis/6013392",
+      "identity": "NBAB930 catalogue1930summerhouse",
+      "rights": "Catalogue access does not grant photo reproduction",
+      "visual_check": "Catalogue only; age conflict recorded",
+      "embedded": false,
+      "crop": null,
+      "alt": null,
+      "transcription": null,
+      "translation": null
+    }
+  ],
+  "source_conflicts": [
+    "Surface-tension prize 1906/1907 and Nobel biography publication 1908 vs 1909: prize year omitted; specialized site publication 1909 retained",
+    "Residence 1931 in general NBI page vs 1932 in specialized entry and foundation account: 1932 retained",
+    "Christian catalogue age 18 vs 1916 birth and July 1934 accident: age omitted",
+    "Hyde Park 18/19 September 1944 distinguished",
+    "Retrospective 1941 draft misdates later escape; manuscript does not adopt that detail"
+  ],
+  "author_checks": "book/research/life-bohr-validation.json",
+  "unresolved": [
+    "Different-model historical review pending",
+    "Private-document facsimile identity, rights, and visual checks incomplete; image condition does not block text"
+  ],
+  "manuscript_sha256": "499aea0084023ff43c2453ba4414ac2a1f5763db4097b9ba51f59f470165d140",
+  "independent_history_review": "reviews/life-bohr-history.md; all recorded events/relationships checked at explicit source levels"
+}

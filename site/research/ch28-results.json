@@ -1,0 +1,73 @@
+{
+  "tolerance": 2e-11,
+  "dimer spectrum": 8.881784197001252e-16,
+  "dressed eigenvector": 4.440892098500626e-16,
+  "charge weight": 5.551115123125783e-17,
+  "time evolution": 5.900916318210353e-16,
+  "six assignment roots": 3.552713678800501e-15,
+  "secular clusters tested": 20,
+  "ring ground multiplicity": 0,
+  "triangle AF": 1.1102230246251565e-16,
+  "sector mean": 8.881784197001252e-16,
+  "sector variance": 8.43769498715119e-15,
+  "HF13 polynomial identities": 3,
+  "Abel relative": 2.220446049250313e-16,
+  "ring Fourier modes": 1.133107779529596e-15,
+  "helium half splitting Ry": 0.007645866666666667,
+  "hydrogen": [
+    {
+      "R": 1,
+      "overlap": 0.8583853627333655,
+      "K": 0.4366515784553963,
+      "D": 0.09586249229260067,
+      "X": -0.08965230079809755,
+      "singlet": 0.003575599126901783,
+      "triplet": 0.7049115488772806,
+      "quadrature_difference": 1.3744561044859438e-13
+    },
+    {
+      "R": 1.5,
+      "overlap": 0.725173020482397,
+      "K": 0.29683538137928406,
+      "D": -0.010372305909971662,
+      "X": -0.16162053984146296,
+      "singlet": -0.11271745275309644,
+      "triplet": 0.3190055873668724,
+      "quadrature_difference": 2.831068712794149e-15
+    },
+    {
+      "R": 2,
+      "overlap": 0.5864528940253216,
+      "K": 0.18415645713222478,
+      "D": -0.0190787905090981,
+      "X": -0.1200866555195263,
+      "singlet": -0.10355134344985119,
+      "triplet": 0.15395827070280454,
+      "quadrature_difference": 1.4988010832439613e-15
+    }
+  ],
+  "dimer exact": {
+    "n": 401,
+    "max_coordinate_error": 1.910408276017961e-09
+  },
+  "dimer quadratic": {
+    "n": 401,
+    "max_coordinate_error": 1.9141856433257942e-09
+  },
+  "dimer charge": {
+    "n": 401,
+    "max_coordinate_error": 1.902774549034092e-09
+  },
+  "magnon exact": {
+    "n": 513,
+    "max_coordinate_error": 9.561482716691216e-09
+  },
+  "magnon quadratic": {
+    "n": 513,
+    "max_coordinate_error": 9.567700853807537e-09
+  },
+  "magnon ring": {
+    "n": 16,
+    "max_coordinate_error": 8.45712611052818e-09
+  }
+}

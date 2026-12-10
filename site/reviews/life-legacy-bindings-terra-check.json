@@ -1,0 +1,15 @@
+{
+  "live_sha256": {
+    "planck": "f4477d0263918cd492cb856ec3d46abdf75366b2f27a0ea6c015dd3f7142169a",
+    "einstein": "1ce2bf47fc4b4d70ae12a3d0b9f0fb37049c4fe8378eb543a3a99495ee3198e1",
+    "rutherford": "e7cdad111095301a0ded1a8863ed3f11cd0ebea74d9d22c7c205281136277e15",
+    "bohr": "2a7d60e896e86045b5c3af4a142594f9a6ca1f0272a31eb4f616e9783972a532",
+    "bose": "7e14a22248b0effe8ba42247549edff43baac80aa69931175f74665a10899e6f",
+    "de_broglie": "68feda22646bcf3d9e67fe0aeefa639b94d1a87ba71fc55b0668cce899da9de1"
+  },
+  "debroglie_predecessor_sha256": "251426e459567a9261cd1ad4eb5e0068a6382cf26d42aa7711fd8c60a615060b",
+  "debroglie_outside_footer_equal": true,
+  "debroglie_diff": "--- \n+++ \n@@ -87,5 +87,5 @@\n </ol>\n <p class=\"source-note\">No image is embedded. The Académie’s profile includes a portrait and signature, and the AIP and Academy collections offer other authentic images, but no reuse license for an image was established. The live institutional links are provided for readers.</p>\n <p class=\"chapter-links\">Related technical chapters: <a href=\"../chapters/ch09.html\">C09 · de Broglie’s matter waves</a> · <a href=\"../chapters/ch13.html\">C13 · Schrödinger’s wave equation</a> · <a href=\"../chapters/ch20.html\">C20 · Dirac’s electron</a> · <a href=\"../chapters/ch21.html\">C21 · diffraction evidence</a> · <a href=\"../chapters/ch24.html\">C24 · measurement and interpretation</a></p>\n-<footer><p>Author draft. Historical completeness and factual accuracy require the independent review recorded in the production handoff. The contribution corpus and original-paper trail are not yet certified complete.</p></footer>\n+<footer><p>Historical review: bounded independent pass completed at the frozen version recorded in the production handoff. The review does not certify complete coverage of the quantum-relevant publication corpus or original-paper trail; those audits remain open.</p></footer>\n </main></body></html>\n",
+  "bose_ledger_event_count": 41,
+  "bose_mismatches": []
+}

@@ -1,0 +1,38 @@
+{
+  "artifact": "bridges/b04.html",
+  "status": "both independent Terra/Luna proof and scope reviews PASS; editorial successor transferred; author reader/print results bind current bytes",
+  "author": "root; separate Terra/Luna review requested",
+  "mathematical_baseline": [
+    "Lebesgue integration and dominated convergence",
+    "absolute Fubini",
+    "basic complex analysis and holomorphic identity theorem",
+    "density of compactly supported continuous functions in L2"
+  ],
+  "physical_input": "free nonrelativistic Hamiltonian H=-hbar^2 Delta/(2m), m>0, and position-space Born probability for the explicitly normalized packet",
+  "proved_targets": [
+    "Schwartz Fourier transform, continuity, inversion and Gaussian normalization",
+    "Schwartz density and unitary L2 extension",
+    "tempered distribution transform, derivative and delta conventions",
+    "simple-pole principal-value boundary identity",
+    "three-dimensional outgoing and static scalar fundamental solution",
+    "maximal multiplication self-adjoint domain and free unitary evolution",
+    "regularized oscillatory convolution for Schwartz states",
+    "normalized Gaussian packet, spreading and all three solved problems"
+  ],
+  "scope_exclusions": [
+    "arbitrary distribution products",
+    "wavefront-set calculus",
+    "interacting path integrals",
+    "relativistic causal propagator theorem",
+    "scattering completeness",
+    "general Sommerfeld uniqueness"
+  ],
+  "historical_attribution": "modern proofs, original-publication paths only via cited book chapters; no transcription or original-image-inspection claim",
+  "figure": "figures/b04-packet-manifest.json",
+  "review_reports": [
+    "reviews/b04-mathematics-terra.md",
+    "reviews/b04-mathematics.md"
+  ],
+  "html_sha256": "7f5f1981e4d60bd519856483a06446f219ca8c2da7c46266013aa53e5d107ade",
+  "reader_results": "research/b04-reader-results.json"
+}

@@ -1,0 +1,296 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.2.6",
+    "matplotlib": "3.9.3",
+    "precision": "binary64"
+  },
+  "constants_SI": {
+    "h_exact_J_s": 6.62607015e-34,
+    "e_exact_C": 1.602176634e-19,
+    "c_exact_m_s": 299792458.0,
+    "electron_mass_kg_CODATA2022_central": 9.1093837139e-31,
+    "proton_mass_kg_CODATA2022_central": 1.67262192595e-27,
+    "alpha_mass_kg_CODATA2022_central": 6.644657345e-27,
+    "epsilon0_F_m_CODATA2022_central": 8.8541878188e-12
+  },
+  "constant_source": "https://physics.nist.gov/cuu/Constants/Table/allascii.txt",
+  "single_electron": {
+    "a0_m": 5.291772105443462e-11,
+    "Ry_eV": 13.605693122966688,
+    "alpha": 0.007297352564333013,
+    "H_mu_over_m": 0.9994556794247602,
+    "H_ground_binding_eV": 13.59828726425946,
+    "H_relative_ground_radius_m": 5.294654094605934e-11,
+    "H_ground_revolution_Hz": 6576102463151945.0,
+    "formal_Larmor_time_at_a0_s": 1.5561774626335178e-11,
+    "He_vs_H_coefficient_ratio": 4.001629871219556,
+    "He_even_member_vs_H_wavenumber_fraction_shift": 0.0004074678048890945,
+    "helium_ring_first_ionization_eV": 28.91209788630421,
+    "negative_H_ring_affinity_eV": 1.700711640370836
+  },
+  "spectral_predictions": [
+    {
+      "name": "H 3to2",
+      "upper": 3,
+      "lower": 2,
+      "photon_eV_ignoring_external_recoil": 1.888651008924925,
+      "vacuum_wavelength_nm": 656.4696063343946
+    },
+    {
+      "name": "H 4to2",
+      "upper": 4,
+      "lower": 2,
+      "photon_eV_ignoring_external_recoil": 2.5496788620486486,
+      "vacuum_wavelength_nm": 486.273782469922
+    },
+    {
+      "name": "H 5to2",
+      "upper": 5,
+      "lower": 2,
+      "photon_eV_ignoring_external_recoil": 2.8556403254944867,
+      "vacuum_wavelength_nm": 434.1730200624303
+    },
+    {
+      "name": "H 2to1",
+      "upper": 2,
+      "lower": 1,
+      "photon_eV_ignoring_external_recoil": 10.198715448194594,
+      "vacuum_wavelength_nm": 121.5684456174805
+    },
+    {
+      "name": "He+ 6to4",
+      "upper": 6,
+      "lower": 4,
+      "photon_eV_ignoring_external_recoil": 1.8894205734057334,
+      "vacuum_wavelength_nm": 656.2022250541884
+    },
+    {
+      "name": "He+ 4to3",
+      "upper": 4,
+      "lower": 3,
+      "photon_eV_ignoring_external_recoil": 2.6451888027680264,
+      "vacuum_wavelength_nm": 468.7158750387061
+    }
+  ],
+  "ring_thresholds": [
+    {
+      "p": 1,
+      "S_p": 0.0,
+      "q_p": 0.0,
+      "neutral_vertical_strictly_positive": true
+    },
+    {
+      "p": 2,
+      "S_p": 0.25,
+      "q_p": 0.25,
+      "neutral_vertical_strictly_positive": true
+    },
+    {
+      "p": 3,
+      "S_p": 0.5773502691896257,
+      "q_p": 0.5773502691896257,
+      "neutral_vertical_strictly_positive": true
+    },
+    {
+      "p": 4,
+      "S_p": 0.9571067811865475,
+      "q_p": 1.4142135623730947,
+      "neutral_vertical_strictly_positive": true
+    },
+    {
+      "p": 5,
+      "S_p": 1.3763819204711734,
+      "q_p": 2.4278441447094403,
+      "neutral_vertical_strictly_positive": true
+    },
+    {
+      "p": 6,
+      "S_p": 1.8273502691896262,
+      "q_p": 4.250000000000002,
+      "neutral_vertical_strictly_positive": true
+    },
+    {
+      "p": 7,
+      "S_p": 2.3047648709624866,
+      "q_p": 6.345064698395204,
+      "neutral_vertical_strictly_positive": true
+    },
+    {
+      "p": 8,
+      "S_p": 2.804865846209121,
+      "q_p": 9.555820660675078,
+      "neutral_vertical_strictly_positive": false
+    },
+    {
+      "p": 9,
+      "S_p": 3.324827688644248,
+      "q_p": 13.134300046717792,
+      "neutral_vertical_strictly_positive": false
+    },
+    {
+      "p": 10,
+      "S_p": 3.862449897970963,
+      "q_p": 18.13854381999831,
+      "neutral_vertical_strictly_positive": false
+    },
+    {
+      "p": 11,
+      "S_p": 4.415970465427286,
+      "q_p": 23.604721001241984,
+      "neutral_vertical_strictly_positive": false
+    },
+    {
+      "p": 12,
+      "S_p": 4.983946793159351,
+      "q_p": 30.808090475771195,
+      "neutral_vertical_strictly_positive": false
+    },
+    {
+      "p": 13,
+      "S_p": 5.565176121131934,
+      "q_p": 38.5672838424739,
+      "neutral_vertical_strictly_positive": false
+    },
+    {
+      "p": 14,
+      "S_p": 6.1586403425721645,
+      "q_p": 48.375835772714154,
+      "neutral_vertical_strictly_positive": false
+    },
+    {
+      "p": 15,
+      "S_p": 6.763466534404931,
+      "q_p": 58.83391415554996,
+      "neutral_vertical_strictly_positive": false
+    },
+    {
+      "p": 16,
+      "S_p": 7.378897983126246,
+      "q_p": 71.65396341017457,
+      "neutral_vertical_strictly_positive": false
+    }
+  ],
+  "molecule_models": [
+    {
+      "p": 1,
+      "Z": 1,
+      "b_over_a": 0.8111492385359818,
+      "F": 0.9368449279030714,
+      "a_over_a0": 1.0674125142976307,
+      "b_over_a0": 0.865830848176301,
+      "energy_over_Ry": -0.877678418937711,
+      "zeta": -0.17851654016023438,
+      "q_p": 0.0,
+      "minimum_vertical_curvature_coefficient": -0.17851654016023438,
+      "Haa_dimensionless": 2.0522063959663774,
+      "Hab_dimensionless": -1.3750385441726942,
+      "Hbb_dimensionless": 1.6951733156459086,
+      "Hessian_det_dimensionless": 1.5881145226795017,
+      "relaxed_curvature_coefficient": 0.7738571158344254
+    },
+    {
+      "p": 2,
+      "Z": 1,
+      "b_over_a": 0.5773502691896258,
+      "F": 1.0490381056766578,
+      "a_over_a0": 0.9532542188779435,
+      "b_over_a0": 0.5503615798753272,
+      "energy_over_Ry": -2.200961894323341,
+      "zeta": 0.3247595264191642,
+      "q_p": 0.25,
+      "minimum_vertical_curvature_coefficient": 0.07475952641916422,
+      "Haa_dimensionless": 2.023316684934151,
+      "Hab_dimensionless": -1.6874999999999998,
+      "Hbb_dimensionless": 2.9228357377724796,
+      "Hessian_det_dimensionless": 3.066166065556878,
+      "relaxed_curvature_coefficient": 3.03083159288697
+    },
+    {
+      "p": 3,
+      "Z": 1,
+      "b_over_a": 0.4855580353183563,
+      "F": 0.8785288361909369,
+      "a_over_a0": 1.1382665642891463,
+      "b_over_a0": 0.5526944766248134,
+      "energy_over_Ry": -2.315438748057006,
+      "zeta": 0.622596331698096,
+      "q_p": 0.5773502691896257,
+      "minimum_vertical_curvature_coefficient": 0.0452460625084703,
+      "Haa_dimensionless": 1.7118116098734042,
+      "Hab_dimensionless": -1.7161342477550077,
+      "Hbb_dimensionless": 3.534354542459222,
+      "Hessian_det_dimensionless": 3.1050323828728534,
+      "relaxed_curvature_coefficient": 5.441660224110439
+    },
+    {
+      "p": 4,
+      "Z": 1,
+      "b_over_a": 0.4323536941907938,
+      "F": 0.5895448028496655,
+      "a_over_a0": 1.6962239259278162,
+      "b_over_a0": 0.7333686805497027,
+      "energy_over_Ry": -1.3902522982682037,
+      "zeta": 0.8159045011935352,
+      "q_p": 1.4142135623730947,
+      "minimum_vertical_curvature_coefficient": -0.5983090611795595,
+      "Haa_dimensionless": 1.3202918856923436,
+      "Hab_dimensionless": -1.690160377166121,
+      "Hbb_dimensionless": 3.909207669265961,
+      "Hessian_det_dimensionless": 2.3046530646758026,
+      "relaxed_curvature_coefficient": 6.982253211280695
+    }
+  ],
+  "H2_model": {
+    "p": 2,
+    "Z": 1,
+    "b_over_a": 0.5773502691896258,
+    "F": 1.0490381056766578,
+    "a_over_a0": 0.9532542188779435,
+    "b_over_a0": 0.5503615798753272,
+    "energy_over_Ry": -2.200961894323341,
+    "zeta": 0.3247595264191642,
+    "q_p": 0.25,
+    "minimum_vertical_curvature_coefficient": 0.07475952641916422,
+    "Haa_dimensionless": 2.023316684934151,
+    "Hab_dimensionless": -1.6874999999999998,
+    "Hbb_dimensionless": 2.9228357377724796,
+    "Hessian_det_dimensionless": 3.066166065556878,
+    "relaxed_curvature_coefficient": 3.03083159288697,
+    "ring_radius_m": 5.044404084854598e-11,
+    "internuclear_separation_m": 5.8247761125841e-11,
+    "bond_energy_relative_to_two_H_eV": 2.73422586357344,
+    "adiabatic_symmetric_stretch_Hz": 203096966825076.56
+  },
+  "correspondence_adjacent_ratios": {
+    "2": 3.0,
+    "5": 1.40625,
+    "10": 1.1728395061728396,
+    "50": 1.0308204914618908,
+    "100": 1.0152025303540455
+  },
+  "lithium_averaged_ring_example": {
+    "model": "Z3 innerp2 outerp1 uniformly averaged concentric rings",
+    "ratio_a_inner_over_a_outer": 0.30589405450406054,
+    "F_inner": 2.7659802974738463,
+    "F_outer": 0.8460969278726224,
+    "a_inner_over_a0": 0.3615354747513185,
+    "a_outer_over_a0": 1.181897684600206,
+    "binding_over_Ry": 16.017174023382502,
+    "ionization_after_core_relaxation_eV": 12.138645974424836,
+    "frequency_inner_over_outer": 10.687052138147173,
+    "quadrature_dps": 35,
+    "selfconsistency_absolute_tolerance": "1e-26",
+    "scope": "A radial selfconsistent solution, not a full stability proof or actualLi groundstate"
+  },
+  "checks": {
+    "circulant_eigenmode_max_residual_tolerance": "3e-10 forp2..16",
+    "molecular_radius_stationarity_absolute_tolerance_a0": "1e-12",
+    "Hessian_determinant_identity_absolute_tolerance": "1e-12"
+  },
+  "limitations": [
+    "Physical constantscentralvaluesusedwithoutcorrelationpropagation",
+    "All numerical spectralvalues are modelpredictionsinvacuum",
+    "Moleculeenergycurve is a common-ring constrainedbranch, notatomdissociationpath"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "source": "dc3eeb1ea57ef7306c0a8626ce98e0f7eb3cb6231ad59725ad6649f5186fde81",
+  "scipy": "1.16.0",
+  "(0.0, -1)": {
+    "volume cone, volume tail, boundary cone, endpoint, boundary history": [
+      -1.5810824512794093,
+      0.0,
+      2.5616732824818422,
+      -0.0,
+      -0.0
+    ],
+    "abs residual": 4.551914400963142e-15,
+    "mesh change": 4.6629367034256575e-15
+  },
+  "(0.0, 1)": {
+    "volume cone, volume tail, boundary cone, endpoint, boundary history": [
+      -0.9404410008599471,
+      0.0,
+      1.9210318320623798,
+      -0.0,
+      -0.0
+    ],
+    "abs residual": 4.3298697960381105e-15,
+    "mesh change": 5.329070518200751e-15
+  },
+  "(0.003, -1)": {
+    "volume cone, volume tail, boundary cone, endpoint, boundary history": [
+      -1.5810742001798552,
+      2.5824569846537443e-06,
+      2.5616732824818422,
+      -7.786013343716943e-06,
+      -3.047543195058487e-06
+    ],
+    "abs residual": 4.440892098500626e-15,
+    "mesh change": 4.6629367034256575e-15
+  },
+  "(0.003, 1)": {
+    "volume cone, volume tail, boundary cone, endpoint, boundary history": [
+      -0.940434810135315,
+      4.2220067913609616e-07,
+      1.9210318320623798,
+      -5.007401902694297e-06,
+      -1.605523408401667e-06
+    ],
+    "abs residual": 4.440892098500626e-15,
+    "mesh change": 5.329070518200751e-15
+  },
+  "(0.7, -1)": {
+    "volume cone, volume tail, boundary cone, endpoint, boundary history": [
+      -1.131855919999445,
+      0.06596824448981822,
+      2.5616732824818422,
+      -0.42390517093570007,
+      -0.09128960483407807
+    ],
+    "abs residual": 8.992806499463768e-15,
+    "mesh change": 1.5265566588595902e-14
+  },
+  "(0.7, 1)": {
+    "volume cone, volume tail, boundary cone, endpoint, boundary history": [
+      -0.6033904375643526,
+      -0.014952225929767533,
+      1.9210318320623798,
+      -0.27262521470224504,
+      -0.04947312266358166
+    ],
+    "abs residual": 4.551914400963142e-15,
+    "mesh change": 6.999609225566417e-15
+  },
+  "(2.5, -1)": {
+    "volume cone, volume tail, boundary cone, endpoint, boundary history": [
+      4.148847794638505,
+      -3.4774579390225755,
+      2.5616732824818422,
+      -5.406953710914543,
+      3.1544814040190254
+    ],
+    "abs residual": 1.7397194795876203e-13,
+    "mesh change": 8.375522497772181e-13
+  },
+  "(2.5, 1)": {
+    "volume cone, volume tail, boundary cone, endpoint, boundary history": [
+      3.358673326889983,
+      -2.6806863516166155,
+      1.9210318320623798,
+      -3.477362432426595,
+      1.858934456293071
+    ],
+    "abs residual": 2.0483614804334138e-13,
+    "mesh change": 6.536993168992922e-13
+  },
+  "partials -1": [
+    -4.449218749691397,
+    2.6171875002201084,
+    4.0163961045891483e-10
+  ],
+  "partials 1": [
+    4.449218749624784,
+    2.6171875002201084,
+    4.408238218900351e-10
+  ]
+}

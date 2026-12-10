@@ -1,0 +1,161 @@
+{
+  "author_only": true,
+  "sources": [
+    {
+      "id": "C25-S01",
+      "publication": "M. Born and Th. v. Karman, Uber Schwingungen in Raumgittern, Physikalische Zeitschrift13(1912)297-309",
+      "edition": "original German journal scan",
+      "file": "research/ch25-born1912-article.pdf",
+      "inspected_printed_pages": [
+        297,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309
+      ],
+      "claims": [
+        "issue15April1912;receipt20March1912",
+        "alternatingmass formula23-24",
+        "normalcoordinates and counting",
+        "p307qualification"
+      ],
+      "limit": "Other early force-model pages not newly inspected in resumed run",
+      "sha256": "02c487d99eb76cc785c39649ec498e2275ed1f952a8892cf8343da9f24e26249",
+      "independent_history_review": "pending"
+    },
+    {
+      "id": "C25-S02",
+      "publication": "Born/vonKarman, Zur Theorie der spezifischen Warme, Physikalische Zeitschrift14(1913)15-19",
+      "edition": "original German journal scan",
+      "file": "research/ch25-born1913a-article.pdf",
+      "inspected_printed_pages": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "claims": [
+        "lowT energy and inversecube sound average",
+        "receipt29November1912",
+        "Debye comparison and contemporary priority statements"
+      ],
+      "limit": "Modern gap/uniformity/dominatedconvergence hypotheses supplied by author, not attributed to original",
+      "sha256": "dc22b716f177d225bc1ba725fecedeb6508513df6ac8d8617413f7e9b8105101",
+      "independent_history_review": "pending"
+    },
+    {
+      "id": "C25-S03",
+      "publication": "Born/vonKarman, Uber die Verteilung der Eigenschwingungen von Punktgittern, Physikalische Zeitschrift14(1913)65-71",
+      "edition": "original German journal scan",
+      "file": "research/ch25-born1913b-article.pdf",
+      "inspected_printed_pages": [
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "claims": [
+        "phase counting and normalcoordinate orthogonality",
+        "frequency Jacobian",
+        "receipt20November1912"
+      ],
+      "limit": "Finite exact Fourier theorem is modern reconstruction",
+      "sha256": "80d0c0d6376351d17fa4eb45c801b5c95e8a988193ea80ee3b781b9f6ae90fc3",
+      "independent_history_review": "pending"
+    },
+    {
+      "id": "C25-S04",
+      "publication": "Born, Uber die Methode der Eigenschwingungen in der Theorie der spezifischen Warme, Physikalische Zeitschrift15(1914)185-191",
+      "edition": "original German journal scan",
+      "file": "research/ch25-born1914-article.pdf",
+      "inspected_printed_pages": [
+        185,
+        191
+      ],
+      "claims": [
+        "publicationtrail and receipt15January1914"
+      ],
+      "limit": "First/lastpages only, full technical argument not reconstructed",
+      "sha256": "18f761fdebe0d492377483e75dbe09619896b81de9517632bea5fdef2cf5e379",
+      "independent_history_review": "pending"
+    },
+    {
+      "id": "C25-S05",
+      "publication": "Born, Dynamik der Kristallgitter, Teubner1915",
+      "edition": "original German monograph digitization",
+      "file": "research/ch25-born1915.pdf",
+      "inspected_pdf_pages": [
+        10,
+        64,
+        85,
+        86
+      ],
+      "inspected_printed_pages": [
+        "preface",
+        51,
+        72,
+        73
+      ],
+      "claims": [
+        "Hellinger/Reiche acknowledgments;DoberitzJuly1915",
+        "3acoustic/3r-3optical expansion",
+        "thermal excitation formula180-183without modern halfquantum"
+      ],
+      "limit": "Not all122pages technically inspected",
+      "url": "https://archive.org/details/dynamikderkrist00borngoog",
+      "sha256": "b167783f9f380aee0a1df041dd93041180a812868000b409538fda467613be11",
+      "independent_history_review": "pending"
+    },
+    {
+      "id": "C25-S06",
+      "publication": "S.N.Bose,J.Sharma,B.C.Dutta,A Report on the Study of Thermoluminescence,Trans Bose Inst20(1955)177-180andplate",
+      "edition": "1994collected original-language reprint, NOT original1955issue",
+      "file": "research/bose-corpus-audit-volume.pdf",
+      "inspected_pdf_pages": [
+        322,
+        323,
+        324,
+        325,
+        326
+      ],
+      "inspected_printed_pages": [
+        314,
+        315,
+        316,
+        317,
+        318
+      ],
+      "claims": [
+        "receipt9February1955",
+        "apparatus/rates/detectorbands/scanning",
+        "NaClplate3,7,17s",
+        "preparationhistory and attribution uncertainty"
+      ],
+      "limit": "No original1955issue inspected,no microscopicdefect identification,no plate republication",
+      "url": "https://www.bose.res.in/Prof.S.N.Bose-Archive/objects/Collected%20Scientific%20Papers.pdf",
+      "sha256": "dc3eeb1ea57ef7306c0a8626ce98e0f7eb3cb6231ad59725ad6649f5186fde81",
+      "independent_history_review": "pending"
+    },
+    {
+      "id": "C25-S07",
+      "publication": "Beebe,MaxBornbibliographyv1.139,5December2026",
+      "edition": "discovery metadata bibliography",
+      "file": "research/ch25-born-bibliography.bib",
+      "claims": [
+        "corpus discovery and coauthors"
+      ],
+      "limit": "Metadata only; selectedcontents disagree on BornMayer75/76; not a full corpus or technicalinspection",
+      "url": "https://www.math.utah.edu/pub/bibnet/authors/b/born-max.bib",
+      "sha256": "5f50f77948491c6b27853f95c4073ae402927ae31b1f77d02ac0866f82095c1e",
+      "independent_history_review": "pending"
+    }
+  ]
+}

@@ -1,0 +1,451 @@
+{
+  "person_id": "planck",
+  "manuscript": "book/lives/planck.html",
+  "status": "full_life_portrait_with_archival_letter",
+  "independent_history_review": "bounded_pass_original36events8relationships_plus_LP37_and_ninth_relationship; reviews/life-planck-history.md",
+  "scope": "Substantial chronological life portrait; selected documented episodes, not a complete biography or lifetime bibliography",
+  "edition_key": {
+    "archive2009": "Max Planck und die Max-Planck-Gesellschaft, ed. Lorenz Friedrich Beck, corrected reissue, Berlin2009, ArchivMPG volume20; printed page equals PDF page",
+    "dahlem2006": "Dahlemer Archivgespräche12, Berlin2006; at printed314–315, PDF316–317",
+    "nobel1967": "Nobel Lectures, Physics1901–1921, Elsevier1967, university mirror; printed404–420 correspond PDF142–158"
+  },
+  "inspection_rule": "Specified text, transcription or catalogue was inspected; original36events and8relationships have bounded independent review. Birthday letter image independently viewed; catalogue/handwritten date conflict retained. Other handwritten originals not presumed collated.",
+  "events": [
+    {
+      "id": "LP01",
+      "date": "1858-04-23",
+      "claim": "Born in Kiel to university law professor Johann Julius Wilhelm Planck and Emma née Patzig; family included academics and officials",
+      "source": "NDB20(2001)497–500, genealogy; MPG chronology",
+      "kind": "scholarly_genealogy_and_institutional_chronology",
+      "anchor": "opportunity",
+      "limit": "Class position inferred from stated occupations, not a reconstructed family budget"
+    },
+    {
+      "id": "LP02",
+      "date": "1867",
+      "claim": "Family moved to Munich with father's appointment",
+      "source": "MPG chronology; MacTutor school paragraphs",
+      "kind": "secondary_biography",
+      "anchor": "opportunity"
+    },
+    {
+      "id": "LP03",
+      "date": "school_years",
+      "claim": "School performance, musical strength, Hermann Müller's influence",
+      "source": "MacTutor, school paragraphs",
+      "kind": "secondary_report",
+      "anchor": "opportunity",
+      "limit": "Original school reports not collated"
+    },
+    {
+      "id": "LP04",
+      "date": "1874–1880",
+      "claim": "Munich/Berlin studies; doctorate1879; habilitation1880",
+      "source": "MPG chronology/career account; MacTutor",
+      "kind": "institutional_and_scholarly_chronology",
+      "anchor": "opportunity",
+      "conflict": "NDB says1875 study start; portrait uses1874 supported by institutional chronology and MacTutor enrollment21Oct1874"
+    },
+    {
+      "id": "LP05",
+      "date": "1880–1885",
+      "claim": "Unsalaried Munich Privatdozent; parents' household supported residence",
+      "source": "MacTutor early employment; Beck archive2009 p20",
+      "kind": "secondary_biography",
+      "anchor": "opportunity",
+      "limit": "No exact income or lecture-fee total asserted"
+    },
+    {
+      "id": "LP06",
+      "date": "1885–1894",
+      "claim": "Kiel appointment1885; Berlin1889; full professor1892; Prussian Academy1894",
+      "source": "MPG chronology; Beck archive2009 pp20–21",
+      "kind": "institutional_chronology",
+      "anchor": "work"
+    },
+    {
+      "id": "LP07",
+      "date": "1887",
+      "claim": "Energy-conservation prize essay received second prize",
+      "source": "Beck archive2009 p20; MPG career account",
+      "kind": "secondary_research_history",
+      "anchor": "work"
+    },
+    {
+      "id": "LP08",
+      "date": "1887",
+      "claim": "Marriage to Marie Merck; four children Karl, Emma, Grete, Erwin",
+      "source": "NDB genealogy; MPG chronology",
+      "kind": "genealogy",
+      "anchor": "household",
+      "conflict": "Nobel compilation later biography erroneously associates marriage with1885 appointment"
+    },
+    {
+      "id": "LP09",
+      "date": "1900-10-19;1900-12-14",
+      "claim": "Radiation formula and statistical argument are distinct dated presentations",
+      "source": "Original Planck1900 October/December papers retained withC01",
+      "kind": "contemporary_publications",
+      "anchor": "work",
+      "limit": "C01 remains scientific authority; portrait does not replace derivations"
+    },
+    {
+      "id": "LP10",
+      "date": "1909;1911",
+      "claim": "Marie's death1909; marriage to Marga née von Hoeßlin1911; Hermann born1911; Marga was Marie's niece",
+      "source": "NDB genealogy; MPG private-life and chronology",
+      "kind": "genealogy",
+      "anchor": "household",
+      "conflict": "Nobel later biography says cousin; portrait follows MPG and genealogical trail"
+    },
+    {
+      "id": "LP11",
+      "date": "1916;1917;1919;1945",
+      "claim": "Karl died inWWI; Grete and Emma died in childbirth; Erwin murdered1945; Hermann outlived father",
+      "source": "MPG chronology; GDW ErwinPlanck entry",
+      "kind": "institutional_chronology",
+      "anchor": "household",
+      "limit": "No causal link between these losses and1900 scientific discovery asserted"
+    },
+    {
+      "id": "LP12",
+      "date": "1925–1940s; recalled1989",
+      "claim": "Elfriede Gornig described food preparation, serving, guests, Marga's organizing role",
+      "source": "Gornig interview March1989, archive2009 pp349–351",
+      "kind": "retrospective_oral_testimony",
+      "anchor": "household",
+      "limit": "Memory gaps and uncertain identities retained; not treated as contemporary diary"
+    },
+    {
+      "id": "LP13",
+      "date": "later_lectures; recalled1989",
+      "claim": "Marga took shorthand dictation and prepared lecture versions for checking",
+      "source": "Gornig interview p354",
+      "kind": "retrospective_oral_testimony",
+      "anchor": "household",
+      "limit": "No claim that Marga originated physical arguments"
+    },
+    {
+      "id": "LP14",
+      "date": "adult_life",
+      "claim": "Music with colleagues and professional players, Alpine recreation, Alpine Society membership from1878",
+      "source": "MPG private-life sectionsBourgeois family life/Hiking; Meitner1958 as quoted Beckpp21–23",
+      "kind": "institutional_biography_and_retrospective_testimony",
+      "anchor": "music",
+      "limit": "No specific dialogue, psychological analogy, or unverified summit feat asserted"
+    },
+    {
+      "id": "LP15",
+      "date": "1927-03-24",
+      "claim": "Planck corrected Schubert chronology and expressed musical attachment in letter to Stumpf",
+      "source": "Dahlem2006 printed314 transcription,315 facsimile; shelfmarkV Abt Rep11 Nr957",
+      "kind": "contemporary_letter_in_edited_transcription",
+      "anchor": "music",
+      "limit": "23-word combined German/English excerpt; handwriting not collated",
+      "metadata_conflict": "Archive2009 gives Va Abt Rep11 Nr957 Bl1; retained as catalogue-form variation"
+    },
+    {
+      "id": "LP16",
+      "date": "1933-04-14",
+      "claim": "Taormina holiday letter toGlum: ready to interrupt if necessary, reassured by report, enjoying surroundings and rest",
+      "source": "Archive2009 pp128–131; I Abt Rep1A KWG Nr531/1 Bl12a",
+      "kind": "contemporary_letter_transcription",
+      "anchor": "music",
+      "limit": "Does not establish everything Planck knew about Germany that day"
+    },
+    {
+      "id": "LP17",
+      "date": "1920-06-02",
+      "claim": "Nobel lecture retrospectively describes failed irreversibility approaches, Boltzmann objection, unresolved wave/quantum difficulty",
+      "source": "Nobel1967 pp407–409,417–418",
+      "kind": "dated_first_person_retrospective_lecture",
+      "anchor": "uncertainty"
+    },
+    {
+      "id": "LP18",
+      "date": "1931-10-07",
+      "claim": "Letter toRobertW.Wood calls route an act of desperation",
+      "source": "Gearhart2002 pp192–194; archive2009 p302 identifies SourcesHistoryQuantumPhysics Mf66,5 viaHermann1969pp31–32",
+      "kind": "contemporary1931letter_about1900_recollection_quoted_by_scholar",
+      "anchor": "uncertainty",
+      "limit": "Not a contemporaneous1900 mental-state record or diagnosis"
+    },
+    {
+      "id": "LP19",
+      "date": "1918;1919;1920-06-02",
+      "claim": "1918 prize designation,1919 announcement,2June1920 lecture distinguished",
+      "source": "Nobel1967 pp404–407; Beckarchive2009p21; MPGchronology",
+      "kind": "official_published_speech_and_secondary_chronology",
+      "anchor": "nobel-dates",
+      "limit": "Exact physical-presentation day not asserted; direct official website/API blocked, Nobel edition inspected viauniversitymirror"
+    },
+    {
+      "id": "LP20",
+      "date": "1914-10-04",
+      "claim": "The manifesto lists Planck and defends Germany while denying allegations about Belgium.",
+      "source": "GHDI German primary transcription, document938, textandprintedlist",
+      "kind": "published_contemporary_manifesto",
+      "anchor": "war",
+      "limit": "Printedassociation distinct from physical signature act"
+    },
+    {
+      "id": "LP21",
+      "date": "recollections_and_letters_about1914",
+      "claim": "Later accounts qualify the authorization process without cancelling the public endorsement.",
+      "source": "Beckarchive2009p29notes51–53; Meitner1958; Einstein→Lorentz2Aug1915; Planck→Klein13Sep1919 cited there",
+      "kind": "secondary_account_identifying_primaryletters_and_recollection",
+      "anchor": "war",
+      "limit": "Original twoletters not separatelycollated"
+    },
+    {
+      "id": "LP22",
+      "date": "1916-04-12 publication",
+      "claim": "The open letter to Lorentz defended respect for individuals from enemy countries and international culture as compatible with patriotism.",
+      "source": "Archive2009p295note13; HandelsbladviaHermann1995p54",
+      "kind": "contemporary_publicletter_in_editedexcerpt",
+      "anchor": "war",
+      "limit": "Newspaperoriginalnotcollated; notclaimedfullmanifestoretraction"
+    },
+    {
+      "id": "LP23",
+      "date": "1918-02-08",
+      "claim": "Einstein expressed pleasure in living near Planck in a letter to Hedwig Born.",
+      "source": "Einstein/BornBriefwechsel1969p23 quotedBeckarchive2009p24note23",
+      "kind": "contemporary_letter_via_quotation",
+      "anchor": "war",
+      "limit": "RecipientHedwigBorn, notMaxBorn; completeletteroriginalnotcollated"
+    },
+    {
+      "id": "LP24",
+      "date": "1931-01-25",
+      "claim": "Planck declined a birthday telegram to the former emperor to avoid representing the Society as politically aligned.",
+      "source": "Archive2009p121; quotedrationalep31; I/Rep1A/Nr39/Bl16",
+      "kind": "contemporary_letter_metadata_and_publishedquotation",
+      "anchor": "war"
+    },
+    {
+      "id": "LP25",
+      "date": "1930–1937",
+      "claim": "KWG presidency, 1930–1937; institutional preservation and protection of individuals are distinguished.",
+      "source": "MPGofficeportrait; dateddocumentsbelow",
+      "kind": "institutional_fact_and_explicit_editorial_inference",
+      "anchor": "institution"
+    },
+    {
+      "id": "LP26",
+      "date": "1933-08-01",
+      "claim": "The farewell to Haber combines personal distress, a natural-disaster analogy, and a commitment to limit additional hardship under the legal rules.",
+      "source": "Archive2009pp144–147; Va/Rep5/Nr1153",
+      "kind": "complete_edited_letter_transcription",
+      "anchor": "institution",
+      "limit": "Inferenceaboutrestrictedactionbasedonletter; no inventedinteriorstate"
+    },
+    {
+      "id": "LP27",
+      "date": "1933-05-16;reported1947-05",
+      "claim": "The Hitler visit is distinguished from later reconstructed dialogue; Marga assisted preparation of the 1947 account.",
+      "source": "Henningarchive2009pp35–38 citingPlanckPhysBl3(1947)143 andMargacoverletterviaAlbrecht",
+      "kind": "historical_sourcecriticism_and_retrospectiveaccount",
+      "anchor": "institution",
+      "limit": "No1933verbatimtranscriptclaimed; competinghistoricalevaluationsidentified"
+    },
+    {
+      "id": "LP28",
+      "date": "1933-11-03;1933-11-21",
+      "claim": "Named interventions concerned external membership for Haber, Freundlich, and Polanyi, and an exemption for Mathilde Hertz.",
+      "source": "Archive2009pp150–151; I/Rep1A/Nr182/2/Bl32 andNr534/4/Bl30",
+      "kind": "archival_documentheadings",
+      "anchor": "institution",
+      "limit": "Limitedtoidentifiedinterventions; nofullfacsimiletranscriptionoroutcomeclaim"
+    },
+    {
+      "id": "LP29",
+      "date": "1934-03-22",
+      "claim": "Planck advised von Laue about returning to Berlin amid political risk and acknowledged uncertainty about the authorities.",
+      "source": "Archive2009pp154–157 transcriptions155,157; Va/Rep11/Nr1075 copy, originalDeutschesMuseum",
+      "kind": "contemporary_letter_transcription",
+      "anchor": "institution"
+    },
+    {
+      "id": "LP30",
+      "date": "1935-01-22;1935-01-24;1935-01-29",
+      "claim": "The Haber memorial involved preparations, ministerial restrictions, and Hahn reading Bonhoeffer’s address.",
+      "source": "Archive2009pp158–161; Henning44–45; III/Rep23/Nr43/10 andVa/Rep5/Nr1339",
+      "kind": "contemporary_letter_transcription_documentmetadata_and_editedhistory",
+      "anchor": "choices",
+      "limit": "Noinventedconfrontationorunqualifiedresistancestatus"
+    },
+    {
+      "id": "LP31",
+      "date": "1939-11-10",
+      "claim": "The letter to Arthur Neuberg defended relativity while describing its Jewish origin as regrettable.",
+      "source": "Henningarchive2009p53note60 quotingKallir1977pp24–25",
+      "kind": "published_excerpt_of_letter",
+      "anchor": "choices",
+      "limit": "AutographandKallirreproductionnotcollated; quotation-routeexplicit"
+    },
+    {
+      "id": "LP32",
+      "date": "1943–1945",
+      "claim": "The Berlin house and papers were destroyed; Planck stayed in Rogätz and Göttingen; no intact personal estate survives.",
+      "source": "Archive2009forewordpp7–8; NDBfinalbiography; MPGchronology",
+      "kind": "archive_provenance_history",
+      "anchor": "last-years",
+      "limit": "Absenceofintactestatenotequivalenttoabsenceofsurvivingdocuments"
+    },
+    {
+      "id": "LP33",
+      "date": "1944-07;1944-10-23;1945-01-23",
+      "claim": "Erwin had opposition contacts and was arrested, condemned, and executed.",
+      "source": "GermanResistanceMemorialCenterErwinPlanckentry",
+      "kind": "authoritative_memorial_biography",
+      "anchor": "last-years",
+      "limit": "Erwin'schoicesnottransferredasproofaboutfather"
+    },
+    {
+      "id": "LP34",
+      "date": "1944-11-02;1945-02-04",
+      "claim": "Letters to von Laue and Sommerfeld record the father’s attempts to save Erwin and his bereavement.",
+      "source": "Henningarchive2009p55notes67–70; SourcesHistoryQuantumPhysicsforSommerfeldletter",
+      "kind": "published_letter_excerpts",
+      "anchor": "last-years",
+      "limit": "Originalpetitionsandlettersnotcollated"
+    },
+    {
+      "id": "LP35",
+      "date": "1945–1948",
+      "claim": "Acting presidency and 1946 Newton visit; the 1946 British-zone foundation is distinguished from the 1948 successor.",
+      "source": "Archive2009pp56–57; MPGhistoryentries1945/46/48",
+      "kind": "institutional_history",
+      "anchor": "last-years"
+    },
+    {
+      "id": "LP36",
+      "date": "1947-10-04",
+      "claim": "Planck died in Göttingen on 4 October 1947.",
+      "source": "NDBandMPGchronology",
+      "kind": "concordant_scholarly_and_institutional_dates",
+      "anchor": "last-years",
+      "conflict": "Nobelcompilationlaterbiographicalnotep420says3October; notadopted"
+    },
+    {
+      "id": "LP37",
+      "date": "1933-05-20 handwritten; catalogue1933-05-22",
+      "claim": "Planck thanked Georg Bredig personally and the local Bunsen Society for birthday congratulations.",
+      "source": "Science History Institute, Papers of Georg and Max Bredig, Box2Folder36, item31i27dg",
+      "url": "https://digital.sciencehistory.org/works/31i27dg",
+      "kind": "contemporary_letter_institution_identified; actual_image_and_published_transcription",
+      "anchor": "birthday-letter",
+      "limit": "Handwritten20.5.33 and institutional transcription20May conflict with catalogue22May. No political opinion or close friendship inferred."
+    }
+  ],
+  "relationships": [
+    {
+      "people": [
+        "Max Planck",
+        "Marie Merck"
+      ],
+      "type": "marriage_and_household",
+      "events": [
+        "LP08",
+        "LP10"
+      ]
+    },
+    {
+      "people": [
+        "Max Planck",
+        "Marga von Hoeßlin"
+      ],
+      "type": "marriage_household_and_documentpreparation",
+      "events": [
+        "LP10",
+        "LP13",
+        "LP27"
+      ]
+    },
+    {
+      "people": [
+        "Max Planck",
+        "Elfriede Gornig"
+      ],
+      "type": "employment_and_retrospective_household_testimony",
+      "events": [
+        "LP12",
+        "LP13"
+      ]
+    },
+    {
+      "people": [
+        "Max Planck",
+        "Erwin Planck"
+      ],
+      "type": "father_son_and_dated_personalattachment",
+      "events": [
+        "LP11",
+        "LP33",
+        "LP34"
+      ]
+    },
+    {
+      "people": [
+        "Max Planck",
+        "Albert Einstein"
+      ],
+      "type": "professional_support_personalwarmth_and_music",
+      "events": [
+        "LP14",
+        "LP23"
+      ]
+    },
+    {
+      "people": [
+        "Max Planck",
+        "Carl Stumpf"
+      ],
+      "type": "conversation_and_musical_correspondence",
+      "events": [
+        "LP15"
+      ]
+    },
+    {
+      "people": [
+        "Max Planck",
+        "Fritz Haber"
+      ],
+      "type": "collegial_work_personalfarewell_and_memorial",
+      "events": [
+        "LP26",
+        "LP30"
+      ]
+    },
+    {
+      "people": [
+        "Max Planck",
+        "Max von Laue"
+      ],
+      "type": "colleagues_advice_and_personal_letters",
+      "events": [
+        "LP29",
+        "LP34"
+      ]
+    },
+    {
+      "people": [
+        "Max Planck",
+        "Georg Bredig"
+      ],
+      "type": "documented_collegial_birthday_acknowledgment",
+      "events": [
+        "LP37"
+      ],
+      "limit": "Does not establish close friendship."
+    }
+  ],
+  "unresolved": [
+    "Different-model independent historical review",
+    "Facsimile visual collation and image-specific reuse rights",
+    "Some letters and petitions are known through identified published excerpts, not independently collated originals",
+    "Exact physical presentation date of Nobel prize is not asserted",
+    "No exhaustive family-correspondence or scientific-career bibliography audit"
+  ]
+}

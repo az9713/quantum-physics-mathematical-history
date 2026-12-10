@@ -1,0 +1,175 @@
+{
+  "sha256": "cf2642c3e1bdf2c404bfc16e55424753e20c4f205b2b1b0f6e1754c440266b13",
+  "views": {
+    "1440": {
+      "viewport": 1440,
+      "docWidth": 1440,
+      "math": 178,
+      "mathErrors": 0,
+      "broken": [],
+      "equations": [
+        {
+          "outerTab": 0,
+          "inner": [
+            {
+              "tab": 0,
+              "client": 864,
+              "scroll": 864,
+              "overflow": "auto"
+            }
+          ]
+        },
+        {
+          "outerTab": 0,
+          "inner": [
+            {
+              "tab": 0,
+              "client": 864,
+              "scroll": 864,
+              "overflow": "auto"
+            }
+          ]
+        },
+        {
+          "outerTab": 0,
+          "inner": [
+            {
+              "tab": 0,
+              "client": 864,
+              "scroll": 864,
+              "overflow": "auto"
+            }
+          ]
+        },
+        {
+          "outerTab": 0,
+          "inner": [
+            {
+              "tab": 0,
+              "client": 864,
+              "scroll": 864,
+              "overflow": "auto"
+            }
+          ]
+        }
+      ],
+      "pageErrors": []
+    },
+    "390": {
+      "viewport": 390,
+      "docWidth": 390,
+      "math": 178,
+      "mathErrors": 0,
+      "broken": [],
+      "equations": [
+        {
+          "outerTab": 0,
+          "inner": [
+            {
+              "tab": 0,
+              "client": 354,
+              "scroll": 769,
+              "overflow": "auto"
+            }
+          ]
+        },
+        {
+          "outerTab": 0,
+          "inner": [
+            {
+              "tab": 0,
+              "client": 354,
+              "scroll": 507,
+              "overflow": "auto"
+            }
+          ]
+        },
+        {
+          "outerTab": 0,
+          "inner": [
+            {
+              "tab": 0,
+              "client": 354,
+              "scroll": 354,
+              "overflow": "auto"
+            }
+          ]
+        },
+        {
+          "outerTab": 0,
+          "inner": [
+            {
+              "tab": 0,
+              "client": 354,
+              "scroll": 726,
+              "overflow": "auto"
+            }
+          ]
+        }
+      ],
+      "pageErrors": [],
+      "keyboardScrollCases": [
+        {
+          "index": 0,
+          "tab": 0,
+          "before": 0,
+          "after": 12,
+          "max": 415
+        },
+        {
+          "index": 1,
+          "tab": 0,
+          "before": 0,
+          "after": 1,
+          "max": 153
+        },
+        {
+          "index": 3,
+          "tab": 0,
+          "before": 0,
+          "after": 20,
+          "max": 372
+        }
+      ]
+    }
+  },
+  "print": {
+    "before": [
+      true,
+      false,
+      true
+    ],
+    "after": [
+      true,
+      false,
+      true
+    ],
+    "during": [
+      {
+        "open": true,
+        "visible": true
+      },
+      {
+        "open": false,
+        "visible": true
+      },
+      {
+        "open": true,
+        "visible": true
+      }
+    ],
+    "events": [
+      "beforeprint",
+      "afterprint"
+    ],
+    "restored": true,
+    "allSolutionsVisible": true,
+    "pages": 7,
+    "problemHeadingsInPDF": {
+      "Problem 1: exchange versus full winding": true,
+      "Problem 2: characters for three strands": true,
+      "Problem 3: a contact-domain threshold": true
+    },
+    "solutionCount": 3
+  }
+}

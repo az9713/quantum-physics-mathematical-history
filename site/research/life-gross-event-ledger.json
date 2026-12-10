@@ -1,0 +1,133 @@
+{
+  "artifact": "David J. Gross event ledger",
+  "ledger_version": 1,
+  "status": "author draft; independent review pending",
+  "events": [
+    {
+      "id": "EV01",
+      "date": "1941-02-19",
+      "event": "Born in Washington, D.C.; parents named Bertram Myron Gross and Nora Faine; four children in the family.",
+      "sources": [
+        "lindau"
+      ],
+      "certainty": "institutional retrospective; no civil record checked"
+    },
+    {
+      "id": "EV02",
+      "date": "1953",
+      "event": "Moved with family to Israel while father served on an American advisory team; father later joined Hebrew University.",
+      "sources": [
+        "lindau",
+        "aip"
+      ],
+      "certainty": "later institutional / catalogue account; precise family decision not independently established"
+    },
+    {
+      "id": "EV03",
+      "date": "c. 1952",
+      "event": "At about eleven, reportedly proofread his father's book for pay.",
+      "sources": [
+        "lindau_cv"
+      ],
+      "certainty": "adapted biographical account; approximate date inferred from reported age and birth year"
+    },
+    {
+      "id": "EV04",
+      "date": "1962",
+      "event": "Received Hebrew University bachelor's degree in physics and mathematics.",
+      "sources": [
+        "kitp",
+        "lindau"
+      ],
+      "certainty": "institutional biographies"
+    },
+    {
+      "id": "EV05",
+      "date": "1966",
+      "event": "Completed physics Ph.D. at Berkeley under Geoffrey Chew; dissertation topic described as multiparticle N/D equations in later scholarship.",
+      "sources": [
+        "kitp",
+        "lindau"
+      ],
+      "certainty": "institutional record plus scholarly retrospective"
+    },
+    {
+      "id": "EV06",
+      "date": "1966–1969",
+      "event": "Harvard Society of Fellows Junior Fellow.",
+      "sources": [
+        "ias",
+        "kitp"
+      ],
+      "certainty": "institutional records"
+    },
+    {
+      "id": "EV07",
+      "date": "1969–1997",
+      "event": "Joined Princeton faculty in 1969; professor-promotion year is 1973 in KITP and 1971 in Lindau CV; Eugene Higgins appointment in 1986; left Princeton in 1997.",
+      "sources": [
+        "kitp",
+        "lindau",
+        "lindau_cv"
+      ],
+      "certainty": "institutional sources conflict on professor-promotion year"
+    },
+    {
+      "id": "EV08",
+      "date": "1973-04-27 / 1973-06-25",
+      "event": "Gross–Wilczek paper received / published; independent Politzer paper received 1973-05-03 and published in the same PRL issue.",
+      "sources": [
+        "prl-gw",
+        "prl-p"
+      ],
+      "certainty": "original journal records; dates distinguished"
+    },
+    {
+      "id": "EV09",
+      "date": "1973–1974",
+      "event": "Gross and Wilczek published two installments of Asymptotically Free Gauge Theories.",
+      "sources": [
+        "prd-gw1",
+        "prd-gw2"
+      ],
+      "certainty": "publisher records; complete technical reading not claimed"
+    },
+    {
+      "id": "EV10",
+      "date": "1984-11-21 / 1985-02-11",
+      "event": "Heterotic String received / published, coauthored by Gross, Jeffrey Harvey, Emil Martinec, Ryan Rohm.",
+      "sources": [
+        "heterotic"
+      ],
+      "certainty": "original publisher record and first-page text"
+    },
+    {
+      "id": "EV11",
+      "date": "1996/1997–2012",
+      "event": "Directed the UCSB Institute for Theoretical Physics/KITP; KITP says 1997 start, Lindau CV says 1996 start.",
+      "sources": [
+        "kitp",
+        "lindau_cv"
+      ],
+      "certainty": "institutional sources conflict by one year"
+    },
+    {
+      "id": "EV12",
+      "date": "2004",
+      "event": "Shared Nobel Prize in Physics with Wilczek and Politzer.",
+      "sources": [
+        "nobel"
+      ],
+      "certainty": "official award record"
+    },
+    {
+      "id": "EV13",
+      "date": "2017",
+      "event": "In an interview, Gross described the intellectual environment of his childhood home.",
+      "sources": [
+        "head"
+      ],
+      "certainty": "first-person retrospective"
+    }
+  ]
+}

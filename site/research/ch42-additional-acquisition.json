@@ -1,0 +1,35 @@
+[
+  {
+    "file": "research\\ch42-sources\\pw1934-original.pdf",
+    "url": "https://www.e-periodica.ch/download/hpa-001:1934:7::1034/pdf?bot=1",
+    "bytes": 8213089,
+    "sha256": "0fa66dd2199ab0df1673f3bbd55dcfcadc08c194ed371539bcb0baede38c1546",
+    "existing_preserved": true,
+    "inspection": "Only pages explicitly listed in ch42-source-ledger.json count as viewed."
+  },
+  {
+    "file": "research\\ch42-sources\\dirac1927-radiation-original.pdf",
+    "url": "https://personal.lse.ac.uk/ROBERT49/teaching/partiii/2020-2021/pdf/DiracQmThyEmissAbsptnRadiatnPRSA1927.pdf",
+    "bytes": 2712783,
+    "sha256": "63ed362280c1ef45703185ea52110d80f063bbc98c4e9271b3a143234454fe7f",
+    "existing_preserved": true,
+    "inspection": "Only pages explicitly listed in ch42-source-ledger.json count as viewed."
+  },
+  {
+    "source": "PW advertised base PDF link",
+    "url": "https://www.e-periodica.ch/download/hpa-001:1934:7::1034/pdf",
+    "observed_status": 200,
+    "observed_type": "HTML deferred-download interstitial, not PDF; its explicit bot link used above"
+  },
+  {
+    "source": "Proca1936",
+    "url": "https://doi.org/10.1051/jphysrad:0193600708034700",
+    "observed_status": 403,
+    "status": "Original technical text unavailable; no original inspection claimed"
+  },
+  {
+    "source": "Proca legacy PDF",
+    "url": "https://jphysrad.journaldephysique.org/articles/jphysrad/pdf/1936/08/jphysrad_1936__7_8_347_0.pdf",
+    "observed_status": 403
+  }
+]

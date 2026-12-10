@@ -1,0 +1,7 @@
+# Planck 1915 second DPG communication: bounded mathematical review
+
+PASS for `book/research/corpus-planck-luna-1915-second-dpg-reconstruction.md` SHA-256 `8fdbdb79646e8e5e781ee6b840c313306c696a3805409801626f97a9824e806c`. Independently checked the full angular wedge Jacobian v sinθ′, radial factor m/|ρ|, angle integral and two radial branches yielding 16π² v du dv ∫m dr/|ρ|; the action-angle regular-sector derivation gives the same phase-volume factor. Checked oscillator boundaries, continuous cell mean, integer multiplicity, ground-cell limit and high-temperature first-moment Riemann-sum argument. Earlier missing full angular block and differentiation of a bare partition-function asymptotic were repaired in this successor.
+
+Source fidelity is bounded: I previously personally inspected p.438 of this second DPG communication, not all pp.438–451; the broader visual read is the author's. The factorization/existence and source-boundary, collision, singular and occupancy limitations recorded in the note remain material. This is a research-note review, not a verdict on a later chapter integration or the complete Planck corpus.
+
+Additional source inspection: I personally viewed the existing Google Books page images pp.446–448 and 450–451. Their orbital-coordinate equations, two-branch phase-volume factor, harmonic boundaries and printed cell-energy/temperature-limit results agree with the reviewed reconstruction. Pages between 438 and 451 not named here remain author-inspected rather than independently collated.

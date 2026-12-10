@@ -1,0 +1,107 @@
+{
+  "created": "2007-06-12T00:00:00+00:00",
+  "updated": "2023-03-07T01:03:43.014241+00:00",
+  "metadata": {
+    "publication_info": [
+      {
+        "year": 1978,
+        "artid": "27",
+        "page_start": "27",
+        "journal_title": "Phys.Today",
+        "journal_record": {
+          "$ref": "https://inspirehep.net/api/journals/1214511"
+        },
+        "journal_volume": "31N9"
+      }
+    ],
+    "citation_count": 625,
+    "documents": [
+      {
+        "key": "ceda89eb81759764d867728e46fc3755",
+        "url": "https://inspirehep.net/files/ceda89eb81759764d867728e46fc3755",
+        "filename": "meitner_0393.pdf"
+      },
+      {
+        "key": "8fbe410f873cfd0a088295e3bee4572c",
+        "url": "https://inspirehep.net/files/8fbe410f873cfd0a088295e3bee4572c",
+        "filename": "8fbe410f873cfd0a088295e3bee4572c",
+        "description": "Translation",
+        "original_url": "http://www.math.utah.edu/~beebe/talks/2015/qtm/pdf/pauli-1930-ltc.pdf"
+      }
+    ],
+    "citation_count_without_self_citations": 625,
+    "titles": [
+      {
+        "title": "Dear radioactive ladies and gentlemen"
+      },
+      {
+        "title": "Dear radioactive ladies and gentlemen",
+        "source": "arXiv"
+      }
+    ],
+    "$schema": "https://inspirehep.net/schemas/records/hep.json",
+    "authors": [
+      {
+        "uuid": "3ca1a1a7-caaf-4730-be90-b9e2949b947e",
+        "record": {
+          "$ref": "https://inspirehep.net/api/authors/1021187"
+        },
+        "full_name": "Pauli, W.",
+        "affiliations": [
+          {
+            "value": "Zurich, ETH",
+            "record": {
+              "$ref": "https://inspirehep.net/api/institutions/903369"
+            }
+          }
+        ],
+        "signature_block": "PALw"
+      }
+    ],
+    "curated": true,
+    "texkeys": [
+      "Pauli:1930pc"
+    ],
+    "citeable": true,
+    "public_notes": [
+      {
+        "value": "Open letter to the group of radioactive people at the Gauverein meeting in Tübingen in 1930. A translation from German to English appeared in the article \n\"The idea of the neutrino\"\nLaurie M. Brown, \nPhys.Today 31N9 (1978) 23-28\n[DOI: 10.1063/1.2995181]"
+      }
+    ],
+    "document_type": [
+      "article"
+    ],
+    "preprint_date": "1930-12-04",
+    "control_number": 45177,
+    "legacy_version": "20190801163520.0",
+    "number_of_pages": 1,
+    "inspire_categories": [
+      {
+        "term": "Phenomenology-HEP"
+      }
+    ],
+    "legacy_creation_date": "2007-06-12",
+    "external_system_identifiers": [
+      {
+        "value": "83282",
+        "schema": "CDS"
+      },
+      {
+        "value": "SPIRES-7214677",
+        "schema": "SPIRES"
+      }
+    ]
+  },
+  "revision_id": 100,
+  "uuid": "a765c55a-0ee4-44bb-8bfc-202cafc7ac2e",
+  "links": {
+    "bibtex": "https://inspirehep.net/api/literature/45177?format=bibtex",
+    "latex-eu": "https://inspirehep.net/api/literature/45177?format=latex-eu",
+    "latex-us": "https://inspirehep.net/api/literature/45177?format=latex-us",
+    "json": "https://inspirehep.net/api/literature/45177?format=json",
+    "json-expanded": "https://inspirehep.net/api/literature/45177?format=json-expanded",
+    "cv": "https://inspirehep.net/api/literature/45177?format=cv",
+    "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A45177"
+  },
+  "id": "45177"
+}

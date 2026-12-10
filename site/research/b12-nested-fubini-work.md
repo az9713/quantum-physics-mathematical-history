@@ -1,0 +1,7 @@
+# Nested graph: absolute double-integral bound
+
+Work in Euclidean R^4 with m>0. Put D(x)=x²+m² and `h(q,k)=[1/D(q)] [1/D(q+k)−1/D(q)]`. For |k|≤1, the q integral of |h| is bounded uniformly because the integrand is continuous on bounded q sets and the tail is O(|q|^-5) uniformly for |k|≤1. For |k|>1, split q-space at |q|=2|k|. On the inner region bound |h| by `1/[D(q)D(q+k)] + 1/D(q)^2`; the first term is at most `(D(q)^−2 + D(q+k)^−2)/2`. Shifting only the integration domain in the second of these positive majorants puts it inside a ball of radius 3|k|, and both radial integrals are O(1+log(1+|k|²/m²)). On the tail |q|>2|k|, a mean-value estimate gives `|1/D(q+k)−1/D(q)| ≤ C |k|/|q|³`, and the other factor is at most |q|^-2. The radial integral is bounded by `C |k| integral_(2|k|)^∞ r^-2 dr = O(1)`. Thus
+
+`integral d^4q |h(q,k)| <= C_m [1+log(1+|k|²/m²)]`.
+
+The complete outer kernel of B12.8 is `D(k)^−2 [D(k+p)^−1−D(k)^−1]`: it is bounded for bounded k and O_p(|k|^-7) for |k|>2|p|. Multiplying by the inner absolute-value bound gives an integrable outer majorant, because its radial tail is O(r^-4 log r). Tonelli then proves the fully subtracted double integrand belongs to L1(R^4×R^4). Fubini gives either integration order, and dominated convergence removes any uniformly bounded cutoff tending pointwise to one on the combined loop space. This is an author proof note for this selected graph, not a general forest theorem. It is not yet part of the frozen B12 candidate; independent math review is needed before incorporation.

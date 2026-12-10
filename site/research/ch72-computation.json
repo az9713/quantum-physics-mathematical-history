@@ -1,0 +1,19 @@
+{
+  "model": "Heaviside-Lorentz Born-Infeld, c=1, point charge; x=r/r0",
+  "inputs": {
+    "precision_decimal_digits": 60,
+    "field_scale_b": "symbolic positive",
+    "charge_q": "symbolic nonzero"
+  },
+  "I_quadrature": "1.2360497848675812789559002314635066974783992156812",
+  "I_gamma": "1.2360497848675812789559002314635066974783992156812",
+  "J_gamma": "1.8540746773013719184338503471952600462175988235218",
+  "abs_difference": "1.5557538e-61",
+  "characteristic_matrix_cases": 12,
+  "figure_domain": {
+    "x_min": 0,
+    "x_max": 30,
+    "samples": 3001
+  },
+  "analytic_status": "quadrature and finite matrix checks supplement the chapter derivations"
+}

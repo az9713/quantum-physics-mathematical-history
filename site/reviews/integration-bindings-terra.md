@@ -1,0 +1,20 @@
+# Independent integration binding audit
+
+Current local SHA-256 values were independently recomputed against the latest review dispositions. These are bounded review findings, not authorization to upgrade unresolved proofs or original-source access gaps.
+
+| Artifact | Current SHA-256 | Review disposition and material remaining scope |
+|---|---|---|
+| C63 | `2ecfbcbc21f12c0045abadddae6c7ee27be4d62ce39adb776cefb418185f3f11` | Math/history bounded PASS. The later C63 math-review update explicitly supersedes its initial HOLD using the reviewed C62 coefficient and exact Politzer convention crosswalk; individual original Landau-gauge graph integrals remain unreconstructed. |
+| C66 | `6acad01ba7a758bcd83651fbf1c5ebcc1ce3b0e205bfd5cfc5b7348201c98f15` | Bounded math/history PASS. Full proof remains open for general-N Artin presentation/general-position moves, 3D general-position input and the screened quasihole norm; multiple source-page and experimental-systematics obligations remain open. |
+| C67 | `795264657f06c3c8d2c8b2ed0bf480e088a9b844395304da909139b97abd0159` | Bounded math/history PASS, explicitly conditional on the named topology exact sequence/sphere groups and general local heat-kernel coefficient; standalone proofs are required. Full authorized PQ/Weinberg and invisible-axion original-paper collation remains open. A supplement is being assigned separately. |
+| C71 | `254d84841e4c957fa1cfba00c1ca7043a9528de215bb60381ab92272f7b66471` | Bounded math/history PASS only. The full scalar potential, realistic Yukawa/neutrino sector, RG/thresholds, proton-decay operators/rates, model phenomenology, full forest locality and source corpus remain open. |
+| C72 | `91d0b4ea8415c3eb9c3904c683d8d351129a56bc42523655641c0d6db8ca922f` | Bounded math/history PASS for the stated classical model and source-limited claims. Original 1934/35 page images and technical derivations are uninspected; no general global stability or quantum completion has been proved. |
+| Yang life | `b6adfa041c98f8fe2f8953f3733bfa79dfa87f59da271fb1ca7ca84a6077b973` | Independent bounded history PASS. The chronology and contradictory records were qualified; Lee dispute texts, underlying archival records, and comprehensive biography remain outside scope. |
+| Philip W. Anderson life | `1daeeac5f23f1f3bc2ff16621b051be0e2844c77bdd3b1040fb1a4c24389cd2d` | Independent bounded history PASS, with unreconstructed paper corpus/oral history and source-access limitations as stated in review. |
+| Tsung-Dao Lee life | `834ccfaea056d66e6bf47654ec963901df1da304595b7954d85f7258440ec422` | Author freeze and author browser/print checks exist, but no independent history review was located in `book/reviews` or `book/research`; author handoff explicitly requests one. Do not count as independently accepted. |
+
+The source C63 and C66–C72 reports are in `book/reviews/chNN-mathematics.md` and `chNN-history.md`; the Yang and Anderson reports are `life-yang-history.md` and `life-philip-anderson-history.md`. C43/C44/C46/C55/C60 blocked reader resources were not previewed or rehosted during this audit. Hash matching alone does not extend a bounded verdict beyond its report's scientific or source limitations.
+
+C63/C62 crosswalk scope precision: C63's later crosswalk paragraph describes C62's coefficient in an arbitrary representation R, whereas C62's declared reviewed model and final verdict are fundamental Dirac fermions. C62 uses general T_R in intermediate trace algebra, but that alone does not expand the accepted chapter model to every representation. The required C63-to-C62 fundamental case is supported; any general-R theorem needs its own review.
+
+Update: Luna has corrected the C63 math-review crosswalk to state that C62's independently accepted proof is the fundamental SU(Nc) case only; arbitrary-R was not accepted by that earlier review. A separately proposed extension and the additional trace-form/weight lemma needed for it are documented in `ch62-terra-general-representation-assessment.md`; this is a preliminary assessment, not an extension verdict.

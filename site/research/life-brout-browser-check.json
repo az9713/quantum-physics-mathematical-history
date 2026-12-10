@@ -1,0 +1,54 @@
+{
+  "url": "[local-preview]/book/lives/brout.html",
+  "http_status": 200,
+  "desktop_1440": {
+    "title": "Robert Brout — a documented life",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "documentWidth": 1440,
+    "documentHeight": 7021,
+    "bodyWidth": 1440,
+    "image": {
+      "complete": true,
+      "naturalWidth": 1575,
+      "naturalHeight": 2138
+    },
+    "claimCount": 17,
+    "brokenFragments": [],
+    "localLinks": [
+      "../index.html",
+      "higgs.html",
+      "englert.html"
+    ]
+  },
+  "mobile_390": {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 390,
+    "documentHeight": 13632,
+    "bodyWidth": 390,
+    "mainWidth": 390,
+    "imageWidth": 354
+  },
+  "source_navigation_works": true,
+  "print_mode": {
+    "active": true,
+    "htmlBackground": "rgb(255, 255, 255)",
+    "bodyBackground": "rgb(255, 255, 255)",
+    "documentWidth": 390
+  },
+  "pdf_bytes": 616689,
+  "console_errors": [],
+  "page_errors": [],
+  "failed_requests": [],
+  "bad_responses": [],
+  "screenshots": [
+    "life-brout-desktop-1440.png",
+    "life-brout-mobile-390.png"
+  ],
+  "pdf": "life-brout-print-letter.pdf"
+}

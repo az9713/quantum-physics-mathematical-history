@@ -1,0 +1,12 @@
+{
+  "basis_monomials": 200,
+  "exact_rational_checks": "PASS",
+  "identities": [
+    "s^2=0",
+    "h^2=0",
+    "sh+hs=N",
+    "contraction for N>0",
+    "h preserves engineering dimension and lowers ghost number"
+  ],
+  "scope": "two doublets, one inert odd spectator; arbitrary jets proved in companion note"
+}

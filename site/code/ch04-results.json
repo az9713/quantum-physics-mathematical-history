@@ -1,0 +1,71 @@
+{
+  "model_parameters": {
+    "x": 1.0,
+    "g_lower": 1.0,
+    "g_upper": 3.0,
+    "A21_time_unit": 1.0
+  },
+  "nbar": 0.5819767068693265,
+  "up_rate_over_A": 1.7459301206079794,
+  "down_rate_over_A": 1.5819767068693265,
+  "relaxation_rate_over_A": 3.327906827477306,
+  "stationary_upper_fraction": 0.5246331135813284,
+  "stationary_upper_per_substate": 0.17487770452710946,
+  "stationary_lower_per_substate": 0.47536688641867164,
+  "histories": {
+    "0.05": {
+      "q_at_tau1": 0.3500253489955676,
+      "D_initial": 0.5402225228494012,
+      "D_tau6": 2.774817498990686e-06
+    },
+    "0.95": {
+      "q_at_tau1": 0.6811168460498657,
+      "D_initial": 0.45147146304810215,
+      "D_tau6": 2.228996727360105e-06
+    }
+  },
+  "recoil_thermal_comparison": [
+    {
+      "x": 0.1,
+      "stimulated_fraction_of_downward_events": 0.9048374180359595,
+      "spontaneous_fraction": 0.09516258196404048,
+      "zero_spontaneous_recoil_temperature_ratio": 0.9524187090179798
+    },
+    {
+      "x": 1,
+      "stimulated_fraction_of_downward_events": 0.36787944117144233,
+      "spontaneous_fraction": 0.6321205588285577,
+      "zero_spontaneous_recoil_temperature_ratio": 0.6839397205857212
+    },
+    {
+      "x": 5,
+      "stimulated_fraction_of_downward_events": 0.006737946999085467,
+      "spontaneous_fraction": 0.9932620530009145,
+      "zero_spontaneous_recoil_temperature_ratio": 0.5033689734995427
+    },
+    {
+      "x": 10,
+      "stimulated_fraction_of_downward_events": 4.5399929762484854e-05,
+      "spontaneous_fraction": 0.9999546000702375,
+      "zero_spontaneous_recoil_temperature_ratio": 0.5000226999648812
+    }
+  ],
+  "exact_kinematic_recoil": [
+    {
+      "gap_over_upper_rest_energy": 0.0001,
+      "emission_energy_over_gap": 0.99995,
+      "absorption_energy_over_gap": 1.0000500050005001
+    },
+    {
+      "gap_over_upper_rest_energy": 0.01,
+      "emission_energy_over_gap": 0.995,
+      "absorption_energy_over_gap": 1.005050505050505
+    },
+    {
+      "gap_over_upper_rest_energy": 0.1,
+      "emission_energy_over_gap": 0.95,
+      "absorption_energy_over_gap": 1.0555555555555556
+    }
+  ],
+  "status": "Computed dimensionless teaching models; not measured historical data."
+}

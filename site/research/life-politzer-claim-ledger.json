@@ -1,0 +1,177 @@
+{
+  "chapter": "life-politzer",
+  "html_sha256": "7b13a5b90f063b96580d755bbc7de19d05436e514a2096f94e3aa7b17b6f2039",
+  "claims": [
+    {
+      "id": "HP01",
+      "topic": "Name and origin",
+      "sources": [
+        "directory",
+        "caltech-2004",
+        "nobel-academy"
+      ],
+      "evidence": "Institutional identity records identify same theoretical physicist; Academy gives birth year only.",
+      "limits": "No birth day asserted; no namesake source used."
+    },
+    {
+      "id": "HP02",
+      "topic": "First publication",
+      "sources": [
+        "caltech-magazine",
+        "politzer-paper"
+      ],
+      "evidence": "Caltech Magazine retrospective calls the 1973 Politzer article his first-ever publication; original paper separately inspected for its bibliographic and scientific claims.",
+      "limits": "Magazine is retrospective and page images were not inspected; the original article supports its own publication record, not private life."
+    },
+    {
+      "id": "HP03",
+      "topic": "Bronx Science and transit strike",
+      "sources": [
+        "bronx",
+        "aps-bronx"
+      ],
+      "evidence": "School alumni record gives class of 1966; APS later quotes Politzer on attendance during the 1966 transit strike.",
+      "limits": "A later recollection, not a contemporaneous school attendance record; no public-school praise claim is made."
+    },
+    {
+      "id": "HP04",
+      "topic": "First banjo and making",
+      "sources": [
+        "personal-site"
+      ],
+      "evidence": "First-person dated entry says built first instrument at age 15 using school shop tools.",
+      "limits": "Self-curated website; no inference about motive or total leisure life."
+    },
+    {
+      "id": "HP05",
+      "topic": "Michigan and Harvard education",
+      "sources": [
+        "directory",
+        "nobel-academy",
+        "harvard-theses"
+      ],
+      "evidence": "Institutional degree records and Harvard thesis title/adviser register.",
+      "limits": "Thesis itself not read."
+    },
+    {
+      "id": "HP06",
+      "topic": "Hoboken trip and Erick Weinberg",
+      "sources": [
+        "nobel-lecture"
+      ],
+      "evidence": "2004 first-person recollection describes trip and calls Weinberg “a friend and something of a mentor.”",
+      "limits": "Date qualified by Politzer as 'I think it was 1970'; no travel/conference records checked."
+    },
+    {
+      "id": "HP07",
+      "topic": "Coleman/Weinberg graduate work",
+      "sources": [
+        "nobel-lecture",
+        "politzer-paper"
+      ],
+      "evidence": "Retrospective account plus original p. 1348 thanks/advice/computation acknowledgment.",
+      "limits": "Not coauthorship on 1973 paper; private exchange not independently corroborated."
+    },
+    {
+      "id": "HP08",
+      "topic": "1973 original paper scope",
+      "sources": [
+        "politzer-paper"
+      ],
+      "evidence": "All printed pages 1346–1349 visually inspected; exact text and caveats transcribed.",
+      "limits": "Does not prove dynamical symmetry breaking, confinement, mass gap, or low-energy spectrum."
+    },
+    {
+      "id": "HP09",
+      "topic": "Independent asymptotic freedom and priority recollection",
+      "sources": [
+        "politzer-paper",
+        "gw-paper",
+        "nobel-lecture"
+      ],
+      "evidence": "Separate bylines and p.1349 reference; Politzer’s 2004 memory states its own uncertainty.",
+      "limits": "Telephone/story sequence is retrospective folklore by his account, not established fact."
+    },
+    {
+      "id": "HP10",
+      "topic": "Politzer’s views on recognition",
+      "sources": [
+        "nobel-lecture"
+      ],
+      "evidence": "Full lecture and postscript explicitly discuss community, memory and attribution limits.",
+      "limits": "Participant statement; not a neutral ruling on historical priority."
+    },
+    {
+      "id": "HP11",
+      "topic": "Heavy charm predictions",
+      "sources": [
+        "aspen",
+        "nobel-lecture",
+        "appelquist-prl",
+        "physicstoday"
+      ],
+      "evidence": "Center history, first-person retrospective, APS abstract/date, contemporary secondary chronology.",
+      "limits": "The short paper appeared after J/psi announcement; no pre-discovery paper date implied."
+    },
+    {
+      "id": "HP12",
+      "topic": "Appelquist and acknowledged judgment",
+      "sources": [
+        "nobel-lecture",
+        "appelquist-prl"
+      ],
+      "evidence": "Politzer’s first-person account separates his pre-discovery submission delay from the post-discovery title dispute; APS metadata gives receipt/publication dates.",
+      "limits": "Retrospective account of collaboration and naming dispute; full paper not read, so no claim that published version acknowledged discoveries."
+    },
+    {
+      "id": "HP13",
+      "topic": "Georgi collaboration",
+      "sources": [
+        "georgi-paper",
+        "nobel-lecture"
+      ],
+      "evidence": "Official repository coauthor record, abstract and acknowledgment; lecture later describes collaboration.",
+      "limits": "Full technical article not reconstructed."
+    },
+    {
+      "id": "HP14",
+      "topic": "Caltech academic roles",
+      "sources": [
+        "directory",
+        "caltech-faculty",
+        "harvard-fellows"
+      ],
+      "evidence": "Caltech appointment sequence and Harvard Society roster list overlapping 1975–76 visiting role and 1974–77 Junior Fellowship.",
+      "limits": "Institutional summaries, not personnel files; overlap does not establish a move date."
+    },
+    {
+      "id": "HP15",
+      "topic": "Robert Serber film role",
+      "sources": [
+        "caltech-2004"
+      ],
+      "evidence": "Caltech announcement mediates the role/set anecdote through a quoted internal On Campus interview.",
+      "limits": "Internal interview not accessed; initial notice is unbylined and the later physics-background section is separately credited to John Preskill."
+    },
+    {
+      "id": "HP16",
+      "topic": "Music and later instrument work",
+      "sources": [
+        "personal-site",
+        "caltech-faculty"
+      ],
+      "evidence": "Self-authored entries plus 2025–26 institutional course listing.",
+      "limits": "No inference that hobby explains or caused physics research."
+    },
+    {
+      "id": "HP17",
+      "topic": "Return to Bronx Science",
+      "sources": [
+        "bronx-2010",
+        "aps-bronx"
+      ],
+      "evidence": "School records visit; APS later quotes his account of school attendance during strike.",
+      "limits": "No claims about private feeling or contemporary school records."
+    }
+  ]
+}

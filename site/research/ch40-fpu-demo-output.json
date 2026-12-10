@@ -1,0 +1,53 @@
+{
+  "model": {
+    "N": 31,
+    "L": 32,
+    "mass": 1.0,
+    "kappa": 1.0,
+    "alpha": 0.25,
+    "beta": 0.0,
+    "initial_displacement": "q_j=3 sin(pi*j/32)",
+    "initial_momentum": 0.0,
+    "dt": 0.025,
+    "end_time": 200.0,
+    "integrator": "velocity-Verlet",
+    "samples": 401
+  },
+  "barrier_energy": 2.6666666666666665,
+  "initial_hamiltonian": 0.6933993592036484,
+  "maximum_absolute_bond_strain": 0.2961034809391787,
+  "maximum_relative_hamiltonian_deviation": 1.9701273308550017e-06,
+  "velocity_verlet_200_step_reverse_state_norm": 7.711904517743406e-16,
+  "short_window_independent_RK4": {
+    "rk4_dt_0.1_vs_0.05_state_norm": 2.4500189004420074e-11,
+    "rk4_dt_0.05_vs_0.025_state_norm": 1.5664920546917716e-12,
+    "rk4_refinement_ratio": 15.640161679109708
+  },
+  "short_window_verlet_halving_against_RK4": {
+    "short_horizon": 1.0,
+    "reference_rk4_step": 0.00125,
+    "verlet_steps": [
+      0.05,
+      0.025,
+      0.0125
+    ],
+    "state_errors_against_rk4": [
+      2.857133293730159e-07,
+      7.142810675695515e-08,
+      1.7857013151607992e-08
+    ],
+    "halving_error_ratios": [
+      4.000012632914916,
+      4.000003032451324
+    ]
+  },
+  "maximum_mode_1_fraction_on_sample_grid": 1.0,
+  "minimum_mode_1_fraction_on_sample_grid": 0.8665980884970591,
+  "cubic_mode_coupling_direct_sum_vs_closed_formula_max_abs": 2.2789929665645303e-15,
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.2.6",
+    "matplotlib": "3.9.3"
+  },
+  "interpretation": "short-time numerical diagnostic; not a long-time return certificate"
+}

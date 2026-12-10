@@ -1,0 +1,11 @@
+/* Chapter navigation: independent of the chapter's scientific content. */
+.chapter-nav { display:flex; flex-wrap:wrap; align-items:stretch; gap:.55rem; margin:1.3rem 0 1.6rem; padding:.75rem; border:1px solid #526779; border-radius:.45rem; background:#1a232d; font: .9rem/1.4 system-ui,sans-serif; }
+.chapter-nav a { flex:1 1 13rem; min-width:0; padding:.5rem .6rem; color:#bfe5f8; border-radius:.25rem; overflow-wrap:anywhere; }
+.chapter-nav a:focus-visible { outline:3px solid #dec48e; outline-offset:2px; }
+.chapter-nav .chapter-nav-index { flex:0 1 auto; text-align:center; }
+.chapter-nav .chapter-nav-next { text-align:right; }
+@media (max-width:650px) { .chapter-nav a,.chapter-nav .chapter-nav-index { flex:1 1 100%; text-align:left; } }
+@media print { .chapter-nav { display:none!important; } }
+
+.chapter-nav .chapter-nav-supplements { display:flex; flex:1 0 100%; flex-wrap:wrap; gap:.25rem; border-top:1px solid #526779; padding-top:.35rem; }
+.chapter-nav .chapter-nav-supplements a { flex:1 1 16rem; }

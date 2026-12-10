@@ -1,0 +1,25 @@
+{
+  "html_sha256": "f2a034bc3c84eaa216a4b8799db5fdde5df62eaf685c4c3551889299ce7acb2a",
+  "author": "root; precise model identifier unavailable; separate Terra and Luna reviews used",
+  "result": "SU(N), arbitrary finite-dimensional unitary vectorlike massless Dirac representations: invariant trace index, Cartan weight sum, one-loop determinant coefficient and Politzer crosswalk",
+  "dependencies": [
+    {
+      "path": "chapters/ch62.html",
+      "accepted_scope": "background-field proper-time/MS calculation; source-only successor transfer at237b4255"
+    }
+  ],
+  "scope_exclusions": [
+    "chiral or Weyl matter",
+    "scalars",
+    "arbitrary compact simple groups outside SU(N)",
+    "individual historical Landau-gauge graph integrals",
+    "nonperturbative construction"
+  ],
+  "review_reports": [
+    "reviews/ch62-s02-terra-mathematics.md",
+    "reviews/ch62-s02-luna-proof-sources.md"
+  ],
+  "status": "both independent Terra/Luna proof/source PASS at current f2a034bc; final accessibility/status-only successor transferred; reader and print checks bind current bytes",
+  "successor_diff": "research/ch62-s02-successor.diff",
+  "reader_results": "research/ch62-s02-reader-results.json"
+}

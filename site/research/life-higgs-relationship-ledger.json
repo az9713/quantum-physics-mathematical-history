@@ -1,0 +1,109 @@
+{
+  "subject": "Peter Ware Higgs",
+  "edges": [
+    {
+      "id": "R01",
+      "person": "Charles Coulson",
+      "relation": "doctoral research supervisor; early molecular-physics collaborator",
+      "direction": "Coulson supervised Higgs; Higgs's CV lists coauthored early paper",
+      "source_ids": [
+        "S01",
+        "S06"
+      ],
+      "evidence": "CV states initial supervision and publication with Coulson; no inference beyond academic relation."
+    },
+    {
+      "id": "R02",
+      "person": "Christopher Longuet-Higgins",
+      "relation": "doctoral research supervisor",
+      "direction": "Longuet-Higgins subsequently supervised Higgs",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence": "Institutional CV explicitly states subsequent supervision."
+    },
+    {
+      "id": "R03",
+      "person": "Nicholas Kemmer",
+      "relation": "senior Edinburgh physicist and prospective mentor/collaborator",
+      "direction": "Kemmer's 1953 move to Edinburgh gave Higgs professional reason to return in 1954",
+      "source_ids": [
+        "S05",
+        "S01"
+      ],
+      "evidence": "Higgs's 2012 interview, printed p.8; not a claim of formal thesis supervision."
+    },
+    {
+      "id": "R04",
+      "person": "Jody Williamson",
+      "relation": "spouse and mother of their sons",
+      "direction": "married 1963; separated 1972",
+      "source_ids": [
+        "S06",
+        "S07"
+      ],
+      "evidence": "Royal Society record provides marriage/separation and children; Close's later memoir locates their meeting in University Staff Club and reports continuing friendship. No motive or private emotional state inferred."
+    },
+    {
+      "id": "R05",
+      "person": "Yoichiro Nambu",
+      "relation": "intellectual antecedent and later referee of Higgs papers, as Higgs recalled",
+      "direction": "Higgs says Nambu's 1960 work informed the problem; Nambu later told Higgs he refereed both papers",
+      "source_ids": [
+        "S03",
+        "S04"
+      ],
+      "evidence": "Retrospective testimony in Nobel lecture and 2012 reprint; the referee identification is explicitly attributed to the 1984 conversation."
+    },
+    {
+      "id": "R06",
+      "person": "François Englert and Robert Brout",
+      "relation": "independent theorists whose related work preceded Higgs's revised PRL paper",
+      "direction": "their paper was received 22 June and published 31 August; Higgs's revised paper acknowledged their work after he learned of it",
+      "source_ids": [
+        "S03",
+        "S11",
+        "S12"
+      ],
+      "evidence": "Higgs's lecture plus primary PRL footnote and APS metadata. Independent work is not recast as coauthorship or personal collaboration."
+    },
+    {
+      "id": "R07",
+      "person": "Gerald Guralnik, Carl R. Hagen, and Tom W. B. Kibble",
+      "relation": "independent theorists publishing a related derivation later in 1964",
+      "direction": "their PRL paper followed the Higgs and Englert-Brout papers",
+      "source_ids": [
+        "S03",
+        "S13"
+      ],
+      "evidence": "Higgs retrospective and APS publication metadata. No personal collaboration with Higgs asserted."
+    },
+    {
+      "id": "R08",
+      "person": "Steven Weinberg and Abdus Salam",
+      "relation": "later developed the electroweak application of the mechanism",
+      "direction": "Higgs's lecture says the relevant application was found in their subsequent work",
+      "source_ids": [
+        "S03"
+      ],
+      "evidence": "Higgs's Nobel lecture; not a claim that either directly mentored him."
+    },
+    {
+      "id": "R09",
+      "person": "ATLAS and CMS collaborations",
+      "relation": "experimental teams whose work established a new particle consistent with the predicted boson",
+      "direction": "collaborations announced experimental result in 2012; this is not an interpersonal relation",
+      "source_ids": [
+        "S02",
+        "S14"
+      ],
+      "evidence": "Institutional obituary and Nobel announcement; collective experimental credit is made explicit."
+    }
+  ],
+  "prohibited_inferences": [
+    "Do not infer personal collaboration with Englert-Brout or Guralnik-Hagen-Kibble from parallel papers.",
+    "Do not infer private motives or relationship causes from marriage/separation records.",
+    "Do not treat Nobel award wording as a complete priority adjudication.",
+    "Do not infer personal mentorship from a later scientific acknowledgment or similar mathematical ideas."
+  ]
+}

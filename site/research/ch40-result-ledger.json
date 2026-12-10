@@ -1,0 +1,114 @@
+{
+  "chapter": "40",
+  "status": "author draft after source and mathematics repairs; independent recheck requested; not accepted or frozen",
+  "results": [
+    {
+      "id": "C40-R01",
+      "section": "40.2",
+      "category": "exact kinematics",
+      "claim": "Two-body mass-shell solution has physical branch W >= m1+m2; fixed-target n-pion threshold is 2 n m_pi + n^2 m_pi^2/(2M).",
+      "dependencies": [
+        "positive-energy mass shells",
+        "four-momentum conservation"
+      ],
+      "boundary": "threshold is kinematic permission, not a nonzero amplitude",
+      "review": "previous bounded math checks; recheck on current hash requested"
+    },
+    {
+      "id": "C40-R02",
+      "section": "40.2-40.3",
+      "category": "exact change of variables",
+      "claim": "Boost angular density sums over inverse branches; the a>1 fold has integrable inverse-square-root density, and zero-momentum endpoint is excluded.",
+      "boundary": "fixed final CM energy, p*>0, same invariant cross-section convention",
+      "review": "previous independent local numerical comparison; current full proof needs final check"
+    },
+    {
+      "id": "C40-R03",
+      "section": "40.3",
+      "category": "exact model integral",
+      "claim": "Fixed-total-momentum nonrelativistic quadratic state integral is equation 40.7 with its center-momentum Jacobian; relativistic phase-space recursion is separately normalized.",
+      "boundary": "positive masses for quadratic integral; massless shell treated by measure argument",
+      "review": "early independent math reviewer checked constants and endpoint strategy; recheck current hash"
+    },
+    {
+      "id": "C40-R04",
+      "section": "40.4",
+      "category": "model plus corrected reconstruction",
+      "claim": "Fermi effective-volume statistical-production weights follow specified microcanonical prescriptions, with literal accessed-source Eq. 20 distinguished from corrected heavy-only prescription; thermal Fermi number and energy factors differ.",
+      "boundary": "not a first-principles collision derivation; no cause assigned to source discrepancy; exact charge sectors need projection",
+      "source": "F50; accessed 2018 reproduction of journal pages 570-583"
+    },
+    {
+      "id": "C40-R05",
+      "section": "40.5",
+      "category": "exact finite-channel model",
+      "claim": "The specified finite s/p spin model is unitary and yields the displayed angular cross section, polarization, integrated weights and inclusive optical identity.",
+      "boundary": "not full relativistic strong-interaction S matrix; higher waves omitted; open elastic k*>0"
+    },
+    {
+      "id": "C40-R06",
+      "section": "40.6",
+      "category": "exact finite isospin model",
+      "claim": "Ladder algebra gives charge-channel amplitudes 40.41; pure I=3/2 charge ratios do not determine J=3/2.",
+      "boundary": "equal-multiplet-mass/common-flux approximation; electromagnetic effects omitted"
+    },
+    {
+      "id": "C40-R07",
+      "section": "40.7",
+      "category": "measurement model and historical inference",
+      "claim": "Detector response, photon conversion, acceptance, backgrounds and angular assumptions enter the inverse map. 1952 letters report transmission total cross sections; later conference excerpt reports differential CM data.",
+      "boundary": "archival response matrix unavailable; no historical dataset refit claimed",
+      "source": "PION52NEG, PION52POS, PION52EX, ROC52"
+    },
+    {
+      "id": "C40-R08",
+      "section": "40.8-40.9",
+      "category": "exact finite Hamiltonian algebra",
+      "claim": "Fixed-end orthonormal sine modes diagonalize H2 and yield explicit quadratic and cubic mode couplings; cubic coupling formula follows the finite cosine sum.",
+      "boundary": "modern L=N+1 convention; not asserted to be historical indexing"
+    },
+    {
+      "id": "C40-R09",
+      "section": "40.10",
+      "category": "exact conditional theorem",
+      "claim": "For alpha nonzero, initial bonds strictly within |r|<kappa/|alpha| and E<kappa^3/(6 alpha^2) give a global trapped trajectory; almost every point in any 0<E<Ebar trapped open region is recurrent at fixed discrete time sampling.",
+      "boundary": "cubic potential is not globally coercive; recurrence gives no return-time bound, fast modal return, mixing, or every-point theorem"
+    },
+    {
+      "id": "C40-R10",
+      "section": "40.11",
+      "category": "numerical diagnostic",
+      "claim": "Saved 31-mass A=3 run stays below the proven strain barrier and shows short-time transfer; velocity-Verlet has step-halving ratios near four over t=1 against fine independent RK4, with a separate RK4 step-refinement comparison.",
+      "boundary": "finite-time numerical evidence, no certified trajectory enclosure or long-time recurrence time",
+      "code": "book/code/ch40-fpu-demo.py",
+      "output": "book/research/ch40-fpu-demo-output.json",
+      "figure": "book/figures/ch40-mode-transfer.svg"
+    },
+    {
+      "id": "C40-R11",
+      "section": "40.12",
+      "category": "historical claims",
+      "claim": "LA-1940 credits Fermi, Pasta and Ulam on report text, cover credits Tsingou, and acknowledgment records her coding/running work; Dauxois is retrospective.",
+      "boundary": "LA report written May 1955, distribution date blank in accessed OSTI copy"
+    }
+  ],
+  "author_numeric_checks": {
+    "fpu_run": "N=31, L=32, m=kappa=1, alpha=0.25, A=3, dt=0.025, T=200",
+    "initial_H": 0.6933993592036484,
+    "trap_barrier": 2.6666666666666665,
+    "max_abs_bond": 0.2961034809391787,
+    "max_relative_H_drift": 1.9701273308550017e-06,
+    "verlet_reverse_200_steps_state_norm": 7.711904517743406e-16,
+    "verlet_dt_halving_state_errors_against_rk4": [
+      2.857133293730159e-07,
+      7.142810675695515e-08,
+      1.7857013151607992e-08
+    ],
+    "verlet_halving_error_ratios": [
+      4.000012632914916,
+      4.000003032451324
+    ],
+    "max_mode_coupling_direct_sum_difference": 2.2789929665645303e-15
+  },
+  "review_state": "Terra has rechecked many corrected claims on earlier evolving hashes; subsequent source, proof, figure, and diagnostic changes mean a fresh review of the final author hash is required. No complete independent verdict yet."
+}

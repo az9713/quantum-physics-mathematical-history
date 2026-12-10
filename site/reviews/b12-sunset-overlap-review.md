@@ -1,0 +1,33 @@
+# B12 overlapping-sunset working proof review
+
+## Scope and evidence
+
+I reviewed `book/research/b12-sunset-overlap-proof-work.md`, raw SHA-256 `3889D60C8FE3E6F712C20FF23B9D14359341D122C6CE26A1A3E832144712BE92`, and `book/code/b12-sunset-overlap-check.py`, raw SHA-256 `A402976EF8F06B49E954230E89C10387C8F8F4A9B4392F1DC8678BAF39FDF777`. This is a selected two-loop equal-mass scalar sunset graph with a positive Schwinger lower cutoff on every edge, followed by removal of the cutoff on the combined forest expression. It is not a general BPHZ theorem, a gauge-invariant regulator result, or a QAP proof.
+
+## Independent derivation
+
+Write `f_delta(r)=integral_delta^infinity exp(-alpha(r^2+m^2)) d alpha = exp(-delta(r^2+m^2))/(r^2+m^2)`. The regulated amplitude is the integral of `f_delta(k) f_delta(q) f_delta(p-k-q)`. At fixed positive delta these Gaussian-damped momentum integrals and their first two external-momentum derivatives are absolutely integrable, so the overall Taylor operator may be applied under the integral.
+
+For a proper two-line bubble subgraph, change loop variables to its external momentum `Q` and one internal momentum. The edge factors `f_delta` make the bubble integral finite and translation invariant. Its degree-zero Taylor operator replaces it by its value at `Q=0`, independent of the complementary momentum. The contracted remaining line is integrated over all of R^4; translating its momentum shows that this tadpole factor is independent of the overall external `p`. Thus the integrated proper-subgraph counterterm is a p-independent bubble constant times the cutoff tadpole. The overall degree-two Taylor operator annihilates it. This holds for each of the three pairwise-overlapping bubbles. Since no two such bubbles are compatible in a forest, the finite-cutoff forest sum is `(1-t_p^2)(1-sum_gamma t_gamma^0)G_delta`, and after integration equals `(1-t_p^2)G_delta`. This compatibility depends on retaining the same edge cutoff in subgraph and contracted graph factors and on integrating the remaining momentum over the full translation-invariant domain; the note states those conditions.
+
+For Schwinger parameters `alpha,beta,gamma` assigned to `k,q,p-k-q`, the quadratic matrix is `A=((alpha+gamma,gamma),(gamma,beta+gamma))`, with determinant `U=alpha beta+beta gamma+gamma alpha`. The completed-square residual is
+`p^2[gamma-gamma^2(alpha+beta)/U]=p^2 alpha beta gamma/U`.
+The two loop vectors have four components each; their Gaussian integral is `pi^4/U^2`, and the two factors of `(2 pi)^-4` give `(4 pi)^-4 U^-2`. Therefore the displayed Schwinger formula and sign are correct. As a function of the external four-vector, the Taylor polynomial through total degree two is `1-p^2 P/U`, so the combined remainder is exactly the stated nonnegative bracket with `z=p^2P/U`.
+
+For `z>=0`, Taylor's integral remainder gives `0<=e^-z-1+z<=z^2/2`. In the sector `alpha<=beta<=gamma`, `U>=beta gamma`, hence `P^2/U^4<=alpha^2/(beta^2 gamma^2)`. Direct integration gives
+`integral_0^gamma d beta integral_0^beta d alpha alpha^2/(beta^2 gamma^2)=1/6`.
+The mass exponential is at most `e^(-m^2 gamma)`, whose gamma integral is `1/m^2`. The integrand bound is symmetric in the three Schwinger variables, so the six sectors cancel the `1/6`; including the Taylor remainder's `1/2` yields exactly `p^4/[2(4 pi)^4 m^2]`. This is an integrable majorant independent of delta. Dominated convergence therefore justifies the delta-to-zero limit for the combined forest integrand; it does not assert separate limits for its divergent forest terms.
+
+For the scale-simplex change, set `(alpha,beta,gamma)=s(x,y,1-x-y)`. The Jacobian is `s^2`, `U=s^2u`, `P=s^3v`, so the measure times `U^-2` is `s^-2 ds dx dy/u^2`, and `z=as` with `a=p^2v/u`. Differentiating the scale integral with respect to `a` gives `integral_0^infinity e^(-m^2s)(1-e^(-as)) ds/s`. Using `(1-e^(-as))/s=integral_0^a e^(-ts)dt` and Tonelli evaluates this as `log(1+a/m^2)`. Both the original scale integral and its proposed closed form vanish at `a=0`, and integrating the derivative gives `(m^2+a)log(1+a/m^2)-a`, with the stated sign and normalization. The previously established positive integrable majorant justifies the scale/simplex integration order.
+
+The supplied numerical code ran successfully for `m^2=p^2=1`: `5.8837184539734e-7`, with reported quadrature error estimate `3.95e-16`, below the analytic bound `2.005074659118e-5`. This is only a numerical cross-check, not part of the proof.
+
+## Assessment
+
+No mathematical defect found in the stated finite-cutoff contraction, forest ordering, Taylor subtraction, Gaussian factor, six-sector bound, or scale integral. The proof is suitable for integration as a bounded explicit calculation for this massive scalar sunset, provided the manuscript preserves the conditions and limits above. In particular, it must not imply that individual cutoff forest terms have finite unregulated limits, that the cutoff argument applies to arbitrary regulators or graphs, or that this proves a general overlapping-forest theorem or QAP.
+
+## Integrated bridge recheck
+
+The calculation is integrated into `book/bridges/b12.html`, raw SHA-256 `C59FCE010F2B10C8CD76B8FB6D8CCA160039529B1B897A498B59C2AB17524C56`; `book/research/b12-author-freeze-c59fce01.html` has the same hash. I checked the integrated forest count and operator order, fixed edge cutoff, p-independent contracted tadpole, determinant and residual, Taylor bracket, six-sector majorant, scale integral, numerical claim, and explicit scope sentence against the earlier proof assessment. They match. The manuscript retains the qualification that only the combined forest expression has a cutoff-independent limit; it does not claim separate finite limits for divergent terms, arbitrary-regulator compatibility, general overlapping-graph convergence/locality, or QAP.
+
+I reran local Chromium 159 validation at widths 1440px and 390px: each rendered 281 MathJax containers with no math or page errors, exact document width, and the bubble figure loaded. The static check found zero duplicate IDs or broken local links. The A4 print has 11 pages and three solution labels. I inspected the contact sheet; no clipped content was apparent. Parsed word bounds have minima of 28.33 pt horizontally, 34.58 pt at the top, and 40.22 pt at the bottom. I reran both linked checks: the determinant/residual are `U=alpha beta+alpha gamma+beta gamma` and `P/U`, and the quadrature reproduces `5.8837184539734e-7` below the stated bound `2.005074659118e-5`. These are checks of the selected scalar example, not of a general forest theorem.

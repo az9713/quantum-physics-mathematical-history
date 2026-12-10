@@ -1,0 +1,31 @@
+# C68-S01 independent history and source review
+
+Reviewer: independent AI review, assigned model `gpt-6-luna`.
+
+Reviewed HTML: `book/chapters/ch68-s01.html`, SHA-256 `C4EBAF16165E76E61C59FBA4D342385DFFE0D4CC2298FB968FFD6E1FEF96A39B`.
+
+## Verdict
+
+**Bounded history/source PASS for this exact HTML.** The source attributions and historical statements checked here are supported by the named preprint versions and are kept separate from modern derivations and from a claim of a nonperturbative QCD result. I visually inspected the cited printed pages as page images, not only OCR/text layers. The pass applies to the limited source claims below; it is not a complete history of color superconductivity or a review of the full underlying QCD literature.
+
+## Original-source claim map
+
+| HTML claim | Original evidence inspected | Finding |
+|---|---|---|
+| Son source identity and chronology (§S1.1; Sources) | Son, *Superconductivity by long-range color magnetic interaction in high-density quark matter*, arXiv:hep-ph/9812287v1, dated 8 Dec 1998 on its title page; printed p. 1 has D. T. Son byline and abstract; pp. 2–3 contain the introduction and its account of the asymptotic-density problem. | Title, author, version date and attributed method are accurate. ArXiv metadata confirms the version date and journal citation; it is metadata cross-check, not a substitute for the inspected pages. |
+| Son’s magnetic propagator and normalization qualification (§S1.2) | Printed p. 4, Eq. (7), in `ch68-s01-son-05.png`: denominator includes `q² + (π/2)m_D²|q₀|/q`; the adjacent text states only `m_D ∼ g μ`. | The chapter reproduces the printed coefficient and explicitly says the inspected pages do not supply a numerical definition of Son’s `m_D`. It does not falsely identify Son’s symbol with the later Schäfer–Wilczek normalization. |
+| Son’s exponent-level Eliashberg check (§S1.2, §S1.7) | Son printed pp. 11–12 (Appendix B), image files `ch68-son-appendix-12.png` and `ch68-son-appendix-13.png`: Eq. (B1) is the full-frequency equation in the appendix’s approximation; Eq. (B2) is a positive-frequency leading-log equation and the text states the appendix seeks the exponent, not a controlled prefactor. | The supplement correctly bounds what it attributes to Son. No claim is made that this argument establishes the detailed prefactor or a full-QCD error bound. |
+| Schäfer–Wilczek identity and chronology (§S1.1; Sources) | Title page of arXiv:hep-ph/9906512v3 (7 Sep 1999) visibly gives Thomas Schäfer and Frank Wilczek; printed pp. 2–3 set the asymptotically high-density regime and discuss the calculation’s physical-density limitation. | Names, version and paper’s stated regime agree. The chapter distinguishes this preprint version from the final journal version. |
+| Color, anomalous propagator, projected gap equation and screening (§S1.3) | Schäfer–Wilczek printed pp. 5–6, especially Eqs. (8)–(9), (14)–(15); page 6 gives the projected magnetic/electric equation, `F=2m²`, `G=(π/2)m²q₀/|q|`, `m²=N_f g² μ²/(4π²)`, and `m_D²=2m²`. | The supplement’s attractive antisymmetric-color projection, prefactor target, and conversion `G=(π/4)m_D²|q₀|/q` match this explicit convention. Its separate sign clarification for the spatial Minkowski trace is consistent with the positive Euclidean transverse weight in the source equation. |
+| Magnetic and electric angular logarithms (§S1.4–S1.5) | Schäfer–Wilczek printed pp. 7–8, Eqs. (16)–(19), including `g²/(18π²)` in the magnetic equation and the electric logarithm; p. 8 proceeds to the asymptotic solution. | The claimed logarithmic coefficients and leading exponent are represented accurately as results within the source’s screened one-gluon approximation. |
+| Source cautions and correction limits (§S1.7) | Schäfer–Wilczek printed p. 11 (visually inspected separately as `ch68-s01-luna-sw-original-page-11.png`), especially Eq. (24), the vertex-correction discussion, and the summary: it says the overall coefficient is correct only up to a factor of order one and characterizes `μ<1 GeV` as physically interesting but quantitatively unreliable. | The chapter’s warning against quantitative reliance at physical chemical potentials is supported. This p. 11 image is additional reviewer inspection; the candidate’s stated author-read range remains pp. 2–10. |
+
+## Version, access, and source-reading limits
+
+The locally acquired Son PDF `book/research/ch68-9812287.pdf` has SHA-256 `40621BAA5D2E55DF5DB24F2DEAD50D841E8C7E1477D1311F05BDA736B8D66199`; the Schäfer–Wilczek PDF `book/research/ch68-9906512.pdf` has SHA-256 `DB27E49AC9D781E0580E35A70FCB217B8727C43A19F599CF0DC0E67CB796DE7C`. I visually inspected Son’s title/intro images, printed pp. 4–9 (`ch68-s01-son-05.png` through `-10.png`), and Appendix B pp. 11–12. I visually inspected Schäfer–Wilczek’s title/intro images, printed pp. 4–10 (`ch68-s01-sw-04.png` through `-10.png`), and, for this review, printed p. 11 (`ch68-s01-luna-sw-original-page-11.png`). The page numbers above are the printed journal-style page numbers visible on the scanned preprint pages. ArXiv version records were also checked at [Son v1](https://arxiv.org/abs/hep-ph/9812287) and [Schäfer–Wilczek v3](https://arxiv.org/abs/hep-ph/9906512).
+
+The final journal article images were not inspected. Son’s printed `m_D` definition is unresolved from the cited pp. 4–9; the manuscript correctly does not infer a factor-of-two discrepancy from comparing it with Schäfer–Wilczek’s explicit convention. Other preprint pages beyond those listed, later literature, and a complete priority history were not reviewed. The chapter’s statements about a selected weak-coupling instability do not establish physical-density phase ordering, neutron-star matter, gauge-invariant nonperturbative order, or a rigorous full-QCD construction.
+
+## Remaining limits
+
+This review verifies the specific source claims and their version boundaries above. It does not validate uninspected source pages by OCR, metadata, or a chapter link; those are explicitly outside the image-read scope. No personal relationship, priority dispute, or broader historical narrative is asserted by this supplement beyond the named papers and their documented technical results.

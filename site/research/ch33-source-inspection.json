@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-09",
+  "source_images": [
+    {
+      "id": "A58",
+      "file": "ch33-anderson1958.pdf",
+      "sha256": "3811eda146999079857cbd5c080cec7a34ebaaf1146c88813584bf9c10c9ddf3",
+      "original_pages": [
+        1492,
+        1493,
+        1494,
+        1495,
+        1496,
+        1497,
+        1498,
+        1499,
+        1500,
+        1501,
+        1502,
+        1503,
+        1504,
+        1505
+      ],
+      "actual_personal_image_inspection": true,
+      "additional_control": "ch33-anderson1958-eq33-crop.png",
+      "excluded": "preceding Steinberg article at top1492"
+    },
+    {
+      "id": "AALR79",
+      "file": "ch33-scaling1979.pdf",
+      "sha256": "13c6116cb19185c9d328600357a93cc5387cb6c5368e987c2db351f6113bdea8",
+      "original_pages": [
+        673,
+        674,
+        675,
+        676
+      ],
+      "actual_personal_image_inspection": true,
+      "excluded": "next article on676"
+    },
+    {
+      "id": "ACT73",
+      "file": "ch33-acta1973-firstpage-lecture.pdf",
+      "pdf_page": 56,
+      "control": "ch33-acta1973-firstpage.png",
+      "actual_personal_image_inspection": true,
+      "scope": "Only reproduced original header, not full original paper; exact authororder/affiliations/receipt",
+      "full_technical_original_acquired": false
+    },
+    {
+      "id": "AT74",
+      "scope": "Publisher metadata/abstract and page-range record only",
+      "actual_original_images_inspected": false
+    },
+    {
+      "id": "AM93",
+      "scope": "ProjectEuclid record, author-upload record/abstract and availableOCR only",
+      "actual_original_images_inspected": false,
+      "full_pdf_acquired": false
+    }
+  ],
+  "additional_access_attempts": [
+    {
+      "source": "ACT73",
+      "route": "iopscience legacy jcv6i10p1734.pdf",
+      "status": 403,
+      "genuine_pdf": false
+    },
+    {
+      "source": "ACT73",
+      "route": "content.cld.iop revision1 jcv6i10p1734.pdf",
+      "status": 403,
+      "genuine_pdf": false
+    },
+    {
+      "source": "AM93",
+      "route": "Springer content/pdf/10.1007/BF02099760.pdf",
+      "status": 200,
+      "genuine_pdf": false,
+      "response": "HTML"
+    },
+    {
+      "source": "AM93",
+      "route": "ProjectEuclid cmp/1104253939.pdf and download/pdf_1/euclid.cmp/1104253939",
+      "status": 200,
+      "genuine_pdf": false,
+      "response": "~1154–1159byteHTML"
+    },
+    {
+      "source": "AM93",
+      "route": "ResearchGate author-upload PDF links/00b4953270c5cb0283000000",
+      "status": 403,
+      "genuine_pdf": false
+    }
+  ],
+  "rights": "No source facsimile embedded as a chapter illustration; links only. Saved source audit images do not establish reuse permission."
+}

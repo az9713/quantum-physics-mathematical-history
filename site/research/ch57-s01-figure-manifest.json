@@ -1,0 +1,104 @@
+{
+  "artifact": "C57-S01 octet-operator multiplicity diagram",
+  "generation": "Both SVGs are deterministically constructed by book/research/ch57-s01-check.py; the same run executes exact Fraction assertions and writes ch57-s01-computation.json.",
+  "visual_encodings": "Highlighted boxes indicate irreducible octet channels; widths are explicitly schematic and do not encode dimensions. Desktop is side-by-side; mobile stacks panels.",
+  "checks": {
+    "exact_integer_fraction_checks": "executed by ch57-s01-check.py",
+    "reader": "1440 px and 390 px local file browser checks in ch57-s01-browser-results.json",
+    "author_reproducibility": "Both SVGs are regenerated from exact calculation outputs by ch57-s01-check.py; independent review pending."
+  },
+  "sha256": {
+    "ch57-s01-check.py": "0f0aaaf335c3ffef53b93c8f1c8bb159f775c39a317418f80d78ec3a6cbc70e3",
+    "ch57-s01-operator-counts.svg": "4c86d9897646c84bb897dd5d49af45d796035d262cfafabb5067da49acc65271",
+    "ch57-s01-operator-counts-mobile.svg": "7b4cedf59dda83547544a12b7ea46608ed12e50cc2bbd3dd8ecdf5e50c451cbc",
+    "ch57-s01-computation.json": "8d9c101b76b644bb78fe0029124df3a6b4cf3e9a35f46822a46969a3b269a736"
+  },
+  "outputs": {
+    "decomposition_dimensions": {
+      "End_octet": 64,
+      "End_decuplet": 100,
+      "trace_free_H00_H11_H22_H33": {
+        "0": 1,
+        "1": 8,
+        "2": 27,
+        "3": 64
+      }
+    },
+    "first_order_octet_reduced_elements": {
+      "octet": 2,
+      "decuplet": 1,
+      "singlet_diagonal": 0,
+      "singlet_octet_mixing": 1
+    },
+    "electromagnetic_reduced_element_counts": {
+      "octet": 4,
+      "decuplet": 3,
+      "source_irreps": [
+        "1",
+        "8_s",
+        "27"
+      ]
+    },
+    "mass_pattern_ranks": {
+      "baryon_octet": 3,
+      "decuplet": 2,
+      "pseudoscalar_octet_mass_squared": 2
+    },
+    "octet_covariant_patterns": {
+      "D_X8_scaled_by_sqrt3": [
+        -1,
+        -2,
+        2,
+        -1
+      ],
+      "F_X8_scaled_by_sqrt3": [
+        1,
+        0,
+        0,
+        -1
+      ]
+    },
+    "symmetric_exterior_octet_dimensions": {
+      "symmetric": 36,
+      "exterior": 28
+    },
+    "relations": {
+      "baryon_GMO_coefficients_N_Lambda_Sigma_Xi": [
+        2,
+        -3,
+        -1,
+        2
+      ],
+      "decuplet_second_differences": [
+        [
+          1,
+          -2,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          -2,
+          1
+        ]
+      ],
+      "meson_mass_squared_coefficients_pi_K_eta8": [
+        1,
+        -4,
+        3
+      ],
+      "Coleman_Glashow_combination_coefficients": [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ]
+    },
+    "precision": "exact rational arithmetic",
+    "ch57-s01-operator-counts.svg_sha256": "4c86d9897646c84bb897dd5d49af45d796035d262cfafabb5067da49acc65271",
+    "ch57-s01-operator-counts-mobile.svg_sha256": "7b4cedf59dda83547544a12b7ea46608ed12e50cc2bbd3dd8ecdf5e50c451cbc"
+  }
+}

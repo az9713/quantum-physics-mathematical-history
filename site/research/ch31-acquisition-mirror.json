@@ -1,0 +1,10 @@
+[
+  {
+    "id": "a1959http",
+    "error": "HTTPConnectionPool(host='electronicsandbooks.com', port=80): Max retries exceeded with url: /edt/manual/Magazine/P/Physical%20Review/Physical%20Review%201957-1959/root/data/PhysRev%201957-1959/pdf/PR/v115/i1/PR_v115_p2_1.pdf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001BDF1ED7380>, 'Connection to electronicsandbooks.com timed out. (connect timeout=15)'))"
+  },
+  {
+    "id": "a1959www",
+    "error": "HTTPSConnectionPool(host='www.electronicsandbooks.com', port=443): Max retries exceeded with url: /edt/manual/Magazine/P/Physical%20Review/Physical%20Review%201957-1959/root/data/PhysRev%201957-1959/pdf/PR/v115/i1/PR_v115_p2_1.pdf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001BDF1ED6F90>, 'Connection to www.electronicsandbooks.com timed out. (connect timeout=15)'))"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "sympy": "1.14.0",
+  "sign_sectors": [
+    {
+      "sign_m_plus_s": -1,
+      "sign_m_minus_s": -1,
+      "constant_remainder": "0",
+      "first_derivative_remainder": "0"
+    },
+    {
+      "sign_m_plus_s": -1,
+      "sign_m_minus_s": 1,
+      "constant_remainder": "0",
+      "first_derivative_remainder": "0"
+    },
+    {
+      "sign_m_plus_s": 1,
+      "sign_m_minus_s": -1,
+      "constant_remainder": "0",
+      "first_derivative_remainder": "0"
+    },
+    {
+      "sign_m_plus_s": 1,
+      "sign_m_minus_s": 1,
+      "constant_remainder": "0",
+      "first_derivative_remainder": "0"
+    }
+  ],
+  "scope": "algebraic support; valid where the sign-sector assumptions hold"
+}

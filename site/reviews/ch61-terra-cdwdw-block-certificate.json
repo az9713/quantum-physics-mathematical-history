@@ -1,0 +1,25 @@
+{
+  "scope": "one adjoint ghost and two identical first derivatives of gauge field; dimension 4 ghost 1",
+  "raw_component_dimension": 3528,
+  "color_invariant": "rank-three epsilon",
+  "lorentz_invariants": "three metric pairings plus epsilon",
+  "checks": [
+    {
+      "lorentz_kind": 0,
+      "nonzero_terms": 0
+    },
+    {
+      "lorentz_kind": 1,
+      "nonzero_terms": 0
+    },
+    {
+      "lorentz_kind": 2,
+      "nonzero_terms": 0
+    },
+    {
+      "lorentz_kind": 3,
+      "nonzero_terms": 0
+    }
+  ],
+  "cohomology_claim": false
+}

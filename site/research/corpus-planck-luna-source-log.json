@@ -1,0 +1,329 @@
+{
+  "audit": "Planck quantum-relevant corpus audit",
+  "auditor": "Luna",
+  "updated": "2026-12-10",
+  "status": "in progress; not a completeness claim",
+  "source_reading_policy": "Catalogues establish discovery and metadata only. Text-inspected means the original scan/text was opened and relevant passages were read; it does not imply every page was transcribed. No source can be described as fully audited without a recorded whole-text pass.",
+  "sources": [
+    {
+      "id": "BBAW-SCHRIFTEN-2002-2003",
+      "kind": "authoritative institutional bibliography/catalogue",
+      "title": "Verzeichnis von Max Planks sämtlichen Schriften",
+      "url": "https://planck.bbaw.de/schriften.pdf",
+      "edition_date_note": "Catalogue identifies itself as online 2002-11-14, supplement 2003-11-20.",
+      "inspected": "Downloaded the official 258,504-byte BBAW PDF; inspected extracted catalogue text pp.1-19 and targeted 1897-1947 entries. Relevant entries entered in the reconstructed candidate matrix; pp.1-15 specifically transcribed and cross-checked against the earlier working matrix notes.",
+      "read_limits": "This remains a discovery catalogue, not an edited critical bibliography. OCR/text extraction was checked against the PDF layout selectively; every original paper itself remains separately source-gated.",
+      "use": "Discovery and shelfmark/pagination baseline. The 1915 part-I page range is in conflict with another catalogue.",
+      "local_source_copy": "book/research/corpus-planck-luna-bbaw-schriften.pdf",
+      "local_text_copy": "book/research/corpus-planck-luna-bbaw-schriften.txt",
+      "local_sha256": "D19DF4BC4A76653A95C9F6FDF844FFE130A5D3B1F09B895EABEB7219D610A94C"
+    },
+    {
+      "id": "MPG-ECHEWITSCH-SELECTION",
+      "kind": "institutional selected bibliography",
+      "title": "Literatur von und über Max Planck in Auswahl",
+      "url": "https://www.archiv-berlin.mpg.de/49053/hausreihe_20.pdf",
+      "inspected": "Located and verified the title explicitly says in Auswahl (selection); item-level records not yet reconciled.",
+      "read_limits": "Selection, not denominator; OCR/read access was unreliable in this pass.",
+      "use": "Independent archive route still requiring item-by-item overlap and omissions comparison."
+    },
+    {
+      "id": "ETH-LATER-WORK-QUANTUM",
+      "kind": "scholarly edited collection contents and facsimile index",
+      "title": "Max Planck's Later Work on Quantum Theory",
+      "url": "https://toc.library.ethz.ch/objects/pdf/z01_978-3-527-40819-1_01.pdf",
+      "inspected": "Contents pp. VIII and facsimile list: 1916 phase-space paper, 1924 Bohr-model statistics, all three 1940-41 wave/corpuscle papers are explicitly facsimiled in the volume; secondary chapter starts p.643.",
+      "read_limits": "Inspected contents only, not the facsimile pages or editorial chapter; this is a selected thematic collection, not complete corpus.",
+      "use": "Adds three late quantum papers that would be missed by an end-date cutoff around 1927; provides source packet target pages 654, 688, 700, 717, 719."
+    },
+    {
+      "id": "AUGSBURG-ANNALEN-INDEX",
+      "kind": "journal bibliography/index",
+      "title": "Arbeiten von Max Planck in Annalen der Physik",
+      "url": "https://myweb.rz.uni-augsburg.de/~eckern/adp/history/Planck-in-AdP.pdf",
+      "inspected": "Index confirms separate Annalen papers for 1912, 1916, 1924, and 1940-41; metadata checked against BBAW and Wiley where available.",
+      "read_limits": "Bibliographic web index, not text of papers, not comprehensive of non-Annalen publications.",
+      "use": "Independent serial-based reconciliation and version check."
+    },
+    {
+      "id": "BBAW-1911-JULY-ORIGINAL",
+      "kind": "original periodical facsimile",
+      "title": "Zur Hypothese der Quantenemission",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Sitzungsberichte_der_K%C3%B6niglich_Preussischen_Akademie_der_Wissenschaften_zu_Berlin_%28IA_sitzungsberichte1911deutsch%29.pdf",
+      "locator": "Printed pp. 723-731; full digitized volume. PDF text around lines 217-598 in the browser extraction.",
+      "inspection": "Visually inspected all nine original article page images, printed pp.723-731 (local PDF pp.19-27). Equations (1)-(32) and the model narrative were checked against the page images. pp.724-728 establish continuous absorption at constant rate, random threshold emissions that remove the oscillator’s entire current energy, the stationary within-band density recurrence, the geometric band probabilities, and mean energy with ε/2 from the continuous within-band coordinate. pp.729-730 independently verify the Boltzmann entropy maximization and temperature/emission formulas. p.731 explicitly says free-radiation coupling requires a separate physical hypothesis. The source does not posit discrete oscillator energy eigenlevels or a modern field-vacuum zero-point energy.",
+      "read_limits": "All nine article page images were visually inspected; equations (1)-(32) and relevant prose checked. This is not a diplomatic transcription or independent review acceptance. February DPG communication is a distinct version and has only its opening pages inspected. Free-radiation relation remains Planck’s explicitly additional hypothesis.",
+      "interpretive_limit": "The ε/2 mean comes from averaging the continuous p coordinate in U=nε+p over a band of width ε; it is not a discrete zero-point eigenlevel. The model quantizes emission events, retains continuous absorption, and is not claimed by Planck to capture actual radiation in all essential features."
+    },
+    {
+      "id": "ROE-1911-FEB-ORIGINAL",
+      "kind": "original paper scan/transcription",
+      "title": "Eine neue Strahlungshypothese",
+      "url": "https://www.roe.ac.uk/~jap/zpe/planck1911_german.pdf",
+      "locator": "Printed pp.1 onward; meeting stated as 3 February 1911 at opening.",
+      "inspection": "Read pp.1-2, text lines 0-47. Planck frames it as a tentative hypothesis after criticism, reviews quantum assumptions and oscillator absorption, and links the earlier 1900/1901 publications in a footnote. The full scan has 296 extracted lines and remains only partly read.",
+      "read_limits": "Original German; targeted opening only. Host is an academic research webpage, not the publisher or archive; corroborate against DPG proceedings before using as final authoritative edition.",
+      "version_relation": "July 1911 article explicitly footnotes this Feb. 3 proceedings item, confirming that they are related but separate publications."
+    },
+    {
+      "id": "PRINCETON-1912-ANNALEN",
+      "kind": "original journal facsimile",
+      "title": "Über die Begründung des Gesetzes der schwarzen Strahlung",
+      "url": "https://commons.princeton.edu/josephhenry/wp-content/uploads/sites/71/2021/01/Planck-1912.pdf",
+      "locator": "Annalen der Physik, 4th series 37 (continuous volume 342), pp.642–656; Princeton PDF pp.1–15 map to printed pp.642–656.",
+      "publisher_record": "Wiley DOI 10.1002/andp.19123420403; Wiley labels continuous volume 342, issue 4. The series volume is 37.",
+      "inspection": "Downloaded the complete public Princeton journal facsimile and visually inspected every page image pp.642–656. Checked the opening inconsistency/provisional-status statements (pp.642–643), continuous-absorption and whole-energy threshold-emission assumptions (pp.644–645), the Fourier/resonance estimate and approximations (pp.647–650), geometric stationary band weights and mean (pp.651–652, eqs.19–24), entropy/temperature relation and half-term mean (p.653, eq.25), radiation-intensity relation (p.653, eqs.26–27), and closing limitations/speculation (pp.654–656). Reconstructed the statistical equations (19)–(27) in C01-S01. The narrow-band electrodynamic estimate in eqs.(4)–(18) was inspected but not fully independently rederived.",
+      "read_limits": "All 15 original page images visually inspected; equations (1)–(27) and relevant prose checked. No claim of diplomatic transcription. The derivation of the Fourier absorption estimate is not independently rederived. The separate DPG communication pp.113–118 has not yet been acquired or inspected and has not been collated. The pp.1–2 inspection belongs to the distinct February 1911 DPG communication, not this 1912 version.",
+      "version_relation": "The DPG proceedings version is separately catalogued as pp.113-118. It is not assumed identical to this expanded 15-page Annalen paper.",
+      "local_file": "corpus-planck-luna-1912-annalen.pdf",
+      "sha256": "DF95B5EECCEE794B6348520590CE85D398B889D8BCE085D446F960CD0244F1CC",
+      "interpretive_limit": "The half term is the mean of a continuous within-band coordinate in this threshold-emission model. Planck calls its zero-temperature residual latent energy and speculates about inertial/ponderable mass and radioactive effects; these are source-attributed speculations, not results established by the statistical calculation or evidence for a quantized field."
+    },
+    {
+      "id": "BBAW-1913-ORIGINAL",
+      "kind": "institutional original facsimile",
+      "title": "Über das Gleichgewicht zwischen Oszillatoren, freien Elektronen und strahlender Wärme",
+      "url": "https://d-nb.info/1370280688/34",
+      "locator": "Sitzungsberichte 1913 I, pp.350–363; local DNB/BBAW PDF pp.1–15 map to printed pp.350–363. Visually inspected the institutional title/metadata cover and all 14 original article page images, printed pp.350–363.",
+      "inspection": "Downloaded the official BBAW/DNB original facsimile (CC BY 4.0). Visually inspected the title page and every original article page, pp.350–363. The heading dates the Academy sitting to 3 April 1913. pp.350–351 frame the missing quantitative mechanism for exchange across different atomic frequencies, identify the element-law construction as a hypothesis, and state that deriving the law would not establish its truth in nature. pp.352–356 specify the electron-capture/transfer model, temporary storage of electrical energy, emission probabilities, kinetic-energy rule and stationary oscillator-band populations. pp.357–360 derive recurrence, capture-count and electron-transition balance relations. pp.360–362 combine oscillator, radiation and free-electron balances into equilibrium conditions and a dissociation-like constant; pp.362–363 discuss thermodynamic equilibrium and begin a separate irreversible-process section. Page-image coverage is complete, but the full derivation has not been independently reconstructed algebra by algebra.",
+      "read_limits": "All 14 original article page images pp.350–363 and the institutional title/metadata page visually inspected; equations (1)–(35) and their surrounding argument were read as source text. This is not a diplomatic transcription or a full independent modern derivation. OCR is noisy; recompute the cross-page algebra and verify assumptions before presenting derived conclusions. The 1913 model remains a proposed kinetic construction, not experimentally established transition dynamics. BBAW scan metadata states CC BY 4.0 and gives the exact presentation date 3 April 1913.",
+      "interpretive_limit": "Treat the cross-frequency exchange mechanism and equilibrium derivation as Planck’s proposed model. Re-derive equations (1)–(35), check the normalization/conservation assumptions and relation to his previous thermal-radiation formulae before asserting modern model consequences. A successful internal derivation does not establish that the element law is physically true.",
+      "local_file": "corpus-planck-luna-1913-sitzungsberichte.pdf",
+      "sha256": "B0C35E8F24446049840156A5680A7BB435D8194F2CB7DCCF96D10F78338DE04D"
+    },
+    {
+      "id": "BBAW-1917-VOLUME",
+      "kind": "original periodical facsimile",
+      "title": "Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin, 1917",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Sitzungsberichte_der_K%C3%B6niglich_Preussischen_Akademie_der_Wissenschaften_zu_Berlin_%28IA_sitzungsberichte1917deut%29.pdf",
+      "local_source_copy": "book/research/corpus-planck-luna-1917-sitzungsberichte.pdf",
+      "local_sha256": "1897AADC0ED81BF9124058685EEB7C6065AFA07639FD27327E434E2618077F9A",
+      "locator": "Printed pp.324-341; PDF document pages 364-381 (18 consecutive page images), local extracted page text p364-p381. Title page p.324 dates the Academy session 10 May 1917; final article page p.341 says “Ausgegeben am 24. Mai” (issued 24 May 1917).",
+      "inspection": "Inspected the original page images for all printed pp.324-341, cross-checking the key equations against extracted text. p.324: Planck credits Einstein (Ann. d. Phys. 19, 37, 1906) with the stationary-state theorem and Fokker (Ann. d. Phys. 43, 812, 1914) with a state-dependent generalization; he says Fokker supplied no proof in that publication and Planck states proof as his first aim. Planck states the small-change method is inapplicable if quantum states permit only finite jumps; he adopts classical continuous absorption and a special quantized-emission hypothesis as a working assumption, expressly without claiming it physically correct. §§1-5, eqs. (1)-(15), pp.326-331: defines density W(q), transition density for small random displacement, first two displacement moments, derives the diffusion equation and stationary zero-current condition under stated smoothness, normalization, small-step, and no-uncompensated-current assumptions; derives flux P=N[W(q) rbar - (1/2)∂q(W(q) r²bar)] in (15). §§6-7, pp.332-333: gives a direct derivation restricted to “stromlosen” (current-free) stationary states and adds a regular drift/damping term, identifying its special damped case as the equation Fokker had communicated. §§8-11, pp.333-337: introduces singular quantum transition boundaries and finite jumps; eq. (23) is a boundary condition relating diffusion across the boundary to a sum of emission jumps, then eq. (26) matches it to the classical high-quantum-number emission limit using an added emission hypothesis. §11 applies the condition to piecewise stationary distributions. §§12-15, pp.337-341, eqs. (27)-(35): extends the diffusion/current conditions to multiple state parameters. p.341 supplies the issue/distribution date.",
+      "read_limits": "All 18 original page images were inspected; equations (1)-(35) and relevant German prose were checked on the page images, with extracted text used as a locator/checking aid rather than treated as a reliable transcription. This is a targeted source audit, not a diplomatic transcription or independent modern proof of every algebraic step. The article’s small-increment and smoothness hypotheses, zero-current restriction for the simpler stationary formula, and additional emission boundary hypothesis must accompany any modernized presentation. The original does not establish universal equivalence/priority for the modern Fokker-Planck equation; it explicitly credits Einstein and Fokker and characterizes its own specific objectives.",
+      "version_relation": "Academy session held 10 May 1917; printed release line says issued 24 May 1917. This is the original proceedings article; a distinct offprint or reprint should only be counted after title-page comparison.",
+      "interpretive_limit": "Do not describe Planck as the sole originator of the theorem. Distinguish his proof of the announced generalized result from his multi-parameter extension and from the tentative quantized-emission boundary model."
+    },
+    {
+      "id": "BBAW-SCHRIFTEN-1911-1941-ROWS",
+      "kind": "catalogue evidence for matrix",
+      "url": "https://planck.bbaw.de/schriften.pdf",
+      "locator": "PDF pp.6-15; 1911-1919 items in text lines 185-324 and 246-303; 1920-1927 lines 371-433; later items checked by targeted search.",
+      "inspection": "Metadata transcribed and cross-compared for a working publication matrix.",
+      "read_limits": "No underlying text inspected unless separately listed above; no completeness claim."
+    },
+    {
+      "id": "WILEY-1924-BOHR-MODEL",
+      "kind": "publisher metadata/abstract",
+      "title": "Zur Quantenstatistik des Bohrschen Atommodells",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/andp.19243802302",
+      "inspection": "Publisher page and searchable snippet checked; metadata supports title, year, issue/pages 673-684 and DOI.",
+      "read_limits": "Original derivation not read; abstract/search snippet is not source text."
+    },
+    {
+      "id": "SPRINGER-ACTA-POINCARE-PLANCK",
+      "kind": "journal publisher record",
+      "title": "Henri Poincaré und die Quantentheorie",
+      "url": "https://link.springer.com/article/10.1007/BF02392075",
+      "inspection": "Publisher metadata states Acta Mathematica vol.38 pp.387-397 (1915), issue date December 1915; provides DOI 10.1007/BF02392075 and cites Poincare's 1912 Journal de Physique paper and Solvay conference proceedings.",
+      "read_limits": "Publisher abstract/text is not open through this record; original Planck article not read. University of Barcelona periodical page independently says 1915. BBAW lists a Djursholm 1921 imprint in the same Acta volume; that may be separate reprint/offprint or catalogue error, unresolved until title page is inspected.",
+      "use": "Resolve original Acta issue year as 1915; retain 1921 as a distinct edition/reprint candidate rather than silently choosing one date."
+    },
+    {
+      "id": "SPRINGER-1926-ENTROPY",
+      "kind": "journal publisher record",
+      "title": "Eine neue statistische Definition der Entropie",
+      "url": "https://link.springer.com/article/10.1007/BF01379996",
+      "inspection": "Publisher metadata verifies publication March 1926, volume 35, pages 155-169, and DOI 10.1007/BF01379996. Abstract states a general entropy definition based on quantum statistics without probability considerations, also applicable to few degrees of freedom.",
+      "read_limits": "Abstract/metadata only; article text is subscription preview."
+    },
+    {
+      "id": "ETH-FACSIMILE-CONTENTS-LATE-WORK",
+      "kind": "edited-volume contents listing",
+      "url": "https://toc.library.ethz.ch/objects/pdf/z01_978-3-527-40819-1_01.pdf",
+      "inspection": "Contents show facsimile pages for 1916, 1924, 1940, 1940 Nachtrag, 1941 II. Mitteilung.",
+      "read_limits": "Contents only, not the facsimiles. Candidate acquisition route."
+    },
+    {
+      "id": "BBAW-1915-PAGINATION-CONFLICT",
+      "kind": "catalogue cross-check",
+      "url": "https://planck.bbaw.de/schriften.pdf",
+      "inspection": "The original Google Books scan is now visually inspected at pp.407-418 and p.419. The first communication closes on p.418; a separate Planck note on the entropy constant of diatomic gases begins lower on p.418 and continues on p.419.",
+      "read_limits": "The original page images support the article boundary pp.407-418. BBAW’s catalogue range 407-419 may include the immediately adjacent separate note or reflect a catalogue error; the relation to any separate offprint/bound item remains unresolved. Do not cite pp.407-419 as an unqualified article span.",
+      "use": "Record the page-image evidence that resolves the article boundary while retaining the catalogue discrepancy as a distinct physical-edition question."
+    },
+    {
+      "id": "AUGSBURG-ANNALEN-INDEX-LATE",
+      "kind": "independent journal-title bibliography",
+      "url": "https://myweb.rz.uni-augsburg.de/~eckern/adp/history/Planck-in-AdP.pdf",
+      "inspection": "Confirms 1940 first synthesis (vol. 429 pp.261-277), 1940 Nachtrag (vol.430 pp.272-273), 1941 second communication (vol.432 pp.481-492). Cross-checked against UB Barcelona periodical display and ETH edited-volume contents.",
+      "read_limits": "Bibliographic metadata only; paper contents not inspected."
+    },
+    {
+      "id": "BBAW-1900-1901-LOCAL-SOURCES",
+      "kind": "existing project source files",
+      "paths": [
+        "book/sources/primary/planck1900_oct_de.pdf",
+        "book/sources/primary/planck1900_oct_translation.pdf",
+        "book/sources/primary/planck1900_dec_de.pdf",
+        "book/sources/primary/planck1900_dec_translation.pdf",
+        "book/sources/primary/planck1901_de.pdf"
+      ],
+      "inspection": "Files observed in workspace. They predate this audit; I have not newly inspected them.",
+      "read_limits": "Do not count as newly source-read in this pass; must link exact pagination/content and note any translation-edition provenance."
+    },
+    {
+      "id": "GOOGLEBOOKS-1923-SITZUNGSBERICHTE-ORIGINAL",
+      "kind": "publicly readable original proceedings page images",
+      "title": "Sitzungsberichte der Preussischen Akademie der Wissenschaften, Physikalisch-Mathematische Klasse, 1923",
+      "url": "https://books.google.com/books?id=Bz0Pt_tJcr0C&pg=PA350",
+      "metadata": "Google Books edition page identifies year 1923, Akademie-Verlag, original from University of Minnesota, digitized 11 July 2016. The viewer marked the volume “Read free of charge.”",
+      "locator": "Planck, Die Energieschwankungen bei der Superposition periodischer Schwingungen, printed pp.350-354; Planck, Bemerkung zur Quantenstatistik der Energieschwankungen, pp.355-358. Page images opened through the public viewer at individual page numbers PA350-PA358.",
+      "inspection": "Visually inspected targeted passages on original pp.350-358 in the Google Books page viewer. First paper: p.350 title/session line and statement of the distribution problem for superposed periodic oscillations; pp.351-354 probability/differential equations and distribution/mean-energy/variance discussion, with concluding special-case distribution on p.354. Second paper: p.355 opening explicitly reviews Einstein’s statistical treatment and von Laue’s thermodynamic derivation and announces a quantum-statistical route; pp.356-358 count distributions among N oscillators and derive a fluctuation result, including displayed Q = h nu times mean energy + mean energy squared divided by N on p.357; p.358 compares with Einstein’s thermodynamic expression. 2026-12-09 author recheck: Google Books accessible OCR segments covering original pp.350–358 were opened (formulas in several places appear as image blocks in the OCR). In this pass, page images p.350 (title/opening), p.354 (eqs.18–23 and concluding exponential law), and p.357 (variance Q=hνĒ+Ē²/N and large-N setup) were visually inspected. This supplements, but does not upgrade, the prior targeted page-image read limits; no complete page-by-page visual transcription is claimed.",
+      "read_limits": "Targeted viewport inspections of page images, not complete page-by-page transcriptions; the lower or upper portions of some pages were not separately examined. No local PDF acquired: a direct download request returned Google’s JavaScript/CAPTCHA traffic check, so that route was stopped rather than bypassed. Source read occurred via the publicly accessible page viewer. Exact derivations and all algebraic steps remain to be rederived before chapter use. The latest author pass directly image-checked only pp.350, 354, and 357; accessible OCR for pp.350–358 has image gaps in displayed equations, which remain to be checked page by page.",
+      "version_relation": "The two Planck texts are adjacent but bibliographically and conceptually distinct, pp.350-354 and 355-358. Do not merge the superposition result with the separate quantum-statistical note.",
+      "interpretive_limit": "The second paper itself credits Einstein and von Laue; do not attribute the whole radiation-fluctuation formula to Planck or collapse the classical-superposition contribution and quantum-statistical correction into one source."
+    },
+    {
+      "id": "GOOGLEBOOKS-1916-ANNALEN-PLANCK-PHASENRAUM",
+      "kind": "publicly readable original Annalen page images",
+      "title": "Max Planck, Die physikalische Struktur des Phasenraumes",
+      "url": "https://books.google.com/books?id=HHBCAQAAMAAJ&pg=PA385",
+      "metadata": "Google Books identifies Annalen der Physik, 1916, publisher J.A. Barth, original from University of Illinois at Urbana-Champaign, digitized 15 July 2014; the viewer marked “Read free of charge.” Cross-check: Wiley issue list records 1916 volume 355 / fourth series 50; ETH contents lists AdP 50 (1916) pp.385-418.",
+      "locator": "Inspected original page images at printed pp.385-386, 416, 418. The p.385 footnote identifies three earlier communications: DPG meeting 5 Nov 1915 (Verhandlungen p.407), DPG meeting 3 Dec 1915 (p.438), Prussian Academy meeting 16 Dec 1915 (report p.909). p.386 frames the phase-space admissibility problem; p.416 gives selected oscillator/rotor phase-space formulae; p.418 continues the action/phase-space-cell conclusion.",
+      "inspection": "Targeted page-image inspection; p.385 opening and footnote, p.386 problem statement, and selected end-paper equations at pp.416 and 418 read. The 34-page article was not read cover-to-cover and intermediate derivations have not been independently rederived in this corpus pass.",
+      "read_limits": "Original page viewer only; no full local PDF acquired. The inspected pages establish exact prior-version claims but not the complete mathematical derivation. Do not infer the full version text or title of the three 1915 communications from the 1916 footnote.",
+      "version_relation": "Original 1916 article itself says it was worked up from two DPG communications and one Prussian Academy communication. The three preliminary records are therefore separate matrix candidates with exact titles intentionally left unresolved pending their own original scans.",
+      "interpretive_limit": "Treat “phase-space cells” and any modern cell-volume interpretation as Planck’s historical argument, with its actual assumptions and equations; do not substitute a modern quantization rule for the scanned derivation."
+    },
+    {
+      "id": "GOOGLEBOOKS-1925-SITZUNGSBERICHTE-ORIGINAL",
+      "kind": "publicly readable original Academy proceedings page images",
+      "title": "Sitzungsberichte der Preussischen Akademie der Wissenschaften, Physikalisch-Mathematische Klasse, 1925",
+      "url": "https://books.google.com/books?id=9mHi9nMyrGAC",
+      "metadata": "Google Books identifies 1925, Akademie-Verlag, original from University of Minnesota, digitized 11 July 2016; marked “Read free of charge.”",
+      "locator": "Planck, Zur Frage der Quantelung einatomiger Gase, printed pp.49-57 (opened PA49 and PA57); Planck, Über die statistische Entropiedefinition, pp.442-451 (opened PA442, PA443, PA451).",
+      "inspection": "Targeted image reads. p.49: title/opening of gas-quantization paper; Planck situates his earlier theory for a monatomic ideal gas and its high-temperature/density scope. p.57: conclusion compares with an Einstein formula for dilute gas; Planck says the difference is only a numerical factor in the second term, largest for alpha=0 and vanishing for alpha=1, with the printed paragraph associating alpha=0 with a large zero-point energy. p.442: title and session line (Gesamtsitzung 23 July 1925); opening explicitly discusses Schrödinger’s recent statistical entropy contribution and Einstein’s criticism, and Planck recalls his own December 1924 work. p.443: the free-energy sum over stationary states is displayed and linked to a probability/entropy construction. p.451: conclusion/qualification inspected.  2026-12-09 author recheck: Google Books accessible OCR segments covering printed pp.49–57 were opened; displayed equations are image blocks in several OCR spans. Original page images pp.50 (N! phase-cell factor), 51 (equation (8)/(8a), α placement), 54 (weak-degeneracy pressure equations), and 57 (Einstein comparison and α≈0.586) were visually inspected. This adds primary-source read scope but is not full page-by-page visual collation. 2026-12-09 author page-image recheck: opened printed pp.442-451 sequentially in Google Books full view, including direct images of pp.443-450 not all previously logged. Read p.442 title/session/opening, but lower §1 formula partly obscured by toolbar; p.443 equations (2)-(3) and dominant-energy prose; p.444 equations (4)-(7), including ε_n=nhν, E=Rhν, stars-and-bars multiplicity, and finite-N entropy; p.445 equations (12)-(14), dS/dE=1/T and canonical weights; p.446 grouped class count/constraints and most-probable distribution; p.447 f-degree multiplicity (20); p.448 mean energy and relative fluctuation equations (24)-(26); p.449 normal-coordinate argument; p.450 high-temperature ideal-gas phase-cell/Sackur-Tetrode statement and low-temperature limitation; p.451 planned further clarification of P and quantum-statistics analogy. This supports a principal-formula reconstruction but not diplomatic transcription of every intermediate equation. Clarifying note after re-reading p.451: the article explicitly postpones clarifying P in equations (1) and (3); the reconstruction therefore denotes exact-shell degeneracy by g(E) rather than equating it with Planck’s still-to-be-clarified P. A page-image recheck of pp.447-448 also confirmed Planck equations (22)-(24): adjacent probability ratio, real root of the ratio-equals-one equation, prescription to round to the nearest integer, and corresponding approximate peak energy. The note records a concrete discrete mode counterexample to nearest-integer rounding as a mathematical distinction, not an original-source correction.",
+      "read_limits": "All ten article page images were opened sequentially in this author pass; equations were not all transcribed line by line. In particular, the p.442 lower §1 formula is partly obscured, and p.451 says Planck will later clarify P in (1) and (3). The mathematical reconstruction is conditional and does not prove physical validity. The 1926 Z. Phys. article and 1926 second-law paper are distinct and unread. Do not identify Planck’s P in the entropy proposal with the exact-shell multiplicity g(E) used to group the canonical sum; the article says this definition will be clarified later. The source gives a nearest-integer approximation to the modal energy; exact integer mode(s) are separately derived from adjacent probabilities, and the approximation can differ.",
+      "version_relation": "The 1925 gas paper and the 1925 entropy-definition paper are separate Academy contributions. The latter is not the same text as Planck’s distinct 1926 Zeitschrift für Physik article Eine neue statistische Definition der Entropie.",
+      "interpretive_limit": "Planck’s 1925 gas paper itself compares with an Einstein expression and ties the parameter alpha to the size of the zero-point term; do not collapse Planck and Einstein forms or infer the sign/meaning of alpha without reading the full definitions.",
+      "source_items_read": [
+        {
+          "citation": "Max Planck, Über die statistische Entropiedefinition, Sitzungsberichte der Preußischen Akademie der Wissenschaften, Physikalisch-Mathematische Klasse (1925), pp.442–451; session line p.442: Gesamtsitzung vom 23. Juli 1925.",
+          "visual_read_scope": "The Google Books full-view image viewer was opened at p.442 and advanced through pp.443–451. p.442 title, session line, opening discussion of Schrödinger/Einstein and start of §1 were visible; lower portion was partly covered by viewer controls. pp.443–451 page images were individually viewed, including equations on pp.443–448 and the normal-mode/gas caveat on pp.449–451.",
+          "source_observations": "p.443 displays the stationary-state free-energy sum and dominant energy-group argument; p.444 gives N oscillators with epsilon_n=n h nu, total E=R h nu, and P=(N+R-1)!/[R!(N-1)!]; p.445 gives dS/dE=1/T and canonical level weights; p.447 gives the f-degree multiplicity (f+n-1)!/[n!(f-1)!]; p.448 includes mean-energy and fluctuation formulas; pp.449–451 discuss normal coordinates, the limits of independent-molecule treatment for gases, the high-temperature Sackur–Tetrode case, and unresolved low-temperature molecular state sums.",
+          "access": "Public Google Books full-view original scan, volume 9mHi9nMyrGAC, original from University of Minnesota; no local PDF acquired.",
+          "read_limits": "Page-image survey, not diplomatic transcription or line-by-line derivation. Exact typography of equation (1) on p.442 was not visible because the lower page was behind the viewer toolbar. Equations (8)–(26) have not all been independently transcribed/reconstructed. This does not collate the distinct 1926 Zeitschrift für Physik version."
+        }
+      ]
+    },
+    {
+      "id": "ETH-WILEY-EARLY-RADIATION-FACSIMILE-TOC",
+      "kind": "scholarly edited-volume facsimile contents / independent journal-index discovery route",
+      "title": "Max Planck and Black-Body Radiation; *Max Planck: Annalen Papers* facsimile contents",
+      "urls": [
+        "https://d-nb.info/987214098/04",
+        "https://application.wiley-vch.de/books/sample/3527408193_ftoc.pdf"
+      ],
+      "inspection": "Contents list separate facsimile targets for 1896 resonance (AdP 57, 1-14), 1897 radiation-damped oscillations (AdP 60, 577-599), 1900 irreversible radiation (AdP 1, 69-122), 1900 entropy and temperature of radiant heat (AdP 1, 719-737), 1901 spectrum and elementary-quanta articles, 1901 Nachtrag, 1902 elliptical-ion emission/absorption (AdP 9, 619-628), and 1902 energy distribution between ether and matter (pp.629-641). Cross-compared with the official BBAW catalogue and the independent Augsburg Annalen index.",
+      "read_limits": "Contents pages only; no listed facsimile body pages were opened. Treat these as discovery and version metadata, not content inspection. The early volume adds potentially relevant papers absent from the first candidate ledger; each is now a screened row.",
+      "use": "Expand pre-1900 radiation/resonator foundation search and identify separate journal manifestations for source comparison; not by itself a completeness denominator."
+    },
+    {
+      "id": "TUEBINGEN-1900-ENTROPY-TEMPERATURE-ORIGINAL",
+      "kind": "original Annalen facsimile",
+      "title": "Max Planck, Entropie und Temperatur strahlender Wärme",
+      "url": "https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/planck_AnnPhys_306_719_1900.pdf",
+      "local_source_copy": "book/research/corpus-planck-luna-1900-entropy.pdf",
+      "local_text_copy": "book/research/corpus-planck-luna-1900-entropy.txt",
+      "local_sha256": "53F0DDA61BA089F2DCEFFD10F7AC6B0E38D0610F2C9B45FAB7E538A661E3296E",
+      "metadata": "Annalen der Physik, fourth series, volume 1, printed pp.719-737. Original printed p.737 says Berlin, March 1900 and received 22 March 1900. The scan metadata title agrees.",
+      "locator": "Original scan: 19 PDF pages. Inspected page images printed pp.719 (document p.1), 726 (document p.8), and 737 (document p.19); extracted text reviewed §§1-7, printed pp.719-735. p.719 opening references Planck’s earlier Annalen p.69 paper and says his entropy expression yields Wien distribution under his theory; it reports Lummer-Pringsheim divergence at longer wavelengths. pp.721-725 discuss Kirchhoff universality, natural radiation, linear resonators, and entropy/temperature of radiation. p.726 introduces resonator entropy in a stationary radiation field and states energy balance. pp.729-733 derive entropy increase constraints; through an extensivity argument for n independent resonators, Planck obtains the logarithmic entropy function and then Wien spectral law, with positive universal constants. pp.734-735 discuss temperature of homocentric monochromatic radiation. p.737 gives date and submission line.",
+      "inspection": "Downloaded and visually inspected the original scan at the listed pages; extracted text of the article was reviewed for section structure and conclusion. OCR around equations/polarization notation is corrupted, so exact symbolic derivation is not yet verified page-by-page.",
+      "read_limits": "Targeted source audit, not diplomatic transcription. The paper uses the Wien law and its natural-radiation/resonator assumptions; it predates Planck’s December 1900 spectrum formula and does not establish the later Planck distribution. Its received date (22 March 1900) and March dateline are printed in the scan.",
+      "version_relation": "Distinct March 1900 thermodynamic-radiation paper from the December 1900 Verhandlungen spectrum announcement and 1901 expanded Annalen article. It refers back to Planck’s separate Annalen paper on irreversible radiation, pp.69-122, in the same 1900 volume.",
+      "interpretive_limit": "Do not describe this March entropy derivation as the December 1900 quantization derivation. The argument takes Wien’s distribution relation from the natural-radiation/resonator construction and itself notes long-wavelength experimental divergences."
+    },
+    {
+      "id": "TUEBINGEN-1900-IRREVERSIBLE-RADIATION-ORIGINAL",
+      "kind": "original Annalen facsimile",
+      "title": "Max Planck, Über irreversible Strahlungsvorgänge",
+      "url": "https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/planck_AnnPhys_306_69_1900.pdf",
+      "publisher_record": "Wiley DOI 10.1002/andp.19003060105; Annalen der Physik, fourth series, vol.1, pp.69-122 (1900).",
+      "local_source_copy": "book/research/corpus-planck-luna-1900-irreversible.pdf",
+      "local_text_copy": "book/research/corpus-planck-luna-1900-irreversible.txt",
+      "local_sha256": "195827EA93DF7AF7B022479CBE630F0D3BB7AA0A55E3C100C46E9D5E848E80EE",
+      "locator": "Original scan is 54 PDF pages. Visually inspected page images for printed p.69 (PDF p.1), p.76 (PDF p.8), and p.122 (PDF p.54). p.69 gives title and says the Annalen article was prepared from Academy communications dated 4 Feb., 8 July, 16 Dec. 1897; 7 July 1898; 18 May 1899, and a Munich lecture. Opening states the main results concern the second law in thermal radiation from the electromagnetic theory viewpoint; assumes emission/absorption are electromagnetic, models elementary oscillators, and treats absorption by resonance with radiation damping. p.76 footnote says this account, with changes and additions, reproduces the essential content of the final Berlin Academy communication of 18 May 1899. p.88 footnote says a deduction differs from the earlier 18 May 1899 presentation (p.450), changed after a verbal remark by Boltzmann. p.122 conclusion gives natural-unit constants and received date 7 Nov. 1899.",
+      "inspection": "Downloaded the public original scan and visually inspected the title/opening page, genealogy footnote, p.88 methodological/deduction footnote, and final page. Read the opening assumptions; extracted text was used to locate the article but central mathematical argument was not image-checked page by page.",
+      "read_limits": "Partial original-source inspection only. The adaptation note establishes a relation to the Academy proceedings but does not establish identity with all five installments. The full derivation, intermediate assumptions, and 1901 Nachtrag relation remain open. p.88 additionally warns that the revised deduction relies on a stated slowly-varying intensity assumption whose physical justification Planck declines to discuss there. Do not call this a new quantum law or equate its adaptation with a verbatim reprint.",
+      "version_relation": "Author’s own p.69 says adapted from six prior presentations (five Academy communications and a Munich lecture); p.76 footnote specifically says the journal account reproduces the essential theory of the 18 May 1899 Academy communication with changes and additions. Exact installment-by-installment overlap is unverified; p.88 explicitly records at least one deduction changed from the 18 May 1899 communication after Boltzmann’s verbal remark."
+    },
+    {
+      "id": "BHL-1923-ORIGINAL-PDF-ACCESS-REFUSAL",
+      "kind": "digital-library access attempt; no source content retrieved",
+      "title": "Sitzungsberichte der Preussischen Akademie der Wissenschaften, Physikalisch-Mathematische Klasse, 1923 (BHL item 340914)",
+      "url": "https://www.biodiversitylibrary.org/itempdf/340914",
+      "inspection": "A direct request to the public-domain item PDF endpoint returned an explicit Cloudflare block page stating Sorry, you have been blocked. No article pages, text, or PDF bytes were retrieved in this attempt.",
+      "read_limits": "This is an access-failure record, not evidence about article content. Do not retry this BHL item through another BHL route. The separately logged targeted Google Books viewer reads of original pp.350–358 remain limited to their stated page regions and do not amount to full transcription or complete derivation.",
+      "use": "Preserve provenance for the failed acquisition path; keep item-level source claims bounded to the independently logged Google Books page-viewer inspection."
+    },
+    {
+      "id": "GOOGLEBOOKS-1927-NATURWISSENSCHAFTEN-ORIGINAL",
+      "kind": "publicly readable original periodical page images",
+      "title": "Die physikalische Realität der Lichtquanten",
+      "url": "https://books.google.com/books?id=uJMOAAAAIAAJ&pg=PA529",
+      "metadata": "Google Books identifies Die Naturwissenschaften, volume 15 (1927); image heading gives year 15, issue 26, 30 June 1927. Printed p.529 subtitle says communication to the Franklin Institute in Philadelphia, presented 18 May 1927, by Max Planck, Berlin.",
+      "locator": "Printed pp.529–531; page-image viewer and accessible text segments covering the entire three-page communication.",
+      "inspection": "The complete three-page communication was read through Google Books accessible page text and relevant original page images were visually checked. p.529 heading/opening and pp.530–531 were visually inspected. Text argues from radiation energy and entropy plus Boltzmann’s entropy–probability relation to a fluctuation law; the extra low-temperature/short-wavelength component is attributed to light quanta. Planck concludes physical reality in vacuum, rejects statistical independence as insufficient to explain the classical fluctuation component, describes mutual dependence as an unresolved gap, and closes with a speculative corpuscle/wave synthesis program. See corpus-planck-luna-1927-light-quanta-source-read.md.",
+      "read_limits": "Three-page item read, not diplomatic transcription. OCR is a reading aid. No local scan was retained. The quantitative fluctuation formula is not printed in this communication; its modern canonical reconstruction is recorded in corpus-planck-luna-1927-fluctuation-reconstruction.md. The separate English Journal of the Franklin Institute 204(1), pp.13–18 version remains unread and uncollated. The cited Einstein 1909 source is logged separately with its narrower text-extraction read scope.",
+      "version_relation": "Distinct German publication manifestation of the Franklin Institute communication presented 18 May 1927; issue printed 30 June 1927. The separately catalogued English translation remains a separate version record until primary-text collation.",
+      "interpretive_limit": "Planck’s conclusion about real, statistically dependent light quanta and his nonlocal/initial-final speculation are reported as his 1927 historical position, not modern photon-field results or a completed mechanism.",
+      "reconstruction_note": "corpus-planck-luna-1927-fluctuation-reconstruction.md derives the usual canonical band variance from the Planck spectrum under stated modern assumptions; it is not attributed as Planck’s printed derivation."
+    },
+    {
+      "id": "EINSTEIN-1909-RADIATION-STRUCTURE",
+      "kind": "original periodical scan text extraction",
+      "title": "Über die Entwicklung unserer Anschauungen über das Wesen und die Konstitution der Strahlung",
+      "url": "https://www.ekkehard-friebe.de/EINSTEIN-1909-P.pdf",
+      "locator": "Physikalische Zeitschrift 10 (1909), no. 22, printed pp.817–825; relevant accessible PDF text around printed pp.821–825, especially pp.823–824.",
+      "inspection": "Opened the public PDF text extraction and read the Planck-radiation setup, Boltzmann relation, Planck spectrum and discussion of pressure-fluctuation terms around printed pp.821–825. The text identifies the separate title/issue and original page sequence.",
+      "read_limits": "No original page image was independently inspected in this pass; formula OCR may omit or misplace symbols. This is not a diplomatic transcription or complete article read. The quantitative Planck-1927 reconstruction does not rely on the exact pressure formula from this extraction.",
+      "use": "Source-chain lead for the 1909 fluctuation reasoning cited by Planck in 1927; keep distinct from Einstein’s separate Zum gegenwärtigen Stande des Strahlungsproblems, pp.185–193."
+    },
+    {
+      "id": "GOOGLEBOOKS-1926-SECOND-LAW-ACCESS-CAPTCHA",
+      "kind": "digital-library access attempt; no source content retrieved",
+      "title": "Sitzungsberichte der Preussischen Akademie der Wissenschaften: Physikalisch-mathematische Klasse (1926), article by Max Planck, pp.453–463",
+      "url": "https://books.google.com/books?id=8zIAAAAAMAAJ",
+      "locator": "Catalogued full-view 1926 volume; target article printed pp.453–463.",
+      "inspection": "Google Books’ public page listed a full-view edition and a PDF download link. The PDF endpoint responded with an automated-traffic page requiring browser JavaScript/CAPTCHA. No article pages, text, or PDF bytes were obtained.",
+      "read_limits": "Access failure only; no content evidence. Do not solve the CAPTCHA or retry this volume through another route. Continue only with independent work that does not imply access to this source.",
+      "use": "Preserve exact access limitation for the 1926 second-law article."
+    },
+    {
+      "id": "GOOGLEBOOKS-1915-DPG-QUANTUM-COMMUNICATIONS-HARVARD",
+      "kind": "public original page-image viewer",
+      "title": "Verhandlungen der Deutschen Physikalischen Gesellschaft, 1915 volume, containing Planck’s first and second communications",
+      "url": "https://books.google.com/books?id=7MfiAsHbP5IC&pg=PA407",
+      "metadata": "Google Books volume ID 7MfiAsHbP5IC; title page metadata identifies the 1915 volume, Friedr. Vieweg & Sohn, and original scan from Harvard University. The viewer was opened directly at printed p.407; no PDF control was used.",
+      "locator": "Visually inspected every original page image pp.407-418 for “Die Quantenhypothese für Molekeln mit mehreren Freiheitsgraden” (Erste Mitteilung), and pp.438-451 for “... Zweite Mitteilung (Schluß)”. Page 407 prints the 5 Nov. 1915 presentation statement. Page 419 was checked to establish that “Bemerkung über die Entropiekonstante zweiatomiger Gase” is a separate adjacent note that begins lower on p.418.",
+      "inspection": "Visually inspected original page images pp.407-418 and pp.438-451 in the visible Google Books viewer. Dedicated reconstruction note corpus-planck-luna-1915-second-dpg-reconstruction.md maps equations (28)-(69), derives the assigned cell multiplicities and equilibrium formulas, reconstructs the original coordinate transformation and determinant (51)-(57), independently derives the regular-sector phase-volume result (58)-(60), and derives oscillator averages and limits (61)-(69).",
+      "read_limits": "No local PDF or page-image files retained. The five general boundary-selection conditions are transcribed and assessed but their source derivation/uniqueness is not proved in general; full diplomatic collation and any separate reprint comparison remain open. Meeting date is not an issue-distribution date. No content claim is made for the adjacent entropy-constant note beyond its title and page boundary.",
+      "use": "Distinct original DPG texts cited in Planck’s 1916 p.385 footnote. Supports the page-boundary correction, original titles, first communication’s presentation date, and the bounded reconstructions in corpus-planck-luna-1915-communications-reconstruction.md and corpus-planck-luna-1915-second-dpg-reconstruction.md. The latter maps equations (28)-(69) and has bounded mathematical PASS on algebraically identical predecessor SHA-256 8FDBDB79646E8E5E781EE6B840C313306C696A3805409801626F97A9824E806C; current note SHA-256 6AED56FD09747A74603E9356EAE9C797102A0A4EB353053629071D10CA3E45E1 changes only three less-than comparison delimiters in math. Full diplomatic collation and global boundary-family existence/uniqueness remain open."
+    },
+    {
+      "id": "GOOGLEBOOKS-1915-ACADEMY-EMISSION-SPECTRAL-LINES-CORNELL",
+      "kind": "public original page-image viewer",
+      "title": "Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften, 1915 volume, containing Planck’s Bemerkung über die Emission von Spektrallinien",
+      "url": "https://books.google.com/books?id=n0g8AQAAMAAJ&pg=PA909",
+      "metadata": "Google Books volume ID n0g8AQAAMAAJ; 1915 Akademie volume, publisher metadata Verlag der Akademie der Wissenschaften, original scan from Cornell University. The viewer opened directly at printed p.909; no PDF control was used.",
+      "locator": "Visually inspected all original page images pp.909-913. Page 909 title and p.910 header identify the 16 Dec. 1915 Academy meeting. Read the opening source statement and equations (5)-(11), (15)-(16), and (19)-(21); the intervening equations (12)-(14) are not yet fully transcribed.",
+      "inspection": "Five-page original article viewed in sequence. Modern derivation of the conditional frequency formula is recorded in corpus-planck-luna-1915-communications-reconstruction.md.",
+      "read_limits": "No local PDF or page-image files retained. This is not a full line-by-line source collation. The choice h nu = maximum radial kinetic energy is Planck’s additional hypothesis; its physical justification and spectral intensities are not derived.",
+      "use": "Distinct Academy communication cited by the 1916 p.385 footnote. Supports a source-bounded account of Planck’s Kepler-orbit emission proposal and its added frequency hypothesis."
+    }
+  ],
+  "matrix_recovery": {
+    "event": "The working CSV was inadvertently truncated during a failed CSV rewrite on 2026-12-09. The pre-mutation checkpoint SHA-256 was 79E0CB1E3D5DDE289551AD6848BDB0E197CC760DE234E6742EBFAB9ECC31C203, but exact bytes were unavailable locally. Preserved the resulting seven-row truncated artifact as corpus-planck-luna-matrix-truncated-recovery.csv (SHA-256 9F787FB63ABDE87E44BAB700BEBE21B637E6BCE006ADF45DB351CE741451A2AB). Rebuilt the candidate matrix from the saved checkpoint narrative, preserved source log, BBAW catalog text, and named independent bibliographic records. The rebuilt working matrix was later expanded to 65 candidate rows after additional catalogue and original-source findings and is not represented as a byte-identical restoration of the earlier 51-row file; row inclusion remains provisional and the ledger still is not a completeness claim."
+  }
+}

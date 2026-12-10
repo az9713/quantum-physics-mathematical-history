@@ -1,0 +1,69 @@
+{
+  "purpose": "Independent double-precision checks of selected explicit C48 formulas; not proofs.",
+  "environment": {
+    "python_numpy": "2.2.6",
+    "dtype": "complex128 matrices; float64 outputs"
+  },
+  "constant_field": {
+    "g": 1,
+    "a": 1,
+    "b": 1,
+    "F12_coefficients_Ta": [
+      0,
+      0,
+      1
+    ],
+    "2tr_F12_squared": 1.0
+  },
+  "loop_rows": [
+    {
+      "s": 0.05,
+      "matrix_trace_over_2": 0.9999992190754599,
+      "closed_form": 0.9999992190754599,
+      "leading": 0.99999921875,
+      "matrix_residual": 0.0,
+      "remainder_over_s6": 0.020829432401114893
+    },
+    {
+      "s": 0.1,
+      "matrix_trace_over_2": 0.9999875208177152,
+      "closed_form": 0.9999875208177154,
+      "leading": 0.9999875,
+      "matrix_residual": 1.1102230246251565e-16,
+      "remainder_over_s6": 0.020817715329357604
+    },
+    {
+      "s": 0.2,
+      "matrix_trace_over_2": 0.9998013293405202,
+      "closed_form": 0.9998013293405204,
+      "leading": 0.9998,
+      "matrix_residual": 1.1102230246251565e-16,
+      "remainder_over_s6": 0.020770945630133035
+    },
+    {
+      "s": 0.5,
+      "matrix_trace_over_2": 0.9925069854233379,
+      "closed_form": 0.9925069854233378,
+      "leading": 0.9921875,
+      "matrix_residual": 1.1102230246251565e-16,
+      "remainder_over_s6": 0.02044706709362032
+    },
+    {
+      "s": 1.0,
+      "matrix_trace_over_2": 0.8943390150049254,
+      "closed_form": 0.8943390150049253,
+      "leading": 0.875,
+      "matrix_residual": 1.1102230246251565e-16,
+      "remainder_over_s6": 0.019339015004925297
+    },
+    {
+      "s": 2.0,
+      "matrix_trace_over_2": -0.002735931331239217,
+      "closed_form": -0.002735931331239394,
+      "leading": -1.0,
+      "matrix_residual": 1.7694179454963432e-16,
+      "remainder_over_s6": 0.015582251072949384
+    }
+  ],
+  "max_loop_closed_form_residual": 1.7694179454963432e-16
+}

@@ -1,0 +1,3 @@
+# C52 author-freeze restart checkpoint
+Frozen review snapshot SHA-256 D531CECBE92BEE3AA5BE665E9C15AB450E091419B338A69E71E769AD74E5A508. This is not independent acceptance. Detailed sources, derivation scope, outputs, source access limits and future obligations are in ch52-ledger.md. Nambu 1960 and NJL-II title images and source text were accessed, but full controlling source page images remain unavailable. NJL-I pp345–348 and 352 are actually viewed. Nambu 1973 is mapped to C37.
+Next: root assigns independent Luna math/history review, original author repairs all findings in ch52 assets, reruns relevant checks and reports new hash. Retain C48 and C51 repair duties.

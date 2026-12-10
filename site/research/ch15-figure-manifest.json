@@ -1,0 +1,71 @@
+{
+  "chapter": "C15",
+  "author_only": true,
+  "manuscript_sha256": "c335dfa5543f7f0560b3a1de449b0f28daf5e3462881ff2240936e9cdc472e52",
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.9.3",
+    "numpy": "2.2.6",
+    "scipy": "1.16.0",
+    "sympy": "1.14.0"
+  },
+  "units": {
+    "radial": "t=r/a; plotted a r2 |R|2; radial integral=1",
+    "stark": "Delta in3eFa/(2h); u=(11943936/6103515625)a2 per unit incoherent upper-state weight; divide by9 for normalized n3 mixture"
+  },
+  "numerical_bounds": {
+    "radial_norm_abs_tolerance": 2e-12,
+    "radial_svg_vertex_error_limit_pt": 0.25,
+    "stark_coordinate_limit": 1e-06,
+    "stark_height_limit": 0.001,
+    "svg_clip_tolerance_px": 1
+  },
+  "checksums": [
+    {
+      "file": "figures/ch15-radial.svg",
+      "sha256": "c3c077ab8c1286cc8439e61f4259508843700ead803a2ad26d5b9526d7481bcb",
+      "bytes": 24212
+    },
+    {
+      "file": "figures/ch15-radial.png",
+      "sha256": "e6dcb9039f39c8415f771fb33c1eb711f4f23cdce8c3dbd514ba2ce9f3a4e772",
+      "bytes": 90837
+    },
+    {
+      "file": "figures/ch15-stark.svg",
+      "sha256": "0a72824456f9c66e19b38f4a7f4a91f6d302a10dd700ad37083bb00bb712d5e2",
+      "bytes": 33565
+    },
+    {
+      "file": "figures/ch15-stark.png",
+      "sha256": "e9ffe52a9b4e59002f597f72b06ccd402e290ee205b712e96d64527394df0088",
+      "bytes": 84666
+    },
+    {
+      "file": "code/ch15_figures.py",
+      "sha256": "288d1717eb4f72ae3c49042771487416003b33756d549628b0e7e2b03ee8b8b2",
+      "bytes": 3942
+    },
+    {
+      "file": "research/ch15-figure-data.json",
+      "sha256": "05ac62368706ba2c5d8696adcc5e681ddd25df1ca0871dc7467b57f69c9ad611",
+      "bytes": 1278
+    },
+    {
+      "file": "research/ch15-pauli1926-de.pdf",
+      "sha256": "d359029a5fc2ef5c15c5e4c2ecb9c5710e317e76c8dd8670722572c9ca789377",
+      "bytes": 1286818
+    },
+    {
+      "file": "research/ch15-source-pauli-contents.png",
+      "sha256": "1ac48a85a792b94b6a2e152ec34d279caa90e350319319c40149fa31353e3851",
+      "bytes": 325778
+    },
+    {
+      "file": "research/ch15-source-pauli-volume-title.png",
+      "sha256": "921c943e84c3b83191399873186488c521062b1775aabcdd641d1601aab19e03",
+      "bytes": 210893
+    }
+  ],
+  "visual_inspection": "Final radial/stark figures,desktop and390left/right crops,representative proofs and totals actually viewed. No independent acceptance claimed."
+}

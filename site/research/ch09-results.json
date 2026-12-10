@@ -1,0 +1,86 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.2.6",
+    "matplotlib": "3.9.3"
+  },
+  "constants_SI": {
+    "h": 6.62607015e-34,
+    "c": 299792458.0,
+    "e": 1.602176634e-19,
+    "electron_mass": 9.1093837139e-31
+  },
+  "mass_source": "2022 CODATA electron mass; exact SI h,c,e",
+  "measurements_recomputed": {
+    "nickel_inputs": {
+      "U_V": 54.0,
+      "colatitude_deg": 50.0,
+      "row_spacing_m": 2.15e-10
+    },
+    "lambda54_A": 1.668910255653741,
+    "lambda_angle_A": 1.6469955527058027,
+    "angle_minus_voltage_percent": -1.3131145233063357,
+    "relativistic_wavelength_correction_percent54": -0.002641779405554434,
+    "film_U_V": 13800.0,
+    "film_distance_m": 0.1,
+    "film_radii_m": [
+      0.003,
+      0.005,
+      0.0067
+    ],
+    "film_lambda_A": 0.10370251332575484,
+    "film_deflection_deg": [
+      1.7183580016554572,
+      2.8624052261117474,
+      3.833088499057676
+    ],
+    "conditional_film_d_A": [
+      3.4579168132302773,
+      2.0759933738419174,
+      1.5504010717779468
+    ],
+    "plane_row_prediction_deg54": 50.91734807962479
+  },
+  "packet": {
+    "units": "c=omega0=1",
+    "k0": 0.75,
+    "sigma_k": 0.08,
+    "vg": 0.6,
+    "D": 0.512,
+    "t160_error": 0.03878998591710408,
+    "t160_bound": 0.1586373978606558,
+    "quadrature_change": 7.632783294297951e-17,
+    "spectral_mass": 1.0000000000000002
+  },
+  "phase_cycle": {
+    "integer_n": 3,
+    "trial_n": 3.4,
+    "trial_endpoint_phase_mismatch_rad": 2.5132741228718345
+  },
+  "worked_examples": {
+    "electron_packet_sigma_k_per_m": 100000000.0,
+    "initial_sigma_x_m": 5e-09,
+    "width_doubling_time_s": 7.480721158153158e-13,
+    "clock_beta06": {
+      "gamma": 1.25,
+      "wave_rate": 1.25,
+      "clock_rate": 0.8,
+      "phase_velocity_over_c": 1.6666666666666667,
+      "group_velocity_over_c": 0.6
+    },
+    "nickel_one_degree_fractional_angle_change": 0.0146450513163136,
+    "film_smallangle_d_relative_error": [
+      -0.0003373039611557216,
+      -0.0009359891757384498,
+      -0.0016785111096530025
+    ],
+    "clock_spatial_rate_beta06": 0.44999999999999996,
+    "lambda_over_compton_beta06": 1.3333333333333333,
+    "NR_bound_eps01_T1000": 0.012500000000000002,
+    "torus_test_phase_cycles": [
+      0.4,
+      0.6,
+      1.0
+    ]
+  }
+}

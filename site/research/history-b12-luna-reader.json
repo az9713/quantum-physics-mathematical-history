@@ -1,0 +1,122 @@
+{
+  "sha256": "2688a13a98a276d2335fcfba9b328b5c10b6b74e12e68ad5f829c0cf1e5778a4",
+  "viewports": [
+    {
+      "width": 1440,
+      "documentWidth": 1440,
+      "math": 370,
+      "mathErrors": 0,
+      "images": [
+        {
+          "src": "../figures/b12-bubble.svg",
+          "ok": true
+        }
+      ],
+      "missing": [],
+      "pageErrors": [],
+      "print": {
+        "pages": 15,
+        "solution_labels": 3,
+        "all_three_solutions": true,
+        "minimum_text_margins_pt": [
+          28.5,
+          27.2330322265625,
+          33.826171875,
+          40.00946044921875
+        ],
+        "bounds": [
+          {
+            "page": 1,
+            "outside": [],
+            "text_blocks": 24
+          },
+          {
+            "page": 2,
+            "outside": [],
+            "text_blocks": 20
+          },
+          {
+            "page": 3,
+            "outside": [],
+            "text_blocks": 17
+          },
+          {
+            "page": 4,
+            "outside": [],
+            "text_blocks": 24
+          },
+          {
+            "page": 5,
+            "outside": [],
+            "text_blocks": 27
+          },
+          {
+            "page": 6,
+            "outside": [],
+            "text_blocks": 27
+          },
+          {
+            "page": 7,
+            "outside": [],
+            "text_blocks": 28
+          },
+          {
+            "page": 8,
+            "outside": [],
+            "text_blocks": 24
+          },
+          {
+            "page": 9,
+            "outside": [],
+            "text_blocks": 35
+          },
+          {
+            "page": 10,
+            "outside": [],
+            "text_blocks": 30
+          },
+          {
+            "page": 11,
+            "outside": [],
+            "text_blocks": 31
+          },
+          {
+            "page": 12,
+            "outside": [],
+            "text_blocks": 30
+          },
+          {
+            "page": 13,
+            "outside": [],
+            "text_blocks": 32
+          },
+          {
+            "page": 14,
+            "outside": [],
+            "text_blocks": 33
+          },
+          {
+            "page": 15,
+            "outside": [],
+            "text_blocks": 6
+          }
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "documentWidth": 390,
+      "math": 370,
+      "mathErrors": 0,
+      "images": [
+        {
+          "src": "../figures/b12-bubble.svg",
+          "ok": true
+        }
+      ],
+      "missing": [],
+      "pageErrors": []
+    }
+  ],
+  "note": "Desktop/mobile metrics came from independent Playwright; PDF text metrics from independent local Chromium print."
+}

@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>16. Born's scattering theory and the meaning of an amplitude</title><link rel="stylesheet" href="../book.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],tags:'ams'},svg:{fontCache:'global'}};</script><script defer src="../vendor/mathjax-3.2.2-tex-mml-svg.js"></script>
+<style>body{counter-reset:fig}figcaption:before{content:"Figure 16." counter(fig) " · "}figure{counter-increment:fig}figure img{display:block;width:100%;height:auto}.eqref{white-space:nowrap}.tablewrap{max-width:100%;overflow-x:auto}.references{overflow-wrap:anywhere}@media print{details>div{display:block!important}details{break-inside:auto}}</style>
+<!-- CHAPTER-NAV:head:BEGIN -->
+<link rel="stylesheet" href="../chapter-navigation.css">
+<!-- CHAPTER-NAV:head:END -->
+</head><body data-chapter="16"><main>
+<!-- CHAPTER-NAV:top:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, beginning"><a rel="prev" href="ch15.html">Previous · Chapter 15: Hydrogen beyond Bohr: Schrödinger and Pauli</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-next" rel="next" href="ch17.html">Next · Chapter 17: Dirac and Jordan: transformation theory and quantum representations</a></nav>
+<!-- CHAPTER-NAV:top:END -->
+
+<div class="eyebrow">Part II · Wave mechanics and quantum states · Chapter 16</div>
+<h1>Born's scattering theory and the meaning of an amplitude</h1>
+<p class="lead">An electron beam enters a gas. A detector counts electrons in a small angular aperture, sometimes with less energy than they carried into the gas. A wave equation predicts complex numbers. The task is to derive which complex number belongs to each detector channel, which flux converts it into a cross section, and which part of the conversion is a physical probability postulate.</p>
+<nav><a href="../index.html">Book home</a><a href="../plan.html">Plan and dependencies</a><a href="#contents">Contents</a><a href="#sources">Original sources</a></nav>
+<p class="small" id="review-status">Author manuscript. Mathematical, numerical, historical, source-access and visual checks have separate records in the <a href="../research/ch16-plan.json">chapter ledger</a>. Independent review has not yet been completed. The explicit theorem below concerns small bounded finite-range potentials; no claim of general asymptotic completeness is made.</p>
+<div class="toc" id="contents"><strong>Contents</strong><ol>
+<li><a href="#documents">1926: a transition becomes a probability</a></li><li><a href="#setup">The scattering experiment and its mathematical model</a></li><li><a href="#green">Outgoing and incoming Green functions</a></li><li><a href="#integral">The stationary integral equation</a></li><li><a href="#born">A convergent Born expansion with an error bound</a></li><li><a href="#cross-section">Flux, normalization and what a detector measures</a></li><li><a href="#examples">Finite-range Fourier transforms and their limits</a></li><li><a href="#unitarity">Conservation, the optical theorem and second order</a></li><li><a href="#radial">An exact radial test and the low-energy limit</a></li><li><a href="#channels">Atomic channels, excitation thresholds and inference</a></li><li><a href="#coulomb">Why Coulomb scattering requires different asymptotics</a></li><li><a href="#one-dimensional">Ordered one-dimensional iteration</a></li><li><a href="#hydrogen">Hydrogen screening and excitation</a></li><li><a href="#portrait">Born's institutions, exile and later recognition</a></li><li><a href="#problems">Problems with full solutions</a></li><li><a href="#scope">Notation, exact results and remaining obligations</a></li><li><a href="#sources">Sources and inspection notes</a></li></ol></div>
+
+<h2 id="documents">16.1 1926: a transition becomes a probability</h2>
+<p>Born's preliminary communication was received on 25 June 1926. Its opening distinguished the calculation of stationary levels and transition amplitudes from the question of what an individual collision produces. On page 865 he assigned a probability to an outgoing coefficient; a correction on that same printed page changed the assignment to a quantity proportional to its square. This is a correction within the published communication, not evidence that two separately published versions have been compared. The following page separated a prediction of probabilities from a prediction of the individual outcome, and treated the stronger rejection of determinism as a philosophical judgment. <a href="#ref-born-a">[Born 1926a, pp. 863–867]</a></p>
+<p>The distinction matters mathematically. A complex amplitude can be negative, imaginary, or changed by an arbitrary common phase. A detector frequency must be a nonnegative real number. A conserved norm makes a squared modulus a consistent candidate, but does not establish that the candidate equals experimental frequencies. The probability postulate in <a href="ch14.html#projection-postulate">§14.3</a> supplies that empirical identification. The present chapter derives its consequences for scattering.</p>
+<p>The longer paper, received on 21 July, developed discrete weights, continuous normalization, one-dimensional incoming and outgoing waves, three-dimensional elastic scattering, and inelastic atomic channels. Its §6 used an iterated outgoing Green function; its §7 introduced channel-dependent outgoing wave numbers. An opening mathematical footnote on page 805 acknowledges Norbert Wiener's help. These are documentary statements about Born's presentation. The norm-contraction theorem proved here is a modern reconstruction with narrower explicit hypotheses. <a href="#ref-born-b">[Born 1926b, pp. 803–822]</a></p>
+<p>In its first two sections, Born connected the weights of discrete modes and continuous free waves. In a modern normalized discrete basis, \(\Psi=\sum_jc_j\phi_j\) has \(\|\Psi\|^2=\sum_j|c_j|^2\) and \(\langle H\rangle=\sum_jE_j|c_j|^2\) whenever \(\sum_jE_j^2|c_j|^2\lt\infty\); truncate the orthogonal expansion and pass to the norm limit to prove both identities. On the line, the Fourier–Plancherel identity gives the corresponding integral with the specified momentum measure. Born's translation uses plane waves with a mean-square normalization and a separate \(dk/(2\pi)\) measure. Changing to the unitary transform moves that measure factor into the coefficients. None of these equivalent normalizations alone proves that mode weights count actual outcomes. Born's March 1927 essay makes the further interpretive step explicit for expansions into final states. <a href="#ref-born-b">[Born 1926b, translation §§1–2]</a> <a href="#ref-born-statistik">[Born 1927, pp. 240–241]</a></p>
+<p>Born's phase-space counting on pp. 807–808 can also be reconstructed without a normalization guess. Put a free particle on a periodic interval of length \(L\), using the periodic momentum realization of <a href="ch14.html#phase-extensions">§14.7</a>. Solving \(-i\hbar u'=pu\) gives \(u=Ae^{ipx/\hbar}\); the boundary condition \(u(L)=u(0)\) imposes \(p_n=2\pi\hbar n/L=hn/L\), and \(\int_0^L|u|^2dx=1\) fixes \(|A|=L^{-1/2}\). Orthogonality follows by integrating \(L^{-1}e^{2\pi i(n-m)x/L}\): the result is one for \(n=m\) and zero otherwise. Consecutive momenta are separated by \(\Delta p=h/L\), so a length \(L\) times one momentum spacing has phase-space area \(h\).</p>
+<p>For a fixed momentum interval \([p_1,p_2]\), the number of allowed integers differs from \(L(p_2-p_1)/h\) by at most two, because rounding either endpoint changes the count by at most one. Dividing by \(L\) and sending \(L\to\infty\) therefore gives the momentum-state density \(dp/h\) per unit length. Taking independent periodic boxes in three coordinates multiplies the counts and gives \(d^3p/h^3\) per unit spatial volume, or one mode per phase-space volume \(h^3\) in this counting convention. The box is a normalization device; it is not the physical boundary condition of the gas-beam experiment. Counting modes still requires a separate probability assignment to say which mode a prepared ensemble occupies.</p>
+<p>A sign convention must be translated with the argument. Born's §6 uses an outgoing factor with negative spatial exponent together with a positive time exponent. We use \(e^{-iEt/\hbar}\), so our outgoing radial factor is \(e^{ikr}\). Complex conjugating both exponents changes the representation while preserving the direction of propagation and every squared-modulus cross section. Keeping Born's spatial sign while silently replacing his time sign would reverse the radiation condition.</p>
+<p>On page 804 Born links his proposal to a remark attributed to Einstein about the relation between a wave field and light quanta, presenting it as an approximate recollection. This is Born's contemporaneous report of that intellectual connection, not a verbatim transcript of Einstein or a dated letter establishing its occasion. His concluding pp. 826–827 also leave open additional phase-like parameters while arguing that they would not change the practical scattering predictions. These pages do not contain a theorem excluding every possible hidden-variable theory. The probability interpretation and later impossibility results must be distinguished historically as well as mathematically.</p>
+
+<h2 id="setup">16.2 The scattering experiment and its mathematical model</h2>
+<p>Use the relative coordinate \(x\in\mathbb R^3\) of two distinguishable spinless particles. Their reduced mass is \(\mu=m_1m_2/(m_1+m_2)\). The center-of-mass separation and the transformation to a laboratory angle were derived in <a href="ch05.html#relative">§5.5</a> and <a href="ch05.html#lab-angle">§5.5</a>. Every angle in this chapter is a center-of-mass angle unless explicitly stated otherwise. The target has no internal states until §16.10. There is no absorption, radiation, exchange of identical particles, or magnetic interaction in this first model.</p>
+<p>The Hamiltonian and positive collision energy are</p>
+\[H=H_0+V,\qquad H_0=-\frac{\hbar^2}{2\mu}\Delta,\qquad
+E=\frac{\hbar^2k^2}{2\mu},\quad k\gt0,\qquad
+U(x)=\frac{2\mu}{\hbar^2}V(x).
+\tag{16.1}\]
+<p>Here \(V\) is a real potential energy, in joules; \(k\) has units \(\mathrm m^{-1}\); and \(U\) has units \(\mathrm m^{-2}\). A stationary wave \(\psi\) solves \((\Delta+k^2)\psi=U\psi\). We initially take \(V\in C_c^\infty(\mathbb R^3;\mathbb R)\), supported in the ball \(B_a=\{x:|x|\le a\}\). The subscript \(c\) denotes compact support. Later a bounded step potential is interpreted weakly, with continuous wave and normal derivative at its interface.</p>
+<p>The three-dimensional Fourier transform is
+\(\widehat u(p)=(2\pi\hbar)^{-3/2}\int e^{-ip\cdot x/\hbar}u(x)\,d^3x\).
+The inversion and norm identities from <a href="ch14.html#plancherel-theorem">§14.17</a> extend from one dimension by applying them in each coordinate and using Fubini on products of rapidly decreasing functions. Finite linear combinations of products are dense in \(L^2(\mathbb R^3)\): approximate first by simple functions on boxes, then approximate each interval indicator in \(L^2\) by smooth compactly supported functions. Their tensor products approximate the box indicators. Thus the product transform extends by isometry and has a dense, hence full, range.</p>
+<p>Consequently \(H_0\) is multiplication by \(|p|^2/(2\mu)\), with domain
+\(D(H_0)=\{u\in L^2:\int |p|^4|\widehat u(p)|^2\,d^3p\lt\infty\}\).
+This multiplication operator is self-adjoint: if an adjoint vector \(g\) represents its pairing with every bounded-momentum test vector, testing indicators of bounded measurable momentum sets forces its adjoint action to equal the same real multiplier, and square integrability of that action gives exactly the stated domain. Multiplication by bounded real \(V\) is bounded and self-adjoint. For any adjoint vector of \(H_0+V\), subtracting the bounded pairing with \(V\) shows that it is an adjoint vector of \(H_0\), and conversely. Therefore \(H\) is self-adjoint on \(D(H_0)\). Its unitary evolution follows from <a href="ch14.html#spectral-evolution">§14.15</a>. Stationary scattering waves themselves are generalized solutions, not normalized vectors in this domain.</p>
+<div class="def" id="radiation-condition"><strong>Definition 16.1 — the selected stationary boundary problem.</strong> Fix an incident unit vector \(d\). Write
+\[\psi_d^+(x)=e^{ikd\cdot x}+w(x),\qquad
+w(rn)=\frac{e^{ikr}}r f(n,d;k)+O(r^{-2}),
+\quad \partial_rw(rn)=ik\frac{e^{ikr}}r f(n,d;k)+O(r^{-2}).
+\tag{16.2}\]
+The errors are uniform in the observation direction \(n\in S^2\). We require the corresponding differentiated exterior estimates when applying Green's identity. The function \(f\), with units of length, is the scattering amplitude. The plus sign labels the outgoing scattered wave. Incoming scattered waves use \(e^{-ikr}\) instead. A boundary condition fixes a solution, not a probability law.</div>
+<p>The radial phase \(kr-Et/\hbar\) has constant-phase surfaces moving outward, since \(dr/dt=E/(\hbar k)\gt0\). This phase speed differs from the packet speed \(\hbar k/\mu\). The current, derived below, selects the same outward direction without confusing those two velocities.</p>
+
+<h2 id="green">16.3 Outgoing and incoming Green functions</h2>
+<p>A Green function is a distribution whose image under a differential operator is a unit point source. This definition fixes the sign of the kernel. It does not choose outgoing rather than incoming waves; the boundary condition makes that second choice.</p>
+<div class="prop" id="fundamental-solution"><strong>Proposition 16.2 — Helmholtz fundamental solutions and the free resolvent.</strong> For real \(k\gt0\),
+\[g_k^\pm(x)=-\frac{e^{\pm ik|x|}}{4\pi|x|},\qquad
+(\Delta+k^2)g_k^\pm=\delta_0.
+\tag{16.3}\]
+For \(z\notin[0,\infty)\), select \(\kappa=\sqrt{2\mu z}/\hbar\) with \(\operatorname{Im}\kappa\gt0\). The resolvent (R_0(z)=\(z-H_0\)^{-1}) has convolution kernel
+\[G_0(z;x)=-\frac{\mu}{2\pi\hbar^2}\frac{e^{i\kappa|x|}}{|x|}.
+\tag{16.4}\]
+For compactly supported bounded source functions its limit as \(z=E+i\epsilon\to E+i0\) is \((2\mu/\hbar^2)g_k^+\); the lower-half-plane limit is its complex conjugate, \((2\mu/\hbar^2)g_k^-\). These limits are local integral-kernel limits, not convergence in the \(L^2\) operator norm on the continuous spectrum.</div>
+<div class="proof"><p>For \(r\gt0\), the radial Laplacian is \(r^{-2}\partial_r(r^2\partial_r)\). Substitution shows that \((\Delta+k^2)e^{\pm ikr}/r=0\). To determine the source at zero, integrate against a smooth compactly supported test function \(\varphi\) on the complement of a ball of radius \(\rho\). Green's identity leaves its inner boundary, whose outward normal for the punctured domain is \(-\partial_r\):</p>
+\[\int_{r\gt\rho}g(\Delta+k^2)\varphi\,d^3x
+=\int_{r=\rho}(-g\partial_r\varphi+\varphi\partial_rg)\,dS.
+\tag{16.5}\]
+<p>Here \(g=-1/(4\pi r)+O(1)\), and \(\partial_rg=1/(4\pi r^2)+O(1)\). The first surface integral is \(O(\rho)\). The second tends to \(\varphi(0)\), since its leading term is the spherical average of \(\varphi\). The omitted ball contributes zero in the limit because \(1/r\) is locally integrable. This proves (16.3), including its sign. The same calculation holds for complex \(\kappa\).</p>
+<p>The Fourier multiplier of \(z-H_0\) is \(z-|p|^2/(2\mu)\). It never vanishes for the selected \(z\), and its reciprocal is bounded by the reciprocal distance from \(z\) to \([0,\infty)\). Multiplying the complex-\(\kappa\) fundamental-solution identity by \(2\mu/\hbar^2\) gives \((z-H_0)G_0=\delta_0\). Since \(\operatorname{Im}\kappa\gt0\), the kernel is integrable at both zero and infinity. Its convolution with a compact smooth source is in \(L^2\); transforming the identity therefore identifies it with the unique inverse multiplier. Density extends the identification to all \(L^2\) sources in the operator sense.</p>
+<p>As \(\epsilon\downarrow0\), \(\kappa(E+i\epsilon)\to k\) while \(\kappa(E-i\epsilon)\to-k\). On a bounded source region the integrand is dominated locally by a constant times \(1/|x-y|\). Dominated convergence proves each limiting convolution. For a uniform limit on a compact observation region, remove \(|x-y|\lt\rho\), whose integral is at most \(2\pi\rho^2\|q\|_\infty\); convergence on the remaining compact region is uniform, and then \(\rho\downarrow0\). No real-axis bounded inverse has been asserted. ∎</p></div>
+<p>The sign of \(i0\) is a boundary condition encoded through an analytic limit. With our convention \((z-H_0)^{-1}\), the real-axis distribution multiplier obeys
+\((E-H_0+i0)^{-1}=\operatorname{pv}(E-H_0)^{-1}-i\pi\delta(E-H_0)\).
+For a scalar variable \(s\), this follows by writing \((s+i\epsilon)^{-1}=s/(s^2+\epsilon^2)-i\epsilon/(s^2+\epsilon^2)\). Subtract the value of a smooth test function at zero on a symmetric interval to obtain the principal value of the first term. Substitute \(s=\epsilon t\) in the second; its integral tends to \(-i\varphi(0)\int(1+t^2)^{-1}dt=-i\pi\varphi(0)\). In a momentum integral near the energy sphere, use the radial variable \(s=E-p^2/(2\mu)\), whose Jacobian is nonzero there. The point \(p=0\) is separated from that sphere because \(E\gt0\).</p>
+
+<h2 id="integral">16.4 The stationary integral equation</h2>
+<p>The local interaction \(U\psi\) acts as the source of the scattered wave. Since its support is finite, the outgoing Green function supplies both the field near the target and its angular far field. This gives the stationary equation often called the Lippmann–Schwinger equation in modern notation. Its use here does not attribute that later operator terminology to Born. <a href="#ref-ls">[Lippmann and Schwinger 1950]</a></p>
+\[\psi_d^+(x)=e^{ikd\cdot x}-\frac1{4\pi}
+\int_{B_a}\frac{e^{ik|x-y|}}{|x-y|}U(y)\psi_d^+(y)\,d^3y.
+\tag{16.6}\]
+<div class="prop" id="integral-equivalence"><strong>Proposition 16.3 — source equation and boundary problem.</strong> A bounded solution of (16.6) on \(B_a\), extended by its right-hand side to all space, solves the stationary equation distributionally and has (16.2), with
+\[f(n,d;k)=-\frac1{4\pi}\int_{B_a}e^{-ikn\cdot y}U(y)\psi_d^+(y)\,d^3y.
+\tag{16.7}\]
+For smooth \(U\) it is a classical solution. Conversely every classical solution with the outgoing exterior estimates in Definition 16.1 satisfies (16.6).</div>
+<div class="proof"><p>Put \(q=U\psi\). It is bounded and compactly supported. Applying Proposition 16.2 to \(g_k^+*q\) gives \((\Delta+k^2)(g_k^+*q)=q\) in the test-function sense. Since the incident wave solves the homogeneous equation, (16.6) yields the claimed stationary equation. Translation continuity of the locally integrable kernel, splitting a small ball about its singularity as in the preceding proof, gives continuity of the convolution.</p>
+<p>For smooth \(U\), regularity can also be seen directly. The first derivatives of \(g\) are locally \(O(r^{-2})\), hence locally integrable; their convolutions with bounded \(q\) are bounded on compact sets. Thus \(\psi\) is locally Lipschitz. Then \(q=U\psi\) is compactly supported and Lipschitz. In second derivatives of the Newton singularity, subtract \(q(x)\) near \(y=x\). The remaining integrand is bounded by \(C|x-y|^{-3}|q(y)-q(x)|\le C'|x-y|^{-2}\), which is integrable in three dimensions. The subtracted constant contributes the finite spherical boundary term from differentiating \(1/r\). The less singular part of \(e^{ikr}/r\) causes no additional divergence. Splitting at a radius \(\rho\) gives a uniformly \(O(\rho)\) singular contribution and continuity of the complementary integral; hence these second derivatives are continuous. This proves the required local \(C^2\) regularity without assuming pointwise derivatives of an arbitrary bounded source.</p>
+<p>For \(x=rn\) and \(|y|\le a\), expansion of the square root gives
+\(|rn-y|=r-n\cdot y+O(a^2/r)\), uniformly in \(n,y\). Also \(1/|rn-y|=1/r+O(a/r^2)\). Substitution into the kernel, using \(|e^{it}-1|\le|t|\), gives \(g(rn-y)=-e^{ikr}e^{-ikn\cdot y}/(4\pi r)+O((a+ka^2)/r^2)\). Differentiating the exact kernel in \(r\) gives the same uniform order for the differentiated expansion. Integration against \(q\in L^1\) proves (16.2) and (16.7). Angular derivatives follow by differentiating the bounded exponent \(e^{-ikn\cdot y}\).</p>
+<p>For the converse set \(w=\psi-e^{ikd\cdot x}\). Green's identity for \(w(y)\) and \(g_k^+(x-y)\) inside a large ball, with a small ball about \(x\) removed, gives</p>
+\[w(x)=\int g_k^+(x-y)U(y)\psi(y)\,d^3y
++\lim_{R\to\infty}\int_{|y|=R}
+\bigl[w(y)\partial_{r_y}g_k^+(x-y)-g_k^+(x-y)\partial_{r_y}w(y)\bigr]dS_y.
+\tag{16.8}\]
+<p>The small-ball term is the one computed in (16.5). For fixed \(x\), both large-sphere factors are \(O(R^{-1})\); each radial derivative equals \(ik\) times its undifferentiated factor plus \(O(R^{-2})\). The leading terms therefore cancel, leaving an \(O(R^{-3})\) integrand and an \(O(R^{-1})\) surface integral. The boundary term vanishes. This proves (16.6). It also proves that an entire homogeneous solution with the stated outgoing estimates is zero. This last statement does not cover arbitrary distributions or weaker, unstated radiation conditions. ∎</p></div>
+
+<h2 id="born">16.5 A convergent Born expansion with an error bound</h2>
+<p>Replacing the exact field inside the source by the incident wave is an approximation. A useful criterion must control the field where the potential acts, not merely compare \(V(x)\) with \(E\) at one point. Define an integral operator on the Banach space \(L^\infty(B_a)\):</p>
+\[(K_kv)(x)=-\frac1{4\pi}\int_{B_a}\frac{e^{ik|x-y|}}{|x-y|}U(y)v(y)\,d^3y,
+\quad
+\alpha=\frac1{4\pi}\sup_{x\in B_a}\int_{B_a}\frac{|U(y)|}{|x-y|}\,d^3y,
+\quad M=\frac1{4\pi}\int_{B_a}|U(y)|\,d^3y.
+\tag{16.9}\]
+<p>The quantity \(\alpha\) is dimensionless; \(M\) has units of length. The definition gives \(\|K_kv\|_\infty\le\alpha\|v\|_\infty\). Notice that this sufficient bound is independent of energy. It is deliberately conservative: a theorem for high energy and larger potentials would require exploiting oscillatory cancellations and proving different estimates.</p>
+<div class="prop" id="born-convergence"><strong>Theorem 16.4 — a controlled Born approximation.</strong> If \(\alpha\lt1\), (16.6) has one bounded interior solution and thus one solution in the classical outgoing class of Proposition 16.3. Write \(\phi_d=e^{ikd\cdot x}\), and \(\psi^{[N]}=\sum_{j=0}^NK_k^j\phi_d\). Then
+\[\|\psi-\psi^{[N]}\|_\infty\le\frac{\alpha^{N+1}}{1-\alpha},\quad
+\|\psi\|_\infty\le\frac1{1-\alpha},\quad
+|f-f^{[N]}|\le\frac{M\alpha^{N+1}}{1-\alpha}.
+\tag{16.10}\]
+Here \(f^{[N]}\) means (16.7) with \(\psi^{[N]}\) in the integrand. In particular the first Born amplitude is
+\[f_{\mathrm B}(n,d;k)=-\frac{\mu}{2\pi\hbar^2}\widetilde V\bigl(k(n-d)\bigr),\qquad
+\widetilde V(q)=\int e^{-iq\cdot x}V(x)\,d^3x,
+\quad |f-f_{\mathrm B}|\le D:=\frac{M\alpha}{1-\alpha}.
+\tag{16.11}\]
+The transform \(\widetilde V\) has no unitary prefactor and uses wave-number transfer \(q\), not momentum transfer \(\hbar q\).</div>
+<div class="proof"><p>Completeness of \(L^\infty\) and the bound on \(K_k\) imply uniform essential convergence of the geometric series. Indeed the norm of its tail from \(N+1\) is at most \(\sum_{j=N+1}^\infty\alpha^j=\alpha^{N+1}/(1-\alpha)\). Multiplication by \(I-K_k\) telescopes its finite partial sums to \(\phi_d-K_k^{N+1}\phi_d\); the last term tends to zero. Thus the limit solves (16.6). If two solutions existed, their difference \(v\) would obey \(v=K_kv\) and \(\|v\|\le\alpha\|v\|\), forcing zero. The same tail estimate proves the first two bounds. Applying the amplitude functional (16.7), whose norm is at most \(M\), proves the third. Substituting the incident exponential into that functional combines the exponents to \(-ik(n-d)\cdot y\), proving (16.11). ∎</p></div>
+<p>If \(|V|\le V_0\) on \(B_a\), the easily checked sufficient condition is</p>
+\[\alpha\le\frac{\mu V_0a^2}{\hbar^2},\qquad
+M\le\frac{2\mu V_0a^3}{3\hbar^2}.
+\tag{16.12}\]
+<p>To obtain the first bound without assuming that \(x\) is the center, write \(1/s=\int_0^\infty\mathbf1_{s\lt1/t}\,dt\). Tonelli gives
+\(\int_{B_a}|x-y|^{-1}dy\le\int_0^\infty\min(4\pi a^3/3,4\pi/(3t^3))dt=4\pi a^2/3+2\pi a^2/3=2\pi a^2\).
+The second bound is \(U_0|B_a|/(4\pi)=U_0a^3/3\), where \(U_0=2\mu V_0/\hbar^2\). At \(x=0\) the first integral equals \(2\pi a^2\), so that bound is attained by a constant-magnitude ball potential.</p>
+<p>The amplitude estimate is absolute, not relative. At a zero of the Fourier transform, an arbitrarily small absolute error can have an arbitrarily large relative error. For the observable there is a useful uniform bound:</p>
+\[\bigl||f|^2-|f_{\mathrm B}|^2\bigr|
+\le 2|f_{\mathrm B}|D+D^2.
+\tag{16.13}\]
+<p>Put \(f=f_{\mathrm B}+e\); expanding the square gives \(2\operatorname{Re}(\overline f_{\mathrm B}e)+|e|^2\), whose magnitude has the stated bound when \(|e|\le D\). The existence theorem and its remainder are not established for every potential called “short range.” A decay condition alone does not imply convergence of this Neumann series at arbitrarily large coupling.</p>
+
+<h2 id="cross-section">16.6 Flux, normalization and what a detector measures</h2>
+<p>For a time-dependent state obeying \(i\hbar\partial_t\Psi=H\Psi\), define its density and current by</p>
+\[\rho=|\Psi|^2,\qquad
+j=\frac{\hbar}{2\mu i}(\overline\Psi\nabla\Psi-\Psi\nabla\overline\Psi)
+=\frac{\hbar}{\mu}\operatorname{Im}(\overline\Psi\nabla\Psi),\qquad
+\partial_t\rho+\nabla\cdot j=0.
+\tag{16.14}\]
+<p>Multiply the evolution equation by \(\overline\Psi\), multiply its conjugate by \(\Psi\), and subtract. The real multiplication term \(V|\Psi|^2\) cancels. The remaining Laplacians are \(\overline\Psi\Delta\Psi-\Psi\Delta\overline\Psi=\nabla\cdot(\overline\Psi\nabla\Psi-\Psi\nabla\overline\Psi)\), giving (16.14). For square-integrable wave packets \(\rho\) has units \(\mathrm m^{-3}\), and \(j\) has units \(\mathrm m^{-2}\mathrm s^{-1}\). For our dimensionless stationary solution, multiplying by a beam-density amplitude \(A\), with \(|A|^2=n_{\rm in}\) in \(\mathrm m^{-3}\), gives those physical units.</p>
+<p>A probability interpretation of density was stated in <a href="ch13.html#born-postulate">§13.11</a>. The continuity equation preserves the integral of the postulated density when boundary flux vanishes. It cannot choose that interpretation from mathematics alone. A scattering experiment adds a counting assumption: an ideal dilute detector counts outward particle flux, with its efficiency independently calibrated. This assumption excludes a detector whose back reaction substantially changes the scattering field.</p>
+<div class="prop" id="flux-cross-section"><strong>Proposition 16.5 — stationary differential cross section.</strong> Consider a stationary collimated incident ensemble with incident wave \(A e^{ikd\cdot x}\), speed \(v=\hbar k/\mu\), and incident flux density \(J_{\rm in}=n_{\rm in}v\). Assume the selected outgoing stationary model (16.2), a real finite-range potential, dilute independent scattering, and the ideal flux-counting detector model just specified. Then the elastic center-of-mass differential cross section is
+\[\frac{d\sigma}{d\Omega}(n,d;k)=|f(n,d;k)|^2,
+\qquad d\Omega=\sin\theta\,d\theta\,d\phi,\quad \cos\theta=n\cdot d.
+\tag{16.15}\]
+The incident density cancels. This is an area per solid angle, not the probability of a direction for an arbitrarily normalized plane-wave state.</div>
+<div class="proof"><p>For the incident plane wave, \(\nabla\Psi_{\rm in}=ikd\Psi_{\rm in}\), so \(j_{\rm in}=n_{\rm in}(\hbar k/\mu)d\). For the outgoing part \(Aw\), insert (16.2) into the current. Its radial part is</p>
+\[r^2j_{\rm sc}(rn)\cdot n=n_{\rm in}\frac{\hbar k}{\mu}|f(n,d;k)|^2+O(r^{-1}).
+\tag{16.16}\]
+<p>Indeed \(\partial_r(e^{ikr}/r)=(ik-1/r)e^{ikr}/r\), and the real term \(-1/r\) drops out of the imaginary part. The area element on a detector sphere is \(r^2d\Omega\). Dividing the resulting rate in \(d\Omega\) by \(J_{\rm in}\) gives (16.15).</p>
+<p>There is a qualification hidden in many uses of this argument: the current of the total plane-plus-spherical wave also contains an interference term. A stationary plane wave fills all space, so one cannot discard that term pointwise. Here is a precise angular measurement in which the isolated scattered rate is valid. Take a smooth angular efficiency \(b(n)\), supported away from \(n=d\) and \(n=-d\). Subtract the empty-beam current and then integrate over the detector sphere with weight \(b\). The plane-wave term cancels. Every interference term has a phase \(kr(1-n\cdot d)\), times an angularly smooth amplitude with an expansion beginning at order \(r\). On this support, the tangential gradient of \(1-n\cdot d\) is bounded away from zero. Integrate by parts on the sphere using the vector field
+\(X=\nabla_{S^2}(1-n\cdot d)/|\nabla_{S^2}(1-n\cdot d)|^2\), for which \(X e^{ikr(1-n\cdot d)}=ikr e^{ikr(1-n\cdot d)}\). Two integrations move derivatives to the smooth compactly supported amplitude and give an \(O(r^{-1})\) integrated cross term. The exact compact-source kernel gives uniformly bounded coefficients and angular derivatives in this expansion by the same estimates as Proposition 16.3; higher terms obey better powers. Thus the limit of the subtracted angular rate is exactly \(J_{\rm in}\int b|f|^2d\Omega\). Shrinking smooth apertures after taking the far-field limit yields (16.15) at any nonaxial angle; continuity of \(f\) supplies its backward value. Forward interference is retained in the optical theorem below.</p>
+<p>This proves a stationary source-and-detector statement under explicit hypotheses. It is not a theorem constructing wave operators for every normalized incoming packet, nor does it identify current with a positive arrival-time density for arbitrary superpositions. A finite beam approximates this model when its transverse and longitudinal scales greatly exceed the interaction region and the detector lies outside its direct beam; convergence of that approximation is an additional preparation problem, not part of the theorem. ∎</p></div>
+<p>If the total cross section \(\sigma=\int |f|^2d\Omega\) is nonzero, the conditional angular distribution given that a scattering event was selected is \(|f|^2d\Omega/\sigma\). The factor \(\sigma^{-1}\) belongs to that conditional probability, not to (16.15). For a thin sheet with areal target density \(\nu_T\), the leading single-scattering probability into an aperture is \(\nu_T\int_{\rm aperture}|f|^2d\Omega\). This assumes \(\nu_T\sigma\ll1\), so that attenuation and multiple scattering can be neglected. Those assumptions were made explicit in the classical measurement analysis in <a href="ch05.html#single-scattering">§5.8</a>.</p>
+
+<h3 id="born-angular-integral">The angular integral in Born's original §5</h3>
+<p>Born also represented a free field as an angular superposition of plane waves. Its incoming and outgoing spherical components can be derived with an explicit endpoint estimate. Let
+\(v(x)=\int_{S^2}c(\omega)e^{ik\omega\cdot x}d\Omega_\omega\).
+For an observation direction \(n\), choose an orthogonal rotation \(R_n\) carrying the north pole to \(n\), and define
+\(h_n(t)=\int_0^{2\pi}c(R_n(\sqrt{1-t^2}\cos\varphi,\sqrt{1-t^2}\sin\varphi,t))d\varphi\).
+Assume \(h_n\in C^2[-1,1]\), with \(|h_n'(1)|+|h_n'(-1)|+\|h_n''\|_1\le C\) uniformly in \(n\). This is a stated regularity hypothesis on the angular data; restricted polynomials \(c(\omega)\) satisfy it because azimuthal integration eliminates odd powers of the transverse coordinates, leaving a polynomial in \(t\).</p>
+<p>Since \(d\Omega=d\varphi\,dt\), two integrations by parts give, with \(z=kr\),</p>
+\[v(rn)=\int_{-1}^1h_n(t)e^{izt}dt
+=\frac{h_n(1)e^{iz}-h_n(-1)e^{-iz}}{iz}
+-\frac{h_n'(1)e^{iz}-h_n'(-1)e^{-iz}}{(iz)^2}
++\frac1{(iz)^2}\int_{-1}^1h_n''(t)e^{izt}dt.
+\]
+<p>The last two terms together have magnitude at most \(C/(kr)^2\), while \(h_n(\pm1)=2\pi c(\pm n)\). Therefore
+\(v(rn)=2\pi[c(n)e^{ikr}-c(-n)e^{-ikr}]/(ikr)+O(r^{-2})\), uniformly in direction. For constant \(c\), the derivative terms vanish and the result is exact: \(v=4\pi c\sin(kr)/(kr)\). This reconstructs the endpoint mechanism behind Born's equations (17)–(19), pp. 815–816, with explicit remainder and regularity assumptions. These stationary angular fields are not normalized \(L^2\) packets; their coefficient convention must be converted before assigning a plane-beam cross section. <a href="#ref-born-b">[Born 1926b, pp. 815–816]</a></p>
+
+<h2 id="examples">16.7 Finite-range Fourier transforms and their limits</h2>
+<p>For a radial potential \(V(r)\), select the transfer direction as the polar axis. Since \(\int_{-1}^1 e^{-iqr t}dt=2\sin(qr)/(qr)\), (16.11) becomes</p>
+\[f_{\mathrm B}(q)=-\frac{2\mu}{\hbar^2}\int_0^\infty r^2V(r)\frac{\sin(qr)}{qr}\,dr,
+\qquad q=|k(n-d)|=2k\sin(\theta/2).
+\tag{16.17}\]
+<p>The transfer magnitude follows by squaring: \(|n-d|^2=2-2\cos\theta=4\sin^2(\theta/2)\). At \(q=0\), the quotient is defined by continuity as one. This angular Fourier transform explains why small scattering angles probe large spatial scales, while large transfer tests shorter scales. It does not by itself make an inverse problem unique: squaring the transform discards phase.</p>
+<p>Take the spherical step \(V(r)=V_0\mathbf1_{r\lt a}\). Define the dimensionless strength \(g=2\mu V_0a^2/\hbar^2\), which may have either sign, and transfer \(x=qa\). One integration gives</p>
+\[f_{\mathrm B}(\theta)=-ga\,\frac{\sin x-x\cos x}{x^3},
+\quad f_{\mathrm B}(0)=-\frac{ga}{3},\quad
+\alpha=\frac{|g|}{2},\quad M=\frac{|g|a}{3}.
+\tag{16.18}\]
+<p>To check the integral, write \(\int_0^a r^2\sin(qr)/(qr)\,dr=q^{-1}\int_0^a r\sin(qr)dr\). The antiderivative is \(-r\cos(qr)/q+\sin(qr)/q^2\). Taylor expansion gives \(\sin x-x\cos x=x^3/3-x^5/30+x^7/840+\cdots\), proving both the finite forward value and the broad-angle low-energy limit.</p>
+<p>For this discontinuous potential, the integral construction and its contraction bound still hold on bounded functions. The weak differential equation has a bounded piecewise smooth right-hand side. The potential convolution and its first derivatives are continuous because their singularities are locally integrable; hence there is no surface delta source, and the usual continuous-wave/continuous-normal-derivative matching is valid. We use this weak extension for the exact radial comparison in §16.9.</p>
+<figure id="fig-ball"><img src="../figures/ch16-ball.svg" alt="Computed angular Born cross sections for a spherical step, with increasing wave number producing diffraction minima and forward concentration."><figcaption>Computed first Born angular shape for a spherical step. The vertical quantity is \(|f_{\mathrm B}|^2/(g^2a^2)\); it equals \(1/9\) at zero angle for every displayed \(ka\). At \(ka\ll1\) the scattering is nearly isotropic. At larger \(ka\), zeros of \(\sin x-x\cos x\) become angular minima. Curves are the analytic Born model, not experimental data or exact finite-strength scattering.</figcaption></figure>
+<p>For \(ka\to0\), the entire angular range has \(x\le2ka\to0\), and the Taylor remainder is uniform. Thus \(\sigma_{\mathrm B}\to4\pi g^2a^2/9\). For large \(ka\), the first diffraction minimum occurs when \(2ka\sin(\theta/2)\) reaches the first positive solution of \(\tan x=x\). A root or angular minimum can be predicted by the leading amplitude even when a relative error bound there is unavailable. Figure 16.1 therefore shows the controlled leading shape only when \(|g|/2\lt1\), with an absolute correction bounded by (16.13).</p>
+<p>A translation \(V_b(x)=V(x-b)\) multiplies \(f_{\mathrm B}\) by \(e^{-ik(n-d)\cdot b}\), because substituting \(y=x-b\) in its transform extracts that phase. The differential cross section cannot locate the absolute origin of the potential. Two identical weak centers at \(\pm b/2\) instead give the amplitude \(2f_{\mathrm B}^{(1)}\cos(k(n-d)\cdot b/2)\), and cross section \(4|f_{\mathrm B}^{(1)}|^2\cos^2(k(n-d)\cdot b/2)\). This follows from linearity at first order; repeated scattering between centers belongs to higher orders, with the smallness parameter evaluated for their combined potential.</p>
+
+<h2 id="unitarity">16.8 Conservation, the optical theorem and second order</h2>
+<p>For a real potential the flux lost from the unscattered beam must reappear in outgoing channels. The forward amplitude records this redistribution through interference. We can derive the exact identity directly from the compact-source equation, without importing a general scattering-operator theorem or a partial-wave expansion.</p>
+<div class="prop" id="optical-theorem"><strong>Theorem 16.6 — optical theorem in the selected model.</strong> Under Theorem 16.4, for real \(U\),
+\[\operatorname{Im} f(d,d;k)=\frac{k}{4\pi}\int_{S^2}|f(n,d;k)|^2d\Omega,
+\qquad \sigma=\frac{4\pi}{k}\operatorname{Im} f(d,d;k).
+\tag{16.19}\]
+All integrals are finite. The forward amplitude includes the unscattered-beam interference even though the scattered flux was isolated away from that beam in Proposition 16.5.</div>
+<div class="proof"><p>Put \(q=U\psi\), \(\phi=e^{ikd\cdot x}\), and \(Gq=g_k^+*q\). Since \(\psi=\phi+Gq\) and \(U\) is real, \(\int\overline\psi q=\int U|\psi|^2\) is real. Write \(I=\int\overline\phi q=-4\pi f(d,d;k)\). It follows that
+\(\operatorname{Im}I=-\operatorname{Im}\int\overline{Gq(x)}q(x)dx\).
+All products below are absolutely integrable: \(q\) is bounded with compact support and the only kernel singularity is \(1/|x-y|\). Symmetry in \(x,y\) shows that the real cosine part of \(\overline g\) contributes a real quadratic form. Its sine part gives</p>
+\[\operatorname{Im}\int\overline{Gq(x)}q(x)dx
+=\frac1{4\pi}\iint\frac{\sin(k|x-y|)}{|x-y|}\overline{q(y)}q(x)\,dx\,dy.
+\tag{16.20}\]
+<p>To convert the kernel to directions, use a polar axis along \(s=x-y\):</p>
+\[\int_{S^2}e^{ikn\cdot s}d\Omega
+=2\pi\int_{-1}^1e^{ik|s|t}dt
+=4\pi\frac{\sin(k|s|)}{k|s|}.
+\tag{16.21}\]
+<p>The identity also holds at \(s=0\) by continuity. Substituting it in (16.20) and interchanging the finite integrals gives
+\(\operatorname{Im}\int\overline{Gq}q=k(16\pi^2)^{-1}\int_{S^2}|Q(n)|^2d\Omega\),
+where \(Q(n)=\int e^{-ikn\cdot x}q(x)dx=-4\pi f(n,d;k)\). Since \(\operatorname{Im}f=-\operatorname{Im}I/(4\pi)\), this proves (16.19). No energy denominator has been assigned an arbitrary sign: the positive result depends on the outgoing kernel selected in (16.3). ∎</p></div>
+<p>First Born scattering from a real potential has \(f_{\mathrm B}(d,d)=-\int U/(4\pi)\), which is real, while its total scattered cross section is usually positive. This is not a contradiction in the approximation. Its right-hand side starts at second order in the potential; the matching imaginary part on the left is the second Born term, not the first.</p>
+<p>Make the order statement explicit by replacing \(U\) by \(\lambda U\), with real \(\lambda\) and \(|\lambda|\alpha\lt1\), and writing \(f=\lambda f_1+\lambda^2f_2+O(\lambda^3)\). The geometric bound gives a uniform remainder, so products may be integrated termwise over the finite angular sphere. Dividing (16.19) by \(\lambda^2\) and taking \(\lambda\to0\) yields</p>
+\[\operatorname{Im}f_2(d,d;k)=\frac{k}{4\pi}\int|f_1(n,d;k)|^2d\Omega.
+\tag{16.22}\]
+<p>This can also be checked before solving the full equation. The second term is
+\(f_2=(16\pi^2)^{-1}\iint e^{-ikd\cdot x}U(x)e^{ik|x-y|}U(y)e^{ikd\cdot y}|x-y|^{-1}dxdy\)
+in the forward direction. Pairing \((x,y)\) with \((y,x)\) removes the odd sine of \(kd\cdot(x-y)\). Its imaginary part is the sine kernel in (16.21), multiplied by the real source factors \(U(x)U(y)\) and the plane-wave phases. The same angular identity gives exactly (16.22). The numerical check uses an independent radial overlap integral for the spherical step.</p>
+
+<h2 id="radial">16.9 An exact radial test and the low-energy limit</h2>
+<p>A perturbation estimate becomes more informative when compared with an exact solution. We need only the angular average of the scattered amplitude, rather than an unproved expansion into all angular momenta. For the radial step in §16.7 put \(U(r)=g/a^2\) inside the ball and zero outside. Define
+\(\overline\psi(r)=(4\pi)^{-1}\int_{S^2}\psi(rn)d\Omega_n\) and \(f_0=(4\pi)^{-1}\int f(n,d;k)d\Omega_n\). Rotations leave the potential and outgoing kernel unchanged. Within the contraction regime, uniqueness implies \(\psi_{Rd}(Rx)=\psi_d(x)\). Consequently the angular average is independent of the incident direction.</p>
+<p>For \(r\ne a\), average the equation over a sphere. The angular part of its Laplacian integrates to zero: in polar coordinates its two terms integrate to the endpoint expression \([\sin\theta\,\partial_\theta\psi]_0^\pi\) and the integral of a periodic second derivative in azimuth. Smoothness at the poles makes the first expression zero. Therefore \(u(r)=r\overline\psi(r)\) obeys</p>
+\[u''+(k^2-U)u=0,\qquad u(0)=0,\qquad
+u(r)=\frac{\sin kr}{k}+f_0e^{ikr}\quad(r\gt a).
+\tag{16.23}\]
+<p>The incident average is \((1/2)\int_{-1}^1e^{ikrt}dt=\sin(kr)/(kr)\). Boundedness at the origin gives \(u(0)=0\); continuity of the wave and its normal derivative gives continuity of \(u,u'\) at \(a\). A radial outgoing free solution outside the ball is a multiple of \(e^{ikr}\), so its far-field coefficient fixes the entire exterior term in (16.23). The subscript zero refers to this angularly constant, or <em>s-wave</em>, component. No completeness theorem for higher angular momenta is needed for these statements.</p>
+<div class="prop" id="radial-step"><strong>Proposition 16.7 — exact s-wave scattering by a spherical step.</strong> Let \(v\) be the real regular interior solution with \(v(0)=0,v'(0)=1\). For any real \(g\) and \(k\gt0\), its matched radial scattering coefficient is
+\[S_0=e^{-2ika}\frac{v'(a)+ikv(a)}{v'(a)-ikv(a)},\qquad
+f_0=\frac{S_0-1}{2ik},\qquad |S_0|=1.
+\tag{16.24}\]
+If \(\kappa^2=k^2-g/a^2\), the interior functions are
+\[v(r)=\frac{\sin\kappa r}{\kappa},\quad v'(r)=\cos\kappa r;
+\qquad
+v(r)=\frac{\sinh\lambda r}{\lambda},\quad v'(r)=\cosh\lambda r
+\quad(\kappa=i\lambda).
+\tag{16.25}\]
+At \(\kappa=0\), use \(v(r)=r\). The quotient formula (16.24), including points where \(v(a)=0\), is preferable to a logarithmic derivative. In the full small-potential problem it equals the angular average just defined. Outside that regime it defines the exact radial boundary problem, without asserting existence of every nonradial scattering solution.</div>
+<div class="proof"><p>Write the exterior solution as
+\(u=(S_0e^{ikr}-e^{-ikr})/(2ik)\). Direct differentiation gives
+\(u'+iku=S_0e^{ikr}\) and \(u'-iku=e^{-ikr}\).
+Matching \(u=Av,u'=Av'\) at \(a\) and taking the ratio proves (16.24). Real \(v,v'\) never vanish together: the ODE integral equation with zero value and derivative has the unique zero solution, incompatible with \(v'(0)=1\). Thus the denominator has modulus \(\sqrt{v'(a)^2+k^2v(a)^2}\gt0\), and numerator and denominator are conjugates. This proves \(|S_0|=1\). Substitution and the initial conditions verify (16.25). In particular, an apparent pole of \(\kappa\cot(\kappa a)\) is a coordinate failure of that logarithmic derivative, not a singularity of (16.24). ∎</p></div>
+<p>Write \(S_0=e^{2i\delta_0}\), where the real phase shift \(\delta_0\) is defined modulo \(\pi\). Equation (16.24) gives
+\(f_0=e^{i\delta_0}\sin\delta_0/k\), hence \(\operatorname{Im}f_0=k|f_0|^2\). Its isolated s-wave cross section is \(4\pi|f_0|^2\). In the full-amplitude existence class, writing \(f=f_0+(f-f_0)\) and using \(\int(f-f_0)d\Omega=0\) gives the exact decomposition
+\(\sigma=4\pi|f_0|^2+\int|f-f_0|^2d\Omega\).
+Equality to the s-wave term therefore needs control of the angularly nonconstant remainder. The next limit supplies that control in our small-potential class.</p>
+<div class="prop" id="low-energy"><strong>Theorem 16.8 — uniform low-energy limit under the contraction hypothesis.</strong> For a real radial bounded potential supported in \(B_a\), with \(\alpha\lt1\), the exact full amplitude has an angle-independent limit \(-a_s\), and
+\[\sup_{n,d}|f(n,d;k)+a_s|
+\le kM\left(\frac{2a}{1-\alpha}+\frac{M}{(1-\alpha)^2}\right),
+\qquad \sigma(k)\longrightarrow4\pi a_s^2.
+\tag{16.26}\]
+Here the <em>scattering length</em> \(a_s\), with units of length, is fixed by the zero-energy exterior solution \(\psi_0(r)=1-a_s/r\). For the spherical step,
+\[\frac{a_s}{a}=1-\frac{\tanh\sqrt g}{\sqrt g}\quad(g\gt0),\qquad
+\frac{a_s}{a}=1-\frac{\tan\sqrt{-g}}{\sqrt{-g}}\quad(g\lt0).
+\tag{16.27}\]
+The formulas in (16.27) extend as radial zero-energy formulas beyond \(|g|\lt2\), except at poles of the attractive formula; (16.26) is asserted only with \(\alpha\lt1\).</div>
+<div class="proof"><p>The operator \(K_0\) satisfies the same contraction bound as \(K_k\). Its incident function is one. The inequalities \(|e^{it}-1|\le|t|\) and \(|x|\le a\) give
+\(\|K_k-K_0\|\le kM\) and \(\|\phi_d-1\|_\infty\le ka\). Subtracting the two integral equations, or applying \((I-K_k)^{-1}\), gives</p>
+\[\|\psi_k-\psi_0\|_\infty
+\le\frac{ka}{1-\alpha}+\frac{kM}{(1-\alpha)^2}.
+\tag{16.28}\]
+<p>Uniqueness and rotation invariance make \(\psi_0\) radial. Its exterior zero-energy radial equation is \((r\psi_0)''=0\); the integral equation tends to one at infinity, so \(\psi_0=1-a_s/r\). Its far coefficient from (16.7) at zero is
+\(-a_s=-(4\pi)^{-1}\int U\psi_0\). In the amplitude difference, the outgoing exponential contributes at most \(k a M/(1-\alpha)\), and the field difference contributes \(M\|\psi_k-\psi_0\|_\infty\). Their sum is (16.26). Uniform convergence on a sphere of finite area implies convergence of the squared-modulus integral: \(\big||f|^2-a_s^2\big|\le|f+a_s|(|f|+|a_s|)\).</p>
+<p>For \(g\gt0\), the zero-energy interior regular function is \(v(r)=a\sinh(\sqrt g\,r/a)/\sqrt g\). Outside, \(u=r-a_s\), so matching its value-to-derivative ratio gives \(a-a_s=v(a)/v'(a)=a\tanh\sqrt g/\sqrt g\). For \(g\lt0\) replace the hyperbolic functions with sine and cosine. This proves (16.27), including the condition \(v'(a)\ne0\). At \(g=0\) its continuous limit is \(a_s=0\). ∎</p></div>
+<p>Expanding \(\sinh s=s+s^3/6+s^5/120+\cdots\) and \(\cosh s=1+s^2/2+s^4/24+\cdots\), division gives \(\tanh s/s=1-s^2/3+2s^4/15+O(s^6)\). Thus \(a_s/a=g/3-2g^2/15+O(g^3)\). The first Born prediction \(-ga/3\) is the leading term of the exact limiting amplitude, with a definite second-order correction. A small kinetic energy alone does not justify Born's approximation; the dimensionless integrated strength \(g\) still matters.</p>
+<p>The attractive step shows what the smallness assumption excludes. When \(\sqrt{-g}=(m+1/2)\pi\), with integer \(m\ge0\), the zero-energy regular solution has \(v'(a)=0\). Outside, its nonzero continuation is constant in \(u\), hence proportional to \(1/r\) in \(\psi\). Its squared norm diverges as \(\int_a^\infty dr\); it is a threshold resonance, not a normalized bound state. For small positive \(k\), \(\kappa=\sqrt{k^2-g/a^2}\) changes from its threshold value by \(O(k^2)\), so \(v'(a)=O(k^2)\), while \(v(a)\) has a nonzero limit. Substitution into (16.24) gives \(S_0\to-1\) and \(f_0=i/k+O(1)\). The isolated s-wave cross section then diverges like \(4\pi/k^2\). One cannot interchange the weak-coupling, low-energy and resonance limits.</p>
+<figure id="fig-low-energy"><img src="../figures/ch16-low-energy.svg" alt="Exact repulsive-step scattering length compared with its first Born linear approximation, and exact s-wave amplitude error compared with its proven bound."><figcaption>Left: exact repulsive-step scattering length \(a_s/a=1-\tanh\sqrt g/\sqrt g\), compared with \(g/3\). Right: the exact s-wave error \(|f_0-f_{0,\mathrm B}|/a\) at \(g=0.6\), with the uniform first Born bound \(D/a=|g|^2/[6(1-|g|/2)]\). Here \(f_{0,\mathrm B}\) is the angular average of (16.18), not its forward value. The bound applies to the average by integrating the pointwise bound. This comparison is a deterministic model calculation.</figcaption></figure>
+
+<h2 id="channels">16.10 Atomic channels, excitation thresholds and inference</h2>
+<p>An outgoing electron need not leave its target in the state in which it arrived. Let \(|b\rangle\), \(b=1,\ldots,N\), be an orthonormal finite set of target states with internal energies \(\epsilon_b\). The combined model state is a vector \(\Psi(x)=(\psi_1(x),\ldots,\psi_N(x))\) in \(L^2(\mathbb R^3)\otimes\mathbb C^N\). The internal labels are orthogonal alternatives, not positions. A detector that does not resolve the target sums their probabilities; it does not sum their amplitudes before squaring. This follows directly from the norm \(\|\Psi\|^2=\sum_b\int|\psi_b|^2\).</p>
+<p>Specify a Hermitian matrix potential \(V_{bc}(x)=\overline{V_{cb}(x)}\), bounded and supported in \(B_a\). The Hamiltonian acts as
+\((H\Psi)_b=-(\hbar^2/2\mu)\Delta\psi_b+\epsilon_b\psi_b+\sum_cV_{bc}\psi_c\).
+It is self-adjoint on the direct sum of the free domains: the real finite diagonal internal energy is bounded, and the bounded Hermitian potential has the adjoint argument of §16.2. This is a finite-channel model. Deriving its matrix elements from all electrons of a real atom, controlling omitted internal levels and continuum ionization states, and including electron exchange are additional physical approximations.</p>
+<p>At a fixed total energy \(E\ne\epsilon_b\), define an <em>open</em> channel by \(E\gt\epsilon_b\), with real \(k_b=\sqrt{2\mu(E-\epsilon_b)}/\hbar\). A <em>closed</em> channel has \(E\lt\epsilon_b\) and \(k_b=i\kappa_b\), \(\kappa_b=\sqrt{2\mu(\epsilon_b-E)}/\hbar\gt0\). The same branch choice that selected outgoing waves now selects exponential decay. For incidence in an open channel \(a\), direction \(d\), write \(\psi_{ba}\) for its component in channel \(b\), and \(U_{bc}=2\mu V_{bc}/\hbar^2\).</p>
+<div class="prop" id="finite-channels"><strong>Theorem 16.9 — finite-channel amplitudes and flux.</strong> Define
+\[\alpha_N=\max_b\sup_{x\in B_a}\frac1{4\pi}
+\int_{B_a}\frac{\sum_c|U_{bc}(y)|}{|x-y|}\,dy,\qquad
+M_b=\frac1{4\pi}\int_{B_a}\sum_c|U_{bc}(y)|dy.
+\tag{16.29}\]
+If \(\alpha_N\lt1\), the coupled source equations have a unique bounded interior solution:
+\[\psi_{ba}(x)=\delta_{ba}e^{ik_a d\cdot x}
+-\frac1{4\pi}\int\frac{e^{ik_b|x-y|}}{|x-y|}
+\sum_c U_{bc}(y)\psi_{ca}(y)dy.
+\tag{16.30}\]
+For open outgoing \(b\), its amplitude, first Born approximation and absolute error are
+\[f_{ba}(n,d;E)=-\frac1{4\pi}\int e^{-ik_bn\cdot y}
+\sum_cU_{bc}(y)\psi_{ca}(y)dy,
+\quad
+f_{ba,\mathrm B}=-\frac{\mu}{2\pi\hbar^2}
+\widetilde V_{ba}(k_bn-k_ad),
+\quad
+|f_{ba}-f_{ba,\mathrm B}|\le\frac{M_b\alpha_N}{1-\alpha_N}.
+\tag{16.31}\]
+The channel-resolved differential cross section is
+\[\frac{d\sigma_{ba}}{d\Omega}=\frac{k_b}{k_a}|f_{ba}|^2
+\quad(b\text{ open}),\qquad
+\sigma_a=\sum_{b\text{ open}}\frac{k_b}{k_a}\int|f_{ba}|^2d\Omega.
+\tag{16.32}\]
+Closed channels carry no asymptotic scattered flux, although their virtual coupling can change the open amplitudes.</div>
+<div class="proof"><p>Use the norm \(\|\Psi\|_\infty=\max_c\|\psi_c\|_\infty\) on the finite product space. Every kernel has \(|e^{ik_br}|\le1\), for open and closed channels alike. Its integral operator therefore has norm at most \(\alpha_N\). The geometric-series proof of Theorem 16.4 applies without changing any step: the incident vector has norm one, the omitted interior correction after its first term is at most \(\alpha_N/(1-\alpha_N)\), and integration against the \(b\)-th source gives (16.31). Applying each scalar Green identity verifies the differential equation. The expansion outside the support is outgoing in an open channel and exponentially decreasing in a closed one.</p>
+<p>For an open component \(f_{ba}e^{ik_br}/r\), the radial current is \((\hbar k_b/\mu)|f_{ba}|^2/r^2+O(r^{-3})\). The incident channel current is \(\hbar k_a/\mu\). Their ratio proves (16.32). Orthogonality of internal states eliminates cross terms between different \(b\); within the incident channel the subtracted-aperture argument of §16.6 still applies. For a closed channel the source expansion is \(e^{-\kappa_b r}F_b(n)/r+O(e^{-\kappa_b r}/r^2)\), where \(F_b\) is bounded on the angular sphere. Its derivative has a real leading radial factor, and its total flux tends to zero exponentially. ∎</p></div>
+<p>The weighting \(k_b/k_a\) is mandatory. An amplitude normalized to unit incident density has a different incident speed in each channel. One may instead define the flux-normalized amplitude \(\mathfrak f_{ba}=\sqrt{k_b/k_a}\,f_{ba}\) for open channels, so that \(d\sigma_{ba}/d\Omega=|\mathfrak f_{ba}|^2\). This change is a convention, with its square roots stated explicitly. It is not a unitary change among the density-normalized channel coefficients at unequal speeds.</p>
+<div class="prop" id="channel-optical"><strong>Proposition 16.10 — multichannel conservation and time-reversal reciprocity.</strong> Under Theorem 16.9 with Hermitian \(U\),
+\[\operatorname{Im}f_{aa}(d,d;E)=\frac1{4\pi}
+\sum_{b\text{ open}}k_b\int|f_{ba}(n,d;E)|^2d\Omega
+=\frac{k_a\sigma_a}{4\pi}.
+\tag{16.33}\]
+If \(U\) is real symmetric, then, for open \(a,b\),
+\[f_{ba}(n,d;E)=f_{ab}(-d,-n;E),\qquad
+k_a^2\frac{d\sigma_{ba}(n,d)}{d\Omega}
+=k_b^2\frac{d\sigma_{ab}(-d,-n)}{d\Omega}.
+\tag{16.34}\]
+The reverse experiment reverses both momenta and interchanges the internal states. Complex Hermitian matrix potentials alone do not establish this spinless time-reversal relation.</div>
+<div class="proof"><p>Put \(q_b=\sum_cU_{bc}\psi_{ca}\). The quadratic expression \(\sum_b\int\overline{\psi_{ba}}q_b\) is real because \(U=U^\dagger\). The incident term is \(\int e^{-ik_a d\cdot x}q_a=-4\pi f_{aa}(d,d)\). The remaining sum is \(\sum_b\int\overline{G_bq_b}q_b\). For open \(b\), the computation (16.20)–(16.21) gives imaginary part \(k_b\int|f_{ba}|^2\). For closed \(b\), the kernel \(-e^{-\kappa_b|x-y|}/(4\pi|x-y|)\) is real symmetric, so its quadratic form is real: complex conjugation followed by interchanging \(x,y\) leaves it unchanged. Taking imaginary parts and dividing by \(4\pi\) proves (16.33).</p>
+<p>For reciprocity, expand (16.30) by the convergent geometric series. The amplitude of order \(m\) is an integral over \(m\) interaction positions and a sum over \(m-1\) intermediate internal labels. Its integrand is a chain
+\(e^{-ik_bn\cdot x_m}U_{bc_{m-1}}(x_m)G_{c_{m-1}}(x_m-x_{m-1})\cdots U_{c_1a}(x_1)e^{ik_ad\cdot x_1}\),
+with the common factor \(-1/(4\pi)\). For \(m=1\) the chain has only \(U_{ba}\). Reverse the order of positions and intermediate labels. The scalar kernels satisfy \(G_c(x-y)=G_c(y-x)\), and \(U_{bc}=U_{cb}\). The chain then is the one for incidence in \(b\) with direction \(-n\), and observation in \(a\) with direction \(-d\). All integrations are absolutely finite at each order; their integrated amplitudes are bounded by \(M_b\alpha_N^{m-1}\), so summing preserves the equality. Squaring and using (16.32) gives the second relation in (16.34). ∎</p></div>
+<p>An excitation threshold is a kinematic statement before it is a scattering calculation. For \(\epsilon_b\gt\epsilon_a\), the incident kinetic energy must exceed \(\epsilon_b-\epsilon_a\). As \(E\downarrow\epsilon_b\) from above, \(k_b\downarrow0\). The finite-channel kernel and amplitude remain continuous in this limit under the same uniform \(\alpha_N\lt1\) bound. To see this, for two upper-half-plane wave numbers use
+\(e^{izr}-e^{iwr}=i(z-w)r\int_0^1 e^{i(w+t(z-w))r}dt\), whose modulus is at most \(|z-w|r\). This bounds the operator difference by a constant times \(\max_c|k_c(E)-k_c(E')|\); subtracting the two contraction equations then bounds the field difference. Dominated convergence controls each amplitude. If \(k_a\) stays positive, (16.32) consequently vanishes as \(O(k_b)\). It has a nonzero linear coefficient precisely when the limiting transition amplitude has nonzero squared angular integral. A selection rule can make that coefficient zero; a threshold resonance outside the contraction regime can invalidate the bounded-amplitude conclusion.</p>
+<p>In Born's longer 1926 paper, §7 carries the same physical distinction between channels and their different outgoing wavelengths. Sections 8–9 discuss scattering observations and thresholds, including reported communications about Dymond's measurements. Such reports are not a reconstruction of the detector calibration or a quantitative error analysis of those data. <a href="#ref-born-b">[Born 1926b, accessed translation §§7–9]</a> For an actual thin target the expected count in an energy-angle bin is
+\(\mathbb E N_b=\mathcal F\nu_T\int_{\rm bin}\varepsilon_b(n)(k_b/k_a)|f_{ba}(n)|^2d\Omega+B_b\),
+where \(\mathcal F\) is the number of incident projectiles, \(\nu_T\) the areal target density, \(\varepsilon_b\) the efficiency, and \(B_b\) the expected background. An instrumental energy-response function must be folded into this expression if levels are unresolved. Inferring a cross section requires those inputs and a counting model; a formal amplitude alone is not an empirical confirmation.</p>
+
+<p>If the target initially occupies an excited state and \(\epsilon_b\lt\epsilon_a\), it can instead give energy to the projectile:
+\(k_b^2=k_a^2+2\mu(\epsilon_a-\epsilon_b)/\hbar^2\).
+This is a de-excitation, historically a collision of the second kind. Its outgoing kinetic energy exceeds the incoming kinetic energy by the target's lost internal energy, with total energy conserved. Equation (16.32) still uses \(k_b/k_a\); that factor can exceed one without being a probability greater than one, because a cross section is an area per solid angle. Born's pp. 822–823 classify these alternatives explicitly.</p>
+<h3 id="born-dipole-model">Born's restricted dipole calculation and its boundary</h3>
+<p>Pages 823–825 add a preliminary dipole model, which Born explicitly treats as provisional. Let \(D_{ba}\) be the dipole-coupling vector, with units energy times length squared, so the model potential energy outside an excluded core \(R\ge r_0\) is \(D_{ba}\cdot\widehat R/R^2\). In SI units \(D_{ba}=e_pP_{ba}/(4\pi\varepsilon_0)\), where \(P_{ba}\) is the electric transition dipole and \(e_p\) the projectile charge. Its scaled plane-wave source is
+\(Q_{ba}(R)=2\mu(D_{ba}\cdot\widehat R)e^{ik_ad\cdot R}/(\hbar^2R^2)\).
+In the original paper's far-zone Fourier reduction, equation (13), p. 819, is applied as the following ray functional after conjugating its positive-time convention to ours:</p>
+\[\mathcal C_{ba}(n)=\frac1{4\pi^2 i k_b}
+\int_{r_0}^\infty R\,[Q_{ba}(Rn)e^{-ik_bR}-Q_{ba}(-Rn)e^{ik_bR}]dR.
+\]
+<p>This is a historical approximation adopted for the following calculation, not the exact three-dimensional amplitude (16.31). Indeed the two source terms are opposite dipoles. Their subtraction produces twice a cosine, giving
+\[\mathcal C_{ba}(n)=-\frac{i\mu}{\pi^2k_b\hbar^2}(D_{ba}\cdot n)\,\mathcal A(z),\qquad
+z=k_ad\cdot n-k_b,\qquad
+\mathcal A(z)=\int_{r_0}^\infty\frac{\cos(zR)}R\,dR.
+\]
+<p>For \(z\ne0\), the substitution \(t=|z|R\) gives
+\(\mathcal A(z)=-\operatorname{Ci}(|z|r_0)\), defining the real cosine integral here by
+\(\operatorname{Ci}(x)=-\int_x^\infty\cos t\,dt/t\), \(x\gt0\).
+The improper integral converges: integration by parts bounds its tail after \(T\) by \(2/T\). Near zero, splitting at one gives
+\(\mathcal A(z)=-\log(|z|r_0)+C_0+O((zr_0)^2)\), where
+\(C_0=\int_0^1(\cos t-1)dt/t+\int_1^\infty\cos t\,dt/t\).
+Both integrals exist, and the error is bounded by \((zr_0)^2/4\), using \(|1-\cos t|\le t^2/2\). At \(z=0\) the unregularized ray integral diverges.</p>
+<p>Born's coefficient convention assigns the angular weight
+\(\Phi_{ba}=\pi^4 k_b^2|\mathcal C_{ba}|^2=\mu^2|D_{ba}\cdot n|^2|\mathcal A|^2/\hbar^4\).
+This is a dimensionless weight in that continuous-wave convention, not a length-squared cross section with the plane-beam normalization of (16.32). For a uniformly rotated fixed dipole, the average is obtained by
+\(\langle\overline D_iD_j\rangle=|D|^2\delta_{ij}/3\), since off-diagonal angular integrals vanish by reflection and the three diagonal integrals sum to \(|D|^2\). Thus the averaged squared projection is \(|D|^2/3\). The squared dipole is also the matrix-element input to optical transition calculations, but their spontaneous and induced rates contain their own frequency and field factors; they are not equal to this collision weight.</p>
+<p>The excluded core, the replacement of a three-dimensional Fourier integral by rays, and the divergent set \(k_ad\cdot n=k_b\) prevent promoting this calculation to a controlled atomic cross section. The exact hydrogen form factors in §16.13 avoid that ray replacement. Born's own p. 824 footnote says that omitting the center prevents access to the slow-electron Ramsauer problem. Page 825 notes that diagonal dipoles can vanish, so elastic scattering then requires higher multipoles or a different approximation. These are limitations of the historical model, not gaps silently filled by the compact-potential theorem.</p>
+
+<h2 id="coulomb">16.11 Why Coulomb scattering requires different asymptotics</h2>
+<p>The unscreened potential \(V(r)=C/r\), with \(C\) of dimension energy times length, is neither bounded nor of finite range. More decisively, it changes the radial phase at arbitrarily large distances. Replacing it by a cutoff potential and then sending the cutoff to infinity does not produce the free outgoing boundary condition of Definition 16.1. We first exhibit the failure in the first Born transform, and then prove its logarithmic phase mechanism in one exact radial channel.</p>
+<p>Take the exponentially screened potential \(V_R(r)=Ce^{-r/R}/r\), \(R\gt0\). This is Wentzel's screened example in equation (10), p. 592; his pp. 592–593 evaluate its first-order scattering and recover the Rutherford expression outside a small forward region. <a href="#ref-wentzel">[Wentzel, pp. 592–593]</a> Although its point singularity excludes the bounded-potential hypothesis as stated, its first Born integral is absolutely defined. Equation (16.17) gives
+\(f_{\mathrm B,R}(q)=-(2\mu C/\hbar^2q)\int_0^\infty e^{-r/R}\sin(qr)dr\).
+Since \(\int_0^\infty e^{(-R^{-1}+iq)r}dr=(R^{-1}-iq)^{-1}\), taking the imaginary part yields</p>
+\[f_{\mathrm B,R}(q)=-\frac{2\mu C}{\hbar^2(q^2+R^{-2})},\qquad
+\alpha_R:=\sup_x\frac1{4\pi}\int\frac{|2\mu V_R(y)/\hbar^2|}{|x-y|}dy
+=\frac{2\mu|C|R}{\hbar^2}.
+\tag{16.35}\]
+<p>For the last equality, the angular average of \(1/|x-rn|\) is \(1/\max(|x|,r)\). For \(s=|x|\gt0\), integrate in \(t=\cos\theta\):
+\((1/2)\int_{-1}^1(s^2+r^2-2srt)^{-1/2}dt=[(s+r)-|s-r|]/(2sr)=1/\max(s,r)\).
+It is at most \(1/r\); its supremum is attained at \(x=0\). The remaining radial integral is \((2\mu|C|/\hbar^2)\int_0^\infty e^{-r/R}dr\), proving (16.35). This diagnostic bound diverges with \(R\). It supplies no uniform control as the screening is removed.</p>
+<p>At any fixed \(\theta\ne0\), putting \(q=2k\sin(\theta/2)\) and \(E_{\rm kin}=\hbar^2k^2/(2\mu)\) gives the algebraic limit
+\(|f_{\mathrm B,R}|^2\to C^2/[16E_{\rm kin}^2\sin^4(\theta/2)]\).
+It equals the classical Rutherford formula derived in <a href="ch05.html#rutherford-law">§5.7</a>. This equality of formulas is not an error-controlled derivation of unscreened quantum Coulomb scattering from Theorem 16.4. The angular integral diverges at forward scattering, since \(d\Omega\sim2\pi\theta d\theta\) while the formula grows as \(\theta^{-4}\). The limit is nonuniform both in angle and in the interaction norm.</p>
+<div class="prop" id="coulomb-phase"><strong>Theorem 16.11 — a fixed-s-wave sharp-screening limit.</strong> Fix \(k\gt0\), real \(\eta=\mu C/(\hbar^2k)\), and the regular radial solution for \(U(r)=2k\eta/r\). In \(\rho=kr\) its equation is
+\[u''(\rho)+\left(1-\frac{2\eta}{\rho}\right)u(\rho)=0,\qquad
+u(0)=0,\quad u'(0)=1.
+\tag{16.36}\]
+Primes in (16.36)–(16.40) mean differentiation in \(\rho\). There exist real \(A\gt0\), \(\sigma_0\) defined modulo \(2\pi\), for which
+\[u(\rho)=A\sin\bigl(\rho-\eta\log(2\rho)+\sigma_0\bigr)+O(\rho^{-1}),\quad
+u'(\rho)=A(1-\eta/\rho)\cos\bigl(\rho-\eta\log(2\rho)+\sigma_0\bigr)+O(\rho^{-1}).
+\tag{16.37}\]
+Set the potential to zero at \(r=R\), with its interior regular solution unchanged. Its free exterior radial scattering coefficient is
+\[S_{0,R}=e^{-2ikR}\frac{u'(kR)+iu(kR)}{u'(kR)-iu(kR)}
+=e^{2i[\sigma_0-\eta\log(2kR)]}+O((kR)^{-1}).
+\tag{16.38}\]
+Consequently \(e^{2i\eta\log(2kR)}S_{0,R}\to e^{2i\sigma_0}\). This is a fixed-energy, fixed-s-wave theorem for a sharp cutoff. It is neither a full angular Coulomb-amplitude formula nor a statement uniform in angular momentum, energy, or screening profile.</div>
+<div class="proof"><p>First construct the regular solution at the singular endpoint. Its integral equation is
+\(u(\rho)=\rho-\int_0^\rho(\rho-s)(1-2\eta/s)u(s)ds\).
+Use the Banach space of continuous functions with \(u(0)=0\) and finite \(\sup_{0\lt\rho\le h}|u(\rho)|/\rho\). The integral operator has norm at most
+\[\sup_{\rho\le h}\frac1\rho\int_0^\rho(\rho-s)(s+2|\eta|)ds
+\le h^2/6+|\eta|h.
+\tag{16.39}\]
+<p>Choose \(h\) making this less than one. The contraction solution has \(u(\rho)=\rho+O(\rho^2)\) and, by differentiating its integral equation, \(u'(\rho)=1+O(\rho)\). It solves (16.36) for \(\rho\gt0\), is real, and extends uniquely through every positive finite interval by the ordinary integral-equation construction for a continuous coefficient. For completeness, on a short interval a first-order system \(Y'=B(\rho)Y\) has Picard terms bounded by \(\|Y_0\|(Lh)^m/m!\) when \(\|B\|\le L\); their uniformly convergent series gives existence and the same estimate for the difference gives uniqueness. Repeating over finitely many intervals proves the required extension. No nonzero solution can have both value and derivative zero.</p>
+<p>At infinity define \(\vartheta(\rho)=\rho-\eta\log(2\rho)\), \(w_\pm=e^{\pm i\vartheta}\). Direct differentiation gives
+\[w_\pm''+(1-2\eta/\rho)w_\pm
+=\frac{-\eta^2\pm i\eta}{\rho^2}w_\pm.
+\tag{16.40}\]
+<p>Thus the logarithmic phase has reduced the residual to an integrable \(O(\rho^{-2})\) term. This is the step that free waves \(e^{\pm i\rho}\) fail: their residual is \(-2\eta e^{\pm i\rho}/\rho\), whose absolute integral diverges.</p>
+<p>Here are the estimates turning the residual into an exact asymptotic basis. Put
+\(Y=(u,u')^{\mathsf T}\), \(B_0=\left(\begin{smallmatrix}0&amp;1\\-(1-2\eta/\rho)&amp;0\end{smallmatrix}\right)\), and let \(W\) have columns \((w_+,w_+')^{\mathsf T}\), \((w_-,w_-')^{\mathsf T}\). For \(\rho\ge\rho_0\gt2|\eta|+1\), its determinant is \(-2i(1-\eta/\rho)\), bounded away from zero. The entries of \(W\) and \(W^{-1}\) are bounded there: \(|w_\pm|=1\), \(|w_\pm'|\le1+|\eta|/\rho\), and the inverse is the two-by-two cofactor formula divided by that determinant. Writing \(Y=Wz\) gives
+\(z'=Bz\), where \(B=W^{-1}(B_0W-W')\). By (16.40), \(\|B(\rho)\|\le C_\eta/\rho^2\) for a finite constant depending on \(\eta,\rho_0\).</p>
+<p>Increase \(\rho_0\) so that \(\int_{\rho_0}^\infty\|B(s)\|ds&lt;1/2\). For either coordinate vector \(e_\pm\), the terminal integral equation
+\(z_\pm(\rho)=e_\pm-\int_\rho^\infty B(s)z_\pm(s)ds\)
+is a contraction on bounded continuous vector functions. It has \(\|z_\pm\|_\infty\le2\), and
+\(\|z_\pm(\rho)-e_\pm\|\le2C_\eta/\rho\).
+Differentiation recovers the exact system. Therefore its exact scalar solutions satisfy \(u_\pm=w_\pm+O(\rho^{-1})\), \(u_\pm'=w_\pm'+O(\rho^{-1})\). Real coefficients and uniqueness give \(u_-=\overline{u_+}\). Their Wronskian is constant, since its derivative vanishes by (16.36), and its asymptotic value is \(-2i\); hence they are a basis.</p>
+<p>The real regular solution is \(c u_++\overline c u_-\). Its coefficient \(c\) is nonzero, for otherwise the solution would be zero. Choose \(A=2|c|\) and a real \(\sigma_0\) with \(c=Ae^{i\sigma_0}/(2i)\). This proves (16.37), including the differentiated error estimate. At \(\rho=kR\), the numerator \(u'+iu\) is \(Ae^{i(\vartheta+\sigma_0)}+O(\rho^{-1})\); its denominator is \(Ae^{-i(\vartheta+\sigma_0)}+O(\rho^{-1})\). For sufficiently large \(\rho\) the denominator has modulus at least \(A/2\), so division preserves the \(O(\rho^{-1})\) error. Matching to free exterior waves as in (16.24) proves (16.38). ∎</p></div>
+<p>For \(\eta\ne0\), the bare coefficient has no limit. Choose radii whose logarithms make \(2\eta\log(2kR)\) differ by even and odd multiples of \(\pi\); both sequences tend to infinity and their leading phases differ by a minus sign. The rephased coefficient does converge. The additive constant inside the logarithm is a convention: replacing \(\log(2\rho)\) by \(\log\rho\) shifts \(\sigma_0\) by \(-\eta\log2\) while leaving the physical solution unchanged. Different screening profiles can supply different finite phase conventions. The theorem fixes one profile and does not assert their equivalence.</p>
+<p>The exact three-dimensional Coulomb amplitude, its forward distribution, and a complete long-range scattering-operator construction require additional work. They are explicit further obligations, not consequences silently assigned to the small finite-range theorem. What has been proved is already enough to diagnose the common error: one cannot apply a finite-range outgoing boundary condition uniformly while removing Coulomb screening.</p>
+
+<h2 id="one-dimensional">16.12 Born's one-dimensional argument: ordered iteration and two outcomes</h2>
+<p>Born's longer paper did more than write the three-dimensional leading approximation. Its §§3–4 first constructed one-dimensional asymptotic waves, then balanced their intensities. This part of the argument has a stronger convergence mechanism than the three-dimensional Neumann series. Ordering the integration variables supplies a factorial. The following reconstruction states its assumptions explicitly and avoids differentiating an insufficiently regular potential arbitrarily many times. <a href="#ref-born-b">[Born 1926b, accessed translation pp. 6–10]</a></p>
+<div class="prop" id="one-dimensional-jost"><strong>Proposition 16.12 — an ordered integral construction.</strong> Let \(U:\mathbb R\to\mathbb R\) be continuous, bounded and compactly supported, and \(k\gt0\). There is a unique solution \(v_+\) of \(v_+''+k^2v_+=Uv_+\) equal to \(e^{ikx}\) to the right of the support. It has the convergent series
+\[v_+(x)=\sum_{m=0}^\infty v_m(x),\quad v_0=e^{ikx},\quad
+v_m(x)=\frac1k\int_x^\infty\sin k(y-x)\,U(y)v_{m-1}(y)dy.
+\tag{16.41}\]
+With \(B(x)=k^{-1}\int_x^\infty|U(y)|dy\), the terms satisfy
+\[|v_m(x)|\le\frac{B(x)^m}{m!},\qquad
+|v_m'(x)|\le k\frac{B(x)^m}{m!}\quad(m\ge1).
+\tag{16.42}\]
+If \(v_+=Ae^{ikx}+Be^{-ikx}\) to the left of the support (the coefficient \(B\) here is a constant, distinct from the function \(B(x)\)), then
+\[|A|^2-|B|^2=1,\qquad
+r=B/A,\quad t=1/A,\qquad |r|^2+|t|^2=1.
+\tag{16.43}\]
+These are unit-left-incidence reflection and transmission amplitudes in equal asymptotic potentials.</div>
+<div class="proof"><p>The bound holds for \(m=0\). If it holds for \(m-1\), then</p>
+\[|v_m(x)|\le\int_x^\infty\frac{|U(y)|}{k}
+\frac{B(y)^{m-1}}{(m-1)!}dy=\frac{B(x)^m}{m!}.
+\tag{16.44}\]
+<p>The equality follows because \(B'(y)=-|U(y)|/k\) and \(B(\infty)=0\). The zero lower-end sine makes
+\(v_m'(x)=-\int_x^\infty\cos k(y-x)U(y)v_{m-1}(y)dy\).
+The same integral bounds it by \(kB(x)^m/m!\). Both series converge uniformly on the real line, since \(B(x)\le\|U\|_1/k\). Differentiating the first-derivative equation once gives \(v_m''=Uv_{m-1}-k^2v_m\); its series also converges uniformly because \(U\) is bounded. Therefore \(v_+\in C^2\) and satisfies the ODE and terminal conditions. Higher differentiability would require additional regularity of \(U\). Uniqueness follows by propagating the terminal value and derivative through the ordinary integral equation, as in the proof of Theorem 16.11.</p>
+<p>To the left of the support the ODE is free, and expanding the sine in (16.41) identifies its two coefficients explicitly:
+\(A=1-(2ik)^{-1}\int e^{-iky}U(y)v_+(y)dy\),
+\(B=(2ik)^{-1}\int e^{iky}U(y)v_+(y)dy\).
+The Wronskian current \(J=\operatorname{Im}(\overline{v_+}v_+')\) is constant: its derivative is \(\operatorname{Im}(|v_+'|^2+(U-k^2)|v_+|^2)=0\). On the right it equals \(k\). On the left the two diagonal terms give \(k(|A|^2-|B|^2)\), while the cross terms in \(\overline v_+v_+'\) are real and do not contribute. Thus \(|A|^2-|B|^2=1\), so \(A\ne0\). Dividing \(v_+\) by \(A\) leaves incident amplitude one on the left and gives (16.43). ∎</p></div>
+<p>For a noncompact potential the same ordered construction on a right-hand half-line works when \(\int_x^\infty|U|\) is finite. Under Born's displayed tail bound \(|U(y)|\le K/y^2\) for positive large \(y\), (16.42) reduces to \((K/(kx))^m/m!\). Extending through a finite interval still requires local regularity; controlling the left asymptote requires the corresponding left-tail hypothesis. A Coulomb tail fails this integrability test. Born's one-dimensional factorial estimate therefore does not establish convergence of the unordered three-dimensional iteration at arbitrary coupling.</p>
+<p>Born's §4 also used an auxiliary real monochromatic wave equation to balance intensities. With fixed energy \(E\), let \(\omega=E/\hbar\) and \(c(x)^{-2}=2\mu(E-V(x))/E^2\). Then \(\varphi_{xx}-c(x)^{-2}\varphi_{tt}=0\), for \(\varphi(x,t)=\operatorname{Re}(v(x)e^{-i\omega t})\), is equivalent to the stationary Schrödinger equation. Multiplying the auxiliary equation by \(\varphi_t\) and using the product rule gives</p>
+\[\partial_t\left[\tfrac12\varphi_x^2+\tfrac1{2c(x)^2}\varphi_t^2\right]
++\partial_x(-\varphi_t\varphi_x)=0.
+\tag{16.45}\]
+<p>For a free traveling wave of amplitude \(A\), the time average of its auxiliary flux is \(\omega k|A|^2/2\), since the average of \(\sin^2\omega t\) is \(1/2\). Opposite directions carry opposite signs; equal incoming and outgoing free energies cancel the common factor and reproduce (16.43). This explains the intensity balance in the original presentation. The auxiliary equation depends on the selected energy, and its density need not be positive where \(V\gt E\). It is not the general time-dependent Schrödinger equation or a derivation of its probability interpretation. Equation (16.14) supplies the modern probability-current reconstruction, conditional on the probability postulate.</p>
+
+<h2 id="hydrogen">16.13 The Göttingen follow-up: hydrogen screening and excitation</h2>
+<p>A further original paper supplies a more demanding test than a prescribed step potential. Born calculated scattering from atomic hydrogen, including excitation from its ground state into the four spatial states with principal quantum number two. The article appears in the volume designated 1926, but its first page states that it was presented on 14 January 1927. Its final page also states that measurements on atomic hydrogen were unavailable for testing the calculation. These two documentary facts prevent treating the paper as a June 1926 experimental validation. <a href="#ref-born-gottingen">[Born, pp. 146, 160]</a></p>
+<p>Use a fixed proton and one bound electron of mass \(m_t\), with target differential expression
+\(H_t=-\hbar^2\Delta/(2m_t)-D/r\), \(D=e^2/(4\pi\varepsilon_0)\gt0\). Define the atomic length \(b=\hbar^2/(m_tD)\). The projectile has relative mass \(\mu\) and signed nucleus coupling \(C=ZD\). We retain distinguishable-particle electrostatics and omit exchange, recoil corrections to the bound orbitals, spin, radiation and ionization. The interaction energy is
+\(W(R,r)=C(1/|R|-1/|R-r|)\), where \(R\) is the projectile coordinate and \(r\) the bound-electron coordinate. These idealizations are essential for comparing the resulting formula with electron–hydrogen data.</p>
+<p>Here are the particular target functions needed, built explicitly so no unrepaired general hydrogen spectral theorem is assumed:</p>
+\[\phi_s(r)=\frac{e^{-r/b}}{\sqrt{\pi b^3}},\qquad
+\phi_{2s}(r)=\frac{(2-r/b)e^{-r/(2b)}}{4\sqrt{2\pi b^3}},\qquad
+\phi_{p_j}(r)=\frac{r_j e^{-r/(2b)}}{4\sqrt{2\pi b^5}},\quad j=1,2,3.
+\tag{16.46}\]
+<p>The three Cartesian \(p\) states form a real basis for this degenerate triplet. They need not coincide with eigenstates of a chosen component of angular momentum. Born's real \(2s\) orbital has the opposite overall sign to the convention in (16.46); this sign changes its transition amplitude but not its probability.</p>
+<div class="proof"><p>Normalization follows from \(\int_0^\infty r^m e^{-\lambda r}dr=m!/\lambda^{m+1}\). To prove that identity, start with \(\int e^{-\lambda r}dr=1/\lambda\); integration by parts gives \(I_m=mI_{m-1}/\lambda\), with zero boundary terms for \(\lambda\gt0\). The ground-state norm is \((4/b^3)2!/(2/b)^3=1\). With \(t=r/b\), the \(2s\) norm is
+\((1/8)\int t^2(2-t)^2e^{-t}dt=(8-24+24)/8=1\).
+Rotational symmetry gives \(\int n_j^2d\Omega=4\pi/3\), since the three equal integrals sum to \(4\pi\). The \(p_j\) norm is therefore \((32\pi b^5)^{-1}(4\pi/3)4!b^5=1\). Distinct Cartesian states are orthogonal by parity. Their overlaps with the radial states vanish by the same parity. The remaining radial overlap is proportional to \(2(2!)/(3/2)^3-3!/(3/2)^4=0\). Thus all five states are orthonormal.</p>
+<p>The radial identity \(\Delta f=f''+2f'/r\) gives
+\(\Delta e^{-r/b}=(b^{-2}-2/(br))e^{-r/b}\).
+For \(g=(2-r/b)e^{-r/(2b)}\), its two derivatives give
+\(\Delta g=(1/(4b^2)-2/(br))g\).
+Finally \(\Delta(r_jh)=r_j(h''+4h'/r)\); with \(h=e^{-r/(2b)}\) this is
+\((1/(4b^2)-2/(br))r_jh\).
+Inserting \(D=\hbar^2/(m_tb)\) cancels each \(1/r\) term in \(H_t\phi\). The eigenvalues are \(\epsilon_s=-\hbar^2/(2m_tb^2)\) and \(\epsilon_2=-\hbar^2/(8m_tb^2)\). The equalities hold distributionally at the origin as well: the functions and their radial derivatives are bounded, and the small-sphere surface terms vanish as its area. All displayed functions and their Laplacians belong to \(L^2\), so they lie in the free domain used here. This verifies these five eigenpairs, without proving they exhaust the target spectrum. ∎</p></div>
+<p>Projecting the interaction onto the target states gives
+\(V_{bs}(R)=C\delta_{bs}/R-C\int\overline{\phi_b(r)}\phi_s(r)/|R-r|\,dr\).
+For a radial density \(\rho(r)\), the angular identity proved below (16.35) yields
+\(\int\rho(r)/|R-r|dr=4\pi[R^{-1}\int_0^Rr^2\rho(r)dr+\int_R^\infty r\rho(r)dr]\).
+Inserting \(\rho=e^{-2r/b}/(\pi b^3)\) and using the integration-by-parts recurrence above gives</p>
+\[V_{ss}(R)=C e^{-2R/b}\left(\frac1R+\frac1b\right).
+\tag{16.47}\]
+<p>For example, the two required tails are
+\(\int_R^\infty re^{-\lambda r}dr=e^{-\lambda R}(R/\lambda+1/\lambda^2)\) and
+\(\int_R^\infty r^2e^{-\lambda r}dr=e^{-\lambda R}(R^2/\lambda+2R/\lambda^2+2/\lambda^3)\).
+Write the interior integral as its full value minus its tail, put \(\lambda=2/b\), and the unscreened \(C/R\) term cancels. This is neutral-atom screening obtained from the charge distribution. It is not the arbitrary exponential cutoff used for a bare Coulomb center in §16.11.</p>
+<div class="prop" id="hydrogen-form-factors"><strong>Proposition 16.13 — exact target integrals and their first Born use.</strong> Define the dimensionless transfer vector \(x=bq\), \(c=9/4\), and form factors
+\(F_{bs}(q)=\int e^{-iq\cdot r}\overline{\phi_b(r)}\phi_s(r)dr\).
+The exact integrals of (16.46) are
+\[F_{ss}=\frac1{(1+|x|^2/4)^2},\qquad
+F_{2s,s}=\frac{4\sqrt2\,|x|^2}{(|x|^2+c)^3},\qquad
+F_{p_j,s}=-\frac{6\sqrt2\,i x_j}{(|x|^2+c)^3}.
+\tag{16.48}\]
+For \(q\ne0\), the electrostatic first Born expressions are
+\[\widetilde V_{bs}(q)=\frac{4\pi C}{q^2}(\delta_{bs}-F_{bs}(q)),\qquad
+f_{bs,\mathrm B}=-\frac{2\mu C}{\hbar^2q^2}(\delta_{bs}-F_{bs}(q)),
+\quad q=k_bn-k_sd.
+\tag{16.49}\]
+The form-factor identities are exact. Their use as physical scattering amplitudes is a first-order approximation without a remainder proved here for this singular, noncompact atomic interaction.</div>
+<div class="proof"><p>First compute the auxiliary transform
+\(J_\lambda(q)=\int e^{-\lambda r}e^{-iq\cdot r}dr\).
+The radial transform reduces it to \((4\pi/q)\int_0^\infty re^{-\lambda r}\sin(qr)dr\). Differentiate the convergent integral \(\int e^{-\lambda r}\sin(qr)dr=q/(\lambda^2+q^2)\) in \(\lambda\); domination by \(re^{-\lambda r}\) justifies the derivative. Hence
+\(J_\lambda=8\pi\lambda/(\lambda^2+q^2)^2\).
+With \(\lambda=2/b\), division by \(\pi b^3\) gives \(F_{ss}\).</p>
+<p>For the \(2s\) transition set \(\lambda=3/(2b)\). Its product normalization is \(N=1/(4\sqrt2\pi b^3)\), and
+\[F_{2s,s}=N(2J_\lambda+b^{-1}\partial_\lambda J_\lambda),\qquad
+\partial_\lambda J_\lambda=\frac{8\pi(q^2-3\lambda^2)}{(\lambda^2+q^2)^3}.
+\tag{16.50}\]
+<p>The combined numerator is
+\(8\pi[2\lambda(\lambda^2+q^2)+(q^2-3\lambda^2)/b]\).
+Its constant term \(\lambda^2(2\lambda-3/b)\) vanishes, and its \(q^2\) coefficient is \(4/b\). Thus
+\(F_{2s,s}=4\sqrt2 q^2/[b^4(\lambda^2+q^2)^3]\), the second formula in (16.48). For the \(p_j\) state, differentiating in \(q_j\) gives
+\(F_{p_j,s}=i(4\sqrt2\pi b^4)^{-1}\partial_{q_j}J_\lambda\).
+Since \(\partial_{q_j}J_\lambda=-32\pi\lambda q_j/(\lambda^2+q^2)^3\), the last formula follows. Polynomial factors times an exponential dominate every differentiated integral used here.</p>
+<p>To specify the Coulomb transform, first replace \(1/R\) and each translated \(1/|R-r|\) with the same exponentially regulated kernel \(e^{-\varepsilon R}/R\). Its transform is \(4\pi/(q^2+\varepsilon^2)\), by the integral in (16.35). Translation by \(r\) multiplies it by \(e^{-iq\cdot r}\). At finite \(\varepsilon\), absolute integrability and Fubini justify integrating the target density first or last. Orthonormality supplies \(\delta_{bs}\). Taking \(\varepsilon\downarrow0\) at \(q\ne0\) proves the regulated-transform identity (16.49). It does not assert an absolutely convergent unregulated transform at every \(q\). ∎</p></div>
+<p>Put \(\gamma=\mu Cb/\hbar^2\), \(K=bk_s\), and \(L=bk_2\). All four excited states have the energy gap
+\(\Delta=3\hbar^2/(8m_tb^2)\), so
+\(K^2-L^2=d_*=3\mu/(4m_t)\). For an incident ground-state target, excitation opens at \(K=\sqrt{d_*}\). Summing the four orthogonal final states, rather than their amplitudes, gives
+\[|f_{ss,\mathrm B}|^2=\frac{\gamma^2b^2}{4}\left(\frac1y+\frac1{y^2}\right)^2,
+\quad y=1+K^2\sin^2(\theta/2),
+\qquad
+\sum_{b\in n=2}|f_{bs,\mathrm B}|^2
+=\frac{128\gamma^2b^2}{s(s+c)^5},
+\quad s=K^2+L^2-2KL\cos\theta.
+\tag{16.51}\]
+<p>For the second equality, (16.48) gives
+\(|F_{2s,s}|^2+\sum_j|F_{p_j,s}|^2=(32s^2+72s)/(s+c)^6=32s/(s+c)^5\).
+Multiplication by \(4\gamma^2b^2/s^2\) proves it. The sum over the triplet depends on \(\sum_jx_j^2=s\), and is therefore independent of which orthonormal Cartesian basis was chosen. The physical first Born differential cross section includes the additional factor \(L/K\) for excitation. For elastic scattering \(L=K\), so that factor is one.</p>
+<div class="prop" id="hydrogen-total"><strong>Proposition 16.14 — integrated hydrogen Born cross sections and limits.</strong> Within the first-order atomic model just defined, let \(Y=1+K^2\). Then
+\[\sigma_{\mathrm{el,B}}=
+\frac{\pi\gamma^2b^2}{K^2}
+\left(\frac73-\frac1Y-\frac1{Y^2}-\frac1{3Y^3}\right).
+\tag{16.52}\]
+For excitation \(K\gt\sqrt{d_*}\), define \(s_\pm=(K\pm L)^2\), \(y_\pm=1+s_\pm/c\), and
+\[\mathcal H(y)=\log\frac{y-1}{y}+\frac1y+\frac1{2y^2}+\frac1{3y^3}+\frac1{4y^4}.
+\]
+The total into the four \(n=2\) states is
+\[\sigma_{2,\mathrm B}=\frac{128\pi\gamma^2b^2}{c^5K^2}
+[\mathcal H(y_+)-\mathcal H(y_-) ].
+\tag{16.53}\]
+It is zero below threshold. At high \(K\), with \(d_*\gt0\) fixed,
+\[\sigma_{2,\mathrm B}=\frac{128\pi\gamma^2b^2}{c^5K^2}
+\left[\log\frac{4cK^2}{d_*^2}-\frac{25}{12}+O(K^{-2})\right].
+\tag{16.54}\]
+These are exact integrations and controlled algebraic limits of the first Born expressions, not bounds on their error relative to the full atomic scattering problem.</div>
+<div class="proof"><p>For elastic scattering, \(dy=(K^2/2)\sin\theta\,d\theta\), so \(d\Omega=4\pi\,dy/K^2\), with \(1\le y\le Y\). Expand the square in (16.51) as \(y^{-2}+2y^{-3}+y^{-4}\). Its primitive is \(-y^{-1}-y^{-2}-(1/3)y^{-3}\). Its value at one is \(-7/3\), proving (16.52). As \(K\to0\), the bracket is \(4K^2+O(K^4)\), either by Taylor expansion at \(Y=1\) or by integrating a continuous integrand over an interval of length \(K^2\). Thus \(\sigma_{\mathrm{el,B}}\to4\pi\gamma^2b^2\). At high \(K\) it is \(7\pi\gamma^2b^2/(3K^2)+O(K^{-4})\).</p>
+<p>For excitation, \(ds=2KL\sin\theta\,d\theta\), hence \((L/K)d\Omega=\pi\,ds/K^2\). Therefore
+\(\sigma_{2,\mathrm B}=(128\pi\gamma^2b^2/K^2)\int_{s_-}^{s_+}[s(s+c)^5]^{-1}ds\).
+With \(y=1+s/c\), the integrand becomes \(c^{-5}/[(y-1)y^5]\). The finite geometric identity
+\(1/[(y-1)y^5]=1/(y-1)-1/y-1/y^2-1/y^3-1/y^4-1/y^5\)
+is verified by multiplying by \((y-1)y^5\), which telescopes to one. Integrating each term proves (16.53).</p>
+<p>As \(K\to\infty\),
+\(s_-=d_*^2/(K+L)^2=d_*^2/(4K^2)[1+O(K^{-2})]\), while \(s_+=4K^2+O(1)\).
+At \(y=1+\varepsilon\), expansion gives
+\(\mathcal H(y)=\log\varepsilon+25/12+O(\varepsilon)\).
+At infinity its value tends to zero, with error \(O(y^{-5})\), as follows by integrating its positive derivative \(1/[(y-1)y^5]=O(y^{-6})\) from infinity. Substitution into (16.53) gives (16.54), with the stated \(O(K^{-2})\) inside the bracket. The constants may depend on fixed \(d_*\). Finally, at threshold \(L\downarrow0\), the angular expression (16.51) converges uniformly to its value at \(s=d_*\), because that number is positive. Consequently
+\[\frac{\sigma_{2,\mathrm B}}{\pi\gamma^2b^2(L/K)}\longrightarrow
+\frac{512}{d_*(d_*+c)^5}.
+\tag{16.55}\]
+This establishes a square-root opening in kinetic energy because \(L\) is proportional to the square root of the excess energy. ∎</p></div>
+<p>The exact target integrals also expose a boundary of our finite-range theorem. Expanding (16.48) at small \(q\) gives a nonzero transition dipole
+\(\int r_\ell\overline\phi_{p_j}\phi_sdr=\delta_{j\ell}(128\sqrt2/243)b\).
+The potential \(V_{p_j,s}(R)\) therefore has a \(1/R^2\) angular tail. One can verify this directly by expanding \(1/|R-r|=1/R+\widehat R\cdot r/R^2+O(r^2/R^3)\) on \(r\lt R/2\); exponential decay bounds the omitted target tail. Its absolute contribution to the contraction integral behaves as \(\int^\infty dR/R\), which diverges. Neutrality removes the elastic monopole but does not remove this transition dipole. The exact integrals and their integrated first-order limits are justified above; extending the nonperturbative scattering theorem to these channels requires different estimates.</p>
+<p class="small">Source comparison. Born's pp. 154–158 give the rational angular functions, velocity factor and total integrals reconstructed in (16.51)–(16.53). The printed equation (41), p. 158, has a plus sign before its positive rational term following the divided logarithm. The primitive \(\mathcal H\) requires a minus sign there: every difference \(y_+^{-j}-y_-^{-j}\) is negative. For \(\mu=m_t\), the coincident-endpoint limit at threshold is \(y_+=y_-=4/3\). The divided logarithm tends to \(9/4\), and the rational term tends to \(1575/1024\); the printed plus sign gives \(3879/1024\), whereas subtraction gives \(729/1024\). The printed sign thus propagates to the approximately 14.9 coefficient in equation (43), p. 159. Direct integration of the preceding angular formula instead gives \(512/[(3/4)3^5]=2048/729\) in the normalization \(\pi b^2(L/K)\).</p>
+<p class="small">The high-energy comparison also requires the whole expression, rather than its logarithmic term alone. In units \(K^2\sigma/(\pi\gamma^2b^2)\), literal equation (44), p. 159, is \(4.26[1-(24/23)\log(d_*/(3K))]\). Equation (16.54) instead gives \((256/c^5)[\log(3K/d_*)-25/24]+O(K^{-2})\). The leading logarithmic coefficients are close, with rounded prefactors in the source. The constant has a different sign and value. These are comparisons between identified printed formulas and recomputations. No cause, uninspected erratum or novelty claim is inferred. The numerical ledger supplies quadrature and analytic checks.</p>
+<figure id="fig-hydrogen"><img src="../figures/ch16-hydrogen.svg" alt="Integrated first Born elastic and n equals two excitation cross sections for the fixed-proton hydrogen model, with the excitation threshold marked."><figcaption>Integrated first Born cross sections in the distinguishable-projectile, fixed-proton hydrogen model, with \(\mu=m_t\) and \(|\gamma|=1\). The ordinate is \(\sigma/(\pi b^2)\); the abscissa is incident kinetic energy divided by the excitation energy \(\Delta\). Excitation begins at one and includes the \(L/K\) speed factor. Curves implement (16.52)–(16.53), with direct angular quadrature as a separate numerical check. They are model predictions, not measured electron–hydrogen cross sections; their near-threshold accuracy as scattering approximations is not established.</figcaption></figure>
+
+<h2 id="portrait">16.14 Born's institutions, exile and later recognition</h2>
+<p>Born's Göttingen professorship lasted from 1921 until 1933. In that setting he worked with Heisenberg and Jordan on matrix mechanics, while his scattering papers pursued the interpretation of transitions. His March 1927 essay on quantum mechanics and statistics appeared in the <em>Naturwissenschaften</em> issue commemorating Carl Runge. Its opening connected the interpretation problem to the spectroscopic regularities associated with Runge's work; the issue's contents also included contributions by Ludwig Prandtl, Richard Courant, Friedrich Paschen and James Franck. This is a documented institutional and intellectual setting, not evidence that every named author endorsed Born's interpretation. <a href="#ref-born-statistik">[Born 1927, p. 238; issue contents]</a></p>
+<p>Nazi racial persecution removed Born from his Göttingen post in 1933. He emigrated to Britain, worked in Cambridge, and later held the Tait chair in Edinburgh. His wife Hedwig, whom he married in 1913, was an author; their surviving correspondence with Einstein includes her name as a participant, rather than merely as a family annotation. A scholarly biography records Born's assistance in finding positions for displaced physicists and his later legal effort to recover pension rights after his wrongful dismissal. These events changed the institutions in which his subsequent work was possible. They supply no basis for inventing a psychological explanation of the probability interpretation seven years earlier. <a href="#ref-born-life">[Deutsche Biographie, genealogy and “Emigration und Rückkehr”]</a></p>
+<p>In his Nobel lecture of 11 December 1954, Born described the recognized work as an interpretation of natural phenomena rather than discovery of a new phenomenon. He also acknowledged continuing objections by prominent founders of quantum theory. This is his retrospective account, written twenty-eight years after the first scattering communication; it should be read alongside the more tentative philosophical language of the original 1926 page 866. <a href="#ref-born-nobel">[Born 1954, opening page]</a> The full life portrait remains a separate biographical obligation: the technical account here does not exhaust his family life, political commitments, education or later scientific work.</p>
+
+<h2 id="problems">16.15 Problems with full solutions</h2>
+<p>These problems extend mechanisms proved above. They do not carry omitted steps needed for the chapter's theorems. Each solution is available on screen and included in print.</p>
+<h3 id="problem-origin">1. What can an angular cross section locate?</h3>
+<p>Translate a weak potential by \(b\). Then compare two identical translated centers at \(\pm b/2\). Determine the Born amplitudes and explain which phase information a single cross section loses.</p>
+<details class="solution"><summary>Full solution</summary><div><p>Changing variable \(y=x-b\) in the transform gives
+\(\widetilde V_b(q)=e^{-iq\cdot b}\widetilde V(q)\). Thus
+\(f_{\mathrm B,b}=e^{-iq\cdot b}f_{\mathrm B}\), whose squared modulus is unchanged. For the sum of centers the transform is
+\((e^{-iq\cdot b/2}+e^{iq\cdot b/2})\widetilde V(q)=2\cos(q\cdot b/2)\widetilde V(q)\).
+The differential cross section is \(4\cos^2(q\cdot b/2)|f_{\mathrm B}|^2\). Relative separation affects interference fringes, while an overall translation does not. Reconstructing a unique potential from an intensity requires additional information or restrictions; this calculation alone proves a translation ambiguity, not a complete inverse-scattering nonuniqueness theorem.</p></div></details>
+<h3 id="problem-point">2. Reflection from an explicitly defined point interaction</h3>
+<p>As a separate one-dimensional boundary model, impose a continuous wave at zero and derivative jump \(\psi'(0^+)-\psi'(0^-)=\lambda\psi(0)\), for real \(\lambda\) with units inverse length. Find \(r,t\) for unit left incidence, verify flux conservation, and identify their weak-coupling limits.</p>
+<details class="solution"><summary>Full solution</summary><div><p>For \(x\lt0\), write \(\psi=e^{ikx}+re^{-ikx}\); for \(x\gt0\), write \(\psi=te^{ikx}\). Continuity gives \(t=1+r\). The derivative jump gives \(ik t-ik(1-r)=2ikr=\lambda t\). Hence
+\[r=\frac{\lambda}{2ik-\lambda},\qquad t=\frac{2ik}{2ik-\lambda},\qquad
+|r|^2=\frac{\lambda^2}{4k^2+\lambda^2},\quad |t|^2=\frac{4k^2}{4k^2+\lambda^2}.
+\]
+Their sum is one. For \(|\lambda|\lt2k\), expand \((1-\lambda/(2ik))^{-1}\) geometrically:
+\(r=\lambda/(2ik)+O((\lambda/k)^2)\), \(t=1+\lambda/(2ik)+O((\lambda/k)^2)\).
+The reflection probability begins at second order. The denominator shows that \(k\downarrow0\) at fixed \(\lambda\ne0\) instead gives total reflection. This point-boundary calculation is exact in its stated model; the bounded-potential theorem was not applied to a delta distribution.</p></div></details>
+<h3 id="problem-resonance">3. A vanishing scattering length and a threshold resonance are different</h3>
+<p>For the attractive spherical step set \(g=-s^2\), \(s\gt0\). Characterize zero scattering length and its poles. Decide whether either condition alone proves vanishing full cross section at every positive energy.</p>
+<details class="solution"><summary>Full solution</summary><div><p>Equation (16.27) reads \(a_s/a=1-\tan s/s\). Away from \(\cos s=0\), its zeros satisfy \(\tan s=s\). The limiting solution \(s=0\) is the zero potential. For every positive integer \(m\), on \((m\pi,m\pi+\pi/2)\) the function \(\tan s-s\) starts negative and tends to positive infinity, so continuity supplies a root. Its derivative is \(\tan^2s\), positive except at the left endpoint, so the root in this interval is unique. Poles instead occur at \(s=(m+1/2)\pi\). At a pole the regular zero-energy \(u\) is constant outside and \(\psi\sim1/r\); at a zero, the normalized zero-energy exterior solution is one. Neither condition gives a vanishing full cross section for every \(k\gt0\). The zero scattering length only removes the leading isotropic zero-energy term when a low-energy limit is justified; the resonance makes that limit singular.</p></div></details>
+<h3 id="problem-channels">4. Reverse an inelastic collision</h3>
+<p>Assume the real-symmetric finite-channel model, two open nondegenerate channels and equal projectile masses. Given a density-normalized amplitude \(f_{ba}(n,d)\), derive the ratio between the differential cross section and that of the reversed experiment. State how an unresolved degenerate final multiplet is treated.</p>
+<details class="solution"><summary>Full solution</summary><div><p>Reciprocity gives \(f_{ab}(-d,-n)=f_{ba}(n,d)\). The forward cross section is \((k_b/k_a)|f_{ba}|^2\), and the reverse one is \((k_a/k_b)|f_{ba}|^2\). Where this amplitude is nonzero, their ratio is \(k_b^2/k_a^2\); at its zeros the undivided relation \(k_a^2d\sigma_{ba}=k_b^2d\sigma_{ab}^{\rm reverse}\) remains valid. For an unresolved orthonormal final multiplet, sum the channel cross sections. If preparation averages equally over an initial multiplet, divide that sum over initial states by its degeneracy. Such a preparation average introduces degeneracy factors; they cannot be inferred merely from the single-state relation.</p></div></details>
+<h3 id="problem-hydrogen">5. Recover hydrogen's finite forward elastic limit</h3>
+<p>Use the exact ground-state form factor to find the elastic first Born amplitude at \(q=0\). Explain why performing the same substitution in a bare Coulomb amplitude fails.</p>
+<details class="solution"><summary>Full solution</summary><div><p>With \(z=b^2q^2/4\),
+\(1-(1+z)^{-2}=2z+O(z^2)=b^2q^2/2+O(q^4)\).
+Equation (16.49) therefore gives \(f_{ss,\mathrm B}(0)=-\mu Cb^2/\hbar^2=-\gamma b\). The finite limit is produced by neutrality: the nucleus term one cancels the ground-state form factor's value one. With no screening electron the numerator stays one and the amplitude is proportional to \(1/q^2\). This argument establishes a finite elastic first-order amplitude, not the exact scattering length of the fully coupled atom.</p></div></details>
+<h3 id="problem-counts">6. Infer a cross section from counts</h3>
+<p>A thin-target angular bin has cross section \(s\), known efficiency \(\varepsilon\), incident count \(\mathcal F\), target areal density \(\nu_T\), and known mean background \(B\ge0\). Model the observed count \(N\) as Poisson with mean \(A s+B\), with \(A=\mathcal F\nu_T\varepsilon\gt0\). Find the constrained maximum-likelihood estimate \(s\ge0\), and the variance of the unconstrained linear estimator.</p>
+<details class="solution"><summary>Full solution</summary><div><p>The log likelihood, dropping an additive constant, is \(\ell(s)=N\log(As+B)-(As+B)\). For \(N\gt0\), its derivative is \(A[N/(As+B)-1]\), and its second derivative is \(-NA^2/(As+B)^2\le0\). The unconstrained stationary point is \((N-B)/A\); imposing \(s\ge0\) gives \(\widehat s=\max(0,(N-B)/A)\). For \(N=0\) the likelihood decreases and the same boundary answer holds. The unconstrained estimator \(s_*=(N-B)/A\) has expectation \(s\) and variance \((As+B)/A^2\), because a Poisson variable has equal mean and variance. That identity follows from its generating function \(\mathbb E z^N=e^{(As+B)(z-1)}\), differentiated at \(z=1\). Truncation at zero changes bias and variance. Uncertainty in flux, density, efficiency or background requires an enlarged likelihood, and multiple scattering violates the stated linear count model.</p></div></details>
+<h3 id="problem-coulomb">7. Read the Coulomb phase from two cutoff radii</h3>
+<p>For fixed nonzero \(\eta\), choose two large sharp cutoffs \(R\) and \(\lambda R\), with fixed \(\lambda\gt0\). Determine the limiting ratio of radial scattering coefficients. Why does taking squared moduli of these coefficients lose the diagnostic?</p>
+<details class="solution"><summary>Full solution</summary><div><p>From (16.38), the leading coefficients have modulus one, so division is stable and
+\(S_{0,\lambda R}/S_{0,R}=e^{-2i\eta\log\lambda}+O((kR)^{-1})\).
+The error constant can depend on fixed \(\lambda,\eta\). Each squared modulus is exactly one for the real cutoff potential, so their ratio contains no phase information. The radial cross-section amplitude is \((S-1)/(2ik)\), whose squared modulus does depend on the phase relative to the incident wave. Long-range rephasing must be handled at the amplitude level before removing the cutoff.</p></div></details>
+
+<h2 id="scope">16.16 Notation, exact results and remaining obligations</h2>
+<p>The scattering calculation starts with a Hamiltonian model, selects a boundary condition, solves for amplitudes, and converts their currents into rates using a detector model. Its mathematical theorem does not prove the probability postulate or establish that a finite-channel truncation describes a particular atom. Conversely, the absence of a general wave-operator construction here does not invalidate the explicitly solved stationary problem.</p>
+<div class="tablewrap"><table><thead><tr><th>Object</th><th>Convention and units</th><th>Established use</th></tr></thead><tbody>
+<tr><td>\(V,U\)</td><td>Potential energy; \(U=2\mu V/\hbar^2\), inverse length squared</td><td>Real scalar or Hermitian finite-channel matrix</td></tr>
+<tr><td>\(k,q\)</td><td>Wave number and transfer, inverse length; momentum is \(\hbar q\)</td><td>\(q=k_bn-k_ad\) in a channel transition</td></tr>
+<tr><td>\(g_k^+,R_0(z)\)</td><td>\(g_k^+=-e^{ikr}/(4\pi r)\); \(R_0(z)=(z-H_0)^{-1}\)</td><td>Outgoing sign paired with \(e^{-iEt/\hbar}\)</td></tr>
+<tr><td>\(f,f_{ba}\)</td><td>Density-normalized amplitude, length</td><td>Cross section \(|f|^2\), or \((k_b/k_a)|f_{ba}|^2\)</td></tr>
+<tr><td>\(\alpha,M\)</td><td>Interaction norm bound, dimensionless; amplitude-functional bound, length</td><td>Convergence and absolute error for \(\alpha\lt1\)</td></tr>
+<tr><td>\(S_0,\delta_0,a_s\)</td><td>Unit-modulus radial coefficient; real phase modulo \(\pi\); length</td><td>Exact radial matching and the qualified low-energy limit</td></tr>
+<tr><td>\(a,b\)</td><td>Step-potential range; hydrogen atomic length</td><td>Different models, both lengths</td></tr>
+<tr><td>\(\eta,\gamma\)</td><td>\(\mu C/(\hbar^2k)\); \(\mu Cb/\hbar^2\), both dimensionless</td><td>Coulomb phase; hydrogen first-order amplitudes</td></tr>
+</tbody></table></div>
+<p>The exact conditional results are the bounded compact-potential contraction theorem, flux and optical identities in its stationary class, explicit radial matching, its uniform small-coupling low-energy limit, the finite-channel extension, one-dimensional ordered construction, and the fixed-s-wave Coulomb screening limit. Hydrogen target integrals are exact; hydrogen scattering predictions are first order with a remainder not proved in that atomic model. No empirical dataset has been fitted here. Figure curves and numerical identities are reproducible calculations, not experimental observations.</p>
+<p>Further obligations remain distinct: a general short-range wave-operator theory with packet preparation and asymptotic completeness; exact full angular Coulomb scattering with its forward distribution and long-range normalization; exchange and ionization in real electron–atom scattering; full polarimetric inference from excited multiplets; and a complete audit of Born's later probability, adiabatic, molecular and solid-state publications. The broad Born corpus belongs to several chapters, not exclusively to this scattering chapter. His separate full-life portrait also remains required. These limitations are recorded as assigned book obligations in the <a href="../research/ch16-plan.json">contribution ledger</a>, and must not disappear when a later editor marks a bounded chapter review complete.</p>
+<p>You can now derive the outgoing amplitude and its units from an integral equation, determine when the first Born term has a quantitative error bound, compute channel-resolved fluxes and thresholds, test the approximation against an exact radial model, and identify why a Coulomb screening limit needs a logarithmic phase. Those are statements with specified hypotheses, not a general theorem that every scattering calculation converges.</p>
+
+<h2 id="sources">Sources and inspection notes</h2>
+<p>Original editions, translations, later recollections and catalogue records have different evidentiary roles. Source masters and retrieval outcomes are recorded in <a href="../research/ch16-source-ledger.json">the source ledger</a>. Public access alone does not establish permission to reproduce a facsimile; no rights-unclear archival image is displayed as an illustration here.</p>
+<ol class="references">
+<li id="ref-born-a">Max Born, <em>Zur Quantenmechanik der Stoßvorgänge. [Vorläufige Mitteilung.]</em>, <em>Zeitschrift für Physik</em> <strong>37</strong>, 863–867 (1926), <a href="https://doi.org/10.1007/BF01397477">DOI 10.1007/BF01397477</a>. <a href="https://www.fisicafundamental.net/relicario/doc/Born-1926.pdf">Original German scan</a>; all five pages inspected visually. Receipt 25 June 1926 on p. 863; correction footnote p. 865; determinism qualification p. 866. Original volume contents p. VII, <a href="https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1926_37">IA whole-volume scan</a>, assigns this paper to issue 12, closed 10 July 1926. That editorial closure date differs from the publisher's modern December month designation. Neither is silently relabeled as the day of actual public availability.</li>
+<li id="ref-born-b">Max Born, <em>Quantenmechanik der Stoßvorgänge</em>, <em>Zeitschrift für Physik</em> <strong>38</strong>, 803–827 (1926), <a href="https://doi.org/10.1007/BF01397184">DOI 10.1007/BF01397184</a>. <a href="https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1926_38">IA original German whole-volume scan</a>; a separate 25-page article extract preserves the original page images. All 25 original article pages were inspected visually. Receipt 21 July 1926 p. 803; Einstein recollection p. 804; Wiener acknowledgment p. 805; discrete and continuous weights pp. 805–808; ordered one-dimensional iteration pp. 809–810; wave-energy argument pp. 811–814; angular asymptote pp. 815–816; three-dimensional iteration and Fourier reduction pp. 816–819; atomic channels pp. 820–823; provisional dipole calculation pp. 823–825; Dymond communication and interpretation pp. 826–827. Original contents p. VII assigns the paper to issues 11–12, closed 14 September 1926, distinct from the publisher's modern November month designation. Accessed separately: <a href="https://www.informationphilosopher.com/solutions/scientists/born/QMCollisions2_1926.pdf">D. H. Delphenich's English translation</a>, 25 pages; its 1927 header conflicts with the original volume year 1926. The translation is labeled as such and does not control a disagreement with the original. Earlier failed retrieval routes remain in the retrieval log, rather than being retained as a current access limitation.</li>
+<li id="ref-born-gottingen">Max Born, <em>Zur Wellenmechanik der Stoßvorgänge</em>, <em>Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse aus dem Jahre 1926</em>, 146–160; presented 14 January 1927, as printed on p. 146. <a href="https://gdz.sub.uni-goettingen.de/id/PPN252457811_1926?tify=%7B%22pages%22%3A%5B150%5D%7D">GDZ original volume and page images</a>. All fifteen article pages inspected visually. Target functions pp. 147–148; projected potentials pp. 149–151; outgoing amplitudes and transfer pp. 152–154; current and speed ratio p. 155; summed angular expressions p. 156; integrated expressions pp. 157–158; limiting formulas p. 159; experimental limitation p. 160. The volume designation and presentation year are retained separately. Source-equation discrepancies are stated beside (16.55), with recomputation rather than an invented erratum.</li>
+<li id="ref-born-statistik">Max Born, <em>Quantenmechanik und Statistik</em>, <em>Die Naturwissenschaften</em> <strong>15</strong>, no. 10, 238–242, issue dated 11 March 1927, <a href="https://doi.org/10.1007/BF01504193">DOI 10.1007/BF01504193</a>, verified against the publisher record and Crossref. <a href="https://dlibra.bibliotekaelblaska.pl/Content/61401/PDF/10.pdf">Original German issue scan, Elbląg Digital Library</a>. Original pp. 238–242 inspected visually; issue contents and dated page headers identify the edition. The paper contrasts classical statistical ignorance with quantum transition probabilities, interprets coefficients of final-state expansions, discusses adiabatic state change, and closes with scattering and the flexibility of representation. The essay's general interpretive statements are not substituted for a new scattering convergence proof.</li>
+<li id="ref-wentzel">Gregor Wentzel, <em>Zwei Bemerkungen über die Zerstreuung korpuskularer Strahlen als Beugungserscheinung</em>, <em>Zeitschrift für Physik</em> <strong>40</strong>, no. 8, 590–593 (1926), <a href="https://doi.org/10.1007/BF01390457">DOI 10.1007/BF01390457</a>, verified against Crossref metadata. <a href="https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1927_40">IA original volume scan</a>, article extracted and all four pages inspected visually. Receipt 19 November 1926 p. 590; volume contents p. VI says issue 8 closed 22 December 1926. Crossref's August 1926 month field precedes the printed receipt date and is not used as an actual publication date. Pages 590–591 discuss the ray limit and amplitude transport; pp. 592–593 evaluate exponentially screened first-order scattering. Born's Göttingen p. 146 acknowledges advance knowledge of Wentzel's work; that printed acknowledgment supports the documentary connection without implying a private relationship beyond it.</li>
+<li id="ref-ls">B. A. Lippmann and Julian Schwinger, <em>Variational Principles for Scattering Processes. I</em>, <em>Physical Review</em> <strong>79</strong>, 469–480 (1 August 1950), received 10 April 1950, <a href="https://doi.org/10.1103/PhysRev.79.469">DOI 10.1103/PhysRev.79.469</a>. <a href="https://www.fisicafundamental.net/relicario/doc/Lippmann-Schwinger.pdf">Original scan</a>. Inspected images: pp. 469, 473–475. Page 474, equations (1.57)–(1.61), gives the limiting denominator and stationary integral equations; p. 475 discusses the forward conservation relation. Only these bounded passages support the later terminology and comparison here. Their complete variational theory is not claimed as reconstructed in this chapter.</li>
+<li id="ref-born-nobel">Max Born, <em>The statistical interpretation of quantum mechanics</em>, Nobel lecture, 11 December 1954, <a href="https://www.nobelprize.org/uploads/2018/06/born-lecture.pdf">official English lecture PDF</a>. The opening page and printed p. 257 were inspected visually. This accessed English lecture edition is a retrospective source, separate from the original German scattering papers. It establishes Born's later description of his contribution and continuing disagreement; it is not contemporaneous evidence for an unrecorded 1926 conversation.</li>
+<li id="ref-born-life"><a href="https://www.deutsche-biographie.de/dbo016338.html">Deutsche Biographie, “Born, Max”</a>, scholarly biographical article, genealogy, chronology, and “Emigration und Rückkehr.” Used for the limited institutional/family account in §16.14. The table dates the Edinburgh chair from 1936 while its narrative uses 1937; this chapter does not silently resolve that internal discrepancy. The biography's correspondence bibliography identifies <em>Albert Einstein, Hedwig und Max Born Briefwechsel. 1916–1955</em> (1969); individual letters were not inspected and are not quoted.</li>
+<li id="ref-bibliography">Nathan H. F. Beebe, <a href="https://netlib.org/bibnet/authors/b/born-max.html"><em>A Bibliography of Publications by, and about, Max Born</em></a>, accessed BibTeX catalogue. Scattering and statistics entries were inspected to reconcile the publication sequence, including the separate Göttingen paper and March 1927 essay. This is a bibliographic audit aid, not original-paper mathematical inspection or a claim that every entry has been read. No complete lifetime-oeuvre claim follows from this selected scattering audit.</li>
+</ol>
+<p class="small">Reproducibility: <a href="../code/ch16-compute.py">executed figure and quadrature code</a>, <a href="../code/ch16-results.json">actual numerical results and environment</a>, <a href="../research/ch16-figure-manifest.json">figure definitions and checksums</a>, and <a href="../research/ch16-plan.json">result, dependency and obligation ledger</a>. These are author checks. Separate mathematical and historical reviews must identify their inspected scope and resolve substantive findings before acceptance.</p>
+
+<!-- CHAPTER-NAV:bottom:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, end"><a rel="prev" href="ch15.html">Previous · Chapter 15: Hydrogen beyond Bohr: Schrödinger and Pauli</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-next" rel="next" href="ch17.html">Next · Chapter 17: Dirac and Jordan: transformation theory and quantum representations</a></nav>
+<!-- CHAPTER-NAV:bottom:END -->
+</main>
+<script>
+let ch16OpenStates=[];
+addEventListener('beforeprint',()=>{ch16OpenStates=Array.from(document.querySelectorAll('details')).map(x=>[x,x.open]);ch16OpenStates.forEach(([x])=>x.open=true)});
+addEventListener('afterprint',()=>ch16OpenStates.forEach(([x,wasOpen])=>x.open=wasOpen));
+</script>
+</body></html>

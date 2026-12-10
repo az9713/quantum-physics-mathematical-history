@@ -1,0 +1,103 @@
+{
+  "status": "Verified-provenance document images; individual independent review states retained; wider image research remains open",
+  "images": [
+    {
+      "id": "einstein-solovine-1908-greeting",
+      "file": "sources/images/einstein-solovine-1908-greeting.jpg",
+      "document": "Albert Einstein to Maurice Solovine, Bern,3December1908; greeting detail",
+      "creator": "Albert Einstein; file catalogue attributes BUIO mark to Hans Albert Einstein",
+      "edition": "Albert Einstein, Lettres à Maurice Solovine, Paris:Gauthier-Villars,1956,p.10 (file description)",
+      "archive_catalogue": "https://ead.nb.admin.ch/html/einstein_SMF-3.html",
+      "archive_record": "SMF-3-4-2-03 records a copy dated1908-12-03; not independently collated against that copy",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Maurice_Solovine_1908.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Albert_Einstein_Maurice_Solovine_1908.jpg",
+      "reuse": "Commons file description: public domain, PD-ineligible simple greeting/signature detail",
+      "access_date": "2026-12-08",
+      "changes": "none; pre-existing source crop, not full letter",
+      "size": [
+        1071,
+        309
+      ],
+      "bytes": 20206,
+      "sha256": "8d73a4ea00f3626b994fcd28f1bccd501e650572eb70d78cfb457f4bfb72aa9d",
+      "visual_inspection": "browser rendered original successfully; local inspection image saved",
+      "independent_review": "bounded_pass; reviews/documentary-images-review.md"
+    },
+    {
+      "id": "planck-bredig-1933-letter",
+      "file": "sources/images/planck-bredig-1933-letter.jpg",
+      "document": "MaxPlancklettertoGeorgBredig,May1933,birthdaythanks",
+      "source_page": "https://digital.sciencehistory.org/works/31i27dg",
+      "archive": "ScienceHistoryInstitute,PapersofGeorgandMaxBredig,Box2Folder36",
+      "creator_and_addressee": "Repositoryidentification:MaxPlancktoGeorgBredig; independenthandwritingauthenticationnotclaimed",
+      "visible_date": "20.5.33; institutionaltranscription20.Mai33",
+      "catalogue_date": "1933-05-22",
+      "date_discrepancy": "Unresolved;bothdatefieldsretained",
+      "reuse": "Repositoryrightsstatement:NoCopyright–UnitedStates",
+      "credit": "CourtesyofScienceHistoryInstitute",
+      "transcription_credit": "GudrunDauner;shortexcerptused",
+      "translation": "Englishshortexcerptnewlytranslatedforthisbook;repositoryfulltranslationcreditsJocelynR.McDaniel",
+      "access_date": "2026-12-08",
+      "changes": "none;unmodifiedrepository1200pxpageimage",
+      "size": [
+        1200,
+        1450
+      ],
+      "bytes": 216398,
+      "sha256": "7c5f0b3f5988b58e24510166a347e88c9db20562e861a955f743199603bbe210",
+      "visual_inspection": "Independentreviewergpt-6.1-terraactuallyviewedpage;rootsourceHTML/transcriptionchecked",
+      "independent_review": "bounded image/caption/transcription PASS in reviews/life-planck-history.md and fresh current-claim review in reviews/life-legacy-bindings-terra.md; U.S.-only repository rights label retained"
+    },
+    {
+      "id": "huygens1690-title",
+      "file": "sources/images/p00-huygens1690-title.png",
+      "document": "Christiaan Huygens, Traité de la lumière, Leiden: Pierre vander Aa, 1690, original unnumbered title page",
+      "collection": "Smithsonian Libraries and Archives; Internet Archive identifier traiteydelalumi00huyg",
+      "source_page": "https://library.si.edu/digital-library/book/traiteydelalumi00huyg",
+      "doi": "https://doi.org/10.5479/sil.294285.39088000545160",
+      "master_url": "https://archive.org/download/traiteydelalumi00huyg/traiteydelalumi00huyg.pdf",
+      "master_file": "sources/primary/p00_huygens1690.pdf",
+      "master_pdf_pages": 226,
+      "master_sha256": "16160b35f51d97a5b2c20f32ece984882f6afb4e0358d90ea11ec05e9779373a",
+      "pdf_leaf_one_based": 9,
+      "original_pagination": "unnumbered title page",
+      "reuse": "Smithsonian record explicitly CC0 1.0 and public domain; indexed full record retrieved 2026-12-09; direct URL sometimes rejects requests",
+      "changes": "Only full-page rasterization at 1.3 PDF scale with PyMuPDF; no cropping, retouching, reconstruction or removal of annotations.",
+      "visible_text_checked": "TRAITE DE LA LVMIERE; A LEIDE, Chez PIERRE vander Aa; M D C X C. The title page also announces a discourse on gravity.",
+      "annotation_limit": "Visible handwritten annotation is not attributed or dated.",
+      "visual_inspection": "Root actually inspected full rendered title-page image research/p00-huygens-page9.png, identical rasterization; candidates PDF7/8 were blank and were not used.",
+      "size": [
+        796,
+        1066
+      ],
+      "bytes": 892101,
+      "sha256": "09b3a222499f5455d119ac097f31586724c68d4ac9b6e39c688d9ec2250da169",
+      "independent_review": "bounded_pass; reviews/p00-history.md image-delta8203c2ec",
+      "extraction_tool": "PyMuPDF 1.27.1"
+    },
+    {
+      "id": "schrodinger-weyl1926-acknowledgment",
+      "file": "research\\life-schrodinger-wave1926-p363.png",
+      "master": "sources\\primary\\ch13_schrodinger1926_i.pdf",
+      "master_sha256": "404dc7a8dc7c050eab3b7bd0d99456aec95ed11f475d1992c3749d7c07cecbfa",
+      "image_sha256": "8c65465d105e81a7cff52bf53d3ac9ec17269181c3eb7fa9c01840ed6e1e5fec",
+      "dimensions_px": [
+        555,
+        857
+      ],
+      "page": 363,
+      "author": "E.Schrödinger",
+      "recipient": "printed journal readership",
+      "publication": "Quantisierung als Eigenwertproblem I, Annalen der Physik79(1926),361–376",
+      "source_url": "https://uni-tuebingen.de/fileadmin/Uni_Tuebingen/Fakultaeten/MathePhysik/Institute/IAP/Forschung/MOettel/Geburt_QM/schrodinger_AnnPhys_384_361_1926.pdf",
+      "credit": "E.Schrödinger, Annalen der Physik79(1926),p363; public scan hosted by University of Tübingen",
+      "alterations": "None; copied existing full-page raster produced from local PDF. No crop, color change, handwriting or generation.",
+      "rights": "1926published printed work: US public domain since2022. No worldwide-expiry claim. Simple faithful page reproduction; no new creative image treatment.",
+      "rights_basis_url": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "inspected": "Actual page image viewed in this author stream,2026-12-09; footnote transcription and translation checked.",
+      "visible_passage": "Footnote1 acknowledges Hermann Weyl for guidance treating equation7.",
+      "limit": "Does not establish friendship, private relationship, complete authorship or a modern operator-domain theorem.",
+      "independent_review": "bounded_pass; reviews/life-schrodinger-history.md"
+    }
+  ]
+}

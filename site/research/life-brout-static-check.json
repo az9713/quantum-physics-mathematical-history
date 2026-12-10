@@ -1,0 +1,63 @@
+{
+  "html_sha256": "94a916aac8ed7580db17a120226759033a90fc356a09f9dcc9323f8801a170d3",
+  "html_claim_paragraphs": 17,
+  "ledger_claims": 17,
+  "claim_coverage": {
+    "unledgered_html_claims": [],
+    "missing_claim_paragraphs": []
+  },
+  "broken_source_citations": [],
+  "unknown_source_ids": {
+    "claims": [],
+    "events": [],
+    "relationships": []
+  },
+  "events": 11,
+  "relationship_edges": 7,
+  "local_targets": [
+    {
+      "href": "../book.css",
+      "exists": true
+    },
+    {
+      "href": "../index.html",
+      "exists": true
+    },
+    {
+      "href": "higgs.html",
+      "exists": true
+    },
+    {
+      "href": "englert.html",
+      "exists": true
+    },
+    {
+      "src": "../research/life-brout-portrait-commons.jpg",
+      "exists": true
+    }
+  ],
+  "local_source_files": [
+    {
+      "source_id": "S01",
+      "path": "book/research/life-brout-prl1964.pdf",
+      "exists": true
+    },
+    {
+      "source_id": "S04",
+      "path": "book/research/life-englert-nobel-lecture.pdf",
+      "exists": true
+    },
+    {
+      "source_id": "S08",
+      "path": "book/research/life-brout-portrait-commons.jpg",
+      "exists": true
+    }
+  ],
+  "photo": {
+    "expected_sha256": "BE30AEC67F4BC3E3D18C550451B81206165889AB005022BBCBC4F0CEACD7EC1C",
+    "actual_sha256": "be30aec67f4bc3e3d18c550451b81206165889ab005022bbcbc4f0ceacd7ec1c",
+    "hash_matches": true,
+    "exists": true
+  },
+  "pass": true
+}

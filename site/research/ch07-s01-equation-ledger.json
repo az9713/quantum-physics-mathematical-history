@@ -1,0 +1,61 @@
+{
+  "contribution": "C07-S01 / BOSE-O02",
+  "status": "author derivations complete; independent review pending",
+  "chapter": "book/chapters/ch07-s01.html",
+  "equations": [
+    {
+      "id": "7.S1.1-3",
+      "topic": "Frozen-core multipole model",
+      "result": "V=-Ze²/r+e²Σ|r-r_s|⁻¹; far-field monopole -e²/r plus dipole eL_d cosθ/r²; D=2m_e eL_d.",
+      "evidence": "Multipole expansion shown in chapter; original Bose p. 620 visibly checked; retains only a fixed dipole and net Coulomb charge."
+    },
+    {
+      "id": "7.S1.4-6",
+      "topic": "Hamilton–Jacobi separation",
+      "result": "S=-Et+S_r+S_θ+c₁φ; p_θ²+c₁²/sin²θ+D cosθ=c₂; r²p_r²=-m_eWr²+2m_e e²r-c₂.",
+      "evidence": "Derivation from the stated point-particle Hamiltonian; Bose original p. 621 and p. 622 checked."
+    },
+    {
+      "id": "7.S1.7",
+      "topic": "Full-cycle actions",
+      "result": "Jφ=2πc₁; Jθ=2∫pθdθ; Jr=2∫p_rdr over each allowed cycle.",
+      "evidence": "Positive momentum branches and turning interval endpoints specified."
+    },
+    {
+      "id": "7.S1.8-11",
+      "topic": "Radial and polar turning points",
+      "result": "r±=(e²±sqrt(e⁴-Wc₂/m_e))/W with 0<Wc₂<m_e e⁴; P(x)=(c₂-Dx)(1-x²)-c₁²; for D>0 and a nondegenerate band, -1<x_-<x_+<1<x₃.",
+      "evidence": "Discriminant, root signs, allowed intervals and cubic factorization derived; source scan pp. 621–622 checked."
+    },
+    {
+      "id": "7.S1.12-14",
+      "topic": "Exact radial action",
+      "result": "Jr=2π(e²sqrt(m_e/W)-sqrt(c₂)); derivation by quadratic factorization and tangent half-angle integral.",
+      "evidence": "Closed form analytically derived; high-precision quadrature comparison in ch07-s01-check-output.json."
+    },
+    {
+      "id": "7.S1.15-20",
+      "topic": "Exact angular action",
+      "result": "Iθ=∫sqrt(P)/(1-x²)dx; complete K,E,Π reduction with explicitly defined parameter/characteristics and constants F₀,F_x,F±.",
+      "evidence": "Factorization and substitution x=x_-+Δsin²u yield each integral; direct 50-digit comparison with quadrature is recorded. Bose pp. 622–624 visually checked."
+    },
+    {
+      "id": "7.S1.21-23",
+      "topic": "Coulomb limit and energy",
+      "result": "At D=0, Jθ=2π(sqrt(c₂)-c₁), Jr=2π(e²sqrt(m_e/W)-sqrt(c₂)); with the historical postulate Ji=n_i h, E=-m_e e⁴/[2ħ²(nr+nθ+nφ)²].",
+      "evidence": "Endpoint/substitution evaluation supplied. Quantization rule labeled historical, not a classical or modern theorem."
+    },
+    {
+      "id": "7.S1.24-28",
+      "topic": "Small-dipole action expansion",
+      "result": "Jθ/(2π)=sqrt(c₂)-c₁+D²(3c₁²-c₂)/(16c₂^(5/2))+R; fixed ρ=c₁/sqrt(c₂) in (0,1), |D|/c₂≤η₀(ρ), |R|≤Cρ,η₀D⁴/c₂^(7/2).",
+      "evidence": "Action-angle expansion rederived; analyticity and D↔-D symmetry justify finite O(D⁴) bound on compact nondegenerate branch. No numerical bound on C claimed."
+    },
+    {
+      "id": "7.S1.29-31",
+      "topic": "Old-action term shift",
+      "result": "α=D²/(16ℏ⁴); on the nondegenerate perturbative inversion branch require positive angular integers nφ>0 and nθ>0 (hence Nₐ>0); y=Nₐ+α/Nₐ³(1−3nφ²/Nₐ²)+O(α²); leading denominator shift δ is constant in nᵣ at fixed dipole/angular labels.",
+      "evidence": "First-order implicit expansion; its positive-integer branch is explicit; zero-action boundary cases require separate limits; shift is distinguished from Ritz’s empirical m⁻² term."
+    }
+  ]
+}

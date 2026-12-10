@@ -1,0 +1,149 @@
+{
+  "html_sha256": "10febb3e8bc855f770275eb167fc72f2076f2e9a202eb42a04db44285ac2997b",
+  "local_targets": [
+    {
+      "href": "index.html",
+      "exists": true
+    },
+    {
+      "href": "history.html",
+      "exists": true
+    },
+    {
+      "href": "historical-narrative.html",
+      "exists": true
+    },
+    {
+      "href": "lives/planck.html",
+      "exists": true
+    },
+    {
+      "href": "lives/einstein.html",
+      "exists": true
+    },
+    {
+      "href": "sources/images/einstein-solovine-1908-greeting.jpg",
+      "exists": true
+    },
+    {
+      "href": "chapters/ch03.html#document-solovine",
+      "exists": true,
+      "fragment_exists": true
+    },
+    {
+      "href": "sources/images/planck-bredig-1933-letter.jpg",
+      "exists": true
+    },
+    {
+      "href": "lives/planck.html#document-planck-bredig",
+      "exists": true,
+      "fragment_exists": true
+    },
+    {
+      "href": "lives/einstein.html#s-habicht",
+      "exists": true,
+      "fragment_exists": true
+    },
+    {
+      "href": "lives/einstein.html#career",
+      "exists": true,
+      "fragment_exists": true
+    },
+    {
+      "href": "lives/planck.html#institution",
+      "exists": true,
+      "fragment_exists": true
+    },
+    {
+      "href": "lives/einstein.html#s-conditions",
+      "exists": true,
+      "fragment_exists": true
+    },
+    {
+      "href": "lives/einstein.html#s-son-letters",
+      "exists": true,
+      "fragment_exists": true
+    },
+    {
+      "href": "research/archive-gallery-evidence.md",
+      "exists": true
+    },
+    {
+      "href": "research/archive-gallery-ledger.json",
+      "exists": true
+    },
+    {
+      "href": "lives/einstein.html",
+      "exists": true
+    },
+    {
+      "href": "lives/planck.html",
+      "exists": true
+    }
+  ],
+  "http_status": 200,
+  "desktop_1440": {
+    "viewport": 1440,
+    "documentWidth": 1440,
+    "bodyWidth": 1440,
+    "title": "Archive gallery: letters, working pages, and scientific lives",
+    "artifacts": 9,
+    "images": [
+      {
+        "src": "sources/images/einstein-solovine-1908-greeting.jpg",
+        "loaded": true,
+        "width": 1071
+      },
+      {
+        "src": "sources/images/planck-bredig-1933-letter.jpg",
+        "loaded": true,
+        "width": 1200
+      }
+    ]
+  },
+  "mobile_390": {
+    "viewport": 390,
+    "documentWidth": 390,
+    "bodyWidth": 390,
+    "mainWidth": 390,
+    "artifacts": 9
+  },
+  "console_errors": [],
+  "page_errors": [],
+  "failed_requests": [],
+  "bad_responses": [],
+  "pdf_pages": 5,
+  "pdf_bytes": 376995,
+  "print_page_bounds": [
+    {
+      "page": 1,
+      "blocks": 14,
+      "empty": false,
+      "outside_34pt_safe_area": []
+    },
+    {
+      "page": 2,
+      "blocks": 20,
+      "empty": false,
+      "outside_34pt_safe_area": []
+    },
+    {
+      "page": 3,
+      "blocks": 32,
+      "empty": false,
+      "outside_34pt_safe_area": []
+    },
+    {
+      "page": 4,
+      "blocks": 13,
+      "empty": false,
+      "outside_34pt_safe_area": []
+    },
+    {
+      "page": 5,
+      "blocks": 16,
+      "empty": false,
+      "outside_34pt_safe_area": []
+    }
+  ]
+}

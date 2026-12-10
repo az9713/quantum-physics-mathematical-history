@@ -1,0 +1,208 @@
+{
+  "chapter": "C31",
+  "html_sha256": "b9c49b76e68b1fcb67d806793277b2c695984577d725fea369bfca1262fbbb2e",
+  "status": "Author manuscript; no independent acceptance",
+  "results": [
+    {
+      "id": "C31-R01",
+      "statement": "Finite CAR",
+      "category": "Exact finite definition/theorem",
+      "anchor": "finite-fock",
+      "hypotheses": "Ordered bit prefix action; full finite space",
+      "proof_source_boundary": "C19,C22,C29 normalization crosschecked, local proof",
+      "mathematics": "pending independent review",
+      "history": "pending independent review",
+      "author_code": "code/ch31-results.json"
+    },
+    {
+      "id": "C31-R02",
+      "statement": "Exact Hubbard dimer",
+      "category": "Exact finite spectrum and global fourth-order error bound",
+      "anchor": "dimer",
+      "hypotheses": "Two electrons, U>0, real hopping after gauge",
+      "proof_source_boundary": "Original1950 differs; modern Hubbard reduction",
+      "mathematics": "pending independent review",
+      "history": "pending independent review",
+      "author_code": "code/ch31-results.json"
+    },
+    {
+      "id": "C31-R03",
+      "statement": "Gapped projection",
+      "category": "Controlled finite approximation",
+      "anchor": "projection",
+      "hypotheses": "H0 Hermitian,H0P=0,PVP=0,Qgapg>0, |lambda|v<g/2; inverses onQspace",
+      "proof_source_boundary": "All inverse, counting, ordered Schur root and remainder steps proved",
+      "mathematics": "pending independent review",
+      "history": "pending independent review",
+      "author_code": "code/ch31-results.json"
+    },
+    {
+      "id": "C31-R04",
+      "statement": "Half-filled graph",
+      "category": "Exact second-order effective matrix",
+      "anchor": "graph",
+      "hypotheses": "One electron/site, oneorbitalU, simplegraph; full norm small for theorem",
+      "proof_source_boundary": "Cross-bond exclusion and bond singlet projector proved",
+      "mathematics": "pending independent review",
+      "history": "pending independent review",
+      "author_code": "code/ch31-results.json"
+    },
+    {
+      "id": "C31-R05",
+      "statement": "Ligand antiferro channel",
+      "category": "Exact finite matrices and controlled fourth-order series",
+      "anchor": "ligand",
+      "hypotheses": "Two holes, one shared ligand orbital, Delta,Ud>0,Up>=0",
+      "proof_source_boundary": "All hopping multiplicities; denominators; Riesz/Cauchy tail proof",
+      "mathematics": "pending independent review",
+      "history": "pending independent review",
+      "author_code": "code/ch31-results.json"
+    },
+    {
+      "id": "C31-R06",
+      "statement": "Hund channel",
+      "category": "Controlled fourth-order model consequence",
+      "anchor": "channels",
+      "hypotheses": "Distinct ligand orbitals, D0>K>0, model Hund splitting",
+      "proof_source_boundary": "Negative leading sign; finite analytic remainder; not full GKA rule",
+      "mathematics": "pending independent review",
+      "history": "pending independent review",
+      "author_code": "code/ch31-results.json"
+    },
+    {
+      "id": "C31-R07",
+      "statement": "Direct and double exchange",
+      "category": "Exact stated finite/classical-core models",
+      "anchor": "double-exchange",
+      "hypotheses": "Finite integrals and conditional positive directK; fixed corevectors, one electron, largeG",
+      "proof_source_boundary": "Full quantum-core Anderson-Hasegawa remains open",
+      "mathematics": "pending independent review",
+      "history": "pending independent review",
+      "author_code": "code/ch31-results.json"
+    },
+    {
+      "id": "C31-R08",
+      "statement": "Original1950 contraction",
+      "category": "Source reconstruction plus exact Pauli identity",
+      "anchor": "original",
+      "hypotheses": "Retained internal projector or weightedPT+x²PS; filled ligand singlet; displayedsourceVpd convention",
+      "proof_source_boundary": "All7 originalpages read; formal source assumptions distinct",
+      "mathematics": "pending independent review",
+      "history": "pending independent review",
+      "author_code": "code/ch31-results.json"
+    },
+    {
+      "id": "C31-R09",
+      "statement": "Star energy bound",
+      "category": "Exact finite spin theorem",
+      "anchor": "bounds",
+      "hypotheses": "Regular graph, spinS,J>0; bipartite only for Neelupper",
+      "proof_source_boundary": "FiniteSU2 addition derivation supplied; weak inequalities",
+      "mathematics": "pending independent review",
+      "history": "pending independent review",
+      "author_code": "code/ch31-results.json"
+    },
+    {
+      "id": "C31-R10",
+      "statement": "HP cutoff",
+      "category": "Controlled finite occupation compression",
+      "anchor": "spinwave",
+      "hypotheses": "0<=K<=2S-1, finitegraph",
+      "proof_source_boundary": "Not unrestricted squeezedground approximation",
+      "mathematics": "pending independent review",
+      "history": "pending independent review",
+      "author_code": "code/ch31-results.json"
+    },
+    {
+      "id": "C31-R11",
+      "statement": "Quadratic Bogoliubov",
+      "category": "Exact specified bosonic Hamiltonian",
+      "anchor": "bogoliubov",
+      "hypotheses": "Finite modes,h>0,A>|B|; transported oscillator domain",
+      "proof_source_boundary": "Unitary quadrature dilation proof plus geometric normalizable vacuum",
+      "mathematics": "pending independent review",
+      "history": "pending independent review",
+      "author_code": "code/ch31-results.json"
+    },
+    {
+      "id": "C31-R12",
+      "statement": "Infrared",
+      "category": "Exact consequence of quadratic approximation",
+      "anchor": "infrared",
+      "hypotheses": "N->infinity at h>0 thenh->0; hypercubiclattice",
+      "proof_source_boundary": "d1 reduction logarithmic; d>1 finite; no originalspin Neeltheorem",
+      "mathematics": "pending independent review",
+      "history": "pending independent review",
+      "author_code": "code/ch31-results.json"
+    },
+    {
+      "id": "C31-R13",
+      "statement": "Collective singlet",
+      "category": "Exact selected illustration",
+      "anchor": "collective",
+      "hypotheses": "All-to-all restrictedmaximalsublattice model",
+      "proof_source_boundary": "Not nearest-neighbor proof",
+      "mathematics": "pending independent review",
+      "history": "pending independent review",
+      "author_code": "code/ch31-results.json"
+    },
+    {
+      "id": "C31-R14",
+      "statement": "RVB finite states",
+      "category": "Exact overlap/variational/4site theorem",
+      "anchor": "rvb",
+      "hypotheses": "Bipartiteorientedcoverings forpositiveoverlap; finite trialspace",
+      "proof_source_boundary": "Trianglephase proposal not theorem",
+      "mathematics": "pending independent review",
+      "history": "pending independent review",
+      "author_code": "code/ch31-results.json"
+    },
+    {
+      "id": "C31-R15",
+      "statement": "Magnetic response",
+      "category": "Defined weakprobe model/exact finite response",
+      "anchor": "materials",
+      "hypotheses": "Finite spectrum, thermalweights; specified crosssectionassumptions",
+      "proof_source_boundary": "No raw materialfit or experimental reanalysis",
+      "mathematics": "pending independent review",
+      "history": "pending independent review",
+      "author_code": "code/ch31-results.json"
+    }
+  ],
+  "history": [
+    {
+      "id": "C31-H01",
+      "claim": "1950discussions and VanVleck suggestions;1952Wannier/Herring/Holden/Kittel discussions without unsupported initials; Hamming evaluation suggestions versus Luttinger pointer to Watson",
+      "source": "A50p355,A52p698/701",
+      "status": "Original pages inspected; independent history pending",
+      "boundary": "No friendship/private influence inferred"
+    },
+    {
+      "id": "C31-H02",
+      "claim": "1955coauthorship;675Tokyo/Fulbright support footnote separate from679joint Shimizu/Yosida/Kleinman/Callen discussion acknowledgments",
+      "source": "AH55pp675,679",
+      "status": "Original image inspected; independent history pending"
+    },
+    {
+      "id": "C31-H03",
+      "claim": "Receipt and issue dates distinguished for1950/1951/1952/1955;1959metadata only",
+      "source": "Original opening pages versusA59publisher record",
+      "status": "Source-specific dates, not conception/publication priority proof"
+    },
+    {
+      "id": "C31-H04",
+      "claim": "1967half-time Cambridge/Bell setting and Fazekas/RVB collaboration",
+      "source": "CAM",
+      "status": "Retrospectiveinstitutional testimony, not contemporary letter"
+    },
+    {
+      "id": "C31-H05",
+      "claim": "1973RVB title/abstract receipt5Dec1972 and affiliations",
+      "source": "A73laterpartialreproduction",
+      "status": "Actualviewed partial reproduction only; nofulloriginal claim"
+    }
+  ],
+  "equations": "research/ch31-equation-claims.json",
+  "sources": "research/ch31-source-ledger.json",
+  "remaining": "research/ch31-remaining-corpus-work.json"
+}

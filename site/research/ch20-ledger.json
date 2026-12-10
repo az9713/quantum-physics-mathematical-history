@@ -1,0 +1,566 @@
+{
+  "chapter": "C20",
+  "title": "Dirac's electron: relativistic quantum mechanics and its limits",
+  "status": "Full author manuscript with bounded independent mathematics pass on unchanged mathematics and history recheck pass on a926ec6d; actual presentation refresh passed; root owns overall acceptance.",
+  "scope": "Dirac1928 multipart electron construction, scalar magnetic bridge C13-O03, Bose1939 algebra BOSE-O04 and Bose–K.Basu1943 Zeeman BOSE-O06; bounded later hole history",
+  "prerequisites": [
+    {
+      "file": "chapters/ch08.html",
+      "anchors": [
+        "momentum",
+        "fields",
+        "representations"
+      ],
+      "used": "eta(+---), Lorentz transformations and classical mass shell; actual manuscript read"
+    },
+    {
+      "file": "chapters/ch14.html",
+      "anchors": [
+        "plancherel-theorem",
+        "spectral-evolution",
+        "tensor"
+      ],
+      "used": "proved Fourier–Plancherel and Cartesian product extension; unbounded domain vocabulary; actual sections read; free Dirac evolution also proved independently"
+    },
+    {
+      "file": "chapters/ch19.html",
+      "anchors": [
+        "pauli-algebra",
+        "double-cover",
+        "clebsch-gordan",
+        "pauli-factorization",
+        "continuity",
+        "lande-factor"
+      ],
+      "used": "interface coordinated with author; C20 reproves every angular/Clifford fact needed and does not import an unfinished proof"
+    }
+  ],
+  "results": [
+    {
+      "id": "C20-R01",
+      "anchor": "kg-current",
+      "category": "exact conditional model theorem",
+      "statement": "Real external potentials and sufficiently smooth scalar solutions have conserved KG current; density is indefinite",
+      "proof": "full ordered-square subtraction and explicit plane-wave counterexample",
+      "sources": [
+        "G pp118–120",
+        "S pp132–134",
+        "D1 pp611–612"
+      ],
+      "review": "Bounded mathematics/source recheck passed; see reviews/ch20-mathematics.md for exact scope; separate historical review pending."
+    },
+    {
+      "id": "C20-R02",
+      "anchor": "minimal-clifford",
+      "category": "exact finite-dimensional theorem",
+      "statement": "Four Hermitian anticommuting involutions require dimension divisible by4; smallest representation is4; uniqueness of each irreducible copy",
+      "proof": "commuting K1,K2 eigenspaces and explicit generator actions",
+      "sources": [
+        "D1 pp613–617"
+      ],
+      "review": "Bounded mathematics/source recheck passed; see reviews/ch20-mathematics.md for exact scope; separate historical review pending."
+    },
+    {
+      "id": "C20-R03",
+      "anchor": "spin-cover",
+      "category": "exact group theorem",
+      "statement": "SL2C acts on Hermitian2matrices onto SO+(1,3), kernel±I",
+      "proof": "polar factorization, exact boosts/rotations, Lorentz decomposition, kernel calculation",
+      "sources": [
+        "B39 closing two-dimensional actions; modern full proof"
+      ],
+      "review": "Bounded mathematics/source recheck passed; see reviews/ch20-mathematics.md for exact scope; separate historical review pending."
+    },
+    {
+      "id": "C20-R04",
+      "anchor": "complex-factorization",
+      "category": "exact algebra theorem; modern repair of original divisions",
+      "statement": "SO4C determinant-preserving action factors into commuting left/right SL2C actions, kernel simultaneous signs, including tracezero/nilpotent cases",
+      "proof": "complete rankone null-ruling classification, normalization, transposition determinant",
+      "sources": [
+        "B39 P226–236"
+      ],
+      "review": "Bounded mathematics/source recheck passed; see reviews/ch20-mathematics.md for exact scope; separate historical review pending."
+    },
+    {
+      "id": "C20-R05",
+      "anchor": "covariance-result",
+      "category": "exact conditional covariance",
+      "statement": "spinor Lorentz lift and transformed potentials preserve the firstorder equation; adjoint transforms inversely",
+      "proof": "explicit rotation/boost gamma identities, product closure, chainrule",
+      "sources": [
+        "D1 pp615–617",
+        "D2 pp352–354"
+      ],
+      "review": "Bounded mathematics/source recheck passed; see reviews/ch20-mathematics.md for exact scope; separate historical review pending."
+    },
+    {
+      "id": "C20-R06",
+      "anchor": "dirac-current",
+      "category": "exact conditional model theorem",
+      "statement": "j conserved, positive j0 and causal flux; probability meaning requires postulate",
+      "proof": "adjoint subtraction, matrix norm, fourvector transformation; finite-flux boundary qualification",
+      "sources": [
+        "D2 pp352–354"
+      ],
+      "review": "Bounded mathematics/source recheck passed; see reviews/ch20-mathematics.md for exact scope; separate historical review pending."
+    },
+    {
+      "id": "C20-R07",
+      "anchor": "self-adjoint-free",
+      "category": "exact functional-analytic theorem",
+      "statement": "3Dfree Dirac Hamiltonian selfadjoint on H1, exact bands/evolution/derivative domain",
+      "proof": "matrix multiplier adjoint/domain, graphcore, explicit exponential, bounded resolvent and approximate eigenvectors",
+      "sources": [
+        "modern reconstruction; C14 actual Fourier proof"
+      ],
+      "review": "Bounded mathematics/source recheck passed; see reviews/ch20-mathematics.md for exact scope; separate historical review pending."
+    },
+    {
+      "id": "C20-R08",
+      "anchor": "potential-domain",
+      "category": "exact sufficient-domain theorem",
+      "statement": "Hermitian H0-relative bound a<1 implies selfadjoint sum on H1; bounded potentials and Coulomb g<1/2 included",
+      "proof": "closed graph estimates, two Neumann resolvents, adjoint ranges; Hardy inequality and cutoffs proved",
+      "review": "Bounded mathematics/source recheck passed; see reviews/ch20-mathematics.md for exact scope; separate historical review pending."
+    },
+    {
+      "id": "C20-R09",
+      "anchor": "plane-completeness",
+      "category": "exact finite-matrix theorem",
+      "statement": "unit-norm positive/negative eigenspinors, orthogonal complete projections and covariant spin sums with sign conventions",
+      "proof": "block multiplication and full normalization",
+      "review": "Bounded mathematics/source recheck passed; see reviews/ch20-mathematics.md for exact scope; separate historical review pending."
+    },
+    {
+      "id": "C20-R10",
+      "anchor": "nonrelativistic",
+      "category": "controlled free approximation; field result explicitly formal",
+      "statement": "free quartic remainder bounded by p6/(16m5c4); static field effective Hamiltonian through c−2 including spinorbit/Darwin and g2",
+      "proof": "free Taylor integral remainder and evolution bound; exact Schur complement, normalization metric and double commutator finite-order algebra",
+      "boundary": "no interacting operatornorm expansion or full field spectral error claimed; pointcontact distribution not bounded operator",
+      "sources": [
+        "D1 pp618–619,623–624",
+        "FW bibliographic context"
+      ],
+      "review": "Bounded mathematics/source recheck passed; see reviews/ch20-mathematics.md for exact scope; separate historical review pending."
+    },
+    {
+      "id": "C20-R11",
+      "anchor": "uniform-free",
+      "category": "exact selected externalfield model",
+      "statement": "uniformB free Dirac Landau spectrum with directintegral selfadjoint realization",
+      "proof": "For qB≠0: explicit sign-dependent lowering sqrt(n), raising sqrt(n+1), invariant (N,spinτ)/(N−1,spin−τ) pairs and unpaired N0, exact Hermitian block matrices, cited preceding Hermite completeness, direct-integral domain/core proof.",
+      "boundary": "not Coulomb-plus-field solution",
+      "review": "Bounded mathematics/source recheck passed; see reviews/ch20-mathematics.md for exact scope; separate historical review pending."
+    },
+    {
+      "id": "C20-R12",
+      "anchor": "angular-identities",
+      "category": "exact finite-angular theorem",
+      "statement": "normalized angular spinors, sigmaL and sigmar identities, separated radial equations",
+      "proof": "Associated Legendre norm recursion and signed ladders; coefficient-dot-product orthogonality; one-dimensional edges; σ·r anticommutator plus both highest-state components and explicit J_- propagation; exact radial equations.",
+      "sources": [
+        "D1 pp619–624",
+        "B43 P248–250"
+      ],
+      "review": "Bounded mathematics/source recheck passed; see reviews/ch20-mathematics.md for exact scope; separate historical review pending."
+    },
+    {
+      "id": "C20-R13",
+      "anchor": "coulomb-spectrum",
+      "category": "exact gap-eigenvalue theorem in restricted selfadjoint realization",
+      "statement": "point-Coulomb0<g<1/2 exact gap energies; nr0 only kappa<0; no negativegap eigenvalues",
+      "proof": "Nonresonant Frobenius branches on0<g<1/2, complete solid-harmonic dimension argument, weak radial projection on annuli and converse H1 cutoff estimate, Kummer termination plus exceptions, multiplicities4k/2n and disjoint principal intervals.",
+      "boundary": "not optimal criticalcharge domain theorem; supercritical continuation excluded",
+      "sources": [
+        "B43 P250–251; modern domain and gap proof"
+      ],
+      "review": "Bounded mathematics/source recheck passed; see reviews/ch20-mathematics.md for exact scope; separate historical review pending."
+    },
+    {
+      "id": "C20-R14",
+      "anchor": "sonine",
+      "category": "exact polynomial/radial theorem",
+      "statement": "normalized consecutive Sonine radial functions, moments and exact integral rGF",
+      "proof": "Rodrigues integration by parts, three-term recurrence, explicit normalizer and integral algebra",
+      "sources": [
+        "B43 P250–255"
+      ],
+      "review": "Bounded mathematics/source recheck passed; see reviews/ch20-mathematics.md for exact scope; separate historical review pending."
+    },
+    {
+      "id": "C20-R15",
+      "anchor": "multiplets",
+      "category": "exact dipole matrixelements; conditional firstorder driven approximation",
+      "statement": "finite angular/radial formula, selection rules, polarization-resolved strengths and finite-time driving amplitude",
+      "proof": "Original D2 double-commutator decomposition and signed κ rules; finite angular/radial formulas; signed C± commutator proof; physical Hermitian spherical-field contraction, conjugate term and equal-detuning qualification.",
+      "sources": [
+        "D2 pp355–358; modern exact matrix reconstruction"
+      ],
+      "boundary": "no spontaneous-emission rate asserted without radiationfield; sourcefirstapprox distinctions retained",
+      "review": "Bounded mathematics/source recheck passed; see reviews/ch20-mathematics.md for exact scope; separate historical review pending."
+    },
+    {
+      "id": "C20-R16",
+      "anchor": "exact-zeeman-compression",
+      "category": "exact compression followed by explicitly approximate atom model",
+      "statement": "three exact compressed Dirac magnetic matrixelements; leading Bose–Basu quadratic and unmixed endpoints",
+      "proof": "Exact three compressed entries; diagonal vs mixed normalization distinct; corrected source N/n crosswalk; two required Sonine overlaps; radial cross-term cancellation, bracket4N and leading −hbar c/M; n1 absent term removed before square root; original D2 field cancellation; finite eigenvalues, correct large-field intercept/slopes and symmetry-qualified omitted-sector conditions.",
+      "sources": [
+        "B43 P252–256",
+        "D2 pp358–361"
+      ],
+      "boundary": "not exact allfield atom; omitted sectors/diamagnetism and common-radial approximations stated; no fullatom uniformerror bound",
+      "review": "Bounded mathematics/source recheck passed; see reviews/ch20-mathematics.md for exact scope; separate historical review pending."
+    },
+    {
+      "id": "C20-R17",
+      "anchor": "negative",
+      "category": "exact equation symmetry and finite-mode algebra; documented history",
+      "statement": "charge conjugation changes q sign not mass; finiteholes have opposite relative charge and positive relative energy; distinguish1928/1930/1931/observations",
+      "proof": "Charge conjugation; real cosine-potential counterexample using normalized disjoint L2 momentum packets; finite-mode holes and massive-free infinite sum qualification; separately sourced historical sequence.",
+      "boundary": "not infinite vacuum/QFT existence proof",
+      "sources": [
+        "D30 all6pages",
+        "O pp562–563",
+        "D31 introductory retypeset pp1–3",
+        "A33 all4originalpages"
+      ],
+      "review": "Bounded mathematics/source recheck passed; see reviews/ch20-mathematics.md for exact scope; separate historical review pending."
+    }
+  ],
+  "equation_ranges": [
+    {
+      "ids": "20.1–20.2",
+      "anchor": "scalar",
+      "status": "model postulate and proved conservation; scalar magnetic limit explicitly formal"
+    },
+    {
+      "ids": "20.3–20.5",
+      "anchor": "clifford",
+      "status": "proved representation/linearization"
+    },
+    {
+      "ids": "20.6–20.8",
+      "anchor": "cover",
+      "status": "proved spin-cover/algebra; source divisions repaired"
+    },
+    {
+      "ids": "20.9–20.10",
+      "anchor": "covariance",
+      "status": "proved with smoothness/flux qualifications"
+    },
+    {
+      "ids": "20.11–20.13",
+      "anchor": "domains",
+      "status": "proved full3Dfree domain/spectrum/evolution"
+    },
+    {
+      "ids": "20.14–20.15",
+      "anchor": "plane",
+      "status": "proved exact normalization and signs"
+    },
+    {
+      "ids": "20.16–20.22",
+      "anchor": "nonrelativistic",
+      "status": "exact blockidentity/Pauli algebra; controlled free remainder; field c−2 explicitly formal; free uniformB exact"
+    },
+    {
+      "ids": "20.23–20.26",
+      "anchor": "angular",
+      "status": "proved scalar/angular normalization and radial separation"
+    },
+    {
+      "ids": "20.27–20.34",
+      "anchor": "coulomb",
+      "status": "proved restricted-domain spectrum, fixedlabel analytic expansion, normalized radialmoments"
+    },
+    {
+      "ids": "20.35–20.38",
+      "anchor": "multiplets",
+      "status": "proved finite angular/radial matrixelements"
+    },
+    {
+      "ids": "20.39–20.44",
+      "anchor": "zeeman",
+      "status": "exact compression and finite model; atomic approximation explicitly qualified"
+    },
+    {
+      "ids": "20.45",
+      "anchor": "negative",
+      "status": "exact finite-mode bookkeeping only"
+    }
+  ],
+  "notation": {
+    "metric": "eta(+---), x0=ct",
+    "charge": "signedq; electron−e; SI A0=phi/c; pi=p−qA",
+    "M": "mc2 restenergy",
+    "E": "totalenergy",
+    "epsilon": "E−M",
+    "kappa": "Signed angular integer; original Dirac signed j=κ after the explicit ρ2 Hamiltonian-basis conjugation; modern total j=|κ|−1/2.",
+    "j": "nonnegative physical totalangularlabel |kappa|−1/2",
+    "mj": "magneticquantumnumber distinct frommass",
+    "g": "Coulomb Zalpha, not magnetic gfactor",
+    "gamma_radial": "sqrt(kappa2−g2), not gammamatrix",
+    "rho": "probabilitydensity in20.4; scoped radialcoordinate in20.9",
+    "b": "radialdimensionlessparameter gM/sqrt(M2−E2)",
+    "b_B": "magneticenergy muBB",
+    "spinors": "u†u=w†w=1; plane waves generalized, notL2",
+    "B43_crosswalk": "Original k=κ, radial μ=γ, n=n_r, N=n+μ=ν; original azimuthal μ=m_j−1/2. Source N is not polynomial degree."
+  },
+  "source_inspection": [
+    {
+      "id": "D1",
+      "file": "sources/primary/ch20_dirac1928a.pdf",
+      "edition": "original-page scan",
+      "actually_viewed": "all15pages610–624",
+      "status": "full sourceimages viewed; no copyrightfacsimile embedded"
+    },
+    {
+      "id": "D2",
+      "file": "sources/primary/ch20_dirac1928b.pdf",
+      "edition": "original-page scan",
+      "actually_viewed": "all11pages351–361"
+    },
+    {
+      "id": "D30",
+      "file": "sources/primary/ch20_dirac1930.pdf",
+      "edition": "originalpages plusarchivecover",
+      "actually_viewed": "PDF2–7 original360–365; PDF1cover nottechnicaltext"
+    },
+    {
+      "id": "O",
+      "file": "sources/primary/ch20_oppenheimer1930.pdf",
+      "edition": "Caltech original scan",
+      "actually_viewed": "both pages562–563; unrelatednextletter excluded"
+    },
+    {
+      "id": "D31",
+      "file": "sources/primary/ch20_dirac1931.pdf",
+      "edition": "retypeset13page text",
+      "actually_viewed": "introductory PDF1–3 (not originalimages)",
+      "access_limits": "Westlake original403, RoyalSociety toolaccessfailed, Princeton401/TLS, psiquadratTLShandshake; original60–61 collation remains open"
+    },
+    {
+      "id": "S",
+      "file": "sources/primary/ch13_schrodinger1926_iv.pdf",
+      "edition": "originalGerman",
+      "actually_viewed": "Original printed pages132–134: p133 prior retained image, p132/p134 newly rendered and viewed for C20.",
+      "scope": "§6 originalformal-substitution andspinlimit"
+    },
+    {
+      "id": "K",
+      "file": "sources/primary/ch20_klein1926-original.pdf",
+      "edition": "IA original boundvolume37 extraction",
+      "actually_viewed": "895,903,904,906; earlier offbyone extraction corrected beforefreeze",
+      "receipt": "28April1926 original895",
+      "other_edition": "ch20_klein1926.pdf isGerman2018reprint"
+    },
+    {
+      "id": "G",
+      "file": "sources/primary/ch20_gordon1926-original.pdf",
+      "edition": "IA original boundvolume40 extraction",
+      "actually_viewed": "Original117–121,133; bound volume contentsIII issue1–2 closure29November1926; exact delivery unknown",
+      "receipt": "29September1926 original117",
+      "date_conflict": "DOImetadata1926January precedesreceipt; IAvol40catalogue1927; exactissuedaynotclaimed"
+    },
+    {
+      "id": "B39",
+      "file": "research/bose-corpus-audit-volume.pdf",
+      "edition": "1994original-languagereprint notoriginaljournalissue",
+      "actually_viewed": "all P226–236; source227tables,231–232factorization,234–236spinorreduction"
+    },
+    {
+      "id": "B43",
+      "file": "research/bose-corpus-audit-volume.pdf",
+      "edition": "1994original-languagereprint notoriginaljournalissue",
+      "actually_viewed": "allP248–256; received22Sept1943,uniformfieldP248/252,approxP253/255/256",
+      "page_conflict": "reprintcredit301–308 vsINSAstarting302"
+    },
+    {
+      "id": "A33",
+      "file": "sources/primary/ch20_anderson1933.pdf",
+      "edition": "Caltech original4pagesplus4enlargedfigures",
+      "actually_viewed": "all8PDFpages491–494andappendedfigures",
+      "other_edition": "ch20_anderson1933-retypeset.pdf separatelyinspected"
+    },
+    {
+      "id": "A32",
+      "edition": "publishermetadataandcitationinA33",
+      "actually_viewed": "Original238–239 in C21 retained images; signature1September versus issue9September1932; adjacent articles excluded"
+    },
+    {
+      "id": "DA",
+      "edition": "publishermetadataandabstract",
+      "actually_viewed": "metadata/abstractonly; notfull1930annihilationcalculation"
+    },
+    {
+      "id": "FW",
+      "edition": "publishermetadataandabstract",
+      "actually_viewed": "metadataonly; notoriginalpages"
+    },
+    {
+      "id": "G28",
+      "file": "sources/primary/ch20_gordon1928-original.pdf",
+      "actually_viewed": "all11–14; boundvolumecontentsIII closure5April1928",
+      "scope": "selected exact radial-spectrum argument locations; no priority or full convention equivalence claim"
+    },
+    {
+      "id": "Da28",
+      "file": "reviews/history-review-20-darwin.pdf",
+      "actually_viewed": "654,672–673,680 only",
+      "scope": "selected original attribution, recurrence termination, eq8.8–8.9 and summary; other23pages not technically collated"
+    }
+  ],
+  "literal_source_discrepancies": [
+    {
+      "source": "B39P228–229PropII",
+      "literal": "det+1 symmetricorthogonal implies trace0",
+      "counterexample": "I4and−I4",
+      "repair": "trace4,0,−4; sourcegenericdivisions replacedbycompletequadraticformfactorization",
+      "cause": "notclaimed"
+    },
+    {
+      "source": "B43P251vsP252",
+      "literal": "Gprefactor1+E0/E vs1+E/E0",
+      "repair": "normalize modernradialfunctions20.33; exacttests saved",
+      "cause": "notclaimed"
+    },
+    {
+      "source": "B43P255eq4.1–4.2",
+      "literal": "moments contain E0/E",
+      "recomputed": "E/E0 from20.34",
+      "limit": "bothapproach1 inthefinalapproximation",
+      "cause": "notclaimed"
+    },
+    {
+      "source": "B43 P255 mixed expressions and (4.4)–(4.5)",
+      "literal": "Right sides 2sqrt((N−l)(N+l+1)), 2sqrt((N+l)(N−l−1)), with source N=n+μ. Displayed left polynomial indices differ across expressions.",
+      "reconstruction": "Required overlaps T_n^μ T_(n−1)^(μ+1) and T_(n−1)^μ T_(n−2)^(μ+1) give exactly these right sides after μ≈l. Original journal collation of differing left indices remains open.",
+      "correction": "Earlier author factor-two criticism conflated N with n and a different overlap; removed after independent source-image review. No factor-two error is attributed to the right sides."
+    },
+    {
+      "source": "B39 P231 and P235",
+      "literal": "P231 writes spur C=spur S=μ then S=μI+λPQ. P235 determinant1 permits bilinear norm±1.",
+      "repair": "Modern scalar coefficient μ=trC/4; do not infer S special form from basis alone. Normalized orthogonal factors have bilinear norm+1, not merely determinant1."
+    }
+  ],
+  "figures": [
+    {
+      "id": "20.1",
+      "file": "figures/ch20-dispersion.svg",
+      "definition": "x=p/(mc) in[0,2.2],E/M=±sqrt(1+x2),quartic1+x2/2−x4/8",
+      "data": "441samples; unitsdimensionless",
+      "purpose": "twoexactbandsandlocalexpansionfailure",
+      "code": "code/ch20_compute.py"
+    },
+    {
+      "id": "20.2",
+      "file": "figures/ch20-zeeman.svg",
+      "definition": "l1,mj.5,Ea−.5,Eb+.5,bB[−4,4],eq20.44",
+      "data": "801samples;zero-fieldgapenergyunit",
+      "purpose": "finite2statecrossoverandweakfieldtangents;notmeasureddata",
+      "code": "code/ch20_compute.py"
+    }
+  ],
+  "remaining_obligations": [
+    {
+      "id": "C13-O03",
+      "destination": "C20",
+      "status": "scalarrelativisticmagneticbridge,normalorbitalZeeman,ordering/currentandspinorcomparison authored;independentreviewpending"
+    },
+    {
+      "id": "BOSE-O04",
+      "destination": "C20",
+      "status": "fullalgebraicdecomposition,exceptionalrepair,component/kernel authored;independentreviewpending;originaljournalissuecollationopen"
+    },
+    {
+      "id": "BOSE-O06",
+      "destination": "C20",
+      "status": "normalizedradial/mixedmatrix/quadratic/limits authoredwithsourceerrorrecord;independentreviewpending;originalissueandcomparisonworksfullcollationopen"
+    },
+    {
+      "id": "C20-S01",
+      "destination": "C20sourcecompletion",
+      "status": "open",
+      "task": "collate originalDirac1931intro;originalBose1939/1943journalissues;exactGordonissuechronology;supportingFWoriginal;do notpromotereprint/metadata tooriginalread"
+    },
+    {
+      "id": "C20-S02",
+      "destination": "later scalar-electrodynamics/radiation corpus (C29/C42)",
+      "status": "open",
+      "task": "Klein1927full407–442,GordonfullCompton scattering117–133andcontemporaryFock/deBroglie/otherindependentwavepublications;selectedscalarbridgeisnotfullcorpus"
+    },
+    {
+      "id": "C20-O01",
+      "destination": "C29/C43radiation/Diracfields",
+      "status": "open",
+      "task": "Dirac1930annihilation361–375andquantizedradiation/scatteringnegativeintermediateargument;selectedhistoryandfiniteholesdonotdischargefullrates"
+    },
+    {
+      "id": "C20-O02",
+      "destination": "C43",
+      "status": "open",
+      "task": "infinitemodefreeDiracfieldconstruction,localityandselectedspin-statisticsproof;no4DQEDexistenceclaim"
+    },
+    {
+      "id": "C20-O03",
+      "destination": "C47",
+      "status": "open",
+      "task": "1931monopolephasegeometryaftertheanti-electronintroduction"
+    },
+    {
+      "id": "C20-O04",
+      "destination": "C21",
+      "status": "communicatedtoconcurrentauthor",
+      "task": "fullpositron/muonapparatusinverseinferenceandlaterBlackett–Occhialinioriginalsequence;C20qualitativep=qBRdoesnotreplaceit"
+    },
+    {
+      "id": "C20-L01",
+      "destination": "Diraclife/corpusdossier",
+      "status": "separatebookobligation",
+      "task": "fullsourcedlifeandquantum-careerpublicationcrosswalk;C20doesnotclaimlifetimecompleteness"
+    }
+  ],
+  "independent_review": {
+    "mathematics": "Bounded pass in reviews/ch20-mathematics.md on ee43e13a; separately assigned reviewer review_ch15_recheck. Reviewer reports routing requested gpt-6.2-astra and does not independently attest runtime identity; root owns model-separation record.",
+    "history": "separate root-routed history review remains required",
+    "acceptance": "not claimed"
+  },
+  "author_checks": {
+    "computation": "code/ch20-results.json: all assertions pass. Ten Coulomb states, both Landau charge signs and raising/lowering/block checks, correct required Sonine overlaps and distinct auxiliary integral, direct angular quadrature, plane-spinor covariant sums and finite Zeeman formula.",
+    "presentation": "research/ch20-validation.json on ee43e13a:1440/390 document fits;1245MathJax containers;0 errors/failedimages/brokenlinks/duplicateIDs;6solutions open for print and restore state.",
+    "visual_inspection": "Final figures and browser SVGs, desktop/mobile opening and Sonine, mobile figure left/right views inspected; revised print33pages and actual solutionpage30 viewed.",
+    "review_status": "Author checks plus bounded independent mathematics/source pass; no overall acceptance claimed."
+  },
+  "repair_log": [
+    "Landau sign, raising/lowering coefficients, pair labels, N0, qB≠0 and Hermite completeness corrected.",
+    "Norm wording, early rest-energy definition, perturbed spectral evolution, rescaled projector denominators and cutoff evolution norm bounds corrected.",
+    "Explicit SL2C→four-spinor lift homomorphism and null-family incidence added.",
+    "Weak H1 Fourier characterization, compact graph core, and Hardy-limit passage supplied.",
+    "Angular norm recursion, branch orthogonality, one-dimensional edges, signed product recurrence and σ·r phase proof supplied.",
+    "Coulomb nonresonance, weak separation, polynomial dimension, H1 converse cutoff, multiplicities and endpoint threshold qualifications supplied.",
+    "Original D1 radial elimination and D2 transpose-dual, coordinate selection/intensity, and field cancellation routes supplied.",
+    "Original Dirac angular j sign translated correctly after ρ2 Hamiltonian conjugation: old j=κ.",
+    "B43 source N=n+μ distinguished from polynomial n. False factor-two criticism removed; correct consecutive overlaps, n1 exception and terminal bracket derived.",
+    "Physical electric-dipole spherical contraction/conjugate and equal detuning supplied.",
+    "Large-field finite intercept and branch swap, symmetry-restricted omitted-sector gaps, L2 mixing counterexample and physical infinite sum assumptions corrected."
+  ],
+  "frozen_sha256": "328c804a71da6805de3ad330973781e41d8e57c18334e1e035162a384cdf6a22",
+  "history_repair": {
+    "prior_hash": "ee43e13ace400e0b86852048d0f988e357691281bd1add6265cb4861094707e2",
+    "new_hash": "a926ec6d1e1fb646a08d3b5222a7da51e2b9a5a5f17b0f264aff61a9a96603c5",
+    "findings": "H20.02/H20.04/H20.10",
+    "change": "Add Gordon1928 and Darwin1928 selected exact-spectrum trail; Gordon121 current and Dirac611 explicit credit; issueclosure versus delivery; A32 original date separation. No equation or proof changes.",
+    "recheck": "Bounded independent history recheck passed, book/reviews/ch20-history.md",
+    "presentation": "Actual1440/390passed;34pagePDF final page inspected;6printsolutions restored"
+  },
+  "presentation_only_repair": {
+    "previous_sha256": "a926ec6d1e1fb646a08d3b5222a7da51e2b9a5a5f17b0f264aff61a9a96603c5",
+    "new_sha256": "328c804a71da6805de3ad330973781e41d8e57c18334e1e035162a384cdf6a22",
+    "delta": "MathJax tex.macros.slashed one-argument core not overlay added (33 bytes), plus LF-to-CRLF serialization. Removing macro AND normalizing CRLF to prior LF reconstructs a926ec6d. Scientific body text/proofs/sources unchanged.",
+    "actual_author_checks": "All4rendered slash blocks inspected at1440,390,andprint;1245math eachwidth;zero mjx-merror,fillred,strokered,pageerrors,failedimages,brokenlinks,documentoverflow;sixprintsolutionsopened/restored",
+    "independent_narrow_recheck": "PASS reported by /root/review_ch26_math; root acceptance separate"
+  }
+}

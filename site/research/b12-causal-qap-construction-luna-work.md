@@ -1,0 +1,282 @@
+# Causal construction and local QAP coefficients for the selected C61 field multiplet
+
+## Claim and boundaries
+
+This note develops two steps missing from the conditional causal-factorization route: (i) a causal time-ordered-product construction for the minimal axiom package used by locality, and (ii) an explicit passage from diagonal support to a local Wick polynomial with a power-counting bound. The model is the massive, Feynman-gauge, ξ=1 broken-SU(2) field multiplet used in the C61 reduction, at each fixed perturbative order. The propagating fields are the finite-component multiplet
+
+\[
+\Psi=(W^a_\mu,h,\chi^a,c^a,\bar c^a),\qquad a=1,2,3,
+\]
+
+with the ghosts odd and the other propagating fields even. The Nakanishi–Lautrup field is auxiliary: it is eliminated by the local Gaussian identity in `ch61-xi1-b12-reduction.md`, and any retained b insertion is reduced to finitely many local delta contacts and F insertions. K and L sources are external local-polynomial labels; they are never contracted. All propagating masses are strictly positive in this selected gauge. No massless, general-ξ, non-Abelian infrared, or nonperturbative claim is made.
+
+The target package is exactly: T0=1, T1 is the identity, graded symmetry, causal factorization, translation covariance, field independence, and the stated scaling-degree bound. The note constructs the first five directly by a common extension of labeled Wick-contraction kernels. Appendix A derives the remaining graph-product and extension estimates by a uniform causal-cone argument and vector-valued Taylor subtraction; the complete graded MWI-to-Slavnov identification and the restoration conditions remain separate obligations. Nonlinear BRST is handled through the local Master Ward Identity (MWI), not by assuming the nonlinear transformation is a derivation of the quantum star product. The additional unitarity, full Poincare covariance, action Ward identity, and Slavnov restoration are not proved here. This causal prescription is not identified with the B12 complete-boundary proper-time prescription; the two schemes remain distinct.
+
+## 1. Finite graded Wick algebra and the off-diagonal products
+
+Let \(\mathcal P\) be the algebra of finite polynomials in the jets \(\partial^\alpha\Psi_A\), with the usual graded-commutative multiplication. For every pair of propagating components, the free two-point Feynman contraction \(\Delta^{AB}_F\) is a translation-invariant distribution. In the selected model its scalar denominator is \((p^2-m_A^2+i0)^{-1}\), with \(m_A\in\{M,m_h\}\); the vector numerator is a constant metric tensor. A derivative of total order r on a contraction has short-distance scaling degree at most \(2+r\). The Grassmann propagator is an odd-pair contraction with the same scalar singularity; its Wick sign is the sign of the finite permutation needed to bring paired ghost factors together.
+
+At fixed n and for fixed input polynomials \(A_1,\ldots,A_n\), there are finitely many Wick contraction patterns. Each pattern leaves a finite local polynomial in uncontracted jets and a numerical coefficient distribution. This is the finite graded Wick expansion: it follows by expanding the finite-order contraction exponential, or by repeated use of the graded Leibniz rule on each polynomial. No infinite series in field degree occurs at fixed n. Crucially, the coefficient distributions are not extended separately for each displayed polynomial. Label every jet occurrence at every input by a slot, but index each numerical kernel only by the slots actually contracted and by their edge-derivative labels; unpaired spectator slots are not part of its normalization label. Extend each such contracted-slot kernel once. If an input field derivative removes an unpaired slot, the contracted-slot label is unchanged and the reduced input receives exactly the same extension coefficient. Thus differentiation commutes with extension and field independence holds across different input polynomials. Permuting inputs permutes contracted-slot labels and kernels; averaging the common extension over this finite graded permutation action imposes graded symmetry without changing any off-diagonal value.
+
+The off-diagonal products of contraction kernels exist as distributions. For scalar, vector, and ghost components the free Feynman kernels have the same causal wave-front orientation; derivatives and constant tensor numerators do not enlarge their wave-front sets. Hörmander's product criterion fails only if edge covectors can be chosen with zero sum at every vertex. Such a nonzero assignment is a conserved directed flow and contains a directed cycle. Its edges would form a closed chain of causal relations among the spacetime points. Minkowski space has no closed causal chain through distinct points. If some vertices coincide, first collapse each coincident cluster; the remaining nonzero cycle is still impossible, while contractions internal to the collapsed cluster are precisely the lower-order products already defined by induction. Therefore a finite contraction product is defined off the new total diagonal. This is the distribution-theoretic reason the causal recursion can be applied there; it is not an assumption that singular functions may be multiplied pointwise.
+
+Suppose T_k has been constructed for k<n. At a configuration \((x_1,\ldots,x_n)\) off the total diagonal, split the finite set of points into nonempty clusters I and J separated by a Cauchy surface, and define on that causal-ordering neighborhood
+
+\[
+T_n(A_1(x_1),\ldots,A_n(x_n))=T_{|J|}(A_J)\star T_{|I|}(A_I),
+\]
+
+with the later cluster on the left. Such neighborhoods cover the complement of the total diagonal: if the time coordinates are not all equal, separate the minimum-time cluster from the rest; if they are all equal but the points are not all coincident, separate one finite spatial cluster from its complement by a smooth spacelike graph. On an overlap, refine the two cluster decompositions by their common causal ordering. Associativity of the free graded star product and the already established lower-order causal-factorization equations make both definitions the same. Graded symmetry handles permutations of the entries and gives the same distribution on reordered neighborhoods. Thus the off-diagonal product is well defined inductively.
+
+The auxiliary b contractions do not enter this off-diagonal construction. Functional integration by parts in b gives \(b\mapsto-F\) for a single insertion and \(bb\mapsto FF+i\delta^{ab}\delta^4(x-y)\) for two; iterating gives a finite sum over partial pairings. Each term is either an ordinary local F insertion or a contact delta times a lower b-free product. Hence b adds local diagonal terms, not a propagating singular kernel.
+
+## 2. Extension at the new total diagonal
+
+Here is the extension step needed for each numerical Wick coefficient. Let \(t\in\mathcal D'(\mathbb R^N\setminus\{0\})\) have finite scaling degree s. Set \(r=\lfloor s-N\rfloor\); if r<0, the Taylor sum below is empty. Choose \(\chi\in\mathcal D(\mathbb R^N)\) equal to one near zero. For a test function f define
+
+\[
+R_r f(x)=f(x)-\chi(x)\sum_{|\alpha|\le r}\frac{x^\alpha}{\alpha!}\,\partial^\alpha f(0),\qquad
+t_\mathrm{ext}(f)=\lim_{\epsilon\downarrow0}t\big((1-\chi(x/\epsilon))R_r f(x)\big).
+\tag{1}
+\]
+
+The argument of t vanishes near zero, so it lies in its punctured-domain test space. To see convergence, split a punctured neighborhood into dyadic annuli of radii \(2^{-j}\). The remainder \(R_rf\) and all its derivatives of order k are \(O(|x|^{r+1-k})\). Scaling degree s implies an annulus of radius \(\rho\) contributes at most a constant times \(\rho^{N+r+1-s-\eta}\) for any fixed \(\eta>0\) small enough that \(N+r+1-s-\eta>0\). This is a convergent geometric series. The tail omitted by \(1-\chi_\epsilon\) therefore tends to zero. If f is supported away from zero, (1) equals t(f), so (1) extends t. The same dyadic estimate gives \(\operatorname{sd}(t_\mathrm{ext})\le s\). Applying this construction separately to each finite Wick coefficient extends T_n to the total diagonal without increasing its scaling degree.
+
+Changing \(\chi\), or making any other extension with the same bound, changes the result by a distribution supported at zero. The point-support lemma `b04-point-support-locality.md` then gives a finite sum \(\sum_{|\alpha|\le\lfloor s-N\rfloor}c_\alpha\partial^\alpha\delta\). This is the only freedom introduced at this induction step; it is a local normalization term.
+
+The minimal axioms are preserved as follows. T0 and T1 are fixed at their defining orders. Extend the universal labeled pairing kernels in relative coordinates, so common translations commute with (1); the same extension is then used for every polynomial input and its field derivatives. Average the finite collection of extensions over the permutation group with the graded action; this preserves the already symmetric off-diagonal distribution and gives graded symmetry on the diagonal. Since the extension acts only on numerical kernels and never on residual field jets, field independence is retained. Causal factorization is unchanged: the total diagonal has empty intersection with any configuration in which two nonempty clusters are separated by a Cauchy surface. The scaling-degree estimate is preserved by the extension construction. This proves existence of the minimal package stated above by induction on n once the partial-diagonal power-counting induction below is imposed for the off-diagonal coefficients.
+
+This construction does not silently supply unitarity, the field equation, the action Ward identity, or Lorentz covariance. In particular, an arbitrary cutoff \(\chi\) in relative coordinates need not be Lorentz invariant. Those extra normalization conditions require their own compatible extension choices. They are not used in the diagonal-support proof. If a later step uses them, it must prove them separately.
+
+## 3. Nonlinear BRST is handled by the graded Master Ward Identity
+
+The locality argument does not apply a nonlinear BRST map as a derivation of the quantum star product. For a local polynomial (Q^A(Psi)) with parity (|Q^A|=|Psi_A|+1) and a compactly supported test function h, define the localized variation by the graded left-derivative convention
+
+\[
+\delta_{hQ} F=\int d^4x\,h(x)Q^A(x)\frac{\delta_LF}{\delta\Psi_A(x)},\qquad
+E_A(x)=\frac{\delta_LS_0}{\delta\Psi_A(x)}.
+\tag{2}
+\]
+
+The signs in the sum over A are those of the fixed source-left convention in `ch61-st-counterterm-component.md`. Here δ_{hQ} is a variation of a local functional, not merely multiplication by h after varying its jet factors: when written as an integral of local jet polynomials, derivatives act on hQ and produce the usual current/contact terms. In the distributional kernel these are derivative-of-delta contacts. Classical BRST invariance is the local Noether identity that the sum of (Q^A E_A), the variation of the interaction, and the gauge-fixing/auxiliary terms vanishes modulo the explicitly retained b contacts. The MWI is the quantum insertion form of that equation-of-motion identity. Define a local anomaly \(\Delta_{hQ}\) recursively by
+
+\[
+T\!\left(e^{iS/\hbar}_{\otimes}\otimes
+\left[A_{hQ}+\delta_{hQ}S+\Delta_{hQ}(e^{S_{\otimes}})\right]\right)
+=\int d^4y\,h(y)
+T\!\left(e^{iS/\hbar}_{\otimes}\otimes Q^A(y)\right)E_A(y),
+\tag{3}
+\]
+
+where \(A_{hQ}=\int d^4x\,h(x)Q^A(x)E_A(x)\), and the interaction S is localized. At order zero set \(\Delta_{hQ}(1)=0\). At order n the unknown coefficient \(\Delta_{hQ}^{(n)}\) enters linearly through \(T_1(\Delta_{hQ}^{(n)})=\Delta_{hQ}^{(n)}\); all other terms involve already defined lower coefficients and the given T-products. Thus (3) defines a unique coefficient, linear in h, by finite induction, without assuming that \(\delta_{hQ}\) is a derivation of the quantum star product.
+
+To make the induction concrete, expand (3) at fixed order n and polarize the n interaction entries into independent local polynomials \(L_1(x_1),\ldots,L_n(x_n)\). Write the unsmeared insertion kernel as \(\Delta_n(L_1(x_1),\ldots,L_n(x_n);Q(y))\); its pairing with h(y) is the corresponding coefficient of \(\Delta_{hQ}\). If \(\operatorname{Pol}_n\) extracts the symmetric multilinear coefficient, the recursive term has the form
+
+\[
+\begin{aligned}
+\Delta_n=\operatorname{Pol}_n\Big[&T_{n+1}(L^{\otimes n},Q^A)E_A
+-T_{n+1}(L^{\otimes n},Q^AE_A)
+-nT_n(L^{\otimes(n-1)},Q^A\frac{\delta L}{\delta\Psi_A})\\
+&-\sum_{\ell<n}\binom n\ell T_{n-\ell+1}(L^{\otimes(n-\ell)},\Delta_\ell(L^{\otimes\ell};Q))\Big],
+\end{aligned}
+\tag{4}
+\]
+
+with the powers of \(i/\hbar\) absorbed into the interaction arguments and all terms carrying the common insertion coordinate y. In the polarized third term the local variation is the distributional kernel
+\(Q^A(y)\sum_\alpha(\partial^\alpha\delta)(x_i-y)\,\partial L_i(x_i)/\partial(\partial^\alpha\Psi_A)\); this is where derivatives of h and the source/contact terms enter. Before solving the recursion, the \(\ell=n\) term is \(T_1(\Delta_n)=\Delta_n\), so the coefficient is unique once lower orders are fixed.
+
+For its support, collect the first three terms and the lower-\(\Delta\) sum into the auxiliary distribution \(M_{n,1}\) used in the B-D proof. Away from the total diagonal use the finite-point causal-separation lemma (B-D Eq. (5.24), p.14): there is a partition K and K^c of the input labels, with K^c nonempty, such that the entire block {x_j:j in K^c} is separated from {x_i:i in K} together with y by a Cauchy surface. This block split keeps coincident input labels together. Causal factorization factors each term into the separated K^c product and the remaining lower-point product containing y. Substitute the order-<n MWI for that whole lower block. The terms with \(Q^A\delta L_i/\delta\Psi_A\) cancel the variations of the inputs in K; the lower-\(\Delta\) terms cancel the inserted lower-block contribution. The remaining difference is a free equation-of-motion contact. The bracket in this cancellation is the free Peierls bracket, whose kernel is the causal propagator \(\Delta=\Delta_{\rm ret}-\Delta_{\rm adv}\), equivalently the graded antisymmetric part of the free \(\Delta^+\) star kernel. It is not the Feynman contraction: \(E\Delta_F=\delta\), whereas \(E\Delta^+=0\) and \(E\Delta=0\). The relevant graded identity is
+
+\[
+\{F,Q^AE_A\}_0=\{F,Q^A\}_0E_A,
+\tag{4}
+\]
+
+because the free causal propagator solves the homogeneous equation in each argument. The separated difference vanishes. Equivalently, in the positive-frequency star-kernel calculation the homogeneous equation kills the separated term, while the local \(E\Delta_F=\delta\) contribution is retained as the derivative-of-delta contact already present in the recursion. The proof uses componentwise left derivatives and Koszul signs; it does not use a star-derivation property for nonlinear Q. Since every non-total-diagonal configuration has such a separating neighborhood, \(\operatorname{supp}\Delta_n\) lies on the total diagonal. This is the multicomponent graded form of the induction carried out in Brennecke–Dütsch (0801.1408), pp.14–15, Eqs.(5.23)–(5.25); their paper treats the real scalar field, so the finite-component and ghost-sign extension is proved here by componentwise expansion, not claimed as their theorem.
+
+The componentwise contact identity can be checked directly from the star product. Write its contraction exponential with \(\Delta_+^{AB}\), and write \(E_A=K_{AB}\Psi^B\) for the free matrix Euler operator. The selected ξ=1 quadratic kernels are diagonal by species after b elimination; each free component satisfies \(K_{AB}\Delta_+^{BC}=0\) in the distributional sense. Every cross-contraction of a field derivative with \(E_A\) is therefore zero, leaving only the graded product \(Q^AE_A\) times the other factor. This proves the finite-multiplet analogue of the scalar identity used in the source. In contrast \(K\Delta_F=\delta\); when the same algebra is written with time-ordered contractions, the nonzero delta is precisely the local contact that must stay in (4). The auxiliary b equation is not part of this matrix inversion; its local contacts were separately reduced above.
+
+The counterexample in Terra's review is a useful boundary check: for a commutative field-independent Wick product with \(\phi\star\phi=\phi^2+H\) and a nonlinear even variation (s\phi=\phi^2), one has (s(\phi\star\phi)=2\phi^3), but ((s\phi)\star\phi+\phi\star(s\phi)=2\phi^3+4H\phi). Thus the direct causal-factorization defect proof applies only to a true derivation of the product; equation (3) is the required nonlinear Ward bridge.
+
+For BRST, apply (3) to the finite list (Q^A=s\Psi_A), including (s\bar c=b) and (sb=0), and sum with the fixed signs. The source insertions (K_A s\Psi_A) and (L sc) are nondynamical local polynomial inputs. The sum of the MWI anomalies is therefore local. This proves only the local form of the first nonzero breaking once all lower-order identities have been restored in this same causal prescription; it proves neither that the lower identities can be restored nor that the local anomaly is cohomologically trivial.
+
+The map to the source-extended Slavnov functional uses the connected-tree/proper-vertex identity, not merely cancellation in a Legendre chain rule. Define connected products \(T^c\) by the partition recursion (Brennecke–Dütsch, Eq. (4.1)); the linked-cluster identity gives \(T(e^{iS/\hbar}_{\otimes})=\exp(T^c(e^{iS/\hbar}_{\otimes}))\). Define the proper-vertex map \(\Gamma\) recursively by their Eq. (4.6). For homogeneous entries, its polarized recursion is
+\[
+\Gamma_n(F_1,\ldots,F_n)= (i/\hbar)^{n-1}T_n^c(F_1,\ldots,F_n)
+-\sum_{\substack{\pi\in\mathfrak P_n\\|\pi|\ge2}} (i/\hbar)^{|\pi|-1}\epsilon(\pi;F)\,T^c_{\rm tree,|\pi|}\!\left(\Gamma_{|B_1|}(F_{B_1}),\ldots,\Gamma_{|B_{|\pi|}|}(F_{B_{|\pi|}})\right),
+\tag{11a}
+\]
+where \(\mathfrak P_n\) is the set of partitions into blocks B, each block is ordered by its least input index, and \(\epsilon(\pi;F)\) is the Koszul sign for the permutation that brings the homogeneous entries into that block order. The base is \(\Gamma_1(F)=F\). At each n the right side uses only lower \(\Gamma_j\), so induction defines the symmetric multilinear map uniquely. Expanding the linked-cluster identity and collecting the coefficient of \(F_1\otimes\cdots\otimes F_n\), each set partition occurs exactly once with this Koszul sign; the one-block term is \(T_n^c\), while every partition with at least two blocks is the second term in (11a). Rearranging gives the polarized identity (their Eq. (4.8))
+For a low-order sign check, \(\Gamma_2(F_1,F_2)=(i/\hbar)[T_2^c(F_1,F_2)-T^c_{\rm tree,2}(F_1,F_2)]\). At n=3, order blocks by their least input index as in (11a). The two-block terms are \(- (i/\hbar)T^c_{\rm tree,2}(F_1,\Gamma_2(F_2,F_3))\), \(- (i/\hbar)(-1)^{|F_2||F_3|}T^c_{\rm tree,2}(\Gamma_2(F_1,F_3),F_2)\), and \(- (i/\hbar)T^c_{\rm tree,2}(\Gamma_2(F_1,F_2),F_3)\); the three-singleton term is \(-(i/\hbar)^2T^c_{\rm tree,3}(F_1,F_2,F_3)\). These are the four nontrivial partitions, with the Koszul signs of the concatenation permutation. For C61, the odd K sources multiply odd BRST variations of bosonic fields, while the even L source multiplies the even variation sc. With source-left ordering, \(\delta_L(K_AQ^A)/\delta K_A=Q^A\) and \(\delta_L(Lsc)/\delta L=sc\); the Slavnov products retain the order \(\Gamma_{K_A}\Gamma_{\phi_A}\) and \(\Gamma_L\Gamma_c\). The antighost contribution remains the separate term \(b\Gamma_{\bar c}\). This low-order check fixes the source/product signs; the componentwise MWI-to-Slavnov identification is still a source-guided graded extension.
+\[
+T^c(e^{iS/\hbar}_{\otimes}\otimes F)=T^c_{\rm tree}(e^{i\Gamma(e^S_{\otimes})/\hbar}_{\otimes}\otimes\Gamma(e^S_{\otimes}\otimes F)).
+\tag{11}
+\]
+It follows from the partition recursion by induction on the number of entries; each partition into connected components appears once, and tree contractions join those components. Apply (11) to both sides of the anomalous MWI (3), and use the classical tree MWI for terms without \(\Delta\). This yields
+\[
+\Gamma(e^S_{\otimes}\otimes Q(y))\frac{\delta(S_0+\Gamma(e^S_{\otimes}))}{\delta\Psi(y)}
+=\Gamma\!\left(e^S_{\otimes}\otimes\left[Q(y)\frac{\delta(S_0+S)}{\delta\Psi(y)}+\Delta_Q(S;y)\right]\right),
+\tag{12}
+\]
+with h-smearing and component grading as in (3). This is the multicomponent analogue of Brennecke–Dütsch Eqs. (5.10), (5.16), pp. 11–13. Introduce external K,L sources for \(Q^A=s\Psi_A\); their derivatives insert precisely those Q factors. The terms without \(\Delta\) combine, with the fixed source-left signs, into
+
+\[
+\mathcal S(\Gamma)=\int d^4x\left(\Gamma_{K_W}\Gamma_W+\Gamma_{K_\Phi}\Gamma_\Phi+\Gamma_{K_{\Phi^\dagger}}\Gamma_{\Phi^\dagger}+\Gamma_L\Gamma_c+b\Gamma_{\bar c}\right),
+\tag{5}
+\]
+
+with the odd derivatives taken on the left. The linear antighost term is the \(Q^{\bar c}=b\) identity and contributes the final term in (5); b remains the same local auxiliary insertion. The classical contribution cancels by \(\mathcal S(\Sigma)=0\). Let \(\mathcal A_{\rm BRST}(S)\) denote the sum of all component anomalies with exactly the K,L source assignments and graded signs appearing in (5), including b-contact terms. Once the stated OFF-SHELL identity with the proper-insertion map has been established, lower-order restoration of the full Slavnov functional implies lower-order vanishing of this combined insertion: the proper-insertion map is the identity at tree level and is formally invertible. The coefficientwise proof is in ch61-proper-insertion-triangular-root.md. This implication requires equality as an off-shell functional, not only a vacuum or on-shell evaluation. By linearity of \(\Gamma\), the proper-vertex breaking is \(\Gamma(e^S_{\otimes}\otimes\mathcal A_{\rm BRST})\). If its first nonzero local insertion coefficient is at \(\hbar^r\), the formal-loop identity \(\Gamma(e^S_{\otimes}\otimes F)=F+O(\hbar)\) shows that the order-r breaking is exactly that local coefficient; higher-loop corrections to it start at order r+1. Thus the first nonzero Slavnov breaking is local under the stated combined-insertion restoration condition. No individual component anomaly is assumed to vanish, and no star-derivation property is invoked.
+
+## 4. Power counting for the finite multiplet
+
+Assign the selected C61 symmetric weights
+
+\[
+[W]=[h]=[\chi]=[c]=[\bar c]=1,\qquad [\partial]=1.
+\]
+
+For a homogeneous local input \(A_i\), let \(d_i\) be its engineering dimension, counting derivatives and positive mass dimensions in coefficients. A Wick contraction pairs two field jets of dimensions \(u\) and \(v\), with total contraction scaling degree at most \(u+v\): in four dimensions the undifferentiated propagator has degree 2, exactly the sum 1+1, and each derivative raises both sides by one. The joint scaling estimate follows by induction on n, without treating overlapping subgraphs as independently integrated factors. The base n=1 is the identity map. At order n, resolve each collision stratum into clusters and expand the numerical Wick coefficients on causal split charts. Inductively, each lower numerical coefficient obeys its bound under simultaneous dilation of any of its collision clusters. Appendix A proves the uniform product estimate for causal cross-contractions; a cross-contraction internal to a collapsing cluster contributes at most the sum of its two endpoint-jet dimensions, while a line from that cluster to a fixed quotient point has degree zero. Summing all such degrees counts each paired jet once, and leaves exactly the unpaired jets in the residual Wick monomial C. Thus on every chart
+
+\[
+\operatorname{sd} t_C\le \sum_i d_i-\dim C.
+\tag{2}
+\]
+
+For a fixed collision partition, finitely many cluster patterns and causal split charts cover the compact set of directions approaching that stratum. A finite partition of unity combines their estimates with the same degree and finitely many constants. The product and extension lemmas in Appendix A therefore prove (2) jointly, including nested approaches to partial diagonals, for the fixed Taylor normalization. At a partial diagonal the lower T-product, already extended by induction, supplies the coefficient there. If an earlier extension on a subcluster I contributes a local vertex \(\partial^\alpha\delta^{4(|I|-1)}\,C'\), the bound from the joint estimate and the extension order is
+
+\[
+|\alpha|+\dim C'\le \sum_{i\in I}d_i-4(|I|-1).
+\tag{2a}
+\]
+
+This is the dimension of the effective local vertex after integrating the |I|−1 relative coordinates. Treat that local term as one input in the quotient chart; (2a) makes the quotient's total input degree no larger than before contraction, so the same cross-contraction count gives (2) for the glued coefficient. Intersecting collision strata are treated by their common refinement in configuration space before any new extension is made; the construction never multiplies two independently extended overlapping counterterms. This completes the finite collision-stratum induction; no factorization or independent integration of divergent subgraph factors is used. No factorization of divergent subgraph integrals is used.
+
+For the anomaly produced by a local transformation, let Q be the polynomial multiplying the free Euler derivative in the classical identity, and let L_i be n interaction densities, each of dimension at most four. In d=4 the Euler derivative has dimension 3. The anomalous term has the local form
+
+\[
+\Delta_n(L_1(x_1),\ldots,L_n(x_n);Q(y))
+=\sum_{\alpha}\partial^\alpha\delta^4(x_1-y)\cdots\delta^4(x_n-y)\,P_\alpha(y).
+\tag{6}
+\]
+
+The relative delta has scaling degree \(4n+|\alpha|\). The coefficient power count from (2), applied to the insertion Q times the Euler derivative and the n interaction entries, therefore gives
+
+\[
+|\alpha|+\dim P_\alpha
+\le \sum_{i=1}^n\dim L_i+\dim Q+3-4n
+\le \dim Q+3.
+\tag{7}
+\]
+
+The second inequality uses only \(\dim L_i\le4\). For the C61 nonlinear BRST variations, the largest symmetric dimension of Q is 2: \(sW=\partial c+gWc\), \(s\Phi=gc\Phi\), and \(sc= gcc\). Thus the first breaking is allowed dimension at most 5. In particular the symmetric-dimension-five candidate \(cF_{\mu\nu}F^{\mu\nu}\) is retained. The auxiliary \(b\) terms are treated by the local pairing identity above; their dimension-two contacts do not introduce an unaccounted propagator or a nonlocal coefficient.
+
+The scaling-degree axiom for the T-products gives the same local bound directly: apply it to the n inputs \(L_i\) and the insertion \(Q^AE_A\), whose engineering dimension is \(\dim Q^A+3\), then subtract the relative-coordinate dimension \(4n\) consumed by the delta support. This is exactly the first inequality of (7). The selected-model construction of this axiom is given by the collision-stratum induction in Appendix A below; it is a graphwise joint dilation estimate, not an inference from a finite cover of causal patches. The MWI induction uses those same causal products, so the anomaly inherits the bound. The use of (7) does not identify the permitted local polynomial with a B12 cutoff counterterm, and it does not classify its BRST cohomology. The latter is a separate finite-dimensional algebraic problem after the actual quantum breaking is shown to have this form.
+
+## 5. Why diagonal support gives a local Wick polynomial here
+
+There are two distinct implications. Support alone gives delta derivatives with coefficients that may still be arbitrary distributions in the common coordinate; it does not say those coefficients are field polynomials. In the present construction, field independence and the finite graded Wick expansion supply the missing field-algebra statement.
+
+The MWI coefficient Δ_n just constructed is a finite polynomial functional because it is built from finitely many finite-degree inputs and the common field-independent Wick contraction maps. Write its causal Wick expansion with explicit field-point variables:
+
+\[
+\Delta_n(x_1,\ldots,x_n,y)=\sum_{k=0}^{K}\int dz_1\cdots dz_k\, f_{n,k}(x_1,\ldots,x_n,y;z_1,\ldots,z_k)\,\Psi(z_1)\cdots\Psi(z_k),
+\tag{8}
+\]
+
+with component labels, graded symmetrization, and derivatives included in the finite sum. The coefficient distributions \(f_{n,k}\) are numerical; they are not arbitrary operator-valued matrix elements. Expansion coefficients cannot be read off by claiming that fields at different points are independent after restricting to partial diagonals: for example, \(\delta(x_1-x_2)[\Psi(x_1)-\Psi(x_2)]\) is zero as a functional although its displayed coefficients are nonzero.
+
+Use finite polarization to extract unique numerical coefficient kernels instead. Regard \(\Delta_n\) as a polynomial functional of arbitrary smooth classical field configurations. Its symmetric/graded-symmetric m-th functional derivative at the zero configuration uniquely determines \(f_{n,m}\) in (8), by the ordinary polarization identity (and fixed left derivatives for odd components). Since \(\Delta_n\) vanishes off the external total diagonal for every field configuration, each such derivative vanishes there as a distribution in the external variables. Field independence gives the separate spectator-support statement: for every T-product,
+\[
+\frac{\delta_L T(A_1(x_1),\ldots,A_r(x_r))}{\delta\Psi_A(z)}=\sum_{i=1}^r\sum_\alpha(\partial^\alpha\delta^4)(x_i-z)\,T\!\left(A_1,\ldots,\frac{\partial_LA_i}{\partial(\partial^\alpha\Psi_A)},\ldots,A_r\right),
+\tag{9}
+\]
+with the corresponding graded signs. In the first two terms of (4), a field derivative can hit only one of the local inputs at its displayed x_i or the Q/E insertion at y; (9) places the new field point there. In the third term, differentiating the local jet polynomial \(Q^A\delta L_i/\delta\Psi_A\) likewise places it at x_i or y, including the derivative-of-delta contacts. In each lower-anomaly term, the induction hypothesis says \(\Delta_\ell\) is a local polynomial at its common point, so its field derivative adds a delta at that point, which is already one of the remaining x_i or y variables. The graded Leibniz rule introduces signs but no new support. This proves inductively that every field-point argument \(z_j\) in a coefficient kernel must lie at an input point \(x_i\) or at y; this is spectator locality, distinct from external total-diagonal support. Combining the two support statements forces \(z_j=y=x_1=\cdots=x_n\) for every j. This is the componentwise graded version of Brennecke–Dütsch (0801.1408), Eqs. (5.28)–(5.31), pp. 15–16. Thus the point-support theorem applies to each uniquely polarized numerical kernel in all relative variables, not to a nonunique pointwise field expansion. In relative variables \(y_i=x_i-y\), \(w_j=z_j-y\), it yields
+
+\[
+f_{n,k}(y_1,\ldots,y_n,w_1,\ldots,w_k)=\sum_{\alpha,\beta}c_{\alpha\beta}\,\partial^\alpha\delta^{4n}(y_1,\ldots,y_n)\,\partial^\beta\delta^{4k}(w_1,\ldots,w_k).
+\tag{10}
+\]
+
+Translation covariance makes the coefficients independent of the common coordinate y: they are constants or formal series in the fixed masses and couplings. Substitution into (8), followed by integration by parts, gives a finite local polynomial in \(\Psi(y)\), its jets, and fixed parameters. This proves the Wick-polynomial conclusion without confusing numerical coefficient distributions with operator-valued distributions. Translation covariance alone would not make arbitrary operator-valued diagonal coefficients constant; here constancy follows for the numerical coefficients of the constructed field-independent Wick expansion.
+
+This argument is about the numerical coefficient distributions in the Wick expansion. It does not infer that arbitrary matrix elements of a translation-covariant operator-valued distribution are constant. If one works with operator-valued distributions rather than the constructed polynomial field algebra, a local-composite/Wick-algebra closure hypothesis is still needed.
+
+## Appendix A. Graph form of the joint scaling induction
+
+Fix a Wick pairing graph G at order n, including all derivative orders on its lines. For a cluster I of input vertices, let \(H_I\) be the multiset of field jets at I not paired to another vertex in I; it includes uncontracted fields and half-edges paired to vertices outside I. Write \(d(H_I)\) for their total engineering dimension. Under the simultaneous transverse dilation that collapses exactly I while the quotient configuration is fixed, every line with both endpoints in I scales with degree at most the sum of its two endpoint-jet dimensions. A line from a collapsing vertex to a fixed quotient point need not be pointwise smooth if that point is null-separated. For one cross-edge, its distributional family is bounded: in linear coordinates \(a=x_*-x_j\) for the quotient separation and \(u\) for the internal cluster coordinate, it is \(D_F(a+\epsilon u)\). For a compactly supported test \(\varphi(a,u)\), the pairing is \(\langle D_F(a),\int du\,\varphi(a-\epsilon u,u)\rangle\), whose test-function seminorms are bounded uniformly for \(0\le\epsilon\le\epsilon_0\). This proves degree zero for a single cross-edge, even at lightlike quotient separation. It does not by itself bound a product of cross-edges or a product with a lower renormalized cluster: the wavefront cones can approach a nontransversal configuration as \(\epsilon\to0\). For example, opposite boundary values \((x+i0)^{-1}(x-\epsilon-i0)^{-1}\) develop a \(1/\epsilon\) delta contribution although each translated factor is bounded.
+
+The missing hypothesis needed to complete the scaling induction is the strengthened uniform microlocal collision estimate (UMCE). It has two parts. First, on each compact causal split chart, the wavefront cones of every lower T-product coefficient and finite causal cross-edge graph (the Δ+ edge on an ordered split chart) must remain uniformly separated from a zero-sum covector configuration as the cluster scale \(\epsilon\downarrow0\). More explicitly, for all relevant wavefront covectors \(v_j^\epsilon\) of the factors at a common base point (including, but not limited to, delta-jet conormals), require a chart-dependent \(c>0\) such that \(|\sum_j v_j^\epsilon|\ge c\sum_j|v_j^\epsilon|\) whenever the product criterion tests a nonempty collection of factors. Second, the rescaled families must be uniformly bounded in the corresponding normal Hörmander topology with the predicted powers, allowing arbitrary \(\eta>0\) slack (or finite logarithmic factors) at a scaling-degree endpoint: an internal line with r total derivatives is \(O(\epsilon^{-2-r-\eta})\); a crossing line is \(O(\epsilon^{-\eta})\); a lower coefficient for cluster I is \(O(\epsilon^{-\sigma_I-\eta})\), where \(\sigma_I\) is its joint transverse scaling-degree bound; and a local delta-jet term is handled after contracting that cluster, with its exact Taylor degree from (2a). The total-diagonal Taylor extension must preserve these seminorm bounds, including any logarithmic factors. Thus UMCE includes bounds on Fourier/wavefront seminorms of the scaled factors and their extensions, not just a pointwise cone angle.
+Here is a candidate uniform-seminorm induction. For the free scalar Feynman kernel, Δ_F(x;μ) has Fourier multiplier (p²-μ²+i0)^-1. The base estimate to establish is this: for any compact mass interval \(0\leq\mu\leq\mu_0\), multiplication by any fixed compactly supported smooth function of x gives bounded families \(\Delta_F\) and \(\Delta_+\) in the local Hörmander distribution topology \(\mathcal D'_\Gamma\). Here \(\Gamma\) contains the corresponding null-conormal cones off the cone vertex and the full nonzero cotangent fiber at the vertex; it is closed uniformly over the mass interval. For the low-momentum part, split (p=(p_0,\mathbf p)), put (E_μ=(|\mathbf p|^2+μ^2)^{1/2}), and use
+\[
+\delta(p_0^2-E_μ^2)=\frac{\delta(p_0-E_μ)+\delta(p_0+E_μ)}{2E_μ},\qquad
+\operatorname{Pf}\frac1{p_0^2-E_μ^2}=\frac1{2E_μ}\left(\operatorname{PV}\frac1{p_0-E_μ}-\operatorname{PV}\frac1{p_0+E_μ}\right).
+\]
+The first pairing against a compactly supported test (g(p_0,\mathbf p)) is bounded by its (C^0) seminorm times a constant multiple of \(\int_0^R r^2/E_μ\,dr\leq R^2/2\). In the second, the symmetric difference of the two translated PV pairings divided by (2E_μ) is bounded by a fixed finite number of (p_0)-derivative seminorms of (g), uniformly as (E_μ\downarrow0); this is the usual finite-part limit (\operatorname{Pf}(p_0^{-2})), not two separately bounded terms divided by (E_μ). Integrating over the compact \(\mathbf p\)-ball gives a uniform finite-order \(\mathcal D'\) bound. The same shell estimate applies to Δ_+, whose Fourier transform is a constant multiple of \(\theta(p_0)\delta(p_0^2-E_μ^2)\).
+
+An absolute-convolution estimate is insufficient: a cone \(V\) disjoint from the spacetime wavefront over \(\operatorname{supp}\varphi\) can contain null momentum directions if \(\varphi\) is supported away from the light cone. Then \(\widehat\varphi*\widehat\Delta_F(\xi)\) samples the null shell at \(p=\xi\), so \(|\xi-p|\) need not be large. The rapid decay must come from oscillatory cancellation in the spacetime support. A position-space conormal argument gives it away from the cone vertex.
+
+Fix a compact spacetime chart. Away from the light cone and the origin, \(\Delta_F(x;\mu)\) is smooth in x, uniformly with all x-derivatives for \(0\leq\mu\leq\mu_0\); this follows from the Bessel expression and its finite limit at \(\mu=0\). Near a nonzero point of the null cone, take \(s=x^2\) as one transverse coordinate and y as three tangential coordinates. The small-argument Bessel expansion gives a boundary-value conormal expansion of the form
+\[
+\Delta_F(x;\mu)=C_0(s+i0)^{-1}+C_1\mu^2\log(s+i0)+C_2\mu^2\log\mu+\sum_{k\geq2}\mu^{2k}s^{k-1}\big(a_k\log(s+i0)+b_k\log\mu+c_k\big),
+\]
+with constants depending on the propagator convention. On a sufficiently small chart, \(\mu\sqrt{|s|}\) stays in the Bessel expansion disk uniformly for \(\mu\in[0,\mu_0]\). For each fixed number of derivatives, the coefficients and conormal symbol seminorms are uniformly bounded: terms \(\mu^{2k}|\log\mu|\) are bounded at zero, and the increasing powers of s make the remainder lower conormal order. The only leading singularity is the mass-independent \((s+i0)^{-1}\); hence the family has a common conormal order and WF cone there. If \(\varphi\) is supported in a patch where a closed Fourier cone V misses this WF cone, the phase \(x\cdot\xi\) has no stationary point on the conormal directions. Integration by parts in a tangential coordinate, using the uniform conormal symbol bounds, yields arbitrary inverse powers of |\xi| for every local \(\mathcal D'_\Gamma\) seminorm, uniformly in μ.
+
+At the cone vertex x=0, do not claim rapid Fourier decay away from only the null directions. The localized leading homogeneous kernel has Fourier asymptotics proportional to \(1/(\xi^2+i0)\), which has only polynomial decay in generic directions; correspondingly, take the wavefront fiber at the vertex to contain every nonzero covector. The off-cone \(\mathcal D'_\Gamma\) seminorm condition is then vacuous on a vertex neighborhood, but boundedness in \(\mathcal D'\) still requires proof. Write x=rω with r>0 and ω on the Euclidean unit three-sphere. Then x²=r²q(ω), where q(ω)=ω² has a smooth zero set and nonvanishing tangential differential there. For either propagator boundary convention, the leading boundary value is a constant multiple of \(r^{-2}(q(\omega)\pm i0)^{-1}\); positive radial rescaling leaves the sign of i0 unchanged. Since the volume element is r³dr dω, its radial pairing is weighted by r dr; the angular finite-part distribution has fixed finite order because dq is nonzero on its zero set. Thus the leading term acts continuously on a fixed finite number of test-function derivatives. The next Bessel terms are multiples of \(\mu^2[2\log(\mu r)+\log(q(\omega)\pm i0)]\), while higher terms have additional positive powers of r²; \(\mu^{2k}|\log\mu|\) is bounded at zero and \(r^3|\log r|\) is integrable. These estimates give a uniform finite-order distribution bound at the vertex. A fixed number of x-derivatives transfers onto the test function and raises the scaling degree by |α|; the off-vertex cone-localized rapid-decay estimates remain unchanged. The positive-frequency kernel uses the future-directed boundary value in the angular variable and has the same finite-order radial estimate; its mass-shell tip is also controlled by the low-momentum estimate above. This establishes the single-free-line \(\mathcal D'_\Gamma\) base bound with the correct larger vertex WF, but it does not establish any product or extension estimate for graph kernels.
+
+For the cone-angle part, each already-extended lower coefficient is translation invariant in the variables of each contracted cluster. Its wavefront covectors ξ therefore sum to zero along that cluster's common-translation direction (apply the principal symbol of \sum_{i\in I}\partial_{x_i} to the invariant distribution). This includes local delta-jet conormals. On a fixed causal split chart, contract each shrinking cluster to a quotient vertex. A cross-edge can carry a wavefront covector only when its quotient endpoints are distinct and null related; orient it from earlier to later. This finite quotient graph is acyclic. Choose a topological rank r(v) increasing along each directed edge. If κ_e^0>0 is the future energy magnitude and B the incidence map, then \sum_v r(v)(B\kappa)_v^0=\sum_e(r(head(e))-r(tail(e)))\kappa_e^0\ge\sum_e\kappa_e^0. Since null energy is comparable to covector norm, the quotient divergence is bounded below by c\sum_e|\kappa_e|. The cluster-sum map annihilates ξ, so for the total product covector V=ξ+Bκ, this inequality gives |V|\ge c'(|ξ|+|κ|). A vanishing normalized sum, including one with large internal covectors and small quotient covectors, is excluded. Distinct quotient clusters are kept in compact charts; when two quotient points coincide, that is a finer collision stratum and is handled by the induction there.
+
+### Uniform product estimate for a causal split chart
+
+Consider one fixed causal chart and group its input vertices into finitely many blocks C, each represented by one lower-order T-product. Expand every block in its finite Wick sum and select one numerical coefficient kernel t_C,γ(x_C) together with its residual Wick monomial. Translation covariance of the T-product implies that this numerical kernel depends only on relative coordinates in C, so its wavefront covectors ξ_C satisfy Σ_{v∈C}ξ_v=0. The residual field factors and any localized source profiles remain external labels; they are not folded into t_C,γ. Choose the causal-chart partition function in relative coordinates and keep it as a separate smooth multiplier. It is invariant under common global translations but need not preserve independent translations of each block; since its wavefront set is empty, it cannot add covectors to the uncut block kernels used in the rank argument. The blocks are strictly ordered by the separating Cauchy surfaces. Expand only the free star products between blocks; at the numerical-coefficient level this gives finitely many cross-contraction edges e:C→D. A cross edge contributes to a wavefront sum only when its endpoints are null related; orient it from earlier to later, so its covector is future null. The directed graph is acyclic. The same description applies after collapsing a collision cluster: quotient vertices record the limiting distinct points, while edges from a shrinking cluster to a fixed quotient point use the pullback family (D_+(a+\epsilon u)). In the coordinates ((a,u)), the covector is ((\kappa,\epsilon\kappa)), whose norm is uniformly comparable to (|\kappa|) for (0\leq\epsilon\leq1).
+
+Each selected numerical coefficient kernel t_C,γ is invariant under common translations of its entries. Therefore every wavefront covector array ξ_C=(ξ_v)_{v∈C}, including one from a local delta-jet term, obeys Σ_{v∈C}ξ_v=0. For a choice of wavefront covectors from any nonempty subcollection of the factors, let (V_v=\xi_v+(B\kappa)_v) be their total covector at vertex v. Choose an integer topological rank (r(C)) that increases along every active cross edge. Then
+\[
+\sum_C r(C)\sum_{v\in C} V_v^0
+=\sum_{e:C\to D}(r(D)-r(C))\kappa_e^0
+\geq\sum_e\kappa_e^0
+\geq 2^{-1/2}\sum_e|\kappa_e|.
+\]
+If (R=\max_C r(C)), the left side has absolute value at most (R\sum_v|V_v|). Thus (\sum_v|V_v|\geq (\sqrt2 R)^{-1}\sum_e|\kappa_e|). Also (\sum_v|\xi_v|\leq\sum_v|V_v|+2\sum_e|\kappa_e|). Combining these inequalities gives a constant (c>0), depending only on the finite block graph, such that
+\[
+\sum_v|V_v|\geq c\left(\sum_v|\xi_v|+\sum_e|\kappa_e|\right).
+\]
+When no cross edge is active, this follows directly from (V=\xi). This is the uniform Hörmander product criterion, for every subset of factors, not just for the full graph. The constant is independent of the collision scale because the pullback covector ((\kappa,\epsilon\kappa)) remains uniformly comparable to its quotient component. The previous estimate therefore excludes both an exact cancelling covector sum and a sequence of normalized sums tending to zero.
+
+Continuity of multiplication in (\mathcal D'_\Gamma), applied with this fixed angular separation, gives a uniform seminorm bound for the product family. If factor a has scaled bound (O(\epsilon^{-\sigma_a-\eta_a})), their finite product has bound (O(\epsilon^{-\sum_a\sigma_a-\sum_a\eta_a})). Internal lines whose two endpoints shrink have (\sigma_a=2+r_a), with r_a their total endpoint-derivative order; a line joining a shrinking cluster to a fixed quotient point has (\sigma_a=0). These are exactly the two powers needed in the graph degree count. This argument uses one distribution product on the causal chart; it does not multiply independently extended overlapping subgraphs.
+
+### Extension stability in the same seminorms
+
+Let z be the N normal coordinates to a collision diagonal and y the quotient coordinates. Suppose a punctured coefficient family (u_\epsilon(z,y)) has uniform annular (\mathcal D'_\Gamma(y))-valued bounds of transverse scaling degree at most (\sigma): for each fixed quotient seminorm, tests supported on (\rho/2\leq|z|\leq2\rho\) are bounded by (C\rho^{-\sigma-\eta}) times their rescaled test seminorms, with C independent of (\epsilon\) and (0<\rho\leq1). This is the scaled bound furnished by the product estimate for every collision chart. Set (R=\lfloor\sigma-N\rfloor), taking the Taylor polynomial to be empty when R<0, and define the extension by the Taylor-subtracted formula (1), now only in z. On an annulus of radius \(\rho=2^{-j}\), the Taylor remainder and its k-th z derivatives obey (O(\rho^{R+1-k})); the normal volume contributes \(\rho^N\), while the coefficient seminorm costs at most \(\rho^{-\sigma-\eta}\). Hence the shell contribution to each quotient seminorm is at most
+\[
+C\rho^{N+R+1-\sigma-\eta}.
+\]
+Because (N+R+1-\sigma>0), choose (0<\eta<N+R+1-\sigma); the shell series converges uniformly in \(\epsilon\) and in that quotient seminorm. The resulting extension has the same scaled bound. At z=0 the wavefront set can contain mixed covectors: the new normal conormal component is added to any quotient covector already present in the coefficient. Include the cone { (z=0,y; ζ,η): ζ arbitrary, η∈Γ_Y∪{0}, (ζ,η)≠0 }, together with any pre-existing off-diagonal wavefront closure; this includes both pure normal and mixed normal-plus-quotient covectors. For the fixed Taylor extension (1), the shell estimate controls every quotient D'_ΓY seminorm of the extended distribution. An arbitrary extra normalization jet is not controlled by punctured annular data: even u=0 off z=0 permits extensions ε^(−M)δ(z). Any such added coefficient must be bounded by an explicit uniform normalization condition. With that condition, the mixed normal-plus-quotient wavefront cone and local jet scaling degree N+|α|≤σ are preserved. Applying this argument inside-first at each collision stratum proves extension stability by induction; it does not assume a product of overlapping counterterms.
+
+The induction now uses the two lemmas above. At order one, the coefficient is the identity and has no contraction singularity. Assume that every lower-order numerical Wick coefficient kernel has the stated annular \(\mathcal D'_\Gamma\) bounds on each collision stratum. Near a stratum, choose the causal-factorization chart so that each collapsing cluster lies within one lower-order block; the finite-point separator construction above supplies such charts after shrinking neighborhoods of the distinct quotient centers. Choose the relative-coordinate causal-chart partition of unity, then expand each block into its finite Wick sum and expand the free star products between blocks. Each numerical Wick coefficient is a finite sum of graph terms. The uniform product lemma applies to the translation-invariant numerical block kernels and their cross-contractions; residual fields and spacetime-dependent source profiles remain external labels. Its scaling powers add, and the endpoint-jet count gives
+\[
+\operatorname{sd}_{I}u_G\leq\sum_{i\in I}d_i-d(H_I).
+\tag{A.1}
+\]
+Here every line with both endpoints in I contributes its two endpoint dimensions, while a line from I to a fixed quotient point contributes degree zero and leaves that endpoint jet in H_I. Thus every proper collision stratum inherits the bound, including nested strata by the same induction within each lower block. Finite covers and finite partitions of unity combine the chart estimates without changing the degree.
+
+At order n, the only new extension is across the full diagonal. Apply the fixed Taylor extension in the relative coordinates with transverse dimension \(N=4(n-1)\) and order \(R=\lfloor\sigma-N\rfloor\), where \(\sigma\) is the bound in (A.1); when R<0 the Taylor sum is empty. The extension lemma gives a convergent shell series in every quotient seminorm and allows arbitrary positive \(\eta\)-slack at scaling endpoints. It adds only the local jet ambiguity allowed by scaling degree. A fixed normalization sets that ambiguity; any later change of normalization must satisfy its own uniform coefficient bound. This proves the annular \(\mathcal D'_\Gamma\) induction at order n. Iterating proves the graph-product and extension part of UMCE for the constructed causal prescription. It does not multiply separately extended overlapping subgraphs and does not identify the resulting local terms with B12 proper-time forest counterterms.
+
+For the full cluster I={1,…,n}, H_I is the residual Wick-jet set C, so (A.1) gives (2). For a proper cluster the same count gives the effective local-vertex degree used in (2a). This graph argument is componentwise for the finite graded multiplet; it does not establish compatible unitarity, full Poincaré covariance, or BPHZ-scheme equivalence.
+
+## 6. Graded version and limits for C61
+
+The proof is unchanged for a finite graded multiplet: replace ordinary contractions and permutations by their graded versions, and use left/right functional derivatives consistently. Support, finite-order extension, translation covariance, and scaling estimates are componentwise statements and do not depend on the contraction signs. At fixed graph order there are finitely many species, Lorentz/color indices, Wick patterns, and b pairings, so their signed sum remains local with the same upper degree. Nondynamical K,L sources enter as fixed polynomial labels and their assigned dimensions are included in d_i; they do not create contractions.
+
+For the selected massive ξ=1 broken-SU(2) free multiplet, Appendix A derives the graph-product and extension bounds needed for the causal T-products to satisfy the stated scaling-degree control. The first nonzero Slavnov defect is then a local Wick polynomial of symmetric dimension at most 5 if the combined local BRST insertion has been normalized to vanish through all lower orders in that same scheme. If the off-shell graded proper-insertion identity is proved, formal triangularity makes lower-order vanishing of the full Slavnov functional sufficient for this combined-insertion condition; a vacuum or on-shell evaluation is insufficient. The MWI-to-Slavnov graded bridge remains source-guided and conditional.
+
+What remains open is material. This construction does not prove that the combined local BRST insertion can be normalized to vanish at lower orders, that the anomaly is a coboundary, that the chosen T products satisfy every physical normalization condition simultaneously, or that their local terms match B12's complete-boundary inside-first forest counterterms. In particular, it is not a proof of the B12 graph-changing common-forest contact identity or a scheme-equivalence theorem. The local causal route may support a separately stated causal-scheme result; it cannot be silently transferred to C61's B12 scheme.
+
+## Source checks and exact inspected ranges
+
+I downloaded and inspected the arXiv originals as page images, retaining the exact files and hashes:
+
+- H. Epstein and V. Glaser, “The role of locality in perturbation theory,” *Ann. Inst. H. Poincaré A* 19(3) (1973), 211–295. Public Numdam PDF `b12-epstein-glaser-1973.pdf`, SHA-256 `802fed39964067ebc04e950ab4edde9b557757811156ee57fcb61a2939507908`. I viewed printed pp.211, 225, 229–230 and 232 (PDF leaves 2, 16, 20–21 and 23). Printed p.225, Eqs. (33)–(34), gives the local delta-derivative form with Wick-polynomial coefficients once support and translation covariance are established. Printed pp.229–230 give an inductive extension construction for coefficient distributions and its continuity statement. Printed p.232 explicitly constructs a smooth homogeneous separator of forward/backward cones. These pages do not by themselves establish the gauge/ghost extension claimed here.
+- F. Brennecke and M. Dütsch, “The Quantum Action Principle in the framework of Causal Perturbation Theory,” arXiv:0801.1408v1 (9 Jan 2008), local original PDF `history-s02-luna-prefixed-brennecke-duetsch-0801.1408.pdf`, SHA-256 `4fae24b6218aa402b41bb2bb488f074ded3d723cfcd95dd9b02b9ab161089239`. I viewed PDF pp.7–8, 9–17; newly rendered page images for pp.9–11 are `history-s02-luna-prefixed-bd0801-proper-09.png` through `-11.png`. pp.7–8 state the T-product causal-factorization, translation-invariance, field-independence and scaling-degree conditions and its scalar causal Wick expansion. pp.9–11 give the connected-product partition recursion, linked-cluster identity, proper-vertex insertion formula and the positive-frequency-kernel identity (5.7). pp.12–13 state Theorem 5.2, the local anomaly maps and their dimension bound. pp.14–16 derive total-diagonal support and, using functional-derivative support, the Wick-polynomial coefficient form; p.17 relates the local insertion dimension to the QAP. Their stated underlying elementary model is a real scalar field. I use these pages as a source cross-check, not as proof that their theorem automatically covers the finite graded SU(2) multiplet.
+- F. Brennecke and M. Dütsch, “Removal of violations of the Master Ward Identity in perturbative QFT,” arXiv:0705.3160v4 (24 Jan 2008), local original PDF `history-s02-luna-prefixed-brennecke-duetsch-0705.3160v4.pdf`, SHA-256 `0e3f911ce8ad3c14b7d5feb8feb1a25aa05482d4d1a8023dba40770bfda9050e`. Text was extracted from PDF pp.24–33 and 41–42; I rendered and visually inspected PDF pp.25–27, 29, 31–32 and 41–42. The authors inductively derive local violation maps and their support/field-locality properties (pp.24–29), then demonstrate anomaly removal for the O(N) scalar model (pp.41–42). This is a scalar example, not a non-Abelian ghost theorem. The paper reports that BRS/BRST gauge-theory results have been obtained elsewhere; that statement is not evidence that the present proof has reconstructed those arguments.
+
+All three sources are used within those inspected bounds. No result about all gauge theories, all admissible normalizations, or equivalence to BPHZ is inferred from abstracts, metadata, or uninspected pages.

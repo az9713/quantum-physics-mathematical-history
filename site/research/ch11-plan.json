@@ -1,0 +1,114 @@
+{
+  "chapter": "C11",
+  "owner": "root",
+  "status": "first_manuscript_bounded_mathematical_and_historical_pass; contribution_supplement_in_progress",
+  "prerequisites": [
+    "C07",
+    "C09"
+  ],
+  "prerequisite_status": "C07 full mathematical review passed; C09 actual chapter frozen, independent mathematical review in progress. C11 will not assume more than explicitly defined energy-frequency relation and C07 Fourier results.",
+  "reader_contract": "Advanced mathematics/classical mechanics; transition arrays and their domains defined from scratch. No Hilbert-space spectral theorem or perturbation-convergence claim assumed.",
+  "sections": [
+    {
+      "id": "11.1",
+      "title": "A paper sent for criticism",
+      "task": "Document original1925 problem statement and July9 letter; distinguish receivedJuly29 from conflicting digital publication dates; no reconstructed epiphany."
+    },
+    {
+      "id": "11.2",
+      "title": "The algebra of transitions",
+      "task": "Frequency composition, explicitly postulated multiplication, finite-band invariant domain, associativity, adjoints, derivation and phase changes; show frequency matching does not uniquely force multiplication."
+    },
+    {
+      "id": "11.3",
+      "title": "The quantum condition",
+      "task": "Classical Fourier action and heuristic difference substitution; signed upward-minus-downward sum; exact relation to diagonal commutator; distinguish diagonal condition from full CCR."
+    },
+    {
+      "id": "11.4",
+      "title": "The harmonic oscillator reconstructed",
+      "task": "Derive amplitudes from ground boundary, energy and zero-point term, exact domain statements and finite truncation obstruction."
+    },
+    {
+      "id": "11.5",
+      "title": "The first nonlinear test",
+      "task": "Reconstruct quadratic-force oscillator leading diagonal/second harmonic and factorial transition law; explicitly formal local/metastable model."
+    },
+    {
+      "id": "11.6",
+      "title": "The quartic oscillator through second order",
+      "task": "Fully derive finite-path perturbation recursion and every needed q^4 entry; calculate original second-order energies and frequency differences; independently reconstruct first/third-harmonic amplitudes incl next-order third harmonic."
+    },
+    {
+      "id": "11.7",
+      "title": "The rotator and the limits of a successful calculation",
+      "task": "Derive original one-variable rotator frequency/energy and distinguish modern rotor. Reproduce original spatial-intensity algebra with exact substitution or record explicit dependent supplement obligation; no uniqueness claim omitted by original."
+    },
+    {
+      "id": "11.8",
+      "title": "Energy conservation and dispersion",
+      "task": "Prove polynomial energy conservation conditional on full central CCR; separate from what Heisenberg proved. Derive finite-line polarizability/high-frequency sum rule with controlled remainder and causal prescription scope."
+    },
+    {
+      "id": "11.9",
+      "title": "Problems with complete solutions",
+      "task": "At least six substantive solved examples, including phase nonuniqueness, missing lower state, truncation defect and perturbative checks."
+    }
+  ],
+  "source_dossier": [
+    {
+      "id": "H1925",
+      "citation": "W.Heisenberg, Über quantentheoretische Umdeutung kinematischer und mechanischer Beziehungen, Zeitschrift für Physik33,879–893(1925), DOI10.1007/BF01328377",
+      "file": "sources/primary/heisenberg1925_umdeutung_de.pdf",
+      "url": "https://faculty.cst.temple.edu/~tuf43817/PHYS3701/Heisenberg1925German.pdf",
+      "inspection": "All15pages text layer read; actual original images885,886,890,891,892 viewed by root. Remaining image collation required before complete original-equation inspection claim.",
+      "date": "Original first page received29July1925. Publisher digital record and histories conflict on publication month; do not invent a date before receipt."
+    },
+    {
+      "id": "LETTER96",
+      "url": "https://files.heisenberg-gesellschaft.de/archiv/heisenberg_0017-019r.pdf",
+      "inspection": "Archive catalogue and rights cover inspected through web; CERN translation route located, body not yet read.",
+      "rights": "Explicit reproduction even excerpts requires rights-holder permission. Link only; no facsimile inserted without existing reuse grant."
+    },
+    {
+      "id": "AIT2004",
+      "file": "sources/primary/heisenberg1925_calculations_aitchison2004.pdf",
+      "url": "https://arxiv.org/abs/quant-ph/0404009",
+      "citation": "Ian J.R.Aitchison,David A.MacManus,Thomas M.Snyder,Understanding Heisenberg's 'Magical' Paper of July1925: a New Look at the Calculational Details,arXiv:quant-ph/0404009; journal metadata requires verification",
+      "inspection": "Opening3pages read; conjectural reconstruction explicitly not a recovered notebook."
+    }
+  ],
+  "source_gaps": [
+    "Full Kramers–Heisenberg inelastic-scattering derivation and original28pagecollation; allocated C11-S01 supplement, unfinished",
+    "Full original Thomas/Kuhn dispersion derivations and preceding Kramers notes; C11-S01 sourceauditunfinished",
+    "Cause/source-critical resolution of originalp892 literal normalization inconsistency; independent literal-image/algebra confirmation exists, no silentcorrection",
+    "Full Heisenberg biography",
+    "Original aperiodic sequel pp506–508 byline/title collation; scholarlyvolume itself differs between discussion andbibliography"
+  ],
+  "figures": [
+    "ch11-products.svg exact rank-one products",
+    "ch11-quartic.svg finite projection vs formal second-order energies",
+    "ch11-rotator-residual.svg exact literal printed normalization residual"
+  ],
+  "not_claimed": [
+    "Frequency matching uniquely derives quantum multiplication",
+    "Diagonal sum rule proves full CCR",
+    "Quartic perturbation series converges",
+    "Cubic potential has a stable global ground state",
+    "Original rotator is the exact modern spherical rotor",
+    "All source publications fully read or lifetime corpus complete",
+    "Full planned contribution corpus completed by this first manuscript"
+  ],
+  "independent_review": {
+    "history": "bounded_pass_with_remaining_corpus_obligations; reviews/ch11-history.md; newest bibliography-only predecessor entry not yet rechecked",
+    "mathematics": "bounded_pass_all44equations7solutions3figures;519independentassertions; reviews/ch11-mathematics.md"
+  },
+  "manuscript_sha256": "830cb868ed13f8976a851b6dbfcd3f016af80555da24791048318280a376eb75",
+  "counts": {
+    "numbered_equations": 44,
+    "fully_solved_problems": 7,
+    "scientific_figures": 3,
+    "words_including_math_sources": 6603
+  },
+  "author_validation": "research/ch11-validation.json; 455MathJax containers,0errors/overflow,7printsolutions,3SVGgeometrychecks"
+}

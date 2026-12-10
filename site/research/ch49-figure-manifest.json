@@ -1,0 +1,62 @@
+{
+  "figure_id": "F49.1",
+  "chapter": "C49",
+  "claim": "Spatial parity leaves axial spin unchanged and reverses polar momentum, so J dot p changes sign.",
+  "kind": "equation-defined schematic; not measured data",
+  "inputs": {
+    "J": [
+      0,
+      0,
+      1
+    ],
+    "p": [
+      3,
+      0,
+      2
+    ],
+    "parity_J": [
+      0,
+      0,
+      1
+    ],
+    "parity_p": [
+      -3,
+      0,
+      -2
+    ]
+  },
+  "exact_dot_products": {
+    "J_dot_p": 2,
+    "P_J_dot_P_p": -2
+  },
+  "normalized_cosines": {
+    "initial": 0.5547001962252291,
+    "parity_image": -0.5547001962252291
+  },
+  "projected_geometry": {
+    "scale_px_per_coordinate_unit": 38,
+    "p_x_z_projection": [
+      114,
+      -76
+    ],
+    "parity_p_projection": [
+      -114,
+      76
+    ]
+  },
+  "generator": "book/code/ch49-parity-figure.py",
+  "outputs": [
+    {
+      "svg": "book/figures/ch49-parity.svg",
+      "sha256": "c81a68e9d3f9637e3b68b6f0a23c5e149b8a708ee96176225f561530c71c3f47",
+      "layout": "desktop side-by-side"
+    },
+    {
+      "svg": "book/figures/ch49-parity-mobile.svg",
+      "sha256": "38ef9c5bfcfb064e849a299a724cbe56215c0aa926dc7330b27e7afae90c5a4b",
+      "layout": "mobile vertically stacked"
+    }
+  ],
+  "visual_check": "Rendered at 1440px using the side-by-side SVG and at 390px using the vertically stacked SVG. Both parity cases, arrow directions and labels are visible; the 390px screenshot was inspected at 354px figure-content width. Projection offsets match (3,2) and its exact parity negative.",
+  "limits": "Two-dimensional projection of three-dimensional vectors. The desktop panel retains schematic lengths; no source data are plotted."
+}

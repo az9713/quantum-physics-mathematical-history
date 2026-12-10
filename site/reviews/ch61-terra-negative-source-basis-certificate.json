@@ -1,0 +1,23 @@
+{
+  "scope": "exact dimension four, ghost number minus one, one minimal source, no inverse parameters; three viable nonzero Lorentz/SU2 multidegrees",
+  "source_script_sha256": "4e89ca6401713a40995afb65a3cfe0f197023cc0a57f4ace009a864aa839a91c",
+  "blocks": {
+    "KW_W": {
+      "raw_dimension": 144,
+      "generator_rank": 143,
+      "invariant_dimension": 1
+    },
+    "Kphi_phi": {
+      "raw_dimension": 16,
+      "generator_rank": 12,
+      "invariant_dimension": 4
+    },
+    "L_c": {
+      "raw_dimension": 9,
+      "generator_rank": 8,
+      "invariant_dimension": 1
+    }
+  },
+  "total_invariant_dimension": 6,
+  "no_cohomology_claim": true
+}

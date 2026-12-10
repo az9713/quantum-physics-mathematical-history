@@ -1,0 +1,107 @@
+{
+  "sources": [
+    {
+      "id": "E1924",
+      "authors": [
+        "Albert Einstein"
+      ],
+      "title": "Quantentheorie des einatomigen idealen Gases",
+      "publication": "Sitzungsberichte der Preussischen Akademie der Wissenschaften (1924),261–267",
+      "file": "sources/primary/einstein1924_1925_gas_ch10.pdf",
+      "actual_images": "compilation PDF1–7 all original261–267 viewed; controlling267",
+      "limits": "session10July1924 distinguished from public availability; mass/species paradox not an internal-overlap problem; printed266.0318 conflict recorded",
+      "bytes": 15466063,
+      "sha256": "926a3bd8ae179964c78876971d77533a1eea914b46bad4bc940d312d8566170d"
+    },
+    {
+      "id": "E1925II",
+      "authors": [
+        "Albert Einstein"
+      ],
+      "title": "Quantentheorie des einatomigen idealen Gases. Zweite Abhandlung",
+      "publication": "same academy series (1925),3–14",
+      "file": "sources/primary/einstein1924_1925_gas_ch10.pdf",
+      "actual_images": "compilationPDF9–20 all original3–14 viewed; control5–10; cover8 separately",
+      "limits": "II10 applies appreciably different masses, not arbitrarilyclose; original38 lowvelocity; original8 entropy-reservoir approximation; II7Nernst/extensivity preference;13Grommer.1768 and14.186fit distinct",
+      "bytes": 15466063,
+      "sha256": "926a3bd8ae179964c78876971d77533a1eea914b46bad4bc940d312d8566170d"
+    },
+    {
+      "id": "E1925III",
+      "authors": [
+        "Albert Einstein"
+      ],
+      "title": "Zur Quantentheorie des idealen Gases",
+      "publication": "same academy series (1925),18–25",
+      "file": "sources/primary/einstein1925_iii_ch10.pdf",
+      "actual_images": "all eight original18–25 viewed; page21 re-viewed after an image-output omission",
+      "limits": "29January session not asserted public day; nonuniqueness modern conditional proof in C10",
+      "bytes": 887170,
+      "sha256": "050abbb40817328a329348b4674c394cf42c794e8089d3c09351d26f8e14be46"
+    },
+    {
+      "id": "B1924I",
+      "authors": [
+        "Satyendra Nath Bose"
+      ],
+      "translator": "Albert Einstein",
+      "title": "Plancks Gesetz und Lichtquantenhypothese",
+      "publication": "ZPhys26(1924),178–181",
+      "doi": "10.1007/BF01327326",
+      "file": "sources/primary/bose1924_ch10.pdf",
+      "actual_images": "all four original178–181 viewed;181 translation credit and translator note",
+      "limits": "second radiation paper and separately signed dynamics objection sourced in C29, not conflated",
+      "bytes": 174098,
+      "sha256": "8264afefa394b71ea6845266a3d89a571bb7faf82c4d208a4b2523c0fadeae95"
+    },
+    {
+      "id": "Bog1947",
+      "authors": [
+        "Nikolai N. Bogoliubov (printed N. Bogolubov)"
+      ],
+      "title": "On the Theory of Superfluidity",
+      "publication": "JPhysUSSR11(1947),23–32",
+      "file": "sources/primary/ch30_bogoliubov1947_en.pdf",
+      "url": "https://ufn.ru/dates/pdf/j_phys_ussr/j_phys_ussr_1947_11_1/3_bogolubov_j_phys_ussr_1947_11_1_23.pdf",
+      "actual_images": "all ten original23–32 viewed;23receipt/presentation,24–27construction,28–29frame,30hypotheses,31Landauack/scattering,32example",
+      "limits": "Receipt12October1946, presentation21October1946 confirmed highres; priorSeptemberauthorreadingwrong.23predecessor/collectivecredit,29flowcredit,31scatteringcredit distinct.26decayingFourierpotential notcontactconstant. English31/32 coefficient/branch variant compared selectedlaterRussian563/564; original1947Russianissue notcollated.",
+      "bytes": 688354,
+      "sha256": "39f8ce9eb3bda26ec189d6b5b4e76ffb08496f22f62d7f1d571a136669db8ad2"
+    },
+    {
+      "id": "Bog1967reprint",
+      "authors": [
+        "Nikolai N. Bogoliubov"
+      ],
+      "publication": "UFN93 no.3(Nov1967),552–564",
+      "doi": "10.3367/UFNr.0093.196711o.0552",
+      "file": "sources/primary/ch30_bogoliubov1967_ru_reprint.pdf",
+      "bytes": 791955,
+      "sha256": "7492ba377fa462c7461b090c8ba8b0b9fce47f6d5725d6043f9343c2019b9f8b",
+      "actual_images": "own552identityfootnote,563definition/relativeequation,564variant; independenthistoryreviewer readall13 separately",
+      "limits": "laterreprint notoriginal1947Russianissue; onlyselectedtechnicalcomparison;564Sakharovrunningheaderunassessed",
+      "rights": "publisherrestrictsresearchcopytopersonalnoncommercialuse; no reprint images/localPDF linked in published chapter; external publisher/DOI links only"
+    }
+  ],
+  "repair_source_inspection": {
+    "previous_freeze": "215de82116b3d6bbf3042eee5bddeecfeb2a9518a0ed27b21296b4a7272f14e6",
+    "math_reviewer": "/root/review_ch26_math",
+    "history_reviewer": "/root/history_wave3",
+    "source_errors_acknowledged": [
+      "misread originalII10 massqualifier",
+      "misread Bog23 presentationmonth"
+    ],
+    "actual_zoom_images": [
+      "ch30-bogoliubov-p23-highres.png",
+      "ch30-bogoliubov-p26-highres.png",
+      "ch30-bog-en-variant9.png",
+      "ch30-bog-en-variant10.png",
+      "ch30-bog-ru-variant12.png",
+      "ch30-bog-ru-variant13.png",
+      "ch30-bogoliubov-ru-reprint-p552.png"
+    ],
+    "source_access": "webreader internalfailed forreprint/publisher; publicdirectHTTPsuccessful, publishertext preserved",
+    "scope": "allauthorledgersupdated; independentacceptance notselfdeclared"
+  },
+  "rights": "researchcopies retained under recordedconditions; mainchapterlinks originals/reprintpublisher, no archivaldocumentimagesembedded"
+}

@@ -1,0 +1,921 @@
+{
+  "chapter": "C24",
+  "status": "Author frozen; separate bounded mathematics and history PASS recorded; root acceptance separate",
+  "frozen_sha256": "36a078122fed76a8dc96f89fb5ff104324f13519592f638890775676c0db54e0",
+  "generated_utc": "2026-12-09T14:25:08.644939+00:00",
+  "counts": {
+    "words": 16024,
+    "sections": 17,
+    "equations": 39,
+    "solutions": 6
+  },
+  "prerequisites": [
+    {
+      "file": "ch14.html",
+      "anchors": [
+        "tensor",
+        "plancherel-theorem",
+        "spectral-evolution"
+      ],
+      "status": "actualproofsread;usedexplicitly"
+    },
+    {
+      "file": "ch18.html",
+      "anchors": [
+        "measurement",
+        "readout-law",
+        "conditional-projection-proof"
+      ],
+      "status": "actualmodelandjointprojectionproofread;acceptedrepairinterface"
+    },
+    {
+      "file": "ch23.html",
+      "anchors": [
+        "measurement",
+        "decoherence-algebra",
+        "conditioning",
+        "no-signalling",
+        "schmidt"
+      ],
+      "status": "actualsectionsreadandstableauthorinterfacecoordinated;corefiniteproofsreprovedhere"
+    },
+    {
+      "file": "ch13.html",
+      "anchors": [
+        "oscillator-ladder",
+        "hermite"
+      ],
+      "status": "ExactnormalizedHermitebasis/completenessusedexplicitly;finiteSAcoeffrealizationprovedhere"
+    }
+  ],
+  "sources": [
+    {
+      "id": "L51",
+      "file": "research/ch24-source-luders1951.pdf",
+      "url": "https://archive.org/details/sim_annalen-der-physik_1951-02-15_8_5-8",
+      "edition": "original German issue cover, contents and seven article pages",
+      "actually_viewed_images": [
+        322,
+        323,
+        324,
+        325,
+        326,
+        327,
+        328,
+        "issue cover"
+      ],
+      "scope": "All article images inspected. Printed1951, series6 vol8 cumulative443 Heft5–8; editorialcutoff15Feb1951 notdelivery; receipt18Oct1950. WileyDOI10.1002/andp.19504430510 indexes1950. Eq7 unnormalized selected, Eq8 ignored, compatibility326–327, H.Fackack328.",
+      "sha256": "35ab991089ca3a091848df13ad67106d4dbdf2e7eca86d69432cbf1b0ad739f1"
+    },
+    {
+      "id": "VN",
+      "file": "research/ch24-source-vonneumann1932-vi.pdf",
+      "url": "https://gdz.sub.uni-goettingen.de/download/pdf/PPN379400774/LOG_0038.pdf",
+      "edition": "German1932 originaledition, GDZdownload withcover and laternotes",
+      "actually_viewed_images": [
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237
+      ],
+      "scope": "All16chapterVIimages;coverandlaternotesnottechnicalinspection. No facsimile embedded; archive restrictions retained.",
+      "sha256": "255c1ef366a28e45192f8e7f8a86fb4406568e51a1bb71d0c25b32b218ee0669"
+    },
+    {
+      "id": "H27",
+      "file": "sources/primary/ch18_heisenberg1927_published_de.pdf",
+      "url": "https://doi.org/10.1007/BF01397280",
+      "edition": "publishedoriginal, not26pageproofscan",
+      "actually_viewed_images": [
+        172,
+        197,
+        198
+      ],
+      "scope": "Only claimsusedhere:opening/postscript. Fulltechnicalproof belongsC18.",
+      "sha256": "d36f410074c1c19a62fbb092619ad4d69cad4a720414128a26385506becad78a"
+    },
+    {
+      "id": "B35",
+      "file": "research/ch23-source-bohr1935.pdf",
+      "url": "https://www.if.ufrj.br/~tclp/quantica/PhysRev.48.696.pdf",
+      "edition": "originaljournalpages",
+      "actually_viewed_images": [
+        696,
+        700,
+        702
+      ],
+      "scope": "Selected arrangement/predictionconditions; fullC23sourceworkseparate.",
+      "sha256": "1ee0880f326767e11452b16111d741d32b88ce8893cea9ae490f0eb7e9ddcdfe"
+    },
+    {
+      "id": "S35I",
+      "file": "research/ch23-source-schrodinger1935nat1.pdf",
+      "url": "https://doi.org/10.1007/BF01491891",
+      "edition": "originaljournal",
+      "actually_viewed_images": [
+        812
+      ],
+      "scope": "Cat argument, adjacent unrelated article excluded.",
+      "sha256": "4eaec808dfb52c05b3c9e31d5ffccff2e5feaf6a7ba39d12570359890446a797"
+    },
+    {
+      "id": "S35II",
+      "file": "research/ch23-source-schrodinger1935nat2.pdf",
+      "url": "https://doi.org/10.1007/BF01491914",
+      "edition": "originaljournal",
+      "actually_viewed_images": [
+        824,
+        826
+      ],
+      "scope": "Measurement/expectioncatalogue and composite/parts distinction.",
+      "sha256": "344de70cc928ce6f7f408cd6772250eab6d5078ab5c5dd6305a55aac7f7323d0"
+    },
+    {
+      "id": "S35III",
+      "file": "research/ch23-source-schrodinger1935nat3.pdf",
+      "url": "https://doi.org/10.1007/BF01491987",
+      "edition": "originaljournal retained byC23",
+      "actually_viewed_images": [],
+      "scope": "Bibliographic multipart trail only; noC24technicalclaim fromunviewedpartIII.",
+      "sha256": "9db08a2e7f41133f0d351e451ca4733aca7cfc6dc04b3dfe7634363f0917d53a"
+    },
+    {
+      "id": "DB26",
+      "file": "research/ch24-source-debroglie1926aug.pdf",
+      "url": "https://archive.org/details/ComptesRendusAcademieDesSciences0183",
+      "edition": "exact2pageextract fromoriginalCR183boundvolume",
+      "actually_viewed_images": [
+        447,
+        448
+      ],
+      "scope": "Allarticleimages and equations1–12; session23Aug1926 verifiedimage, not1953reprint.",
+      "sha256": "79534f25725ca9d4b7663169c9282a38d2a616718fb0067a9968f7752250e2f5"
+    },
+    {
+      "id": "DB27J",
+      "file": "research/ch24-source-debroglie1927jan.pdf",
+      "url": "https://fondationlouisdebroglie.org/LDB-oeuvres/LDB-oeuvres-a/TAP1927_31Jan.pdf",
+      "edition": "originaljournalpages",
+      "actually_viewed_images": [
+        273,
+        274
+      ],
+      "scope": "Botharticleportions; adjacentcommunications excluded.",
+      "sha256": "b1812ff0add8dcffdd90ae9a1c91d0c6ce5808ad5c5874e552e50e93cb986cef"
+    },
+    {
+      "id": "DB27M",
+      "file": "sources/primary/debroglie1927_ch09.pdf",
+      "url": "https://fondationlouisdebroglie.org/LDB-oeuvres/LDB-oeuvres-a/TAP1927Mai.pdf",
+      "edition": "contemporaryoffprint withownpagination",
+      "actually_viewed_images": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "scope": "All17technicalimages PDF2–18; covermapsjournal225–241; no claimjournalfacsimagepagination. Sharedphase/variablemass/manybodycompatibility/pilotwave/stress boundaries explicit.",
+      "sha256": "29a51e3d07d4f15bb908a8acec946360709adb12f55b4ddcf608444a8e7be1d2"
+    },
+    {
+      "id": "SV",
+      "file": "research/ch24-source-solvay1927.pdf",
+      "url": "https://solvayinstitutes.be/wp-content/uploads/2025/10/Proceedings-Physics-1927.pdf",
+      "edition": "original1928Frenchproceedings",
+      "actually_viewed_images": [
+        105,
+        106,
+        107,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        133,
+        134,
+        135,
+        280,
+        281,
+        282,
+        283
+      ],
+      "scope": "Controlling report/current/equilibrium/manybody/double-solution and immediate/generalPauli exchanges. Full307pagevolume notclaimedread.",
+      "sha256": "7cce3186eda0449a412cbc88bf9a3d46503a6e50b964a59e94e95e8e12637f2b"
+    },
+    {
+      "id": "F26",
+      "file": "research/ch24-source-fermi1926.pdf",
+      "url": "https://doi.org/10.1007/BF01486084",
+      "edition": "original4pageextract fromsharedZPhys40master",
+      "actually_viewed_images": [
+        399,
+        400,
+        401,
+        402,
+        "contentsV"
+      ],
+      "scope": "Allarticleportions; massweightedcoordinates/periodicgrating/channelkinematics. Source receipt23Oct1926; actual contentsV issue5closed8Dec1926; volumeimprint1927; CrossrefpublishedMay1927; no exactrelease inferred. CreditsBorn399; energy sign r(2n+r), not sign r alone.",
+      "sha256": "abccbad42e6a7bd4430ed008a72addb0b19d815faf59070d2fd267cf88e15dd0"
+    },
+    {
+      "id": "DB52",
+      "file": "sources/primary/debroglie1952_ch09.pdf",
+      "url": "https://fondationlouisdebroglie.org/LDB-oeuvres/LDB-oeuvres-a/TAP1952_14Jan.pdf",
+      "edition": "contemporary4pageoffprint",
+      "actually_viewed_images": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "scope": "Allimages;coverCR234265–268session14Jan1952. OCRwrongvolume/page digits rejected.",
+      "sha256": "cee6bcb31c7ee799cb64bd2860b6cb066e2759d9e2267fc5d42a8e70391b2721"
+    },
+    {
+      "id": "B52I",
+      "file": "research/ch24-source-bohm1952i.pdf",
+      "url": "https://cqi.inf.usi.ch/qic/bohm1.pdf",
+      "edition": "originaljournal",
+      "actually_viewed_images": [
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179
+      ],
+      "scope": "All14images andallsections audited; rigorousmodernrepairs distinct; small-distanceandnode/relaxationclaims qualified.",
+      "sha256": "a322064233554b472d486a4b38b80a54e4e85d7b9761f283d8b77ff304f68615"
+    },
+    {
+      "id": "B52II",
+      "file": "research/ch24-source-bohm1952ii.pdf",
+      "url": "https://cqi.inf.usi.ch/qic/bohm2.pdf",
+      "edition": "originaljournal",
+      "actually_viewed_images": [
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193
+      ],
+      "scope": "All14articleimages; adjacentnextarticle193excluded; measurement, contextuality, relaxation, EPR, radiationAppendixA andearlierobjectionsAppendixB explicitlymapped.",
+      "sha256": "161da4cb4e1341d823fdf4eb0b6504e15086018d59532d86fa048370bd751241"
+    },
+    {
+      "id": "E57",
+      "file": "research/ch24-source-everett1957.pdf",
+      "url": "https://www.informationphilosopher.com/solutions/scientists/everett/Relative_State.pdf",
+      "edition": "originaljournal",
+      "actually_viewed_images": [
+        454,
+        455,
+        456,
+        457,
+        458,
+        459,
+        460,
+        461,
+        462
+      ],
+      "scope": "All9images;relativevectors,memoryunitaries,amplitudemeasureassumptions,frequencyargument,discussion.",
+      "sha256": "41f701e877fe1d7db9cf3ac8e142dc3078dab24e47f70d2ded12a0e27c1bb6b9"
+    },
+    {
+      "id": "Z70",
+      "file": "research/ch24-source-zeh1970.pdf",
+      "url": "https://www.thp.uni-koeln.de/gravitation/zeh/FP70.pdf",
+      "edition": "originaljournal",
+      "actually_viewed_images": [
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ],
+      "scope": "All8images;statisticalmixturecritique,environmentcorrelation/relativeinterpretation,notnewoutcometheorem.",
+      "sha256": "a0a1ac0007793638a960d32936ba7ad1a90c085af112014f381db0bccbbd9f6b"
+    },
+    {
+      "id": "Zu81",
+      "file": "research/ch24-source-zurek1981.pdf",
+      "url": "https://doi.org/10.1103/PhysRevD.24.1516",
+      "edition": "publishermetadata/abstract only",
+      "actually_viewed_images": [],
+      "scope": "Originalfulltext401. PIRSA25100161is2025talkslidecompilation,notoriginalpaper; notusedastechnicalsource.",
+      "sha256": null
+    },
+    {
+      "id": "Zu82",
+      "file": "research/ch24-source-zurek1982.pdf",
+      "url": "https://conf.kias.re.kr/~brane/wc04/project/zurek1982.pdf",
+      "edition": "university-hostedoriginal-pagecopy",
+      "actually_viewed_images": [
+        1862,
+        1863,
+        1864,
+        1865,
+        1868,
+        1869,
+        1870,
+        1871,
+        1874,
+        1878
+      ],
+      "scope": "Selectedbitmodel,diagonalinteraction,phaseaverage,RMS,recurrence/continuumcomparison andprintedacknowledgments. Literal3.8partialzeromean,3.11missingmodulussquare,3.12missingRMSroot compared independently. DownloadrequiredTLSverificationfallbackbecauseweakcertificate;title/DOI/contentcomparedwithpublisherindex. No publisher-byteidentityclaim.",
+      "sha256": "8a0d703e0972a96cb9b3b32de2e90446492bbd58e808694ca1ada706e93560ae"
+    },
+    {
+      "id": "DB53",
+      "file": "research/ch24-source-debroglie1953.pdf",
+      "url": "https://fondationlouisdebroglie.org/LDB-oeuvres/LDB-oeuvres-b/LdB53_Complet.pdf",
+      "edition": "1953collection/reprint",
+      "actually_viewed_images": [
+        "title PDF2",
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "scope": "Titlepage,1926reprinttext comparison andB.1 reprint of17Sept1951CR233641–644 inspected. B.1 retrospective Bohmprepublicationcommunication,Pauliimpression/separatereflection,configurationwaveconcern,measurementconditioning,vNinterpretation,graveobjections. Literalpositive iphase andnegativevelocityflagged; no silentmodernsignidentification. Original1951issueunviewed;full117pagesnottechnicallyread. TitleidentifiesseparateVigiercontribution.",
+      "sha256": "8c1f24ff677ddef1999e81e0014e7ca4b70ebdafaf2375649a27234fe8401d80"
+    },
+    {
+      "id": "DS21",
+      "file": "research/ch24-source-bohm1951manuscript-study.pdf",
+      "url": "https://arxiv.org/abs/2103.00576",
+      "edition": "2021Drezet/Stockstudyandretypesetmanuscript",
+      "actually_viewed_images": [],
+      "scope": "Initialtextread;noautographimageorletterinspectionclaim;notusedforprivateinfluencechronology.",
+      "sha256": "47d664ab9ce53fd83a5bb979689dce40e26be652ce8f26d36be68aed1c0cefb3"
+    }
+  ],
+  "results": [
+    {
+      "id": "C24-R01",
+      "anchor": "finite-record",
+      "category": "exact finite model theorem",
+      "statement": "Ready-subspace isometry extends to unitary; fulljointPVMwithnullcomplement proves idealconditionalstate anddegenerateinstrumentnonuniqueness;twoLuderscompatibilitycriteriaiffcommutingprojectors",
+      "hypotheses_and_boundary": "finite dimensions; specifiedorthogonalPVM;normalizedready;Bornpostulate explicit;compatibilityforthespecifiedselectedinstrument",
+      "equations": "24.1–24.2",
+      "proof": "Complete argument at manuscript anchor; quantum prerequisites explicitly proved locally orlinked",
+      "author_checks": "Executed bounded support whereapplicable;notproof",
+      "independent_math_review": "Bounded pass at frozen hash; see independent mathematics record",
+      "independent_history_review": "Bounded pass at frozen hash where historical claims apply; see independent history record"
+    },
+    {
+      "id": "C24-R02",
+      "anchor": "finite-dilation",
+      "category": "exact finite conditional theorem",
+      "statement": "SpecifiedfiniteKraus family withsumK*K=I is realizedbyfiniteunitarypointer;CP andconditionaljointprobability proved",
+      "hypotheses_and_boundary": "finite matrices,notgeneralinfiniteoperationrepresentation",
+      "equations": "24.3–24.5",
+      "proof": "Complete argument at manuscript anchor; quantum prerequisites explicitly proved locally orlinked",
+      "author_checks": "Executed bounded support whereapplicable;notproof",
+      "independent_math_review": "Bounded pass at frozen hash; see independent mathematics record",
+      "independent_history_review": "Bounded pass at frozen hash where historical claims apply; see independent history record"
+    },
+    {
+      "id": "C24-R03",
+      "anchor": "partial-trace",
+      "category": "exact finite model theorem",
+      "statement": "Partialtraceuniqueness/positivity;qubitoverlap trace-normdistance;globalwitnessdistinguishesincoherentmixture",
+      "hypotheses_and_boundary": "finite system andnormalizedenvironmentvectors;twoorthogonalsystembranches",
+      "equations": "24.6",
+      "proof": "Complete argument at manuscript anchor; quantum prerequisites explicitly proved locally orlinked",
+      "author_checks": "Executed bounded support whereapplicable;notproof",
+      "independent_math_review": "Bounded pass at frozen hash; see independent mathematics record",
+      "independent_history_review": "Bounded pass at frozen hash where historical claims apply; see independent history record"
+    },
+    {
+      "id": "C24-R04",
+      "anchor": "gaussian-pointer",
+      "category": "exact model plus controlled approximation",
+      "statement": "RealFouriermultiplierdomain,Gaussianinstrumentandallprojectionconditionalprobabilities;erfcerror;freepointermotionnormbound",
+      "hypotheses_and_boundary": "finite dimensionlessA;σ,M,T>0;specifiedinteraction;omittedsystemHamiltonianzero",
+      "equations": "24.7–24.12",
+      "proof": "Complete argument at manuscript anchor; quantum prerequisites explicitly proved locally orlinked",
+      "author_checks": "Executed bounded support whereapplicable;notproof",
+      "independent_math_review": "Bounded pass at frozen hash; see independent mathematics record",
+      "independent_history_review": "Bounded pass at frozen hash where historical claims apply; see independent history record"
+    },
+    {
+      "id": "C24-R05",
+      "anchor": "environment",
+      "category": "exact finite model and controlled limit",
+      "statement": "Productspincoherence,recurrence,pigeonholereturn,compact-timeGaussianlimitwithremainder;noalltimeuniformlimit",
+      "hypotheses_and_boundary": "Npositiveinteger;finitenoninteractingpieces;scaledcouplingsg/sqrtN;fixedtimeinterval",
+      "equations": "24.13–24.15",
+      "proof": "Complete argument at manuscript anchor; quantum prerequisites explicitly proved locally orlinked",
+      "author_checks": "Executed bounded support whereapplicable;notproof",
+      "independent_math_review": "Bounded pass at frozen hash; see independent mathematics record",
+      "independent_history_review": "Bounded pass at frozen hash where historical claims apply; see independent history record"
+    },
+    {
+      "id": "C24-R06",
+      "anchor": "decoherence-source-route",
+      "category": "exact finite conditional theorem",
+      "statement": "Blockcommutationpreservespointersectors;grouped-frequencytimeaveragesandRMS;equalspincouplingbinomialmeansquare",
+      "hypotheses_and_boundary": "finitefrequencies;groupdegeneraciesfirst;nonzeroanddistinctassumptionsneededforzero-meanRMS;g≠0forperiodicspinaverage",
+      "equations": "24.15a–24.15b",
+      "proof": "Complete argument at manuscript anchor; quantum prerequisites explicitly proved locally orlinked",
+      "author_checks": "Executed bounded support whereapplicable;notproof",
+      "independent_math_review": "Bounded pass at frozen hash; see independent mathematics record",
+      "independent_history_review": "Bounded pass at frozen hash where historical claims apply; see independent history record"
+    },
+    {
+      "id": "C24-R07",
+      "anchor": "configuration-current",
+      "category": "postulate plus exact local identity",
+      "statement": "Manyparticleminimalcouplingcurrent/continuity,localphaseHJandgaugeinvariance",
+      "hypotheses_and_boundary": "prescribedsmoothscalarSchrodingersolution;ρ>0forguidance;noarbitrarysingularHamiltonianexistenceclaim",
+      "equations": "24.16–24.18",
+      "proof": "Complete argument at manuscript anchor; quantum prerequisites explicitly proved locally orlinked",
+      "author_checks": "Executed bounded support whereapplicable;notproof",
+      "independent_math_review": "Bounded pass at frozen hash; see independent mathematics record",
+      "independent_history_review": "Bounded pass at frozen hash where historical claims apply; see independent history record"
+    },
+    {
+      "id": "C24-R08",
+      "anchor": "complete-flow-theorem",
+      "category": "exact conditional theorem",
+      "statement": "LocalPicardconstruction,uniqueness,Gronwall,differentiableflow,inverse,Jacobian,measureequivariance",
+      "hypotheses_and_boundary": "openΩwithρpositiveC1;vcontinuouswithjointcontinuousspatialderivative;completefromeveryslice throughoutIassumed;normalizedmassonlyifprobabilityclaimed",
+      "equations": "24.19",
+      "proof": "Complete argument at manuscript anchor; quantum prerequisites explicitly proved locally orlinked",
+      "author_checks": "Executed bounded support whereapplicable;notproof",
+      "independent_math_review": "Bounded pass at frozen hash; see independent mathematics record",
+      "independent_history_review": "Bounded pass at frozen hash where historical claims apply; see independent history record"
+    },
+    {
+      "id": "C24-R09",
+      "anchor": "conditional-guidance",
+      "category": "exact conditional theorem and solved model",
+      "statement": "Conditionalwavequotientandnonautonomouschainrule;normalizedfreeentangledGaussianfullsolutionandcompleteflow;selectedequilibriumno-signalling",
+      "hypotheses_and_boundary": "Fubinia.e.nonzerosection;finiteboundedKraus sumcomplete;freeGaussianσ,m>0;initialBornmeasureextra;configurationreadoutsrequirephysicalpointerrealization,independentreadyandcompletejointflow",
+      "equations": "24.20–24.23",
+      "proof": "Complete argument at manuscript anchor; quantum prerequisites explicitly proved locally orlinked",
+      "author_checks": "Executed bounded support whereapplicable;notproof",
+      "independent_math_review": "Bounded pass at frozen hash; see independent mathematics record",
+      "independent_history_review": "Bounded pass at frozen hash where historical claims apply; see independent history record"
+    },
+    {
+      "id": "C24-R10",
+      "anchor": "pointer-trajectories",
+      "category": "exact solved model",
+      "statement": "Gaussianinternalspinpointercurrent,quantileinversecompleteflow,branchasymptoticsandfinitetailpopulationbounds",
+      "hypotheses_and_boundary": "C1realg(t),g(0)=0;σ>0;p∈[0,1];separationlimitg→+∞;boundaryquantilemeasurezero",
+      "equations": "24.24–24.26",
+      "proof": "Complete argument at manuscript anchor; quantum prerequisites explicitly proved locally orlinked",
+      "author_checks": "Executed bounded support whereapplicable;notproof",
+      "independent_math_review": "Bounded pass at frozen hash; see independent mathematics record",
+      "independent_history_review": "Bounded pass at frozen hash where historical claims apply; see independent history record"
+    },
+    {
+      "id": "C24-R11",
+      "anchor": "everett",
+      "category": "exact finite theorem under measure assumptions",
+      "statement": "Nonnegativephase-independentorthogonalrefinementweightimpliesr²;productrecordweightsandfiniteChebyshevfrequencybound",
+      "hypotheses_and_boundary": "weightaxiomsadded,notderivedfromunitaryequation;typicalitynotuniqueglobalbranch",
+      "equations": "24.27–24.28",
+      "proof": "Complete argument at manuscript anchor; quantum prerequisites explicitly proved locally orlinked",
+      "author_checks": "Executed bounded support whereapplicable;notproof",
+      "independent_math_review": "Bounded pass at frozen hash; see independent mathematics record",
+      "independent_history_review": "Bounded pass at frozen hash where historical claims apply; see independent history record"
+    },
+    {
+      "id": "C24-R12",
+      "anchor": "debroglie-original",
+      "category": "historical argument and modern qualification",
+      "statement": "1926sharedphaseamplitudealgebra,projectedinfinitesimalstreamtubetransportandtransversecounterexample;May1927singularwave/compatibilitypostulates;covariantKGcurrent,energyfactor,incidentpreparationandNRerror;actualSolvayPaulirotorchannels",
+      "hypotheses_and_boundary": "singularprofileexistenceandgradientlimitassumed;homogeneous1/ronpuncturedspaceonly;equilibriumconstantacrosstubesseparate;KGm>0,R>0,positiveE;stationaryincidentW>0;NRrelativeenergyerror<1andsmallp/mc;rotorangularrecordisenergyrecordonlyifn²≠m²",
+      "equations": "24.29–24.32 including24.31a",
+      "proof": "Complete argument at manuscript anchor; quantum prerequisites explicitly proved locally orlinked",
+      "author_checks": "Executed bounded support whereapplicable;notproof",
+      "independent_math_review": "Bounded pass at frozen hash; see independent mathematics record",
+      "independent_history_review": "Bounded pass at frozen hash where historical claims apply; see independent history record"
+    },
+    {
+      "id": "C24-R13",
+      "anchor": "bohm-reconstruction",
+      "category": "exact selected identities and model with historical reconstruction",
+      "statement": "ConditionalNewtonconsistency,energyintegration,stationarymomentumreadout,finitefieldmodeSArealization,noncommutingindividualadditivitycounterexample",
+      "hypotheses_and_boundary": "extraC3phaseandlocLipschitzforceforNewton;Schwartzforenergy;finitefieldcutoff;C13Hermiteproofimportedexplicitly",
+      "equations": "24.33–24.35",
+      "proof": "Complete argument at manuscript anchor; quantum prerequisites explicitly proved locally orlinked",
+      "author_checks": "Executed bounded support whereapplicable;notproof",
+      "independent_math_review": "Bounded pass at frozen hash; see independent mathematics record",
+      "independent_history_review": "Bounded pass at frozen hash where historical claims apply; see independent history record"
+    },
+    {
+      "id": "C24-R14",
+      "anchor": "outcome",
+      "category": "exact finite identity and interpretive commitments",
+      "statement": "Sameignoreddephasingmaphasdifferentselectiveinstruments;unitary/purecompleteness/uniqueglobalrecordincompatibilityinmodel",
+      "hypotheses_and_boundary": "explicittwo-componentoutput;nointerpretationimpossibilitytheorem;noexperimentalcollapseclaim",
+      "equations": "24.36",
+      "proof": "Complete argument at manuscript anchor; quantum prerequisites explicitly proved locally orlinked",
+      "author_checks": "Executed bounded support whereapplicable;notproof",
+      "independent_math_review": "Bounded pass at frozen hash; see independent mathematics record",
+      "independent_history_review": "Bounded pass at frozen hash where historical claims apply; see independent history record"
+    }
+  ],
+  "equations": [
+    {
+      "id": "eq24-1",
+      "tag": "24.1",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "finite-record"
+    },
+    {
+      "id": "eq24-2",
+      "tag": "24.2",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "finite-record"
+    },
+    {
+      "id": "eq24-3",
+      "tag": "24.3",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "instruments"
+    },
+    {
+      "id": "eq24-4",
+      "tag": "24.4",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "instruments"
+    },
+    {
+      "id": "eq24-5",
+      "tag": "24.5",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "instruments"
+    },
+    {
+      "id": "eq24-6",
+      "tag": "24.6",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "partial-trace"
+    },
+    {
+      "id": "eq24-7",
+      "tag": "24.7",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "gaussian-pointer"
+    },
+    {
+      "id": "eq24-8",
+      "tag": "24.8",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "gaussian-pointer"
+    },
+    {
+      "id": "eq24-9",
+      "tag": "24.9",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "gaussian-pointer"
+    },
+    {
+      "id": "eq24-10",
+      "tag": "24.10",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "gaussian-pointer"
+    },
+    {
+      "id": "eq24-11",
+      "tag": "24.11",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "gaussian-pointer"
+    },
+    {
+      "id": "eq24-12",
+      "tag": "24.12",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "gaussian-pointer"
+    },
+    {
+      "id": "eq24-13",
+      "tag": "24.13",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "environment"
+    },
+    {
+      "id": "eq24-14",
+      "tag": "24.14",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "environment"
+    },
+    {
+      "id": "eq24-15",
+      "tag": "24.15",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "environment"
+    },
+    {
+      "id": "eq24-15a",
+      "tag": "24.15a",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "environment"
+    },
+    {
+      "id": "eq24-15b",
+      "tag": "24.15b",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "environment"
+    },
+    {
+      "id": "eq24-16",
+      "tag": "24.16",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "configuration-current"
+    },
+    {
+      "id": "eq24-17",
+      "tag": "24.17",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "configuration-current"
+    },
+    {
+      "id": "eq24-18",
+      "tag": "24.18",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "configuration-current"
+    },
+    {
+      "id": "eq24-19",
+      "tag": "24.19",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "equivariance"
+    },
+    {
+      "id": "eq24-20",
+      "tag": "24.20",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "conditional-guidance"
+    },
+    {
+      "id": "eq24-21",
+      "tag": "24.21",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "conditional-guidance"
+    },
+    {
+      "id": "eq24-22",
+      "tag": "24.22",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "conditional-guidance"
+    },
+    {
+      "id": "eq24-23",
+      "tag": "24.23",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "conditional-guidance"
+    },
+    {
+      "id": "eq24-24",
+      "tag": "24.24",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "pointer-trajectories"
+    },
+    {
+      "id": "eq24-25",
+      "tag": "24.25",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "pointer-trajectories"
+    },
+    {
+      "id": "eq24-26",
+      "tag": "24.26",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "pointer-trajectories"
+    },
+    {
+      "id": "eq24-27",
+      "tag": "24.27",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "everett"
+    },
+    {
+      "id": "eq24-28",
+      "tag": "24.28",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "everett"
+    },
+    {
+      "id": "eq24-29",
+      "tag": "24.29",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "debroglie-original"
+    },
+    {
+      "id": "eq24-30",
+      "tag": "24.30",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "debroglie-original"
+    },
+    {
+      "id": "eq24-31",
+      "tag": "24.31",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "debroglie-original"
+    },
+    {
+      "id": "eq24-31a",
+      "tag": "24.31a",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "debroglie-original"
+    },
+    {
+      "id": "eq24-32",
+      "tag": "24.32",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "debroglie-original"
+    },
+    {
+      "id": "eq24-33",
+      "tag": "24.33",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "bohm-reconstruction"
+    },
+    {
+      "id": "eq24-34",
+      "tag": "24.34",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "bohm-reconstruction"
+    },
+    {
+      "id": "eq24-35",
+      "tag": "24.35",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "bohm-reconstruction"
+    },
+    {
+      "id": "eq24-36",
+      "tag": "24.36",
+      "source": "directauthorHTML;historicalcomparisonwhereexplicit",
+      "section": "outcome"
+    }
+  ],
+  "notation": {
+    "charge": "signedq_k,SIπ=−iℏ∇−qA",
+    "phase": "modernΨ=Rexp(iS/ℏ);1926φretardedtimeandcarrierconjugated",
+    "rho": "densitymatrixorconfigurationdensityscopedexplicitly",
+    "g": "pointerlengthvsenvironmentenergyscaledlocally",
+    "Q": "configurationQ(t),quantumpotentialQΨ,pointerprojectionQaexplicitlydistinguished",
+    "equilibrium": "initialBornmeasureispostulate;equivarianceconditionaltheorem",
+    "environment_size": "spincountNvsdistinctfrequencycountMvsHilbertdimension2^Nnotinterchangeable"
+  },
+  "source_collation_flags": [
+    {
+      "id": "DB52-phase-sign",
+      "literal": "p2positive exponential and positive amplitude-gradient term but finalvectornegativegradient; dimensionless phase versus modern action distinguished",
+      "treatment": "Source literal signs displayed without diagnosing cause; modern current derived independently"
+    },
+    {
+      "id": "DB51-reprint-phase-sign",
+      "literal": "1953reprintB.1p66 printspositiveiphaseandnegativevelocity",
+      "treatment": "Separate retrospective reprint evidence; not silently identified with modern phase convention"
+    },
+    {
+      "id": "L51-year",
+      "literal": "Original1951issue,received18Oct1950,editorialcutoff15Feb1951;Wileyindexes1950",
+      "treatment": "Printed issue year retained; no delivery day inferred"
+    },
+    {
+      "id": "B52II-181",
+      "literal": "OriginalEq1prints−aQpy; canonicalpy givesf0(y+aqt). Eq2ia/ℏderivative givesf0(y+aqt/ℏ²). Eq4lacksderivative; Eqs5,8printoppositeshiftf0(y−aqt/ℏ²). Enlarged original inspected.",
+      "treatment": "Noerratum/causeorcoefficient-equivalenceclaimed;chapterreconstructsmechanismwithownexplicitdimensionedU_g.Independentreviewshouldcollatesourcecoefficients."
+    },
+    {
+      "id": "Zu82-3.12",
+      "literal": "p1869Eq3.8prose overlooks partial zero-frequency group; Eq3.11integrand prints|z|without square althoughLHS/doublesumrequire square; Eq3.12printsΔ=Σp_k²although3.13and1871discussionusesquarerootscaling",
+      "treatment": "Fullgroupedfrequencyaveragerecomputedhere;RMSsqrtΣp²underdistinctnonzerofrequencies;noerratum/causeclaimed"
+    },
+    {
+      "id": "DB26-equilibrium",
+      "literal": "Originalstreamtubecomparisonconcludesglobalρproportionala²",
+      "treatment": "Proofonlyforcesratioalongstreamline;uniforminitialpreparationprovidescommonequilibriumconstant;explicittransversecounterexample;May1927explicitincidentpreparationandenergyfactorreconstructed"
+    }
+  ],
+  "figures": "research/ch24-computation-results.json;2quantitativeSVGs;author actual PNG inspected; current browser results in research/ch24-validation.json; independent acceptance pending",
+  "remaining_obligations": [
+    {
+      "id": "C09-O01-core",
+      "status": "Authorcoveragecompleted;independentreviewpending",
+      "task": "1926originalstreamtube,1927May/Solvaymanyparticleguidance/equilibrium/measurementcriticism,1952return,Bohm1952bothparts,conditionalcompleteflowandmeasurement",
+      "closed_by_author_anchors": [
+        "debroglie-original",
+        "configuration-current",
+        "complete-flow-theorem",
+        "conditional-guidance",
+        "pointer-trajectories",
+        "bohm-reconstruction"
+      ],
+      "boundary": "No full-lifetime/double-solutionconstructionclaim;continuationcorpusitemsbelowremainopen"
+    },
+    {
+      "id": "C23-O02-core",
+      "status": "Authorcoveragecompletedforspecifiedmodels;independentreviewpending",
+      "task": "Systemapparatusunitary/instrument/conditionalstate,decoherencevsoutcome,interpretationpremises",
+      "boundary": "Finite/Gaussianrecordsarenotfullrealisticdetectorconstruction"
+    },
+    {
+      "id": "C24-O01",
+      "status": "open",
+      "task": "1951notesCR233641/1010,full1953and1956double-solutiontechnicalcorpus,1957measurementmonograph,latercollaboratorsandautographcorrespondence",
+      "destination": "C24documentary/mathematicalsupplementandbook-widecontributionaudit",
+      "reason": "Metadata/retainedcollectionisnotfulltechnicalinspection;noinventedinfluenceclaim"
+    },
+    {
+      "id": "C24-O02",
+      "status": "openprogram",
+      "task": "Existence/stability/localizationofphysicalspacenonlinearu-waveandderivationofmanyparticleconfigurationguidance",
+      "destination": "Explicitfoundationsopen-problemledger",
+      "reason": "Notprovedbyconditionalguidanceoroneunrelatedsolitonmodel"
+    },
+    {
+      "id": "C24-O03",
+      "status": "open",
+      "task": "FullBohmAppendixAradiationcrosssections/infinitefieldmodecutoffremoval;originaldeBrogliescalarrelativisticstressandpressure",
+      "destination": "LaterC42/C43radiationandfieldtreatments/rootcorpusassignment",
+      "reason": "Onlyselectedfinitefieldcoordinatesproved;originalargumentreadandlimitsmapped"
+    },
+    {
+      "id": "C24-O04",
+      "status": "openbeyondselectedtheorem",
+      "task": "GlobalflowforgeneralsingularHamiltonians/nodesandnonequilibriumrelaxation",
+      "destination": "Laterfoundationsanalysis",
+      "reason": "Completenessassumedintheprovedconditionaltheorem;Gaussianpointerandfreesolvedexamplescompleteexplicitly"
+    },
+    {
+      "id": "C24-O05",
+      "status": "open",
+      "task": "Zurek1981fulloriginaland1982remainingcontinuum/realisticestimates;laterenvironmentandcollapsemodelcorpus",
+      "destination": "C24decoherencesupplement/bookaudit",
+      "reason": "Selected1982finitephaseargumentproved;noLindblad/Markovgeneraltheoremclaimed"
+    },
+    {
+      "id": "C24-O06",
+      "status": "Separate bounded reviews passed; root acceptance separate",
+      "task": "Differentmodelindependentmathandseparatehistoryreview,repairs/substantiverecheck,rootacceptance",
+      "destination": "Rootreviewrouting"
+    }
+  ],
+  "independent_review_records": {
+    "mathematics": "reviews/ch24-mathematics.md",
+    "history": "reviews/ch24-history.md",
+    "hash": "36a078122fed76a8dc96f89fb5ff104324f13519592f638890775676c0db54e0"
+  }
+}

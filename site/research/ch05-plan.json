@@ -1,0 +1,347 @@
+{
+  "chapter": "C05",
+  "title": "Rutherford: transformations, scattering, and the nuclear atom",
+  "status": "frozen author first draft;independent mathematical,historical,andvisualreviewpending",
+  "draft_model": "inherited model; exact runtime identifier unavailable to child",
+  "ownership": "C05 HTML, ch05-prefixed code/figures/research, uniquely named relevant originals only; no shared files edited",
+  "audience": "advanced quantitative PhDs with strong classical physics; quantum and nuclear interpretation explicitly developed",
+  "scope": "Selected radioactive transformation, alpha-identity, elastic scattering, nuclear inference, and 1919 nitrogen arguments. This is not a full-career corpus audit of any contributor.",
+  "sources": [
+    {
+      "id": "RS1902I",
+      "authors": [
+        "Ernest Rutherford",
+        "Frederick Soddy"
+      ],
+      "title": "The Cause and Nature of Radioactivity.—Part I",
+      "journal": "Philosophical Magazine series6 volume4 pages370–396",
+      "issue": "September1902",
+      "doi": "10.1080/14786440209462856",
+      "url": "https://zenodo.org/records/1430662",
+      "file": "sources/primary/rutherford_soddy1902_part1_ch05.pdf",
+      "access": "original PDF acquired; text inspected pp370–371,373–382,393–396; images inspected pp373–376,394–395; other pages not exhaustively audited",
+      "passages": {
+        "373–376": "measurement response, saturation/current comparisons, chemical precipitation",
+        "378–382": "early irregularities and later approximate exponential recovery/decay; pp381eqs1–2",
+        "394–395": "summary and subatomic-transformation interpretation"
+      },
+      "limits": "Historical thoriumX not silently mapped to a complete modern isotope chain; normalized currents not atomcounts"
+    },
+    {
+      "id": "RS1902II",
+      "authors": [
+        "Ernest Rutherford",
+        "Frederick Soddy"
+      ],
+      "title": "The Cause and Nature of Radioactivity.—Part II",
+      "journal": "Philosophical Magazine series6 volume4 pages569–585",
+      "issue": "November1902",
+      "doi": "10.1080/14786440209462881",
+      "url": "https://zenodo.org/records/1430668",
+      "file": "sources/primary/rutherford_soddy1902_part2_ch05.pdf",
+      "access": "original PDF acquired; selected extracted text on emanation/interpretation inspected, not a completed full-paper image audit",
+      "use": "corpus context; no numerical result in chapter depends on this source"
+    },
+    {
+      "id": "RS1903",
+      "authors": [
+        "Ernest Rutherford",
+        "Frederick Soddy"
+      ],
+      "title": "Radioactive Change",
+      "journal": "Philosophical Magazine series6 volume5 pages576–591",
+      "issue": "May1903",
+      "doi": "10.1080/14786440309462960",
+      "url": "https://zenodo.org/records/1430702",
+      "file": "sources/primary/rutherford_soddy1903_change_ch05.pdf",
+      "access": "original PDF acquired; extracted text pp576–582 read, images inspected pp576,580–582",
+      "passages": {
+        "580–581": "current law, particle-rate argument, integral population interpretation, dN/dt=−lambdaN",
+        "582": "qualified historical conservation terminology"
+      },
+      "chronology": "March9 line on576belongs to preceding condensation paper, not this article; publisher online2009date not originalpublication",
+      "errata": "p580footnote identifies earlier slip1000to100 in different1902paper; erroneous energy estimate not reused"
+    },
+    {
+      "id": "RR1909",
+      "authors": [
+        "Ernest Rutherford",
+        "Thomas Royds"
+      ],
+      "title": "The Nature of the α Particle from Radioactive Substances",
+      "journal": "Philosophical Magazine series6 volume17 pages281–286",
+      "issue": "February1909",
+      "dated": "13November1908; not a labeled receiveddate",
+      "doi": "10.1080/14786440208636599",
+      "url": "https://zenodo.org/records/1430648",
+      "file": "sources/primary/rutherford_royds1909_alpha_ch05.pdf",
+      "access": "all6 original-page images inspected; key extracted text read",
+      "passages": {
+        "281": "identity versus accompanying helium-production alternatives",
+        "282–283": "source confinement, glassmakingcreditBaumbach, collection apparatus",
+        "284–286": "helium lines, diffusion test, material blanks, neutral identity and separate charge evidence"
+      }
+    },
+    {
+      "id": "GM1909",
+      "authors": [
+        "Hans Geiger",
+        "Ernest Marsden"
+      ],
+      "title": "On a Diffuse Reflection of the α-Particles",
+      "journal": "Proceedings RoyalSocietyA82 pages495–500",
+      "received": "19May1909",
+      "read": "17June1909",
+      "issue": "31July1909",
+      "doi": "10.1098/rspa.1909.0054",
+      "url": "https://www.if.ufrj.br/~maximo/Lab-1_arquivos/Geiger-Marsden_Difusion-alfa-particles-1909.pdf",
+      "file": "sources/primary/geiger_marsden1909_original_ch05.pdf",
+      "access": "all6 original pages495–500inspected; extra cover distinguished from journalpagination",
+      "passages": {
+        "495–496": "authors,received/read dates,screenleadshield and microscope",
+        "497–498": "metal/thickness dependence and background",
+        "499": "onein8000 thickplatinum estimate uses hemisphericalextrapolation",
+        "500": "acknowledgment Rutherfordinterest/advice"
+      },
+      "translation": "English original; separate four-page retypeset aid acquired, never controls pagination or numerical transcription",
+      "limits": "not an exact universal thin-gold probability; Rutherford communicator not coauthor"
+    },
+    {
+      "id": "R1911",
+      "authors": [
+        "Ernest Rutherford"
+      ],
+      "title": "The Scattering of α and β Particles by Matter and the Structure of the Atom",
+      "journal": "Philosophical Magazine series6 volume21 pages669–688",
+      "issue": "May1911",
+      "dated": "April1911",
+      "earlier_communication": "openingfootnote says briefaccount ManchesterSocietyFebruary1911; no specificday inferred",
+      "doi": "10.1080/14786440508637080",
+      "url": "https://www.physics.utoronto.ca/~phy326/cc/Rutherford1911.pdf",
+      "file": "sources/primary/rutherford1911_scattering_ch05.pdf",
+      "access": "original images669–675,687–688inspected; additional extractedtext677–682read; no claim wholebeta-scattering discussionaudited",
+      "passages": {
+        "669–670": "Thomson/Crowther alternatives and largeanglequestion",
+        "671–674": "screenedpotential,hyperbola,angleimpactlaw,ringJacobian eq1–5",
+        "675": "singlecollisionthinness and tests",
+        "677–682": "single/compoundcomparison and data",
+        "687–688": "chargeconcentration,signambiguous,lighttargetrecoil,futuretests"
+      },
+      "notation_translation": "originalp=modernimpactb; originalturningb=modern2a; originaldeviationphi=moderntheta; modernrelativeE and reducedmass reconstructed",
+      "textual_caution": "p675 listitem3 omits explicit square despite p674formula and p687argument; chapter derives Z² and1913p606 states square. No formal published erratum claimed."
+    },
+    {
+      "id": "GM1913",
+      "authors": [
+        "Hans Geiger",
+        "Ernest Marsden"
+      ],
+      "title": "The Laws of Deflexion of α Particles through Large Angles",
+      "journal": "Philosophical Magazine series6 volume25 pages604–623",
+      "issue": "April1913",
+      "doi": "10.1080/14786440408634197",
+      "url": "https://zenodo.org/records/1430706",
+      "file": "sources/primary/geiger_marsden1913_deflexion_ch05.pdf",
+      "access": "original images604–610,622–623inspected; matchingtextread",
+      "passages": {
+        "604–606": "authorship,scatteringlaws,Rutherfordsuggestion,100000counted",
+        "607–608": "apparatus,sourcegroups,screenluminescence,background,rateconstraints",
+        "609": "TableI6anglesandrates,sourcefactor.683",
+        "610": "TableII finitebeamcorrections andsystematicnonconstancy",
+        "622–623": "screen85percentefficiency,absolute45degreescatterfraction,chargeaboutA/2and20percentestimate;acknowledgment"
+      },
+      "data": "TableI read from originalimage: angles1501351201057560;foil4.958.310.310.628.669.2;blank.22.63.8.60.3;factor.683",
+      "limits": "rowdurationsnotreconstructed; no invented Poissonerrorbars or significance; originalchargeestimate notmodernZ79"
+    },
+    {
+      "id": "R1919",
+      "authors": [
+        "Ernest Rutherford"
+      ],
+      "title": "Collision of α Particles with Light Atoms. IV. An Anomalous Effect in Nitrogen",
+      "journal": "Philosophical Magazine series6 volume37 pages581–587",
+      "issue": "June1919",
+      "dated": "April1919",
+      "doi": "10.1080/14786440608635919",
+      "url": "https://zenodo.org/records/1430800",
+      "file": "sources/primary/rutherford1919_nitrogen_ch05.pdf",
+      "access": "all7 originalpageimages581–587inspected",
+      "passages": {
+        "581–584": "gas andcontaminationcontrols;sourcebackground;airnitrogencomparison",
+        "585": "1.6perminpermgactivityrate understatedgeometry;magneticdeflectioninconclusive",
+        "586–587": "hydrogenormass2 hypothesis,disintegrationinference,speculativemodel;WilliamKaycountingacknowledgment"
+      },
+      "limits": "no modern oxygen17residual or completealphacapture channel inferred from this paper alone"
+    },
+    {
+      "id": "BAT1910",
+      "authors": [
+        "Harry Bateman"
+      ],
+      "title": "The Solution of a System of Differential Equations Occurring in the Theory of Radio-active Transformations",
+      "journal": "Proceedings CambridgePhilosophicalSociety15 pages423–4271910",
+      "read": "21February1910",
+      "url": "https://ocw.mit.edu/courses/12-744-marine-isotope-chemistry-fall-2012/7997df0810fedf7a37d24671a40ec68a_MIT12_744F12_rd1910Btmn.pdf",
+      "access": "originalPDF extractedtext read viaweb,especially423–425eq1–8; freshimageinspection unavailable after sharedoutputcap; no precise new OCRdependent equation copied without independentderivation",
+      "use": "credit arbitrarychainformula; directverification andbranchfactors in chapter aremodernreconstruction",
+      "file": "research/ch05-bateman1910.pdf"
+    },
+    {
+      "id": "SODDYLIFE",
+      "authors": [
+        "Jeannine Alton",
+        "Harriot Weiskittel"
+      ],
+      "title": "Catalogue of the Papers and Correspondence of Frederick Soddy FRS1877–1956",
+      "url": "https://centreforscientificarchives.co.uk/wp-content/uploads/2024/01/SODDY_FREDERICK_v1.pdf",
+      "passages": "PDFp5careerlist:1899Toronto/1901Aberystwythunsuccessfulapplications,1908Winifredmarriage,appointments;PDFp10testimoniallistingRutherford",
+      "access": "catalogue text read; underlyinglettersnotread; no testimonialcontentsquoted orrejectionmotivesinferred"
+    },
+    {
+      "id": "RUTHLIFE",
+      "title": "RutherfordsNuclearFamily,AmericanInstitutePhysicsinstitutionalexhibition",
+      "url": "https://history.aip.org/exhibits/rutherford/sections/rutherfords-nuclear-family.html",
+      "passages": "CollegeLifeCambridge/FamilyLife:Maryseparation,1900marriage,1901Eileenbirth,1908Stockholm,1930Eileendeath",
+      "access": "fullwebpageread; boundedparaphraseunder200words; underlyingpersonallettersnotindependentlyinspected",
+      "limits": "no invented psychology orclaim familyevents causedtechnicalresults"
+    },
+    {
+      "id": "MODERNINPUTS",
+      "urls": [
+        "https://physics.nist.gov/cuu/Constants/Table/allascii.txt",
+        "https://physics.nist.gov/PhysRefData/Handbook/Tables/goldtable1.htm"
+      ],
+      "access": "NIST2022tableandgoldatomicnumberread;constantsrawtablesavedresearch/ch05-codata2022.txt",
+      "use": "eexact,epsilon0measured;Z79modernillustrativeinput;notusedretroactivelytochangehistoricaldata"
+    }
+  ],
+  "archival_image_lead": {
+    "title": "Letters;Rutherford;SmithsonianDibnerLibrary",
+    "catalogue": "https://library.si.edu/es/digital-library/book/letters00ruth",
+    "metadata": "https://archive.org/metadata/letters00ruth",
+    "file": "research/ch05-rutherford1913-letters.pdf",
+    "identity_from_catalogue": "Firstitem:Rutherford1February1913,PhysicalLaboratoriesManchester,toMessrsSherratt&HughesrequestingstockWillowsTextbookPhysics;seconditem1923cardtoPupinintroducingJACarroll",
+    "rights": "Smithsoniansearchresult explicitlyCC0/publicdomain;IAmetadata publicdomainlibraryassessment",
+    "status": "not inserted. Cumulative toolimageoutputcap prevented visualinspection; rootandreviewerconfirmed samecap. No transcriptionorvisualauthenticationclaimed. Assetretainedasresearchlead only.",
+    "browser_attempt": "iabunavailable;Chrome fileprotocolroute rejected byURLpolicy;activityclosed;noalternateworkaround attempted"
+  },
+  "results": [
+    {
+      "id": "C05-R01",
+      "kind": "conditionalstochasticmodel",
+      "statement": "constantstationaryhazard gives exponentialsurvival,populationmean,binomialvariance,activity",
+      "proof": "sections5.2 equations1–5",
+      "review": "pending"
+    },
+    {
+      "id": "C05-R02",
+      "kind": "exactlinearODEmodel",
+      "statement": "branchinghazardsadd;parentdaughterincludingcoincidentrates;finitechainclosedformandpositiveintegralrecursion",
+      "proof": "5.3eq6–14",
+      "review": "pending"
+    },
+    {
+      "id": "C05-R03",
+      "kind": "historicalempiricalinference",
+      "statement": "collectedalphaparticlesneutralizeashelium;chargeevidence separate",
+      "source": "RR1909",
+      "review": "pending"
+    },
+    {
+      "id": "C05-R04",
+      "kind": "exactclassicaltwobodymodel",
+      "statement": "reducedmass,CMElabconversion,recoilenergy,labangleJacobianincludingbranchlimits",
+      "proof": "5.5eq15–20",
+      "review": "pending"
+    },
+    {
+      "id": "C05-R05",
+      "kind": "exactclassicalpointCoulombmodel",
+      "statement": "repulsivehyperbola,b=κ/(2E)cot(theta/2),rmin=a+sqrt(a²+b²)",
+      "proof": "5.6eq21–27",
+      "review": "pending"
+    },
+    {
+      "id": "C05-R06",
+      "kind": "exactcrosssectionwithmodelpremises",
+      "statement": "dσ/dΩ=(κ/(4E))²csc⁴(theta/2);integratedthreshold;signambiguity",
+      "proof": "5.7eq28–30attractivereconstruction",
+      "review": "pending"
+    },
+    {
+      "id": "C05-R07",
+      "kind": "controlledthinmodelandmeasurement",
+      "statement": "finiteacceptance,normalization,Poissonlimit,backgroundvariance,chargeinverse",
+      "proof": "5.7–5.8eq31–37",
+      "review": "pending"
+    },
+    {
+      "id": "C05-R08",
+      "kind": "historicaldatareconstruction",
+      "statement": "1913TableI blanksubtractionand.683decayfactorproduceapproximatelyflatreducedrates",
+      "source": "GM1913p609",
+      "review": "pending"
+    },
+    {
+      "id": "C05-R09",
+      "kind": "modelandapproximationboundary",
+      "statement": "screenedcentralpotential;spreadchargebaselineimpulse;turningdistance notradius;gaussiancore nottailproof",
+      "proof": "5.9eq38–39",
+      "review": "pending"
+    },
+    {
+      "id": "C05-R10",
+      "kind": "historicalexperimentalinference",
+      "statement": "1919gasdependentlongrangeparticlesandspecificcontrolssuggestinducednitrogentransformation;completechannelunidentifiedhere",
+      "source": "R1919",
+      "review": "pending"
+    }
+  ],
+  "figures": [
+    {
+      "file": "figures/ch05-decay.svg",
+      "definition": "exactparentdaughtermodelhalf4d/1d,b.8;populationversusactivityexplicit"
+    },
+    {
+      "file": "figures/ch05-orbit.svg",
+      "definition": "exactb/a2orbit,physicalfocus,computedasymptotes,closestapproach,thetaarc;equalaxisunits"
+    },
+    {
+      "file": "figures/ch05-measurement.svg",
+      "definition": "schematiccomputed45degree4unitdetectorgeometry;notoriginalengineeringreconstruction"
+    },
+    {
+      "file": "figures/ch05-angle-data.svg",
+      "definition": "computedcsc4shapeandactual1913TableIreducedrates;noinventederrors"
+    }
+  ],
+  "notation": {
+    "lambda_i": "totaldecaylossrate,s^-1;notvacuumwavelengthinC01",
+    "b_i": "branchfraction;scatteringbseparatelydefinedimpactlength",
+    "N_i,A_i": "meanpopulationsandactivities;AdecaynotWienconstant",
+    "E": "relativeCMenergyJ;Elabseparate;MeVconversionexplicit",
+    "L": "relativeangularmomentumkgm²s^-1;notboxlengthC01",
+    "e_orb": "dimensionlesseccentricity;edistinctelementarycharge",
+    "rho": "massratiom/Mlocal5.5only;notspectraldensity",
+    "theta,Theta": "CMandlabdeflectionrespectively",
+    "phi,varphi": "orbitalpolarcoordinateandbeamazimuthrespectively",
+    "kappa": "q1q2/(4piepsilon0),positiveforrepulsivemodel,Jm",
+    "mathcalT": "targetarealdensitym^-2;Tfnottemperaturehere",
+    "mu,mu_s": "reducedmasskg,expectedsignalcountrespectively"
+  },
+  "code": "figures/ch05_figures.py",
+  "outputs": "code/ch05-results.json",
+  "checks": {
+    "numerical": "Executed generator and code/ch05-numerical-check.py:independent RK4three-memberchain maxerror2.387e-15;Simpson10000angularintegral relativeerror6.22e-15;fivepointBinet residual9.57e-11;labangle derivativeerror2.75e-11. Finite numerical tests supplement fullwrittenproofs.",
+    "browser": "Executed code/ch05-check.py with Chrome at1440px/390px:497renderedMathJax,0matherrors,0pageoverflow,allimagesloaded,0pageerrors,70localpaths/fragmentsresolve,48uniqueIDs,39sequentialequationnumbers. Skillmathlayout also tested locallyscrollablemath.",
+    "visual": "Computedscientificconstructions and sourceimagesbeforecap inspected aslisted. NewlygeneratedC05figurePNGscreenshots saved but cannotvisuallyinspectduecumulativeCodeModeimagecap; DOM/numericalchecks are not claimed as visualinspection. Independentvisualreview remainsrequired.",
+    "history": "boundedsourceinspectionabove;independentreviewpending",
+    "acceptance": "Frozenauthorfirstdraft readyfordifferentmodelreviews;notaccepted",
+    "print": "25-pageA4PDF;All6detailsopenedatbeforeprint/restoredclosedafterprint;0replacementglyphsinpreviousPDFinspection.",
+    "static": "No brokenanchors,proseheuristicflags,orunprovedboxedpropositions. SkillSVGstaticcheckerdoesnotinspectexternalimages;customDOMgeometrychecks all4SVGviewboxes with1px tolerance and orbittextboundingboxes has0outside.",
+    "validation_files": [
+      "research/ch05-validation.json",
+      "research/ch05-numerical-validation.json"
+    ]
+  }
+}

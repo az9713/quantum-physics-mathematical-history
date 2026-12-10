@@ -1,0 +1,675 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>37. Nambu: Generalized Hamiltonian Dynamics</title><link rel="stylesheet" href="../book.css">
+<style>@media print{mjx-container[jax="SVG"]>svg{max-width:100%;height:auto}mjx-container{overflow:visible!important}.table-scroll{overflow:visible}}</style>
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],tags:'ams'},svg:{fontCache:'global'}};</script><script defer src="../vendor/mathjax-3.2.2-tex-mml-svg.js"></script>
+<!-- CHAPTER-NAV:head:BEGIN -->
+<link rel="stylesheet" href="../chapter-navigation.css">
+<!-- CHAPTER-NAV:head:END -->
+</head><body data-chapter="37"><main>
+<!-- CHAPTER-NAV:top:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, beginning"><a rel="prev" href="ch36.html">Previous · Chapter 36: Yang’s integrable systems and the Yang–Baxter structure</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-next" rel="next" href="ch38.html">Next · Chapter 38: Pauli&#x27;s neutrino and Fermi&#x27;s theory of beta decay</a></nav>
+<!-- CHAPTER-NAV:top:END -->
+
+<div class="eyebrow">Generalized dynamics · Chapter 37</div>
+<h1>Nambu: generalized Hamiltonian dynamics</h1>
+<p class="lead">Can phase volume remain conserved when a canonical pair is replaced by three coordinates? Nambu's answer gives a classical dynamics with two conserved generators. Replacing its Jacobian by an operator triple product reveals which parts of ordinary quantization depend on binary algebra.</p>
+<nav><a href="../index.html">Book home</a><a href="../plan.html">Chapter plan</a><a href="#contents">Contents</a><a href="#references">Original sources</a></nav>
+<p class="small" id="review-status">Author's mathematical and historical draft. Proofs, exact algebra tests, numerical comparisons, source inspection and rendered checks have separate records. Independent mathematical and historical review remain pending. No completed quantization of arbitrary Nambu dynamics is asserted.</p>
+<div class="toc" id="contents"><strong>Contents</strong><ol><li><a href="#question">The question and the 1973 proposal</a></li><li><a href="#jacobian">The Jacobian bracket and Liouville's theorem</a></li><li><a href="#canonical">Canonical transformations and the fundamental identity</a></li><li><a href="#top">The Euler top: geometry, stability and exact solution</a></li><li><a href="#poisson">Poisson leaves, invariant ensembles and global restrictions</a></li><li><a href="#arity">Higher arity and a failed direct sum</a></li><li><a href="#action">An action on a swept loop</a></li><li><a href="#quantum">What fails in the operator triple bracket</a></li><li><a href="#program">Quantization as a program with distinct targets</a></li><li><a href="#original-classical">Original classical arguments and their bounds</a></li><li><a href="#solutions">Problems and complete solutions</a></li><li><a href="#notation">Notation, scope and established results</a></li><li><a href="#references">Original sources and evidence limits</a></li></ol></div>
+
+<h2 id="question">37.1 The question and the 1973 proposal</h2>
+<p>The torque-free rigid body supplies a concrete problem. Its three angular-momentum components in body-fixed axes evolve while their squared norm and kinetic energy remain fixed. A trajectory therefore lies on the intersection of two surfaces in a three-dimensional space. Ordinary canonical coordinates describe this problem, but they conceal the equal geometric role of the two invariants. We shall derive the motion directly in those three components and solve it.</p>
+<p>For comparison, a canonical pair consists of position \(q\) and momentum \(p\), with a twice continuously differentiable Hamiltonian \(H(q,p)\). Hamilton's equations are \(\dot q=H_p,\dot p=-H_q\), where subscripts denote partial derivatives. For a time-independent differentiable observable \(f(q,p)\), the chain rule gives \(\dot f=f_qH_p-f_pH_q\). The binary operation \(\{f,g\}_{P}=f_qg_p-f_pg_q\) is the canonical <dfn>Poisson bracket</dfn>. Equality of mixed second derivatives gives \(\partial_q\dot q+\partial_p\dot p=0\). Such a local flow preserves area on its existence domain. The three-dimensional question asks for a comparable mechanism without requiring an even-dimensional symplectic space.</p>
+<div class="history-note"><strong>Documented chronology.</strong> Nambu's paper was received on 26 December 1972 and published in the 15 April 1973 issue of <em>Physical Review D</em>. It begins from Liouville's theorem. His closing acknowledgement says that the first section's ideas had been conceived more than twenty years earlier; he thanks K. Husimi for interest at that time. He separately credits recent communications with Feza Gürsey and Pierre Ramond about nonassociative algebra. These are Nambu's retrospective statements, not evidence for an exact earlier conception date. They do not assign the Jacobian construction to those correspondents. <a href="#ref-nambu">[1, pp. 2405, 2411]</a></div>
+<p>The Jacobian flow and operator experiments belong to the 1973 proposal. The consistency identity for bracket evolution was developed explicitly later, including Sahoo and Valsakumar's 1992 five-point condition and Takhtajan's geometric formulation. Our differential-calculus proofs reconstruct the classical mechanism; the later axioms are not attributed to the original paper. <a href="#ref-sahoo">[2]</a> <a href="#ref-takhtajan">[3, §2]</a></p>
+<p>Multivariable calculus, linear algebra, ordinary differential equations and elementary differential forms suffice. Quantum terminology is defined where used. The relativistic conventions of <a href="ch08.html">Chapter 8</a> introduce no additional hypothesis into this nonrelativistic problem. Later connections to extended objects require additional physics, not additional justification for the classical results here.</p>
+
+<h2 id="jacobian">37.2 The Jacobian bracket and Liouville's theorem</h2>
+<p>Let \(U\subset\mathbb R^3\) be open, with oriented coordinates \(\boldsymbol x=(x^1,x^2,x^3)\). Unless a mechanical interpretation is specified, coordinates and time may be nondimensional. Our observables are smooth real functions on \(U\).</p>
+<div class="def" id="bracket-definition"><strong>Definition 37.1 — canonical Nambu bracket.</strong> For \(f,g,h\in C^\infty(U)\), set
+\[
+\{f,g,h\}=\frac{\partial(f,g,h)}{\partial(x^1,x^2,x^3)}
+=\sum_{i,j,k=1}^3\epsilon^{ijk}(\partial_if)(\partial_jg)(\partial_kh)
+=\nabla f\cdot(\nabla g\times\nabla h).\tag{37.1}
+\]
+Here \(\epsilon^{123}=1\), exchange of two indices reverses its sign, and repeated indices give zero.</div>
+<p>A determinant is linear in each row and changes sign when two rows are exchanged. Thus the bracket is trilinear and alternating. Repeated arguments make it zero. The product derivative \(\partial_i(f_1f_2)=f_1\partial_if_2+f_2\partial_if_1\) gives
+\[
+\{f_1f_2,g,h\}=f_1\{f_2,g,h\}+f_2\{f_1,g,h\}.\tag{37.2}
+\]
+Alternation supplies the same product rule in the other arguments. An operation satisfying the product rule is a <dfn>derivation</dfn> in that argument. Constant functions have zero bracket.</p>
+<p>Choose time-independent generators \(H_1,H_2\). Define their dynamical vector field \(X\) by
+\[
+\dot{\boldsymbol x}=X(\boldsymbol x)=\nabla H_1\times\nabla H_2,
+\qquad Xf=\frac{df}{dt}=\{f,H_1,H_2\}.\tag{37.3}
+\]
+The name “two Hamiltonians” specifies a role, not two quantities with energy units. If all coordinates have common unit \(Q\) and time has unit \(T\), this equation requires \([H_1][H_2]=Q^3/T\), or an explicit conversion coefficient. Exchanging the generators reverses the flow. For an explicitly time-dependent observable add \(\partial_t f\) to \(Xf\).</p>
+<div class="prop" id="liouville"><strong>Proposition 37.2 — two invariants and preserved volume.</strong> For smooth \(H_1,H_2\), the local flow \(\phi_t\), while it remains in \(U\), conserves both generators and satisfies \(\det D\phi_t=1\). Every measurable material set on which this flow exists preserves its coordinate volume. Existence for all real times is a separate requirement.</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>Alternation gives \(dH_1/dt=\{H_1,H_1,H_2\}=0\) and \(dH_2/dt=\{H_2,H_1,H_2\}=0\). In coordinates \(X^i=\epsilon^{ijk}(\partial_jH_1)(\partial_kH_2)\), so
+\[
+\partial_iX^i=\epsilon^{ijk}(\partial_i\partial_jH_1)(\partial_kH_2)
++\epsilon^{ijk}(\partial_jH_1)(\partial_i\partial_kH_2)=0.\tag{37.4}
+\]
+In the first sum exchange \(i,j\); the symmetric second derivative multiplies an antisymmetric coefficient. In the second exchange \(i,k\). Each sum cancels in pairs. Smoothness justifies the mixed-derivative interchange.</p>
+<p>Let \(M(t)=D\phi_t(\boldsymbol x)\). Differentiation of the ODE in initial position gives \(\dot M=DX(\phi_t)M\), \(M(0)=I\). Local invertibility follows from the inverse flow. Differentiating the determinant column by column gives
+\[
+\frac{d}{dt}\det M=(\det M)\operatorname{tr}(M^{-1}\dot M)
+=(\det M)\operatorname{tr}DX(\phi_t)=0.
+\]
+Thus \(\det M=1\). The change-of-variables formula yields \(\int_{\phi_t(A)}d^3x=\int_A\det D\phi_t\,d^3x=\int_A d^3x\). The equality applies to measurable sets whenever the map exists and the integrals are defined. No physical boundary condition is needed for this material-set statement. <span class="qed">∎</span></p></div>
+<p>At a regular point, \(dH_1,dH_2\) are linearly independent. Their joint level set is locally a curve by the implicit-function theorem. Its tangent is \(X\), with speed and orientation fixed by (37.3). Parallel gradients instead give an equilibrium. Conservation determines the possible locus; it does not supply a time parametrization.</p>
+<p>For example \(H_1=((x^1)^2+(x^2)^2)/2\), \(H_2=x^3\) give \(\dot x^1=x^2,\dot x^2=-x^1,\dot x^3=0\). Initial values \((a,b,c_0)\) evolve as \(x^1=a\cos t+b\sin t\), \(x^2=b\cos t-a\sin t\), \(x^3=c_0\). The Jacobian is a rotation of determinant one. The invariant surfaces are a cylinder and a horizontal plane; their intersection is a circle, traversed with the sign fixed by our bracket convention.</p>
+
+<h2 id="canonical">37.3 Canonical transformations and the fundamental identity</h2>
+<p>A transformation must preserve the bracket of arbitrary observables, not just one trajectory. A smooth diffeomorphism \(F:U\to V\), with smooth inverse, is <dfn>canonical</dfn> when
+\[
+\{f\circ F,g\circ F,h\circ F\}_{x}
+=\{f,g,h\}_{y}\circ F \quad(f,g,h\in C^\infty(V)).\tag{37.5}
+\]</p>
+<div class="prop" id="canonical-characterization"><strong>Proposition 37.3 — determinant criterion.</strong> For the canonical three-bracket, \(F\) is canonical if and only if \(\det DF=1\) pointwise.</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>The chain rule writes the derivative matrix of \((f\circ F,g\circ F,h\circ F)\) as the derivative matrix of \((f,g,h)\) at \(F(x)\), multiplied by \(DF\). Its determinant is the right side of (37.5) times \(\det DF\), proving sufficiency. Set \(f=y^1,g=y^2,h=y^3\) to prove necessity: their \(y\)-bracket is one and their pullback bracket is \(\det DF\). <span class="qed">∎</span></p></div>
+<p>A determinant of \(-1\) preserves unsigned volume but reverses this oriented bracket. The shear \(F(x^1,x^2,x^3)=(x^1+s(x^2),x^2,x^3)\), for smooth \(s\), is canonical: its derivative is triangular with unit diagonal, and its inverse subtracts \(s(x^2)\). The dilation \(F=2I\) has determinant eight and fails the criterion.</p>
+<p>Generator labels have a different freedom. For smooth \(K_a=K_a(H_1,H_2)\), expand both gradients:
+\[
+\nabla K_1\times\nabla K_2
+=\frac{\partial(K_1,K_2)}{\partial(H_1,H_2)}
+\nabla H_1\times\nabla H_2.\tag{37.6}
+\]
+The repeated-gradient cross products vanish and the two remaining terms give the displayed two-by-two determinant, denoted \(J\). A determinant-one relabelling preserves the time-parametrized vector field. For instance \(K_1=H_1,K_2=H_2+H_1^2\) does so. A different \(J\) rescales the signed velocity; the speed is multiplied by \(|J|\). Thus \(J=-1\) reverses direction while preserving speed, and \(J=0\) stops the new field. Its value is constant on each original trajectory because the \(H_a\) are conserved. A genuine locally invertible relabelling excludes \(J=0\).</p>
+<div class="thm" id="fundamental-identity"><strong>Theorem 37.4 — fundamental identity.</strong> For all smooth \(a,b,f,g,h\), the canonical bracket obeys
+\[
+\begin{aligned}
+\{a,b,\{f,g,h\}\}={}&\{\{a,b,f\},g,h\}\\
+&+\{f,\{a,b,g\},h\}+\{f,g,\{a,b,h\}\}.
+\end{aligned}\tag{37.7}
+\]
+Thus \(D_{a,b}f=\{a,b,f\}\) is a derivation of the ternary bracket as well as of multiplication.</div>
+<div class="proof"><p class="proof-title">Proof through a pointwise determinant identity.</p><p>First let \(Y\) be any smooth vector field. Write \(R=\{f,g,h\}\). The formula \(\partial_i(Yf)=Y(\partial_if)+(\partial_iY^j)\partial_jf\) separates the derivatives into two groups. Substituting \(Yf,Yg,Yh\) successively into the three determinant rows, the first groups sum to \(YR\) by the product rule. The remaining groups replace each row \(r\) by \(r\,DY\), once in each position. For any square matrix \(B\), the coefficient of \(s\) in \(\det(R_{\rm mat}(I+sB))\) is \(\det R_{\rm mat}\operatorname{tr}B\). This follows from determinant multiplicativity and \(\det(I+sB)=1+s\operatorname{tr}B+O(s^2)\), and remains true when \(R_{\rm mat}\) is singular. Therefore
+\[
+\begin{aligned}
+\{Yf,g,h\}+\{f,Yg,h\}+\{f,g,Yh\}
+=Y\{f,g,h\}+(\nabla\cdot Y)\{f,g,h\}.
+\end{aligned}\tag{37.8}
+\]
+Choose \(Y=\nabla a\times\nabla b\). Equation (37.4) makes its divergence zero. Cyclic permutation of three arguments has positive sign, so \(Yf=\{f,a,b\}=\{a,b,f\}\). Substitution proves (37.7), including points with dependent gradients. <span class="qed">∎</span></p></div>
+<p>This is a pointwise identity without boundary hypotheses. An integral consequence requires them. Let \(W\) be a bounded region with piecewise smooth boundary and compact closure in \(U\); assume the functions and field are smooth on a neighborhood of that closure. With outward unit normal \(n\), the divergence theorem applied to \(fgY\) gives
+\[
+\int_W f(Yg)\,d^3x=-\int_W g(Yf)\,d^3x+
+\int_{\partial W}fg\,Y\cdot n\,dS.\tag{37.9}
+\]
+Expand \(\nabla\cdot(fgY)=fYg+gYf+fg\nabla\cdot Y\) to obtain the formula. Support of \(fg\) away from the boundary, matching periodic faces, or \(Y\cdot n=0\) removes the boundary term. On an unbounded region one must first exhaust it by bounded regions and justify convergence of the volume integrals and vanishing of the added boundary flux; those conditions are not automatic from zero divergence. Unspecified flux cannot be discarded.</p>
+<p>Propositions 37.2 and 37.3 imply finite bracket preservation for \(F=\phi_t\). Differentiating it at zero gives (37.7). Conversely, if the infinitesimal identity holds, differentiate
+\(\phi_{-t}^*\{\phi_t^*f,\phi_t^*g,\phi_t^*h\}\), where pullback means composition with the flow. The derivative of the inverse pullback contributes minus the bracket derivative, while differentiating each argument contributes the three terms in (37.7). They cancel. The expression equals its value at zero, proving finite preservation on the flow's existence interval.</p>
+<p>The binary Jacobi identity is \(\{f,\{g,h\}_{P}\}_{P}+\{g,\{h,f\}_{P}\}_{P}+\{h,\{f,g\}_{P}\}_{P}=0\). It involves three functions and nested binary brackets. The fundamental identity involves five functions and nested ternary brackets. Alternation and the product rule alone do not imply it. A six-dimensional counterexample in §37.6 will make this distinction concrete.</p>
+<p>If \(D_{a,b}f=D_{a,b}g=D_{a,b}h=0\), (37.7) gives \(D_{a,b}\{f,g,h\}=0\): the bracket of three first integrals is a first integral. This does not imply that three functionally independent first integrals exist in a regular three-dimensional flow.</p>
+
+<h2 id="top">37.4 The Euler top: geometry, stability and exact solution</h2>
+<p>A rigid body without external torque has a fixed angular-momentum vector in inertial space. Choose right-handed principal body axes and principal moments \(I_i&gt;0\). Its body components are \(L_i=I_i\Omega_i\), where \(\Omega_i\) are angular-velocity components. An inertial vector's derivative in rotating coordinates differs by \(\boldsymbol\Omega\times\boldsymbol L\): differentiating \(\boldsymbol L=\sum_iL_i\boldsymbol e_i(t)\) and using \(\dot{\boldsymbol e}_i=\boldsymbol\Omega\times\boldsymbol e_i\) gives \(0=\dot{\boldsymbol L}_{\rm body}+\boldsymbol\Omega\times\boldsymbol L\). Therefore</p>
+\[
+\begin{aligned}
+\dot L_1&=(I_3^{-1}-I_2^{-1})L_2L_3,\\
+\dot L_2&=(I_1^{-1}-I_3^{-1})L_3L_1,\\
+\dot L_3&=(I_2^{-1}-I_1^{-1})L_1L_2.
+\end{aligned}\tag{37.10}
+\]
+<p>These equations describe angular momentum in rotating axes, not rotation of inertial angular momentum. The two invariant functions are
+\[
+C=\tfrac12(L_1^2+L_2^2+L_3^2),\qquad
+E=\tfrac12\sum_{i=1}^3a_iL_i^2,\qquad a_i=I_i^{-1}.
+\tag{37.11}
+\]
+Using \(L_i\) as the oriented phase coordinates, choose \(H_1=C,H_2=E\). Then \(\nabla C=\boldsymbol L\) and \(\nabla E=\boldsymbol\Omega\), so (37.3) is exactly \(\dot{\boldsymbol L}=\boldsymbol L\times\boldsymbol\Omega\). With SI units, \(L_i\) have units \(\mathrm{kg\,m^2\,s^{-1}}\), \(C\) has squared angular-momentum units, and \(E\) is energy. Consequently \(\nabla C\times\nabla E\) has angular-momentum-per-time units. No missing dimensional constant is needed. Nambu used the top as the principal mechanical example; his naming of the two generators must be translated together with their order. <a href="#ref-nambu">[1, pp. 2405–2406, eqs. (1)–(5)]</a></p>
+<p>Assume distinct moments ordered \(I_1&lt;I_2&lt;I_3\), so \(a_1&gt;a_2&gt;a_3&gt;0\). Write \(\ell^2=2C&gt;0\), \(\varepsilon=2E\). An orbit lies on the sphere \(\sum L_i^2=\ell^2\) and the ellipsoid \(\sum a_iL_i^2=\varepsilon\). Their common points require \(a_3\ell^2\le\varepsilon\le a_1\ell^2\), since \(\varepsilon/\ell^2\) is a convex combination of the \(a_i\) with weights \(L_i^2/\ell^2\). Equality at either end restricts the point to the corresponding principal axis. Compactness of the sphere prevents escape to infinity. The polynomial vector field is locally Lipschitz and bounded on a neighborhood of that sphere, so the local solution extends for all time.</p>
+<figure id="fig-intersection"><img src="../figures/ch37-euler-intersection.svg" alt="Orthographic computed wireframe sphere and energy ellipsoid with two intersection loops about positive and negative L3"><figcaption>Computed intersection of \(\ell^2=1\) and \(\varepsilon=0.4\), with \(I=(1,2,3)\) in nondimensional units. Blue and orange curves are the two components; short gold tangent arrows show forward motion on the blue component, from \((A,0,D)\) toward increasing \(L_2\). Transparent wireframes show the full surfaces, including their rear portions. The opposite component has reversed time parametrization under \(\boldsymbol L\mapsto-\boldsymbol L\). Both constraints are tested at every sampled point; projection is orthographic with common axis limits \([-1.2,1.2]\) and equal axis scaling, not a physical configuration-space view.</figcaption></figure>
+
+<h3 id="top-stability">Principal-axis stability</h3>
+<p>At \(\boldsymbol L=(0,0,\ell)\), small transverse components \(u=L_1,v=L_2\) obey to first order \(\dot u=-(a_2-a_3)\ell v\), \(\dot v=(a_1-a_3)\ell u\). Hence \(\ddot u=-(a_2-a_3)(a_1-a_3)\ell^2u\). The linearized motion is oscillatory. At \((\ell,0,0)\), use \(u=L_2,v=L_3\); the same computation gives \(\ddot u=-(a_1-a_3)(a_1-a_2)\ell^2u\). At \((0,\ell,0)\), use \(u=L_1,v=L_3\); now
+\[
+\ddot u=(a_2-a_3)(a_1-a_2)\ell^2u,\tag{37.12}
+\]
+which has growing and decaying exponential solutions. Rotation about the intermediate axis is linearly unstable.</p>
+<p>The stable-axis conclusion can be made nonlinear without trusting the linearization. On a fixed sphere define the nonnegative conserved quantity
+\(Q_3=2E-a_3\ell^2=(a_1-a_3)L_1^2+(a_2-a_3)L_2^2\),
+and squared transverse distance \(r_3^2=L_1^2+L_2^2\). Since \(a_1-a_3&gt;a_2-a_3&gt;0\),
+\[
+r_3(t)^2\le\frac{Q_3(0)}{a_2-a_3}
+\le\frac{a_1-a_3}{a_2-a_3}\,r_3(0)^2.
+\]
+The bound controls squared distance; taking its square root controls distance. Consider either pole \(\sigma\ell\boldsymbol e_3\), \(\sigma=\pm1\). Choose the initial point with \(L_3\) of sign \(\sigma\) and the upper bound above smaller than \(\ell^2/2\). Then \(|L_3(t)|\ge\ell/\sqrt2\), so continuity prevents a sign change. The sphere relation gives
+\[
+|L_3(t)-\sigma\ell|
+=\ell-\sqrt{\ell^2-r_3(t)^2}
+=\frac{r_3(t)^2}{\ell+\sqrt{\ell^2-r_3(t)^2}}
+\le\frac{r_3(t)^2}{\ell}.
+\]
+Thus the full distance from that pole is at most \(r_3(t)+r_3(t)^2/\ell\), which tends uniformly to zero with the initial transverse distance. This proves stability of both third-axis poles on the sphere.</p>
+<p>For the first-axis poles use
+\(Q_1=a_1\ell^2-2E=(a_1-a_2)L_2^2+(a_1-a_3)L_3^2\)
+and \(r_1^2=L_2^2+L_3^2\). The corresponding bound is
+\(r_1(t)^2\le Q_1(0)/(a_1-a_2)\le[(a_1-a_3)/(a_1-a_2)]r_1(0)^2\).
+Choosing it below \(\ell^2/2\) preserves the sign of \(L_1\), and the same rationalization of the sphere square root bounds its longitudinal change. Both first-axis poles are stable on the sphere. For instability of both second-axis poles, the separatrix construction below supplies exact trajectories starting arbitrarily close and then leaving a fixed neighborhood. No nonlinear conclusion is inferred from imaginary eigenvalues alone.</p>
+
+<h3 id="top-quadrature">Reduction to one quadrature</h3>
+<p>Set \(y=L_2\). Solve the two linear equations for \(L_1^2,L_3^2\):
+\[
+\begin{aligned}
+L_1^2&=\frac{\varepsilon-a_3\ell^2-(a_2-a_3)y^2}{a_1-a_3},\\
+L_3^2&=\frac{a_1\ell^2-\varepsilon-(a_1-a_2)y^2}{a_1-a_3}.
+\end{aligned}\tag{37.13}
+\]
+To obtain the first equation subtract \(a_3\) times the sphere constraint from the energy constraint; for the second subtract energy from \(a_1\) times the sphere constraint. Since \(\dot y=(a_1-a_3)L_3L_1\), squaring cancels the denominator:
+\[
+\dot y^2=
+\big[\varepsilon-a_3\ell^2-(a_2-a_3)y^2\big]
+\big[a_1\ell^2-\varepsilon-(a_1-a_2)y^2\big].\tag{37.14}
+\]
+Between turning points, \(dt=dy/\dot y\), with the sign inherited from \(L_1L_3\). This quadrature covers both energy ranges. At a turning point the original smooth ODE, rather than an arbitrary choice of square-root sign, supplies the continuation.</p>
+
+<div class="prop" id="elliptic-top"><strong>Proposition 37.5 — exact low-energy orbit.</strong> Suppose \(a_3\ell^2&lt;\varepsilon&lt;a_2\ell^2\). Define positive \(A,B,D,\varpi\) and modulus \(0&lt;k&lt;1\) by
+\[
+\begin{aligned}
+A^2&=\frac{\varepsilon-a_3\ell^2}{a_1-a_3},
+&B^2&=\frac{\varepsilon-a_3\ell^2}{a_2-a_3},\\
+D^2&=\frac{a_1\ell^2-\varepsilon}{a_1-a_3},
+&\varpi^2&=(a_2-a_3)(a_1\ell^2-\varepsilon),\\
+k^2&=\frac{(a_1-a_2)(\varepsilon-a_3\ell^2)}
+{(a_2-a_3)(a_1\ell^2-\varepsilon)}.
+\end{aligned}\tag{37.15}
+\]
+The solution through \((A,0,D)\) is
+\[
+L_1=A\,\operatorname{cn}(u,k),\quad
+L_2=B\,\operatorname{sn}(u,k),\quad
+L_3=D\,\operatorname{dn}(u,k),\quad u=\varpi t.\tag{37.16}
+\]
+Its period is \(4K(k)/\varpi\), where
+\[
+K(k)=\int_0^{\pi/2}\frac{d\theta}{\sqrt{1-k^2\sin^2\theta}}.
+\tag{37.17}
+\]</div>
+<div class="proof"><p class="proof-title">Proof, including the special functions.</p><p>Define \(u(\theta)=\int_0^\theta(1-k^2\sin^2s)^{-1/2}ds\) for real \(\theta\). Its derivative is strictly positive and bounded between \(1\) and \(1/\sqrt{1-k^2}\), so it has a global smooth inverse \(\theta(u)\). Define \(\operatorname{sn}u=\sin\theta(u)\), \(\operatorname{cn}u=\cos\theta(u)\), and \(\operatorname{dn}u=\sqrt{1-k^2\sin^2\theta(u)}\). Their derivatives, by the inverse-function and chain rules, are
+\[
+\operatorname{sn}'=\operatorname{cn}\operatorname{dn},\quad
+\operatorname{cn}'=-\operatorname{sn}\operatorname{dn},\quad
+\operatorname{dn}'=-k^2\operatorname{sn}\operatorname{cn}.\tag{37.18}
+\]
+The relation \(0&lt;k^2&lt;1\) follows from (37.15): subtract its numerator from its denominator to obtain \((a_1-a_3)(a_2\ell^2-\varepsilon)&gt;0\).</p>
+<p>Substitution of (37.16) into the three Euler equations reduces them respectively to
+\[
+A\varpi=(a_2-a_3)BD,\quad
+B\varpi=(a_1-a_3)AD,\quad
+Dk^2\varpi=(a_1-a_2)AB.\tag{37.19}
+\]
+For the first two, divide the first two definitions in (37.15) to get \(B^2/A^2=(a_1-a_3)/(a_2-a_3)\), and use \(\varpi^2=(a_2-a_3)(a_1-a_3)D^2\). All constants are positive, so equality of squares gives equality. For the third, \(D^2k^2=(a_1-a_2)A^2/(a_2-a_3)\). Multiply the first identity by \(Dk^2/A\) to obtain \(Dk^2\varpi=(a_2-a_3)BD^2k^2/A=(a_1-a_2)AB\). Thus all equations and initial data hold. Uniqueness identifies this with the required orbit.</p>
+<p>For an additional constraint check, \(\operatorname{cn}^2=1-\operatorname{sn}^2\), \(\operatorname{dn}^2=1-k^2\operatorname{sn}^2\). Therefore \(\sum L_i^2=A^2+D^2+(B^2-A^2-D^2k^2)\operatorname{sn}^2=\ell^2\), since \(A^2+D^2=\ell^2\) and \(B^2-A^2=D^2k^2\). The same substitution in energy gives \(a_1A^2+a_3D^2=\varepsilon\) and vanishing coefficient of \(\operatorname{sn}^2\). Increasing \(\theta\) by \(2\pi\) increases \(u\) by \(4K\) and repeats the full vector. Before that increment the pair \((\sin\theta,\cos\theta)\) cannot repeat, proving the period. <span class="qed">∎</span></p></div>
+<p>Time translation gives all initial phases on this component. The other component is \(-\boldsymbol L(-t)\), because the Euler vector field is quadratic: differentiating this expression gives \(X(\boldsymbol L(-t))=X(-\boldsymbol L(-t))\). Merely changing the sign of \(\boldsymbol L(t)\) reverses the equation's time orientation. For high energy \(a_2\ell^2&lt;\varepsilon&lt;a_1\ell^2\), the all-energy quadrature (37.14) applies, with the other factor providing the first turning point.</p>
+<p>As \(\varepsilon\to a_3\ell^2\), \(k\to0\), and the integral defining \(u\) reduces to \(\theta\); sn and cn become sine and cosine. The frequency tends to \(\ell\sqrt{(a_2-a_3)(a_1-a_3)}\), agreeing with linearized stability. At \(\varepsilon=a_2\ell^2\), define the endpoint \(k=1\) functions on \(-\pi/2&lt;\theta&lt;\pi/2\), where \(\cos\theta&gt;0\). Here
+\(u(\theta)=\int_0^\theta ds/\cos s=\operatorname{artanh}(\sin\theta)\): differentiate the last expression to get \(1/\cos\theta\) and check its value at zero. It increases from \(-\infty\) to \(+\infty\), so its inverse exists for all real \(u\). Inverting and taking the positive square root gives
+\[
+\operatorname{sn}u=\tanh u,\qquad
+\operatorname{cn}u=\operatorname{dn}u=\operatorname{sech}u.\tag{37.20}
+\]
+Substituting these functions and the endpoint constants of (37.15) into the Euler equations verifies the separatrix directly. It tends to \((0,-\ell,0)\) in the distant past and \((0,\ell,0)\) in the distant future. A time translate starts arbitrarily close to the negative second-axis pole and reaches \(L_2=0\), at full distance \(\sqrt2\ell\) from that pole. To cover the positive pole with forward time, apply the proper rotation \(R=\operatorname{diag}(1,-1,-1)\). Each Euler component contains the product of the other two, so \(X(RL)=RX(L)\); hence \(RL(t)\) is another solution. It approaches the positive pole in the past and leaves it by the same finite distance. This proves nonlinear instability of both poles. The period diverges on approach to this separatrix: the integrand of (37.17) increases to \(1/\cos\theta\), whose integral diverges at \(\pi/2\). Integrate first over any fixed shorter interval and then let its endpoint approach \(\pi/2\) to justify the conclusion without interchanging an unjustified finite bound.</p>
+<p>For \(I=(1,2,3)\), \(\ell^2=1\), \(\varepsilon=0.4\), the formulas give \(A=1/\sqrt{10}\), \(B=2/\sqrt{10}\), \(D=3/\sqrt{10}\), \(k^2=1/3\), \(\varpi=1/\sqrt{10}\). Executed code gives the period \(21.9325065234\) in the chosen time units. An adaptive DOP853 integration agrees with the independently evaluated elliptic solution within \(1.90\times10^{-12}\) in each component over two periods. The maximum sphere and energy-equation residuals on 1,601 samples are below \(1.78\times10^{-14}\) and \(5.94\times10^{-15}\). These tests verify this numerical example, not all solutions. <a href="../code/ch37_checks.py">Code</a>; <a href="../research/ch37-checks.json">actual output and environment</a>.</p>
+<figure id="fig-time"><img src="../figures/ch37-euler-time.svg" alt="Three periodic angular momentum components and errors between an adaptive ODE solver and the exact elliptic solution over two periods"><figcaption>The same top as Fig. 37.1, with time divided by its analytically predicted period. The lower panel compares a numerical ODE solution against Jacobi elliptic functions; its vertical scale is about \(10^{-12}\). The comparison does not use the ODE output to fit the period or the amplitudes.</figcaption></figure>
+
+<h2 id="poisson">37.5 Poisson leaves, invariant ensembles and global restrictions</h2>
+<p>Holding one argument fixed recovers binary Hamiltonian geometry. For smooth \(C\), define \([f,g]_C=\{f,C,g\}\). It is antisymmetric, bilinear and a derivation. The sign places \(C\) in the middle so that \([f,E]_C=\{f,C,E\}\) is the top's evolution.</p>
+<p>Takhtajan freezes the first slot, using \(\{C,f,g\}\), the negative of our convention. Both choices give Poisson brackets; the sign must be translated when comparing the body-fixed top equations. <a href="#ref-takhtajan">[3, preprint p. 9]</a></p>
+<div class="prop" id="subordinate-poisson"><strong>Proposition 37.6 — a subordinate Poisson bracket.</strong> The bracket \([\ ,\ ]_C\) satisfies the binary Jacobi identity, and \(C\) has zero bracket with every function.</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>Apply (37.7) with \(a=f,b=C\) to the triple \((g,C,h)\). The term involving \(\{f,C,C\}\) vanishes and yields
+\[
+[f,[g,h]_C]_C=[[f,g]_C,h]_C+[g,[f,h]_C]_C.
+\]
+Move the right side to the left and use antisymmetry. The result is the cyclic binary Jacobi identity. Also \([C,g]_C=\{C,C,g\}=0\) by alternation. A function with zero bracket with every observable is called a <dfn>Casimir</dfn>. <span class="qed">∎</span></p></div>
+<p>On a regular level surface \(C=c_0\), where \(\nabla C\ne0\), the bracket depends only on the restrictions of its arguments. In fact if a smooth function vanishes on this surface, local coordinates \((u,v,C)\) express it as \((C-c_0)r\), with \(r(u,v,C)=\int_0^1\partial_C f(u,v,c_0+s(C-c_0))ds\). The product rule then makes its bracket vanish on the surface. This proves that the surface bracket is well defined without choosing extensions.</p>
+<p>For the top, direct evaluation gives \([L_1,L_2]_C=-L_3\), \([L_2,L_3]_C=-L_1\), \([L_3,L_1]_C=-L_2\). The minus sign is the body-fixed angular-momentum convention. Away from the poles of a sphere, choose \(p=L_3\), \(q=\operatorname{atan2}(L_2,L_1)\). Its gradient is \((-L_2/r^2,L_1/r^2,0)\), \(r^2=L_1^2+L_2^2\). Consequently
+\[
+[q,p]_C=\nabla q\cdot(\boldsymbol L\times\boldsymbol e_3)=-1.
+\]
+Taking canonical position \(Q=-q\), momentum \(P=p\) restores \([Q,P]_C=1\). The coordinates are local: the azimuth is periodic and undefined at the poles. The original three-coordinate picture treats the conserved sphere label as a variable, while ordinary Hamiltonian motion takes place on each two-dimensional sphere.</p>
+<p>For a continuously differentiable probability density \(r(\boldsymbol x,t)\) with respect to \(d^3x\), conservation of probability in arbitrary compact material volumes gives \(\partial_t r+\nabla\cdot(rX)=0\). Differentiate \(\int_{\phi_t(A)}r\,d^3x\), change variables by \(\phi_t\), and use \(\det D\phi_t=1\); the integrand becomes \(\partial_t r+Xr\). This is a local transport equation. It does not by itself specify a closed probability system at an external boundary.</p>
+<p>For a stationary probability measure, assume in addition that the flow is complete on the chosen phase domain \(V\subset U\), maps \(V\) onto itself, and has compatible boundary conditions. Entire \(\mathbb R^3\) with a complete flow, periodically identified faces, and invariant boundaries are possible choices; an open absorbing box is not. Let \(\Psi\) be a nonnegative Borel function and let \(r=\Psi(H_1,H_2)\) be integrable on \(V\) with integral one. Conservation of the generators gives \(r(\phi_t x)=r(x)\). For every Borel set \(A\subset V\), change variables to obtain
+\[
+\int_{\phi_t(A)}r(x)\,d^3x
+=\int_A r(\phi_t x)\det D\phi_t(x)\,d^3x
+=\int_A r(x)\,d^3x.
+\]
+This proves stationarity at the level of measures even when \(r\) is only measurable. If \(r\) is continuously differentiable it also solves the classical stationary transport equation. For a merely measurable density, the weak formulation follows by testing the preserved measure against a smooth compactly supported function and differentiating its pullback; boundedness of the test function and its field derivative on compact transported supports justifies the differentiation. An exponential \(\exp(-b_1H_1-b_2H_2)/Z\) is such an ensemble only when \(Z\) is finite and these domain and transport hypotheses hold. The products \(b_aH_a\) must be dimensionless. Volume preservation alone supplies neither ergodicity nor equilibrium convergence.</p>
+<p>The top gives an explicit obstruction to interpreting preserved volume as ergodicity on all phase space. Every trajectory keeps both \(C\) and \(E\); open sets with disjoint invariant values never mix. Even a regular joint level can have two disconnected periodic components. A probability measure on a regular joint level is supported locally on a one-dimensional curve, not described by an ordinary smooth density on \(\mathbb R^3\). Singular joint levels need separate analysis: they can contain isolated equilibria or intersecting curve branches. One must specify the measure and the invariant sector before making statistical statements.</p>
+<p>Conversely, divergence-free does not imply a global representation by two single-valued invariants. Locally it does near a nonzero field: use flow-box coordinates \((t,u,v)\), with \(X=\partial_t\). Write the preserved volume as \(w(t,u,v)\,dt\wedge du\wedge dv\); zero divergence says \(\partial_tw=0\). Define \(H_1=u\), \(H_2(u,v)=\int_{v_0}^v w(u,s)\,ds\). Then \(dH_1\wedge dH_2=w\,du\wedge dv=\iota_X(d^3x)\), which is precisely the cross-product equation. This uses only local coordinate patches.</p>
+<p>A global obstruction is visible on a periodic three-torus. For constant \(X=\partial_{x^3}\), contraction with the standard volume is \(dx^1\wedge dx^2\). Its integral over the \(x^1,x^2\) two-torus is nonzero. If smooth globally single-valued real \(H_1,H_2\) existed, this form would equal \(dH_1\wedge dH_2=d(H_1dH_2)\), whose integral over that closed surface vanishes by Stokes' theorem. This contradiction does not forbid multivalued angular generators; it states exactly which global hypothesis fails.</p>
+
+<h2 id="arity">37.6 Higher arity and a failed direct sum</h2>
+<p>In \(n\) oriented coordinates, for integer \(n\ge3\), define
+\[
+\{f_1,\ldots,f_n\}=\det(\partial_if_j)_{j,i=1}^n,\qquad
+Xf=\{H_1,\ldots,H_{n-1},f\}.\tag{37.21}
+\]
+Putting the evolving observable last makes an \(n\)-independent convention for the following identity. In three dimensions this is a cyclic permutation of (37.3); in even arity an observable-first convention differs by a minus sign. There are \(n-1\) generators, and each is conserved by the repeated-row argument.</p>
+<div class="prop" id="nary-result"><strong>Proposition 37.7 — canonical higher-arity dynamics.</strong> The bracket (37.21) is alternating, is a derivation in every argument, and satisfies
+\[
+X\{f_1,\ldots,f_n\}
+=\sum_{r=1}^n\{f_1,\ldots,Xf_r,\ldots,f_n\}.\tag{37.22}
+\]
+Its vector field has zero divergence and preserves \(n\)-dimensional coordinate volume.</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>Multilinearity, alternation and the product rule follow by the same row operations as (37.1)–(37.2). In components
+\[
+X^i=\sum_{i_1,\ldots,i_{n-1}}\epsilon^{i_1\cdots i_{n-1}i}
+\prod_{r=1}^{n-1}\partial_{i_r}H_r.
+\]
+When taking \(\partial_iX^i\), differentiate one factor at a time. The derivative on factor \(r\) is symmetric in \(i,i_r\), whereas the alternating coefficient changes sign under their exchange. Its sum is zero; sum over \(r\) to obtain zero divergence. The determinant proof of (37.8) works for any size matrix and gives a divergence correction \((\nabla\cdot X)\{f_1,\ldots,f_n\}\), which vanishes. The flow-determinant proof of Proposition 37.2 uses trace in dimension \(n\) without any other change. <span class="qed">∎</span></p></div>
+<p>A geometric version defines a bracket by an alternating \(n\)-vector \(\Pi\), an alternating multilinear function of \(n\) covectors at each point:
+\(\{f_1,\ldots,f_n\}=\Pi(df_1,\ldots,df_n)\).
+The coordinate determinant corresponds to \(\Pi=\partial_1\wedge\cdots\wedge\partial_n\), where the wedge evaluates covectors by a determinant. Every such smooth tensor gives an alternating multiderivation. It is called a <dfn>Nambu–Poisson tensor</dfn> here only when it also satisfies (37.22) for every generator tuple. This last requirement is additional.</p>
+<p>For a bounded generalization we can prove sufficiency explicitly. Suppose a coordinate patch has coordinates \((u^1,\ldots,u^n,z^1,\ldots,z^r)\), and
+\[
+\Pi=F(u,z)\,\partial_{u^1}\wedge\cdots\wedge\partial_{u^n}.
+\tag{37.23}
+\]
+Then \(\Pi\) is a Nambu–Poisson tensor for any smooth \(F\), including zeros. Indeed let \(X_0\) denote the canonical generator field using only \(u\)-derivatives. The new field is \(X=FX_0\), with zero \(z\) components. For any \(Y\) tangent to \(u\)-space the determinant identity gives its bracket-preservation defect as
+\[
+\left(YF-F\,\operatorname{div}_{u}Y\right)\{f_1,\ldots,f_n\}_0.
+\tag{37.24}
+\]
+This follows by expanding \(Y(F\{\cdots\}_0)\) and applying (37.8) in the \(u\) variables. For \(Y=FX_0\), one has \(YF=F X_0F\) and
+\(\operatorname{div}_{u}(FX_0)=X_0F\), since \(\operatorname{div}_{u}X_0=0\). The defect vanishes. No division by \(F\) is used. Where \(F\ne0\), the preserved leaf-volume density is \(du^1\cdots du^n/|F|\): its weighted divergence is \(|F|\operatorname{div}_{u}(X/|F|)=0\), since the sign of \(F\) is constant locally.</p>
+<p>At a point a tensor is <dfn>decomposable</dfn> if it is a single wedge \(V_1\wedge\cdots\wedge V_n\). Formula (37.23) is decomposable, with tangent directions already organized into coordinate leaves. A nonzero constant decomposable tensor on a vector space has this form after a linear coordinate change: its wedge factors are independent, so extend them to a basis and use their coordinates. The zero tensor has (37.23) with \(F=0\) and satisfies every bracket identity trivially. This proves a sufficient class. It does not prove that arbitrary varying decomposable tensors have integrable tangent directions. Nor does it prove a general classification or a normal-form theorem at singular points. No such theorem is required below.</p>
+<div class="prop" id="sum-counterexample"><strong>Proposition 37.8 — constant alternating tensors need not satisfy the fundamental identity.</strong> On \(\mathbb R^6\), the sum
+\[
+\Pi=\partial_1\wedge\partial_2\wedge\partial_3+
+\partial_4\wedge\partial_5\wedge\partial_6\tag{37.25}
+\]
+defines an alternating triderivation but fails (37.7).</div>
+<div class="proof"><p class="proof-title">Exact counterexample.</p><p>Its bracket is the sum of two \(3\times3\) Jacobians, one in each disjoint block. Take \(a=x^1x^4,b=x^2\). Direct differentiation yields \(D_{a,b}f=x^4\partial_3f\): the first-block determinant gives this expression and the second-block determinant is zero because every derivative of \(b\) in that block vanishes. Now choose \(f=x^3,g=x^5,h=x^6\). Their bracket is zero, because neither block contains all three derivatives. The left side of (37.7) is zero. But \(Df=x^4,Dg=Dh=0\), so its right side is
+\[
+\{x^4,x^5,x^6\}=1.
+\]
+The residual, left minus right, equals \(-1\). <span class="qed">∎</span></p></div>
+<p>Each block separately is canonical. Their direct sum fails because generators depending on both blocks couple the bracket-preservation condition. Both blocks' contributions to the vector field still have zero full divergence; the divergence calculation acts within each block. Thus volume preservation is weaker than the fundamental identity. This matters when reading the many-triplet extensions of the original proposal: their divergence-free equations are legitimate, but one must not silently identify their full observable algebra with a Nambu–Poisson bracket satisfying the later identity. <a href="#ref-nambu">[1, §I, p. 2406, eq. (6); §II]</a></p>
+
+<h2 id="action">37.7 An action on a swept loop</h2>
+<p>Hamiltonian mechanics describes histories by paths and an action one-form. A three-dimensional volume bracket instead has a natural two-form. The following is a modern reconstruction of the surface-action construction in Takhtajan's treatment; it is not a derivation of a quantum theory. <a href="#ref-takhtajan">[3, §3]</a></p>
+<p>Return to three coordinates \((x,y,z)\) and time-independent generators \(H_1,H_2\). Let \(\Omega=dx\wedge dy\wedge dz\). Contraction \(\iota_X\Omega\) means putting \(X\) into the first argument of this alternating three-form. For \(X=\nabla H_1\times\nabla H_2\), comparison of its \(dy\wedge dz,dz\wedge dx,dx\wedge dy\) coefficients gives
+\[
+\iota_X\Omega=dH_1\wedge dH_2.\tag{37.26}
+\]
+On the extended space with time coordinate \(t\), define the two-form
+\[
+\sigma=x\,dy\wedge dz-H_1\,dH_2\wedge dt,\qquad
+d\sigma=\Omega-dH_1\wedge dH_2\wedge dt.\tag{37.27}
+\]
+The exterior derivative \(d\) differentiates coefficients and antisymmetrizes coordinate differentials; \(d^2=0\). These equations can also be checked by ordinary partial derivatives.</p>
+<div class="prop" id="surface-action"><strong>Proposition 37.9 — characteristic surfaces and loop evolution.</strong> Let \(\boldsymbol x(s,t)\) be a smooth surface, periodic in \(s\), with \(\partial_s\boldsymbol x\ne0\), and with its two endpoint loops fixed at \(t_0,t_1\). The action \(\mathcal A=\int_S\sigma\) is stationary under every smooth interior variation if and only if
+\[
+\partial_t\boldsymbol x-X(\boldsymbol x)=\lambda(s,t)\,\partial_s\boldsymbol x
+\tag{37.28}
+\]
+for some scalar function \(\lambda\). It describes loops transported by the Nambu flow, up to relabelling points around the loop.</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>For a spatial variation \(\delta\boldsymbol x\), differentiation of the pullback form and the product rule give the first-variation formula
+\[
+\delta\int_S\sigma=\int_S\iota_{\delta\boldsymbol x}d\sigma+
+\int_{\partial S}\iota_{\delta\boldsymbol x}\sigma.
+\tag{37.29}
+\]
+This identity follows locally by differentiating the coefficient of \(ds\wedge dt\); the derivatives of \(\delta\boldsymbol x\) integrate by parts into the boundary integral. Equivalently it is the formula \(\mathcal L_{\delta x}\sigma=\iota_{\delta x}d\sigma+d\iota_{\delta x}\sigma\), whose component expansion is that same product rule. Variations vanish at the endpoint loops and the periodic \(s\)-edges cancel, so the boundary term is zero.</p>
+<p>Evaluate the remaining three-form on \((\delta\boldsymbol x,\partial_s\boldsymbol x,\partial_t+\partial_t\boldsymbol x)\). Equation (37.27) gives
+\[
+\begin{aligned}
+d\sigma(\delta\boldsymbol x,\boldsymbol x_s,\partial_t+\boldsymbol x_t)
+&=\Omega(\delta\boldsymbol x,\boldsymbol x_s,\boldsymbol x_t)
+-(dH_1\wedge dH_2)(\delta\boldsymbol x,\boldsymbol x_s)\\
+&=\Omega(\delta\boldsymbol x,\boldsymbol x_s,\boldsymbol x_t-X).
+\end{aligned}\tag{37.30}
+\]
+In the second equality use (37.26) and the positive cyclic permutation
+\(\Omega(X,\delta x,x_s)=\Omega(\delta x,x_s,X)\).
+For every compactly supported variation to give zero, the vector
+\(\boldsymbol x_s\times(\boldsymbol x_t-X)\) must vanish pointwise, by choosing each component of the variation in an arbitrarily small neighborhood. Since \(\boldsymbol x_s\ne0\), this is equivalent to (37.28). Conversely that relation makes the alternating product zero for every variation. <span class="qed">∎</span></p></div>
+<p>The tangential term changes only the labels \(s\), not the transported loop as a set. A time-dependent change of loop parameter removes it. Lift the period-one parameter circle to \(\mathbb R\), and solve
+\(s_t(r,t)=-\lambda(s(r,t),t)\), \(s(r,t_0)=r\).
+On a compact time cylinder the smooth periodic function \(\lambda\) and its \(s\)-derivative are bounded. The ODE therefore extends throughout that interval: its displacement is at most the interval length times \(\sup|\lambda|\). Differentiate in \(r\) to obtain
+\[
+\partial_r s(r,t)=\exp\left[-\int_{t_0}^t
+\partial_s\lambda(s(r,\tau),\tau)\,d\tau\right]&gt;0.
+\]
+Periodicity and uniqueness give \(s(r+1,t)=s(r,t)+1\). Thus \(s\) induces an orientation-preserving degree-one diffeomorphism of the circle at every time; it is a genuine relabelling rather than a map that merges labels. The chain rule now gives \(\partial_t\boldsymbol x(s(r,t),t)=\boldsymbol x_t-\lambda\boldsymbol x_s=X\). The action is stationary rather than necessarily minimal, just as Hamilton's action need not attain a minimum.</p>
+<p>For \(H_1=(x^2+y^2)/2,H_2=z\), a loop \(\gamma(s)=(r(s)\cos\theta(s),r(s)\sin\theta(s),z(s))\) is transported to
+\(\boldsymbol x(s,t)=(r(s)\cos(\theta(s)-t),r(s)\sin(\theta(s)-t),z(s))\).
+Differentiating gives \(\boldsymbol x_t=(y,-x,0)=X\); hence \(\lambda=0\) and the integrand (37.30) vanishes. This is a direct stationarity check, not an appeal to a guessed path integral.</p>
+<p>Replacing \(\sigma\) by \(\sigma+d\alpha\), for any smooth one-form \(\alpha\), changes the action by \(\int_{\partial S}\alpha\). Fixed boundary loops make its variation zero. Global patches and boundary conditions therefore matter. The locally written potential \(x\,dy\wedge dz\) is not automatically a global potential on a compact space with nonzero total volume. The action construction by itself supplies neither a measure over surfaces nor a unitary quantum evolution.</p>
+
+<h3 id="action-components">The variation in ordinary derivatives</h3>
+<p>The differential-form argument can be checked without an identity about Lie derivatives. Orient the parameter domain by \(ds\wedge dt\), and write \(x^1=x,x^2=y,x^3=z\). The pulled-back action is</p>
+\[
+\mathcal A=\int_{t_0}^{t_1}\!\int_0^1
+\left[x(y_s z_t-y_t z_s)-H_1\sum_j(\partial_jH_2)x_s^j\right]ds\,dt.
+\tag{37.31}
+\]
+<p>For its first term, vary each factor before integrating by parts. The coefficient of \(\delta x\) is \(y_s z_t-y_t z_s\). The coefficient of \(\delta y\), after moving its \(s,t\) derivatives, is
+\(-\partial_s(xz_t)+\partial_t(xz_s)=x_tz_s-x_sz_t\).
+The coefficient of \(\delta z\) is
+\(-\partial_t(xy_s)+\partial_s(xy_t)=x_sy_t-x_ty_s\).
+Mixed derivatives cancel in both expressions. The complete spatial coefficient is therefore \(\boldsymbol x_s\times\boldsymbol x_t\).</p>
+<p>Put \(K_j=H_1\partial_jH_2\). Varying the second term gives
+\(-\sum_{i,j}(\partial_iK_j)x_s^j\delta x^i-\sum_jK_j\partial_s\delta x^j\).
+Integration by parts in \(s\) makes its coefficient of \(\delta x^i\)
+\(\sum_j(\partial_jK_i-\partial_iK_j)x_s^j\).
+The second derivatives of \(H_2\) cancel, leaving
+\(\sum_j[(\partial_jH_1)(\partial_iH_2)-(\partial_iH_1)(\partial_jH_2)]x_s^j\).
+This equals \(-[\boldsymbol x_s\times(\nabla H_1\times\nabla H_2)]_i\): expand the double cross product as \(\nabla H_1(\boldsymbol x_s\cdot\nabla H_2)-\nabla H_2(\boldsymbol x_s\cdot\nabla H_1)\). Thus</p>
+\[
+\delta\mathcal A=\int\!\int
+\delta\boldsymbol x\cdot[\boldsymbol x_s\times(\boldsymbol x_t-X)]\,ds\,dt,
+\tag{37.32}
+\]
+<p>with the stated vanishing boundary terms. This reproduces (37.30) and its sign. Takhtajan's Theorem 7 permits the more general endpoint condition that the loops' projections on the \(yz\)-plane remain fixed: at a time boundary the remaining term is \(x(\delta y\,z_s-y_s\delta z)\), so fixing \(y,z\) there suffices while \(x\) can vary. Our fixed-loop version is a stronger boundary restriction. His preprint's displayed component variation has inconsistent Jacobian labels in some coefficients; equations (37.31)–(37.32) give a recomputation from the action itself. The geometric statement and the following remark about tangential relabelling agree. <a href="#ref-takhtajan">[3, preprint pp. 18–19]</a></p>
+
+<h2 id="quantum">37.8 What fails in the operator triple bracket</h2>
+<p>Quantization requires more than replacing a determinant by an alternating expression. In ordinary quantum mechanics a state can be a unit vector \(\psi\) in a complex Hilbert space; a bounded Hermitian operator \(A=A^\dagger\) represents an observable, with mean \(\langle\psi,A\psi\rangle\). Here \(\dagger\) is conjugate transpose for finite matrices. Products of Hermitian observables need not be Hermitian; in the finite-dimensional models below we use the full complex matrix algebra. Its identity \(I\) represents the constant observable one.</p>
+<p>Precisely, suppose \(\Phi_t\) is a differentiable one-parameter family of algebra automorphisms with \(\Phi_0=\operatorname{id}\). Surjectivity forces \(\Phi_t(I)=I\): for any \(B=\Phi_t(A)\), multiplication gives \(\Phi_t(I)B=B\) and \(B\Phi_t(I)=B\), and choosing \(B=I\) proves the equality. The infinitesimal generator \(D(A)=\left.d\Phi_t(A)/dt\right|_{t=0}\) satisfies
+\(D(AB)=D(A)B+AD(B)\), by differentiating \(\Phi_t(AB)=\Phi_t(A)\Phi_t(B)\) at zero. It is the generator that obeys the product rule; finite evolution maps preserve products. All counterexamples below use finite matrices, so an unbounded-operator domain cannot remove them.</p>
+<p>Nambu investigates the fully antisymmetrized associative product</p>
+\[
+\begin{aligned}
+T(A,B,C)&=ABC+BCA+CAB-BAC-ACB-CBA\\
+&=A[B,C]+B[C,A]+C[A,B],\qquad [A,B]=AB-BA.
+\end{aligned}\tag{37.33}
+\]
+<p>Expanding the three binary commutators proves the second equality, including the order of every factor. Exchanging two arguments reverses the six terms, so \(T\) is alternating. For Hermitian arguments, reversing each product under \(\dagger\) pairs it with an opposite-sign product, giving \(T^\dagger=-T\). Therefore \(-iT\) is Hermitian. This is enough to make an equation \(i\dot A=T(A,H,G)\), with a suitable dimensional coefficient if needed, Hermitian in time. It does not establish a consistent observable algebra. Nambu explicitly separates alternation from the derivation requirement and then relaxes different combinations of them. <a href="#ref-nambu">[1, pp. 2408–2409, eqs. (27)–(42)]</a></p>
+
+<div class="prop" id="operator-failures"><strong>Proposition 37.10 — three distinct failures.</strong> On the full matrix algebra, \(T\) does not annihilate constant arguments, is not a derivation of multiplication, and does not obey the ternary fundamental identity. None of these failures follows merely from calling it a “triple commutator.”</div>
+<div class="proof"><p class="proof-title">Proof by exact products.</p><p>Insert the identity into (37.33):
+\[
+T(I,B,C)=BC-CB=[B,C].\tag{37.34}
+\]
+Any derivation \(D\) satisfies \(D(I)=D(I^2)=2D(I)\), hence \(D(I)=0\). Thus \(D(A)=T(A,H,G)\) can satisfy the product rule only if \([H,G]=0\). For a Hermitian example let \(E_{ij}\) be the matrix with its only nonzero entry, one, in row \(i\), column \(j\); its product obeys \(E_{ij}E_{kl}=\delta_{jk}E_{il}\). Take \(P_1=E_{11}\) and \(S_{12}=E_{12}+E_{21}\). Then \([P_1,S_{12}]=E_{12}-E_{21}\ne0\). A nonzero multiple of \(I\) remains a constant quantum observable; this obstruction concerns its dynamics, not an arbitrary choice of zero energy.</p>
+<p>Commuting generators remove that first defect but need not restore the product rule. Set \(H=P_1,G=P_2=E_{22}\) in dimension three. Because \(HG=GH=0\), (37.33) reduces to
+\(D(A)=G A H-H A G\).
+Consequently \(D(E_{12})=-E_{12}\), \(D(E_{23})=0\), and \(D(E_{13})=0\). But \(E_{12}E_{23}=E_{13}\), so
+\[
+D(E_{12}E_{23})-D(E_{12})E_{23}-E_{12}D(E_{23})=E_{13}\ne0.
+\tag{37.35}
+\]
+These matrix units test the complex observable algebra, which contains products and complex linear combinations of Hermitian observables.</p>
+<p>For the fundamental identity use five real symmetric matrices
+\(A=C=P_1,B=P_2,D=S_{12},E=S_{13}=E_{13}+E_{31}\).
+The left side would be \(T(A,B,T(C,D,E))\). By the matrix-unit rule,
+\(T(C,D,E)=-E_{23}+E_{32}\).
+For example its positive products give \(E_{32}\), and its only nonzero negative product gives \(-E_{23}\). Neither term has indices \(12\) or \(21\), so \(T(P_1,P_2,-E_{23}+E_{32})=0\).
+On the right, alternation gives \(T(A,B,C)=0\), while
+\(T(A,B,D)=-E_{12}+E_{21}\), \(T(A,B,E)=0\). The sole surviving right-side term is</p>
+\[
+T(P_1,-E_{12}+E_{21},S_{13})=-E_{23}-E_{32}.
+\tag{37.36}
+\]
+<p>To check its sign, the positive product \(S_{13}P_1(-E_{12}+E_{21})\) gives \(-E_{32}\); the negative of \((-E_{12}+E_{21})P_1S_{13}\) gives \(-E_{23}\); all other products vanish. The residual, left minus right, is \(S_{23}\ne0\). This uses Hermitian inputs even though inner brackets are anti-Hermitian. Multiplying the bracket by any nonzero scalar multiplies this nested-identity residual by that scalar squared and cannot make it vanish. <span class="qed">∎</span></p></div>
+<p>The coordinate relation \(T(X,Y,Z)=icI\) for some scale \(c\) is therefore weaker than quantizing the whole Nambu–Poisson algebra. It constrains three chosen elements. The classical axioms constrain all observables and all generators. A representation of one relation cannot supply an identity already false on the surrounding algebra.</p>
+
+<h3 id="fixed-pair">When a fixed Hermitian pair does give ordinary quantum evolution</h3>
+<p>Nambu argues that forcing the fixed-pair product rule drives the construction back toward a binary Heisenberg equation. His original division by commutators on p. 2409 is not a general operator-domain argument. The following finite-dimensional version supplies precise hypotheses and a proof without division by an operator.</p>
+<div class="thm" id="matrix-collapse"><strong>Theorem 37.11 — fixed-pair collapse on a full matrix algebra.</strong> Let \(H,G\) be Hermitian \(N\times N\) matrices. The map \(D(A)=T(A,H,G)\) is a derivation for every complex matrix \(A\) if and only if they commute and their joint eigenvalue points \((h_i,g_i)\) lie on a single affine line. Equivalently, either \(G=gI\), or \(H=\alpha G+\beta I\), with real scalars. In either case \(D\) is a single binary commutator.</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>The unit argument requires \([H,G]=0\). A finite Hermitian matrix has orthogonal eigenspaces. Commutation means that \(G\) preserves each eigenspace of \(H\); diagonalize the Hermitian restriction of \(G\) in each of them. In the resulting common orthonormal basis write \(H=\operatorname{diag}h_i,G=\operatorname{diag}g_i\), with real entries. Expanding (37.33) gives
+\[
+D(E_{ij})=(g_i h_j-h_i g_j)E_{ij}=d_{ij}E_{ij}.
+\tag{37.37}
+\]
+The product \(E_{ij}E_{jk}=E_{ik}\) forces \(d_{ik}=d_{ij}+d_{jk}\). For all other matrix-unit products the derivation condition is either this same equality or \(0=0\), so the condition is also sufficient by bilinearity. Fix an index \(r\); it says \(d_{ij}=d_{ir}-d_{jr}\). Substituting the explicit \(d\)'s is exactly the vanishing of</p>
+\[
+\det\begin{pmatrix}1&h_i&g_i\\1&h_j&g_j\\1&h_r&g_r\end{pmatrix}=0
+\quad\hbox{for all }i,j,r.
+\tag{37.38}
+\]
+<p>If all points coincide they are collinear. Otherwise choose two distinct points; the determinant condition places every other point on the line through them. If all \(g_i\) coincide, \(G=gI\). If some \(g_i\ne g_j\), this line has equation \(h=\alpha g+\beta\), so \(H=\alpha G+\beta I\). Conversely these alternatives give, respectively,
+\(D(A)=g[A,H]\) and \(D(A)=-\beta[A,G]\), by direct substitution in (37.33). These are derivations since \([AB,K]=A[B,K]+[A,K]B\). This proves both directions. <span class="qed">∎</span></p></div>
+<p>For the second case, \(i\dot A=D(A)=[A,-\beta G]\), a Heisenberg equation with one effective Hermitian Hamiltonian. This is a theorem about full finite matrix algebras and fixed Hermitian generators. It is not a no-go theorem for every enlarged observable space, nonassociative product, restricted subalgebra or alternative quantum axiom.</p>
+
+<h3 id="original-representations">Original canonical-triplet experiments</h3>
+<p>An ordinary spin algebra already produces a central triple bracket. Assume dimensionless Hermitian generators \(J_i\) satisfy \([J_i,J_j]=i\epsilon_{ijk}J_k\), and \(J_1^2+J_2^2+J_3^2=j(j+1)I\) in a spin-\(j\) representation, with \(j&gt;0\). These are stated algebraic hypotheses, not assumptions about a new quantum theory. Equation (37.33) gives
+\[
+T(J_1,J_2,J_3)=i\sum_iJ_i^2=ij(j+1)I.
+\tag{37.39}
+\]
+Rescaling each generator by \([j(j+1)]^{-1/3}\) makes the right side \(iI\). In the smallest example \(J_i=\sigma_i/2\), where
+\(\sigma_1=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)\),
+\(\sigma_2=\left(\begin{smallmatrix}0&-i\\i&0\end{smallmatrix}\right)\),
+\(\sigma_3=\operatorname{diag}(1,-1)\).
+Their direct products give \(T(\sigma_1,\sigma_2,\sigma_3)=6iI\). This proves a canonical-triplet relation in a familiar algebra while Proposition 37.10 explains why it does not recover the classical product rule.</p>
+<p>Nambu's semisimple and contracted-algebra examples use exactly this strategy: express the triple product as a central invariant, restrict to a representation where it is a scalar, and normalize it. His pp. 2409–2410 include compact and noncompact rotation algebras, Euclidean contractions and a differential-operator example. Scalar normalization requires a nonzero central value; negative or complex cube roots and self-adjoint realizations need separate choices. The list is representative, not a classification of all possible quantum observable structures. <a href="#ref-nambu">[1, eqs. (43)–(59)]</a></p>
+<p>The limiting example with a unit entry makes the connection to conventional quantization explicit. On the invariant domain \(C_c^\infty(\mathbb R)\) of smooth compactly supported complex functions, let \(q\psi(u)=u\psi(u)\), \(p\psi(u)=-i\hbar\psi'(u)\). Differentiating \(u\psi\) gives \([q,p]\psi=i\hbar\psi\); all products used here stay on this domain. Therefore \(T(p,q,I)=[p,q]=-i\hbar I\). Changing the first entry to \(-p\) reverses the sign. This is an exact domain-level relation. It proves no self-adjointness statement on arbitrary enlarged domains and introduces no second independent Hamiltonian.</p>
+
+<h3 id="cayley">Cayley numbers: alternation does not supply the product rule</h3>
+<p>Nambu next tests a different ternary operation: the <dfn>associator</dfn> \(\mathfrak a(a,b,c)=(ab)c-a(bc)\), which vanishes in associative algebras. The real octonions, also called Cayley numbers, are an eight-dimensional nonassociative algebra. A concrete convention writes them as quaternion pairs \((p,q)\), with</p>
+\[
+(p,q)(r,s)=(pr-\bar s q,\;sp+q\bar r).
+\tag{37.40}
+\]
+<p>A quaternion is \(p=p_0+p_1\mathbf i+p_2\mathbf j+p_3\mathbf k\), with \(\mathbf i^2=\mathbf j^2=\mathbf k^2=-1\), \(\mathbf i\mathbf j=\mathbf k\), and cyclic products; reversing two different imaginary units changes sign. Its conjugate changes the three imaginary signs. Formula (37.40) defines every product, so no multiplication convention is hidden. Put \(e_1=(\mathbf i,0),e_2=(\mathbf j,0),e_3=(\mathbf k,0),e_4=(0,1),e_5=(0,\mathbf i),e_6=(0,\mathbf j),e_7=(0,\mathbf k)\). It gives \((e_1e_2)e_4=e_7\) but \(e_1(e_2e_4)=-e_7\); hence \(\mathfrak a(e_1,e_2,e_4)=2e_7\).</p>
+<p>The octonion associator is alternating, but its failure as a derivation is visible without a classification theorem. Set \(a=e_1,b=e_2\), \(x=e_4\). Equation (37.40) gives \(\mathfrak a(e_1,e_2,e_4)=2e_7\), \(\mathfrak a(e_1,e_2,e_5)=-2e_6\), \(e_4e_5=e_1\), \(e_7e_5=-e_2\), and \(e_4e_6=e_2\). Consequently
+\[
+\begin{aligned}
+\mathfrak a(e_1,e_2,e_4e_5)&=0,\\
+\mathfrak a(e_1,e_2,e_4)e_5+e_4\mathfrak a(e_1,e_2,e_5)&=-4e_2.
+\end{aligned}\tag{37.41}
+\]
+The zero follows because all three entries on the left lie in the associative quaternion subalgebra. Thus the associator cannot supply the required evolution product rule.</p>
+<div class="proof"><p class="proof-title">Why the associator is alternating in this convention.</p><p>Let \(x=(p,q),y=(u,v)\), and put \(p_0=\operatorname{Re}p\). Quaternion multiplication gives
+\(x^2=(p^2-|q|^2,2p_0q)\).
+The first component of \(x(xy)\) expands as
+\(p^2u-p\bar vq-(\bar p\bar v+u\bar q)q=(p^2-|q|^2)u-2p_0\bar vq\).
+The second expands as
+\((vp+q\bar u)p+q(\bar u\bar p-\bar qv)=v(p^2-|q|^2)+2p_0q\bar u\).
+These are the components of \((x^2)y\), so \(\mathfrak a(x,x,y)=0\). Conjugation \(\overline{(p,q)}=(\bar p,-q)\) reverses products, as direct substitution in (37.40) verifies; conjugating the left-alternative identity yields \(\mathfrak a(y,x,x)=0\). Bilinearity of multiplication makes the associator trilinear. Replace \(x\) by \(a+b\) in the first identity and subtract its two diagonal terms to get \(\mathfrak a(a,b,c)=-\mathfrak a(b,a,c)\). Polarizing the last two entries in the right-alternative identity gives \(\mathfrak a(a,b,c)=-\mathfrak a(a,c,b)\). Adjacent exchanges generate every permutation, proving alternation. This establishes the property actually used in comparing it with a Nambu bracket. <span class="qed">∎</span></p></div>
+<p>Nambu instead considers the six-term operator</p>
+\[
+\mathcal D_{a,b}x=a(bx)-b(ax)+(xb)a-(xa)b+(bx)a-b(xa).
+\tag{37.42}
+\]
+<p>It sacrifices full alternation of the three roles. We can see a genuine product-preserving example directly. With \(a=e_1,b=e_2\), substitution of (37.40) gives
+\(\mathcal D_{e_1,e_2}(p,q)=(2[\mathbf k,p],-2q\mathbf k)\).
+The first two terms of (37.42) give \((2\mathbf kp,-2q\mathbf k)\), the next two give \((-2p\mathbf k,-2q\mathbf k)\), and the last two give \((0,2q\mathbf k)\). These add to the stated result.</p>
+<p>More generally define \(\delta_r(p,q)=([r,p],-qr)\) for a purely imaginary quaternion \(r\). It is a derivation of (37.40). For the first component of a product, its product-rule expression is
+\([r,p]u+p[r,u]-\overline{-vr}\,q-\bar v(-qr)=[r,pu-\bar vq]\),
+using \(\bar r=-r\). For the second component it is
+\((-vr)p+v[r,p]+(-qr)\bar u+q\overline{[r,u]}=-(vp+q\bar u)r\).
+Here \(\overline{[r,u]}=[r,\bar u]\); associativity of quaternions justifies the expansions. These are exactly the two components of \(\delta_r((p,q)(u,v))\). Choosing \(r=2\mathbf k\) proves the claimed derivation for this pair. But
+\(\mathcal D_{e_1,e_2}e_1=4e_2\), \(\mathcal D_{e_1,e_2}e_2=-4e_1\): the two labels used to generate the motion are no longer conserved. A consistent automorphism flow of an algebra is a different target from preserving two Hamiltonians by a fully alternating bracket.</p>
+<p>There is also a literal sign issue in the source. In an associative algebra (37.42) reduces by cancellation to
+\((ab-ba)x-x(ab-ba)=[[a,b],x]\), while Nambu's printed eq. (63) on p. 2410 reads \([x,[a,b]]\), its negative with the commutator convention on p. 2408. We use the explicit six-term formula rather than silently combining incompatible signs. This comparison does not identify a cause or claim an inspected erratum. <a href="#ref-nambu">[1, pp. 2410–2411, eqs. (60)–(66)]</a></p>
+
+<h3 id="jordan">Jordan products: the normalized calculation</h3>
+<p>A second nonassociative choice is the commutative Jordan product \(a\circ b=(ab+ba)/2\) formed from an associative algebra. On Hermitian matrices it remains Hermitian. Define its associator \(\mathfrak a_J(a,b,c)=(a\circ b)\circ c-a\circ(b\circ c)\), and let \(\mathcal D^J_{b,c}a=\mathfrak a_J(b,c,a)-\mathfrak a_J(c,b,a)\). Commutativity cancels the first two outer products, giving</p>
+\[
+\begin{aligned}
+\mathcal D^J_{b,c}a
+&=c\circ(b\circ a)-b\circ(c\circ a)\\
+&=\tfrac14(cba+cab+bac+abc-bca-bac-cab-acb)\\
+&=\tfrac14[a,[b,c]].
+\end{aligned}\tag{37.43}
+\]
+<p>The map \(a\mapsto[a,K]\) obeys the product rule for the associative product, hence also for its symmetrization: add the product rules for \(ab\) and \(ba\) and divide by two. Thus this \(\mathcal D^J\) really is a Jordan derivation. Nambu defines \(-i[A,B,C]_J=\mathcal D^J_{B,C}A\), so with the normalized product above,
+\([A,B,C]_J=(i/4)[A,[B,C]]\).
+Then \(i\dot A=[A,K]\), \(K=(i/4)[H,G]\), is again an ordinary binary Heisenberg equation; \(K\) is Hermitian for Hermitian \(H,G\). Neither \(H\) nor \(G\) is automatically conserved, since their double commutators need not vanish.</p>
+<p>Nambu's eq. (71) prints the factor \(1/2\) in the Jordan product, whereas eq. (72) prints \(i[A,[B,C]]\) without the resulting \(1/4\). Equation (37.43) records the normalization we actually derive; it changes an overall time scale, not the conclusion about the binary character of the evolution. The exceptional Jordan algebra of three-by-three Hermitian octonionic matrices appears in his eq. (76) as another possibility. The paragraph proposes a direction; it supplies neither a completed Hilbert-space interpretation nor a quantization of arbitrary classical Nambu brackets. We do not promote that proposal to an existence theorem. <a href="#ref-nambu">[1, p. 2411, eqs. (67)–(76)]</a></p>
+
+<h2 id="program">37.9 Quantization as a program with distinct targets</h2>
+<p>The mathematical questions separate naturally. One can represent a chosen coordinate relation, deform an algebra of observables, embed the classical vector field into a larger binary Hamiltonian system, or seek a probability interpretation and unitary evolution. These requests impose different conditions. A successful construction for one does not automatically answer the others. The following two worked mechanisms make that distinction explicit.</p>
+
+<h3 id="lattice-representation">A weighted-shift relation and its actual sign</h3>
+<p>Takhtajan's 1993 preprint, subsequently published in 1994, gives a ternary analogue of oscillator shift operators. Let \(\rho=(-1+i\sqrt3)/2\), so \(\rho^2+\rho+1=0\). Let \(V\) be the complex vector space of finite sums of basis vectors \(|w\rangle\), indexed by \(w=m+n\rho\), \(m,n\in\mathbb Z\). No norm or probability interpretation is part of this definition. Define</p>
+\[
+\begin{aligned}
+A_1|w\rangle&=(w+1+\rho)|w+1\rangle,\\
+A_2|w\rangle&=(w+\rho)|w+\rho\rangle,\\
+A_3|w\rangle&=w|w+\rho^2\rangle.
+\end{aligned}\tag{37.44}
+\]
+<p>Each map takes finite-support vectors to finite-support vectors; all ordered products are thus defined on \(V\). Every product using each \(A_i\) once returns to \(|w\rangle\), because the three shifts sum to zero. Operator composition acts from right to left. If \(f_i(w)\) are the weights and \(s_i\) the shifts, its coefficient is
+\(f_k(w)f_j(w+s_k)f_i(w+s_k+s_j)\) for order \(ijk\). Substitution gives the following complete calculation.</p>
+<div class="table-scroll"><table><thead><tr><th>Order</th><th>Sign in \(T\)</th><th>Coefficient on \(|w\rangle\)</th></tr></thead><tbody>
+<tr><td>123</td><td>+</td><td>\(w(w-1)(w+\rho)\)</td></tr>
+<tr><td>132</td><td>−</td><td>\((w+\rho)^3\)</td></tr>
+<tr><td>213</td><td>−</td><td>\(w^3\)</td></tr>
+<tr><td>231</td><td>+</td><td>\(w(w+1)(w+1+\rho)\)</td></tr>
+<tr><td>312</td><td>+</td><td>\((w+\rho)(w+1+2\rho)(w+1+\rho)\)</td></tr>
+<tr><td>321</td><td>−</td><td>\((w+1+\rho)^3\)</td></tr>
+</tbody></table></div>
+<p>For example order 123 has weights \(w\), \(w+\rho^2+\rho=w-1\), and \(w+\rho^2+\rho+1+\rho=w+\rho\). Expand the six polynomials and reduce \(\rho^2=-1-\rho\), \(\rho^3=1\). The coefficients of \(w^3,w^2,w\) cancel, while the constant terms sum to \(-1-2\rho\). Thus with (37.33) and ordinary right-to-left composition,</p>
+\[
+T(A_1,A_2,A_3)=-(1+2\rho)I=-i\sqrt3\,I.
+\tag{37.45}
+\]
+<p>Takhtajan's preprint Theorem 8 prints the same three maps and \(c=\rho-\bar\rho=+i\sqrt3\). The displayed maps instead give the sign in (37.45). Swapping two generators, or changing the sign of one, realizes the opposite constant, but it changes the written representation. Chatterjee and Takhtajan's 1995 preprint repeats these maps in eq. (28) and prints \(c=\rho^2(\rho+1)=-\rho\), which also differs from the recomputed value. These comparisons concern the accessed preprint editions; no claim is made about a correction in an uninspected journal edition. The six products above and the saved exact calculation specify the convention rather than attributing a cause. <a href="#ref-takhtajan">[3, preprint pp. 22–25]</a> <a href="#ref-chatterjee">[4, preprint p. 5]</a></p>
+<p>The representation proves one algebraic relation. To see one of its analytic limits, put the orthonormal counting inner product on the basis and complete to \(\ell^2(\mathbb Z[\rho])\). Retain the dense finite-support space \(V\) as the initial operator domain, invariant under all three shifts. None is Hermitian on that domain. For \(A_1\), the matrix entry from \(|0\rangle\) to \(|1\rangle\) is \(1+\rho\ne0\), whereas the entry from \(|1\rangle\) back to \(|0\rangle\) is zero: the latter vector is shifted to \(|2\rangle\). Thus the forward entry cannot equal the conjugate reverse entry. For \(A_2\) use the nonzero weight \(\rho\) at \(w=0\), and for \(A_3\) use the nonzero weight one at \(w=1\); the reverse entries vanish for the same reason, since their shifts are nonzero and twice a shift is not zero on this lattice. The Hilbert adjoints shift backwards with conjugated weights. These maps are therefore not self-adjoint physical coordinates under this inner product. Nor do they evade the global algebraic failures of Proposition 37.10. The 1995 joint paper extends the representation search to arities five and seven and suggests a root-lattice interpretation. Its representations address coordinate relations; they are not a proof of the full fundamental identity for arbitrary operator products. <a href="#ref-chatterjee">[4, preprint pp. 5–7]</a></p>
+
+<h3 id="deformation">Why changing the product and the observable space changes the problem</h3>
+<p>In a <dfn>deformation</dfn>, one introduces a parameter, often denoted \(\hbar\), and changes algebraic operations so that their leading parameter-zero part reproduces a specified classical operation. A formal power series does not by itself converge at nonzero \(\hbar\). Ordinary deformation quantization uses a generally noncommutative associative product. A determinant bracket instead needs a particular combination of product and derivative properties. Here is the precise conditional mechanism.</p>
+<div class="prop" id="commutative-mechanism"><strong>Proposition 37.12 — determinant brackets in a commutative differential algebra.</strong> Let \(\mathcal B\) be a commutative associative real algebra with a bilinear distributive product \(\star\). Let \(\delta_1,\delta_2,\delta_3\) be commuting real-linear derivations of that product. Define
+\[
+N(F,G,H)=\sum_{i,j,k}\epsilon^{ijk}
+\delta_iF\star\delta_jG\star\delta_kH.
+\tag{37.46}
+\]
+Then \(N\) is alternating, is a derivation of \(\star\) in each argument, and satisfies the ternary fundamental identity.</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>Commutativity and associativity permit determinant row operations; the sign of \(\epsilon\) gives alternation. Applying the product rule to each \(\delta_i(F\star G)\) proves the ternary product rule. Fix \(A,B\) and put
+\(v_k=\sum_{i,j}\epsilon^{ijk}\delta_iA\star\delta_jB\),
+\(D=\sum_kv_k\star\delta_k\).
+Because multiplication is commutative, \(D\) is itself a derivation. Also
+\(\sum_k\delta_kv_k=0\): differentiation of the first factor cancels under \(i\leftrightarrow k\); differentiation of the second under \(j\leftrightarrow k\), since the \(\delta\)'s commute.</p>
+<p>For every \(F\), expand
+\(\delta_i(DF)=D(\delta_iF)+\sum_k(\delta_i v_k)\star\delta_kF\).
+Inserting this formula into the three rows of (37.46), the first terms give \(DN(F,G,H)\). The remaining terms sum to
+\((\sum_i\delta_i v_i)\star N(F,G,H)\), by the determinant coefficient identity: the coefficient of \(s\) in \(\det(R(I+sM))\) is \(\det R\operatorname{tr}M\). This polynomial identity remains valid over a commutative algebra, since its proof uses only distributivity and permutation signs, with no matrix inverse or division. If the algebra has no unit, apply it in the algebra with an adjoined unit: pairs \((r,a)\in\mathbb R\oplus\mathcal B\) multiply as \((r,a)(s,b)=(rs,rb+sa+a\star b)\); the terms at issue still lie in \(\mathcal B\). The sum vanishes, proving
+\(DN(F,G,H)=N(DF,G,H)+N(F,DG,H)+N(F,G,DH)\).
+This is precisely the fundamental identity. <span class="qed">∎</span></p></div>
+<p>The hypotheses identify what the associative operator triple product lacked. One may retain them by changing the observable space instead. Dito, Flato, Sternheimer and Takhtajan's 1996 preprint, published in 1997, gives an algebraic construction called <dfn>Zariski quantization</dfn>. Its building blocks are real polynomials factored into irreducible factors. It then treats products of those factors as independent algebraic labels, rather than identifying their vector-space sum with ordinary addition of functions. Taylor variables provide commuting derivations. This is a precise change of mathematical target, not a claim that (37.33) has acquired the missing identities. <a href="#ref-dito">[5, §§3.1–3.3]</a></p>
+<p>The architecture can be described without conflating its two additions. Write a normalized polynomial \(u\) as a product \(u_1\cdots u_m\) of real irreducibles and let \(Z_u\) denote the corresponding formal factor label, with a numerical coefficient extracted separately. In the free real vector space spanned by these labels, set \(Z_u\bullet Z_v=Z_{uv}\) and extend by real bilinearity. In general
+\(Z_{u+v}\ne Z_u+Z_v\).
+For example the label of \(x+y\) is one irreducible generator, whereas \(Z_x+Z_y\) is a sum of two generators. Their evaluation as ordinary functions can agree without their being the same formal observable. This enlargement is essential to the construction.</p>
+<p>The paper first combines factorization with symmetrized Moyal evaluation. Factor labels are mapped to symmetric tensor products; the evaluation replaces a tensor of factors by the average of all ordered products for a chosen associative Moyal product on a two-coordinate plane. The leading term is ordinary polynomial multiplication. Factorization is multiplicative but not additive, so this first polynomial-level operation can be associative and commutative while failing distributivity with ordinary polynomial addition. Extending the product by bilinearity to the independent labels restores distributivity. The paper also specifies that the deformed product annihilates positive powers of its parameter in an input: \(A\bullet_\hbar B=A_0\bullet_\hbar B_0\) for expansions with constant coefficients \(A_0,B_0\). Consequently this is a real algebra construction, not the usual \(\mathbb R[[\hbar]]\)-bilinear formal deformation with a unit acting identically on every positive-parameter term. Those distinctions are part of its scope. <a href="#ref-dito">[5, preprint pp. 12–18, especially eqs. (18)–(19)]</a></p>
+<p>The derivative problem requires a further enlargement. The rule \(\delta_i Z_u=Z_{\partial_i u}\) need not obey the product rule, because addition of labels differs from addition of polynomials. Instead introduce ordinary formal variables \(y^1,y^2,y^3\), and the finite Taylor polynomial
+\[
+J(Z_u)=\sum_{\alpha\in\mathbb N^3}
+\frac{y^\alpha}{\alpha!}\,Z_{\partial^\alpha u}.
+\tag{37.47}
+\]
+Here \(\alpha=(\alpha_1,\alpha_2,\alpha_3)\), \(y^\alpha=\prod_i(y^i)^{\alpha_i}\), \(\alpha!=\prod_i\alpha_i!\); derivatives beyond the degree vanish. Set \(Z_0=0\), with real constants extracted from a nonzero derivative before assigning its label. For a nonzero constant derivative use \(Z_c=cZ_1\), where \(Z_1\) is the empty factor label in this reconstruction. This is a label convention, not an assertion that \(Z_1\) acts as a unit for the deformed product on every parameter-dependent element. The algebra generated by these Taylor elements sits in polynomials in \(y\) with label-valued coefficients. Differentiation in \(y^i\) gives
+\(\partial_{y^i}J(Z_u)=J(Z_{\partial_i u})\): shift the multi-index and cancel its factorial. It remains inside this generated algebra, obeys the product rule, and commutes with the other \(y\)-derivatives. For the parameter-dependent construction, let \(\mathcal E=\mathcal Z_0[y^1,y^2,y^3]\), where \(\mathcal Z_0\) is the real factor-label algebra, and let \(\mathcal A_0\subset\mathcal E\) be the generated Taylor algebra just described. The paper takes \(\mathcal A_\hbar\) to consist of polynomials \(\sum_{r\ge0}\hbar^r A_r\in\mathcal E[\hbar]\) with \(A_0\in\mathcal A_0\), while higher coefficients \(A_r\) may be arbitrary elements of \(\mathcal E\). The product of two such elements discards their positive-parameter input coefficients; its constant output coefficient is \(A_0\bullet B_0\in\mathcal A_0\), and all higher output coefficients lie in \(\mathcal E\). This gives the stated closure on \(\mathcal A_\hbar\). Applying the deformed coefficient product while retaining ordinary powers of \(y\) preserves the derivative properties, since \(\partial/\partial y^i\) acts only on those powers and preserves the constant-coefficient subalgebra. Proposition 37.12 then proves the determinant-bracket consistency mechanism. <a href="#ref-dito">[5, preprint pp. 19–21, eqs. (20)–(24)]</a></p>
+<p>The paper's full factorization/evaluation construction is an algebraic deformation on this enlarged space. The argument above proves exactly why its asserted product and derivative properties imply the fundamental identity; it does not identify every label with an operator on a physical Hilbert space. Positivity of states, a measurement rule, a nonzero-parameter analytic limit, arbitrary global Nambu manifolds and empirical applications each require additional hypotheses. The authors themselves distinguish their construction from an ordinary first-quantized algebra and discuss extensions as future possibilities. This is a scoped construction, compatible with the matrix counterexamples because its premises differ. <a href="#ref-dito">[5, §§4.1–4.4]</a></p>
+
+<h3 id="history-limits">What the historical sequence establishes</h3>
+<p>The original 1973 article gives both the classical proposal and a candid account of the operator difficulties. It does not formulate the later fundamental identity. Estabrook's 1973 response, Bayen and Flato's 1975 embedding program, and Mukunda and Sudarshan's 1976 relation to conventional Hamiltonian mechanics form part of the subsequent publication trail. The publisher abstracts of Bayen–Flato and Mukunda–Sudarshan establish the topics of their responses; their technical proofs are not reconstructed from those abstracts here. Estabrook's entry is a title-and-metadata publication-trail record only. Sahoo and Valsakumar's 1992 article explicitly obtains a five-point consistency condition and states an impossibility result for its selected algebraic quantization. Its title does not warrant a universal prohibition against every later change of observable space. <a href="#ref-estabrook">[6]</a> <a href="#ref-bayen">[7]</a> <a href="#ref-mukunda">[8]</a> <a href="#ref-sahoo">[2]</a></p>
+<p>Takhtajan develops the geometric axioms, subordinate brackets and loop action in the 1993 preprint/1994 article. Chatterjee and Takhtajan's 1995 preprint/1996 article explores further classical tensors and operator relations. Dito and his three coauthors then construct their enlarged algebraic deformation. The words “quantization of Nambu mechanics” therefore refer to several documented programs. The exact results proved in this chapter are the canonical classical theory, the top solution, the surface variation, the stated matrix obstructions and conditional algebraic mechanism. No general physical quantum theory of arbitrary Nambu–Poisson dynamics has been established by those arguments.</p>
+
+<h2 id="original-classical">37.10 Original classical arguments and their bounds</h2>
+<p>Nambu's first section already contains the dimension-\(n\) Jacobian, the top and an ensemble with two intensive parameters. His second section separates volume-preserving coordinate maps from generator relabellings. The determinant and two-by-two Jacobian proofs above recover those mechanisms. Two further arguments in the original deserve explicit qualifications.</p>
+<p>First, a linear canonical map is any real matrix of determinant one, the group \(\mathrm{SL}(3,\mathbb R)\). Its infinitesimal generator \(M\) has \(\operatorname{tr}M=0\), because \(\det(I+tM)=1+t\operatorname{tr}M+O(t^2)\). Conversely \(e^{tM}\) has determinant \(e^{t\operatorname{tr}M}=1\): put it in complex triangular form, whose exponential has diagonal \(e^{t\lambda_i}\), and multiply those entries; real matrices give the same determinant. The trace-free matrices have dimension eight, since one linear relation restricts their nine entries.</p>
+<p>Nambu considers a linear and a quadratic generator, \(H_1=a\cdot x\), \(H_2=x^TBx/2\), with \(B\) symmetric, so \(\nabla H_2=Bx\) and the vector field is \(a\times Bx\). The half is present in his printed eq. (12). The three entries of \(a\), six of \(B\), and one scaling redundancy suggest eight parameters. Counting alone does not prove that every trace-free \(M\) has this form. Indeed the cross-product matrix \([a]_\times\) has determinant zero because it kills \(a\), so \(M=[a]_\times B\) is singular. The trace-free matrix \(\operatorname{diag}(1,1,-2)\) is invertible and cannot arise from one such pair. Sums of pairs repair this local representation issue; they change the claim being made. This bound is a direct test of the original parameter-count argument, not an assertion that the canonical group is smaller. <a href="#ref-nambu">[1, p. 2406, eqs. (11)–(13)]</a></p>
+<p>Second, the generalized equations
+\(X=\sum_\alpha\nabla H_\alpha\times\nabla G_\alpha\)
+still have zero divergence, by applying (37.4) to every summand. They need not conserve each individual \(H_\alpha,G_\alpha\): a derivative of \(H_\alpha\) contains the other summands, with no repeated determinant row. Locally such sums can represent any divergence-free field. To prove it, write \(\beta=\iota_X\Omega\). The coordinate divergence computation gives \(d\beta=0\). On a patch star-shaped with respect to the origin, define a one-form potential by the radial homotopy
+\(A_i(x)=\int_0^1 t x^j\beta_{ji}(tx)\,dt\), where \(\beta=\frac12\beta_{ij}dx^i\wedge dx^j\).
+Then</p>
+\[
+\begin{aligned}
+\partial_kA_i-\partial_iA_k
+&=\int_0^1\left[2t\beta_{ki}(tx)+t^2x^j\partial_j\beta_{ki}(tx)\right]dt\\
+&=\int_0^1\frac{d}{dt}\left[t^2\beta_{ki}(tx)\right]dt
+=\beta_{ki}(x).
+\end{aligned}\tag{37.48}
+\]
+<p>The first equality uses closure
+\(\partial_k\beta_{ji}-\partial_i\beta_{jk}=\partial_j\beta_{ki}\); the lower endpoint is zero by smoothness. Thus \(\beta=dA\). Writing \(A=\sum_iA_i dx^i\) gives \(\beta=\sum_i dA_i\wedge dx^i\), and hence \(X=\sum_i\nabla A_i\times\nabla x^i\). This proves a local three-pair representation without assuming two global first integrals. The torus obstruction in §37.5 explains why a global potential needs additional topology. <a href="#ref-nambu">[1, pp. 2406–2408, eqs. (7), (9), (22)–(26)]</a></p>
+<p>Finally consider the pair of quadratic invariants \(H_1=x^TAx/2,H_2=x^TBx/2\), with \(A\) positive definite and both matrices real symmetric. A determinant-one change of coordinates puts the pair into the form of a sphere and a diagonal quadratic form. Diagonalize \(A\) by an orthogonal basis, choosing its orientation positive by reversing one vector if needed. Let \(c=(\det A)^{1/3}\) and \(S=c^{1/2}A^{-1/2}\). Then \(\det S=c^{3/2}(\det A)^{-1/2}=1\), and \(S^TAS=cI\). The transformed \(S^TBS\) is symmetric, so a further oriented orthogonal transformation diagonalizes it without changing \(cI\). This is the original reduction's positive-definite case, proved by explicit matrices. For negative definite \(A\), apply it to \(-A\). An indefinite quadratic form cannot be made positive definite by a real invertible change: a vector with negative value stays negative after inverse transformation. The definiteness hypothesis is therefore substantive. <a href="#ref-nambu">[1, pp. 2406–2407, eqs. (14)–(16)]</a></p>
+
+<h2 id="solutions">37.11 Problems and complete solutions</h2>
+<div class="problem" id="problem-shear"><h3>Problem 37.1 — a nonlinear canonical map</h3><p>Let \(F(x,y,z)=(x+y^2,y,z+\sin y)\). Find its inverse and show that it preserves the canonical three-bracket. Transform the circular motion of §37.2, and explain why its image need not be a circle.</p><details><summary>Complete solution</summary><p>For image coordinates \((u,v,w)\), the inverse is \((u-v^2,v,w-\sin v)\), smooth everywhere. The derivative
+\(DF=\left(\begin{smallmatrix}1&2y&0\\0&1&0\\0&\cos y&1\end{smallmatrix}\right)\)
+has determinant one. Proposition 37.3 proves bracket preservation for every smooth observable. The original orbit \((a\cos t+b\sin t,b\cos t-a\sin t,c_0)\) maps to
+\(u=a\cos t+b\sin t+(b\cos t-a\sin t)^2\),
+\(v=b\cos t-a\sin t\),
+\(w=c_0+\sin(b\cos t-a\sin t)\).
+For every nonzero radius \(r=\sqrt{a^2+b^2}\), this curve is nonplanar. Suppose \(\alpha u+\beta v+\gamma w=\delta\) on the entire curve. For each \(-r&lt;v&lt;r\), the original circle has the two values \(x=\pm\sqrt{r^2-v^2}\), with the same \(v,w\). Subtracting the two plane equations gives \(2\alpha\sqrt{r^2-v^2}=0\), hence \(\alpha=0\). The remaining equation is \(\beta v+\gamma\sin v=\delta-\gamma c_0\) on an interval. Differentiate twice to get \(-\gamma\sin v=0\) there; since sine is not identically zero on a nonempty open interval, \(\gamma=0\). Differentiating once then gives \(\beta=0\). No plane has a zero normal, so this is a contradiction. If \(r=0\), the image is a point instead. A bracket-preserving map preserves oriented volume and the transformed equations; it need not preserve Euclidean distances or plane circles. Its generators are \(\widetilde H_a=H_a\circ F^{-1}\), which makes conservation follow by direct substitution.</p></details></div>
+
+<div class="problem" id="problem-high-energy"><h3>Problem 37.2 — the high-energy top</h3><p>For \(a_2\ell^2&lt;\varepsilon&lt;a_1\ell^2\), derive a real elliptic solution through the point with \(L_2=0,L_1&gt;0,L_3&gt;0\), and determine its period.</p><details><summary>Complete solution</summary><p>Define
+\[
+A^2=\frac{\varepsilon-a_3\ell^2}{a_1-a_3},\quad
+B^2=\frac{a_1\ell^2-\varepsilon}{a_1-a_2},\quad
+D^2=\frac{a_1\ell^2-\varepsilon}{a_1-a_3},
+\]
+\[
+\nu^2=(a_1-a_2)(\varepsilon-a_3\ell^2),\qquad
+\kappa^2=\frac{(a_2-a_3)(a_1\ell^2-\varepsilon)}
+{(a_1-a_2)(\varepsilon-a_3\ell^2)}.
+\]
+All amplitudes and \(\nu\) are positive. The denominator minus numerator in \(\kappa^2\) is \((a_1-a_3)(\varepsilon-a_2\ell^2)&gt;0\), so \(0&lt;\kappa&lt;1\). Put
+\(L_1=A\operatorname{dn}(\nu t,\kappa)\),
+\(L_2=B\operatorname{sn}(\nu t,\kappa)\),
+\(L_3=D\operatorname{cn}(\nu t,\kappa)\).
+The derivative identities (37.18) reduce the Euler equations to
+\(A\kappa^2\nu=(a_2-a_3)BD\),
+\(B\nu=(a_1-a_3)AD\),
+\(D\nu=(a_1-a_2)AB\).
+For the last two, \(B^2/D^2=(a_1-a_3)/(a_1-a_2)\) and
+\(\nu^2=(a_1-a_2)(a_1-a_3)A^2\) prove equality of positive sides. For the first identity, the definitions give \(A^2\kappa^2=(a_2-a_3)D^2/(a_1-a_2)\). Multiply the last identity by \(A\kappa^2/D\) to obtain \(A\kappa^2\nu=(a_1-a_2)A^2B\kappa^2/D=(a_2-a_3)BD\). Thus the smooth ODE and initial data hold. Its full vector period is \(4K(\kappa)/\nu\): the pair sn, cn must complete one full turn in its defining amplitude, as in Proposition 37.5. Now \(L_1\) stays positive, so this orbit encircles the positive first axis. The other component is \(-L(-t)\), with the required time reversal. As \(\varepsilon\to a_1\ell^2\), the transverse amplitudes vanish and \(\nu\to\ell\sqrt{(a_1-a_2)(a_1-a_3)}\), agreeing with its linearized frequency.</p></details></div>
+
+<div class="problem" id="problem-density"><h3>Problem 37.3 — a nonconstant bracket density</h3><p>In \(\mathbb R^3\), define \(\{f,g,h\}_F=F\{f,g,h\}\), with \(F=e^x\), and generators \(H_1=y,H_2=z\). Solve the motion. Identify its invariant volume and explain why ordinary coordinate volume is not preserved.</p><details><summary>Complete solution</summary><p>The canonical field is \(\nabla y\times\nabla z=(1,0,0)\); the new field is \((e^x,0,0)\). Therefore \(y=y_0,z=z_0\), and
+\(d(e^{-x})/dt=-1\), so
+\(x(t)=-\log(e^{-x_0}-t)\), valid while \(t&lt;e^{-x_0}\). The field is smooth but its solution escapes to \(+\infty\) in finite time, demonstrating why local volume preservation is not global completeness. Its coordinate divergence is \(e^x\ne0\). The density \(e^{-x}dx\,dy\,dz\) is preserved because its flux coefficient \(e^{-x}e^x=1\) has zero derivative. Directly, \(\partial x(t)/\partial x_0=e^{-x_0}/(e^{-x_0}-t)\), and multiplying by \(e^{-x(t)}=e^{-x_0}-t\) gives the original density \(e^{-x_0}\). The bracket still obeys the fundamental identity by (37.23)–(37.24); preserved volume depends on the chosen bracket density.</p></details></div>
+
+<div class="problem" id="problem-boundary"><h3>Problem 37.4 — flux and a false stationary distribution</h3><p>For \(H_1=y,H_2=z\) on the cube \(0&lt;x,y,z&lt;1\), test whether the constant density represents a closed stationary probability system without a boundary condition.</p><details><summary>Complete solution</summary><p>The field is \(X=(1,0,0)\); its divergence vanishes. In the interior, a constant density solves the local continuity equation. But a particle exits the cube through \(x=1\) after time \(1-x_0\), and enters through \(x=0\) only if an external inflow is imposed. Outward flux through \(x=1\) is \(\int_0^1\int_0^1r\,dy\,dz=r\); through \(x=0\) it is \(-r\), which represents required inflow. Setting no inflow and absorbing outgoing particles makes the mass decrease; it cannot leave the constant density unchanged. Periodic identification of the two faces, or a reservoir supplying equal inflow, restores a stationary system with different physical boundary conditions. The divergence theorem balances both faces only when both actually belong to the specified transport problem.</p></details></div>
+
+<div class="problem" id="problem-collinearity"><h3>Problem 37.5 — testing a fixed operator pair</h3><p>Let \(H=\operatorname{diag}(0,1,4)\) and \(G=\operatorname{diag}(0,1,2)\). Compute the defect of the product rule on \(E_{12}E_{23}\). Replace \(H\) by \(2G+3I\) and find the effective binary generator.</p><details><summary>Complete solution</summary><p>Equation (37.37) gives \(d_{12}=0\), \(d_{23}=1\cdot4-1\cdot2=2\), and \(d_{13}=0\). Therefore
+\(D(E_{12}E_{23})-D(E_{12})E_{23}-E_{12}D(E_{23})=-2E_{13}\).
+Although the two matrices commute, their joint points \((0,0),(1,1),(4,2)\) are not collinear. With \(H=2G+3I\), alternation removes the repeated \(G\) and
+\(D(A)=3T(A,I,G)=-3[A,G]=[A,-3G]\).
+Hence \(i\dot A=[A,-3G]\) is a binary Heisenberg equation with effective Hermitian generator \(-3G\). Its derivation property follows by expanding \([AB,G]\), not by assuming the original triple product is a derivation for arbitrary pairs.</p></details></div>
+
+<div class="problem" id="problem-loop"><h3>Problem 37.6 — nonuniform loop labels</h3><p>Take \(H_1=y,H_2=z\), so \(X=(1,0,0)\). For a smooth regular periodic loop \(\gamma(s)\), define \(x(s,t)=\gamma(s+ct)+(t,0,0)\), with constant \(c\). Verify stationarity and give the relabelling that removes its tangential velocity.</p><details><summary>Complete solution</summary><p>Differentiating gives \(x_s=\gamma'(s+ct)\), \(x_t=c\gamma'(s+ct)+(1,0,0)\). Thus \(x_t-X=cx_s\); the cross product in (37.32) is zero. The fixed endpoint loops are the ones supplied by this surface. For the new label \(s=r-ct\), the relabelled surface is \(\gamma(r)+(t,0,0)\), whose time derivative is exactly \(X\). Because addition modulo one is a diffeomorphism of the parameter circle, the physical loop at each time is unchanged. The action determines the transported loop, not a preferred naming of points around it.</p></details></div>
+
+<h2 id="notation">37.12 Notation, scope and what has been established</h2>
+<div class="table-scroll"><table><thead><tr><th>Symbol</th><th>Meaning and domain</th><th>Convention or unit</th></tr></thead><tbody>
+<tr><td>\(\{f,g,h\}\)</td><td>Canonical three-coordinate Jacobian of smooth real functions</td><td>Oriented by \((x^1,x^2,x^3)\)</td></tr>
+<tr><td>\(H_1,H_2;X\)</td><td>Generators; \(X=\nabla H_1\times\nabla H_2\)</td><td>\(Xf=\{f,H_1,H_2\}\); generator dimensions specified locally</td></tr>
+<tr><td>\(D_{a,b}\)</td><td>Classical derivation \(f\mapsto\{a,b,f\}\)</td><td>Same cyclic sign as observable-first evolution in arity three</td></tr>
+<tr><td>\(C,E;\ell^2,\varepsilon\)</td><td>Half squared angular momentum, energy; \(2C,2E\)</td><td>Body-fixed angular momenta; figures are nondimensional</td></tr>
+<tr><td>\(a_i,I_i\)</td><td>Inverse principal moments and principal moments</td><td>\(a_1&gt;a_2&gt;a_3&gt;0\), \(I_1&lt;I_2&lt;I_3\)</td></tr>
+<tr><td>\(k,K(k),\varpi\)</td><td>Elliptic modulus, complete integral, elliptic time scale</td><td>Code uses SciPy parameter \(m=k^2\), not modulus \(k\)</td></tr>
+<tr><td>\([f,g]_C\)</td><td>Subordinate classical Poisson bracket \(\{f,C,g\}\)</td><td>Distinct from matrix commutator \([A,B]=AB-BA\)</td></tr>
+<tr><td>\(\Pi,\Omega,\sigma\)</td><td>Alternating tensor, volume three-form, action two-form</td><td>\(\Omega=dx\wedge dy\wedge dz\); surface orientation \(ds\wedge dt\)</td></tr>
+<tr><td>\(T,\mathfrak a,\mathfrak a_J\)</td><td>Associative operator triple product; Cayley and Jordan associators</td><td>Different ternary operations with different identities</td></tr>
+<tr><td>\(E_{ij},S_{ij}\)</td><td>Matrix units and \(E_{ij}+E_{ji}\)</td><td>Finite matrices; no hidden operator domains</td></tr>
+<tr><td>\(\mathcal D,\mathcal D^J\)</td><td>Nonassociative evolution maps (37.42)–(37.43)</td><td>Do not identify with the classical \(D_{a,b}\)</td></tr>
+<tr><td>\(\rho,|w\rangle,V\)</td><td>Primitive cube root, lattice-labelled basis, finite-support vector space</td><td>Algebraic representation before any Hilbert completion</td></tr>
+<tr><td>\(\star,\delta_i;Z_u,J\)</td><td>Commutative product and commuting derivations; factor label and Taylor map</td><td>Conditional algebraic mechanism; no automatic measurement interpretation</td></tr>
+</tbody></table></div>
+<p>The classical construction now has a precise domain, conserved quantities, volume law, canonical maps and consistency identity. The Euler top can be solved and its stability checked within that construction. The surface action yields loop transport up to tangential relabelling. Exact matrix counterexamples locate three different obstructions to a naive operator substitution. The later constructions explain why a single coordinate relation and a deformation of an enlarged algebra are meaningful but different achievements.</p>
+<p>Quantum-relevant work by Nambu on symmetry breaking and particle theory belongs to the book's other assigned chapters; it is not discharged by this chapter on generalized dynamics. A full biographical portrait likewise requires its own documentary treatment. No friendship, rivalry or private motive is inferred from the technical correspondences mentioned here.</p>
+
+<h2 id="references">Original sources and evidence limits</h2>
+<ol class="references">
+<li id="ref-nambu">Yoichiro Nambu, <em>Generalized Hamiltonian Dynamics</em>, <em>Physical Review D</em> <strong>7</strong>(8), 2405–2412 (1973), received 26 December 1972, published 15 April 1973. DOI <a href="https://doi.org/10.1103/PhysRevD.7.2405">10.1103/PhysRevD.7.2405</a>. <a href="../publication-notes.html?artifact=research%2Fch37-nambu1973.pdf">Original journal scan</a>, obtained from an <a href="https://www.to.infn.it/~mussod/PhysRevD.7.2405.pdf">INFN-hosted copy</a>. Technical coverage: all four sections, pp. 2405–2411, with references on the top of p. 2412. The different paper beginning lower on p. 2412 is excluded. Literal signs and normalization in eqs. (62)–(63), (69)–(72) are compared with explicit recomputation above. No correction notice is asserted.</li>
+<li id="ref-sahoo">Debendranath Sahoo and M. C. Valsakumar, <em>Nambu mechanics and its quantization</em>, <em>Physical Review A</em> <strong>46</strong>(7), 4410–4412 (1992), received 4 May 1992, published 1 October 1992. DOI <a href="https://doi.org/10.1103/PhysRevA.46.4410">10.1103/PhysRevA.46.4410</a>. The publisher abstract establishes its five-point consistency condition and its stated quantum impossibility result. The full original proof has not been inspected here; no broader no-go theorem is attributed to it.</li>
+<li id="ref-takhtajan">Leon Takhtajan, <em>On Foundation of the Generalized Nambu Mechanics</em>, <em>Communications in Mathematical Physics</em> <strong>160</strong>(2), 295–315 (1994), DOI <a href="https://doi.org/10.1007/BF02103278">10.1007/BF02103278</a>. Accessed technical edition: <a href="https://arxiv.org/abs/hep-th/9301111v1">arXiv:hep-th/9301111v1</a>, posted 26 January 1993, <a href="../publication-notes.html?artifact=research%2Fch37-takhtajan1993.pdf">local 27-page preprint</a>. Citations to “preprint p.” use its printed pagination. §§2–3 control FI, direct-sum failure, subordinate brackets and action; §4, pp. 22–25 controls the weighted shifts. The preprint archive lists final page 316, while the institutional journal record lists 315; the latter is used for journal metadata. The inspected preprint's Theorem 8 constant and the recomputation differ as stated in §37.9. Its 1977 conception statement is retrospective testimony, not a 1977 publication.</li>
+<li id="ref-chatterjee">Rupak Chatterjee and Leon Takhtajan, <em>Aspects of Classical and Quantum Nambu Mechanics</em>, <em>Letters in Mathematical Physics</em> <strong>37</strong>(4), 475–482 (1996), DOI <a href="https://doi.org/10.1007/BF00312678">10.1007/BF00312678</a>. Accessed technical edition: <a href="https://arxiv.org/abs/hep-th/9507125v1">arXiv:hep-th/9507125v1</a>, posted 24 July 1995, <a href="../publication-notes.html?artifact=research%2Fch37-chatterjee1995.pdf">local preprint</a>. This is the joint <em>Aspects</em> paper, not Chatterjee's separate <em>Dynamical Symmetries and Nambu Mechanics</em>. Technical use is bounded to §3, preprint pp. 5–7, operator relations and their stated limitations; journal-edition equations have not been collated.</li>
+<li id="ref-dito">Giuseppe Dito, Moshé Flato, Daniel Sternheimer and Leon Takhtajan, <em>Deformation Quantization and Nambu Mechanics</em>, <em>Communications in Mathematical Physics</em> <strong>183</strong>, 1–22 (1997), DOI <a href="https://doi.org/10.1007/BF02509794">10.1007/BF02509794</a>. Accessed technical edition: <a href="https://arxiv.org/abs/hep-th/9602016v2">arXiv:hep-th/9602016v2</a>, first posted 5 February 1996, revised 19 March 1996; document dated 8 March 1996. <a href="../publication-notes.html?artifact=research%2Fch37-dito1996.pdf">Local preprint</a>. §§3.1–3.3, preprint pp. 12–21, supply the product, label-space and Taylor construction; §4 distinguishes scope and suggested extensions. Proposition 37.12 is our explicit reconstruction of its algebraic consistency mechanism, not a Hilbert-space existence theorem.</li>
+<li id="ref-estabrook">Frank B. Estabrook, <em>Comments on Generalized Hamiltonian Dynamics</em>, <em>Physical Review D</em> <strong>8</strong>, 2740–2743 (1973). DOI <a href="https://doi.org/10.1103/PhysRevD.8.2740">10.1103/PhysRevD.8.2740</a>. Publication-trail entry; original technical proof not inspected. No theorem in this chapter depends on it.</li>
+<li id="ref-bayen">F. Bayen and M. Flato, <em>Remarks concerning Nambu's generalized mechanics</em>, <em>Physical Review D</em> <strong>11</strong>, 3049–3053 (1975), received 14 November 1974, published 15 May 1975. DOI <a href="https://doi.org/10.1103/PhysRevD.11.3049">10.1103/PhysRevD.11.3049</a>. Publisher metadata and abstract inspected for the Hamiltonian embedding program; original full text not inspected.</li>
+<li id="ref-mukunda">N. Mukunda and E. C. G. Sudarshan, <em>Relation between Nambu and Hamiltonian mechanics</em>, <em>Physical Review D</em> <strong>13</strong>, 2846–2850 (1976), published 15 May 1976. DOI <a href="https://doi.org/10.1103/PhysRevD.13.2846">10.1103/PhysRevD.13.2846</a>. Publisher metadata and abstract inspected for its four-dimensional canonical embedding claim; full original argument not inspected or used as a prerequisite.</li>
+</ol>
+<p class="source-note">New quantitative illustrations are generated from the equations, with no historical document reproduced in the reader. <a href="../code/ch37_checks.py">Executable checks and figure generator</a>; <a href="../research/ch37-checks.json">actual symbolic and numerical output</a>; <a href="../research/ch37-ledgers.md">result, source, notation, figure and remaining-work records</a>. Source-page images are retained for review; public accessibility alone is not a claim of permission for a reader facsimile.</p>
+<p class="footer">Return to the <a href="../index.html">book index</a>. The classical and quantum algebraic questions here can be studied independently of the later relativistic particle chapters.</p>
+<script>
+const solutionStates=new Map();
+window.addEventListener('beforeprint',()=>{document.querySelectorAll('.problem details').forEach(d=>{solutionStates.set(d,d.open);d.open=true;});});
+window.addEventListener('afterprint',()=>{for(const[d,open]of solutionStates)d.open=open;solutionStates.clear();});
+</script>
+
+<!-- CHAPTER-NAV:bottom:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, end"><a rel="prev" href="ch36.html">Previous · Chapter 36: Yang’s integrable systems and the Yang–Baxter structure</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-next" rel="next" href="ch38.html">Next · Chapter 38: Pauli&#x27;s neutrino and Fermi&#x27;s theory of beta decay</a></nav>
+<!-- CHAPTER-NAV:bottom:END -->
+</main></body></html>
+
+
+
+

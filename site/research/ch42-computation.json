@@ -1,0 +1,117 @@
+{
+  "author_checks_only": true,
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.2.6",
+    "scipy": "1.16.0",
+    "sympy": "1.14.0",
+    "matplotlib": "3.9.3"
+  },
+  "checks": {
+    "bessel_recurrence": "exact coefficients0..7; cone Q0=k/2 and Qprime0=-k^3/16",
+    "frames_polarizations_max_abs_residual": 2.842170943040401e-14,
+    "source_surface": [
+      {
+        "kappa": 0.0,
+        "retarded": true,
+        "five_terms": [
+          -0.10437656140692296,
+          0.0,
+          1.0183077466781538,
+          -0.0,
+          -0.0
+        ],
+        "abs_residual": 2.6645352591003757e-15,
+        "mesh_change": 3.372302437298913e-15
+      },
+      {
+        "kappa": 0.0,
+        "retarded": false,
+        "five_terms": [
+          -1.2336349299614313,
+          0.0,
+          2.1475661152326637,
+          -0.0,
+          -0.0
+        ],
+        "abs_residual": 4.218847493575595e-15,
+        "mesh_change": 4.6629367034256575e-15
+      },
+      {
+        "kappa": 0.2,
+        "retarded": true,
+        "five_terms": [
+          -0.09039465679755197,
+          -0.004864804942558039,
+          1.0183077466781538,
+          -0.008031996296214362,
+          -0.001085103370598747
+        ],
+        "abs_residual": 2.55351295663786e-15,
+        "mesh_change": 3.316791286067655e-15
+      },
+      {
+        "kappa": 0.2,
+        "retarded": false,
+        "five_terms": [
+          -1.2057267344015392,
+          0.001299488303839589,
+          2.1475661152326637,
+          -0.024315777257375954,
+          -0.004891906606355205
+        ],
+        "abs_residual": 4.773959005888173e-15,
+        "mesh_change": 4.884981308350689e-15
+      },
+      {
+        "kappa": 1.4,
+        "retarded": true,
+        "five_terms": [
+          0.5807367644522551,
+          -0.33235574891438535,
+          1.0183077466781538,
+          -0.3935678185145036,
+          0.040810241569692804
+        ],
+        "abs_residual": 1.5432100042289676e-14,
+        "mesh_change": 2.55351295663786e-14
+      },
+      {
+        "kappa": 1.4,
+        "retarded": false,
+        "five_terms": [
+          0.13386665247327448,
+          -0.3538118419020585,
+          2.1475661152326637,
+          -1.1914730856114215,
+          0.17778334507877852
+        ],
+        "abs_residual": 8.548717289613705e-15,
+        "mesh_change": 1.5709655798445965e-14
+      }
+    ],
+    "radial_origin_limit": 7.376360633415402e-11
+  },
+  "figures": [
+    {
+      "file": "figures/ch42-radial.svg",
+      "sha256": "b5ac3b79a389612c9d60cc6af8317b8e71b52279313b71c68a3d9575cadad406",
+      "equation": "42.62",
+      "empirical_data": false
+    },
+    {
+      "file": "figures/ch42-correlation.svg",
+      "sha256": "23c85e0a3a42018dbd13ef6acd0ac20c06635d2c2d1c89bad8e4c70a1ae87f04",
+      "equation": "42.21",
+      "empirical_data": false
+    },
+    {
+      "file": "figures/ch42-longitudinal.svg",
+      "sha256": "59d28525ae1178700e75b9c4d1b39e89486829fe6bdeec8856ce373a9443e766",
+      "equation": "42.17 explicit polarizations",
+      "empirical_data": false
+    }
+  ],
+  "code_sha256": "40e32310998e216bfee8284f25a4eea8f63fc81906968b49153e857343560291",
+  "data_sha256": "4bee999d23dc6fe26bf8e5ac5e4e535d3c3ab92a2b0aed1b57d8372b6224bca9"
+}

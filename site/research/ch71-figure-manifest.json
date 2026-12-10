@@ -1,0 +1,31 @@
+{
+  "chapter": "C71",
+  "figure_id": "Figure 71.1",
+  "title": "One-family SU(4) index by weak doublet",
+  "file": "figures/ch71-fermion-charges.svg",
+  "sha256_svg": "d5be6518e195a6f0f9960d198b50de6b6250a0eef857757416551307f9a5fc20",
+  "data_file": "research/ch71-fermion-charges.csv",
+  "sha256_data": "de77b6b6f106ff3706b8bde16bb553121d7d6f9a02aae666a141318b2ce3e225",
+  "generator": "code/ch71-fermion-charges.py",
+  "sha256_generator": "70ea304fd469902f7e4e0f37bbfba91c7386649cbbf037816969cbd61651e059",
+  "computed_input": "One declared family, exact rational T3L/T3R and B-L eigenvalues; no empirical dataset.",
+  "dimensions_css_px": {
+    "width": 1080,
+    "viewBox": "0 0 1080 630"
+  },
+  "axes_and_units": "No numerical axes. Each cell identifies one Weyl component and dimensionless electric charge Q/e; B-L is printed for the fundamental columns.",
+  "caption_claim": "Two weak-doublet panels, one for each chirality; exact rational charge values derived from Eq. (71.7).",
+  "assertions": {
+    "all_16_component_charges_exact": true,
+    "up_quark_charge": "2/3",
+    "down_quark_charge": "-1/3",
+    "neutrino_charge": "0",
+    "charged_lepton_charge": "-1",
+    "right_charges_match_left": true
+  },
+  "render_checks": {
+    "desktop_1440": "image loaded; figure responsive to available column width",
+    "mobile_390": "image loaded inside keyboard-focusable horizontal scroller",
+    "print_A4": "both chirality panels visible in inspected contact sheet"
+  }
+}

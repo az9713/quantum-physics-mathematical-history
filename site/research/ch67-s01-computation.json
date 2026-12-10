@@ -1,0 +1,16 @@
+{
+  "artifact": "C67-S01 exact arithmetic and lift checks",
+  "html_sha256": "099ef23a818e119e4ef15a758b8ac511700bcc553b9259f03a04990e50456f25",
+  "checks": {
+    "transport_E_squared": "1/2",
+    "transport_D_squared_E": "1/6",
+    "transport_Omega_squared": "1/12",
+    "su3_right_inverse_at_e3": "passed exact symbolic checks: L(w)e3=w, L†=-L, tr(L)=0",
+    "gamma_color_factor_g2_epsilon_FF": "1/4",
+    "epsilon_to_dual_F_factor": "1/2",
+    "local_kernel_anomaly_coefficient": "+g_s^2/(32*pi^2), rational factor 1/32",
+    "normalized_SU2_period": "1",
+    "radial_gaussian_integral": "1/2"
+  },
+  "method": "SymPy exact symbolic/rational arithmetic; no floating-point approximations."
+}

@@ -1,0 +1,36 @@
+{
+  "artifact": "bridges/b12-double-bubble.html",
+  "html_sha256": "4df78c64c48a399cf7c52e8948e66ca9615c779972d6ecb23e8ce288f59f6df4",
+  "author": "root",
+  "status": "two-model bounded mathematical/source PASS; final presentation and status-only successor independently transferred by Terra; root current mixed-state print/reader passed",
+  "model": "normalized massive Euclidean scalar four-point double-bubble graph, positive mass and common line proper-time cutoff; coupling and symmetry factors suppressed",
+  "proved_claims": [
+    "proper forest enumeration under vertex-disjoint convention",
+    "fixed-parameter forest and overall subtraction identity",
+    "Gaussian integration and exact cutoff domain",
+    "uniform dominated difference limit and finite logarithmic integral",
+    "explicit divergent reference-bubble lower bound",
+    "failure of overall-only subtraction",
+    "small-momentum expansion with remainder bound",
+    "smooth compact-uniform external derivatives",
+    "both fully solved checks"
+  ],
+  "mathematical_baseline": [
+    "Gaussian integral as proved in B04",
+    "absolute Fubini and dominated differentiation",
+    "elementary real calculus"
+  ],
+  "source_boundary": "modern calculation; B12 provides original Hepp/Zimmermann references and access limits; no original transcription claimed",
+  "figure_manifest": "figures/b12-doublebubble-manifest.json",
+  "reader_results": "research/b12-double-bubble-reader-results.json",
+  "scope_exclusions": [
+    "complete physical scattering amplitude",
+    "alternative forest-convention equivalence",
+    "massless subtraction",
+    "gauge/QAP or nonperturbative theory"
+  ],
+  "review_reports": [
+    "reviews/b12-double-bubble-terra-review.md",
+    "reviews/b12-double-bubble-luna.md"
+  ]
+}

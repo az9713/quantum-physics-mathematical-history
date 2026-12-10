@@ -1,0 +1,24 @@
+{
+  "mass": "1",
+  "p": "Matrix([[sqrt(2), 1, 0, 0]])",
+  "r": "Matrix([[sqrt(5), 1, sqrt(3), 0]])",
+  "photon": "Matrix([[sqrt(2) + sqrt(5), 0, 0, sqrt(2) + sqrt(5)]])",
+  "transfer": "Matrix([[0, 2, sqrt(3), -sqrt(5) - sqrt(2)]])",
+  "k_ward": [
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "q_ward": [
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "polarization_sum_difference": "0",
+  "note": "one exact kinematic example; does not replace general algebra",
+  "sympy": "1.14.0",
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0"
+}

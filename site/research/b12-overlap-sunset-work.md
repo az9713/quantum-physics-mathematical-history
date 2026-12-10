@@ -1,0 +1,9 @@
+# Overlapping sunset forest: finite algebra and remaining estimates
+
+Consider the massive Euclidean scalar two-loop sunset with three parallel internal edges connecting the two external vertices. Its scalar integrand can be routed as `I(k,q;p)=1/[D(k)D(q)D(p−k−q)]`, `D(v)=v²+m²`, m>0; strip coupling and symmetry factors. It has overall degree `D_G=8−2·3=2`. The three pairs of internal edges γ12, γ13, γ23 are one-loop two-propagator subgraphs with degree zero. Any two share one edge and both vertices, and neither contains the other: they overlap. Hence no forest contains two of them.
+
+At a finite common regulator, define `t_γ^0` as zeroth Taylor subtraction in the external momentum of the chosen two-edge subgraph, after a declared momentum routing, and `t_G^2` as total Taylor subtraction in p through degree two. Subgraph operations act before the containing graph's operation. The compatible forests, including the optional overall graph, are `∅`, the three single γ's, `{G}`, and the three `{γ,G}`. Thus the finite formal forest sum is
+
+`R I = (1−t_G^2) [ I − t_γ12^0 I − t_γ13^0 I − t_γ23^0 I ]`.
+
+This equality is only finite algebra; do not commute nested Taylor operators without proving they commute under the actual routing. For one chosen subgraph, its subtraction has a local constant in the subgraph external momentum but remains inserted in the complementary graph, so it cannot be discarded merely because it is local. A complete proof must establish absolute or distributional regulator removal for the *sum*, uniform bounds for all three overlapping subloop sectors, Taylor-remainder control of the overall scale, and compatibility of these estimates with momentum routing. These sector estimates are not supplied by the eight-term count. The B12 reviewed bridge does not claim them, and QAP/BRST locality would remain additional even after proving this scalar example.

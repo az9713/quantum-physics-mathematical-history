@@ -1,0 +1,32 @@
+[
+  {
+    "id": "fermi1934de",
+    "url": "https://www.nssp.uni-saarland.de/lehre/Vorlesung/Kernphysik_SS19/History/Papers/Fermi_1.pdf",
+    "status": 200,
+    "bytes": 967271,
+    "sha256": "3b292f069042ad26b2b3329a84e70ba60831280f85e02870b46c84e2d63c75f7",
+    "pages": 17,
+    "path": "sources\\primary\\ch38_fermi1934de.pdf"
+  },
+  {
+    "id": "fermi1934it",
+    "url": "https://ipparco.roma1.infn.it/pagine/deposito/archivio/fermi/FB.pdf",
+    "error": "HTTPSConnectionPool(host='ipparco.roma1.infn.it', port=443): Max retries exceeded with url: /pagine/deposito/archivio/fermi/FB.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))"
+  },
+  {
+    "id": "fermi1933",
+    "url": "https://neutrino-history.in2p3.fr/wp-content/uploads/2023/03/1933_Fermi_Tentativo-di-una-teoria-dellemissione-dei-raggi-beta.pdf",
+    "status": 200,
+    "bytes": 811708,
+    "sha256": "1c5b18aed7a1ab903a17774a7fbbd65b95868cb0d50761c1d72e460748e0031b",
+    "pages": 19,
+    "path": "sources\\primary\\ch38_fermi1933.pdf"
+  },
+  {
+    "id": "pauli1930",
+    "url": "https://cds.cern.ch/record/83282/files/meitner_0393.pdf",
+    "status": 200,
+    "bytes": 7141,
+    "scope": "Not acquired; no original reading claimed"
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "manuscript": "book/chapters/ch11-s02.html",
+  "sha256_at_checkpoint": "9dd33209c7d279e7d1a4f1c4c0261b40aef7dd685027dc2d70dff24db016f5c7",
+  "state": "draft; NOT FROZEN; no independent review",
+  "claims": [
+    {
+      "id": "C11S02-classical",
+      "category": "conditional modern reconstruction",
+      "status": "draft; independent math review pending",
+      "source": "KH 1925 pp687-689 eq7-18",
+      "limits": "finite Fourier polynomials, action-angle torus, retarded complex frequency; full complex Fourier coefficient crosswalk pending"
+    },
+    {
+      "id": "C11S02-historical",
+      "category": "historical physical correspondence",
+      "status": "partially reconstructed; material work remains",
+      "source": "KH 1925 pp690-708 eq27-50",
+      "limits": "Both signed-output branches have conditional per-triplet complex crosswalk; global phases, original field and degenerate normalization remain open"
+    },
+    {
+      "id": "C11S02-sums",
+      "category": "historical argument and modern conditional theorem",
+      "status": "draft; independent math and history pending",
+      "source": "Thomas p627; Kuhn pp408-412; Reiche–Thomas pp510-525",
+      "limits": "continuum and operator domains; 1925 extrapolation assumptions"
+    },
+    {
+      "id": "C11S02-life",
+      "category": "historical approximation / exact selected model",
+      "status": "draft",
+      "source": "KH 1925 pp704-706 eq45-50",
+      "limits": "exponential lifetime and real phases; no microscopic decay model"
+    },
+    {
+      "id": "C11S02-dirac",
+      "category": "open source obligation",
+      "status": "not completed",
+      "source": "Dirac 1927 dispersion A114 710-728",
+      "limits": "full original unavailable"
+    }
+  ],
+  "figure_results": "book/research/ch11-s02-figure-results.json",
+  "remaining": [
+    "full complex and negative-frequency original term/case comparison",
+    "check original source eqs 40-44 and 49-50 algebra",
+    "continuum and spectral limit strength sum",
+    "independent mathematics and history reviews",
+    "browser 1440/390 and print",
+    "complete ledgers and author freeze"
+  ]
+}

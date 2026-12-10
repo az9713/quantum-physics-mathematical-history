@@ -1,0 +1,55 @@
+{
+  "scope": "root static and symbolic checks; no blocked chapter was rendered",
+  "chapters": [
+    {
+      "chapter": 43,
+      "sha256": "19a09dd46bfe88f970c2e877272a09fa29af078f811df1d576fde06cbdf200ee",
+      "static_local_links_and_ids": "PASS",
+      "rendered_this_pass": false,
+      "chapter_complete": false
+    },
+    {
+      "chapter": 44,
+      "sha256": "c939c2d4cba7c0c91a0ff669bc4099b4a0274b9b1e166211c163be3b7bab7167",
+      "static_local_links_and_ids": "PASS",
+      "rendered_this_pass": false,
+      "chapter_complete": false
+    },
+    {
+      "chapter": 46,
+      "sha256": "2cc0061e9482ddf37e12c9f6ebd0769151c8539ac3b8f77955fcf1f07cc3f0de",
+      "static_local_links_and_ids": "PASS",
+      "rendered_this_pass": false,
+      "chapter_complete": false
+    },
+    {
+      "chapter": 55,
+      "sha256": "143781cd6c9308a0e5751f2916461c72ab81a48ec047f7fc6446f50e28312508",
+      "static_local_links_and_ids": "PASS",
+      "rendered_this_pass": false,
+      "chapter_complete": false
+    },
+    {
+      "chapter": 60,
+      "sha256": "cac364cf4422df5788e01580e091506a793dae1adc2c1e3f41d4e01f8d07c2f4",
+      "static_local_links_and_ids": "PASS",
+      "rendered_this_pass": false,
+      "chapter_complete": false
+    },
+    {
+      "chapter": 61,
+      "sha256": "25d722baecab8a60c0464d547a01082c7aebfa8e4b04b256c34b9bf1722e7787",
+      "static_local_links_and_ids": "PASS",
+      "rendered_this_pass": true,
+      "chapter_complete": false
+    }
+  ],
+  "extra_symbolic_checks": [
+    "mass-pole invariance",
+    "matrix congruence determinant",
+    "regulated Eq58 value",
+    "modern Yukawa charges"
+  ],
+  "result": "PASS",
+  "independent_model_review": false
+}

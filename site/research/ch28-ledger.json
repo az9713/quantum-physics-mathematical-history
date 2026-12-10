@@ -1,0 +1,549 @@
+{
+  "chapter": 28,
+  "sha256": "3ec74257c5037991ff1baaca46bc06b02fd6fc9302844a0f729578400c54849f",
+  "review": "Author checks only. Independent history and mathematics reviews separate.",
+  "sources": {
+    "h1": {
+      "citation": "H1. W. Heisenberg, Mehrkörperproblem und Resonanz in der Quantenmechanik , Zeitschrift für Physik 38 , 411–426 (1926). Paper · Contents V · Publisher record . Received 11 June, issues 6–7 closed 10 August. The digital June label is an unsafe proxy for distribution. The lower part of p. 411 is obscured by an unrelated correction slip in the copy used. Sections 28.1–28.3 supply the resonance calculation behind the Chapter 22 source note . His symmetric and antisymmetric combinations act on the labels supplied to the calculation. The full spin-space postulate is separate.",
+      "master_url": "https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1926_38",
+      "local": "sources\\primary\\ch28_paper38.pdf",
+      "sha256": "40226681c97d17afa87c3347cc3d3da62e7614e170850ae23f53e0ecb7d24dd1",
+      "read": "411–426, lower 411 obscured by unrelated correction slip",
+      "contents": "V",
+      "master": {
+        "path": "sources\\primary\\ch17_zphys38_volume.pdf",
+        "sha256": "45a388ac5eaf0d8278d287308d9d081c65788524a843b6386d01bc3b05be6f6c",
+        "offset": 8,
+        "pages": [
+          411,
+          426
+        ],
+        "pdfcontents": [
+          5
+        ]
+      }
+    },
+    "he": {
+      "citation": "He. W. Heisenberg, Über die Spektra von Atomsystemen mit zwei Elektronen , 39 , 499–518 (1926). Paper · Contents V–VI . Received 24 July, issues 7–8 closed 26 October. Pages 499–508, especially (1)–(6), (9)–(13), (17)–(21) and Tables 1 and 3, support the selected screened-orbital calculation. His \\(k\\) is orbital angular momentum and \\(Rh\\) is one Rydberg of energy. No general reproduction of the spectroscopy or spin fine structure is claimed.",
+      "master_url": "https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1926_39",
+      "local": "sources\\primary\\ch28_paper39.pdf",
+      "sha256": "570c19e0d02e071355df201ee29a0a6a7da8cac4471d8b893c3477a8dc616bef",
+      "read": "499–508",
+      "contents": "V–VI",
+      "master": {
+        "path": "sources\\primary\\ch28_zphys39_volume.pdf",
+        "sha256": "22461a259bd80383578e026d0e77a176c2d4cbb7c02794236a5db261de2aefb6",
+        "offset": 8,
+        "pages": [
+          499,
+          518
+        ],
+        "pdfcontents": [
+          5,
+          6
+        ]
+      }
+    },
+    "wigner": {
+      "citation": "W. E. Wigner, Über nicht kombinierende Terme in der neueren Quantentheorie , 40 , 492–500 , and second part 883–892. Contents VI and VIII . Received 12 and 26 November 1926, respectively. Issue 7 closed 20 December 1926 and issues 11–12 closed 18 January 1927. The calculation uses selected pages 492, 497 and 500 of the first part. The second is identified from the contents only.",
+      "master_url": "https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1927_40",
+      "local": "sources\\primary\\ch17_zphys40_volume.pdf",
+      "sha256": "882c43a1e0329573cdde867273c392ad72e1784e0bce0fef211091733577f9c1",
+      "read": "492,497,500 and contents for II only",
+      "contents": "VI, VIII",
+      "master": null
+    },
+    "h2": {
+      "citation": "H2. W. Heisenberg, Mehrkörperprobleme und Resonanz in der Quantenmechanik. II. , 41 , 239–267 (1927). Paper · Contents IV . Received 22 December 1926, issues 4–5 closed 14 February 1927. Pages 239–249 distinguish the correspondence credits and Wigner note. Pages 250–261 treat spin and addition, pp. 261–267 molecular symmetry. See §28.6 for sign and multiplicity checks. References to correspondence are the author’s printed reports, with no claim of access to the letters.",
+      "master_url": "https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1927_41",
+      "local": "sources\\primary\\ch28_paper41.pdf",
+      "sha256": "9877b1f99331da15316d6f8254e6079fd92c60f0074aa4eec579dda74953d048",
+      "read": "239–267",
+      "contents": "IV",
+      "master": {
+        "path": "sources\\primary\\ch28_zphys41_volume.pdf",
+        "sha256": "46acb140cfa2f1e1b2efcd57d74ce84e86ceef8a4ffb28069c225c8f963aff62",
+        "offset": 14,
+        "pages": [
+          239,
+          267
+        ],
+        "pdfcontents": [
+          8
+        ]
+      }
+    },
+    "hl": {
+      "citation": "HL. W. Heitler and F. London, Wechselwirkung neutraler Atome und homöopolare Bindung nach der Quantenmechanik , 44 , 455–472 (1927). Paper · Contents V . Received 30 June, issues 6–7 closed 16 August. The prolate-coordinate evaluation in §28.5 is a separate calculation of the trial integrals, not an attribution of that procedure to these authors.",
+      "master_url": "https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1927_44",
+      "local": "sources\\primary\\ch28_paper44.pdf",
+      "sha256": "ad4575e413da92ef24506340c0b82d107c4f95ce5e945bf81ee907db0b113428",
+      "read": "455–472",
+      "contents": "V",
+      "master": {
+        "path": "sources\\primary\\ch17_zphys44_volume.pdf",
+        "sha256": "09e23b532b1063bb7633e678b4afe8a1b92f77f54605d11622b0c5263f864ce5",
+        "offset": 16,
+        "pages": [
+          455,
+          472
+        ],
+        "pdfcontents": [
+          13
+        ]
+      }
+    },
+    "hferro": {
+      "citation": "HF. W. Heisenberg, Zur Theorie des Ferromagnetismus , 49 , 619–636 (1928). Paper · Contents VI . Received 20 May, issues 9–10 closed 16 July. The closing address is the Institute for Theoretical Physics of the University of Leipzig. Pages 619–623 define the physical problem and approximation, pp. 624–627 the characters and moments, pp. 628–633 the statistical closure, pp. 633–636 the scale and sign. His \\(2n,s,m,z,J_0\\) retain their meanings in §28.10. In a footnote to (13) on p. 626 Heisenberg reports that printing errors distorted the values of \\(f_\\sigma\\) and \\(\\chi_\\sigma^{(12)}\\) in Heitler III, equation (32). This is Heisenberg's notice. The Heitler printing has not been independently collated here. Equation (28.37) obtains both traces by counting spin words. His \\(S\\) for a statistical sum is unrelated to the overlap notation of HL.",
+      "master_url": "https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1928_49",
+      "local": "sources\\primary\\ch28_paper49.pdf",
+      "sha256": "56b90f5d244c63dda0e02a6ac83c2101c616224df3507a7099adca5b6f24af93",
+      "read": "619–636, p624 faint, p623 and 626 enlarged",
+      "contents": "VI",
+      "master": {
+        "path": "sources\\primary\\ch28_zphys49_volume.pdf",
+        "sha256": "d157fab5a3499b086a2b58122c87bbbcd796dc5aa8060b97694286414678467b",
+        "offset": 8,
+        "pages": [
+          619,
+          636
+        ],
+        "pdfcontents": [
+          5,
+          6
+        ]
+      }
+    },
+    "bloch": {
+      "citation": "Bloch. F. Bloch, Zur Theorie des Ferromagnetismus , Zeitschrift für Physik 61 , 206–219 (1930). Paper · Volume, contents III–IV . Signed at Utrecht on 28 January, received 1 February, issues 3–4 closed 29 March. At p. 219 he thanks Kramers for his welcome and interest and the Lorentz fund for the opportunity to work in Holland. The reconstruction uses pp. 206–213 and the stated limits on pp. 218–219.",
+      "master_url": "https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1930_61",
+      "local": "sources\\primary\\ch28_paper61.pdf",
+      "sha256": "3629dc2e19641fbce96876bd4a677e8c7cb46701cdc810f9dbc569abd66fecec",
+      "read": "206–213 and 218–219",
+      "contents": "III–IV",
+      "master": {
+        "path": "reviews/history-review-28-z61.pdf",
+        "sha256": "db0b42409c9cb19f8f1c7b8176a26cef0b822e8672a64178457ffb9b8cc6dd91",
+        "offset": 8,
+        "pdfcontents": [
+          3,
+          4
+        ]
+      }
+    },
+    "hub": {
+      "citation": "Hu. J. Hubbard, Electron correlations in narrow energy bands , Proceedings of the Royal Society A 276 , 238–257 (1963). Publisher · Consulted scan . Received 23 April, communicated by B. H. Flowers. Pages 238–245, especially (10) on p. 243, supply the localized model and the scope of the truncation. Our \\(U\\) is his \\(I\\). The two-site spectrum and error estimates are derived here.",
+      "master_url": "https://www.huy.dev/Hubbard-ProcRSocA-1963.pdf",
+      "local": "sources\\primary\\ch28_hubbard.pdf",
+      "sha256": "386fe23c9a957107e6469a480a02b6ef171d8be9e1f0286b0a0edb593abb636b",
+      "read": "238–245"
+    }
+  },
+  "rights": "Public scan access does not establish redistribution rights. Local research copies only. No facsimiles embedded.",
+  "equations": {
+    "28.1": {
+      "section": "resonance",
+      "origin": "H1 1–5",
+      "status": "exact oscillator, |lambda| < omega², spectral domain and probe parity"
+    },
+    "28.2": {
+      "section": "resonance",
+      "origin": "H1 1–5",
+      "status": "exact oscillator, |lambda| < omega², spectral domain and probe parity"
+    },
+    "28.3": {
+      "section": "secular",
+      "origin": "H1 6–17",
+      "status": "finite time average, isolated cluster bound for v < delta/2, exact two-state dynamics only"
+    },
+    "28.4": {
+      "section": "secular",
+      "origin": "H1 6–17",
+      "status": "finite time average, isolated cluster bound for v < delta/2, exact two-state dynamics only"
+    },
+    "28.5": {
+      "section": "secular",
+      "origin": "H1 6–17",
+      "status": "finite time average, isolated cluster bound for v < delta/2, exact two-state dynamics only"
+    },
+    "28.6": {
+      "section": "secular",
+      "origin": "H1 6–17",
+      "status": "finite time average, isolated cluster bound for v < delta/2, exact two-state dynamics only"
+    },
+    "28.7": {
+      "section": "permutation",
+      "origin": "H1 18–21",
+      "status": "orthogonal assignment compression, alternating sector and basis-independent exclusion converse"
+    },
+    "28.8": {
+      "section": "permutation",
+      "origin": "H1 18–21",
+      "status": "orthogonal assignment compression, alternating sector and basis-independent exclusion converse"
+    },
+    "28.9": {
+      "section": "spin",
+      "origin": "C19 and C22",
+      "status": "postulated antisymmetry, exact normalized products, spin swap and restricted Rayleigh energies"
+    },
+    "28.10": {
+      "section": "spin",
+      "origin": "C19 and C22",
+      "status": "postulated antisymmetry, exact normalized products, spin swap and restricted Rayleigh energies"
+    },
+    "28.11": {
+      "section": "spin",
+      "origin": "C19 and C22",
+      "status": "postulated antisymmetry, exact normalized products, spin swap and restricted Rayleigh energies"
+    },
+    "28.12": {
+      "section": "direct",
+      "origin": "He 4, 6, 9, 17–21",
+      "status": "fixed orbitals, repulsive positivity, screened example approximate orbitals"
+    },
+    "28.13": {
+      "section": "direct",
+      "origin": "He 4, 6, 9, 17–21",
+      "status": "fixed orbitals, repulsive positivity, screened example approximate orbitals"
+    },
+    "28.14": {
+      "section": "hydrogen",
+      "origin": "HL 455–463",
+      "status": "trial compression, exact overlap and Coulomb integrals in atomic units"
+    },
+    "28.15": {
+      "section": "hydrogen",
+      "origin": "HL 455–463",
+      "status": "trial compression, exact overlap and Coulomb integrals in atomic units"
+    },
+    "28.16": {
+      "section": "hydrogen",
+      "origin": "HL 455–463",
+      "status": "trial compression, exact overlap and Coulomb integrals in atomic units"
+    },
+    "28.17": {
+      "section": "hydrogen",
+      "origin": "HL 455–463",
+      "status": "trial compression, exact overlap and Coulomb integrals in atomic units"
+    },
+    "28.18": {
+      "section": "two-center-integral",
+      "origin": "new derivation for HL trial functions",
+      "status": "Poisson Green function, bounded decay, exact reduction and numerical values only"
+    },
+    "28.19": {
+      "section": "two-center-integral",
+      "origin": "new derivation for HL trial functions",
+      "status": "Poisson Green function, bounded decay, exact reduction and numerical values only"
+    },
+    "28.20": {
+      "section": "cycles",
+      "origin": "H2 1–23, Wigner I 497",
+      "status": "cyclic orbit Fourier sectors and repeated labels, finite spectral resolution"
+    },
+    "28.21": {
+      "section": "cycles",
+      "origin": "H2 1–23, Wigner I 497",
+      "status": "cyclic orbit Fourier sectors and repeated labels, finite spectral resolution"
+    },
+    "28.22": {
+      "section": "cycles",
+      "origin": "H2 1–23, Wigner I 497",
+      "status": "cyclic orbit Fourier sectors and repeated labels, finite spectral resolution"
+    },
+    "28.23": {
+      "section": "physical",
+      "origin": "H2 24–33",
+      "status": "normalized determinant and exact single-occupancy compression"
+    },
+    "28.24": {
+      "section": "addition",
+      "origin": "H2 34–38",
+      "status": "orthogonal insertion, corrected cyclic sign and conditional rotor selection"
+    },
+    "28.25": {
+      "section": "dimer",
+      "origin": "Hu 10 and modern specialization",
+      "status": "finite model with U>0, isolated dressed sector and norm bounds"
+    },
+    "28.26": {
+      "section": "dimer",
+      "origin": "Hu 10 and modern specialization",
+      "status": "finite model with U>0, isolated dressed sector and norm bounds"
+    },
+    "28.27": {
+      "section": "dimer",
+      "origin": "Hu 10 and modern specialization",
+      "status": "finite model with U>0, isolated dressed sector and norm bounds"
+    },
+    "28.28": {
+      "section": "dimer",
+      "origin": "Hu 10 and modern specialization",
+      "status": "finite model with U>0, isolated dressed sector and norm bounds"
+    },
+    "28.29": {
+      "section": "graph",
+      "origin": "H2 30–31 and modern graph proof",
+      "status": "spin half, finite graph, exact ladder count and positive-weight connected ferro theorem"
+    },
+    "28.30": {
+      "section": "graph",
+      "origin": "H2 30–31 and modern graph proof",
+      "status": "spin half, finite graph, exact ladder count and positive-weight connected ferro theorem"
+    },
+    "28.31": {
+      "section": "graph",
+      "origin": "H2 30–31 and modern graph proof",
+      "status": "spin half, finite graph, exact ladder count and positive-weight connected ferro theorem"
+    },
+    "28.32": {
+      "section": "graph",
+      "origin": "H2 30–31 and modern graph proof",
+      "status": "spin half, finite graph, exact ladder count and positive-weight connected ferro theorem"
+    },
+    "28.33": {
+      "section": "graph",
+      "origin": "H2 30–31 and modern graph proof",
+      "status": "spin half, finite graph, exact ladder count and positive-weight connected ferro theorem"
+    },
+    "28.34": {
+      "section": "magnon",
+      "origin": "Bloch 5–8, 10, 12, 14",
+      "status": "one flip only, periodic grid L>=3, Taylor bound, no free many-wave claim"
+    },
+    "28.35": {
+      "section": "magnon",
+      "origin": "Bloch 5–8, 10, 12, 14",
+      "status": "one flip only, periodic grid L>=3, Taylor bound, no free many-wave claim"
+    },
+    "28.36": {
+      "section": "historical",
+      "origin": "HF 1–13",
+      "status": "model and exact character traces, simple regular graphs N=2n>=4"
+    },
+    "28.37": {
+      "section": "historical",
+      "origin": "HF 1–13",
+      "status": "model and exact character traces, simple regular graphs N=2n>=4"
+    },
+    "28.38": {
+      "section": "historical",
+      "origin": "HF 1–13",
+      "status": "model and exact character traces, simple regular graphs N=2n>=4"
+    },
+    "28.39": {
+      "section": "historical",
+      "origin": "HF 1–13",
+      "status": "model and exact character traces, simple regular graphs N=2n>=4"
+    },
+    "28.40": {
+      "section": "historical",
+      "origin": "HF 14–17",
+      "status": "uniform fixed-degree asymptotics of exact moments"
+    },
+    "28.41": {
+      "section": "historical",
+      "origin": "HF 18–19",
+      "status": "finite trace before replacing spectral measure"
+    },
+    "28.42": {
+      "section": "historical",
+      "origin": "HF 19–24",
+      "status": "uncontrolled Gaussian substitution, then exact surrogate limit and conditional unique peak"
+    },
+    "28.43": {
+      "section": "historical",
+      "origin": "HF 19–24",
+      "status": "uncontrolled Gaussian substitution, then exact surrogate limit and conditional unique peak"
+    },
+    "28.44": {
+      "section": "historical",
+      "origin": "HF 19–24",
+      "status": "uncontrolled Gaussian substitution, then exact surrogate limit and conditional unique peak"
+    },
+    "28.45": {
+      "section": "historical",
+      "origin": "HF 19–24",
+      "status": "uncontrolled Gaussian substitution, then exact surrogate limit and conditional unique peak"
+    },
+    "28.46": {
+      "section": "historical",
+      "origin": "HF 25–27 and p631",
+      "status": "local tangent, analytic small branch and z=7 inequality only for printed equation"
+    },
+    "28.47": {
+      "section": "historical",
+      "origin": "HF 25–27 and p631",
+      "status": "local tangent, analytic small branch and z=7 inequality only for printed equation"
+    },
+    "28.48": {
+      "section": "historical",
+      "origin": "HF 25–27 and p631",
+      "status": "local tangent, analytic small branch and z=7 inequality only for printed equation"
+    },
+    "28.49": {
+      "section": "historical",
+      "origin": "HF 634–636",
+      "status": "exact ratios in heuristic axial profile, no material sign theorem"
+    },
+    "28.50": {
+      "section": "limits",
+      "origin": "independent complete graph comparison",
+      "status": "exact infinite-range thermodynamic limit along even sizes only"
+    },
+    "28.51": {
+      "section": "limits",
+      "origin": "independent complete graph comparison",
+      "status": "exact infinite-range thermodynamic limit along even sizes only"
+    }
+  },
+  "notation": {
+    "energy": "hbar omega or energy units. Hartree and Bohr radius in atomic examples. Ry=half Hartree.",
+    "P": "particle slot, spatial or spin swap according to suffix. T swaps orbital names.",
+    "sigma": "orbital amplitude overlap, HL S=|sigma|². Bold sigma Pauli matrices.",
+    "K": "Coulomb exchange, distinct from crossed residual X.",
+    "s_i": "S_i/hbar dimensionless. M=sum, s,m quantum numbers.",
+    "J": "bond once, positive AF. Direct -2K if orthogonal. Jhop=Etriplet-Esinglet. HF -2J0, Bloch F=2J1.",
+    "u": "1/(kBT) in thermal sections. h field energy, alpha=uh. HF beta=b=uzJ0.",
+    "n": "half N in historical and complete graph sections. z degree. L period in 28.9, number of edges in 28.10."
+  },
+  "figures": [
+    {
+      "path": "figures\\ch28-dimer.svg",
+      "sha256": "c326de4d82e8fb518dde5b5b62f67803e9eea9a23c4c07bbe4f753964fed8771",
+      "equations": "28.26,28.28",
+      "domain": "401 samples 0<=|t|/U<=0.5, dimensionless",
+      "code": "code/ch28_compute.py",
+      "test": {
+        "dimer exact": {
+          "n": 401,
+          "max_coordinate_error": 1.910408276017961e-09
+        },
+        "dimer quadratic": {
+          "n": 401,
+          "max_coordinate_error": 1.9141856433257942e-09
+        },
+        "dimer charge": {
+          "n": 401,
+          "max_coordinate_error": 1.902774549034092e-09
+        }
+      },
+      "visual": "research/ch28-actual-0.png",
+      "inspection": "PNG and actual browser SVG viewed, axes, legends, endpoints and marker count checked."
+    },
+    {
+      "path": "figures\\ch28-magnon.svg",
+      "sha256": "ad4f2288f23b0e9eb978e881413ec860f397280fa07dccd435c69dcbfa6a8ae8",
+      "equations": "28.35",
+      "domain": "513 samples -pi<=ka<=pi, 16 exact momenta, dimensionless energy/F",
+      "code": "code/ch28_compute.py",
+      "test": {
+        "magnon exact": {
+          "n": 513,
+          "max_coordinate_error": 9.561482716691216e-09
+        },
+        "magnon quadratic": {
+          "n": 513,
+          "max_coordinate_error": 9.567700853807537e-09
+        },
+        "magnon ring": {
+          "n": 16,
+          "max_coordinate_error": 8.45712611052818e-09
+        }
+      },
+      "visual": "research/ch28-actual-1.png",
+      "inspection": "PNG and actual browser SVG viewed, axes, legends, endpoints and marker count checked."
+    }
+  ],
+  "checks": {
+    "tolerance": 2e-11,
+    "dimer spectrum": 8.881784197001252e-16,
+    "dressed eigenvector": 4.440892098500626e-16,
+    "charge weight": 5.551115123125783e-17,
+    "time evolution": 5.900916318210353e-16,
+    "six assignment roots": 3.552713678800501e-15,
+    "secular clusters tested": 20,
+    "ring ground multiplicity": 0,
+    "triangle AF": 1.1102230246251565e-16,
+    "sector mean": 8.881784197001252e-16,
+    "sector variance": 8.43769498715119e-15,
+    "HF13 polynomial identities": 3,
+    "Abel relative": 2.220446049250313e-16,
+    "ring Fourier modes": 1.133107779529596e-15,
+    "helium half splitting Ry": 0.007645866666666667,
+    "hydrogen": [
+      {
+        "R": 1,
+        "overlap": 0.8583853627333655,
+        "K": 0.4366515784553963,
+        "D": 0.09586249229260067,
+        "X": -0.08965230079809755,
+        "singlet": 0.003575599126901783,
+        "triplet": 0.7049115488772806,
+        "quadrature_difference": 1.3744561044859438e-13
+      },
+      {
+        "R": 1.5,
+        "overlap": 0.725173020482397,
+        "K": 0.29683538137928406,
+        "D": -0.010372305909971662,
+        "X": -0.16162053984146296,
+        "singlet": -0.11271745275309644,
+        "triplet": 0.3190055873668724,
+        "quadrature_difference": 2.831068712794149e-15
+      },
+      {
+        "R": 2,
+        "overlap": 0.5864528940253216,
+        "K": 0.18415645713222478,
+        "D": -0.0190787905090981,
+        "X": -0.1200866555195263,
+        "singlet": -0.10355134344985119,
+        "triplet": 0.15395827070280454,
+        "quadrature_difference": 1.4988010832439613e-15
+      }
+    ],
+    "dimer exact": {
+      "n": 401,
+      "max_coordinate_error": 1.910408276017961e-09
+    },
+    "dimer quadratic": {
+      "n": 401,
+      "max_coordinate_error": 1.9141856433257942e-09
+    },
+    "dimer charge": {
+      "n": 401,
+      "max_coordinate_error": 1.902774549034092e-09
+    },
+    "magnon exact": {
+      "n": 513,
+      "max_coordinate_error": 9.561482716691216e-09
+    },
+    "magnon quadratic": {
+      "n": 513,
+      "max_coordinate_error": 9.567700853807537e-09
+    },
+    "magnon ring": {
+      "n": 16,
+      "max_coordinate_error": 8.45712611052818e-09
+    }
+  },
+  "software": {
+    "numpy": "2.2.6",
+    "scipy": "1.16.0",
+    "sympy": "1.14.0",
+    "matplotlib": "3.9.3",
+    "playwright": "1.57.0",
+    "pymupdf": "1.27.1",
+    "beautifulsoup4": "4.14.3",
+    "python": "3.13.5"
+  },
+  "methods": "Double precision, absolute tolerance 2e-11 for matrix tests except normalized Abel error. Symbolic character checks exact. Quadrature crosscheck threshold 2e-10, not interval-certified. SVG reverse coordinate tolerance 1e-7.",
+  "remaining": {
+    "C31": "ligand mechanisms and antiferromagnetic waves, outside the isolated two-site proof",
+    "atomic spectra and molecular follow-up": "He 509–518 and other tables, relativistic splittings, HL multielectron and ionic quantitative predictions, H2 nuclear constitutions and empirical line intensities unresolved here",
+    "history corpus reconciliation": "Wigner II technical proof, Slater parallel result, broader Weiss, Ising and exchange corpus, archival letters and issue delivery dates not claimed",
+    "thermal and many-body follow-up": "Bloch full thermal calculation, short-range lattice critical and low-T theorems, Hubbard many-site correlations, material-specific exchange remain separate",
+    "foundations": "nonrelativistic antisymmetry input. No spin-statistics theorem claimed."
+  }
+}

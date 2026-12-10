@@ -1,0 +1,135 @@
+{
+  "chapter": "C42",
+  "manuscript_sha256": "c9b4675975ae602f83840837c0624548063f9416a84271dab70ed1c88a434549",
+  "created_utc": "2026-12-09T17:49:51.223141+00:00",
+  "status": "author freeze for independent mathematics and history review; no self acceptance",
+  "external_mathematics_review": {
+    "status": "bounded PASS at exact saved hash",
+    "report": "reviews/ch42-mathematics.md",
+    "author_acceptance": false
+  },
+  "external_history_review": {
+    "status": "bounded PASS at exact saved hash",
+    "report": "reviews/ch42-history.md",
+    "author_acceptance": false
+  },
+  "sources": [
+    {
+      "id": "JP1928",
+      "file": "research/ch42-sources/jp1928-original-extract.pdf",
+      "edition": "Original German journal pages in publicIA bound-volume digitization; first-edition physical-copy identity not additionally claimed",
+      "read_pages": "151–152,155–157,159–164,173",
+      "url": "https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1928_47",
+      "doi": "10.1007/BF02055793",
+      "limits": "PartII entire functional representation not independently technically inspected; literal finite-N and p163 variants recorded",
+      "sha256": "aabf47ff49b961ff0840a5c758a618a8d89c6d4580ffcf6e54b8bdda3c5db325"
+    },
+    {
+      "id": "HP1929",
+      "file": "research/ch42-sources/hp1929i-original-extract.pdf",
+      "edition": "Original German journal-page scan",
+      "read_pages": "1,17,20,24–25,30–31; volume contents index8",
+      "url": "https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1929_56",
+      "doi": "10.1007/BF01340129",
+      "limits": "All61 acquired, selected technical controllers read; interacting PartIII not reconstructed as rigorousQED",
+      "sha256": "76fe5c29b7be66fd030b103641c9f674654e284325146e216ad880f734932791"
+    },
+    {
+      "id": "HP1930II",
+      "file": "research/ch42-sources/hp1930ii-1970facsimile-extract.pdf",
+      "edition": "Explicit unchanged1970Springer facsimile of1930pages; not1930firstprinting asset",
+      "read_pages": "168,171–175; masterfrontmatter3 andcontents5",
+      "url": "https://archive.org/details/sim_zeitschrift-fuer-physik-a-atoms-and-nuclei_zeitschrift-fuer-physik_1930_59",
+      "doi": "10.1007/BF01341423",
+      "limits": "Literal finite exponent h versus hc recorded only for inspected facsimile",
+      "sha256": "c68d108b1e37de608f4758a8d7f5e92508fc57fe630d499ad131fca43145cb00"
+    },
+    {
+      "id": "BK1941",
+      "file": "research/ch42-sources/bosekar1941-1994reprint.pdf",
+      "edition": "1994Bosecollection English original-language reproduction; no first1941journal issue acquired",
+      "read_pages": "ALL10:original93–102,collectionprinted229–238,collectionPDF237–246",
+      "url": "local acquired collection research/bose-corpus-audit-volume.pdf",
+      "doi": null,
+      "limits": "Bhabha actual boundary assumptions unread; no criticism of his own scope; oldYnormalization and fixed-partial discrepancy explicit",
+      "sha256": "dc857983fe2cdf62751cbe4cc1f566363319427a3ef3bffcfd71355d33af8a52"
+    },
+    {
+      "id": "PW1934",
+      "file": "research/ch42-sources/pw1934-original.pdf",
+      "edition": "ETH original journal-page digitization with modern archive cover",
+      "read_pages": "cover plus709–715 (PDFindices0–7)",
+      "url": "https://www.e-periodica.ch/download/hpa-001:1934:7::1034/pdf?bot=1",
+      "doi": "10.5169/seals-110395",
+      "limits": "§4interactions and full statistics source reconstruction assignedC43, not claimedreadhere",
+      "sha256": "0fa66dd2199ab0df1673f3bbd55dcfcadc08c194ed371539bcb0baede38c1546"
+    },
+    {
+      "id": "D1927",
+      "file": "research/ch42-sources/dirac1927-radiation-original.pdf",
+      "edition": "Original journal-page scan with modernJSTORcover",
+      "read_pages": "243,245,251–252,264–265",
+      "url": "https://personal.lse.ac.uk/ROBERT49/teaching/partiii/2020-2021/pdf/DiracQmThyEmissAbsptnRadiatnPRSA1927.pdf",
+      "doi": "10.1098/rspa.1927.0039",
+      "limits": "Dispersion1927separate installment bibliographic only; freeconstruction not full transition-rate derivation",
+      "sha256": "63ed362280c1ef45703185ea52110d80f063bbc98c4e9271b3a143234454fe7f"
+    },
+    {
+      "id": "K1926",
+      "file": "sources/primary/ch20_klein1926-original.pdf",
+      "edition": "Read-only C20original bound-volume extract",
+      "read_pages": "895,897,903–904",
+      "doi": "10.1007/BF01397481",
+      "limits": "Not modernseparatelysavedKleinreprint",
+      "sha256": "0b9757b32f1dda32acc299dc0b933ec228a44ff59c461964424dcb3f08440147"
+    },
+    {
+      "id": "G1926",
+      "file": "sources/primary/ch20_gordon1926-original.pdf",
+      "edition": "Read-only C20original bound-volume extract",
+      "read_pages": "117,119,121",
+      "doi": "10.1007/BF01390840",
+      "limits": "NoJanuaryissuedate copiedfromconflictingmetadata",
+      "sha256": "783887d1bc70b4af6c1a7f1d6a724ed2bb8ab6a0420221c5e14c18d9581f5718"
+    },
+    {
+      "id": "D1928a",
+      "file": "sources/primary/ch20_dirac1928a.pdf",
+      "edition": "Read-only C20original-page scan",
+      "read_pages": "610,612",
+      "doi": "10.1098/rspa.1928.0023",
+      "limits": "One-particle equation not identified with laterfreeFockconstruction",
+      "sha256": "194ae40dc8c88900fad59573960e0b94b16470260fea7f54a6ba0dbcd68b08d3"
+    },
+    {
+      "id": "D1928b",
+      "file": "sources/primary/ch20_dirac1928b.pdf",
+      "edition": "Read-only C20original-page scan",
+      "read_pages": "351,353",
+      "doi": "10.1098/rspa.1928.0056",
+      "limits": "FullpaperreadingbelongsC20;C42boundedcontrollers",
+      "sha256": "c6dce9288e4e4588dad0ffb5007c7b5b9c8e4b0b93a3a41d0066b2ed772b3ac3"
+    }
+  ],
+  "access_failures": [
+    {
+      "source": "H.J.Bhabha1939Classicaltheoryofmesons",
+      "doi": "10.1098/rspa.1939.0110",
+      "routes": "RoyalSocietyarticlePDFtwo routes403; ResearchGate403 per independentreviewer; IASrepositoryreadfailed; OpenAlexnoPDF; IAsearchnohit",
+      "status": "originalboundaryconditionsunread; comparisonremainsopen"
+    },
+    {
+      "source": "Proca1936",
+      "doi": "10.1051/jphysrad:0193600708034700",
+      "routes": "DOI publisher403 and legacyjournalPDF403",
+      "status": "technicaloriginalunread;modernproofindependent;translationnotcalledoriginal"
+    },
+    {
+      "source": "Dirac1927dispersion",
+      "doi": "10.1098/rspa.1927.0071",
+      "status": "bibliographiccompaniononly,technicalreconstructioninlaterinteractionchapters"
+    }
+  ],
+  "image_republication": "No archival source images embedded in chapter. Viewability not treated as reuse permission.",
+  "corpus_complete": false
+}

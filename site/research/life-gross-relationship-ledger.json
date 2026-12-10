@@ -1,0 +1,79 @@
+{
+  "artifact": "David J. Gross relationship ledger",
+  "ledger_version": 1,
+  "status": "author draft; independent review pending",
+  "relationships": [
+    {
+      "id": "rel-chew",
+      "people": [
+        "David J. Gross",
+        "Geoffrey Chew"
+      ],
+      "type": "doctoral supervision / research-program participation",
+      "direction": "Chew supervised Gross's Berkeley Ph.D.; Gross worked in the S-matrix program.",
+      "evidence": [
+        "Lindau scholarly retrospective",
+        "KITP institutional biography"
+      ],
+      "limits": "No private correspondence or complete dissertation inspected; do not infer personal friendship."
+    },
+    {
+      "id": "rel-harvard",
+      "people": [
+        "David J. Gross",
+        "Sidney Coleman",
+        "Curtis Callan",
+        "Roman Jackiw"
+      ],
+      "type": "research collaboration / shared topic",
+      "direction": "Later scholarly account places Gross in Harvard work on current algebra and the Sugawara model with these physicists.",
+      "evidence": [
+        "Lindau scholarly retrospective"
+      ],
+      "limits": "This portrait does not inspect the full paper corpus or assign individual contributions beyond coauthorship in specific papers."
+    },
+    {
+      "id": "rel-wilczek",
+      "people": [
+        "David J. Gross",
+        "Frank Wilczek"
+      ],
+      "type": "faculty mentor and graduate student; coauthors",
+      "direction": "Wilczek was Gross's Princeton graduate student; they coauthored the 1973 PRL and 1973–74 PRD installments.",
+      "evidence": [
+        "APS institutional retrospective",
+        "original journal bylines"
+      ],
+      "limits": "Coauthorship and advising do not by themselves establish friendship or private division of labor."
+    },
+    {
+      "id": "rel-politzer",
+      "people": [
+        "David J. Gross",
+        "H. David Politzer"
+      ],
+      "type": "independent contemporaneous discovery / same award",
+      "direction": "Their distinct papers appeared consecutively in PRL on 25 June 1973; Politzer's was received after Gross–Wilczek's. The 2004 Nobel award recognized all three laureates.",
+      "evidence": [
+        "original journal records",
+        "Nobel award record",
+        "Politzer Nobel lecture"
+      ],
+      "limits": "No collaboration asserted. Relative receipt/publication order alone does not settle all conceptual-priority questions."
+    },
+    {
+      "id": "rel-kitp",
+      "people": [
+        "David J. Gross",
+        "Kavli Institute for Theoretical Physics researchers"
+      ],
+      "type": "institutional leadership / scientific community building",
+      "direction": "Gross directed the institute 1997–2012 and is listed as a permanent member.",
+      "evidence": [
+        "KITP institutional biography",
+        "AIP oral-history catalogue summary"
+      ],
+      "limits": "Catalogue-only summary for his recollections about building institutes; no specific interpersonal claims drawn from it."
+    }
+  ]
+}

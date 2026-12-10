@@ -1,0 +1,28 @@
+{
+  "purpose": "Exact finite cross-checks; analytic completeness proof is in ch70-s02-proof-notes.md.",
+  "arithmetic": "fractions.Fraction only",
+  "E8_integer_roots": 112,
+  "E8_half_roots": 128,
+  "E8_total_roots": 240,
+  "D16_roots": 480,
+  "D16_discriminant_order": 4,
+  "D16_q_mod_2": {
+    "zero": "0",
+    "vector": "1",
+    "spinor_s": "0",
+    "spinor_c": "0"
+  },
+  "candidate_rank16_root_totals": {
+    "E8_plus_E8": 480,
+    "D16_plus": 480
+  },
+  "weight_one_current_count": {
+    "Cartan": 16,
+    "root": 480,
+    "total": 496
+  },
+  "reflection_closure": {
+    "E8": "all 240^2 ordered root pairs",
+    "D16": "all 480^2 ordered root pairs"
+  }
+}

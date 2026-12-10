@@ -1,0 +1,81 @@
+source_policy:
+  date: '2026-12-08'
+  purpose: 'Initial scope and attribution checks; not chapter-level proof verification.'
+  all_book_pdf_pages_verified: false
+  chapter_01_original_pages_verified: true
+  rule: 'Verify source passages and page labels before drafting claims that depend on them.'
+sources:
+  - id: T01
+    citation: 'Sean Carroll, Big Think interview, supplied transcript, full supplied clip, 0:00–14:04; central sequence 5:13–8:00.'
+    type: supplied_transcript
+    local_path: '../../transcript.txt'
+    url: 'https://www.youtube.com/watch?v=tgPtV0SSfV4&t=313s'
+    status: 'Read. Names normalized; technical claims require correction and external verification.'
+  - id: H01
+    citation: 'American Physical Society, January 1925: Wolfgang Pauli announces the exclusion principle.'
+    type: institutional_history
+    url: 'https://www.aps.org/apsnews/2007/01/wolfgang-pauli-announces-exclusion-principle'
+    status: 'Web text checked for the distinction between exclusion and the Uhlenbeck–Goudsmit spin proposal.'
+  - id: H02
+    citation: 'Physics Today, Carl Anderson.'
+    type: institutional_history
+    url: 'https://physicstoday.aip.org/news/carl-anderson'
+    status: 'Web text checked for Anderson–Neddermeyer muon attribution.'
+  - id: H03
+    citation: 'Sheldon Lee Glashow, Towards a Unified Theory—Threads in a Tapestry, Nobel Lecture, 1979.'
+    type: lecture
+    url: 'https://www.nobelprize.org/uploads/2018/06/glashow-lecture.pdf'
+    status: 'Web-extracted lecture text checked; precise chapter-level page citations pending.'
+  - id: H04
+    citation: 'American Physical Society, 2013 Nobel Prize in Physics.'
+    type: institutional_history
+    url: 'https://www.aps.org/apsnews/2013/10/2013-nobel-prize-in-physics'
+    status: 'Web text checked for three 1964 papers and six named contributors.'
+  - id: H05
+    citation: 'American Physical Society, 50 Years of QCD.'
+    type: primary_paper_collection
+    url: 'https://journals.aps.org/collections/50-years-QCD'
+    status: 'Web text checked: Gross, Wilczek, Politzer, 1973, asymptotic freedom.'
+  - id: H06
+    citation: 'Álvaro De Rújula, Who invented quarks? (signed historical letter hosted by CERN).'
+    type: institutional_history
+    url: 'https://home.cern/who-invented-quarks/'
+    status: 'Web text includes a contested historical argument about Petermann as well as Gell-Mann and Zweig; do not use as proof of exclusive priority.'
+  - id: P01
+    citation: 'P. W. Anderson, Plasmons, Gauge Invariance, and Mass, Physical Review 130, 439–442 (1963).'
+    type: paper
+    url: 'https://journals.aps.org/pr/abstract/10.1103/PhysRev.130.439'
+    pdf_url: 'https://www.physics.rutgers.edu/~pchandra/physics601/Anderson_Plasmons.pdf'
+    status: 'Publisher abstract and web-extracted PDF portions checked; full derivation audit pending.'
+  - id: M01
+    citation: 'David Tong, Statistical Physics lecture notes.'
+    type: lecture_notes
+    url: 'https://davidtong.org/teaching/statistical-physics/'
+    status: 'Landing page accessible; candidate mathematical reference, PDF not yet audited.'
+  - id: M02
+    citation: 'David Tong, Quantum Field Theory lecture notes.'
+    type: lecture_notes
+    url: 'https://davidtong.org/teaching/quantum-field-theory/'
+    status: 'Landing page accessible; candidate mathematical reference, PDF not yet audited.'
+  - id: M03
+    citation: 'David Tong, Gauge Theory lecture notes.'
+    type: lecture_notes
+    url: 'https://davidtong.org/teaching/gauge-theory/'
+    status: 'Landing page accessible; candidate mathematical reference, PDF not yet audited.'
+pending_source_work:
+  - 'Original papers, collected works, and modern derivation sources for all 41 historical scientific subjects and every audited contribution, including work outside the central sequence.'
+  - 'Exact prerequisites and refresher references, with source locations.'
+  - 'Experimental evidence sources, including Rutherford collaborators, Wu team, neutral currents, weak bosons, Higgs, and QCD tests.'
+  - 'Page-level evidence for all chapter historical and mathematical citations.'
+
+chapter_01_source_bundle:
+  audit_notes: '../research/ch01-historical-source-notes.md'
+  scope: 'Original pages and selected modern references for C01 only; future corpora unverified'
+  local_primary_files:
+    - '../sources/primary/planck1900_oct_de.pdf'
+    - '../sources/primary/planck1900_oct_translation.pdf'
+    - '../sources/primary/planck1900_dec_de.pdf'
+    - '../sources/primary/planck1900_dec_translation.pdf'
+    - '../sources/primary/planck1901_de.pdf'
+    - '../sources/primary/rubens_kurlbaum1901_en.pdf'
+  formula_control: 'German originals; December English transcription has documented formula errors.'

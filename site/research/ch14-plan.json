@@ -1,0 +1,478 @@
+{
+  "chapter": "C14",
+  "title": "States, observables and spectra: the mathematical bridge",
+  "status": "complete_author_draft_frozen_for_independent_reviews",
+  "ownership": "Only ch14 manuscript/research/code/figures and unique primary sources; shared files untouched",
+  "audience": "PhD classical physics and advanced mathematics; specialized quantum/operator framework proved here",
+  "baseline": "Ordinary real and complex analysis: finite-dimensional linear algebra, compactness, elementary complex polynomial factorization, Lebesgue integration, Fatou/monotone/dominated convergence, Fubini/Tonelli, fundamental theorem for absolutely continuous functions. No spectral theorem, projection theorem, Riesz functional representation, operator-domain theorem, Fourier-Plancherel theorem, or Stone theorem is assumed.",
+  "accepted_dependencies": {
+    "C13": "Concrete completion of Cc, Cauchy–Schwarz, interval sine completeness, diagonal Dirichlet and oscillator domains and evolution; root reports independent mathematical and historical pass, including finite-sine smooth gauge-example repair",
+    "C12": "Author supplied stable finite-domain algebra and bounded continuous-label example; no unbounded spectral theorem imported",
+    "C11": "Finite arrays and finite-support algebra; own abstract proofs below do not depend on unfinished generalizations"
+  },
+  "main_theorem": "Every densely defined self-adjoint operator A on a separable complex Hilbert space is unitarily equivalent to a countable orthogonal sum of real multiplication operators with domain integral |a f|^2 finite. Its spectral projections and Borel functional calculus are constructed; exp(-itA/hbar) is a strongly continuous unitary group, with norm derivative exactly on D(A).",
+  "proof_route": [
+    {
+      "id": "C14.route01",
+      "claim": "Closed-subspace projection, bounded-functional Riesz representation, separable orthonormal expansion",
+      "argument": "parallelogram minimizing sequence, perpendicularity, kernel complement, Gram–Schmidt and norm residual",
+      "author_status": "full argument now written at actual anchors below; independent review pending"
+    },
+    {
+      "id": "C14.route02",
+      "claim": "Finite Hermitian diagonalization and positive normalized probability functionals equal density matrices",
+      "argument": "compact sphere variational eigenvector and induction; matrix units identify trace functional; positivity fixes Hermitian positive matrix",
+      "author_status": "full argument now written at actual anchors below; independent review pending"
+    },
+    {
+      "id": "C14.route03",
+      "claim": "Densely defined adjoint is closed; self-adjoint nonreal resolvent exists",
+      "argument": "inner-product limits; norm lower bound, closed range, orthogonal-complement kernel identity",
+      "author_status": "full argument now written at actual anchors below; independent review pending"
+    },
+    {
+      "id": "C14.route04",
+      "claim": "Interval weak derivative has AC representative; all self-adjoint extensions of minimal first derivative are phase boundary domains",
+      "argument": "primitive plus derivative-zero test lemma; boundary trace form and maximal isotropic lines",
+      "author_status": "full argument now written at actual anchors below; independent review pending"
+    },
+    {
+      "id": "C14.route05",
+      "claim": "Cayley transform converts self-adjoint A to unitary C with no fixed vector",
+      "argument": "resolvents and exact norm equality; range(I-C)=D(A)",
+      "author_status": "full argument now written at actual anchors below; independent review pending"
+    },
+    {
+      "id": "C14.route06",
+      "claim": "Nonnegative trigonometric polynomial factorization and continuous unitary calculus",
+      "argument": "reciprocal-conjugate root pairing with even circle roots; polynomial norm bound; Fejer uniform approximation",
+      "author_status": "full argument now written at actual anchors below; independent review pending"
+    },
+    {
+      "id": "C14.route07",
+      "claim": "Positive functional on continuous compact-metric functions yields finite regular Borel measure",
+      "argument": "open-set supremum, metric outer measure, Borel measurability, inner regularity, level-step integral comparison; all auxiliary steps written",
+      "author_status": "full argument now written at actual anchors below; independent review pending"
+    },
+    {
+      "id": "C14.route08",
+      "claim": "Cyclic unitary representation is multiplication on L2 measure; countably many reducing cyclic subspaces exhaust separable H",
+      "argument": "positive-functional measure, continuous/simple-function density, Laurent-polynomial isometry, projections of dense sequence",
+      "author_status": "full argument now written at actual anchors below; independent review pending"
+    },
+    {
+      "id": "C14.route09",
+      "claim": "Separable self-adjoint spectral theorem with exact domain",
+      "argument": "inverse Cayley real multiplier and range-domain identity; no atom at fixed point",
+      "author_status": "full argument now written at actual anchors below; independent review pending"
+    },
+    {
+      "id": "C14.route10",
+      "claim": "PVM and bounded/unbounded Borel functional calculus, spectral probabilities and spectral evolution",
+      "argument": "indicator multiplication, countable norm additivity, scalar integrals, finite-tail dominated convergence; converse Stone theorem not used",
+      "author_status": "full argument now written at actual anchors below; independent review pending"
+    },
+    {
+      "id": "C14.route11",
+      "claim": "Schwartz Fourier inversion and Fourier-Plancherel unitary extension",
+      "argument": "Gaussian regularization, Fubini, approximate identity, Schwartz density and onto range",
+      "author_status": "full argument now written at actual anchors below; independent review pending"
+    },
+    {
+      "id": "C14.route12",
+      "claim": "Position/momentum/free Hamiltonian multiplication domains and continuous spectra",
+      "argument": "unitary Fourier representation, weak-derivative lemma, graph-core approximation, essential-range approximate vectors",
+      "author_status": "full argument now written at actual anchors below; independent review pending"
+    },
+    {
+      "id": "C14.route13",
+      "claim": "Continuous energy channels and integrated generalized normalization",
+      "argument": "positive/negative momentum change of variables with Jacobian; spectral-band kernels and distributional Gaussian limit",
+      "author_status": "full argument now written at actual anchors below; independent review pending"
+    },
+    {
+      "id": "C14.route14",
+      "claim": "Unitary representation changes preserve domains and probabilities; Weyl relation in explicit model",
+      "argument": "conjugated domain/action and Fourier translations with exact phase; no universal canonical implementation",
+      "author_status": "full argument now written at actual anchors below; independent review pending"
+    },
+    {
+      "id": "C14.route15",
+      "claim": "Positive finite-trace states and tensor partial trace at explicitly established scope",
+      "argument": "orthonormal expansion, Tonelli, bounded square root from proved calculus, sums of positive rank-one operators and quadratic forms",
+      "author_status": "full argument now written at actual anchors below; independent review pending"
+    },
+    {
+      "id": "C14.route16",
+      "claim": "Variance bound and Gaussian saturation with all domain assumptions",
+      "argument": "Cauchy–Schwarz of centered vectors; weak commutator; explicit Gaussian integrals",
+      "author_status": "full argument now written at actual anchors below; independent review pending"
+    }
+  ],
+  "historical_source_work": {
+    "BHJ1926": "Original book/sources/primary/ch12_born_heisenberg_jordan1926_de.pdf, pp580–595; C12 author identifies p590 unbounded extrapolation, pp591–593 integrated normalization, p594 four kernel types, p595 convergence reservation. Must independently inspect actual passages before source assertions.",
+    "HNV": "Hilbert, von Neumann, Nordheim Über die Grundlagen der Quantenmechanik; verify original edition date, byline, introduction and attribution. Do not use bookseller claims as proof.",
+    "vN1927": "Mathematische Begründung der Quantenmechanik; Wahrscheinlichkeitstheoretischer Aufbau; Thermodynamik quantenmechanischer Gesamtheiten. Acquire original pages and distinguish original mathematical mechanisms from modern Cayley proof.",
+    "wider_corpus": "General eigenvalue papers and 1932 book, Dirac/Jordan original transformation papers: bibliographic audit and exact destination; uninspected sources remain explicit gaps."
+  },
+  "notation": {
+    "inner_product": "linear in second slot, conjugate-linear in first",
+    "Fourier_physical": "Fpsi(p)=(2pi hbar)^(-1/2) integral exp(-ipx/hbar) psi(x) dx; physical momentum measure dp",
+    "Cayley": "C=(A-i a0)(A+i a0)^(-1), a0 positive with same units as A; a(z)=i a0(1+z)/(1-z)",
+    "probability": "Born identification remains a physical postulate; positivity/normalization and representation invariance are derived consequences",
+    "phase_boundary": "f(L)=exp(i theta) f(0), theta modulo2pi",
+    "metric": "No spacetime metric required; global relativistic convention unchanged"
+  },
+  "planned_figures": [
+    "phase-boundary momentum/energy branches",
+    "Gaussian spectral-band projection and energy measure",
+    "two-system partial-trace purity and joint coherence"
+  ],
+  "global_obligations_not_silently_claimed": [
+    "Converse Stone theorem unless later proved; only self-adjoint-to-unitary direction used here",
+    "Stone–von Neumann representation uniqueness and its regularity/finite-degree hypotheses ->C17 explicit obligation",
+    "Generic interacting QFT representation, spectral/continuum and existence questions not discharged by separable one-operator theorem",
+    "Coulomb self-adjoint realization and bound/continuous spectral content still require C15 proof",
+    "Scattering existence/completeness and flux normalization still require C16 proof",
+    "Historical entire-corpus audit not complete from selected foundational papers"
+  ],
+  "checks": {
+    "author_mathematics": "all proofs drafted and selfchecked; independent verification pending",
+    "history_sources": "listed original controlling pages actually viewed; all-page collation notclaimed",
+    "mathematics_independent": "pending per parent",
+    "history_independent": "pending per parent",
+    "computation": "executed passed",
+    "visual": "All4standalonePNGs and all4mobile left/right captures actually viewed; desktop opening and partialtrace figure viewed; all4SVGgeometry checks passed",
+    "rendering": "Passed final frozen hash at1440/390:1151MathJaxcontainers,0errors,no documentoverflow,76local links valid,allimagesloaded,all4SVGgeometries unclipped;8printsolutions opened/restoredclosed",
+    "acceptance": "independent reviews pending",
+    "source_checksums": "all7original PDFs and separate bilingual translation match saved hashes",
+    "author_completion": "all authorized author work complete; no independent acceptance claimed",
+    "numerical_auxiliary_scale": "Finite7x7direct Möbius relation checked with seed1729 at a0=1.3,b0=.7; full result in code/ch14-results.json"
+  },
+  "manuscript": "book/chapters/ch14.html",
+  "freeze_sha256": "0d8e0d44187be9f90a0f351a5293059a897565149642efd83d911ab7887b6a45",
+  "drafting_model": "not exposed in runtime; do not invent an identity",
+  "proof_nodes": [
+    {
+      "id": "C14.projection",
+      "anchor": "projection",
+      "kind": "proposition",
+      "exact_statement": "Proposition 14.1 — projection onto a closed subspace. For every closed linear subspace \\(M\\) and every \\(f\\in\\mathcal H\\), there is a unique decomposition\n\\[f=P_Mf+(I-P_M)f,\\qquad P_Mf\\in M,\\quad(I-P_M)f\\in M^\\perp.\n\\tag{14.1}\\]\nThe map \\(P_M\\) is linear, bounded with norm at most one, self-adjoint, and satisfies \\(P_M^2=P_M\\).",
+      "proof_anchor_location": "immediately following proof block",
+      "argument_supplied": "A minimizing sequence becomes Cauchy. Let \\(d=\\inf_{y\\in M}\\|f-y\\|\\), and choose \\(y_n\\in M\\) with \\(\\|f-y_n\\|\\to d\\). Expanding squared norms gives the parallelogram identity and hence \\[\\|y_n-y_k\\|^2\n=2\\|f-y_n\\|^2+2\\|f-y_k\\|^2\n-4\\left\\|f-\\frac{y_n+y_k}{2}\\right\\|^2\n\\le2\\|f-y_n\\|^2+2\\|f-y_k\\|^2-4d^2.\n\\tag{14.2}\\] The last expression tends to zero. Completeness and closedness give a limit \\(y\\in M\\), with \\(\\|f-y\\|=d\\). For \\(m\\in M\\), minimality applied to \\(y+tm\\), first for real \\(t\\) and then with \\(m\\) replaced by \\(im\\), gives \\(\\langle m,f-y\\rangle=0\\). If two such decompositions existed, the difference of their \\(M\\) components would belong to both \\(M\\) and \\(M^\\perp\\), so its squared norm would vanish. This proves uniqueness. Adding or scaling decompositions proves linearity. The orthogonal norm identity \\(\\|f\\|^2=\\|y\\|^2+\\|f-y\\|^2\\) proves contraction. Projection fixes a vector in \\(M\\), giving idempotence. Finally, decomposing both arguments gives \\(\\langle f,P_Mg\\rangle=\\langle P_Mf,g\\rangle\\), which is self-adjointness for this bounded map. ∎",
+      "generality": "exact hypotheses in displayed statement and preceding definitions; no broader scope implied",
+      "source_relation": "modern reconstruction, historical distinctions explicit in section25",
+      "author_status": "complete proof supplied; drafter selfcheck is not independent verification",
+      "independent_mathematical_review": "pending"
+    },
+    {
+      "id": "C14.riesz-vector",
+      "anchor": "riesz-vector",
+      "kind": "proposition",
+      "exact_statement": "Proposition 14.2 — a bounded functional is an inner product. Every bounded linear functional has a unique vector \\(g\\) such that\n\\[L(f)=\\langle g,f\\rangle\\quad\\hbox{for all }f,\n\\qquad \\|L\\|=\\|g\\|.\n\\tag{14.3}\\]",
+      "proof_anchor_location": "immediately following proof block",
+      "argument_supplied": "Use the one missing direction of its kernel. If \\(L=0\\), take \\(g=0\\). Otherwise its kernel \\(M\\) is closed. Choose \\(f_0\\) with \\(L(f_0)\\ne0\\), and put \\(w=f_0-P_Mf_0\\). Then \\(w\\perp M\\) and \\(L(w)=L(f_0)\\ne0\\). For any \\(f\\), the vector \\(f-L(f)w/L(w)\\) lies in \\(M\\); taking its inner product with \\(w\\) gives \\(\\langle w,f\\rangle=L(f)\\|w\\|^2/L(w)\\). Thus (14.3) holds with \\(g=\\overline{L(w)}w/\\|w\\|^2\\). Cauchy–Schwarz gives \\(\\|L\\|\\le\\|g\\|\\), and evaluating on \\(g/\\|g\\|\\) gives equality. Two representing vectors have zero inner product with every vector, including their difference, and therefore coincide. ∎",
+      "generality": "exact hypotheses in displayed statement and preceding definitions; no broader scope implied",
+      "source_relation": "modern reconstruction, historical distinctions explicit in section25",
+      "author_status": "complete proof supplied; drafter selfcheck is not independent verification",
+      "independent_mathematical_review": "pending"
+    },
+    {
+      "id": "C14.finite-density",
+      "anchor": "finite-density",
+      "kind": "proposition",
+      "exact_statement": "Proposition 14.3 — finite positive probability functionals. Suppose \\(F\\) is a complex-linear functional on all \\(N\\times N\\) matrices, with \\(F(I)=1\\) and \\(F(B)\\ge0\\) for every positive matrix \\(B\\). There is a unique Hermitian positive matrix \\(\\rho\\) with \\(\\operatorname{tr}\\rho=1\\) such that\n\\[F(A)=\\operatorname{tr}(\\rho A).\n\\tag{14.9}\\]\nConversely every such matrix defines a functional with these properties. This is a theorem under the specified linearity and positivity assumptions, not a derivation of those physical assumptions.",
+      "proof_anchor_location": "immediately following proof block",
+      "argument_supplied": "Matrix units identify the state. Let \\(E_{jk}\\) have entry one at row \\(j\\), column \\(k\\), and zero elsewhere. Define \\(\\rho_{jk}=F(E_{kj})\\). Expanding any matrix in these units gives (14.9), with uniqueness entry by entry. For any vector \\(z\\), direct summation gives \\(z^*\\rho z=F(zz^*)\\ge0\\). Taking \\(z=e_j\\) makes each diagonal entry real. Taking \\(z=e_j+e_k\\) and \\(z=e_j+ie_k\\), and requiring reality in both cases, gives \\(\\rho_{kj}=\\overline{\\rho_{jk}}\\). The same nonnegative quadratic form is then precisely positivity. Finally \\(\\operatorname{tr}\\rho=F(I)=1\\). Conversely diagonalize a positive \\(\\rho\\) by the finite argument above: \\(\\rho=\\sum_r\\lambda_rP_r\\), with \\(\\lambda_r\\ge0\\) and their sum, including multiplicity, one. For positive \\(B\\), its diagonal expectations in that eigenbasis are nonnegative, so \\(\\operatorname{tr}(\\rho B)\\ge0\\). Normalization and linearity follow from finite summation. The same decomposition realizes \\(\\rho\\) as a mixture of normalized eigenvectors with weights \\(\\lambda_r\\). ∎",
+      "generality": "exact hypotheses in displayed statement and preceding definitions; no broader scope implied",
+      "source_relation": "modern reconstruction, historical distinctions explicit in section25",
+      "author_status": "complete proof supplied; drafter selfcheck is not independent verification",
+      "independent_mathematical_review": "pending"
+    },
+    {
+      "id": "C14.closed-adjoint",
+      "anchor": "closed-adjoint",
+      "kind": "proposition",
+      "exact_statement": "Proposition 14.4 — adjoints are closed; symmetric operators are closable. An operator is closed when \\(f_n\\to f\\), \\(Af_n\\to h\\) imply \\(f\\in D(A)\\), \\(Af=h\\). Every adjoint is closed. A densely defined operator has a closure that is still an operator exactly when \\(D(A^*)\\) is dense. In that case its closure is \\(A^{**}\\). In particular, every densely defined symmetric operator is closable.",
+      "proof_anchor_location": "immediately following proof block",
+      "argument_supplied": "The graph records both limits. If \\(g_n\\to g\\) and \\(A^*g_n\\to h\\), take limits in (14.11) for each fixed \\(f\\in D(A)\\). It gives \\(\\langle g,Af\\rangle=\\langle h,f\\rangle\\), so \\(g\\in D(A^*)\\) and \\(A^*g=h\\). This proves the first assertion. The graph \\(G(A)=\\{(f,Af):f\\in D(A)\\}\\) is a subspace of the Hilbert direct sum \\(\\mathcal H\\oplus\\mathcal H\\), whose squared norm is the sum of the two squared norms. The completion of the graph as a subset is its norm closure. By (14.11), \\[G(A)^\\perp=\\{(-A^*g,g):g\\in D(A^*)\\}.\n\\tag{14.12}\\] Indeed, \\((u,g)\\) is perpendicular to every \\((f,Af)\\) exactly when \\(\\langle u,f\\rangle+\\langle g,Af\\rangle=0\\) for all such \\(f\\), forcing \\(u=-A^*g\\). Projection onto the closed subspace \\(\\overline{G(A)}\\) shows \\(G(A)^{\\perp\\perp}=\\overline{G(A)}\\). A vector \\((0,y)\\) belongs to this closure exactly when \\(y\\perp D(A^*)\\), by testing (14.12). A closed subspace in a product is a graph precisely when it contains no nonzero \\((0,y)\\): otherwise an input could have two outputs; if it contains none, each first coordinate has a unique second coordinate, defining a linear operator on its first-coordinate image. Thus \\(\\overline{G(A)}\\) is an operator graph exactly when \\(D(A^*)^\\perp=0\\), equivalently density of that domain by Proposition 14.1. In that case \\((f,h)\\) belongs to the graph closure precisely when \\(\\langle g,h\\rangle=\\langle A^*g,f\\rangle\\) for all \\(g\\in D(A^*)\\). Conjugating this identity is the defining condition \\(f\\in D(A^{**})\\), \\(A^{**}f=h\\). Finally, a symmetric operator has \\(D(A)\\subset D(A^*)\\), so the adjoint domain is dense. ∎",
+      "generality": "exact hypotheses in displayed statement and preceding definitions; no broader scope implied",
+      "source_relation": "modern reconstruction, historical distinctions explicit in section25",
+      "author_status": "complete proof supplied; drafter selfcheck is not independent verification",
+      "independent_mathematical_review": "pending"
+    },
+    {
+      "id": "C14.phase-extensions",
+      "anchor": "phase-extensions",
+      "kind": "proposition",
+      "exact_statement": "Proposition 14.5 — all self-adjoint extensions of interval momentum. The self-adjoint extensions of \\(P_{\\min}\\), acting on the same scalar space and with the same differential expression, are exactly\n\\[P_\\theta f=-i\\hbar f',\\qquad\nD(P_\\theta)=\\{f\\in H^1(0,L):f(L)=e^{i\\theta}f(0)\\},\n\\quad\\theta\\in\\mathbb R/(2\\pi\\mathbb Z).\n\\tag{14.17}\\]",
+      "proof_anchor_location": "immediately following proof block",
+      "argument_supplied": "Self-adjointness fixes a maximal boundary subspace. Any self-adjoint extension \\(S\\) satisfies \\(P_{\\min}\\subset S=S^*\\subset P_{\\min}^*=P_{\\max}\\). Consider the trace map \\(f\\mapsto(f(0),f(L))\\in\\mathbb C^2\\). It is onto, as an affine function can have arbitrary endpoints; its kernel is \\(D(P_{\\min})\\). Consequently a domain between the minimal and maximal ones is exactly the inverse image of a linear subspace \\(M\\subset\\mathbb C^2\\): if one function with a given trace is admitted, every function with that trace differs from it by an admitted minimal-domain function. Equation (14.16) shows that the adjoint domain has traces in the perpendicular subspace for the nondegenerate form \\(b(v,w)=\\bar v_Lw_L-\\bar v_0w_0\\). Self-adjointness therefore requires \\(M=M^{\\perp_b}\\). Since \\(b\\) is nondegenerate in two dimensions, \\(\\dim M^{\\perp_b}=2-\\dim M\\); equality forces \\(\\dim M=1\\). A nonzero spanning vector \\((z_0,z_L)\\) must satisfy \\(b(z,z)=0\\), or \\(|z_L|=|z_0|\\). Neither entry is zero, so \\(z_L=e^{i\\theta}z_0\\). Conversely each such line is isotropic and one-dimensional, hence equals its form-perpendicular line. Its inverse-image domain has equal operator and adjoint domains by (14.16) and Lemma 14.1. This proves both necessity and sufficiency. ∎",
+      "generality": "exact hypotheses in displayed statement and preceding definitions; no broader scope implied",
+      "source_relation": "modern reconstruction, historical distinctions explicit in section25",
+      "author_status": "complete proof supplied; drafter selfcheck is not independent verification",
+      "independent_mathematical_review": "pending"
+    },
+    {
+      "id": "C14.nonreal-resolvent",
+      "anchor": "nonreal-resolvent",
+      "kind": "proposition",
+      "exact_statement": "Proposition 14.6 — the nonreal resolvent. If \\(\\operatorname{Im}z\\ne0\\), then \\(A-zI\\) maps its domain bijectively onto \\(\\mathcal H\\), and\n\\[\\|(A-zI)^{-1}\\|\\le\\frac1{|\\operatorname{Im}z|}.\n\\tag{14.20}\\]",
+      "proof_anchor_location": "immediately following proof block",
+      "argument_supplied": "The imaginary part supplies a lower bound and eliminates the missing range. Symmetry makes \\(\\langle f,(A-\\operatorname{Re}z)f\\rangle\\) real. Expanding the squared norm therefore gives \\[\\|(A-z)f\\|^2\n=\\|(A-\\operatorname{Re}z)f\\|^2+(\\operatorname{Im}z)^2\\|f\\|^2\n\\ge(\\operatorname{Im}z)^2\\|f\\|^2.\n\\tag{14.21}\\] This proves injectivity and the prospective inverse bound. The range is closed: if \\((A-z)f_n\\) converges, (14.21) makes \\(f_n\\) Cauchy; then \\(Af_n=(A-z)f_n+zf_n\\) converges too. Closedness of \\(A\\) places the limiting pair in its graph, so the range contains the limit. A vector perpendicular to the range satisfies \\(\\langle g,(A-z)f\\rangle=0\\) for all \\(f\\in D(A)\\). By the adjoint definition this is \\(g\\in D(A^*)\\), \\(A^*g=\\bar z g\\). Since \\(A^*=A\\), taking its expectation would give the nonreal value \\(\\bar z\\|g\\|^2\\) equal to a real number. Thus \\(g=0\\). The closed range has zero perpendicular complement, hence is all of \\(\\mathcal H\\) by Proposition 14.1. This proves surjectivity and (14.20). ∎",
+      "generality": "exact hypotheses in displayed statement and preceding definitions; no broader scope implied",
+      "source_relation": "modern reconstruction, historical distinctions explicit in section25",
+      "author_status": "complete proof supplied; drafter selfcheck is not independent verification",
+      "independent_mathematical_review": "pending"
+    },
+    {
+      "id": "C14.positive-functional-measure",
+      "anchor": "positive-functional-measure",
+      "kind": "proposition",
+      "exact_statement": "Proposition 14.7 — positive continuous functionals determine measures. Let \\(L:C(K)\\to\\mathbb C\\) be complex linear and positive: \\(L(f)\\ge0\\) for every real nonnegative continuous \\(f\\). There is a unique finite regular Borel measure \\(\\mu\\) such that\n\\[L(f)=\\int_Kf\\,d\\mu,\\qquad \\mu(K)=L(1).\n\\tag{14.28}\\]",
+      "proof_anchor_location": "immediately following proof block",
+      "argument_supplied": "Construct open-set masses, then compare level sets. Bounds and open sets. Positivity implies monotonicity for real functions. It also makes \\(L(f)\\) real for real \\(f\\), by writing \\(f=(f+M)-M\\) with \\(M\\ge\\|f\\|_\\infty\\). For complex \\(f\\), choose a phase making \\(L(f)\\) nonnegative real and apply the real bound to the real part of that phase times \\(f\\). This gives \\(|L(f)|\\le L(1)\\|f\\|_\\infty\\). Put \\(c=L(1)\\), and for open \\(O\\subset K\\) define \\[m(O)=\\sup\\{L(h):h\\in C(K),\\ 0\\le h\\le1,\n\\ \\operatorname{supp}h\\subset O\\}.\n\\tag{14.29}\\] Here the support is the closed set outside which the function is zero. Thus \\(0\\le m(O)\\le c\\), \\(m(\\varnothing)=0\\), and \\(m(K)=c\\). Monotonicity is immediate. We need two properties of \\(m\\). For disjoint open sets, finite additivity follows as follows. Functions supported in the separate sets can be added and still lie between zero and one; taking suprema proves the lower inequality. For the upper inequality, or more generally for countable subadditivity \\(m(\\bigcup_jO_j)\\le\\sum_jm(O_j)\\), take a function \\(h\\) allowed on the union. Its compact support has a finite subcover. It admits a nonnegative continuous partition subordinate to that finite cover: for each point choose a small closed ball inside one covering open set, retain finitely many smaller balls covering the support, and use bumps \\(b(x)=\\max(0,1-d(x,x_0)/r)\\) on the larger balls. Divide these bumps by their sum on a neighborhood of the support and multiply by \\(h\\); extend by zero outside. Group the resulting pieces according to their covering sets. They sum to \\(h\\), are between zero and one, and each has support in its assigned open set. Applying \\(L\\) bounds \\(L(h)\\) by the sum of those \\(m(O_j)\\). Taking the supremum proves subadditivity, and gives the missing upper bound for disjoint opens. Outer measure and Borel measurability. For an arbitrary subset define\n\\[\\mu^*(E)=\\inf_{O\\supset E,\\ O\\text{ open}}m(O).\n\\tag{14.30}\\] This is an outer measure. It is zero on the empty set and monotone. To check countable subadditivity, choose open \\(O_j\\supset E_j\\) with \\(m(O_j)\\le\\mu^*(E_j)+\\varepsilon2^{-j}\\), use the open-set subadditivity just proved, and let \\(\\varepsilon\\downarrow0\\). For an open \\(O\\), monotonicity gives \\(\\mu^*(O)=m(O)\\). It is a metric outer measure: if two sets have positive distance, their outer masses add. Indeed, inside any open set containing their union, intersect that open set with disjoint small metric neighborhoods of the two sets. Finite additivity on these disjoint open subsets makes its mass at least the sum of the two outer masses. Infimize over the containing open set for the lower inequality; outer subadditivity gives the reverse. We spell out why this makes closed sets measurable. Fix closed \\(F\\) and any test set \\(T\\). Let \\(T_n=\\{x\\in T:d(x,F)\\ge1/n\\}\\). Metric additivity gives \\(\\mu^*(T)\\ge\\mu^*(T\\cap F)+\\mu^*(T_n)\\). Also \\(\\mu^*(T\\setminus F)\\le\\lim_n\\mu^*(T_n)\\). To prove this last assertion without assuming continuity for an outer measure, partition the region near \\(F\\) into bands\n\\(C_k=\\{x\\in T:1/(k+1)\\le d(x,F)<1/k\\}\\).\nEvery finite collection of even-indexed bands is mutually separated by positive distances, as is every finite collection of odd-indexed bands. Metric additivity bounds either finite sum of their outer masses by \\(\\mu^*(K)=c\\). Both nonnegative band series therefore converge, and their tails tend to zero. Since \\(T\\setminus F\\subset T_n\\cup\\bigcup_{k\\ge n}C_k\\), outer subadditivity proves the assertion. Combining inequalities yields\n\\(\\mu^*(T)\\ge\\mu^*(T\\cap F)+\\mu^*(T\\setminus F)\\); the opposite inequality is outer subadditivity. The sets satisfying this splitting identity for every \\(T\\) form a sigma-algebra, and the restriction of \\(\\mu^*\\) to them is countably additive. Here are the needed steps. Complements preserve the identity by swapping its two pieces. Applying the identity successively for two sets proves it for their union, hence for finite unions and differences. For disjoint measurable \\(E_j\\), repeated splitting gives \\(\\mu^*(T)\\ge\\sum_{j=1}^N\\mu^*(T\\cap E_j)+\\mu^*(T\\setminus\\bigcup_jE_j)\\). Let \\(N\\to\\infty\\); outer subadditivity bounds \\(\\mu^*(T\\cap\\bigcup_jE_j)\\) by that sum, proving the splitting identity for the countable union. Taking \\(T=\\bigcup_jE_j\\) gives countable additivity, together with outer subadditivity. General countable unions reduce to disjoint ones by successive differences. Closed sets, and therefore their open complements and every Borel set, are measurable. Denote the resulting Borel measure by \\(\\mu\\). Regularity. Outer regularity is built into (14.30). For Borel \\(B\\), choose open \\(O\\supset K\\setminus B\\) with \\(\\mu(O)\\le\\mu(K\\setminus B)+\\varepsilon\\). Its compact complement \\(F=K\\setminus O\\) lies in \\(B\\), with \\(\\mu(B\\setminus F)\\le\\varepsilon\\). This proves inner regularity. It also supplies continuous approximation to an indicator: for \\(F\\subset B\\subset O\\) with \\(\\mu(O\\setminus F)\\) small, a continuous function equal to one on \\(F\\) and zero outside \\(O\\), between zero and one, has squared integral distance from \\(1_B\\) at most \\(\\mu(O\\setminus F)\\). Such a function is explicitly\n\\(d(x,K\\setminus O)/[d(x,K\\setminus O)+d(x,F)]\\);\ncompactness and disjointness make the denominator positive. Empty sets and \\(O=K\\) are handled by the constants or by a compactly supported bump equal to one on \\(F\\). Integral representation. Let \\(f\\ge0\\) be continuous, bounded by \\(M\\), and choose a small step \\(\\delta>0\\). For each positive integer \\(j\\) with \\(j\\delta\\le M\\), the set \\(O_j=\\{f>j\\delta\\}\\) is open. Choose allowed functions \\(h_j\\) from (14.29) so that \\(L(h_j)\\) is arbitrarily close below \\(\\mu(O_j)\\). Pointwise \\(\\delta\\sum_jh_j\\le f\\), since only indices with \\(j\\delta<f(x)\\) can contribute and each contributes at most one. Positivity gives \\(L(f)\\ge\\delta\\sum_j\\mu(O_j)\\) after taking those finite suprema. The step function \\(\\delta\\sum_j1_{O_j}\\) differs from \\(f\\) by at most \\(\\delta\\); hence \\[L(f)\\ge\\int f\\,d\\mu-\\delta c.\n\\tag{14.31}\\] Apply the same inequality to \\(M-f\\), using \\(L(M)=Mc=\\int M\\,d\\mu\\), to obtain the opposite bound with error \\(\\delta c\\). Letting \\(\\delta\\downarrow0\\) proves equality for nonnegative continuous \\(f\\), then for real and complex functions by linearity. Uniqueness. For any finite regular measure representing \\(L\\), its open-set mass equals (14.29). The upper inequality is immediate; the lower follows by approximating an open set from inside by compact sets and using a continuous function equal to one on the compact set and supported inside the open set. Thus its open masses are fixed, and outer regularity fixes its Borel masses. This proves uniqueness. ∎",
+      "generality": "exact hypotheses in displayed statement and preceding definitions; no broader scope implied",
+      "source_relation": "modern reconstruction, historical distinctions explicit in section25",
+      "author_status": "complete proof supplied; drafter selfcheck is not independent verification",
+      "independent_mathematical_review": "pending"
+    },
+    {
+      "id": "C14.cyclic-unitary",
+      "anchor": "cyclic-unitary",
+      "kind": "proposition",
+      "exact_statement": "Proposition 14.8 — a cyclic unitary is multiplication on the circle. There is a finite regular Borel measure \\(\\mu_v\\) on \\(\\mathbb T\\), of mass one, and a unitary onto map\n\\[T_v:L^2(\\mathbb T,\\mu_v)\\longrightarrow\\mathcal H_v,\n\\qquad T_vp=p(U)v,\n\\qquad T_v(zf)=UT_vf.\n\\tag{14.32}\\]",
+      "proof_anchor_location": "immediately following proof block",
+      "argument_supplied": "The vector's continuous expectations supply its measure. Define \\(L_v(f)=\\langle v,f(U)v\\rangle\\) for continuous \\(f\\). The calculus from §14.9 makes it linear and positive, and \\(L_v(1)=1\\). Proposition 14.7 gives \\(\\mu_v\\). For Laurent polynomials \\(p,q\\), the adjoint and product identities give \\[\\langle p(U)v,q(U)v\\rangle\n=L_v(\\bar p q)=\\int_{\\mathbb T}\\bar p q\\,d\\mu_v.\n\\tag{14.33}\\] Laurent polynomials are dense in this \\(L^2\\) space: first use the continuous-function density just proved, then uniform polynomial approximation on a finite measure space. Thus (14.33) extends \\(T_v\\) by Cauchy limits to an isometry on all \\(L^2\\). Its range is closed, because a converging sequence of its images has Cauchy preimages in the complete domain. The range contains the polynomial orbit of \\(v\\), whose closure defines \\(\\mathcal H_v\\); hence it is onto. On polynomials, multiplication by \\(z\\) is exactly application of \\(U\\). Both are bounded, so that identity passes to every \\(L^2\\) limit. ∎",
+      "generality": "exact hypotheses in displayed statement and preceding definitions; no broader scope implied",
+      "source_relation": "modern reconstruction, historical distinctions explicit in section25",
+      "author_status": "complete proof supplied; drafter selfcheck is not independent verification",
+      "independent_mathematical_review": "pending"
+    },
+    {
+      "id": "C14.borel-calculus",
+      "anchor": "borel-calculus",
+      "kind": "proposition",
+      "exact_statement": "Proposition 14.9 — measurable functional calculus and domains. For a finite-valued Borel function \\(h:\\mathbb R\\to\\mathbb C\\), define\n\\[\\begin{split}\nD(h(A))&=\\left\\{\\psi:\\int|h(\\lambda)|^2d\\mu_\\psi^A(\\lambda)<\\infty\\right\\},\\\\\nh(A)&=W^{-1}M_{h\\circ a}W\\quad\\hbox{on this domain}.\n\\end{split}\\tag{14.39}\\]\nIt is densely defined, closed, and \\(h(A)^*=\\bar h(A)\\). A real \\(h\\) therefore defines a self-adjoint operator. A bounded \\(h\\) acts on all states, with \\(\\|h(A)\\|\\le\\sup|h|\\). For bounded functions this calculus preserves sums, products, conjugates, and the constant one.",
+      "proof_anchor_location": "immediately following proof block",
+      "argument_supplied": "Multiplication makes the domain test exact. It suffices to prove the statements in the direct sum. Truncating a function to the sets \\(\\{|h\\circ a|\\le n\\}\\) gives vectors in the multiplication domain and converges in norm by dominated convergence, so the domain is dense. If \\(g\\) belongs to the adjoint domain with image \\(k\\), test the adjoint identity on arbitrary square-integrable vectors supported where \\(|h\\circ a|\\le n\\), first in one component at a time. Bounded multiplication there forces \\(k=\\overline{h\\circ a}\\,g\\) on that set. Let \\(n\\to\\infty\\): the product must belong to the direct sum because \\(k\\) does. Conversely, when that product is square integrable, Cauchy–Schwarz proves the adjoint identity for every domain vector. This proves the asserted adjoint, including its domain. Applying the same result twice gives the original multiplication operator, so it is closed by Proposition 14.4. The bounded estimates and algebraic identities follow pointwise and from the square-integral norm. ∎",
+      "generality": "exact hypotheses in displayed statement and preceding definitions; no broader scope implied",
+      "source_relation": "modern reconstruction, historical distinctions explicit in section25",
+      "author_status": "complete proof supplied; drafter selfcheck is not independent verification",
+      "independent_mathematical_review": "pending"
+    },
+    {
+      "id": "C14.fourier-inversion",
+      "anchor": "fourier-inversion",
+      "kind": "proposition",
+      "exact_statement": "Proposition 14.10 — inversion and norm identity on Schwartz space. For \\(f,g\\in\\mathcal S(\\mathbb R)\\),\n\\[f(x)=\\frac1{\\sqrt{2\\pi}}\\int_{\\mathbb R}e^{ikx}\\widehat f(k)dk,\n\\qquad \\int\\bar f g\\,dx=\\int\\overline{\\widehat f}\\,\\widehat g\\,dk.\n\\tag{14.45}\\]",
+      "proof_anchor_location": "immediately following proof block",
+      "argument_supplied": "A Gaussian regulator makes each interchange absolute. For \\(\\epsilon>0\\), put\n\\(\\gamma_\\epsilon(s)=(4\\pi\\epsilon)^{-1/2}e^{-s^2/(4\\epsilon)}\\),\nwhere \\(\\epsilon\\) has units \\(\\mathrm{m^2}\\). The Gaussian integral and its Fourier representation were explicitly proved in (13.39). Substituting (14.44), and using absolute integrability of \\(|f(y)|e^{-\\epsilon k^2}\\), gives \\[\\frac1{\\sqrt{2\\pi}}\\int e^{ikx}e^{-\\epsilon k^2}\\widehat f(k)dk\n=\\int\\gamma_\\epsilon(x-y)f(y)dy.\n\\tag{14.46}\\] The right side tends uniformly to \\(f(x)\\). Indeed \\(f\\) is bounded and uniformly continuous; splitting the normalized Gaussian average into \\(|x-y|<\\delta\\) and its complement bounds the error by its continuity modulus plus \\(2\\|f\\|_\\infty\\int_{|s|\\ge\\delta}\\gamma_\\epsilon(s)ds\\). The last integral tends to zero after \\(s=2\\sqrt\\epsilon u\\), and then \\(\\delta\\) can be made small. On the left, \\(\\widehat f\\in L^1\\), so dominated convergence removes the regulator and proves inversion. Insert the inverse formula for \\(g\\) into \\(\\int\\bar f g\\). Fubini is now justified by \\(f\\in L^1\\) and \\(\\widehat g\\in L^1\\). The inner integral \\((2\\pi)^{-1/2}\\int\\bar f(x)e^{ikx}dx\\) is \\(\\overline{\\widehat f(k)}\\). This gives the second identity in (14.45), including equality of norms. ∎",
+      "generality": "exact hypotheses in displayed statement and preceding definitions; no broader scope implied",
+      "source_relation": "modern reconstruction, historical distinctions explicit in section25",
+      "author_status": "complete proof supplied; drafter selfcheck is not independent verification",
+      "independent_mathematical_review": "pending"
+    },
+    {
+      "id": "C14.plancherel-theorem",
+      "anchor": "plancherel-theorem",
+      "kind": "proposition",
+      "exact_statement": "Proposition 14.11 — Fourier–Plancherel with the physical momentum normalization. The transform (14.44) extends uniquely to a unitary onto map \\(L^2(dx)\\to L^2(dk)\\). With momentum \\(p=\\hbar k\\), the physical transform is\n\\[\\widetilde f(p)=\\frac1{\\sqrt\\hbar}\\widehat f(p/\\hbar)\n=\\frac1{\\sqrt{2\\pi\\hbar}}\\int e^{-ipx/\\hbar}f(x)dx\n\\quad(f\\in\\mathcal S),\n\\qquad \\int|\\widetilde f|^2dp=\\int|f|^2dx.\n\\tag{14.47}\\]\nFor general \\(L^2\\) vectors the transform is defined by norm limits, not by an unjustified absolutely convergent integral.",
+      "proof_anchor_location": "immediately following proof block",
+      "argument_supplied": "An isometry extends through the completion and has closed dense range. Approximate \\(f\\) by Schwartz functions \\(f_n\\). Their transforms are Cauchy by the norm identity. Define the transform of \\(f\\) as that limit; the identity applied to differences proves independence of approximants, linearity, and norm preservation. Its range is closed by completeness and the isometry, and it contains the Schwartz space because the inverse-sign transform on Schwartz space was proved two-sided. Since Schwartz space is dense in the target, the range is the whole target. The inverse extends in the same way. Finally \\(p=\\hbar k\\) gives \\(dp=\\hbar dk\\), and the factor \\(\\hbar^{-1/2}\\) supplies exactly (14.47). ∎",
+      "generality": "exact hypotheses in displayed statement and preceding definitions; no broader scope implied",
+      "source_relation": "modern reconstruction, historical distinctions explicit in section25",
+      "author_status": "complete proof supplied; drafter selfcheck is not independent verification",
+      "independent_mathematical_review": "pending"
+    },
+    {
+      "id": "C14.differential-realization",
+      "anchor": "differential-realization",
+      "kind": "proposition",
+      "exact_statement": "Proposition 14.12 — the actual differential domains on the line. The domain of \\(P\\) is exactly the functions whose weak derivative belongs to \\(L^2(\\mathbb R)\\), and \\(Pf=-i\\hbar f'\\). The domain of \\(H_{\\rm free}\\) is exactly the functions whose weak second derivative belongs to \\(L^2\\), and\n\\[H_{\\rm free}f=-\\frac{\\hbar^2}{2m}f''.\n\\tag{14.49}\\]\nWeak derivatives are defined by compactly supported smooth tests as in (14.13). They give locally absolutely continuous representatives for \\(f\\), and for \\(f'\\) when the second derivative is present. The space \\(C_c^\\infty(\\mathbb R)\\) is a core for each of \\(X,P,H_{\\rm free}\\).",
+      "proof_anchor_location": "immediately following proof block",
+      "argument_supplied": "Fourier multipliers identify the weak derivatives; cutoffs and smoothing identify the cores. For Schwartz tests, integration by parts gives \\(\\widetilde{\\eta'}=(ip/\\hbar)\\widetilde\\eta\\). If \\(p\\widetilde f\\in L^2\\), define \\(w=\\mathcal F_p^{-1}[(ip/\\hbar)\\widetilde f]\\). Plancherel then gives \\(\\langle\\eta,w\\rangle=-\\langle\\eta',f\\rangle\\), proving the weak derivative identity. Conversely, if a weak derivative \\(w\\in L^2\\) exists, the identity extends from compact smooth tests to Schwartz tests by smooth spatial cutoffs; both the test and its derivative converge in \\(L^2\\). Transforming the test identity yields \\(\\widetilde w=(ip/\\hbar)\\widetilde f\\) in distributional tests. To make the conclusion precise even before the right side is known globally square integrable, test with compactly supported smooth functions in momentum. The product there is locally integrable, and the zero-test-function argument of Lemma 14.1 identifies the two functions almost everywhere. Since \\(\\widetilde w\\in L^2\\), the product is globally square integrable. This proves the first domain assertion and action. Two integrations by parts give the same argument for \\(\\widetilde{f''}=-(p^2/\\hbar^2)\\widetilde f\\). Thus existence of a weak second derivative in \\(L^2\\) is equivalent to the second domain in (14.48). The elementary inequality following (14.48) also makes the first derivative square integrable. Applying Lemma 14.1 locally to each derivative gives the representatives just stated. For the core claims, take a smooth cutoff \\(\\chi_R\\) equal to one on \\([-R,R]\\), zero outside \\([-2R,2R]\\), with \\(|\\chi_R'|\\le C/R\\), \\(|\\chi_R''|\\le C/R^2\\). These are obtained by rescaling one fixed smooth cutoff. For \\(P\\), the derivatives of \\(\\chi_Rf\\) are \\(\\chi_Rf'+\\chi_R'f\\); the first term converges to \\(f'\\) by tail integrability and the second tends to zero in norm. For \\(H_{\\rm free}\\), the second derivative is \\(\\chi_Rf''+2\\chi_R'f'+\\chi_R''f\\), and the same bounds prove graph convergence. For \\(X\\), both \\((1-\\chi_R)f\\) and \\(x(1-\\chi_R)f\\) have vanishing norm by the two tail integrals. It remains to smooth each compactly supported vector. Let \\(\\rho_\\delta\\) be a nonnegative smooth bump of integral one supported in \\([-\\delta,\\delta]\\). Translation is continuous in \\(L^2\\): it is so for continuous compact functions by uniform continuity on a fixed compact set, and density plus the norm-preserving property of translation transfers it to all \\(L^2\\). Consequently \\(\\rho_\\delta*f\\to f\\) in \\(L^2\\). One direct bound is \\(\\|\\rho*f\\|_2\\le\\|\\rho\\|_1\\|f\\|_2\\), obtained from weighted Cauchy–Schwarz inside the convolution integral and then Fubini. The same argument for the weak derivatives shows graph convergence for \\(P\\) and \\(H_{\\rm free}\\); differentiation commutes with smoothing, as verified against tests. For \\(X\\), \\[x(\\rho_\\delta*f)=\\rho_\\delta*(xf)+(s\\rho_\\delta(s))*f,\n\\qquad \\|(s\\rho_\\delta(s))*f\\|_2\\le\\delta\\|f\\|_2.\n\\tag{14.50}\\] This identity follows from \\(x=(x-s)+s\\) in the integral, and proves its graph convergence too. Smoothing the compact cutoffs gives \\(C_c^\\infty\\) functions; the cutoff and smoothing limits together prove all three core assertions. ∎",
+      "generality": "exact hypotheses in displayed statement and preceding definitions; no broader scope implied",
+      "source_relation": "modern reconstruction, historical distinctions explicit in section25",
+      "author_status": "complete proof supplied; drafter selfcheck is not independent verification",
+      "independent_mathematical_review": "pending"
+    },
+    {
+      "id": "C14.trace-functional",
+      "anchor": "trace-functional",
+      "kind": "proposition",
+      "exact_statement": "Proposition 14.13 — the statistical functional and its convergence. If \\(R\\ge0\\) has finite trace and \\(B\\) is bounded, then\n\\[\\operatorname{Tr}(RB)=\\sum_j\\langle e_j,RB e_j\\rangle\n=\\sum_j\\langle R^{1/2}e_j,B R^{1/2}e_j\\rangle,\n\\qquad |\\operatorname{Tr}(RB)|\\le\\|B\\|\\operatorname{Tr}R.\n\\tag{14.65}\\]\nThe sums converge absolutely, their value is independent of basis, and the functional is positive when \\(B\\ge0\\).",
+      "proof_anchor_location": "immediately following proof block",
+      "argument_supplied": "Square roots expose absolutely summable quadratic terms. Write \\(S=R^{1/2}\\). Parseval in an intermediate basis gives\n\\(\\sum_j\\|SB e_j\\|^2=\\sum_k\\|B^*S e_k\\|^2\\le\\|B\\|^2\\operatorname{Tr}R\\).\nHere the equality is obtained by expanding the matrix entries, exchanging nonnegative squares with Tonelli, and then using the adjoint identity. Hence Cauchy–Schwarz over the index \\(j\\) makes \\(\\sum_j|\\langle S e_j,SB e_j\\rangle|\\) at most \\(\\|B\\|\\operatorname{Tr}R\\). This is the first series in (14.65). Expanding its two factors in an intermediate basis yields an absolutely convergent double series: the product of the two square-sum bounds controls the sum of absolute values. Swapping its indices then gives \\(\\sum_k\\langle e_k,SBS e_k\\rangle=\\sum_k\\langle S e_k,B S e_k\\rangle\\), proving the second expression. That series is itself absolutely bounded by \\(\\|B\\|\\sum_k\\|S e_k\\|^2\\). If \\(B\\ge0\\), the second expression is the positive trace of \\(SBS\\), so it is nonnegative and independent of basis by (14.64). Every bounded operator is a complex linear combination of four bounded positive operators: split it into the self-adjoint real and imaginary parts, then add and subtract a sufficiently large multiple of \\(I\\) to make each part nonnegative. This uses the estimate \\(|\\langle f,Bf\\rangle|\\le\\|B\\|\\|f\\|^2\\) for a self-adjoint part. Linearity of the absolutely convergent sums therefore proves basis independence for arbitrary \\(B\\). ∎",
+      "generality": "exact hypotheses in displayed statement and preceding definitions; no broader scope implied",
+      "source_relation": "modern reconstruction, historical distinctions explicit in section25",
+      "author_status": "complete proof supplied; drafter selfcheck is not independent verification",
+      "independent_mathematical_review": "pending"
+    },
+    {
+      "id": "C14.density-decomposition",
+      "anchor": "density-decomposition",
+      "kind": "proposition",
+      "exact_statement": "Proposition 14.14 — mixtures and finite-trace spectral decomposition. Every density operator has a countable eigenvector mixture\n\\[\\rho=\\sum_r\\lambda_rP_{\\psi_r},\\qquad\n\\lambda_r>0,\\quad\\sum_r\\lambda_r=1,\n\\quad\\langle\\psi_r,\\psi_s\\rangle=\\delta_{rs}.\n\\tag{14.67}\\]\nThe kernel may have an additional basis with zero weight. Conversely any countable normalized mixture, even with nonorthogonal vectors, defines a density operator.",
+      "proof_anchor_location": "immediately following proof block",
+      "argument_supplied": "A finite trace rules out infinitely many directions above any positive threshold. For \\(\\epsilon>0\\), the range of \\(E_\\rho([\\epsilon,\\|\\rho\\|])\\) is finite dimensional. Otherwise it contains arbitrarily many orthonormal vectors, each with expectation at least \\(\\epsilon\\); extend such a finite orthonormal family to a basis and (14.64) would give \\(\\operatorname{Tr}\\rho\\ge N\\epsilon\\) for arbitrarily large \\(N\\). This is impossible. On that finite reducing subspace, finite Hermitian diagonalization applies. The increasing union of these subspaces for \\(\\epsilon=1/n\\) is dense in the perpendicular complement of the kernel, by strong additivity of the spectral projections. Choose their finite-dimensional eigenbases consistently by retaining the previous eigenvectors and diagonalizing the new reducing complement. This produces countably many positive-eigenvalue vectors and exhausts that complement. Parseval gives the action (14.67), and its trace in the resulting basis is exactly \\(\\sum_r\\lambda_r=1\\). The operator-norm error on discarding all eigenvalues below \\(\\epsilon\\) is at most \\(\\epsilon\\), by the multiplication representation. Thus no continuous positive spectral weight away from zero was silently assumed absent; finite trace has excluded it. Conversely write a proposed mixture as \\(\\sum_rP_{v_r}\\), with \\(v_r=\\sqrt{w_r}\\psi_r\\) and \\(\\sum_r\\|v_r\\|^2=1\\). Here \\(P_vf=v\\langle v,f\\rangle\\) without a normalization requirement. Each rank-one term has norm \\(\\|v_r\\|^2\\), so the series converges in operator norm to a bounded positive operator. Its trace is \\(\\sum_j\\sum_r|\\langle v_r,e_j\\rangle|^2=\\sum_r\\|v_r\\|^2=1\\), by Tonelli and Parseval. This proves the converse. ∎",
+      "generality": "exact hypotheses in displayed statement and preceding definitions; no broader scope implied",
+      "source_relation": "modern reconstruction, historical distinctions explicit in section25",
+      "author_status": "complete proof supplied; drafter selfcheck is not independent verification",
+      "independent_mathematical_review": "pending"
+    },
+    {
+      "id": "C14.partial-trace",
+      "anchor": "partial-trace",
+      "kind": "proposition",
+      "exact_statement": "Proposition 14.15 — the reduced statistical state. For normalized \\(\\Psi\\in\\mathcal H_A\\otimes\\mathcal H_B\\), write \\(\\Psi=\\sum_kv_k\\otimes f_k\\). Then\n\\[\\rho_A=\\sum_kP_{v_k},\\qquad\n\\operatorname{Tr}\\rho_A=1,\n\\qquad \\langle\\Psi,(A\\otimes I)\\Psi\\rangle\n=\\operatorname{Tr}(\\rho_AA)\n\\quad(A\\text{ bounded}).\n\\tag{14.69}\\]\nThe density operator \\(\\rho_A\\) is independent of the chosen basis in \\(\\mathcal H_B\\) and is uniquely determined by these local expectations. For a mixed composite state the same operation extends linearly through a countable mixture, producing its partial trace over \\(B\\).",
+      "proof_anchor_location": "immediately following proof block",
+      "argument_supplied": "Sum the columns, retaining positivity and the full normalization. The columns obey \\(\\sum_k\\|v_k\\|^2=1\\), so the convergent rank-one construction in Proposition 14.14 gives a positive trace-one \\(\\rho_A\\). For finite column sums, orthogonality of the \\(f_k\\) gives \\(\\langle\\Psi,(A\\otimes I)\\Psi\\rangle=\\sum_k\\langle v_k,Av_k\\rangle\\). The finite sums converge to \\(\\Psi\\), the operator is bounded, and the scalar series is absolutely bounded by \\(\\|A\\|\\sum_k\\|v_k\\|^2\\). Passing to the limit proves the identity, including the trace formula from (14.65). The left side does not mention the basis used to expand \\(B\\). If two proposed reduced operators have the same expectations for every bounded \\(A\\), test rank-one projections \\(P_u\\): their diagonal quadratic forms agree. The four polarization tests described in §14.13 then identify every matrix element, so the operators coincide. This proves basis independence and uniqueness. For a composite density operator, use its proved eigenvector mixture \\(\\rho_{AB}=\\sum_rw_rP_{\\Psi_r}\\). Reduce each pure term and sum with the same weights. Expanding the pure columns gives one countable rank-one sum with total squared column norm \\(\\sum_rw_r=1\\), so positivity, trace one, and convergence follow from the same argument. The expectation identity is linear and absolutely bounded by \\(\\|A\\|\\); it therefore passes through the sum. Uniqueness makes the result independent of the mixture decomposition. ∎",
+      "generality": "exact hypotheses in displayed statement and preceding definitions; no broader scope implied",
+      "source_relation": "modern reconstruction, historical distinctions explicit in section25",
+      "author_status": "complete proof supplied; drafter selfcheck is not independent verification",
+      "independent_mathematical_review": "pending"
+    },
+    {
+      "id": "C14.ac-lemma",
+      "anchor": "ac-lemma",
+      "kind": "lemma",
+      "exact_statement": "Lemma 14.1 — weak derivative and boundary values. Condition (14.13) holds exactly when \\(f\\) has an absolutely continuous representative with ordinary derivative \\(w\\) almost everywhere. For that representative,\n\\[f(x)=f(0)+\\int_0^xw(s)ds,\n\\qquad |f(0)|,|f(L)|\n\\le L^{-1/2}\\|f\\|+L^{1/2}\\|w\\|.\n\\tag{14.14}\\]",
+      "proof_anchor_location": "immediately following proof block",
+      "argument_supplied": "Subtract a primitive and test the constant remainder. Since the interval is finite, \\(w\\in L^1\\) by Cauchy–Schwarz. Its primitive \\(F(x)=\\int_0^xw(s)ds\\) is absolutely continuous and has derivative \\(w\\) almost everywhere. Integration by parts against a test function shows \\(h=f-F\\) obeys \\(\\int h\\eta'=0\\). If a test function \\(\\zeta\\) has integral zero, its primitive is again smooth and compactly supported inside the interval; hence \\(\\int h\\zeta=0\\). Fix a smooth compactly supported \\(\\zeta_0\\) of integral one. Subtracting \\((\\int\\eta)\\zeta_0\\) from any test \\(\\eta\\) gives \\(\\int h\\eta=c\\int\\eta\\), with \\(c=\\int h\\zeta_0\\). This identity forces \\(h=c\\) almost everywhere. For completeness, approximate the indicator of any closed interior subinterval by smooth cutoffs bounded between zero and one, converging pointwise away from its endpoints. Dominated convergence gives zero integral of \\(h-c\\) on every such interval. The primitive of \\(h-c\\) is therefore constant on the interior; the fundamental theorem for its absolutely continuous primitive gives \\(h-c=0\\) almost everywhere. Thus \\(f=F+c\\) has the stated representative. Conversely, integration by parts for an absolutely continuous function proves (14.13). For any \\(x\\), (14.14)'s identity gives \\(|f(0)|\\le|f(x)|+\\int_0^L|w|\\). Average in \\(x\\), then use Cauchy–Schwarz on both integrals. The result is the displayed endpoint bound. Starting from \\(f(L)=f(x)+\\int_x^Lw\\) gives the other endpoint. ∎",
+      "generality": "exact hypotheses in displayed statement and preceding definitions; no broader scope implied",
+      "source_relation": "modern reconstruction, historical distinctions explicit in section25",
+      "author_status": "complete proof supplied; drafter selfcheck is not independent verification",
+      "independent_mathematical_review": "pending"
+    },
+    {
+      "id": "C14.trigonometric-factorization",
+      "anchor": "trigonometric-factorization",
+      "kind": "lemma",
+      "exact_statement": "Lemma 14.2 — factorization of a nonnegative trigonometric polynomial. If a Laurent polynomial \\(q\\) is real and nonnegative on \\(\\mathbb T\\), there is an ordinary polynomial \\(r\\) such that\n\\[q(z)=|r(z)|^2\\quad(|z|=1).\n\\tag{14.24}\\]",
+      "proof_anchor_location": "immediately following proof block",
+      "argument_supplied": "Pair reciprocal roots, and split the even roots on the circle. The zero polynomial has \\(r=0\\); a nonnegative constant has its ordinary nonnegative square root. Otherwise let \\(N\\) be the largest nonzero positive or negative degree. Reality on the circle forces the coefficients to obey \\(q_{-k}=\\overline{q_k}\\): multiply by an integer exponential and integrate over the circle to identify each coefficient. Thus both extreme coefficients are nonzero. The ordinary polynomial \\(Q(z)=z^Nq(z)\\) has degree \\(2N\\), nonzero constant coefficient, and satisfies \\[Q(z)=z^{2N}\\overline{Q(1/\\bar z)}.\n\\tag{14.25}\\] This follows directly by comparing its coefficients. Its nonzero roots, with multiplicities, therefore occur in pairs \\(\\alpha,1/\\bar\\alpha\\). A root on the circle has even multiplicity. To verify the latter assertion, set \\(z=e^{it}\\) near that root: \\(q(e^{it})\\) is a real analytic nonnegative function. Its first nonzero Taylor term cannot have odd order, since that would reverse its sign. The change of variable has nonzero derivative, so this order equals the polynomial root's multiplicity. Choose one root from each off-circle reciprocal pair, with multiplicities, and half of each circle-root multiplicity. There are \\(N\\) roots in this list. Let \\(r_0\\) be the monic polynomial with exactly these roots. The polynomial \\(z^Nr_0(z)\\overline{r_0(1/\\bar z)}\\) has degree \\(2N\\), nonzero leading and constant coefficients, and exactly the same roots as \\(Q\\). Polynomial factorization therefore makes them constant multiples. On the circle this says \\(q=c|r_0|^2\\). Choose a point that is not a root. The nonnegative, nonzero \\(q\\) is positive there, so \\(c>0\\). Taking \\(r=\\sqrt c\\,r_0\\) proves (14.24). ∎",
+      "generality": "exact hypotheses in displayed statement and preceding definitions; no broader scope implied",
+      "source_relation": "modern reconstruction, historical distinctions explicit in section25",
+      "author_status": "complete proof supplied; drafter selfcheck is not independent verification",
+      "independent_mathematical_review": "pending"
+    },
+    {
+      "id": "C14.self-adjoint-spectral",
+      "anchor": "self-adjoint-spectral",
+      "kind": "theorem",
+      "exact_statement": "Theorem 14.1 — real multiplication with the exact domain. Let \\(A\\) be densely defined and self-adjoint on a separable complex Hilbert space. There are finite measures \\(\\mu_j\\) on the circle, with \\(\\mu_j(\\{1\\})=0\\), and a unitary map \\(W\\) from \\(\\mathcal H\\) onto the direct sum in (14.34), such that\n\\[\\begin{split}\nWD(A)&=\\left\\{f:\\sum_j\\int|a(z)f_j(z)|^2d\\mu_j(z)<\\infty\\right\\},\\\\\n(WAW^{-1}f)_j(z)&=a(z)f_j(z),\n\\qquad a(z)=ia_0\\frac{1+z}{1-z}\\in\\mathbb R\\quad(z\\in\\mathbb T\\setminus\\{1\\}).\n\\end{split}\\tag{14.35}\\]\nThe displayed domain is a subset of the direct sum, so square integrability of \\(f\\) itself is also required. The reference \\(a_0>0\\) has the units of \\(A\\).",
+      "proof_anchor_location": "immediately following proof block",
+      "argument_supplied": "Invert the Cayley transform without dropping its range condition. Apply (14.34) to the Cayley unitary \\(C\\) of (14.22). Under its representation, \\(C\\) is multiplication by \\(z\\). A function supported at \\(z=1\\) would be a fixed vector of that multiplication. By (14.23) no nonzero fixed vector exists; in particular each constant function times \\(1_{\\{1\\}}\\) has zero norm, giving \\(\\mu_j(\\{1\\})=0\\). For \\(z=e^{i\\theta}\\ne1\\), direct cancellation of half-angle exponentials gives \\(a(z)=-a_0\\cot(\\theta/2)\\), a real value. Also \\[\\frac1{|1-z|^2}\n=\\frac14\\left(1+\\frac{|a(z)|^2}{a_0^2}\\right).\n\\tag{14.36}\\] One can verify this by \\(|1-e^{i\\theta}|^2=4\\sin^2(\\theta/2)\\) and \\(1+\\cot^2=\\csc^2\\). The range of \\(I-C\\) consists exactly of vectors of the form \\(f_j=(1-z)g_j\\), with \\((g_j)\\) square summable in the direct sum. Since the point one has zero measure, (14.36) says precisely that this is equivalent to both \\(f\\) and \\(af\\) being square integrable. By (14.23) that range is \\(D(A)\\), and its last identity gives \\(Af=ia_0(1+z)g=af\\) in these coordinates. This proves (14.35), including the full domain. ∎",
+      "generality": "exact hypotheses in displayed statement and preceding definitions; no broader scope implied",
+      "source_relation": "modern reconstruction, historical distinctions explicit in section25",
+      "author_status": "complete proof supplied; drafter selfcheck is not independent verification",
+      "independent_mathematical_review": "pending"
+    },
+    {
+      "id": "C14.spectral-evolution",
+      "anchor": "spectral-evolution",
+      "kind": "theorem",
+      "exact_statement": "Theorem 14.2 — self-adjoint Hamiltonians generate the stated evolution. The maps (14.41) are unitary, satisfy \\(U(t+s)=U(t)U(s)\\), \\(U(0)=I\\), and are strongly continuous. They preserve \\(D(H)\\). The norm derivative of \\(U(t)\\psi\\) exists exactly when \\(\\psi\\in D(H)\\); then\n\\[i\\hbar\\frac{d}{dt}U(t)\\psi=HU(t)\\psi=U(t)H\\psi.\n\\tag{14.42}\\]\nOn that domain this is the unique norm-differentiable Schrödinger solution with the given initial state.",
+      "proof_anchor_location": "immediately following proof block",
+      "argument_supplied": "Control the phase differences in the actual spectral measure. The multiplier has modulus one, its inverse is the conjugate phase, and its product law is the scalar exponential law. These facts prove unitarity and composition. Strong continuity follows from\n\\(\\|(U(t)-U(s))\\psi\\|^2=\\int|e^{-it\\lambda/\\hbar}-e^{-is\\lambda/\\hbar}|^2d\\mu_\\psi^H\\): the integrand tends pointwise to zero and is bounded by four on a finite measure. Multiplication by a phase preserves the weighted integral defining \\(D(H)\\). If \\(\\psi\\in D(H)\\), the difference quotient converges pointwise to \\(-i\\lambda e^{-it\\lambda/\\hbar}/\\hbar\\), and its absolute value is at most \\(|\\lambda|/\\hbar\\). This bound follows from \\(e^{ix}-1=i\\int_0^xe^{is}ds\\). The error from the proposed derivative is therefore dominated in squared norm by \\(4\\lambda^2/\\hbar^2\\), which is integrable exactly under the domain hypothesis. Dominated convergence proves (14.42). Conversely, suppose the norm difference quotient at zero converges. It is norm bounded. Fatou's inequality in the multiplication representation gives\n\\(\\int\\lambda^2d\\mu_\\psi^H/\\hbar^2\\le\\liminf_{t\\to0}\\|(U(t)-I)\\psi/t\\|^2<\\infty\\).\nThus \\(\\psi\\in D(H)\\). A derivative at any other time reduces to this case by multiplying by the bounded inverse \\(U(-t)\\). Finally suppose \\(\\phi(t)\\in D(H)\\) is norm differentiable and satisfies the equation. Differentiate \\(U(-t)\\phi(t)\\) by a difference quotient. The part varying \\(\\phi\\) tends to \\(U(-t)\\dot\\phi(t)\\) by boundedness and strong continuity. The part varying \\(U(-t)\\) on the fixed vector \\(\\phi(t)\\in D(H)\\) has the derivative just proved. The two terms cancel by the equation and the commuting multiplier identity. Hence the product is constant, proving uniqueness. ∎",
+      "generality": "exact hypotheses in displayed statement and preceding definitions; no broader scope implied",
+      "source_relation": "modern reconstruction, historical distinctions explicit in section25",
+      "author_status": "complete proof supplied; drafter selfcheck is not independent verification",
+      "independent_mathematical_review": "pending"
+    }
+  ],
+  "postulates": [
+    {
+      "id": "C14.M1",
+      "anchor": "states",
+      "claim": "pure preparations are rays in chosen complex Hilbertspace"
+    },
+    {
+      "id": "C14.M2",
+      "anchor": "projection-postulate",
+      "claim": "projective/Borel spectral measures identified with outcome probabilities"
+    },
+    {
+      "id": "C14.M3",
+      "anchor": "finite-statistics",
+      "claim": "linearity/positivity of statistical functionals and optional effects measurement model explicitly assumed"
+    },
+    {
+      "id": "C14.M4",
+      "anchor": "trace",
+      "claim": "positive finite-trace density operators adopted statistical state class; noallpositivefunctional representation claim"
+    },
+    {
+      "id": "C14.M5",
+      "anchor": "tensor",
+      "claim": "independent-system composition represented by Hilbert tensor product"
+    }
+  ],
+  "auxiliary_proofs": [
+    "bounded-operator norm completeness/adjoint identities",
+    "countable orthonormal coordinates",
+    "nonreal resolvent and closedrange",
+    "inverse Cayley weighted-domain identity",
+    "regular measure construction with metric outermeasure/Borel proof",
+    "continuous functions dense in cyclicL2 measures",
+    "spectral essential-range approximate vectors",
+    "weak second-derivative domain and graph cores",
+    "finite-band kernels and tested delta/Jacobian identities",
+    "bounded unitary representation/domain invariance and Weyl identity",
+    "variance weakcommutator and Gaussianmoments",
+    "integrated-normalization crossParseval and4/(pi N) tailbound",
+    "Neumann cosine diagonal domain/selfadjointness",
+    "separability of concrete L2(R^d) via rational step functions",
+    "Cayley-reference-scale independence: bounded Möbius relation, Neumannseries denominator inverse, circlemeasure pushforward, identical real PVM"
+  ],
+  "metrics": {
+    "word_tokens_including_math": 20167,
+    "sections": 28,
+    "numbered_equations": 76,
+    "propositions": 15,
+    "lemmas": 2,
+    "theorems": 2,
+    "full_proof_blocks": 19,
+    "solved_problems": 8,
+    "computed_figures": 4,
+    "references": 9,
+    "historical_source_claims": 16
+  },
+  "source_masters": "book/research/ch14-source-masters.json",
+  "source_claims": "book/research/ch14-source-claims.json",
+  "equation_claims": "book/research/ch14-equation-claims.json",
+  "figures_ledger": "book/research/ch14-figures.json",
+  "computations": {
+    "script": "book/code/ch14_compute.py",
+    "output": "book/code/ch14-results.json",
+    "status": "executed assertions passed",
+    "environment": "saved in actual results",
+    "precision": "double precision; no interval certification claim",
+    "parameters": "all dimensionless model variables and physical conversions in results/captions",
+    "checks": "256/512 GaussLegendre plus independent scalarquadrature; energy CDF vs momentum measure; direct partialtrace and matrix expectations; integrated-normalization exactoverlap and provedtailbound; finiteCayley and density matrix checks",
+    "seed": 1729
+  },
+  "source_access_limits": [
+    "1927 GDZ scans are image-only;74page OCR responses acquired, only selected passages read, controlling pageimages viewed",
+    "1930 original full PDFs acquired but only first original pages inspected, notfullpaper collation",
+    "1932book catalogue and contents only",
+    "HNV2019 bilingual is a separate retypeset translation; original1928controls",
+    "GDZ originalPDFarchivecoverterms preserved; no facsimile embedded",
+    "Earlier wrong EuDMLroute159360 was unrelated and not used; manifest404 response renamed aserrorHTML rather than acceptedJSON"
+  ],
+  "unresolved": [
+    "Independent mathematical and historical/source reviews remain pending",
+    "Explicit global proof/corpus obligations remain as listed; no universal representation, generic QFT or converseStone theorem claimed",
+    "1930originals firstpages only and1932book metadata only; no fullcollation claim",
+    "No authenticfacsimile embedded under an unverified reuse claim; conditional request doesnotrequire one"
+  ],
+  "freeze": {
+    "sha256": "0d8e0d44187be9f90a0f351a5293059a897565149642efd83d911ab7887b6a45",
+    "date_utc": "2026-12-09T09:10:59.364750+00:00",
+    "state": "preserve manuscript mathematics pending independent reviewer requests",
+    "report": "book/research/ch14-validation.json",
+    "previous_sha256": "1f2f9b4119e1afb316b8adea4aeff2ded33b99a81fda5c905ff05a4e41d8bd36",
+    "repair": "Added explicit auxiliary Cayley-scale independence proof in14.13; no numbered equation, problem, or figure change"
+  }
+}

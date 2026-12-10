@@ -1,0 +1,201 @@
+{
+  "status": "Author source collation frozen for bounded review; substantive access/corpus obligations remain open",
+  "records": [
+    {
+      "id": "anderson1961",
+      "file": "book\\research\\ch32-source-anderson1961.pdf",
+      "url": "https://web.archive.org/web/20250702234241id_/https://www.electronicsandbooks.com/edt/manual/Magazine/P/Physical%20Review/Physical%20Review%201960-1962/root/data/PhysRev%201960-1962/pdf/PR/v124/i1/PR_v124_p41_1.pdf",
+      "doi": "10.1103/PhysRev.124.41",
+      "sha256": "6b2956abf0b0da609e1a8285e15b771f7e652e218cda834b94cdaa8afc999ed8",
+      "bytes": 2549007,
+      "original_page_images_actually_viewed": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "actual_pdf_page_count": 13
+    },
+    {
+      "id": "schriefferwolff1966",
+      "file": "book\\research\\ch32-source-schriefferwolff1966.pdf",
+      "url": "https://web.archive.org/web/20250702205438id_/https://www.electronicsandbooks.com/edt/manual/Magazine/P/Physical%20Review/Physical%20Review%201966/root/data/PhysRev%201966/pdf/PR/v149/i2/PR_v149_p491_1.pdf",
+      "doi": "10.1103/PhysRev.149.491",
+      "sha256": "d0283c1a5a4eb5697e17906d5d363853637866a4387a6ddbaa0c81772e18a22a",
+      "bytes": 359548,
+      "original_page_images_actually_viewed": [
+        491,
+        492
+      ],
+      "actual_pdf_page_count": 2
+    },
+    {
+      "id": "kondo1964",
+      "file": "book\\research\\ch32-source-kondo1964.pdf",
+      "url": "https://jmschwarztheorygroup.org/phy576/PHY576.KONDO.pdf",
+      "doi": "10.1143/PTP.32.37",
+      "sha256": "9acca193b5007789085d98dcdffbe3f42f3b93d7723042733c7c262ccfbe29af",
+      "bytes": 993957,
+      "original_page_images_actually_viewed": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "actual_pdf_page_count": 13
+    },
+    {
+      "id": "ayh1970",
+      "file": "book\\research\\ch32-source-ayh1970.pdf",
+      "url": "https://users.ictp.it/~mkiselev/Problems/Club/yuval_anderson_hamann.pdf",
+      "doi": "10.1103/PhysRevB.1.4464",
+      "sha256": "caf1aa40d906ff8fdc84e229d4f3ce70b2c6912a347645514fb1425628d6d269",
+      "bytes": 1475792,
+      "original_page_images_actually_viewed": [
+        4464,
+        4465,
+        4466,
+        4467,
+        4468,
+        4469,
+        4470,
+        4471,
+        4472,
+        4473
+      ],
+      "actual_pdf_page_count": 10
+    },
+    {
+      "id": "ay1969",
+      "file": "book\\research\\ch32-source-ay1969.pdf",
+      "url": "https://users.ictp.it/~mkiselev/Problems/Club/anderson_yuval.pdf",
+      "doi": "10.1103/PhysRevLett.23.89",
+      "sha256": "1fad6caefe2d0fa1ad2756a5419ccf09626447a07d94d75379ee4791673d2014",
+      "bytes": 563036,
+      "original_page_images_actually_viewed": [
+        89,
+        90,
+        91,
+        92
+      ],
+      "scope": "All four original article pages visually inspected; preceding/following unrelated article matter excluded.",
+      "actual_pdf_page_count": 4
+    }
+  ],
+  "missing_core_originals": [
+    "Anderson1970 poor-man scaling full six original pages",
+    "Wilson1975 complete original, especially VII–IX and documentary trail",
+    "Yuval–Anderson1970 PRB1,1522–1528 full original",
+    "Anderson1967 PRL18,1049–1051 full original",
+    "Anderson1967 PR164,352–359 full original",
+    "BasicNotions scaling reprint errata texts, not just contents",
+    "Complete precursor/competing infrared original and corrections trail"
+  ],
+  "excluded_misidentified_candidates": [
+    "ch32-source-lecture-kondo-extract.pdf is6page lecture, notKondo13page original",
+    "ch32-source-wilson-popular-compilation.pdf is22page popular compilation, notWilson1975RMP68pages"
+  ],
+  "kondo_access": "Root downloaded public coursemirror using normal Mozilla UA/AcceptPDF, noauthentication; master preserved under sources/primary/ch32-root-kondo1964.pdf. Publisher guestcache OCR and expireddownload URLs remain distinct, noimage claim based on them.",
+  "manuscript_sha256": "402ecce8422ba94133443b1d9b9ffe7a7bbaf674d3f3892b20a53f566a07a639",
+  "metadata_only": [
+    {
+      "id": "yuvalanderson1970",
+      "doi": "10.1103/PhysRevB.1.1522",
+      "authors": [
+        "G. Yuval",
+        "P. W. Anderson"
+      ],
+      "title": "Exact Results for the Kondo Problem: One-Body Theory and Extension to Finite Temperature",
+      "pages": "1522–1528",
+      "received": "1969-09-23",
+      "issue": "1970-02-15",
+      "source": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.1.1522",
+      "original_images_viewed": []
+    },
+    {
+      "id": "wilson1975",
+      "doi": "10.1103/RevModPhys.47.773",
+      "authors": [
+        "Kenneth G. Wilson"
+      ],
+      "title": "The renormalization group: Critical phenomena and the Kondo problem",
+      "pages": "773–840",
+      "issue": "1975-10-01",
+      "source": "https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.47.773",
+      "original_images_viewed": []
+    },
+    {
+      "id": "anderson1970",
+      "doi": "10.1088/0022-3719/3/12/008",
+      "authors": [
+        "P. W. Anderson"
+      ],
+      "title": "A poor man's derivation of scaling laws for the Kondo problem",
+      "journal": "Journal of Physics C: Solid State Physics3(12)",
+      "pages": "2436–2441",
+      "original_images_viewed": []
+    },
+    {
+      "id": "orthogonality1967",
+      "doi": "10.1103/PhysRevLett.18.1049",
+      "received": "1967-03-27",
+      "issue": "1967-06-12",
+      "original_images_viewed": []
+    },
+    {
+      "id": "anderson1967ground",
+      "doi": "10.1103/PhysRev.164.352",
+      "received": "1967-07-21",
+      "issue": "1967-12-10",
+      "original_images_viewed": []
+    }
+  ],
+  "reprint_preview": {
+    "path": "research\\ch32-source-basicnotions-preview.pdf",
+    "url": "https://api.pageplace.de/preview/DT0400.9780429962660_A35154996/preview-9780429962660_A35154996.pdf",
+    "sha256": "ac23cc1d37da0a35f4842424ae34c5837c1d99b07e4bf3d23743b0b3f0c08502",
+    "pdf_pages": 57,
+    "actual_page_images_viewed_one_based": [
+      5,
+      12
+    ],
+    "identification": "Accessed CRC2018 reprint preview; copyright page states first published1984 by Westview Press; contentsxi has Errata labels. Actual correction texts not included/read."
+  },
+  "literal_source_discrepancies": [
+    {
+      "source": "Anderson1961p51",
+      "detail": "Printed57 level-sum heat and58 factor distinguished from stationary physical HF double-counting subtraction. Printed59 rho_d differs from normalized22 and dimensions. No cause/erratum/novelty inferred."
+    },
+    {
+      "source": "Anderson1961p47",
+      "detail": "Printed n_up=.822,n_down=.178,m=.644 retained; exact selected HF root .823936920554/.176063079446/.647873841108 shown separately."
+    },
+    {
+      "source": "AYH1970p4473",
+      "detail": "Source explicitly states divide A11–A13 by(2−epsilon_0) after physical-cutoff match; subscript0 preserved."
+    },
+    {
+      "source": "SW1966p492",
+      "detail": "Bare10b potential combines +Jold/4 after nd1; modern coefficientW=(Asum+Bsum)/4, not bareWold alone."
+    }
+  ],
+  "checkpoint_correction": "Old checkpoint mention of Bailyn as Kondo1964p49 precursor was erroneous and is not in manuscript/reference attribution. Actual reference page inspected; no Bailyn attribution retained."
+}

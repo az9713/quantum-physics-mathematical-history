@@ -1,0 +1,278 @@
+{
+  "status": "author_checked_independent_review_pending",
+  "figures": [
+    {
+      "id": "C14.F1",
+      "caption_number": "14.1",
+      "svg_file": "workspace\\book\\figures\\ch14-phase-boundary.svg",
+      "svg_sha256": "f39651e3b50475ea0bb470ad5d700ed02a112c05bfd0ce09b613d643f8c2c311",
+      "png_file": "workspace\\book\\figures\\ch14-phase-boundary.png",
+      "png_sha256": "41bdc0610dc280ff4f22a4b340182c34e279107b7213c7b55e225e9d3da3a714",
+      "code": "book/code/ch14_compute.py",
+      "exact_inputs_and_actual_results": {
+        "id": "14.1",
+        "file": "workspace\\book\\figures\\ch14-phase-boundary.svg",
+        "variables": "t=theta/(2pi), momentum=pL/(2pi hbar), E_r=(2pi hbar)^2/(2mL^2)",
+        "theta_range": [
+          0,
+          6.283185307179586
+        ],
+        "points": 1001,
+        "midpoint_ground_E_over_Er": 0.25,
+        "scope": "Static domain family; no adiabatic change-of-domain evolution inferred",
+        "checks": "endpoint spectra relabel n->n+1; theta=pi ground doublet n=0,-1"
+      },
+      "scientific_author_check": "Exact phase-boundary p_n and E_n formulas; theta2pi spectrum relabel; theta pi ground doublet and1/4 energy; static domain family only",
+      "visual_author_check": {
+        "standalone_png_actually_viewed": true,
+        "mobile_left_capture_actually_viewed": true,
+        "mobile_right_capture_actually_viewed": true,
+        "desktop_SVG_geometry_checked": true,
+        "mobile_width": 390,
+        "desktop_width": 1440,
+        "behavior": "shared CSS minimum680px figure width with local horizontal scrolling; full SVG enlargement links; no document overflow",
+        "scope_note": "Figure/caption content unchanged by final added auxiliary proof paragraph; final automatic browser/geometry check passed on frozen manuscript"
+      },
+      "independent_scientific_review": "pending",
+      "rights": "Original computed scientific diagram; no third-party artwork"
+    },
+    {
+      "id": "C14.F2",
+      "caption_number": "14.2",
+      "svg_file": "workspace\\book\\figures\\ch14-energy-band.svg",
+      "svg_sha256": "c55a06d418f24daa7e5bf47176fb609c0725049c7cb691bd891a9318a94e6fe9",
+      "png_file": "workspace\\book\\figures\\ch14-energy-band.png",
+      "png_sha256": "a65953ee6d324f8ea8cf227084ec05c0654ddab67b572571f21e61127d7fde0d",
+      "code": "book/code/ch14_compute.py",
+      "exact_inputs_and_actual_results": {
+        "id": "14.2",
+        "file": "workspace\\book\\figures\\ch14-energy-band.svg",
+        "variables": "xi=x/sigma; kappa=sigma*p/hbar; E0=hbar^2/(2m sigma^2); initial x0=0, sigma*p0/hbar=1.2",
+        "band_kappa": [
+          -2.0,
+          2.0
+        ],
+        "energy_band_over_E0": [
+          0,
+          4.0
+        ],
+        "band_weight_exact": 0.9452007082227536,
+        "band_weight_momentum_quadrature": 0.9452007082227534,
+        "displayed_position_window": [
+          -12,
+          12
+        ],
+        "projected_weight_in_displayed_window": 0.9392969894387666,
+        "omitted_position_weight": 0.005903718783986989,
+        "proved_omitted_tail_upper_bound": 0.08465818124565465,
+        "tail_bound_argument": "One integration by parts gives |phi_band(xi)| <= C/|xi|, C=(|g(K)|+|g(-K)|+integral|gprime|)/sqrt(2pi)=2g(k0)/sqrt(2pi); integrate squared bound outside R=12",
+        "Gauss_Legendre_orders": [
+          256,
+          512
+        ],
+        "max_amplitude_order_difference": 2.2774798629677725e-15,
+        "independent_scalar_quadrature": [
+          {
+            "xi": 0.0,
+            "complex_amplitude": [
+              0.5501699380274996,
+              0.0
+            ],
+            "difference": 1.1102230246251565e-15
+          },
+          {
+            "xi": 1.0,
+            "complex_amplitude": [
+              0.2327931431129074,
+              0.4029501542165982
+            ],
+            "difference": 1.4988010832439613e-15
+          },
+          {
+            "xi": 4.0,
+            "complex_amplitude": [
+              0.04475170687659687,
+              -0.026932428173105462
+            ],
+            "difference": 2.083474391183281e-15
+          },
+          {
+            "xi": 10.0,
+            "complex_amplitude": [
+              0.01576389298227077,
+              -0.01045664534182903
+            ],
+            "difference": 1.78396384793162e-15
+          }
+        ],
+        "qualification": "Projected squared amplitude has total integral equal to band probability, not one; no state-update postulate inferred"
+      },
+      "scientific_author_check": "Gaussian physical Fourier/Jacobian formula, exactCDF vs independent momentum quadrature,256/512GaussLegendre plus scalar real/imag checks; projected norm deliberately notone; finitewindow tails recorded",
+      "visual_author_check": {
+        "standalone_png_actually_viewed": true,
+        "mobile_left_capture_actually_viewed": true,
+        "mobile_right_capture_actually_viewed": true,
+        "desktop_SVG_geometry_checked": true,
+        "mobile_width": 390,
+        "desktop_width": 1440,
+        "behavior": "shared CSS minimum680px figure width with local horizontal scrolling; full SVG enlargement links; no document overflow",
+        "scope_note": "Figure/caption content unchanged by final added auxiliary proof paragraph; final automatic browser/geometry check passed on frozen manuscript"
+      },
+      "independent_scientific_review": "pending",
+      "rights": "Original computed scientific diagram; no third-party artwork"
+    },
+    {
+      "id": "C14.F3",
+      "caption_number": "14.3",
+      "svg_file": "workspace\\book\\figures\\ch14-partial-trace.svg",
+      "svg_sha256": "873019cb9056ac6e0d10f9c248f71fdd04fecdaeceeeffaea2c6566132f26320",
+      "png_file": "workspace\\book\\figures\\ch14-partial-trace.png",
+      "png_sha256": "986a759b5a8a0f29cdfed82e74f527b54d8a0455f27178fa02fb51b14c8fe76f",
+      "code": "book/code/ch14_compute.py",
+      "exact_inputs_and_actual_results": {
+        "id": "14.3",
+        "file": "workspace\\book\\figures\\ch14-partial-trace.svg",
+        "model": "psi=cos(theta)|00>+sin(theta)|11>, 0<=theta<=pi/4; abstract two-level factors",
+        "units": "All coefficients, purities and matrix expectations dimensionless",
+        "midpoint_theta": 0.39269908169872414,
+        "midpoint_local_purity": 0.75,
+        "midpoint_joint_SS": 0.7071067811865476,
+        "endpoint_local_purity": 0.5000000000000002,
+        "checks": "direct matrix partial trace, trace-one, analytic purity, direct joint pure/mixed expectations"
+      },
+      "scientific_author_check": "Direct2x2 partialtrace and4x4 pure/mixed joint matrices compared with analytic probabilities/purity/correlation at501points; no thermal inference",
+      "visual_author_check": {
+        "standalone_png_actually_viewed": true,
+        "mobile_left_capture_actually_viewed": true,
+        "mobile_right_capture_actually_viewed": true,
+        "desktop_SVG_geometry_checked": true,
+        "mobile_width": 390,
+        "desktop_width": 1440,
+        "behavior": "shared CSS minimum680px figure width with local horizontal scrolling; full SVG enlargement links; no document overflow",
+        "scope_note": "Figure/caption content unchanged by final added auxiliary proof paragraph; final automatic browser/geometry check passed on frozen manuscript"
+      },
+      "independent_scientific_review": "pending",
+      "rights": "Original computed scientific diagram; no third-party artwork"
+    },
+    {
+      "id": "C14.F4",
+      "caption_number": "14.4",
+      "svg_file": "workspace\\book\\figures\\ch14-integrated-normalization.svg",
+      "svg_sha256": "01739f611717a8c16570ab9613fc3bd383d86afe55c5c2d1a13f4ca8f4c66a10",
+      "png_file": "workspace\\book\\figures\\ch14-integrated-normalization.png",
+      "png_sha256": "65eb4d0322cf2cc8afc23d20fe20ce13d8e3bf539f53fd9b999ac61f2dff365a",
+      "code": "book/code/ch14_compute.py",
+      "exact_inputs_and_actual_results": {
+        "id": "14.4",
+        "file": "workspace\\book\\figures\\ch14-integrated-normalization.svg",
+        "variables": "dimensionless lambda in [-pi,pi]; u_n=exp(i*n*lambda)/sqrt(2pi); X_n(B)=integral_B conjugate(u_n) dlambda",
+        "B": [
+          -0.7,
+          1.3
+        ],
+        "D": [
+          0.2,
+          2.0
+        ],
+        "exact_overlap_measure": 1.1,
+        "partial_sums": [
+          {
+            "N": 4,
+            "sum_real": 1.1165429371777633,
+            "sum_imag": -4.7704895589362195e-18,
+            "error": 0.01654293717776323,
+            "bound": 0.3183098861837907
+          },
+          {
+            "N": 8,
+            "sum_real": 1.101743685885766,
+            "sum_imag": 4.7704895589362195e-18,
+            "error": 0.001743685885766011,
+            "bound": 0.15915494309189535
+          },
+          {
+            "N": 16,
+            "sum_real": 1.1000415906231409,
+            "sum_imag": -3.670701980221236e-17,
+            "error": 4.159062314079698e-05,
+            "bound": 0.07957747154594767
+          },
+          {
+            "N": 32,
+            "sum_real": 1.099749783122462,
+            "sum_imag": -4.9619190050156914e-17,
+            "error": 0.00025021687753801203,
+            "bound": 0.039788735772973836
+          },
+          {
+            "N": 64,
+            "sum_real": 1.100155147997946,
+            "sum_imag": 6.062384210088478e-17,
+            "error": 0.0001551479979458037,
+            "bound": 0.019894367886486918
+          },
+          {
+            "N": 128,
+            "sum_real": 1.1000282314145773,
+            "sum_imag": -1.3659083900833396e-16,
+            "error": 2.823141457719558e-05,
+            "bound": 0.009947183943243459
+          },
+          {
+            "N": 256,
+            "sum_real": 1.0999914346502415,
+            "sum_imag": -1.0524426721282044e-16,
+            "error": 8.565349758571372e-06,
+            "bound": 0.0049735919716217296
+          },
+          {
+            "N": 512,
+            "sum_real": 1.100002278187823,
+            "sum_imag": -2.0611712973375945e-17,
+            "error": 2.278187822835065e-06,
+            "bound": 0.0024867959858108648
+          },
+          {
+            "N": 1024,
+            "sum_real": 1.0999996081605343,
+            "sum_imag": -1.610060243911798e-17,
+            "error": 3.918394657631552e-07,
+            "bound": 0.0012433979929054324
+          },
+          {
+            "N": 2048,
+            "sum_real": 1.1000001629620582,
+            "sum_imag": -1.3114973262010508e-16,
+            "error": 1.62962058070093e-07,
+            "bound": 0.0006216989964527162
+          },
+          {
+            "N": 4096,
+            "sum_real": 1.0999999725415601,
+            "sum_imag": 8.98965496779972e-18,
+            "error": 2.7458439966210335e-08,
+            "bound": 0.0003108494982263581
+          }
+        ],
+        "error_bound_argument": "|X_n(B)|<=2/(sqrt(2pi)|n|); sum of squared omitted coefficients <=4/(pi N); Cauchy-Schwarz bounds cross tail by same number",
+        "qualification": "Finite summed integrated coefficients, not pointwise delta values"
+      },
+      "scientific_author_check": "Integrated Fourier coefficients exact finite interval integrals; crossParseval target1.1; proved4/(pi N) errorbound; actual errors neednotmonotone",
+      "visual_author_check": {
+        "standalone_png_actually_viewed": true,
+        "mobile_left_capture_actually_viewed": true,
+        "mobile_right_capture_actually_viewed": true,
+        "desktop_SVG_geometry_checked": true,
+        "mobile_width": 390,
+        "desktop_width": 1440,
+        "behavior": "shared CSS minimum680px figure width with local horizontal scrolling; full SVG enlargement links; no document overflow",
+        "scope_note": "Figure/caption content unchanged by final added auxiliary proof paragraph; final automatic browser/geometry check passed on frozen manuscript"
+      },
+      "independent_scientific_review": "pending",
+      "rights": "Original computed scientific diagram; no third-party artwork"
+    }
+  ],
+  "authentic_document_images_embedded": 0,
+  "original_page_images_actually_viewed": 29,
+  "source_inspection_limit": "Acquired original PDFs and OCR assets do not imply everypage read or a reusable facsimile license"
+}

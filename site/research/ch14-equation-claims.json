@@ -1,0 +1,610 @@
+[
+  {
+    "id": "C14.E1",
+    "number": "14.1",
+    "section_anchor": "geometry",
+    "statement_tex": "f=P_Mf+(I-P_M)f,\\qquad P_Mf\\in M,\\quad(I-P_M)f\\in M^\\perp.\n\\tag{14.1}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E2",
+    "number": "14.2",
+    "section_anchor": "geometry",
+    "statement_tex": "\\|y_n-y_k\\|^2\n=2\\|f-y_n\\|^2+2\\|f-y_k\\|^2\n-4\\left\\|f-\\frac{y_n+y_k}{2}\\right\\|^2\n\\le2\\|f-y_n\\|^2+2\\|f-y_k\\|^2-4d^2.\n\\tag{14.2}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E3",
+    "number": "14.3",
+    "section_anchor": "geometry",
+    "statement_tex": "L(f)=\\langle g,f\\rangle\\quad\\hbox{for all }f,\n\\qquad \\|L\\|=\\|g\\|.\n\\tag{14.3}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E4",
+    "number": "14.4",
+    "section_anchor": "geometry",
+    "statement_tex": "\\langle g,Tf\\rangle=\\langle T^*g,f\\rangle.\n\\tag{14.4}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E5",
+    "number": "14.5",
+    "section_anchor": "geometry",
+    "statement_tex": "f=\\sum_j e_j\\langle e_j,f\\rangle,\n\\qquad \\|f\\|^2=\\sum_j|\\langle e_j,f\\rangle|^2.\n\\tag{14.5}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E6",
+    "number": "14.6",
+    "section_anchor": "states",
+    "statement_tex": "p_j=\\|P_j\\psi\\|^2=\\langle\\psi,P_j\\psi\\rangle.\n\\tag{14.6}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E7",
+    "number": "14.7",
+    "section_anchor": "finite-statistics",
+    "statement_tex": "A=\\sum_a aP_a,\\qquad P_aP_b=\\delta_{ab}P_a,\n\\quad\\sum_aP_a=I.\n\\tag{14.7}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E8",
+    "number": "14.8",
+    "section_anchor": "finite-statistics",
+    "statement_tex": "\\rho=\\sum_rw_rP_{\\psi_r},\\qquad\np(a)=\\operatorname{tr}(\\rho P_a),\\qquad\n\\langle A\\rangle_\\rho=\\operatorname{tr}(\\rho A).\n\\tag{14.8}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E9",
+    "number": "14.9",
+    "section_anchor": "finite-statistics",
+    "statement_tex": "F(A)=\\operatorname{tr}(\\rho A).\n\\tag{14.9}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E10",
+    "number": "14.10",
+    "section_anchor": "finite-statistics",
+    "statement_tex": "\\frac I2=\\frac12P_0+\\frac12P_1\n=\\frac12P_++\\frac12P_-.\n\\tag{14.10}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E11",
+    "number": "14.11",
+    "section_anchor": "domains",
+    "statement_tex": "\\langle g,Af\\rangle=\\langle h,f\\rangle\n\\quad\\hbox{for every }f\\in D(A);\n\\qquad A^*g=h.\n\\tag{14.11}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E12",
+    "number": "14.12",
+    "section_anchor": "domains",
+    "statement_tex": "G(A)^\\perp=\\{(-A^*g,g):g\\in D(A^*)\\}.\n\\tag{14.12}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E13",
+    "number": "14.13",
+    "section_anchor": "weak-derivative",
+    "statement_tex": "\\int_0^Lf(x)\\eta'(x)\\,dx\n=-\\int_0^Lw(x)\\eta(x)\\,dx\n\\quad\\hbox{for every }\\eta\\in C_c^\\infty(0,L).\n\\tag{14.13}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E14",
+    "number": "14.14",
+    "section_anchor": "weak-derivative",
+    "statement_tex": "f(x)=f(0)+\\int_0^xw(s)ds,\n\\qquad |f(0)|,|f(L)|\n\\le L^{-1/2}\\|f\\|+L^{1/2}\\|w\\|.\n\\tag{14.14}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E15",
+    "number": "14.15",
+    "section_anchor": "interval-momentum",
+    "statement_tex": "P_{\\min}f=-i\\hbar f',\\qquad\nD(P_{\\min})=\\{f\\in H^1(0,L):f(0)=f(L)=0\\}.\n\\tag{14.15}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E16",
+    "number": "14.16",
+    "section_anchor": "interval-momentum",
+    "statement_tex": "\\langle g,P_{\\max}f\\rangle-\\langle P_{\\max}g,f\\rangle\n=-i\\hbar\\,[g(x)^*f(x)]_0^L.\n\\tag{14.16}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E17",
+    "number": "14.17",
+    "section_anchor": "interval-momentum",
+    "statement_tex": "P_\\theta f=-i\\hbar f',\\qquad\nD(P_\\theta)=\\{f\\in H^1(0,L):f(L)=e^{i\\theta}f(0)\\},\n\\quad\\theta\\in\\mathbb R/(2\\pi\\mathbb Z).\n\\tag{14.17}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E18",
+    "number": "14.18",
+    "section_anchor": "interval-momentum",
+    "statement_tex": "v_{n,\\theta}(x)=L^{-1/2}e^{i(2\\pi n+\\theta)x/L},\n\\qquad p_{n,\\theta}=\\frac\\hbar L(2\\pi n+\\theta),\n\\qquad n\\in\\mathbb Z.\n\\tag{14.18}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E19",
+    "number": "14.19",
+    "section_anchor": "interval-momentum",
+    "statement_tex": "D(P_\\theta)=\\left\\{\\sum_nc_nv_{n,\\theta}:\n\\sum_np_{n,\\theta}^2|c_n|^2&lt;\\infty\\right\\}.\n\\tag{14.19}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E20",
+    "number": "14.20",
+    "section_anchor": "cayley",
+    "statement_tex": "\\|(A-zI)^{-1}\\|\\le\\frac1{|\\operatorname{Im}z|}.\n\\tag{14.20}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E21",
+    "number": "14.21",
+    "section_anchor": "cayley",
+    "statement_tex": "\\|(A-z)f\\|^2\n=\\|(A-\\operatorname{Re}z)f\\|^2+(\\operatorname{Im}z)^2\\|f\\|^2\n\\ge(\\operatorname{Im}z)^2\\|f\\|^2.\n\\tag{14.21}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E22",
+    "number": "14.22",
+    "section_anchor": "cayley",
+    "statement_tex": "C=(A-ia_0I)(A+ia_0I)^{-1}\n=I-2ia_0(A+ia_0I)^{-1}.\n\\tag{14.22}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E23",
+    "number": "14.23",
+    "section_anchor": "cayley",
+    "statement_tex": "\\ker(I-C)=\\{0\\},\\qquad\n\\operatorname{Ran}(I-C)=D(A),\\qquad\nA(I-C)y=ia_0(I+C)y.\n\\tag{14.23}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E24",
+    "number": "14.24",
+    "section_anchor": "circle-calculus",
+    "statement_tex": "q(z)=|r(z)|^2\\quad(|z|=1).\n\\tag{14.24}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E25",
+    "number": "14.25",
+    "section_anchor": "circle-calculus",
+    "statement_tex": "Q(z)=z^{2N}\\overline{Q(1/\\bar z)}.\n\\tag{14.25}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E26",
+    "number": "14.26",
+    "section_anchor": "circle-calculus",
+    "statement_tex": "M^2I-p(U)^*p(U)=r(U)^*r(U)\\ge0,\n\\qquad \\|p(U)\\|\\le\\sup_{\\mathbb T}|p|.\n\\tag{14.26}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E27",
+    "number": "14.27",
+    "section_anchor": "circle-calculus",
+    "statement_tex": "f(U)=\\lim_{n\\to\\infty}p_n(U),\n\\qquad \\|f(U)\\|\\le\\|f\\|_\\infty.\n\\tag{14.27}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E28",
+    "number": "14.28",
+    "section_anchor": "measure",
+    "statement_tex": "L(f)=\\int_Kf\\,d\\mu,\\qquad \\mu(K)=L(1).\n\\tag{14.28}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E29",
+    "number": "14.29",
+    "section_anchor": "measure",
+    "statement_tex": "m(O)=\\sup\\{L(h):h\\in C(K),\\ 0\\le h\\le1,\n\\ \\operatorname{supp}h\\subset O\\}.\n\\tag{14.29}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E30",
+    "number": "14.30",
+    "section_anchor": "measure",
+    "statement_tex": "\\mu^*(E)=\\inf_{O\\supset E,\\ O\\text{ open}}m(O).\n\\tag{14.30}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E31",
+    "number": "14.31",
+    "section_anchor": "measure",
+    "statement_tex": "L(f)\\ge\\int f\\,d\\mu-\\delta c.\n\\tag{14.31}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E32",
+    "number": "14.32",
+    "section_anchor": "cyclic",
+    "statement_tex": "T_v:L^2(\\mathbb T,\\mu_v)\\longrightarrow\\mathcal H_v,\n\\qquad T_vp=p(U)v,\n\\qquad T_v(zf)=UT_vf.\n\\tag{14.32}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E33",
+    "number": "14.33",
+    "section_anchor": "cyclic",
+    "statement_tex": "\\langle p(U)v,q(U)v\\rangle\n=L_v(\\bar p q)=\\int_{\\mathbb T}\\bar p q\\,d\\mu_v.\n\\tag{14.33}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E34",
+    "number": "14.34",
+    "section_anchor": "cyclic",
+    "statement_tex": "\\mathcal H\\simeq\\bigoplus_jL^2(\\mathbb T,\\mu_j),\n\\qquad U\\simeq M_z,\n\\quad (M_zf)_j(z)=zf_j(z).\n\\tag{14.34}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E35",
+    "number": "14.35",
+    "section_anchor": "spectral-theorem",
+    "statement_tex": "\\begin{split}\nWD(A)&=\\left\\{f:\\sum_j\\int|a(z)f_j(z)|^2d\\mu_j(z)&lt;\\infty\\right\\},\\\\\n(WAW^{-1}f)_j(z)&=a(z)f_j(z),\n\\qquad a(z)=ia_0\\frac{1+z}{1-z}\\in\\mathbb R\\quad(z\\in\\mathbb T\\setminus\\{1\\}).\n\\end{split}\\tag{14.35}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E36",
+    "number": "14.36",
+    "section_anchor": "spectral-theorem",
+    "statement_tex": "\\frac1{|1-z|^2}\n=\\frac14\\left(1+\\frac{|a(z)|^2}{a_0^2}\\right).\n\\tag{14.36}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E37",
+    "number": "14.37",
+    "section_anchor": "spectral-probabilities",
+    "statement_tex": "E_A(B)=W^{-1}M_{1_{a^{-1}(B)}}W.\n\\tag{14.37}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E38",
+    "number": "14.38",
+    "section_anchor": "spectral-probabilities",
+    "statement_tex": "\\mu_\\psi^A(B)=\\|E_A(B)\\psi\\|^2\n=\\sum_j\\int_{a^{-1}(B)}|(W\\psi)_j|^2d\\mu_j,\n\\qquad \\mu_\\psi^A(\\mathbb R)=\\|\\psi\\|^2.\n\\tag{14.38}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E39",
+    "number": "14.39",
+    "section_anchor": "spectral-probabilities",
+    "statement_tex": "\\begin{split}\nD(h(A))&=\\left\\{\\psi:\\int|h(\\lambda)|^2d\\mu_\\psi^A(\\lambda)&lt;\\infty\\right\\},\\\\\nh(A)&=W^{-1}M_{h\\circ a}W\\quad\\hbox{on this domain}.\n\\end{split}\\tag{14.39}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E40",
+    "number": "14.40",
+    "section_anchor": "spectral-probabilities",
+    "statement_tex": "\\langle\\psi,A\\psi\\rangle=\\int\\lambda\\,d\\mu_\\psi^A(\\lambda),\n\\qquad \\|A\\psi\\|^2=\\int\\lambda^2d\\mu_\\psi^A(\\lambda).\n\\tag{14.40}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E41",
+    "number": "14.41",
+    "section_anchor": "evolution",
+    "statement_tex": "U(t)=e^{-itH/\\hbar},\\qquad\nWU(t)\\psi=e^{-ita/\\hbar}W\\psi,\n\\quad t\\in\\mathbb R.\n\\tag{14.41}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E42",
+    "number": "14.42",
+    "section_anchor": "evolution",
+    "statement_tex": "i\\hbar\\frac{d}{dt}U(t)\\psi=HU(t)\\psi=U(t)H\\psi.\n\\tag{14.42}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E43",
+    "number": "14.43",
+    "section_anchor": "spectrum",
+    "statement_tex": "\\|(A-\\lambda)\\psi_\\varepsilon\\|\\le\\varepsilon.\n\\tag{14.43}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E44",
+    "number": "14.44",
+    "section_anchor": "fourier",
+    "statement_tex": "\\widehat f(k)=\\frac1{\\sqrt{2\\pi}}\\int_{\\mathbb R}e^{-ikx}f(x)dx.\n\\tag{14.44}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E45",
+    "number": "14.45",
+    "section_anchor": "fourier",
+    "statement_tex": "f(x)=\\frac1{\\sqrt{2\\pi}}\\int_{\\mathbb R}e^{ikx}\\widehat f(k)dk,\n\\qquad \\int\\bar f g\\,dx=\\int\\overline{\\widehat f}\\,\\widehat g\\,dk.\n\\tag{14.45}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E46",
+    "number": "14.46",
+    "section_anchor": "fourier",
+    "statement_tex": "\\frac1{\\sqrt{2\\pi}}\\int e^{ikx}e^{-\\epsilon k^2}\\widehat f(k)dk\n=\\int\\gamma_\\epsilon(x-y)f(y)dy.\n\\tag{14.46}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E47",
+    "number": "14.47",
+    "section_anchor": "plancherel",
+    "statement_tex": "\\widetilde f(p)=\\frac1{\\sqrt\\hbar}\\widehat f(p/\\hbar)\n=\\frac1{\\sqrt{2\\pi\\hbar}}\\int e^{-ipx/\\hbar}f(x)dx\n\\quad(f\\in\\mathcal S),\n\\qquad \\int|\\widetilde f|^2dp=\\int|f|^2dx.\n\\tag{14.47}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E48",
+    "number": "14.48",
+    "section_anchor": "line-operators",
+    "statement_tex": "\\begin{split}\nP&=\\mathcal F_p^{-1}M_p\\mathcal F_p,\n&D(P)&=\\left\\{f:\\int p^2|\\widetilde f(p)|^2dp&lt;\\infty\\right\\},\\\\\nH_{\\rm free}&=\\mathcal F_p^{-1}M_{p^2/(2m)}\\mathcal F_p,\n&D(H_{\\rm free})&=\\left\\{f:\\int p^4|\\widetilde f(p)|^2dp&lt;\\infty\\right\\},\n\\quad m&gt;0.\n\\end{split}\\tag{14.48}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E49",
+    "number": "14.49",
+    "section_anchor": "line-operators",
+    "statement_tex": "H_{\\rm free}f=-\\frac{\\hbar^2}{2m}f''.\n\\tag{14.49}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E50",
+    "number": "14.50",
+    "section_anchor": "line-operators",
+    "statement_tex": "x(\\rho_\\delta*f)=\\rho_\\delta*(xf)+(s\\rho_\\delta(s))*f,\n\\qquad \\|(s\\rho_\\delta(s))*f\\|_2\\le\\delta\\|f\\|_2.\n\\tag{14.50}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E51",
+    "number": "14.51",
+    "section_anchor": "energy-channels",
+    "statement_tex": "g_\\pm(E)=\\sqrt{\\frac m{p_E}}\\,\\widetilde f(\\pm p_E),\n\\qquad \\int_{\\mathbb R}|\\widetilde f(p)|^2dp\n=\\int_0^\\infty\\bigl(|g_+(E)|^2+|g_-(E)|^2\\bigr)dE.\n\\tag{14.51}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E52",
+    "number": "14.52",
+    "section_anchor": "energy-channels",
+    "statement_tex": "\\begin{split}\n(E_H([E_a,E_b])f)(x)&=\\int_{\\mathbb R}K_{a,b}(x-y)f(y)dy,\\\\\nK_{a,b}(s)&=\\frac{\\sin(p_bs/\\hbar)-\\sin(p_as/\\hbar)}{\\pi s},\n\\qquad K_{a,b}(0)=\\frac{p_b-p_a}{\\pi\\hbar}.\n\\end{split}\\tag{14.52}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E53",
+    "number": "14.53",
+    "section_anchor": "energy-channels",
+    "statement_tex": "\\|E_H([E_a,E_b])f\\|^2\n=\\int_{E_a}^{E_b}(|g_+|^2+|g_-|^2)dE.\n\\tag{14.53}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E54",
+    "number": "14.54",
+    "section_anchor": "normalization",
+    "statement_tex": "\\int e^{-\\epsilon x^2}\\chi_p(x)^*\\chi_{p'}(x)dx\n=\\frac1{2\\sqrt{\\pi}\\hbar\\sqrt\\epsilon}\n\\exp\\!\\left[-\\frac{(p-p')^2}{4\\epsilon\\hbar^2}\\right].\n\\tag{14.54}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E55",
+    "number": "14.55",
+    "section_anchor": "normalization",
+    "statement_tex": "\\chi_{E,\\pm}(x)=\\sqrt{\\frac m{p_E}}\\,\n\\frac{e^{\\pm ip_Ex/\\hbar}}{\\sqrt{2\\pi\\hbar}},\n\\qquad E&gt;0.\n\\tag{14.55}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E56",
+    "number": "14.56",
+    "section_anchor": "representations",
+    "statement_tex": "A'=VAV^{-1},\\qquad D(A')=VD(A),\\qquad\nE_{A'}(B)=VE_A(B)V^{-1}.\n\\tag{14.56}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E57",
+    "number": "14.57",
+    "section_anchor": "representations",
+    "statement_tex": "T(a)=e^{-iaP/\\hbar},\\qquad M(b)=e^{ibX/\\hbar}.\n\\tag{14.57}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E58",
+    "number": "14.58",
+    "section_anchor": "representations",
+    "statement_tex": "T(a)M(b)=e^{-iab/\\hbar}M(b)T(a).\n\\tag{14.58}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E59",
+    "number": "14.59",
+    "section_anchor": "uncertainty",
+    "statement_tex": "\\Delta A\\,\\Delta B\\ge\n\\left|\\operatorname{Im}\\langle(A-a)\\psi,(B-b)\\psi\\rangle\\right|.\n\\tag{14.59}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E60",
+    "number": "14.60",
+    "section_anchor": "uncertainty",
+    "statement_tex": "\\Delta A\\,\\Delta B\\ge\\frac12|\\langle\\psi,[A,B]\\psi\\rangle|.\n\\tag{14.60}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E61",
+    "number": "14.61",
+    "section_anchor": "uncertainty",
+    "statement_tex": "\\begin{split}\n\\psi(x)&=(2\\pi\\sigma^2)^{-1/4}\ne^{-(x-x_0)^2/(4\\sigma^2)+ip_0(x-x_0)/\\hbar},\\\\\n\\widetilde\\psi(p)&=\\left(\\frac{2\\sigma^2}{\\pi\\hbar^2}\\right)^{1/4}\ne^{-\\sigma^2(p-p_0)^2/\\hbar^2-ipx_0/\\hbar}.\n\\end{split}\\tag{14.61}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E62",
+    "number": "14.62",
+    "section_anchor": "uncertainty",
+    "statement_tex": "\\langle X\\rangle=x_0,\\quad\\langle P\\rangle=p_0,\n\\quad\\Delta X=\\sigma,\\quad\\Delta P=\\frac\\hbar{2\\sigma},\n\\quad\\Delta X\\Delta P=\\frac\\hbar2.\n\\tag{14.62}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E63",
+    "number": "14.63",
+    "section_anchor": "uncertainty",
+    "statement_tex": "\\mathbb P(H_{\\rm free}\\le E)=\\frac12\\left[\n\\operatorname{erf}\\!\\left(\\frac{\\sqrt2\\sigma(p_E-p_0)}\\hbar\\right)\n+\\operatorname{erf}\\!\\left(\\frac{\\sqrt2\\sigma(p_E+p_0)}\\hbar\\right)\\right].\n\\tag{14.63}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E64",
+    "number": "14.64",
+    "section_anchor": "trace",
+    "statement_tex": "\\operatorname{Tr}R=\\sum_j\\langle e_j,Re_j\\rangle\n=\\sum_j\\|R^{1/2}e_j\\|^2.\n\\tag{14.64}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E65",
+    "number": "14.65",
+    "section_anchor": "trace",
+    "statement_tex": "\\operatorname{Tr}(RB)=\\sum_j\\langle e_j,RB e_j\\rangle\n=\\sum_j\\langle R^{1/2}e_j,B R^{1/2}e_j\\rangle,\n\\qquad |\\operatorname{Tr}(RB)|\\le\\|B\\|\\operatorname{Tr}R.\n\\tag{14.65}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E66",
+    "number": "14.66",
+    "section_anchor": "trace",
+    "statement_tex": "\\mathbb P_\\rho(A\\in B)=\\operatorname{Tr}(\\rho E_A(B))\n\\tag{14.66}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E67",
+    "number": "14.67",
+    "section_anchor": "trace",
+    "statement_tex": "\\rho=\\sum_r\\lambda_rP_{\\psi_r},\\qquad\n\\lambda_r&gt;0,\\quad\\sum_r\\lambda_r=1,\n\\quad\\langle\\psi_r,\\psi_s\\rangle=\\delta_{rs}.\n\\tag{14.67}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E68",
+    "number": "14.68",
+    "section_anchor": "tensor",
+    "statement_tex": "\\left\\langle\\sum_ra_r\\otimes b_r,\\sum_sa'_s\\otimes b'_s\\right\\rangle\n=\\sum_{rs}\\langle a_r,a'_s\\rangle\\langle b_r,b'_s\\rangle.\n\\tag{14.68}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E69",
+    "number": "14.69",
+    "section_anchor": "tensor",
+    "statement_tex": "\\rho_A=\\sum_kP_{v_k},\\qquad\n\\operatorname{Tr}\\rho_A=1,\n\\qquad \\langle\\Psi,(A\\otimes I)\\Psi\\rangle\n=\\operatorname{Tr}(\\rho_AA)\n\\quad(A\\text{ bounded}).\n\\tag{14.69}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E70",
+    "number": "14.70",
+    "section_anchor": "tensor",
+    "statement_tex": "\\Psi_\\theta=\\cos\\theta\\,|00\\rangle+\\sin\\theta\\,|11\\rangle,\n\\quad0\\le\\theta\\le\\frac\\pi4,\n\\qquad \\rho_A=\\begin{pmatrix}\\cos^2\\theta&0\\\\0&\\sin^2\\theta\\end{pmatrix}.\n\\tag{14.70}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E71",
+    "number": "14.71",
+    "section_anchor": "tensor",
+    "statement_tex": "\\operatorname{Tr}\\rho_A^2=1-\\frac12\\sin^2(2\\theta),\n\\qquad \\langle\\Psi_\\theta,(S\\otimes S)\\Psi_\\theta\\rangle=\\sin(2\\theta),\n\\quad S=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}.\n\\tag{14.71}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E72",
+    "number": "14.72",
+    "section_anchor": "documents",
+    "statement_tex": "X_k(B)=\\int_B\\overline{u_k(\\lambda)}\\,d\\mu(\\lambda)\n=\\langle u_k,1_B\\rangle.\n\\tag{14.72}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E73",
+    "number": "14.73",
+    "section_anchor": "documents",
+    "statement_tex": "\\sum_k\\overline{X_k(B)}X_k(D)\n=\\langle1_B,1_D\\rangle=\\mu(B\\cap D).\n\\tag{14.73}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E74",
+    "number": "14.74",
+    "section_anchor": "documents",
+    "statement_tex": "X_0(B)=\\frac{b-a}{\\sqrt{2\\pi}},\\qquad\nX_n(B)=\\frac{e^{-ina}-e^{-inb}}{in\\sqrt{2\\pi}}\n\\quad(n\\ne0).\n\\tag{14.74}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E75",
+    "number": "14.75",
+    "section_anchor": "documents",
+    "statement_tex": "\\left|\\sum_{n=-N}^N\\overline{X_n(B)}X_n(D)-|B\\cap D|\\right|\n\\le\\frac4{\\pi N}\\qquad(N\\ge1).\n\\tag{14.75}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  },
+  {
+    "id": "C14.E76",
+    "number": "14.76",
+    "section_anchor": "problems",
+    "statement_tex": "F'(u)=\\sqrt{\\frac2\\pi}\\,u^{-1/2}\\exp(-2u),\\qquad u&gt;0.\n\\tag{14.76}",
+    "status": "complete author draft; independent review pending",
+    "hypotheses": "stated in containing section/proposition; limits/postulates explicitly marked"
+  }
+]

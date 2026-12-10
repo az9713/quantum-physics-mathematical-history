@@ -1,0 +1,117 @@
+{
+  "model": "tree-level scalar sector, fully broken SU(2) doublet",
+  "units": "hbar=c=1; masses in GeV where specified",
+  "source_inputs": {
+    "v_gev": 246.22,
+    "v_note": "illustrative electroweak scale input, rounded",
+    "mh_cms_2012_gev": 125.3,
+    "mh_note": "CMS 2012 journal-layout abstract central mass, not a current world average"
+  },
+  "plotted_quantity": "A(s)/(m_h^2/v^2)",
+  "x": "s/m_h^2; plotted on [0.04,0.85] and [1.15,8], excluding tree pole x=1",
+  "curves": {
+    "contact": "x",
+    "Higgs_exchange": "-x^2/(x-1)",
+    "sum": "-x/(x-1)"
+  },
+  "checks": {
+    "at_x_0_5": {
+      "contact": 0.5,
+      "higgs": 0.5,
+      "total": 1.0
+    },
+    "at_x_2": {
+      "contact": 2.0,
+      "higgs": -4.0,
+      "total": -2.0
+    },
+    "at_x_8": {
+      "contact": 8.0,
+      "higgs": -9.142857142857142,
+      "total": -1.1428571428571428
+    },
+    "high_energy_limit_total": -1.0,
+    "high_energy_leading_contact_plus_higgs": 0.0,
+    "quartic_coupling_for_cms_2012_mass": 0.1294867982318453,
+    "largest_tree_partial_wave_for_cms_2012_mass": 0.01545634800280581,
+    "tree_partial_wave_criterion": 0.5,
+    "coupled_channel_mass_bound_over_v": 2.8944050182330705,
+    "illustrative_mass_bound_GeV_at_v_246_22": 712.6604035893466,
+    "one_sided_gaussian_tail_z5_0": 2.8665157187919455e-07,
+    "one_sided_gaussian_tail_z5_9": 1.817507863099436e-09
+  },
+  "samples": [
+    {
+      "x": 0.04,
+      "contact": 0.04,
+      "Higgs_exchange": 0.0016666666666666668,
+      "sum": 0.04166666666666667
+    },
+    {
+      "x": 0.2437735849056604,
+      "contact": 0.2437735849056604,
+      "Higgs_exchange": 0.07858170451549731,
+      "sum": 0.3223552894211577
+    },
+    {
+      "x": 0.44754716981132076,
+      "contact": 0.44754716981132076,
+      "Higgs_exchange": 0.36256211980616554,
+      "sum": 0.8101092896174863
+    },
+    {
+      "x": 0.6513207547169811,
+      "contact": 0.6513207547169811,
+      "Higgs_exchange": 1.216644613248387,
+      "sum": 1.867965367965368
+    },
+    {
+      "x": 1.15,
+      "contact": 1.15,
+      "Higgs_exchange": -8.81666666666667,
+      "sum": -7.6666666666666705
+    },
+    {
+      "x": 2.132078853046595,
+      "contact": 2.132078853046595,
+      "Higgs_exchange": -4.01540954799673,
+      "sum": -1.8833306949501345
+    },
+    {
+      "x": 3.1141577060931898,
+      "contact": 3.1141577060931898,
+      "Higgs_exchange": -4.5871593166721505,
+      "sum": -1.4730016105789607
+    },
+    {
+      "x": 4.0962365591397845,
+      "contact": 4.0962365591397845,
+      "Higgs_exchange": -5.41920929746241,
+      "sum": -1.3229727383226255
+    },
+    {
+      "x": 5.078315412186379,
+      "contact": 5.078315412186379,
+      "Higgs_exchange": -6.323514691528999,
+      "sum": -1.2451992793426199
+    },
+    {
+      "x": 6.060394265232974,
+      "contact": 6.060394265232974,
+      "Higgs_exchange": -7.258007326110547,
+      "sum": -1.197613060877572
+    },
+    {
+      "x": 7.042473118279569,
+      "contact": 7.042473118279569,
+      "Higgs_exchange": -8.207968269093698,
+      "sum": -1.1654951508141294
+    }
+  ],
+  "precision": "IEEE-754 binary64; analytical expressions evaluated directly",
+  "environment": {
+    "python": "3.x",
+    "numpy": "2.2.6",
+    "matplotlib": "3.9.3"
+  }
+}

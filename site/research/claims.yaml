@@ -1,0 +1,179 @@
+{
+  "scope": "Opening chapter only; later book claims not yet audited",
+  "claims": [
+    {
+      "id": "R01-MEASURE",
+      "claim": "For ν>0 and T>0, ρ_ν(ν,T)dν is radiation energy per volume in a frequency interval. U(ν,T) is mean resonator energy. These are different quantities.",
+      "class": "definition",
+      "manuscript": "chapters/ch01.html",
+      "evidence": "Definition in chapter; no empirical assertion from notation.",
+      "math_status": "bounded_independent_pass_after_repairs",
+      "review": "reviews/ch01-mathematics.md",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "id": "R01-OCT",
+      "claim": "For U>0 and a,b>0, S''(U)=-a/[U(U+b)] and the boundary S'(U)→0 as U→∞ imply S'(U)=(a/b)ln(1+b/U). With S'=1/T, U=b/[exp(b/(aT))-1].",
+      "class": "conditional_derivation",
+      "manuscript": "chapters/ch01.html",
+      "evidence": "P-Oct pp.688–689 reprint; intermediate integration supplied here.",
+      "math_status": "bounded_independent_pass_after_repairs",
+      "review": "reviews/ch01-mathematics.md",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "id": "R01-COUNT",
+      "claim": "For integers N≥1,P≥0, the number of ordered N-tuples of nonnegative integers summing to P is W_N(P)=binom(P+N-1,P).",
+      "class": "theorem",
+      "manuscript": "chapters/ch01.html",
+      "evidence": "P-Dec pp.239–240 and P-1901 p.557; complete bijection supplied here.",
+      "math_status": "bounded_independent_pass_after_repairs",
+      "review": "reviews/ch01-mathematics.md",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "id": "R01-LOGFACT",
+      "claim": "For integer n≥1, ln(n!)=n ln n-n+1+r_n with 0≤r_n≤ln n; prove by unit-interval integral bounds.",
+      "class": "lemma",
+      "manuscript": "chapters/ch01.html",
+      "evidence": "New elementary integral-bound proof; not attributed to Planck.",
+      "math_status": "bounded_independent_pass_after_repairs",
+      "review": "reviews/ch01-mathematics.md",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "id": "R01-ENTROPY",
+      "claim": "Assume S_N=k_B ln W_N(P), ε>0 fixed, and P/N→y>0. Then S_N/N→k_B[(1+y)ln(1+y)-y ln y]. The count is exact, entropy identification physical, and limit controlled.",
+      "class": "conditional_limit",
+      "manuscript": "chapters/ch01.html",
+      "evidence": "P-1901 pp.556–558 motivate entropy model; controlled remainder proof supplied here.",
+      "math_status": "bounded_independent_pass_after_repairs",
+      "review": "reviews/ch01-mathematics.md",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "id": "R01-TEMP",
+      "claim": "For U=εx>0 and limiting entropy S(U)=k_B[(1+U/ε)ln(1+U/ε)-(U/ε)ln(U/ε)], S'=1/T gives U=ε/[exp(ε/(k_BT))-1] and S''=-k_B/[U(U+ε)]<0.",
+      "class": "conditional_derivation",
+      "manuscript": "chapters/ch01.html",
+      "evidence": "P-1901 p.561; complete derivative/inversion supplied here.",
+      "math_status": "bounded_independent_pass_after_repairs",
+      "review": "reviews/ch01-mathematics.md",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "id": "R01-SCALE",
+      "claim": "If ε(ν)>0 and S(U,ν)=k_B f(U/ε(ν)), where f(y)=(1+y)ln(1+y)-y ln y is strictly increasing for y>0, requiring S(tU,tν)=S(U,ν) for all t,U,ν>0 forces ε(ν)=hν for one constant h>0.",
+      "class": "conditional_derivation",
+      "manuscript": "chapters/ch01.html",
+      "evidence": "P-1901 §§6–10 pp.558–561; injectivity argument is a modern reconstruction.",
+      "math_status": "bounded_independent_pass_after_repairs",
+      "review": "reviews/ch01-mathematics.md",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "id": "R01-MODES",
+      "claim": "In a periodic Maxwell cube of side L, nonzero wavevectors (2π/L)n have two transverse polarizations. At fixed ν>0, mode count below ν divided by L³ tends to 8πν³/(3c³); interval counts define density g(ν)=8πν²/c³.",
+      "class": "conditional_limit",
+      "manuscript": "chapters/ch01.html",
+      "evidence": "Explicit modern periodic Maxwell reconstruction, not Planck original method.",
+      "math_status": "bounded_independent_pass_after_repairs",
+      "review": "reviews/ch01-mathematics.md",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "id": "R01-SPECTRUM",
+      "claim": "Assign thermal excitation energy U=hν/[exp(hν/(k_BT))-1] to each mode in the continuum reconstruction. Then ρ_ν=8πhν³/[c³(exp(hν/(k_BT))-1)]. This mode assignment is a physical modeling premise, not a pure counting theorem.",
+      "class": "conditional_model_result",
+      "manuscript": "chapters/ch01.html",
+      "evidence": "P-1901 p.561 eq.(12), with separate modern mode assignment premise.",
+      "math_status": "bounded_independent_pass_after_repairs",
+      "review": "reviews/ch01-mathematics.md",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "id": "R01-JACOBIAN",
+      "claim": "For vacuum λ=c/ν and nonnegative spectral energy measure, ρ_λ(λ,T)=ρ_ν(c/λ,T)c/λ²=8πhc/[λ⁵(exp(hc/(λk_BT))-1)].",
+      "class": "theorem",
+      "manuscript": "chapters/ch01.html",
+      "evidence": "P-1901 §§7,10; complete change-of-variable proof supplied here.",
+      "math_status": "bounded_independent_pass_after_repairs",
+      "review": "reviews/ch01-mathematics.md",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "id": "R01-LIMITS",
+      "claim": "For x=hν/(k_BT)>0, U/(k_BT)=x/(e^x-1)→1 as x→0 and U/(hνe^-x)→1 as x→∞. The continuum equipartition spectrum has an unbounded ultraviolet integral.",
+      "class": "conditional_asymptotic",
+      "manuscript": "chapters/ch01.html",
+      "evidence": "New analytic limits and convergence proof with historical timing separately sourced.",
+      "math_status": "bounded_independent_pass_after_repairs",
+      "review": "reviews/ch01-mathematics.md",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "id": "R01-CANONICAL",
+      "claim": "Assume levels E_n=nε, n≥0, and canonical weights q^n with q=e^-βε∈(0,1). Prove Z=(1-q)^-1 and mean excitation energy εq/(1-q), using nonnegative double sums.",
+      "class": "conditional_model_result",
+      "manuscript": "chapters/ch01.html",
+      "evidence": "Explicit later canonical model with adopted spectrum, weights and Gibbs entropy; not attributed to Planck1900.",
+      "math_status": "bounded_independent_pass_after_repairs",
+      "review": "reviews/ch01-mathematics.md",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "id": "H01-MEETING",
+      "claim": "October19 meeting and long-wave report prompted Planck opening acknowledgment.",
+      "class": "historical_or_measured",
+      "evidence": "P-Oct reprintp687 and translationp1",
+      "history_status": "bounded_independent_pass_after_repairs",
+      "review": "reviews/ch01-history.md",
+      "model": "gpt-6.2-astra"
+    },
+    {
+      "id": "H01-BOLTZMANN",
+      "claim": "Planck credits Boltzmann probability methods and terminology.",
+      "class": "historical_or_measured",
+      "evidence": "P-Dec pp238,240,244",
+      "history_status": "bounded_independent_pass_after_repairs",
+      "review": "reviews/ch01-history.md",
+      "model": "gpt-6.2-astra"
+    },
+    {
+      "id": "H01-EXPERIMENT",
+      "claim": "TableII500C observed64.5, Wien96, Lummer-Jahnke65.5, Planck63.8.",
+      "class": "historical_or_measured",
+      "evidence": "RK p348",
+      "history_status": "bounded_independent_pass_after_repairs",
+      "review": "reviews/ch01-history.md",
+      "model": "gpt-6.2-astra"
+    },
+    {
+      "id": "H01-NORMALIZATION",
+      "claim": "Curves matched at1000C; tabulated observations interpolated, zero baseline20C.",
+      "class": "historical_or_measured",
+      "evidence": "RK pp346–348",
+      "history_status": "bounded_independent_pass_after_repairs",
+      "review": "reviews/ch01-history.md",
+      "model": "gpt-6.2-astra"
+    },
+    {
+      "id": "H01-1901",
+      "claim": "1901text firstleaves energy-element magnitude open, then uses displacement; Jan7 line receiptdate.",
+      "class": "historical_or_measured",
+      "evidence": "P-1901 pp556–561,563",
+      "history_status": "bounded_independent_pass_after_repairs",
+      "review": "reviews/ch01-history.md",
+      "model": "gpt-6.2-astra"
+    },
+    {
+      "id": "H01-LIGHTQUANTA",
+      "claim": "Einstein1905 localized radiation quanta differ from Planck resonator-energy complexion count.",
+      "class": "historical_or_measured",
+      "evidence": "P-Dec pp239–240; Einstein1905 introductiontranslationpp1–2",
+      "history_status": "bounded_independent_pass_after_repairs",
+      "review": "reviews/ch01-history.md",
+      "model": "gpt-6.2-astra"
+    }
+  ]
+}

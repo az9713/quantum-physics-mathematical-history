@@ -1,0 +1,986 @@
+{
+  "person": "Albert Einstein",
+  "manuscript": "../lives/einstein.html",
+  "status": "full_life_portrait_bounded_history_review_passed",
+  "access_date": "2026-12-08",
+  "events": [
+    {
+      "id": "LE01",
+      "date": "1879-03-14",
+      "claim": "Birth in Ulm to Hermann and Pauline Koch Einstein.",
+      "source_id": "s-aip-timeline",
+      "source_location": "1879 entry",
+      "evidence_type": "institutional chronology",
+      "limits": "No childhood psychology inferred.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE02",
+      "date": "1881",
+      "claim": "Maja born in Munich.",
+      "source_id": "s-aip-timeline",
+      "source_location": "1881 entry",
+      "evidence_type": "institutional chronology",
+      "limits": "Name Maria/Maja distinguished.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE03",
+      "date": "1880s–1894",
+      "claim": "Family electrical enterprise and migration to Italy.",
+      "source_id": "s-electrical",
+      "source_location": "final panel",
+      "evidence_type": "institutional history",
+      "limits": "No reconstructed household budget.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE04",
+      "date": "childhood, recalled later",
+      "claim": "Compass and geometry remembered as formative.",
+      "source_id": "s-chronology",
+      "source_location": "printed 176–177, PDF 2–3",
+      "evidence_type": "retrospective statements in scholarly chronology",
+      "limits": "Not contemporaneously recorded epiphany.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE05",
+      "date": "1896-03-31",
+      "claim": "Aarau musical examination praised Beethoven performance.",
+      "source_id": "s-music-child",
+      "source_location": "final panel; Staatsarchiv Aargau",
+      "evidence_type": "description of contemporary school record",
+      "limits": "Image uncollated; birthday error excluded.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE06",
+      "date": "1895–1896",
+      "claim": "Aarau schooling and Winteler household.",
+      "source_id": "s-swiss",
+      "source_location": "opening paragraphs",
+      "evidence_type": "later history",
+      "limits": "Family network distinguished from imagined mental states.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE07",
+      "date": "1896–1901",
+      "claim": "Stateless after renunciation, then Swiss citizen.",
+      "source_id": "s-swiss",
+      "source_location": "citizenship paragraph",
+      "evidence_type": "later history",
+      "limits": "Legal status distinguished from residence.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE08",
+      "date": "1896–1900",
+      "claim": "Polytechnic study, Grossmann notebooks, reprimand and diploma.",
+      "source_id": "s-eth-student",
+      "source_location": "main text and linked records",
+      "evidence_type": "archive history",
+      "limits": "Linked images not visually collated.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE09",
+      "date": "1896 onwards",
+      "claim": "Marić sole woman in physics cohort and later principal domestic work.",
+      "source_id": "s-eth-namesake",
+      "source_location": "education section",
+      "evidence_type": "retrospective institutional assessment",
+      "limits": "Not a time diary or hidden coauthorship proof.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE10",
+      "date": "1900–1902",
+      "claim": "Temporary teaching and unsuccessful assistantship applications.",
+      "source_id": "s-eth-patent",
+      "source_location": "first paragraphs",
+      "evidence_type": "archive history",
+      "limits": "No total intellectual isolation inferred.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE11",
+      "date": "1902-06",
+      "claim": "Patent-office appointment and starting work.",
+      "source_id": "s-chronology",
+      "source_location": "printed 182, PDF 8",
+      "evidence_type": "scholarly chronology",
+      "limits": "16 June appointment, 23 June start; ETH summary gives 19 June selection.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE12",
+      "date": "1902–1909",
+      "claim": "Technical expert class III assessing patentability.",
+      "source_id": "s-ipi",
+      "source_location": "opening paragraphs",
+      "evidence_type": "institutional employment history",
+      "limits": "Specific likely inventions omitted.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE13",
+      "date": "Bern years",
+      "claim": "Olympia Academy with Habicht and Solovine.",
+      "source_id": "s-aip-bern",
+      "source_location": "Bern group paragraph",
+      "evidence_type": "historical exhibition",
+      "limits": "Exact starting date not asserted.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE14",
+      "date": "1905-05-18 or 25",
+      "claim": "Humorous greeting to Habicht.",
+      "source_id": "s-habicht",
+      "source_location": "opening excerpt; ETH Hs 1457:20",
+      "evidence_type": "contemporary letter with edited dating",
+      "limits": "Full handwriting not read; dating ambiguity retained.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE15",
+      "date": "1905",
+      "claim": "Besso acknowledged for suggestions.",
+      "source_id": "s-relativity",
+      "source_location": "original printed 921",
+      "evidence_type": "contemporary publication",
+      "limits": "No specific unrecorded mathematical contribution assigned.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE16",
+      "date": "1902–1910",
+      "claim": "Lieserl, marriage, and sons.",
+      "source_id": "s-aip-timeline",
+      "source_location": "1903 entry and sons dates",
+      "evidence_type": "institutional chronology",
+      "limits": "Lieserl ultimate fate unresolved; adoption conjecture excluded.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE17",
+      "date": "1901",
+      "claim": "Shared relative-motion aspiration and disputed scientific participation.",
+      "source_id": "s-maric-evidence",
+      "source_location": "printed 50–52",
+      "evidence_type": "scholarly analysis of correspondence",
+      "limits": "Vague plural expression does not establish 1905 coauthorship.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE18",
+      "date": "1932–1933",
+      "claim": "Eduard clinic admissions and historical schizophrenia diagnosis.",
+      "source_id": "s-eduard",
+      "source_location": "biographical paragraphs",
+      "evidence_type": "archive secondary account",
+      "limits": "No independent diagnosis; patient file unavailable.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE19",
+      "date": "1936-04-21",
+      "claim": "Marić seeks Jung advice and reports financial limitation.",
+      "source_id": "s-eduard",
+      "source_location": "letter Hs 1056:4368",
+      "evidence_type": "contemporary letter in transcription",
+      "limits": "Autograph uncollated; treatment outcomes not inferred.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE20",
+      "date": "1926; corrected 2021",
+      "claim": "Eduard poem predates illness.",
+      "source_id": "s-eduard",
+      "source_location": "Wolff correction citing 11 August 1927 letter",
+      "evidence_type": "archival correction",
+      "limits": "Not testimony about hospitalization.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE21",
+      "date": "1938–1947",
+      "claim": "Hans Albert migration, USDA and California appointments.",
+      "source_id": "s-hans",
+      "source_location": "collection biography",
+      "evidence_type": "repository description",
+      "limits": "Independent sediment research career; notebooks unread.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE22",
+      "date": "1909–1912",
+      "claim": "Zurich appointment, Prague offer, ETH return.",
+      "source_id": "s-eth-professor",
+      "source_location": "main text; AIP chronology 1911–12",
+      "evidence_type": "institutional histories",
+      "limits": "Nominal Swiss-franc salaries, no purchasing-power conversion.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE23",
+      "date": "1912–1914",
+      "claim": "Grossmann gravitation collaboration and Berlin recruitment.",
+      "source_id": "s-berlin-offer",
+      "source_location": "Beck pp. 105–110; AIP early4",
+      "evidence_type": "archive edition and exhibition",
+      "limits": "Special and general relativity distinguished.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE24",
+      "date": "1912-04-30",
+      "claim": "Einstein expresses love for Elsa.",
+      "source_id": "s-conditions",
+      "source_location": "CPAE 5 document 389 quoted by catalogue",
+      "evidence_type": "contemporary letter via later transcription",
+      "limits": "Einstein hostile descriptions of Marić not treated as objective fact.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE25",
+      "date": "1914-07",
+      "claim": "Unequal proposed household conditions and separation.",
+      "source_id": "s-conditions",
+      "source_location": "Details transcription",
+      "evidence_type": "contemporary manuscript via catalogue",
+      "limits": "Image uncollated; catalogue psychology excluded.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE26",
+      "date": "1915",
+      "claim": "Hans Albert letters discuss music, science, geometry, and visits.",
+      "source_id": "s-son-letters",
+      "source_location": "25 January, undated, 4 November [1915?], 23 December",
+      "evidence_type": "contemporary letter excerpts",
+      "limits": "Uncertain November dating and achievement identification retained.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE27",
+      "date": "1919",
+      "claim": "Divorce settlement anticipates possible Nobel money; Elsa marriage.",
+      "source_id": "s-conditions",
+      "source_location": "settlement paragraph; AIP early4",
+      "evidence_type": "catalogue narrative and institutional history",
+      "limits": "Not admission of scientific coauthorship.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE28",
+      "date": "1919-11",
+      "claim": "Eclipse news increases public prominence.",
+      "source_id": "s-fame",
+      "source_location": "main paragraph",
+      "evidence_type": "historical exhibition",
+      "limits": "Not first scientific recognition.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE29",
+      "date": "1922-11; 1923-01",
+      "claim": "Nobel notification and affectionate Bohr exchange.",
+      "source_id": "s-nobel-history",
+      "source_location": "CPAE 13 documents 386/421; 8 073/89 896",
+      "evidence_type": "contemporary edited letters",
+      "limits": "Text inspected, images uncollated; unification claim not established solution.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE30",
+      "date": "1923-07-11",
+      "claim": "Gothenburg relativity lecture.",
+      "source_id": "s-nobel-lecture",
+      "source_location": "heading and note 1",
+      "evidence_type": "published lecture transcription",
+      "limits": "Distinct from 1921 prize and 1922 award.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE31",
+      "date": "1929–1934",
+      "claim": "Caputh boat gift, pleasure, confiscation, sale.",
+      "source_id": "s-boat",
+      "source_location": "Elsa August 1929; thanks 21 March; sale narrative",
+      "evidence_type": "letter excerpts and later history",
+      "limits": "No autograph reading or psychological metaphor.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE32",
+      "date": "c. 1930; interview 2004",
+      "claim": "Irene Stern/Salinger sailing friendship.",
+      "source_id": "s-irene",
+      "source_location": "opening interview and photograph caption",
+      "evidence_type": "retrospective testimony and museum description",
+      "limits": "No image visual verification claimed.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE33",
+      "date": "1914 onwards",
+      "claim": "Counter-appeal, Weimar and international cooperation.",
+      "source_id": "s-public1",
+      "source_location": "war and Weimar paragraphs",
+      "evidence_type": "historical exhibition",
+      "limits": "No publication date assigned to initial counter-appeal.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE34",
+      "date": "1922–1923",
+      "claim": "Racist diary passages.",
+      "source_id": "s-diary",
+      "source_location": "Rosenkranz essay examples",
+      "evidence_type": "editor quoting contemporary diary",
+      "limits": "Interpretation attributed; full diary unread.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE35",
+      "date": "1949-05",
+      "claim": "Socialist essay and warning about bureaucracy.",
+      "source_id": "s-socialism",
+      "source_location": "concluding paragraphs and first-issue record",
+      "evidence_type": "contemporary essay in reprint",
+      "limits": "Political argument, not physical theorem.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE36",
+      "date": "1933-03-28",
+      "claim": "Resignation from Prussian Academy.",
+      "source_id": "s-resignation",
+      "source_location": "dated item; 7 April acknowledgement",
+      "evidence_type": "contemporary document description/transcription",
+      "limits": "Contradicts modern claim of 1934 expulsion.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE37",
+      "date": "1933-04-06",
+      "claim": "Planck letter combines protest and friendship.",
+      "source_id": "s-planck-letter",
+      "source_location": "6 April transcription",
+      "evidence_type": "contemporary letter in later edition",
+      "limits": "Surrounding chronology errors excluded; autograph uncollated.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE38",
+      "date": "1933-10 onwards",
+      "claim": "IAS settlement and refugee assistance.",
+      "source_id": "s-refuge",
+      "source_location": "printed 18–25; AIP public3",
+      "evidence_type": "institutional archive-based history",
+      "limits": "IAS separate from university; recruitment limits retained.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE39",
+      "date": "1936–1951",
+      "claim": "Elsa death, Dukas/Margot household, Maja residence and death.",
+      "source_id": "s-princeton-house",
+      "source_location": "112 Mercer Street and Family sections",
+      "evidence_type": "local museum narrative",
+      "limits": "AMNH compressed Maja chronology not adopted.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE40",
+      "date": "1928 onwards",
+      "claim": "Dukas secretarial, archival and literary-estate work.",
+      "source_id": "s-dukas",
+      "source_location": "biographical and acquisition notes",
+      "evidence_type": "repository finding aid",
+      "limits": "Not proof of each listed letter content.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE41",
+      "date": "1939-08-02",
+      "claim": "Roosevelt warning, delivered 11 October.",
+      "source_id": "s-roosevelt",
+      "source_location": "NARA 16608874 description",
+      "evidence_type": "primary-document repository record",
+      "limits": "Signature distinguished from bomb design and later program.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE42",
+      "date": "1947-11-29",
+      "claim": "Emergency Committee control and public-education letter.",
+      "source_id": "s-committee",
+      "source_location": "NARA 7873451",
+      "evidence_type": "primary-document catalogue record",
+      "limits": "Enclosure not independently read.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE43",
+      "date": "1946-01",
+      "claim": "Published opposition to racism and exploitation.",
+      "source_id": "s-race-essay",
+      "source_location": "Pageant 1(12), 36–37, Sigma Xi transcription",
+      "evidence_type": "contemporary published essay",
+      "limits": "Original layout uncollated.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE44",
+      "date": "1946-05-03",
+      "claim": "Lincoln University degree and lecture.",
+      "source_id": "s-lincoln",
+      "source_location": "dated exhibition item",
+      "evidence_type": "institutional event description",
+      "limits": "No uncollated speech quotation.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE45",
+      "date": "1953-05-16",
+      "claim": "Frauenglass resistance advice and loss of job.",
+      "source_id": "s-refuge",
+      "source_location": "printed 14–15",
+      "evidence_type": "archive-based history quoting letters",
+      "limits": "Teacher employment cost retained.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE46",
+      "date": "1952-11",
+      "claim": "Israeli presidency offer and refusal.",
+      "source_id": "s-presidency",
+      "source_location": "17 November offer and refusal transcription",
+      "evidence_type": "contemporary correspondence in reprint",
+      "limits": "Stated reasons not replaced with guessed motives.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE47",
+      "date": "1955-03-21",
+      "claim": "Besso condolence, marriage self-assessment.",
+      "source_id": "s-besso",
+      "source_location": "no. 215, pp. 537–539",
+      "evidence_type": "contemporary condolence with retrospective content",
+      "limits": "Recipients son/sister, not widow; reflection on time not proof grief unreal.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE48",
+      "date": "1955-04-11",
+      "claim": "Agreement to Russell statement.",
+      "source_id": "s-russell",
+      "source_location": "Box 5.15, document 049705",
+      "evidence_type": "contemporary letter transcription",
+      "limits": "9 July release and 1957 Pugwash posthumous.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE49",
+      "date": "1955-04-18",
+      "claim": "Death in Princeton.",
+      "source_id": "s-aip-timeline",
+      "source_location": "1955 entry",
+      "evidence_type": "institutional chronology",
+      "limits": "No invented last words or deathbed scene.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    },
+    {
+      "id": "LE50",
+      "date": "2026-12",
+      "claim": "Digital papers redirect to new Portal.",
+      "source_id": "s-access",
+      "source_location": "Caltech and publisher pages",
+      "evidence_type": "direct access observation",
+      "limits": "Access may change; unavailable scans not assumed read.",
+      "independent_history_review": "bounded_pass_with_source_limits"
+    }
+  ],
+  "relationships": [
+    {
+      "person": "Pauline and Hermann",
+      "relationship": "parents",
+      "source_id": "s-childhood",
+      "review": "bounded_pass_with_source_limits"
+    },
+    {
+      "person": "Maja",
+      "relationship": "sister, later household",
+      "source_id": "s-princeton-house",
+      "review": "bounded_pass_with_source_limits"
+    },
+    {
+      "person": "Winteler family",
+      "relationship": "school hosts and kinship network",
+      "source_id": "s-swiss",
+      "review": "bounded_pass_with_source_limits"
+    },
+    {
+      "person": "Marcel Grossmann",
+      "relationship": "classmate, recommendation, collaborator",
+      "source_id": "s-eth-student",
+      "review": "bounded_pass_with_source_limits"
+    },
+    {
+      "person": "Mileva Marić",
+      "relationship": "student companion, first wife, principal daily childcare",
+      "source_id": "s-eduard",
+      "review": "bounded_pass_with_source_limits"
+    },
+    {
+      "person": "Michele Besso",
+      "relationship": "musical friend, engineer, interlocutor",
+      "source_id": "s-besso",
+      "review": "bounded_pass_with_source_limits"
+    },
+    {
+      "person": "Habicht and Solovine",
+      "relationship": "Olympia Academy companions",
+      "source_id": "s-aip-bern",
+      "review": "bounded_pass_with_source_limits"
+    },
+    {
+      "person": "Hans Albert",
+      "relationship": "son, independent engineer",
+      "source_id": "s-hans",
+      "review": "bounded_pass_with_source_limits"
+    },
+    {
+      "person": "Eduard",
+      "relationship": "son, poet, medical student, later patient",
+      "source_id": "s-eduard",
+      "review": "bounded_pass_with_source_limits"
+    },
+    {
+      "person": "Elsa, Ilse, Margot",
+      "relationship": "second marriage and household",
+      "source_id": "s-amnh-family",
+      "review": "bounded_pass_with_source_limits"
+    },
+    {
+      "person": "Planck",
+      "relationship": "supporter and politically disagreeing friend",
+      "source_id": "s-planck-letter",
+      "review": "bounded_pass_with_source_limits"
+    },
+    {
+      "person": "Bohr",
+      "relationship": "affectionate colleague and scientific disputant",
+      "source_id": "s-nobel-history",
+      "review": "bounded_pass_with_source_limits"
+    },
+    {
+      "person": "Irene Stern/Salinger",
+      "relationship": "neighbor and sailing companion",
+      "source_id": "s-irene",
+      "review": "bounded_pass_with_source_limits"
+    },
+    {
+      "person": "Helen Dukas",
+      "relationship": "secretary, household, archive",
+      "source_id": "s-dukas",
+      "review": "bounded_pass_with_source_limits"
+    },
+    {
+      "person": "Szilárd and Sachs",
+      "relationship": "nuclear-warning collaborators",
+      "source_id": "s-roosevelt",
+      "review": "bounded_pass_with_source_limits"
+    },
+    {
+      "person": "William Frauenglass",
+      "relationship": "teacher seeking support",
+      "source_id": "s-refuge",
+      "review": "bounded_pass_with_source_limits"
+    },
+    {
+      "person": "Russell",
+      "relationship": "anti-nuclear collaborator",
+      "source_id": "s-russell",
+      "review": "bounded_pass_with_source_limits"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s-chronology",
+      "description": "“Chronology, 1879–1920,” Collected Papers of Albert Einstein , vol. 11 , pp. 175–221 (PDF 1–47). Selected early entries checked: family, schooling, legal citizenship, and patent-office administrative dates. The childhood passages identify later testimony explicitly. Local research copy .",
+      "urls": [
+        "https://assets.press.princeton.edu/books/einstein11/chronology.pdf",
+        "../research/life-einstein-chronology.pdf"
+      ]
+    },
+    {
+      "id": "s-childhood",
+      "description": "American Institute of Physics, “Formative Years I” , paragraphs on family, home reading, an unnamed medical student, geometry, and school. This is a later historical exhibition, incorporating recollections; no childhood dialogue is reconstructed from it.",
+      "urls": [
+        "https://history.aip.org/exhibits/einstein/early1.htm"
+      ]
+    },
+    {
+      "id": "s-electrical",
+      "description": "Max Planck Institute for the History of Science, “From Here to There with Electrical Engineering” , final exhibition panel. Used for the family enterprise and relocation context, not its imagined account of the child's preferences.",
+      "urls": [
+        "https://einstein-virtuell.mpiwg-berlin.mpg.de/VEA/SC-2107759842_MOD-147711509_SEQ727453324_SL-25905797_en.html"
+      ]
+    },
+    {
+      "id": "s-music-child",
+      "description": "MPIWG, “Report About the Musical Instrument Examination … 31 March 1896” , Aargau State Archive loan. Exhibition description inspected; original reproduction not visually collated. Its “before … seventeenth birthday” phrase conflicts with the date and is not adopted.",
+      "urls": [
+        "https://einstein-virtuell.mpiwg-berlin.mpg.de/VEA/SC-2107759842_MOD-147711509_SEQ-680724265_SL93188069_en.html"
+      ]
+    },
+    {
+      "id": "s-swiss",
+      "description": "Antonio Moreno González, Donostia International Physics Center, “The Swiss Years” , Winteler, citizenship, family paragraphs. Later narrative; the family network is distinct from precise dating of Besso's first meeting, which accounts vary on.",
+      "urls": [
+        "https://dipc.ehu.eus/en/science-society/albert-einstein/the-man/biography/the-swiss-years"
+      ]
+    },
+    {
+      "id": "s-eth-student",
+      "description": "ETH Library, “Studium am Polytechnikum … (1896–1900)” , main text and linked diploma/reprimand/Grossmann notebooks. Text inspected; linked images not independently collated.",
+      "urls": [
+        "https://library.ethz.ch/sammlungen-und-archive/online-zugaenge/einstein-online/studium-am-polytechnikum-in-zuerich-1896-1900.html"
+      ]
+    },
+    {
+      "id": "s-eth-namesake",
+      "description": "ETH Zurich, “About the namesake Albert Einstein” , “Albert Einstein and ETH Zurich.” Used only for cohort and domestic-work assessment. Its claim of Academy expulsion in 1934 is contradicted by the dated 1933 resignation and not adopted.",
+      "urls": [
+        "https://einstein-school.ethz.ch/en/about-us/name-albert-einstein.html"
+      ]
+    },
+    {
+      "id": "s-volume1",
+      "description": "Einstein Papers Project, Caltech, volume 1 editorial description . John Stachel, editor; David C. Cassidy and Robert Schulmann, associate editors (Princeton, 1987). Describes recovered correspondence; not a substitute for reading a particular letter.",
+      "urls": [
+        "https://www.einstein.caltech.edu/what-we-do/published-volumes/volume-1"
+      ]
+    },
+    {
+      "id": "s-eth-patent",
+      "description": "ETH Library, “Beamter im Patentamt (1900–1909)” , first three paragraphs. Grossmann recommendation, temporary teaching, application, citizenship. June administrative-date difference is preserved; its precise six-week creation story is not used as eyewitness evidence.",
+      "urls": [
+        "https://library.ethz.ch/sammlungen-und-archive/online-zugaenge/einstein-online/beamter-im-patentamt-1900-1909.html"
+      ]
+    },
+    {
+      "id": "s-ipi",
+      "description": "Swiss Federal Institute of Intellectual Property, “Albert Einstein and the IPI” , first two paragraphs. Used for employment role and departure; its compressed Nobel “1921 received” formulation is not used for award chronology.",
+      "urls": [
+        "https://www.ige.ch/en/about-us/the-history-of-the-ipi/einstein"
+      ]
+    },
+    {
+      "id": "s-aip-bern",
+      "description": "AIP, “Formative Years III” , Bern and Olympia Academy paragraphs. Later historical account. The precise start date of the group varies among accounts and is not asserted here.",
+      "urls": [
+        "https://history.aip.org/exhibits/einstein/early3.htm"
+      ]
+    },
+    {
+      "id": "s-habicht",
+      "description": "Einstein to Conrad Habicht, 18 or 25 May 1905, published excerpt , Posen Library. Original: ETH Library Hs 1457:20 , two-page facsimile lead. Only the accessible opening excerpt and catalogue identity used; no claim to have read the handwriting.",
+      "urls": [
+        "https://www.posenlibrary.com/entry/letters-conrad-habicht",
+        "https://ethz.ch/content/dam/ethz/associates/ethlibrary-dam/documents/Standorteundmedien/Plattformen/EinsteinOnline/Beamter-im-Patentamt/Brief-Einstein-an-Konrad-Habicht_Hs_1457_20.pdf"
+      ]
+    },
+    {
+      "id": "s-relativity",
+      "description": "Albert Einstein, “Zur Elektrodynamik bewegter Körper,” Annalen der Physik 17 (1905), 891–921 , especially final acknowledgement, p. 921. Original German publication inspected for Chapter 8.",
+      "urls": [
+        "../sources/primary/einstein1905_sr_de.pdf"
+      ]
+    },
+    {
+      "id": "s-besso",
+      "description": "Einstein to Vero Besso and Bice Rusconi, 21 March 1955, Pierre Speziali, ed., Correspondance (Hermann, 1972), no. 215, pp. 537–539. German/French text inspected. Identity corroborated by Christie's ; retrospective friendship evidence.",
+      "urls": [
+        "https://pages.jh.edu/rrynasi1/spacetime/eprints/Einstein2BessosFamily21.3.1955.pdf",
+        "https://www.christies.com/en/lot/lot-6089302"
+      ]
+    },
+    {
+      "id": "s-eduard",
+      "description": "Christian John Huber, ETH Archives, “Das tiefe Bedürfnis …” (2019, corrected later). Includes transcription of Marić to Jung, 21 April 1936, Hs 1056:4368; historical admissions and diagnosis; Barbara Wolff's correction with Eduard's 11 August 1927 letter. Patient file was not inspected by that author; poem is not used as clinical evidence.",
+      "urls": [
+        "https://etheritage.ethz.ch/2019/02/15/das-tiefe-beduerfnis-ein-grosses-unglueck-ein-wenig-zu-verstehen/"
+      ]
+    },
+    {
+      "id": "s-maric-evidence",
+      "description": "Alberto A. Martínez, “Handling evidence in history: the case of Einstein's wife,” School Science Review 86(316), March 2005, 49–56 , especially 50–52. Scholarly argument about the limits of letters and later testimony; paraphrase does not adopt every conclusion as an independently established fact.",
+      "urls": [
+        "https://www.martinezwritings.com/m/Maric_files/EvidenceMaric.pdf"
+      ]
+    },
+    {
+      "id": "s-hans",
+      "description": "University of California, Riverside Library, Hans Albert Einstein Papers , collection description. Supports career, migration, sediment research, and surviving materials; individual research notebooks not read.",
+      "urls": [
+        "https://library.ucr.edu/collections/hans-albert-einstein-papers"
+      ]
+    },
+    {
+      "id": "s-eth-professor",
+      "description": "ETH Library, “Ausserordentlicher Professor … (1909–1912)” , first two paragraphs. Kleiner, appointment decision of 7 May 1909 effective 15 October, annual salaries, Prague offer. Salaries are nominal historical figures in the units given by ETH.",
+      "urls": [
+        "https://library.ethz.ch/sammlungen-und-archive/online-zugaenge/einstein-online/ausserordentlicher-professor-an-der-universitaet-zuerich-profes.html"
+      ]
+    },
+    {
+      "id": "s-aip-timeline",
+      "description": "AIP, chronology , family, appointments, citizenship, death. Lieserl adoption conjecture excluded.",
+      "urls": [
+        "https://history.aip.org/exhibits/einstein/chron.htm"
+      ]
+    },
+    {
+      "id": "s-aip-family",
+      "description": "AIP, “Formative Years IV” , Grossmann and family paragraphs. Retrospective narrative; psychological conjectures excluded.",
+      "urls": [
+        "https://history.aip.org/exhibits/einstein/early4.htm"
+      ]
+    },
+    {
+      "id": "s-berlin-offer",
+      "description": "Lorenz Friedrich Beck, Max Planck und die Max-Planck-Gesellschaft , archive exhibition catalogue, Archive of the Max Planck Society, series 20 (2008) , pp. 105–110, documents on Einstein's Berlin appointment and institute. Local research copy ; also Planck portrait .",
+      "urls": [
+        "https://www.archiv-berlin.mpg.de/49053/hausreihe_20.pdf",
+        "../research/life-planck-hausreihe20.pdf",
+        "planck.html#work"
+      ]
+    },
+    {
+      "id": "s-volume5",
+      "description": "Martin J. Klein, A. J. Kox, Robert Schulmann, eds., Collected Papers , vol. 5 (1993), Caltech editorial description , final paragraphs. Used for the scope and character of the correspondence, not as a full reading of its more than 500 letters.",
+      "urls": [
+        "https://www.einstein.caltech.edu/what-we-do/published-volumes/volume-5"
+      ]
+    },
+    {
+      "id": "s-fame",
+      "description": "AIP, “World Fame II” , eclipse reaction and increased publicity. Its undated quotations are not used as individually dated letters.",
+      "urls": [
+        "https://history.aip.org/exhibits/einstein/fame2.htm"
+      ]
+    },
+    {
+      "id": "s-nobel-history",
+      "description": "Caltech, “Editors' Picks,” 5 October 2012 , and German/English transcriptions , Collected Papers 13, documents 386 (Bohr, 11 November 1922, archive 8 073) and 421 (Einstein, 10 January 1923, 89 896). Published text inspected; autograph images uncollated.",
+      "urls": [
+        "https://www.einstein.caltech.edu/news/editors-picks",
+        "https://www.einstein.caltech.edu/documents/27041/nobel-ae-bohr.pdf"
+      ]
+    },
+    {
+      "id": "s-nobel-lecture",
+      "description": "Einstein, “Fundamental ideas and problems of the theory of relativity” , heading and first note: Gothenburg, 11 July 1923. Official PDF was indexed but direct access failed. Accessible Project Gutenberg transcription, no. 69572 , heading and footnote 1, independently checked. No claim of attendance at the December award ceremony.",
+      "urls": [
+        "https://www.nobelprize.org/uploads/2018/06/einstein-lecture.pdf",
+        "https://www.gutenberg.org/cache/epub/69572/pg69572-images.html"
+      ]
+    },
+    {
+      "id": "s-conditions",
+      "description": "Einstein's July 1914 manuscript conditions and associated letters, Christie's lot 1105277 , transcription under “Details.” Also quotes Einstein to Elsa, 30 April 1912, Collected Papers 5, no. 389, and describes 1919 settlement. Manuscripts not visually collated. Catalogue's conjectures about mental states and medical causes are excluded.",
+      "urls": [
+        "https://www.christies.com/en/lot/lot-1105277"
+      ]
+    },
+    {
+      "id": "s-son-letters",
+      "description": "Einstein to Hans Albert, 1915, Christie's 1105291 : January, November [1915?], December entries. Transcribed excerpts; manuscript uncollated.",
+      "urls": [
+        "https://www.christies.com/en/lot/lot-1105291"
+      ]
+    },
+    {
+      "id": "s-amnh-family",
+      "description": "American Museum of Natural History Einstein exhibition, “Family Roots” , indexed family and Princeton-household text. Direct page retrieval failed; used only with corroboration for established relationships and deaths. Its compressed chronology of Maja's move is not adopted.",
+      "urls": [
+        "https://amnh.getanchor.io/exhibitions/einstein/life-and-times/family-roots.html"
+      ]
+    },
+    {
+      "id": "s-boat",
+      "description": "Hans-Josef Küpper, “Albert Einstein's Tümmler” , quoting Elsa to Maja, August 1929, and Einstein to Siegfried Bieber, 21 March 1929; confiscation/sale account. Published extracts, not original letters collated here. Biographical website's archival narrative is distinct from the quoted primary evidence.",
+      "urls": [
+        "https://einstein-website.de/en/tummler/"
+      ]
+    },
+    {
+      "id": "s-irene",
+      "description": "Jewish Museum Berlin, “Caputh Stars: The Discovery of a Friendship,” JMB Journal 25 , opening interview and image caption: Irene Stern/Salinger, interview 2004, sailing photograph c. 1930, gift of Salinger family. Interview testimony is retrospective; images uncollated for this edition.",
+      "urls": [
+        "https://www.jmberlin.de/en/jmb-journal-25-caputh-stars"
+      ]
+    },
+    {
+      "id": "s-public1",
+      "description": "AIP, “Public Concerns I” , war and Weimar paragraphs. Four counter-appeal signatures include drafter Nicolai; the portrait does not assign a publication date to the initially unsuccessful appeal.",
+      "urls": [
+        "https://history.aip.org/exhibits/einstein/public1.htm"
+      ]
+    },
+    {
+      "id": "s-public2",
+      "description": "AIP, “Public Concerns II” , Jewish identification, departure, confiscation, Princeton paragraphs. Its statement that he went to Sweden in 1922 is not used: the documented lecture was in 1923.",
+      "urls": [
+        "https://history.aip.org/exhibits/einstein/public2.htm"
+      ]
+    },
+    {
+      "id": "s-public3",
+      "description": "AIP, “Public Concerns III” , refugee work and 1935 public call for Jewish–Arab amity. Selection of activities, not a complete political biography.",
+      "urls": [
+        "https://history.aip.org/exhibits/einstein/public3.htm"
+      ]
+    },
+    {
+      "id": "s-diary",
+      "description": "Ze'ev Rosenkranz, essay on the travel diaries, TIME , 19 June 2018 . Published excerpts and interpretation inspected; original pages uncollated.",
+      "urls": [
+        "https://time.com/5314704/einstein-diaries-racism/"
+      ]
+    },
+    {
+      "id": "s-socialism",
+      "description": "Einstein, “Why Socialism?”, Monthly Review 1(1), May 1949. Original publisher's reprint was only partially readable; full text inspected in The Socialist's transcription , especially concluding paragraphs. Publication date corroborated by the first-issue contents . Reprint, not autograph manuscript.",
+      "urls": [
+        "https://monthlyreview.org/articles/why-socialism/",
+        "https://socialistmag.us/1949/05/01/why-socialism/",
+        "https://monthlyreview.org/9980001011949/"
+      ]
+    },
+    {
+      "id": "s-resignation",
+      "description": "MPIWG, “Letter … to the Prussian Academy … 28 March 1933” , exhibition description, loan from Berlin-Brandenburg Academy. Date also appears in the Academy's 7 April acknowledgement, transcribed in reference 37. Original image not collated.",
+      "urls": [
+        "https://einstein-virtuell.mpiwg-berlin.mpg.de/VEA/SC305103296_MOD-76130875_SEQ1612574884_en.html"
+      ]
+    },
+    {
+      "id": "s-planck-letter",
+      "description": "Einstein to Planck, 6 April 1933, MacTutor transcription, “Einstein, the Nazis and the German Academies” , paragraphs beginning “On 6 April.” Letter text used; opening Hitler-accession and Reichstag-fire dates are erroneous and excluded. Original autograph not collated. Transcription does not establish absence of every private tension.",
+      "urls": [
+        "https://mathshistory.st-andrews.ac.uk/Extras/Einstein_German_Academies/"
+      ]
+    },
+    {
+      "id": "s-refuge",
+      "description": "IAS History Working Group, A Refuge for Scholars: Present Challenges in Historical Perspective (2017), pp. 18–25 on recruitment correspondence; pp. 14–15 on Frauenglass and reply of 16 May 1953. Published text inspected. Its present-day institutional purpose is stated in the introduction; it is not a neutral contemporary chronicle.",
+      "urls": [
+        "https://www.ias.edu/sites/default/files/library/RefugeForScholars.pdf"
+      ]
+    },
+    {
+      "id": "s-princeton-house",
+      "description": "Historical Society of Princeton, “Einstein in Princeton” (1995 exhibition) , “112 Mercer Street” and “Family.” Supports 1933 arrival, 1935 house, household members, and Maja's 1939–1951 residence. Later museum narrative; unrelated scientific claims not adopted.",
+      "urls": [
+        "https://princetonhistory.org/exhibitions/past-exhibitions/"
+      ]
+    },
+    {
+      "id": "s-dukas",
+      "description": "IAS Archives, Otto Nathan correspondence chiefly with Helen Dukas, SMC.NATHAN , biographical, scope, and acquisition notes. Supports archival work, trusteeship, and office provision. Its conjecture about how the folder reached IAS is explicitly unproved and not repeated as fact.",
+      "urls": [
+        "https://www.ias.edu/sites/default/files/library/page/SMC.NATHAN.html"
+      ]
+    },
+    {
+      "id": "s-roosevelt",
+      "description": "Einstein–Szilárd–Sachs letter, 2 August 1939, National Archives Foundation DocsTeach record , NARA identifier 16608874, FDR President's Secretary's File, Safe Files. Record describes delivery on 11 October; Department of Energy summary corroborates uranium and German-research warning. Manuscript image uncollated.",
+      "urls": [
+        "https://docsteach.org/document/letter-from-albert-einstein-to-president-franklin-d-roosevelt/",
+        "https://www.energy.gov/management/august-2-1939-einsteins-letter"
+      ]
+    },
+    {
+      "id": "s-nuclear",
+      "description": "AIP, “The Nuclear Age I” , final two paragraphs. Separates political appeal from bomb-project participation and notes Navy consulting. Its image of the signing is a postwar reconstruction, not contemporary documentation; it is not reproduced here.",
+      "urls": [
+        "https://history.aip.org/exhibits/einstein/nuclear1.htm"
+      ]
+    },
+    {
+      "id": "s-committee",
+      "description": "Einstein and Emergency Committee of Atomic Scientists, 29 November 1947, DocsTeach catalogue record , NARA 7873451, Record Group 84. Used at record-description level for chairmanship, international-control/public-education purpose, and enclosure; image and enclosed article not collated.",
+      "urls": [
+        "https://docsteach.org/document/letter-from-albert-einstein-and-the-emergency-committee-of-atomic-scientists/"
+      ]
+    },
+    {
+      "id": "s-race-essay",
+      "description": "Einstein, “The Negro Question,” Sigma Xi transcription , source identified as Pageant 1, January 1946, no. 12, pp. 36–37; reprinted 1956, pp. 132–134. Contemporary published statement, inspected in later transcription. Original magazine layout uncollated.",
+      "urls": [
+        "https://www.sigmaxi.org/home/the-negro-question-by-albert-einstein"
+      ]
+    },
+    {
+      "id": "s-lincoln",
+      "description": "MPIWG, “Award of an Honorary Doctorate from Lincoln University” , 3 May 1946, source Langston Hughes Memorial Library; corroborated by Lincoln University's historical magazine notice . Event and date used, not an uncollated speech quotation.",
+      "urls": [
+        "https://einstein-virtuell.mpiwg-berlin.mpg.de/VEA/SC516287227_MOD-1744214250_SEQ1202484_SL1107404848_en.html",
+        "https://www.lincoln.edu/_files/langston-hughes-memorial-library/Lincoln%20Lion%20Magazine%20Archives/LincolnLion-Fall_Winter2013-4.pdf"
+      ]
+    },
+    {
+      "id": "s-presidency",
+      "description": "Abba Eban to Einstein, 17 November 1952, and Einstein's refusal, published transcriptions at Jewish Virtual Library , citing Hebrew University Einstein Archives and Israel State Archives. Conditions and stated reasons paraphrased; handwritten originals uncollated.",
+      "urls": [
+        "https://jewishvirtuallibrary.org/offering-the-presidency-of-israel-to-albert-einstein"
+      ]
+    },
+    {
+      "id": "s-quantum",
+      "description": "AIP, “The Quantum and Cosmos I” , quantum debates and final discussion of completeness. Used to distinguish recognition of statistical success from acceptance of completeness; undated “dice” quotation is not used as a dated document.",
+      "urls": [
+        "https://history.aip.org/exhibits/einstein/quantum1.htm"
+      ]
+    },
+    {
+      "id": "s-russell",
+      "description": "Einstein to Russell, 11 April 1955, McMaster University Library, Dear Bertie , transcription and archival record: Bertrand Russell Archives, Box 5.15, document 049705. Contemporary agreement distinguished from Russell's retrospective recollection of receiving it. Image's Canadian public-domain statement does not automatically establish worldwide reuse rights.",
+      "urls": [
+        "https://dearbertie.mcmaster.ca/node/39"
+      ]
+    },
+    {
+      "id": "s-manifesto",
+      "description": "Pugwash Conferences, Russell–Einstein Manifesto historical account , release 9 July 1955 and first Pugwash conference 1957. Organizational history, cross-checked with McMaster; no claim Einstein attended a posthumous event.",
+      "urls": [
+        "https://pugwash.org/pugwash-history/the-russell-einstein-manifesto/"
+      ]
+    },
+    {
+      "id": "s-access",
+      "description": "Princeton University Press/Paradigm, Einstein Portal announcement ; Caltech, Einstein Papers Project , current access links and September 2026 announcement. Access observations describe this research session and may change.",
+      "urls": [
+        "https://einsteinpapers.press.princeton.edu/einstein-database/",
+        "https://www.einstein.caltech.edu/"
+      ]
+    },
+    {
+      "id": "s-talmey",
+      "description": "Max Planck Institute for the History of Science, virtual Einstein exhibition, “Max Talmud (Talmey) (1869–1941)” , childhood milieu and biographical entry. This institutional source identifies the medical student named in the narrative; the separate AIP exhibition describes the visitor without naming him.",
+      "urls": [
+        "https://einstein-virtuell.mpiwg-berlin.mpg.de/VEA/SC-1098931061_MOD-778631397_SEQ-885114359_SL-2058679937_en.html"
+      ]
+    }
+  ],
+  "scientific_authority": "Scientific proofs remain in their chapters.",
+  "images": "No new image embedded or visually collated.",
+  "independent_history_review": "reviews/life-einstein-history.md; all50events17relationships, including saved Talmey source repair"
+}

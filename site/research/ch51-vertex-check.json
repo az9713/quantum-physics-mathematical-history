@@ -1,0 +1,178 @@
+{
+  "chapter": "C51",
+  "sha256": "1eae23f8170564e5307b12dbec66ddcc41d0ec6f14f05522cfd6f4272d88b38a",
+  "bytes": 43955,
+  "browser": {
+    "1440": {
+      "width": 1440,
+      "scroll_width": 1440,
+      "overflow": 0,
+      "math_errors": 0,
+      "failed_images": 0,
+      "missing_anchors": 0,
+      "page_errors": 0
+    },
+    "390": {
+      "width": 390,
+      "scroll_width": 390,
+      "overflow": 0,
+      "math_errors": 0,
+      "failed_images": 0,
+      "missing_anchors": 0,
+      "page_errors": 0
+    },
+    "local_path_targets": 4,
+    "broken_local_paths": 0
+  },
+  "static": {
+    "display_open": 34,
+    "display_close": 34,
+    "inline_open": 325,
+    "inline_close": 325,
+    "raw_less_than_in_math": [],
+    "control_bytes": [],
+    "tag_count": 21,
+    "unique_tags": true,
+    "new_tags": [
+      "51.16",
+      "51.17",
+      "51.18",
+      "51.19",
+      "51.20"
+    ]
+  },
+  "print": {
+    "path": "book/research/ch51-print.pdf",
+    "sha256": "6482333d38f7c96f1a47f091b6d860eaf4f5c40b74268a75d98a707756cdabbe",
+    "pages": 13,
+    "solution_markers": 3,
+    "visually_inspected_pages": [
+      9,
+      10,
+      11
+    ],
+    "all_new_tags_present_in_extracted_pdf": false,
+    "background": {
+      "root_color_scheme": "light!important",
+      "html_body_background": "white!important",
+      "sampled_corner_rgb": {
+        "1": [
+          [
+            254,
+            254,
+            254
+          ],
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            255,
+            255,
+            255
+          ]
+        ],
+        "9": [
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            255,
+            255,
+            255
+          ]
+        ],
+        "10": [
+          [
+            241,
+            241,
+            241
+          ],
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            255,
+            255,
+            255
+          ]
+        ],
+        "11": [
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            255,
+            255,
+            255
+          ]
+        ],
+        "13": [
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            255,
+            255,
+            255
+          ]
+        ]
+      },
+      "all_near_white": true
+    }
+  },
+  "proof_note": {
+    "path": "book/research/ch51-vertex-proof.md",
+    "sha256": "7edd0cea29e982658bedac80a2bda3062823a39f1dfc152f93465565f74d6a7e"
+  },
+  "scope": "Lee charged-scalar Appendix II identity proved under positive-metric, g != 0, Z2 > 0, equal-mass stable isolated-pole, nondegenerate pole projection, and zero-incoming-meson threshold assumptions; no cutoff-removal existence claim."
+}

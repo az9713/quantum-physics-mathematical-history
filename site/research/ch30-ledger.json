@@ -1,0 +1,413 @@
+{
+  "chapter": "C30",
+  "date": "2026-12-09",
+  "manuscript": "book/chapters/ch30.html",
+  "status": {
+    "draft": "substantively repaired author freeze for full independent exact-hash recheck",
+    "math_review": "review_ch26_math reported bounded mathematics PASS on exact30051da9 final hash including purebarrier addition; root owns acceptance record",
+    "history_review": "history_wave3 reported history PASS on exact30051da9 final hash; root owns acceptance record",
+    "acceptance": "root-coordinated independent acceptance pending; no self-acceptance"
+  },
+  "prerequisites": [
+    {
+      "chapter": "C10",
+      "actual": "actual counting, product, condensation, canonical and third-paper sections read",
+      "anchors": [
+        "exact-count",
+        "ensemble",
+        "product-convergence",
+        "third-paper"
+      ]
+    },
+    {
+      "chapter": "C22",
+      "hash_read": "03ae5896b87d6c1f33cbceedb9db67e4376f27dcf4408e03464312e91c10df00",
+      "actual": "actual Hilbert/canonical/box/zero/Sommerfeld/fixed-density/heat-capacity/virial proofs read",
+      "anchors": [
+        "grand",
+        "canonical",
+        "box-limit",
+        "zero",
+        "sommerfeld",
+        "fixed-density",
+        "heat-capacity",
+        "virial-remainder"
+      ]
+    },
+    {
+      "chapter": "C29",
+      "hash": "c7f7b095f80d0a431f58aa29f072f9167c26d0d6fb554c9bd82daffffc3ca963",
+      "actual": "author repaired finite Fock/CAR/CCR/domain/pair-compression and state-factorization interfaces",
+      "review": "math recheck on preceding same-math f62 freeze; historical chronology recheck pending"
+    }
+  ],
+  "results": [
+    {
+      "id": "C30-R01",
+      "anchor": "mixing-original",
+      "equations": "30.1–4",
+      "claim": "original mass-species state-space distinction; dilute pressure and selective-wall entropy",
+      "hypotheses": "specified species labels/conservation, dilute x≤1/8; C22 explicit inverse remainder applied",
+      "proof": "written stepwise in manuscript; author checks do not replace proof",
+      "source_crosswalk": "I266(22a) printed.0318 conflicts exact2^-5/2; II13 Grommer inversion.1768 agrees rounded; II14.186 approximate linear fit distinct; no cause asserted"
+    },
+    {
+      "id": "C30-R02",
+      "anchor": "finite-window",
+      "equations": "30.5",
+      "claim": "finite scalar detector average and sinc bound/noncommuting limits",
+      "hypotheses": "coherent scalar channel; finite rectangular windows; not literal Einstein detector model",
+      "proof": "written stepwise in manuscript; author checks do not replace proof",
+      "source_scope": "II10 mass qualification retained; exact relativistic h/p reconstructed from35–37; original38 low-speed h/(mv)"
+    },
+    {
+      "id": "C30-R03",
+      "anchor": "overlap-entropy",
+      "equations": "30.6–7",
+      "claim": "two-state averaged entropy, correlation erasure and optimal binary sorting",
+      "hypotheses": "equal priors, degenerate internal Hamiltonian; specified operation, no universal reversible-work claim",
+      "proof": "written stepwise in manuscript; author checks do not replace proof"
+    },
+    {
+      "id": "C30-R04",
+      "anchor": "cycles",
+      "equations": "30.8–10",
+      "claim": "canonical cycle trace recurrence and exact constrained moments",
+      "hypotheses": "finite modes, countable heat trace extension; fixed N covariance nonfactorization; countable spatial heat kernels interpreted almost everywhere via Tonelli/Cauchy–Schwarz and Hilbert–Schmidt convergence",
+      "proof": "written stepwise in manuscript; author checks do not replace proof"
+    },
+    {
+      "id": "C30-R05",
+      "anchor": "four-point",
+      "equations": "30.11–12",
+      "claim": "selected four-operator Wick and g1/g2",
+      "hypotheses": "product geometric/Bernoulli free grand state; not arbitrary canonical or coherent state",
+      "proof": "written stepwise in manuscript; author checks do not replace proof"
+    },
+    {
+      "id": "C30-R06",
+      "anchor": "relative-interference",
+      "equations": "30.13–15",
+      "claim": "number/coherent/phase-averaged states; exact two-count relative fringe",
+      "hypotheses": "specified ideal destructive detector and fixed initial number state; no secret phase assertion",
+      "proof": "written stepwise in manuscript; author checks do not replace proof"
+    },
+    {
+      "id": "C30-R07",
+      "anchor": "counting",
+      "equations": "30.16–17",
+      "claim": "true projection count vs finite compression and thinning",
+      "hypotheses": "bounded self-adjoint one-particle observable, finite second number moments; trace convergence required",
+      "proof": "written stepwise in manuscript; author checks do not replace proof"
+    },
+    {
+      "id": "C30-R08",
+      "anchor": "response",
+      "equations": "30.18–21",
+      "claim": "dynamic structure-factor measures, Kubo, detailed balance and boost",
+      "hypotheses": "free finite-cutoff model, grand products or exact canonical joint occupations, test-function spectral measures; compatible boost grid/cutoff or continuum",
+      "proof": "written stepwise in manuscript; author checks do not replace proof",
+      "repair": "Hermitian real-parameter Fρ_-q+F*ρ_q;2q momentum selection; grand N²-dominated Duhamel derivative; PV/delta boundary values; β,Nbar,driftingμ/gap and continuum correlation definitions; normalized Gibbs derivative proved"
+    },
+    {
+      "id": "C30-R09",
+      "anchor": "bulk",
+      "equations": "30.22",
+      "claim": "ideal gas limits and critical dimension",
+      "hypotheses": "free isotropic power dispersion; density integrability d>s, conserved-particle saturation differs from photons",
+      "proof": "written stepwise in manuscript; author checks do not replace proof"
+    },
+    {
+      "id": "C30-R10",
+      "anchor": "fermi-spatial",
+      "equations": "30.23–24",
+      "claim": "Fermi sphere Fourier coherence and overlap static factor",
+      "hypotheses": "3D T0 equally populated components; finite-T estimates imported with exact C22 hypotheses",
+      "proof": "written stepwise in manuscript; author checks do not replace proof"
+    },
+    {
+      "id": "C30-R11",
+      "anchor": "canonical-variance",
+      "equations": "30.25–27",
+      "claim": "canonical ground variance L4 vs grand L6",
+      "hypotheses": "unique ground mode, 3D cubic periodic, fixed positive density excess and T; fourth moment, tilted mgf and conditioning tail proved",
+      "proof": "written stepwise in manuscript; author checks do not replace proof",
+      "repair": "ground lower bound directly forces grandμ→0; canonical Fourier density via conditioning bound; thermodynamic fixed-r limit before r∞; exact floorN plot sequence explicit"
+    },
+    {
+      "id": "C30-R12",
+      "anchor": "quadratic-extraction",
+      "equations": "30.28–30",
+      "claim": "positive finite-contact Hamiltonian and explicit norm error",
+      "hypotheses": "fixed finite symmetric momentum set, fixed excitation cutoff M, fixed volume/coupling; N≥2(M+4); no spectral/thermal/thermodynamic convergence inferred",
+      "proof": "written stepwise in manuscript; author checks do not replace proof"
+    },
+    {
+      "id": "C30-R13",
+      "anchor": "symplectic",
+      "equations": "30.31–35",
+      "claim": "unitary symplectic diagonalization, self-adjoint domain, original finite occupation core",
+      "hypotheses": "finite pairs A>|B|; equality/unstable/zero edge cases separately treated",
+      "proof": "written stepwise in manuscript; author checks do not replace proof",
+      "repair": "identities initially Schwartz, self-adjoint closure by unitary number-domain image; no independent maximal sum of closed pieces"
+    },
+    {
+      "id": "C30-R14",
+      "anchor": "controlled",
+      "equations": "30.36",
+      "claim": "energetic threshold and divergent unrenormalized continuum energy",
+      "hypotheses": "quadratic-model continuum illustration; no rigorous physical dilute-gas or viscosity claim",
+      "proof": "written stepwise in manuscript; author checks do not replace proof",
+      "repair": "κ>0 sound/UV claims; κ0 free endpoint; quadraticNγ conserved and zeroμ ensemble choice; equalityflowboundary strictnonzerop; decaying original Fourier potential vs constant moderncontactshift"
+    },
+    {
+      "id": "C30-R15",
+      "anchor": "wave-fluctuation",
+      "claim": "Gaussian scalar-wave factor1/G and distinct quantum particle term; interference-window variance",
+      "hypotheses": "independent circular Gaussian amplitudes with explicit density; equal-bin case or bounded finite overlap matrix; modern conditional realization, not unique source field ensemble",
+      "proof": "polar exponential intensity law, Gaussian fourth moment pairings and finite window matrix trace; sourceII34a/p9–10 distinguished",
+      "repair": "independent circular COMPLEX GAUSSIAN law essential; original selectivewall/infinitereservoir/quadraticentropy approximation andlocalTaylorbound separatefromexactproduct proof"
+    },
+    {
+      "id": "C30-R16",
+      "anchor": "scattering-variant",
+      "claim": "Selected English2π/laterRussian4π variant and bounded-barrier pure-core recomputation",
+      "proof": "regular radial solution, derivative matching givesaK, divergence theorem andK∞ limit",
+      "limits": "no attractive-tail verification, originalRussian1947issue not collated, no historicalcause ormanybodyκmatching inferred"
+    }
+  ],
+  "equations": {
+    "numbered": "30.1–30.36 sequential; auxiliary complete proofs have unnumbered displays",
+    "original_mappings": {
+      "Einstein1924p267": "30.1–4 modern count/pressure reconstruction, original distinction stated",
+      "EinsteinII1925p10": "30.5 finite-window model explicitly modern; original near-frequency/velocity response discussed separately",
+      "Bog1947eq6/12/15–18/23/29–31": "30.28–36 distinct modern regulated construction, original weak-potential/scattering/flow argument documented",
+      "EinsteinI26622a/II13–14": "originalprinted.0318/.1768/.186 distinguished; modern30.2–3 unchanged",
+      "EinsteinII8(32)–(34)": "sourceentropyquadratic reconstruction/localremainder then separateexactgeometric/Gaussiancomparison",
+      "EinsteinII10": "appreciablydifferentmassqualifiedresponse leavesnearidenticalcaseopen",
+      "BogEnglish32/laterRussian564": "selected2π/4πvariant;boundedbarrierpurecore4πprovedindependently, tailnotverified"
+    }
+  },
+  "sources": [
+    {
+      "id": "E1924",
+      "authors": [
+        "Albert Einstein"
+      ],
+      "title": "Quantentheorie des einatomigen idealen Gases",
+      "publication": "Sitzungsberichte der Preussischen Akademie der Wissenschaften (1924),261–267",
+      "file": "sources/primary/einstein1924_1925_gas_ch10.pdf",
+      "actual_images": "compilation PDF1–7 all original261–267 viewed; controlling267",
+      "limits": "session10July1924 distinguished from public availability; mass/species paradox not an internal-overlap problem; printed266.0318 conflict recorded",
+      "bytes": 15466063,
+      "sha256": "926a3bd8ae179964c78876971d77533a1eea914b46bad4bc940d312d8566170d"
+    },
+    {
+      "id": "E1925II",
+      "authors": [
+        "Albert Einstein"
+      ],
+      "title": "Quantentheorie des einatomigen idealen Gases. Zweite Abhandlung",
+      "publication": "same academy series (1925),3–14",
+      "file": "sources/primary/einstein1924_1925_gas_ch10.pdf",
+      "actual_images": "compilationPDF9–20 all original3–14 viewed; control5–10; cover8 separately",
+      "limits": "II10 applies appreciably different masses, not arbitrarilyclose; original38 lowvelocity; original8 entropy-reservoir approximation; II7Nernst/extensivity preference;13Grommer.1768 and14.186fit distinct",
+      "bytes": 15466063,
+      "sha256": "926a3bd8ae179964c78876971d77533a1eea914b46bad4bc940d312d8566170d"
+    },
+    {
+      "id": "E1925III",
+      "authors": [
+        "Albert Einstein"
+      ],
+      "title": "Zur Quantentheorie des idealen Gases",
+      "publication": "same academy series (1925),18–25",
+      "file": "sources/primary/einstein1925_iii_ch10.pdf",
+      "actual_images": "all eight original18–25 viewed; page21 re-viewed after an image-output omission",
+      "limits": "29January session not asserted public day; nonuniqueness modern conditional proof in C10",
+      "bytes": 887170,
+      "sha256": "050abbb40817328a329348b4674c394cf42c794e8089d3c09351d26f8e14be46"
+    },
+    {
+      "id": "B1924I",
+      "authors": [
+        "Satyendra Nath Bose"
+      ],
+      "translator": "Albert Einstein",
+      "title": "Plancks Gesetz und Lichtquantenhypothese",
+      "publication": "ZPhys26(1924),178–181",
+      "doi": "10.1007/BF01327326",
+      "file": "sources/primary/bose1924_ch10.pdf",
+      "actual_images": "all four original178–181 viewed;181 translation credit and translator note",
+      "limits": "second radiation paper and separately signed dynamics objection sourced in C29, not conflated",
+      "bytes": 174098,
+      "sha256": "8264afefa394b71ea6845266a3d89a571bb7faf82c4d208a4b2523c0fadeae95"
+    },
+    {
+      "id": "Bog1947",
+      "authors": [
+        "Nikolai N. Bogoliubov (printed N. Bogolubov)"
+      ],
+      "title": "On the Theory of Superfluidity",
+      "publication": "JPhysUSSR11(1947),23–32",
+      "file": "sources/primary/ch30_bogoliubov1947_en.pdf",
+      "url": "https://ufn.ru/dates/pdf/j_phys_ussr/j_phys_ussr_1947_11_1/3_bogolubov_j_phys_ussr_1947_11_1_23.pdf",
+      "actual_images": "all ten original23–32 viewed;23receipt/presentation,24–27construction,28–29frame,30hypotheses,31Landauack/scattering,32example",
+      "limits": "Receipt12October1946, presentation21October1946 confirmed highres; priorSeptemberauthorreadingwrong.23predecessor/collectivecredit,29flowcredit,31scatteringcredit distinct.26decayingFourierpotential notcontactconstant. English31/32 coefficient/branch variant compared selectedlaterRussian563/564; original1947Russianissue notcollated.",
+      "bytes": 688354,
+      "sha256": "39f8ce9eb3bda26ec189d6b5b4e76ffb08496f22f62d7f1d571a136669db8ad2"
+    },
+    {
+      "id": "Bog1967reprint",
+      "authors": [
+        "Nikolai N. Bogoliubov"
+      ],
+      "publication": "UFN93 no.3(Nov1967),552–564",
+      "doi": "10.3367/UFNr.0093.196711o.0552",
+      "file": "sources/primary/ch30_bogoliubov1967_ru_reprint.pdf",
+      "bytes": 791955,
+      "sha256": "7492ba377fa462c7461b090c8ba8b0b9fce47f6d5725d6043f9343c2019b9f8b",
+      "actual_images": "own552identityfootnote,563definition/relativeequation,564variant; independenthistoryreviewer readall13 separately",
+      "limits": "laterreprint notoriginal1947Russianissue; onlyselectedtechnicalcomparison;564Sakharovrunningheaderunassessed",
+      "rights": "publisherrestrictsresearchcopytopersonalnoncommercialuse; no reprint images/localPDF linked in published chapter; external publisher/DOI links only"
+    }
+  ],
+  "notation": {
+    "sigma": "+boson −fermion",
+    "inner_product": "conjugate-linear first",
+    "q": "overlap scalar in30.3 versus wave vector in response",
+    "C": "one-particle density matrix, trace mean number",
+    "Gamma": "bounded one-particle observable vs dGamma lift",
+    "frequencies": "angular omega, momentum transfer hbar q",
+    "ensembles": "canonical total fixed; grand mode product; quasiparticle number not atom number",
+    "limits": "fixed-band, fixed-density and fixed-excitation sequences specified locally"
+  },
+  "contribution_obligations": {
+    "C10-O01": "Source correction: I267 arbitrary-close distinct-mass paradox; II10 supports appreciably different masses only and leaves arbitrarily-close case unresolved. Modern specified overlap/window models distinct; pending exact-hash independent recheck.",
+    "BOSE-O01": "C29 full counting/dynamics interface used; C30 explains conserved particles vs photon number and state/rate distinction; no self-acceptance of shared obligation"
+  },
+  "remaining": "book/research/ch30-remaining-obligations.md",
+  "computations": {
+    "script": "book/code/ch30_compute.py",
+    "results": "book/code/ch30-results.json",
+    "checks": 84,
+    "role": "deterministic binary64 author support, not independent proof review",
+    "canonical_variances": [
+      8.481704618325073,
+      199.54642920898573,
+      1119.6441375554932,
+      3711.925313642968
+    ],
+    "lattice_constant_bracket": {
+      "cube_radius": 80,
+      "lower": 16.402566352172546,
+      "upper": 16.70256765425588,
+      "tail_bound": 0.3000013020833343
+    },
+    "finite_contact_norm_errors": [
+      1.1187753664725513,
+      0.790723269556326,
+      0.5590544817545361,
+      0.39529514230252105
+    ],
+    "finite_contact_scaled_errors": [
+      4.475101465890205,
+      4.473006287562212,
+      4.472435854036289,
+      4.472254011075423
+    ],
+    "limits": "small discarded-probability estimates limited by floating normalization; analytic Gaussian/cubic-shell bounds separate",
+    "source_coefficient_crosswalk": {
+      "first1924_printed": 0.0318,
+      "later1925_rounded": 0.1768,
+      "modern_exact": 0.1767766952966369,
+      "later_approximate_linear_fit": 0.186,
+      "qualification": "First conflicts; later inversion agrees after rounding; linear fit distinct; no historical cause inferred"
+    },
+    "new_checks": "Hermitian perturbation, same-q momentum selection, exact finitefermion Kubo derivative, PV realpart, roundedcoefficient, threefinitebarrierfluxintegrals"
+  },
+  "presentation": {
+    "report": "book/research/ch30-validation.json",
+    "validator": "book/code/ch30_validate.py",
+    "viewports": [
+      1440,
+      390
+    ],
+    "math_containers": 904,
+    "math_errors": 0,
+    "missing_images": 0,
+    "document_overflow": false,
+    "svg_text_bounds": "all four fit transformed viewboxes",
+    "print_pages": 34,
+    "solutions_printed": 7,
+    "original_open_state_restored": true,
+    "actual_images_inspected": [
+      "four scientific PNG figures",
+      "regenerated correlations browser figure",
+      "1440 opening",
+      "390 opening",
+      "print first page",
+      "print final problem page",
+      "wave fluctuation proposition browser screenshot",
+      "finite Bogoliubov self-adjoint theorem browser screenshot",
+      "original EinsteinII9–10 re-view at source size",
+      "finalscatteringvariantbrowser",
+      "finalprintresponsepage13",
+      "finalprintbarrierpage27"
+    ],
+    "limits": "author checks only; independent reviews pending",
+    "status": "repaired1440/390checks passed; final scattering UI and response/barrier print pages actually inspected"
+  },
+  "figures": [
+    {
+      "path": "book/figures/ch30-distinguishability.svg",
+      "sha256": "d08ed77d79e533ed6bd1e65b9134e17b231aa447c5a6c3db21d2d298c8deb122",
+      "source": "executedmodel, no empiricaldata",
+      "inspection": "renderedfigures inspected andfinalSVGboundschecked"
+    },
+    {
+      "path": "book/figures/ch30-correlations.svg",
+      "sha256": "c9cdeb7ef555e6ee84766fde2b402dd011c38844780717b3fe20f85730fc78cf",
+      "source": "executedmodel, no empiricaldata",
+      "inspection": "renderedfigures inspected andfinalSVGboundschecked"
+    },
+    {
+      "path": "book/figures/ch30-condensate.svg",
+      "sha256": "0ec8080c1bb6ebd1a5697e233be81b57aac5478fc1d9bf24b350088d8a578fed",
+      "source": "executedmodel, no empiricaldata",
+      "inspection": "renderedfigures inspected andfinalSVGboundschecked"
+    },
+    {
+      "path": "book/figures/ch30-bogoliubov.svg",
+      "sha256": "290a1878294d9d0837ffeb2c33ca8a4f31e3246a64c81661ae786b2f6483e5d2",
+      "source": "executedmodel, no empiricaldata",
+      "inspection": "renderedfigures inspected andfinalSVGboundschecked"
+    }
+  ],
+  "freeze": {
+    "html_sha256": "30051da941d15cae8f5300d3d54ff4fbcff7f6af7aaf4d1eb58bdb5b35c25310",
+    "html_bytes": 113663,
+    "handoff": "book/research/ch30-handoff.md",
+    "independent_acceptance": "pending independent final-hash substantive rechecks"
+  },
+  "repair_audit": {
+    "previous_freeze": "215de82116b3d6bbf3042eee5bddeecfeb2a9518a0ed27b21296b4a7272f14e6",
+    "math_reviewer": "/root/review_ch26_math",
+    "history_reviewer": "/root/history_wave3",
+    "source_errors_acknowledged": [
+      "misread originalII10 massqualifier",
+      "misread Bog23 presentationmonth"
+    ],
+    "actual_zoom_images": [
+      "ch30-bogoliubov-p23-highres.png",
+      "ch30-bogoliubov-p26-highres.png",
+      "ch30-bog-en-variant9.png",
+      "ch30-bog-en-variant10.png",
+      "ch30-bog-ru-variant12.png",
+      "ch30-bog-ru-variant13.png",
+      "ch30-bogoliubov-ru-reprint-p552.png"
+    ],
+    "source_access": "webreader internalfailed forreprint/publisher; publicdirectHTTPsuccessful, publishertext preserved",
+    "scope": "allauthorledgersupdated; independentacceptance notselfdeclared"
+  }
+}

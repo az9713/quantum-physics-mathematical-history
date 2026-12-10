@@ -1,0 +1,21 @@
+{
+  "chapter": "C66",
+  "figure": "Figure 66.1",
+  "generator": "book/code/ch66-topology-figure.py",
+  "svg": "book/figures/ch66-braid-topology.svg",
+  "data": "book/research/ch66-braid-geometry.csv",
+  "construction": "Relative vector r(t)=(cos(pi t),sin(pi t)), 0<=t<=1, so the unordered configuration returns at t=1 with r identified with -r; projected braid has two exchanged lanes and a stationary third.",
+  "samples": 161,
+  "exchange_angle_rad_from_unwrapped_coordinates": 3.141592653589793,
+  "minimum_pair_separation_from_sampled_coordinates": 0.9999999999999999,
+  "double_exchange_endpoint": [
+    1.0,
+    -2.4492935982947064e-16
+  ],
+  "checks": {
+    "no_collision_from_sampled_coordinates": true,
+    "half_turn_has_exchange_related_endpoints": true,
+    "two_half_turns_return_relative_vector": true
+  },
+  "limitations": "Schematic topology, not measured data; the right panel is explicitly unoriented and specifies no over/under crossing sign."
+}

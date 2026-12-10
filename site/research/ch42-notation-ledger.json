@@ -1,0 +1,60 @@
+{
+  "chapter": "C42",
+  "manuscript_sha256": "c9b4675975ae602f83840837c0624548063f9416a84271dab70ed1c88a434549",
+  "created_utc": "2026-12-09T17:49:51.223141+00:00",
+  "status": "author freeze for independent mathematics and history review; no self acceptance",
+  "external_mathematics_review": {
+    "status": "bounded PASS at exact saved hash",
+    "report": "reviews/ch42-mathematics.md",
+    "author_acceptance": false
+  },
+  "external_history_review": {
+    "status": "bounded PASS at exact saved hash",
+    "report": "reviews/ch42-history.md",
+    "author_acceptance": false
+  },
+  "html_anchor": "notation",
+  "entries": [
+    {
+      "symbol": "x⁰=ct; κ; k=(ω,k)",
+      "meaning": "Length coordinate; inverse Compton length mc/ℏ; inverse-length four-momentum. Physical generators are ℏcω and ℏk."
+    },
+    {
+      "symbol": "dμ; Rf",
+      "meaning": "Positive-shell measure d³k/[(2π)³2ω]; restriction of the spacetime Fourier transform."
+    },
+    {
+      "symbol": "D ∞",
+      "meaning": "Finite-particle vectors with every total-energy moment. F fin alone does not ensure an unbounded energy domain."
+    },
+    {
+      "symbol": "Δ; W; G R/A ; D F",
+      "meaning": "Real sine kernel, positive-frequency correlation, causal Green kernels, and time-ordered scalar correlation. [φ,φ]=−iΔ; KG D F =−iδ⁴."
+    },
+    {
+      "symbol": "Ψ; U,V; S F",
+      "meaning": "Fermionic Dirac field; normalized on-shell frames; fermion time-ordered Green kernel. These do not posit a sea of occupied physical negative-energy particles."
+    },
+    {
+      "symbol": "A i ; A μ ; F μν",
+      "meaning": "Euclidean three-vector labels versus Minkowski-lowered components; electromagnetic tensor. Coulomb A is nonlocal; measurable free F is local."
+    },
+    {
+      "symbol": "Q κ (σ); ε=±1",
+      "meaning": "Bose–Kar entire Bessel quotient, not electric charge Q; retarded/advanced sign. Fixed-coordinate derivatives precede cone evaluation."
+    },
+    {
+      "symbol": "Normal order",
+      "meaning": "Four-dimensionally smeared quadratic kernels on a proved domain. No generic sharp-time product or interacting renormalization theorem."
+    }
+  ],
+  "fixed_conventions": {
+    "metric": "+---",
+    "coordinates": "x0=ct in length",
+    "Fourier": "ftilde=∫exp(+ikx)f; inverse(2π)^−4",
+    "measure": "d3k/[(2π)^3 2ω]",
+    "scalar_commutator": "−iΔ; Δ_t0=δ3",
+    "spinor": "u†u=v†v=2ω; physical antiparticle momentum+ℏk",
+    "historical_h": "JP/HP h=2πℏ; PW1934 h=ℏ"
+  }
+}

@@ -1,0 +1,3 @@
+# C50 gamma calibration note: independent bounded mathematics review
+
+PASS for `book/research/ch50-gamma-calibration.md`, exact SHA-256 `8472CD8BB77A80E212A4ED96094CA69B3F498A261DFCB827864116E8BAB56EFA`, subject to its explicit response assumptions. I checked the I=5 partition function, orientation, even alignment-polynomial normalizations and parity, normalized solid-angle response, detector integral and x-sign degeneracy when the substate coefficients are even in m. Corrected successor explicitly makes P odd and |P| even and includes the 1/(4π) normalization. This conditional model does not establish injectivity in |x| or reconstruct P≈0.6, the 1953 cascade coefficients or the apparatus response. I did not independently inspect 1953 source pages in this pass.

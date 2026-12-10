@@ -1,0 +1,89 @@
+{
+  "chapter": "C50",
+  "title": "Wu’s experiments: weak handedness and quantum correlations",
+  "status": "Substantive chapter complete with all eight worked solutions and three executed quantitative figures; author math/source, desktop/mobile, MathJax, link, and print checks pass at the recorded candidate hash. Independent Terra review pending; source-limited gamma calibration and finite-geometry reconstruction remain explicitly assigned.",
+  "source_scope": "The two controlling original letters have been visually read at their cited pages; unread precursor/follow-up sources are explicitly distinguished as metadata-only. Retain every relevant author and collaborator. No biography claims are made.",
+  "sections": [
+    {
+      "id": "50.0",
+      "title": "The question and its experimental lineage",
+      "scope": "Explain parity operation for polar vectors/axial angular momentum; distinguish Lee–Yang’s 1956 proposal, Wu’s measurement, and other 1957 tests; separate invariance law, empirical evidence, and interpretation. Read original LY56 and contemporaneous parallel letters."
+    },
+    {
+      "id": "50.1",
+      "title": "Polarized nuclei as a quantum statistical ensemble",
+      "scope": "Derive spin-J density matrix in a field, partition function and mean polarization; explain adiabatic demagnetization and gamma-ray anisotropy as in situ polarization calibration; distinguish orientation from alignment and detector response."
+    },
+    {
+      "id": "50.2",
+      "title": "The parity-odd beta observable",
+      "scope": "Construct rotation-covariant angular distribution from nuclear polarization and outgoing momentum; show J·p is a pseudoscalar under spatial inversion; derive mirror/spin-reversal asymmetry and response-normalized estimator including backgrounds, efficiencies, finite polarization, uncertainty and controls. Reconstruct the Co-60 setup and actual p1413–1414 evidence."
+    },
+    {
+      "id": "50.3",
+      "title": "Two-photon annihilation correlations",
+      "scope": "Derive back-to-back two-photon polarization state for zero-relative-angular-momentum singlet channel, polarization-dependent Compton analyzing response, coincidence probability and geometric ratio; reconstruct Wu–Shaknov 1949 received/1950 published experiment, apparatus, observed 2.04±0.08 and 2.00 geometry prediction, with uncertainty semantics."
+    },
+    {
+      "id": "50.4",
+      "title": "What the correlation establishes",
+      "scope": "Separate observed joint polarization correlation from a Bell test: define local analyzer settings/outcomes, CHSH/Bell inequality prerequisites, and show why Wu–Shaknov’s fixed-scatterer coincidence asymmetry did not measure a Bell-inequality violation. Avoid retroactive claims about authorial intent; document later reinterpretation separately."
+    },
+    {
+      "id": "50.5",
+      "title": "Controls, cross-checks, and complete solutions",
+      "scope": "Reconstruct team’s spin reversal, gamma anisotropy time dependence, unpolarized/undercoupled chemical sources, instrumental anisotropy and later Ambler et al follow-ups; present all model limitations, worked examples and full solutions."
+    }
+  ],
+  "proof_obligations": [
+    "derive finite spin-J thermal trace and polarization",
+    "prove parity covariance and scalar/pseudoscalar selection",
+    "derive normalized count asymmetry with detector gains/backgrounds and nuisance propagation",
+    "derive photon polarization correlation and Compton scattering probabilities from the declared state/analyzer POVM; show coincidence ratio",
+    "derive Poisson/binomial likelihood and uncertainty estimates; do not silently equate probable error with standard error",
+    "state no Bell inequality follows without independently varied analyzer settings/outcome assignment and suitable locality/detection premises"
+  ],
+  "figures": [
+    "spin-polarization Brillouin curve computed with exact finite-J trace, labeled temperature/field assumptions",
+    "beta angular distribution for measured illustrative parameters with spin reversal and acceptance corrections",
+    "Wu-Shaknov two-arm geometry and Compton azimuth responses; quantitative angular coincidence-ratio curve"
+  ],
+  "contribution_matrix": [
+    {
+      "contribution": "Wu–Shaknov annihilation-photon correlation",
+      "original": "Wu & Shaknov, Phys Rev 77 (1950), p136; received 21 Nov 1949",
+      "coauthors": "Irving Shaknov",
+      "status": "primary p.136 read; quantum-state/Compton POVM derivation and point-scatter model computed; finite geometry integral remains explicitly un-reconstructed"
+    },
+    {
+      "contribution": "Co-60 beta-decay parity test",
+      "original": "Wu, Ambler, Hayward, Hoppes, Hudson, Phys Rev 105 (1957), 1413 ff.; received 15 Jan 1957",
+      "coauthors": "Ernest Ambler, Raymond W. Hayward, Dale D. Hoppes, Ralph P. Hudson",
+      "status": "original pp.1413–1414 read; apparatus/control/source narrative and parity/count model reconstructed; gamma calibration inversion and graph digitization remain explicitly limited"
+    },
+    {
+      "contribution": "Follow-up polarized-nuclei beta measurements",
+      "original": "Ambler et al., Phys Rev 106 (1957), 1361–1363",
+      "coauthors": "Ambler, Hayward, Hoppes, Hudson, Wu",
+      "status": "APS metadata and DOI verified; pages outstanding after 401/403 failures; technical claims withheld"
+    },
+    {
+      "contribution": "Controls on polarized Co-56/58 beta decay",
+      "original": "Ambler et al., Phys Rev 108 (1957), 503 ff.",
+      "coauthors": "Ambler, Hayward, Hoppes, Hudson; Wu not listed",
+      "status": "metadata/authorship verified; pages outstanding after 401/403 failures; technical claims withheld"
+    }
+  ],
+  "unclosed": [
+    "gamma anisotropy-to-P≈0.6 calibration inversion: identify/inspect cited Ambler et al. 1953 source, reconstruct angular coefficients and detector acceptance; report remains historical estimate until done",
+    "finite source/scatterer/attenuation integral behind Wu–Shaknov reported 2.00 remains to be independently recomputed",
+    "obtain/view APS 106, 1361 and 108, 503 original pages if accessible scans can be found; current direct endpoints return 401/403",
+    "full LY56 page-reading is assigned to C49; C50 does not repeat technical claims from unread LY pages",
+    "WU57 graph viewed but not digitized because available scan does not justify point precision; reconsider only if higher-resolution issue facsimile becomes available"
+  ],
+  "candidate_html": {
+    "path": "book/chapters/ch50.html",
+    "sha256": "82ea283f6de5d49417cd0c6181ebfab53b0f3835c3c98f3ca0caf5bec778d871",
+    "bytes": 45540
+  }
+}

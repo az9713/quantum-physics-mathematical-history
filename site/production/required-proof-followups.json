@@ -1,0 +1,238 @@
+{
+  "scope": "Required follow-ups recorded during the current production wave. This supplements research/contribution-obligations.json; neither file is a complete lifetime-publication audit. A bounded chapter review does not close these obligations.",
+  "whole_book_complete": false,
+  "items": [
+    {
+      "chapter": "C01-S01",
+      "owner": "author_ch40_luna",
+      "reviewer": "math_ch36_terra",
+      "status": "authoring; interim review only",
+      "required": "Reconstruct the inspected Planck1911–1919 models and algebra; separate continuous within-band energy from discrete oscillator spectra. Identify the 1913 relaxation conjecture as unproved in the source; do not invent its general proof."
+    },
+    {
+      "chapter": "C43",
+      "owner": "author_ch43_terra",
+      "status": "selected packet reviewed; original normalization and stronger theorem open",
+      "required": "Resolve or precisely delimit original source normalization; supply the stated general spin-statistics hypotheses and proof. Current HTML reader/print access is explicitly blocked.",
+      "latest_direct_author_work": [
+        "Massive integer-spin harmonic projection and positive physical quotient",
+        "Regularized Coulomb Fourier transform; original Bethe manuscript acknowledgment checked"
+      ],
+      "latest_remaining_boundaries": [
+        "Original pair-production prefactor/normalization crosswalk remains unidentified",
+        "Final reader/print gate remains subject to its preserved resource-specific refusal"
+      ],
+      "current_acceptance": "pending; predecessor reviews do not accept new author additions"
+    },
+    {
+      "chapter": "C44",
+      "owner": "author_ch44_terra",
+      "status": "bounded mathematics and source checks; original reconstruction open",
+      "required": "Complete the original Klein–Nishina and Dirac normalization/operator-order crosswalk; retain unresolved literal source factors. Current HTML reader/print access is explicitly blocked.",
+      "latest_direct_author_work": [
+        "Tomonaga-Schwinger integrability and finite ordering-independence proof",
+        "Unitary momentum-packet Jacobian and exclusion of a charge-order repair by that map"
+      ],
+      "latest_remaining_boundaries": [
+        "Original Klein-Nishina charge-factor difference retained without an invented erratum",
+        "Final reader/print gate remains subject to its preserved resource-specific refusal"
+      ],
+      "current_acceptance": "pending; predecessor reviews do not accept new author additions"
+    },
+    {
+      "chapter": "C45-S01",
+      "owner": "author_ch43_terra",
+      "reviewer": "life_fermi_luna",
+      "status": "full stated finite-dimensional classification proof independently reviewed; status-only d8a successor transferred; separate B11 theorem reviewed under its stated functional axioms",
+      "required": "Verify full finite-dimensional formally real Jordan classification: foundational spectral/trace/ideal reductions, Peirce rules, normed division algebras, coherent global products, exceptional Jordan identity, intrinsic rank and nonduplication. The separate CPT strengthening remains required."
+    },
+    {
+      "chapter": "C46",
+      "owner": "author_ch44_terra",
+      "reviewer": "history_s02_luna",
+      "status": "selected original-model mathematics/history reviewed at current c39; source discrepancy and refused reader gates remain",
+      "required": "Original Pauli–Villars section5 reconstruction and exact normalization/source-image discrepancy; complete source scope of Ward and Gell-Mann–Low. Current HTML reader/print access is explicitly blocked.",
+      "latest_direct_author_work": [
+        "Regulated one-loop magnetic form factor, Clifford reduction and regulator limits derived",
+        "Regulator-domain lemma corrects an overly strong earlier source-error inference",
+        "Common-regulator Ward identity, zero-transfer derivative and correlated counterterms derived"
+      ],
+      "latest_remaining_boundaries": [
+        "Complete original section5 tensor/notation crosswalk and page-image collation not completed",
+        "Gell-Mann-Low technical original remained inaccessible; no complete inspection claimed",
+        "Final reader/print gate remains subject to its preserved resource-specific refusal"
+      ],
+      "current_acceptance": "pending; predecessor reviews do not accept new author additions"
+    },
+    {
+      "chapter": "C47-S01",
+      "owner": "author_ch43_terra",
+      "reviewer": "math_s02_luna",
+      "status": "bounded independent proof/history PASS at4e1f9227, including formal-adjoint-domain correction",
+      "required": "Full monopole-harmonic Hilbert space, endpoints, orthogonality, completeness, ladder phases and multiplet proof; separate original Wu–Yang image-inspection gap."
+    },
+    {
+      "chapter": "C50",
+      "owner": "author_ch39_luna",
+      "status": "finite CG/helicity gamma-cascade forward model and M3 finite-event/qualified-ratio bounds independently reviewed at55927ece; actual detector calibration and historical inversion remain unknown",
+      "required": "Original Wu experimental apparatus and finite detector/geometry reconstruction beyond the currently reviewed selected calculation."
+    },
+    {
+      "chapter": "C51",
+      "owner": "author_ch39_luna",
+      "status": "original Lee AppendixII selected vertex proof independently reviewed at current1eae; exact source and channel hypotheses explicit",
+      "required": "Original Lee vertex and convention identification beyond the existing selected model proof."
+    },
+    {
+      "chapter": "C53",
+      "owner": "author_ch43_terra",
+      "status": "bounded reviewed chapter; original source gap",
+      "required": "Inspect/reconstruct Goldstone1961 pp155–164 and justify all spectral-measure/domain hypotheses; do not replace the canonical/covariant source argument by an unlabeled modern conditional proof."
+    },
+    {
+      "chapter": "C54",
+      "owner": "author_ch48_terra",
+      "status": "bounded reviewed chapter; original RPA open",
+      "required": "Complete Anderson1958 full RPA/vertex reconstruction. Preserve the gap-scale restriction on low-energy expansions; fixed-frequency plasma argument uses separate stress and pole hypotheses."
+    },
+    {
+      "chapter": "C54-S01",
+      "owner": "author_ch48_terra",
+      "status": "dirty-superconductor theorem reviewed; separate CH54-S02 helium3 stated-model proof now independently reviewed; full original microscopic helium3 program remains open",
+      "required": "Reconstruct Anderson1959 dirty-superconductor theorem with time-reversed exact-state pairing, self-consistency, disorder hypotheses and limitations; then cover the distinct helium-3 pairing contributions."
+    },
+    {
+      "chapter": "C55",
+      "owner": "author_ch43_terra",
+      "status": "finite-cutoff self-consistent gap, finite-Q response and small-coupling pole proofs independently reviewed at3160; original unregulated equivalence, broader model and reader gates remain open",
+      "required": "Supply the full self-consistent fermion-gap and gauge-compatible regulator argument. Current HTML reader/print access is explicitly blocked.",
+      "latest_direct_author_work": [
+        "Opposite-axial-charge determinant pairing and paired phase proved in the stated cutoff model",
+        "Index/nonzero-spectrum argument on the trivial torus supplied",
+        "Gap-equation cutoff tuning and nonuniform pole-expansion limit derived"
+      ],
+      "latest_remaining_boundaries": [
+        "Original kinetic/pole convention remains unidentified",
+        "Unpaired phase and unregulated four-fermion continuum are not constructed",
+        "Final reader/print gate remains subject to its preserved resource-specific refusal"
+      ],
+      "current_acceptance": "pending; predecessor reviews do not accept new author additions"
+    },
+    {
+      "chapter": "C57",
+      "owner": "author_ch45_luna",
+      "status": "C57-S01 full first-order completeness on target representations1,8,10 independently reviewed atd3f3; arbitrary other target representations not claimed",
+      "required": "Full singlet/octet/decuplet first-order strong and stated electromagnetic flavor-operator proof supplied in C57-S01; retain precise truncation and source limits.",
+      "reviewer": "math_ch39_ch40_terra"
+    },
+    {
+      "chapter": "C60",
+      "owner": "author_ch43_terra",
+      "status": "bounded reviewed modern model; original crosswalk open",
+      "required": "Resolve or explicitly delimit original Weinberg doublet/VEV/index conventions and reconstruct original Salam–Ward sources. Current HTML reader/print access is explicitly blocked.",
+      "latest_direct_author_work": [
+        "Unique renormalizable conjugate-doublet intertwiner derived",
+        "Original/modern charge, vector and vacuum conventions precisely delimited",
+        "Original p1266 contemporary acknowledgments and tentative renormalization statement checked"
+      ],
+      "latest_remaining_boundaries": [
+        "Original compact Yukawa contraction remains unidentified with the modern alternative",
+        "Final reader/print gate remains subject to its preserved resource-specific refusal"
+      ],
+      "current_acceptance": "pending; predecessor reviews do not accept new author additions"
+    },
+    {
+      "chapter": "C61",
+      "owner": "author_ch39_luna",
+      "reviewer": "math_ch36_terra",
+      "status": "multi-leg connected-tree xi=1 and classical ST/BV/direct nilpotency integrated and independently reviewed; scalar-to-gauge convergence reduction, general QAP/full stability/anomaly remain open",
+      "required": "Connected-tree multi-leg equivalence theorem including BRST partitions, contact terms, amputation and LSZ domains; general all-orders renormalization requires forest locality, quantum action principle and cohomological inputs proved or explicitly unclosed.",
+      "latest_direct_author_work": [
+        "Causal numerical-kernel scaling and point-extension proof",
+        "Lorentz covariance correction by an explicit finite cocycle contraction",
+        "Linear insertions and ordinary-source cancellation with ghost signs",
+        "Graded Ward/Legendre signs and proper-insertion triangularity",
+        "Auxiliary/antighost compatibility, canonical transport and all-jet doublet reduction",
+        "Master consistency, conditional loop restoration and nonsingular parameter stability",
+        "Local comparison theorem for two causal prescriptions under its explicit axioms",
+        "Original-source reading coverage corrected from preserved complete reading records",
+        "Current desktop/mobile and actual A4 checks on Chapter61 and its proof volume"
+      ],
+      "latest_remaining_boundaries": [
+        "B12 Minkowski causal construction and common source-normalization match not established",
+        "Localized-interaction to constant-coupling effective-action passage not established",
+        "Mass/parameter coefficient dependence has not been matched to the finite cohomology class",
+        "Full B12 all-orders restoration cannot be certified from the completed conditional algebra"
+      ],
+      "current_acceptance": "pending; predecessor reviews do not accept new author additions"
+    },
+    {
+      "chapter": "B12",
+      "owner": "author_ch44_terra",
+      "reviewer": "history_s02_luna",
+      "status": "full stated massive scalar forest induction independently reviewed; properly typeset 41-page reader companion under final transcription review; scalar coupling/local-source insertion theorem reviewed separately; general QAP/gauge extension open",
+      "required": "General overlapping-forest estimates/locality and quantum action principle beyond one nested graph; full original Hepp/Zimmermann reconstruction."
+    },
+    {
+      "chapter": "C62",
+      "owner": "author_ch45_luna",
+      "status": "selected one-loop determinant proof reviewed; original program open",
+      "required": "Original Gross–Wilczek PRD OPE/current/scaling program and individual original Landau-gauge graph reconstruction; the modern background-field proof establishes only its stated universal coefficient."
+    },
+    {
+      "chapter": "C62-S01",
+      "owner": "math_s02_luna",
+      "reviewer": "math_ch39_ch40_terra",
+      "status": "full stated fundamental-scalar/vectorlike-fundamental one-loop flow independently reviewed atb563 including invariant uniqueness; original scalar normalization and wider program limits explicit",
+      "required": "Derive scalar/quartic coupled-flow loop coefficients, counterterms, allowed invariants and exact original normalization; solving a quoted differential equation does not derive its coefficients."
+    },
+    {
+      "chapter": "C63",
+      "owner": "author_ch48_terra",
+      "reviewer": "history_ch36_luna",
+      "status": "main proof-pointer transfer reviewed at839b; general vectorlike SU(N) determinant theorem independently reviewed in C62-S02; individual historical graphs remain open",
+      "required": "Exact proof/convention crosswalk to the reviewed C62 determinant calculation; distinguish the original individual graph coefficients still treated as source inputs."
+    },
+    {
+      "chapter": "C64",
+      "owner": "author_ch43_terra",
+      "status": "bounded reviewed chapter; original source gap",
+      "required": "Wilson/Bali original-image and technical reconstruction. Fixed-contour strong-coupling coefficient is not a uniform large-area law; no claim to solve the continuum Yang–Mills mass-gap problem."
+    },
+    {
+      "chapter": "C65",
+      "owner": "author_ch44_terra",
+      "status": "main and massless pion-loop companion independently reviewed; massive pion-loop extension under independent review; original-source corpus remains open",
+      "required": "Original Weinberg1966/1968/1979 technical reconstruction and full chiral pion-loop renormalization beyond the selected EFT power-counting and matching proof."
+    },
+    {
+      "chapter": "C68",
+      "owner": "author_ch48_terra",
+      "status": "main and microscopic companion bounded reviews passed; controlled reduced-kernel bound proved, full QCD discarded-diagram remainder remains open",
+      "required": "Full HDL/Eliashberg kernel and error control, actual QCD ordering and original early-source reconstruction; the selected ODE with input kernel is not a microscopic derivation."
+    },
+    {
+      "chapter": "C70",
+      "owner": "author_ch44_terra",
+      "status": "bounded reviewed selected models; full string program open",
+      "required": "No-ghost/BRST and Lorentz closure, lattice classification, cocycles/current algebra, complete modular and interacting heterotic arguments; inspect the original Gotō source and remaining primary pages."
+    },
+    {
+      "chapter": "C66-S01",
+      "owner": "math_ch36_terra",
+      "reviewer": "math_s02_luna",
+      "status": "bounded independent configuration-space/braid proof and source PASS atcf2642c3; original Leinaas–Myrheim and screened-plasma program remain separate",
+      "required": "Full braid-presentation and d>=3 configuration-space proof with exact relative PL incidence and collision-free collar construction. Plasma screening remains separate."
+    },
+    {
+      "chapter": "C62-S02",
+      "owner": "root",
+      "reviewers": [
+        "math_ch39_ch40_terra",
+        "history_s02_luna"
+      ],
+      "status": "both independent Terra/Luna proof/source PASS atf2a; selected SU(N) vectorlike model and original graph limits explicit",
+      "required": "Representation trace form, Cartan weight multiplicities and complete Dirac determinant crosswalk; original individual Landau-gauge graphs are not derived here."
+    }
+  ]
+}

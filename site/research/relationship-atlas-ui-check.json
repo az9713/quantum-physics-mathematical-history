@@ -1,0 +1,756 @@
+{
+  "title": "Scientist relationship atlas independent UI checks",
+  "status": "complete",
+  "html_path": "scientist-relationships.html",
+  "html_sha256": "11fa4347401c1a1c4332f1d26adf82cfb9fc8a6228f2f882267ec0a51cac1c0b",
+  "static": {
+    "dataset": "research\\relationship-atlas-verified-edges.json",
+    "dataset_sha256": "9b37d1acb4978d9021945357c261538549e2228b65ee869f1689e96461327c98",
+    "schema_version": "1.0",
+    "scope": "41-name historical index; edges are documented relationship claims, not an exhaustive network",
+    "node_count": 41,
+    "edge_count": 79,
+    "node_group_counts": {
+      "quantum": 31,
+      "relativity": 3,
+      "classical": 7
+    },
+    "static_checks": {
+      "dataset_counts_match": true,
+      "unique_node_ids": true,
+      "unique_edge_ids": true,
+      "edge_endpoints_exist": true,
+      "chronology_ranges_valid": true,
+      "bibliography_fields_complete": true,
+      "bibliography_urls_http": true,
+      "andersons_unambiguous": true,
+      "chapter_portrait_paths_exist": true,
+      "replacement_characters_absent": true
+    },
+    "findings": {
+      "bad_edge_endpoints": [],
+      "bad_chronology_ranges": [],
+      "bad_evidence_edges": [],
+      "bad_evidence_urls": [],
+      "anderson_records": {
+        "carl-anderson": "Carl David Anderson",
+        "philip-anderson": "Philip W. Anderson"
+      },
+      "missing_local_targets": []
+    }
+  },
+  "ui_checks": {
+    "status": "completed",
+    "html_sha256": "11fa4347401c1a1c4332f1d26adf82cfb9fc8a6228f2f882267ec0a51cac1c0b",
+    "data_sha256": "9b37d1acb4978d9021945357c261538549e2228b65ee869f1689e96461327c98",
+    "tests": {
+      "duplicate_html_ids": [],
+      "broken_local_page_assets": [],
+      "embedded_dataset_matches_verified_file": true,
+      "chronology_tab_selects_panel": true,
+      "evidence_tab_selects_panel": true,
+      "evidence_rows_match_visible_edges": true,
+      "duplicate_relationship_type_labels": true,
+      "duplicate_type_label_details": [],
+      "context_filter_expands_roster": true,
+      "type_filter_reduces_or_changes_edges": true,
+      "period_filter_respects_1920s_range": true,
+      "search_filters_to_matching_thread": true,
+      "search_empty_state_visible": true,
+      "carl_anderson_inspector_identity": true,
+      "philip_anderson_inspector_identity": true,
+      "focus_keeps_only_selected_incident_edges": true,
+      "reset_clears_filters_and_focus": true,
+      "tour_selects_thematic_subset": true,
+      "reset_restores_default_roster": true,
+      "keyboard_scientist_activation": true,
+      "keyboard_scientist_focus_preserved": true,
+      "keyboard_edge_focus_preserved": true,
+      "keyboard_edge_opens_real_evidence": true,
+      "inspector_source_link_matches_dataset": true,
+      "keyboard_tab_arrow_navigation": true,
+      "keyboard_tab_end_navigation": true,
+      "keyboard_tab_home_navigation": true,
+      "JSON_download_matches_verified_data": true,
+      "CSV_download_headers_and_rows": true,
+      "SVG_download_has_graph_labels": true,
+      "full_context_has_41_people_79_edges": true,
+      "full_context_svg_and_csv_complete": true,
+      "print_table_matches_current_edges": true,
+      "print_pdf_contains_table_and_source": true,
+      "print_page_count": 9,
+      "mobile_default_einstein_focus": true,
+      "mobile_default_focus_edges_are_incident": true,
+      "page_errors": [],
+      "no_page_or_console_errors": true,
+      "all_viewports_fit": true,
+      "all_svg_labels_inside_viewbox": true,
+      "svg_label_overlap_pairs": {
+        "desktop": [],
+        "mobile": []
+      },
+      "svg_labels_do_not_overlap": true
+    },
+    "viewports": [
+      {
+        "name": "desktop",
+        "width": 1440,
+        "height": 1000,
+        "initial": {
+          "viewport": 1440,
+          "documentWidth": 1440,
+          "bodyWidth": 1440,
+          "svgWidth": 815,
+          "svgHeight": 620,
+          "nodeCount": 31,
+          "edgeCount": 67,
+          "tabs": [
+            {
+              "name": "Network",
+              "selected": "true"
+            },
+            {
+              "name": "Chronology",
+              "selected": "false"
+            },
+            {
+              "name": "Evidence table",
+              "selected": "false"
+            }
+          ],
+          "labels": [
+            {
+              "text": "Planck",
+              "b": {
+                "x": 278.5734558105469,
+                "y": 328.3634948730469,
+                "width": 36.23583984375,
+                "height": 16
+              },
+              "r": {
+                "x": 538.573486328125,
+                "y": 757.707275390625,
+                "width": 36.23583984375,
+                "height": 16
+              }
+            },
+            {
+              "text": "Einstein",
+              "b": {
+                "x": 439.97503662109375,
+                "y": 215.8602752685547,
+                "width": 42.609375,
+                "height": 16
+              },
+              "r": {
+                "x": 699.9750366210938,
+                "y": 645.2040405273438,
+                "width": 42.609375,
+                "height": 16
+              }
+            },
+            {
+              "text": "Rutherford",
+              "b": {
+                "x": 162.42990112304688,
+                "y": 201.15953063964844,
+                "width": 59.6875,
+                "height": 16
+              },
+              "r": {
+                "x": 422.4299011230469,
+                "y": 630.5032958984375,
+                "width": 59.6875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Bohr",
+              "b": {
+                "x": 388.3172302246094,
+                "y": 138.1109619140625,
+                "width": 26.563720703125,
+                "height": 16
+              },
+              "r": {
+                "x": 648.3172607421875,
+                "y": 567.4547119140625,
+                "width": 26.563720703125,
+                "height": 16
+              }
+            },
+            {
+              "text": "Broglie",
+              "b": {
+                "x": 633.6039428710938,
+                "y": 228.8521728515625,
+                "width": 39.2509765625,
+                "height": 16
+              },
+              "r": {
+                "x": 893.6039428710938,
+                "y": 658.1959228515625,
+                "width": 39.2509765625,
+                "height": 16
+              }
+            },
+            {
+              "text": "Heisenberg",
+              "b": {
+                "x": 424.57159423828125,
+                "y": 363.92620849609375,
+                "width": 62.953125,
+                "height": 16
+              },
+              "r": {
+                "x": 684.5715942382812,
+                "y": 793.2699584960938,
+                "width": 62.953125,
+                "height": 16
+              }
+            },
+            {
+              "text": "Born",
+              "b": {
+                "x": 391.7146911621094,
+                "y": 271.19171142578125,
+                "width": 25.921875,
+                "height": 16
+              },
+              "r": {
+                "x": 651.7147216796875,
+                "y": 700.5354614257812,
+                "width": 25.921875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Jordan",
+              "b": {
+                "x": 335.96142578125,
+                "y": 417.58575439453125,
+                "width": 37.9375,
+                "height": 16
+              },
+              "r": {
+                "x": 595.96142578125,
+                "y": 846.9295043945312,
+                "width": 37.9375,
+                "height": 16
+              }
+            },
+            {
+              "text": "Schrödinger",
+              "b": {
+                "x": 345.5323181152344,
+                "y": 215.5600128173828,
+                "width": 67.518310546875,
+                "height": 16
+              },
+              "r": {
+                "x": 605.5323486328125,
+                "y": 644.9037475585938,
+                "width": 67.518310546875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Pauli",
+              "b": {
+                "x": 404.29595947265625,
+                "y": 299.9638671875,
+                "width": 26.0625,
+                "height": 16
+              },
+              "r": {
+                "x": 664.2959594726562,
+                "y": 729.3076171875,
+                "width": 26.0625,
+                "height": 16
+              }
+            },
+            {
+              "text": "Dirac",
+              "b": {
+                "x": 504.40484619140625,
+                "y": 190.7499237060547,
+                "width": 28.49755859375,
+                "height": 16
+              },
+              "r": {
+                "x": 764.4048461914062,
+                "y": 620.0936889648438,
+                "width": 28.49755859375,
+                "height": 16
+              }
+            },
+            {
+              "text": "C. Anderson",
+              "b": {
+                "x": 593.0912475585938,
+                "y": 88.6822738647461,
+                "width": 66.96875,
+                "height": 16
+              },
+              "r": {
+                "x": 853.0912475585938,
+                "y": 518.0260009765625,
+                "width": 66.96875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Fermi",
+              "b": {
+                "x": 571.0584716796875,
+                "y": 379.14892578125,
+                "width": 30.78125,
+                "height": 16
+              },
+              "r": {
+                "x": 831.0584716796875,
+                "y": 808.49267578125,
+                "width": 30.78125,
+                "height": 16
+              }
+            },
+            {
+              "text": "Bose",
+              "b": {
+                "x": 512.3170776367188,
+                "y": 52.13481903076172,
+                "width": 26.793701171875,
+                "height": 16
+              },
+              "r": {
+                "x": 772.3170776367188,
+                "y": 481.47857666015625,
+                "width": 26.793701171875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Yang",
+              "b": {
+                "x": 389.7157287597656,
+                "y": 392.51385498046875,
+                "width": 27.609375,
+                "height": 16
+              },
+              "r": {
+                "x": 649.7156982421875,
+                "y": 821.8576049804688,
+                "width": 27.609375,
+                "height": 16
+              }
+            },
+            {
+              "text": "Mills",
+              "b": {
+                "x": 450.27215576171875,
+                "y": 497.03448486328125,
+                "width": 26.306396484375,
+                "height": 16
+              },
+              "r": {
+                "x": 710.2721557617188,
+                "y": 926.3782348632812,
+                "width": 26.306396484375,
+                "height": 16
+              }
+            },
+            {
+              "text": "Lee",
+              "b": {
+                "x": 176.4119415283203,
+                "y": 390.4783630371094,
+                "width": 19.420654296875,
+                "height": 16
+              },
+              "r": {
+                "x": 436.41192626953125,
+                "y": 819.8221435546875,
+                "width": 19.420654296875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Wu",
+              "b": {
+                "x": 254.93272399902344,
+                "y": 247.94113159179688,
+                "width": 19.750015258789062,
+                "height": 16
+              },
+              "r": {
+                "x": 514.9327392578125,
+                "y": 677.284912109375,
+                "width": 19.75,
+                "height": 16
+              }
+            },
+            {
+              "text": "Higgs",
+              "b": {
+                "x": 529.1580200195312,
+                "y": 454.3571472167969,
+                "width": 32.62353515625,
+                "height": 16
+              },
+              "r": {
+                "x": 789.1580200195312,
+                "y": 883.700927734375,
+                "width": 32.62353515625,
+                "height": 16
+              }
+            },
+            {
+              "text": "Englert",
+              "b": {
+                "x": 468.00042724609375,
+                "y": 299.443359375,
+                "width": 39.66796875,
+                "height": 16
+              },
+              "r": {
+                "x": 728.0004272460938,
+                "y": 728.787109375,
+                "width": 39.66796875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Brout",
+              "b": {
+                "x": 401.9821472167969,
+                "y": 338.9603271484375,
+                "width": 30.909423828125,
+                "height": 16
+              },
+              "r": {
+                "x": 661.982177734375,
+                "y": 768.3040771484375,
+                "width": 30.909423828125,
+                "height": 16
+              }
+            },
+            {
+              "text": "P. Anderson",
+              "b": {
+                "x": 328.406494140625,
+                "y": 552.5552978515625,
+                "width": 66.21875,
+                "height": 16
+              },
+              "r": {
+                "x": 588.406494140625,
+                "y": 981.8990478515625,
+                "width": 66.21875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Goldstone",
+              "b": {
+                "x": 442.6950378417969,
+                "y": 431.4859619140625,
+                "width": 57.225830078125,
+                "height": 16
+              },
+              "r": {
+                "x": 702.695068359375,
+                "y": 860.8297119140625,
+                "width": 57.225830078125,
+                "height": 16
+              }
+            },
+            {
+              "text": "Nambu",
+              "b": {
+                "x": 360.147216796875,
+                "y": 504.78704833984375,
+                "width": 40.90625,
+                "height": 16
+              },
+              "r": {
+                "x": 620.147216796875,
+                "y": 934.1307983398438,
+                "width": 40.90625,
+                "height": 16
+              }
+            },
+            {
+              "text": "Weinberg",
+              "b": {
+                "x": 415.10400390625,
+                "y": 190.5538787841797,
+                "width": 54.421875,
+                "height": 16
+              },
+              "r": {
+                "x": 675.10400390625,
+                "y": 619.8976440429688,
+                "width": 54.421875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Salam",
+              "b": {
+                "x": 333.9524230957031,
+                "y": 303.2966613769531,
+                "width": 33.3876953125,
+                "height": 16
+              },
+              "r": {
+                "x": 593.952392578125,
+                "y": 732.640380859375,
+                "width": 33.3876953125,
+                "height": 16
+              }
+            },
+            {
+              "text": "Wilczek",
+              "b": {
+                "x": 214.62420654296875,
+                "y": 176.1020965576172,
+                "width": 43.693359375,
+                "height": 16
+              },
+              "r": {
+                "x": 474.62420654296875,
+                "y": 605.4458618164062,
+                "width": 43.693359375,
+                "height": 16
+              }
+            },
+            {
+              "text": "Gross",
+              "b": {
+                "x": 234.4021759033203,
+                "y": 399.0704345703125,
+                "width": 31.549301147460938,
+                "height": 16
+              },
+              "r": {
+                "x": 494.40216064453125,
+                "y": 828.4141845703125,
+                "width": 31.54931640625,
+                "height": 16
+              }
+            },
+            {
+              "text": "Politzer",
+              "b": {
+                "x": 101.03028869628906,
+                "y": 314.2431945800781,
+                "width": 41.34033203125,
+                "height": 16
+              },
+              "r": {
+                "x": 361.0302734375,
+                "y": 743.5869140625,
+                "width": 41.34033203125,
+                "height": 16
+              }
+            },
+            {
+              "text": "Gell-Mann",
+              "b": {
+                "x": 506.3966064453125,
+                "y": 324.4283447265625,
+                "width": 57.90625,
+                "height": 16
+              },
+              "r": {
+                "x": 766.3966064453125,
+                "y": 753.7720947265625,
+                "width": 57.90625,
+                "height": 16
+              }
+            },
+            {
+              "text": "Zweig",
+              "b": {
+                "x": 465.23370361328125,
+                "y": 122.45849609375,
+                "width": 34.09375,
+                "height": 16
+              },
+              "r": {
+                "x": 725.2337036132812,
+                "y": 551.80224609375,
+                "width": 34.09375,
+                "height": 16
+              }
+            }
+          ],
+          "focusedControls": 0,
+          "page_errors": [],
+          "svg_labels_inside_viewbox": true,
+          "svg_label_overlap_pairs": []
+        }
+      },
+      {
+        "name": "mobile",
+        "width": 390,
+        "height": 844,
+        "initial": {
+          "viewport": 390,
+          "documentWidth": 390,
+          "bodyWidth": 390,
+          "svgWidth": 354,
+          "svgHeight": 510,
+          "nodeCount": 7,
+          "edgeCount": 10,
+          "tabs": [
+            {
+              "name": "Network",
+              "selected": "true"
+            },
+            {
+              "name": "Chronology",
+              "selected": "false"
+            },
+            {
+              "name": "Evidence table",
+              "selected": "false"
+            }
+          ],
+          "labels": [
+            {
+              "text": "Planck",
+              "b": {
+                "x": 67.51170349121094,
+                "y": 306.4790954589844,
+                "width": 36.23583984375,
+                "height": 16
+              },
+              "r": {
+                "x": 85.51170349121094,
+                "y": 897.6041259765625,
+                "width": 36.23583984375,
+                "height": 16
+              }
+            },
+            {
+              "text": "Einstein",
+              "b": {
+                "x": 188.28932189941406,
+                "y": 246.63400268554688,
+                "width": 52.0048828125,
+                "height": 19
+              },
+              "r": {
+                "x": 206.28932189941406,
+                "y": 837.759033203125,
+                "width": 52.00486755371094,
+                "height": 19
+              }
+            },
+            {
+              "text": "Bohr",
+              "b": {
+                "x": 139.907470703125,
+                "y": 122.97320556640625,
+                "width": 26.563720703125,
+                "height": 16
+              },
+              "r": {
+                "x": 157.907470703125,
+                "y": 714.0982055664062,
+                "width": 26.563720703125,
+                "height": 16
+              }
+            },
+            {
+              "text": "Broglie",
+              "b": {
+                "x": 130.25279235839844,
+                "y": 382.605712890625,
+                "width": 39.2509765625,
+                "height": 16
+              },
+              "r": {
+                "x": 148.25279235839844,
+                "y": 973.730712890625,
+                "width": 39.2509765625,
+                "height": 16
+              }
+            },
+            {
+              "text": "Born",
+              "b": {
+                "x": 250.85467529296875,
+                "y": 178.03579711914062,
+                "width": 25.921875,
+                "height": 16
+              },
+              "r": {
+                "x": 268.85467529296875,
+                "y": 769.1607666015625,
+                "width": 25.921875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Schrödinger",
+              "b": {
+                "x": 81.94160461425781,
+                "y": 176.85360717773438,
+                "width": 67.518310546875,
+                "height": 16
+              },
+              "r": {
+                "x": 99.94160461425781,
+                "y": 767.9786376953125,
+                "width": 67.518310546875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Bose",
+              "b": {
+                "x": 250.258056640625,
+                "y": 306.4185791015625,
+                "width": 26.793701171875,
+                "height": 16
+              },
+              "r": {
+                "x": 268.258056640625,
+                "y": 897.5435791015625,
+                "width": 26.793701171875,
+                "height": 16
+              }
+            }
+          ],
+          "focusedControls": 0,
+          "page_errors": [],
+          "svg_labels_inside_viewbox": true,
+          "svg_label_overlap_pairs": []
+        }
+      }
+    ],
+    "artifacts": [
+      "atlas-ui-11fa434740-desktop-map.png",
+      "atlas-ui-11fa434740-desktop-top.png",
+      "atlas-ui-11fa434740-export.csv",
+      "atlas-ui-11fa434740-export.json",
+      "atlas-ui-11fa434740-export.svg",
+      "atlas-ui-11fa434740-full-context.png",
+      "atlas-ui-11fa434740-mobile-filters.png",
+      "atlas-ui-11fa434740-mobile-map.png",
+      "atlas-ui-11fa434740-mobile-top.png",
+      "atlas-ui-11fa434740-print-page-01.png",
+      "atlas-ui-11fa434740-print-page-09.png",
+      "atlas-ui-11fa434740-print.pdf"
+    ],
+    "full_context_exports": {
+      "nodes": 41,
+      "edges": 79,
+      "svg_sha256": "196ef7beffb76ee1dd035f05b03733842689cbe7c979a32043845381a2ac4987",
+      "csv_sha256": "ec9235ac3c433e534dc518eef4e3c5e7951520badaebfb446e0d7017f26f8ba8",
+      "screenshot": "atlas-ui-11fa434740-full-context.png"
+    }
+  }
+}

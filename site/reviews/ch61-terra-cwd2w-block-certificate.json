@@ -1,0 +1,77 @@
+{
+  "scope": "one adjoint ghost, one gauge field, one second derivative of gauge field; dimension 4 ghost 1",
+  "raw_component_dimension": 4320,
+  "spanning_contractions": 4,
+  "invariant_rank": 2,
+  "pivot_columns": [
+    0,
+    2
+  ],
+  "gram": [
+    [
+      "96",
+      "96",
+      "24",
+      "0"
+    ],
+    [
+      "96",
+      "96",
+      "24",
+      "0"
+    ],
+    [
+      "24",
+      "24",
+      "96",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "rref": [
+    [
+      "1",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "nullspace": [
+    [
+      "-1",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "cohomology_claim": false
+}

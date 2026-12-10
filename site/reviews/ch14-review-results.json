@@ -1,0 +1,342 @@
+{
+  "reviewer": "independent mathematical review",
+  "python": "3.13.5",
+  "manuscript_sha256": "0d8e0d44187be9f90a0f351a5293059a897565149642efd83d911ab7887b6a45",
+  "band_weight": 0.9452007082227536,
+  "window_weight": 0.9392969894387745,
+  "checks": [
+    {
+      "name": "band probability",
+      "error": 0.0,
+      "tolerance": 1e-13
+    },
+    {
+      "name": "position window via complex erf and adaptive integral",
+      "error": 7.882583474838611e-15,
+      "tolerance": 2e-11
+    },
+    {
+      "name": "cross Parseval N=4",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-12
+    },
+    {
+      "name": "cross Parseval N=8",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-12
+    },
+    {
+      "name": "cross Parseval N=16",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-12
+    },
+    {
+      "name": "cross Parseval N=32",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-12
+    },
+    {
+      "name": "cross Parseval N=64",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-12
+    },
+    {
+      "name": "cross Parseval N=128",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-12
+    },
+    {
+      "name": "cross Parseval N=256",
+      "error": 6.661338147750939e-16,
+      "tolerance": 1e-12
+    },
+    {
+      "name": "cross Parseval N=512",
+      "error": 1.9984014443252818e-15,
+      "tolerance": 1e-12
+    },
+    {
+      "name": "cross Parseval N=1024",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-12
+    },
+    {
+      "name": "cross Parseval N=2048",
+      "error": 2.220446049250313e-15,
+      "tolerance": 1e-12
+    },
+    {
+      "name": "cross Parseval N=4096",
+      "error": 1.5543122344752192e-15,
+      "tolerance": 1e-12
+    },
+    {
+      "name": "SVG phase-boundary panel 1 #d395e8",
+      "error": 9.942609402457947e-09,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG phase-boundary panel 1 #73c5f4",
+      "error": 8.922854011217396e-09,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG phase-boundary panel 1 #e8b86b",
+      "error": 7.90309928611066e-09,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG phase-boundary panel 2 #d395e8",
+      "error": 4.535267439376156e-09,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG phase-boundary panel 2 #73c5f4",
+      "error": 4.8542106168003585e-09,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG phase-boundary panel 2 #e8b86b",
+      "error": 4.8542106168003585e-09,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG energy-band panel 1 #73c5f4",
+      "error": 7.884256914003629e-09,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG band boundaries",
+      "error": 7.183593719872761e-09,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG band boundaries",
+      "error": 7.1835941639619705e-09,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG energy-band panel 2 #73c5f4",
+      "error": 6.395556639837707e-09,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG energy-band panel 2 #e8b86b",
+      "error": 4.271211773154704e-09,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG energy-band panel 3 #73c5f4",
+      "error": 5.565796212803065e-09,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG band energy cutoff",
+      "error": 0.0,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG partial-trace panel 1 #73c5f4",
+      "error": 4.5430090800380185e-09,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG partial-trace panel 1 #e8b86b",
+      "error": 6.48565445793281e-09,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG partial-trace panel 2 #73c5f4",
+      "error": 6.8275981535137475e-09,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG partial-trace panel 2 #e8b86b",
+      "error": 3.991171948491967e-09,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG partial-trace panel 3 #73c5f4",
+      "error": 4.735622893825564e-09,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG partial-trace panel 3 #e8b86b",
+      "error": 3.741720266958737e-10,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG interval endpoints #73c5f4",
+      "error": 4.710907441918266e-09,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG integrated-normalization panel 1 #73c5f4",
+      "error": 1.2585816833166064e-09,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG interval endpoints #d395e8",
+      "error": 2.9731038186930903e-09,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG integrated-normalization panel 1 #d395e8",
+      "error": 1.2585816833166064e-09,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG integrated-normalization panel 2 #73c5f4",
+      "error": 3.005272905531875e-10,
+      "tolerance": 3e-06
+    },
+    {
+      "name": "SVG integrated-normalization panel 2 #e8b86b",
+      "error": 5.9855834178002e-09,
+      "tolerance": 3e-06
+    }
+  ],
+  "svg_vertex_checks": [
+    {
+      "figure": "phase-boundary",
+      "panel": 1,
+      "color": "#d395e8",
+      "vertices": 3,
+      "max_error": 9.942609402457947e-09
+    },
+    {
+      "figure": "phase-boundary",
+      "panel": 1,
+      "color": "#73c5f4",
+      "vertices": 3,
+      "max_error": 8.922854011217396e-09
+    },
+    {
+      "figure": "phase-boundary",
+      "panel": 1,
+      "color": "#e8b86b",
+      "vertices": 3,
+      "max_error": 7.90309928611066e-09
+    },
+    {
+      "figure": "phase-boundary",
+      "panel": 2,
+      "color": "#d395e8",
+      "vertices": 41,
+      "max_error": 4.535267439376156e-09
+    },
+    {
+      "figure": "phase-boundary",
+      "panel": 2,
+      "color": "#73c5f4",
+      "vertices": 41,
+      "max_error": 4.8542106168003585e-09
+    },
+    {
+      "figure": "phase-boundary",
+      "panel": 2,
+      "color": "#e8b86b",
+      "vertices": 42,
+      "max_error": 4.8542106168003585e-09
+    },
+    {
+      "figure": "energy-band",
+      "panel": 1,
+      "color": "#73c5f4",
+      "vertices": 81,
+      "max_error": 7.884256914003629e-09
+    },
+    {
+      "figure": "energy-band",
+      "panel": 2,
+      "color": "#73c5f4",
+      "vertices": 73,
+      "max_error": 6.395556639837707e-09
+    },
+    {
+      "figure": "energy-band",
+      "panel": 2,
+      "color": "#e8b86b",
+      "vertices": 74,
+      "max_error": 4.271211773154704e-09
+    },
+    {
+      "figure": "energy-band",
+      "panel": 3,
+      "color": "#73c5f4",
+      "vertices": 47,
+      "max_error": 5.565796212803065e-09
+    },
+    {
+      "figure": "partial-trace",
+      "panel": 1,
+      "color": "#73c5f4",
+      "vertices": 24,
+      "max_error": 4.5430090800380185e-09
+    },
+    {
+      "figure": "partial-trace",
+      "panel": 1,
+      "color": "#e8b86b",
+      "vertices": 24,
+      "max_error": 6.48565445793281e-09
+    },
+    {
+      "figure": "partial-trace",
+      "panel": 2,
+      "color": "#73c5f4",
+      "vertices": 32,
+      "max_error": 6.8275981535137475e-09
+    },
+    {
+      "figure": "partial-trace",
+      "panel": 2,
+      "color": "#e8b86b",
+      "vertices": 2,
+      "max_error": 3.991171948491967e-09
+    },
+    {
+      "figure": "partial-trace",
+      "panel": 3,
+      "color": "#73c5f4",
+      "vertices": 32,
+      "max_error": 4.735622893825564e-09
+    },
+    {
+      "figure": "partial-trace",
+      "panel": 3,
+      "color": "#e8b86b",
+      "vertices": 3,
+      "max_error": 3.741720266958737e-10
+    },
+    {
+      "figure": "integrated-normalization",
+      "panel": 1,
+      "color": "#73c5f4",
+      "vertices": 2,
+      "max_error": 1.2585816833166064e-09
+    },
+    {
+      "figure": "integrated-normalization",
+      "panel": 1,
+      "color": "#d395e8",
+      "vertices": 2,
+      "max_error": 1.2585816833166064e-09
+    },
+    {
+      "figure": "integrated-normalization",
+      "panel": 2,
+      "color": "#73c5f4",
+      "vertices": 11,
+      "max_error": 3.005272905531875e-10
+    },
+    {
+      "figure": "integrated-normalization",
+      "panel": 2,
+      "color": "#e8b86b",
+      "vertices": 11,
+      "max_error": 5.9855834178002e-09
+    }
+  ],
+  "limits": "All four SVG main colored line paths checked by inverse plot-coordinate mapping; fill polygon/marker shapes inspected visually. Numerical agreement supplements analytic review."
+}

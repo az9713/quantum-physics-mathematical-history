@@ -1,0 +1,49 @@
+{
+  "id": "C46",
+  "number": 46,
+  "part": "V",
+  "title": "Renormalization, Pauli–Villars and the scale of a quantum theory",
+  "era": "1930s onward",
+  "scientists": [
+    "pauli",
+    "gell_mann"
+  ],
+  "prerequisites": [
+    "C44"
+  ],
+  "status": "planned",
+  "purpose": "Renormalization, Pauli–Villars and the scale of a quantum theory",
+  "sections": [
+    {
+      "id": "46.1",
+      "title": "Regularization",
+      "task": "Compute divergent examples with declared regulators."
+    },
+    {
+      "id": "46.2",
+      "title": "Subtraction",
+      "task": "Derive renormalization conditions and counterterms."
+    },
+    {
+      "id": "46.3",
+      "title": "Symmetry constraints",
+      "task": "Check the identities needed in the chosen theory."
+    },
+    {
+      "id": "46.4",
+      "title": "Scale dependence",
+      "task": "Derive the renormalization-group equation."
+    }
+  ],
+  "result_target": "For renormalized amplitudes, the chosen Callan–Symanzik equation follows from bare-parameter independence after the regulator/scheme assumptions are stated.",
+  "result_status": "planned_proof_or_explicit_status_reconstruction_not_yet_verified",
+  "historical_source_task": "Distinguish Pauli–Villars work, Gell-Mann–Low reasoning and later Wilsonian interpretations.",
+  "source_status": "primary_source_audit_required_before_drafting",
+  "visual_task": "Select exact diagrams or computed plots exposing the result's mechanism; define quantities and source data before generation.",
+  "exercise_policy": "All additional exercises have full worked solutions; no core proof delegated.",
+  "length_budget": "Unbounded; follows proof obligations.",
+  "bridge_prerequisites": [
+    "B09",
+    "B12"
+  ]
+}

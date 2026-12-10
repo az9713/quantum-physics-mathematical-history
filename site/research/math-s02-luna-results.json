@@ -1,0 +1,27 @@
+{
+  "script": "book/code/math-s02-luna-check.py",
+  "seed": 110209,
+  "html_sha256": "808c55e217820eec8008d4eb78648f9466fb8bcf18826cdda404b89f3a320627",
+  "status": "independent numeric support only",
+  "checks": {
+    "retarded_complex_fourier_abs_error": 6.834737022986345e-13,
+    "oscillator_signed_sum_all_n_0_to_7": true,
+    "positive_branch_two_order_finite_complex": 1.5565823364760583,
+    "negative_signed_frequency_creation_has_sqrt2": 4.471583656294612,
+    "positive_branch_source_to_modern_error": 4.440892098500626e-16,
+    "negative_branch_source_to_modern_error_with_sqrt2": 2.7755575615628914e-16,
+    "finite_time_Dyson_Tmatrix_identity_error": 1.3877787807814457e-16,
+    "finite_time_resonance_abs_bound": 0.4531180843802949,
+    "zero_gap_zero_detuning_direct_error": 0.0,
+    "finite_lifetime_exact_minus_slow": 0.003383045790738448,
+    "finite_lifetime_bound": 0.02679887082285641,
+    "dipole_amplitude_ratio_source_to_modern": 2.0,
+    "finite_matrix_commutator_trace_N2_5_11": "zero (up to floating point)",
+    "RT_oscillator_recurrence_n0_to9": "exact F_(n+1)=n+1",
+    "RT_rotator_recurrence_m1_to10": "exact G_(m+1)=m",
+    "isotropic_three_direction_sum_factor": 1.0,
+    "calibrated_source_to_modern_strength_ratio": 1.0000000000000002,
+    "density_matrix_trace": 1.0,
+    "degenerate_basis_invariance_error": 7.244417918960237e-16
+  }
+}

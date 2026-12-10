@@ -1,0 +1,164 @@
+{
+  "chapter": "C02",
+  "draft_model": "inherited author model; exact runtime identifier unavailable to child agent",
+  "status": "full first draft; independent mathematical and historical review pending",
+  "scope": "Einstein1905 light quantum original argument, modern controlled entropy comparison, photoluminescence, photoelectric law, ionization, measurement model and reception",
+  "source_dossier": [
+    {
+      "id": "E1905",
+      "file": "sources/primary/einstein1905_light_de.pdf",
+      "url": "https://sites.pitt.edu/~jdnorton/lectures/Rotman_Summer_School_2013/Einstein_1905_docs/Einstein_Light_Quantum_German.pdf",
+      "access": "downloaded; all17 original printed-page images inspected in four contact sheets",
+      "pages": "132–148",
+      "passages": {
+        "132–133": "Introduction: localized indivisible traveling energy quanta; wave-optics success acknowledged",
+        "133–137": "Sections1–2: classical equipartition conflict, divergent frequency integral, long-wave coefficient determines R/N",
+        "137–139": "Section3: additive spectral entropy assumption, explicitly arbitrary sufficiency assumption footnote; constrained variation",
+        "139–140": "Section4: Wien range qualification and entropy-volume formula",
+        "140–143": "Sections5–6: logarithmic entropy-probability relation and independent-point analogy; thermodynamic as-if conclusion only in Wien regime",
+        "143–144": "Wien-integral mean energy3kBT, not a valid uniformly accurate Planck-spectrum average",
+        "144–145": "Section7: Stokes rule, linear weak-light output, no lower intensity limit; explicitly entertained non-Wien exception",
+        "145–147": "Section8: full-transfer assumption, surface losses and work P, stopping potential, slope and intensity predictions, partial-transfer inequality, inverse cathodoluminescence",
+        "148": "Section9: ionization work bound and one-quantum-per-ionization yield; dated17March, received18March"
+      }
+    },
+    {
+      "id": "E1905EN",
+      "file": "sources/primary/einstein1905_light_translation.pdf",
+      "url": "https://personal.lse.ac.uk/robert49/teaching/ph232/pdf/einstein-lightquantum.pdf",
+      "access": "downloaded, complete extracted text read;16-page retypeset transcription identifying AmericanJournalPhysics33 May1965 translation",
+      "limits": "Original German controls equations and source pagination; translation is comparison aid, not source of unattributed copied prose. Its section9 heading includes stray SolidBodies; original does not. Original p146 itself contains historical potential-conversion typography inconsistencies; modern SI example avoids repairing original silently."
+    },
+    {
+      "id": "M1916",
+      "file": "research/ch02-millikan1916.pdf",
+      "url": "https://grundpraktikum.physik.uni-saarland.de/gpalt/Anleitungen/Ergaenzungen/J1_Papers/Photoeffekt%20-%20Millikan_1.pdf",
+      "access": "downloaded; original images inspected pp355–356,361–363,383–388; other pages not yet exhaustively audited",
+      "passages": {
+        "355–356": "Independent statement of Einstein law predictions; relationship between potential/frequency; historical distinction of law and theory",
+        "361–363": "Fresh surfaces cut in vacuum, photocurrents/photo-potentials/contactEMF, sodium/lithium, mechanical detail and instrument controls",
+        "383–385": "Einstein equation empirical success distinguished from corpuscular theory rejection; alternatives discussed",
+        "388": "Summary claims precision about0.5percent and h6.57×10^-27ergs; treat as author's reported precision not contemporary modern-constant uncertainty interval"
+      }
+    },
+    {
+      "id": "P1913",
+      "url": "https://einstein-virtuell.mpiwg-berlin.mpg.de/VEA/SC-1863844359_MOD-889474060_SEQ-31604908_SL-490963722_de.html",
+      "transcription_url": "https://studylibde.com/doc/5778667/wahlvorschlag-von-max-planck-f%C3%BCr-albert-einstein-zum-orde...",
+      "access": "MPIinstitutional metadata read; reproduced first manuscript page inspected; full German transcription read. Relevant second-page reservation not inspected as original image, so exact quotation omitted and source limitation retained.",
+      "assertion": "Nomination dated12June1913, authoredPlanck, cosignedNernstRubensWarburg. Transcription second-page paragraphs praise quantum applications but qualify light-quanta speculation. This documents professional support alongside a scoped technical reservation, not personal hostility.",
+      "archive_reference_from_transcription": "Archiv BBAW, PAW II-III-36, Bl36–37"
+    },
+    {
+      "id": "SI",
+      "url": "https://www.bipm.org/en/measurement-units/si-defining-constants",
+      "access": "official table read; exact h,kB,c,e values used"
+    }
+  ],
+  "results": [
+    {
+      "id": "C02-R01",
+      "claim": "Equilibrium entropy derivative s_rho=1/T under extensive additive spectral state model",
+      "category": "conditional thermodynamic reconstruction",
+      "source": "E1905§3",
+      "proof": "complete local variation plus temperature comparison",
+      "review": "pending"
+    },
+    {
+      "id": "C02-R02",
+      "claim": "Wien-band ΔS=kBE/(hν)ln(V2/V1)",
+      "category": "exact within narrow-band Wien model; physical approximation",
+      "source": "E1905§4",
+      "proof": "integration and subtraction",
+      "review": "pending"
+    },
+    {
+      "id": "C02-R03",
+      "claim": "Independent uniform points have spatial restriction probability p^n",
+      "category": "exact probability-model theorem",
+      "source": "E1905§§5–6",
+      "proof": "product measure; logarithmic entropy and binomial extension",
+      "review": "pending"
+    },
+    {
+      "id": "C02-R04",
+      "claim": "Radiation behaves thermodynamically as if E/(hν) independent quanta in Wien regime",
+      "category": "heuristic physical inference, not unconditional microscopic theorem",
+      "source": "E1905§6",
+      "review": "pending"
+    },
+    {
+      "id": "C02-R05",
+      "claim": "Planck entropy corrects Wien volume logarithm; dilute correction explicitly bounded",
+      "category": "modern conditional reconstruction",
+      "source": "C01 entropy plus spectrum; new derivation here",
+      "review": "pending"
+    },
+    {
+      "id": "C02-R06",
+      "claim": "Single-input energy balance yields Stokes bound; ionization yield under unit efficiency",
+      "category": "conditional interaction model",
+      "source": "E1905§§7,9",
+      "review": "pending"
+    },
+    {
+      "id": "C02-R07",
+      "claim": "eVs=hν−Phi with threshold, universal slope, intensity-independent endpoint under listed idealizations",
+      "category": "conditional interaction and apparatus model",
+      "source": "E1905§8;M1916pp355–356",
+      "review": "pending"
+    },
+    {
+      "id": "C02-R08",
+      "claim": "Stopping-current integral and frequency-slope inverse problem with nuisance offsets and uncertainty",
+      "category": "modern ideal measurement model",
+      "source": "model derived here; M1916 apparatus context",
+      "review": "pending"
+    }
+  ],
+  "notation": {
+    "A": "8πh/c³; Jm^-3Hz^-4; same spectral convention asC01",
+    "B": "h/kB; KHz^-1; historicalβ distinct modern inverse temperature",
+    "s": "entropy density per frequency; JK^-1m^-3Hz^-1",
+    "E": "band energyJ; not historical molar chargeE",
+    "Delta_nu": "positive finite bandwidthHz; narrow-band idealization explicit",
+    "V,V0": "volumesm³",
+    "N_eff": "E/(hν); nonnegative real; not assumed integer",
+    "n": "integer count in probability section only; later mean mode occupation explicitly renamed nbar",
+    "M": "continuum mode measuregVΔν; not assumed integer finite-cavity exact count",
+    "Phi": "surface work energyJ; phi_eV numerical value in eV",
+    "e": "positive elementarychargeC; electroncharge−e",
+    "V_s,U": "nonnegative stopping and variable retarding potentialbarrierV; contactoffset separate",
+    "eta": "yieldfraction; separately stated domain0..1",
+    "I,P_in": "currentA and incidentopticalpowerW"
+  },
+  "figures": [
+    {
+      "id": "fig-ch02-probability",
+      "file": "figures/ch02-probability.svg",
+      "purpose": "Exact p^n restriction probability and finite binomial occupancy; normalization asserted in saved code"
+    },
+    {
+      "id": "fig-ch02-entropy",
+      "file": "figures/ch02-entropy.svg",
+      "purpose": "Computed fixed-energy Planckentropy versus Wien logvolume; nbar0=.02,r=.1..10; no experimentaldata"
+    },
+    {
+      "id": "fig-ch02-photoelectric",
+      "file": "figures/ch02-photoelectric.svg",
+      "purpose": "Ideal slopes/thresholds and explicitly illustrative uniform axial-energy stoppingcurrents; no historicalfit"
+    }
+  ],
+  "code": "figures/ch02_figures.py",
+  "actual_output": "code/ch02-results.json",
+  "checks": {
+    "numerical": "generator executed; binomial normalization, correction bounds sampled, independent Wien-integral quadrature checked; actual outputs saved in code/ch02-results.json",
+    "analytic": "author reconstruction with full displayed proofs; independent review pending",
+    "history": "bounded source inspection documented above; independent review pending. Material source limitation:1913 reservation supported by German transcription, not collated against the relevant second manuscript page.",
+    "browser": "Executed code/ch02-check.py and skill check_math_layout.py with installed Chrome at1440px and390px.495 rendered math containers,0matherrors,0pageoverflow,0blockedmathscrolling,allimagesloaded,61local links/fragments resolve,42equation tags sequential,44uniqueIDs. All3desktop and mobile figure screenshots inspected. Mobile figures use local horizontal scrolling.3externalSVG viewboxes show no detected clipping. Browser pageerror list empty.",
+    "print": "24-page A4 PDF generated;all5solutions opened at beforeprint and restored closed afterprint. PDF text contains5Solution headings and0replacement glyphs.",
+    "skill_static": "check_links0broken;check_prose0flags;check_proofs0unproved boxedresults;check_code0listings;check_svg0harderrors externalimages not inspected by thatscript. checktex/checklt inspect dollar syntax and reported0segments, so custom ch02-check.py separately inspected actual495 backslash-delimited math segments for brace/control/HTMLdelimiter problems. Bare-section advisories concern source sections and local notation mentions; figure-advisory is heuristic because references use Figure not Fig.",
+    "report": "research/ch02-validation.json",
+    "review_status": "No independent reviewer result claimed by author agent. Parent coordinates different-model review and repairs."
+  }
+}

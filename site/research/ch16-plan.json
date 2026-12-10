@@ -1,0 +1,332 @@
+{
+  "chapter": "C16",
+  "title": "Born's scattering theory and the meaning of an amplitude",
+  "author_status": "full draft awaiting distinct-model mathematics and history review",
+  "author_model": "inherited runtime identity unavailable; do not invent model ID",
+  "manuscript": "chapters/ch16.html",
+  "sha256": "0cae2b60410942129495497996abc278fc76d75aa2c6b5418be68b0e37f83677",
+  "numbered_equations": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55"
+  ],
+  "prerequisites": [
+    {
+      "chapter": "C14",
+      "anchors": [
+        "projection-postulate",
+        "plancherel-theorem",
+        "spectral-evolution"
+      ],
+      "status": "actual proof bodies inspected; parent reports bounded mathematics pass"
+    },
+    {
+      "chapter": "C05",
+      "anchors": [
+        "relative",
+        "lab-angle",
+        "rutherford-law",
+        "single-scattering"
+      ]
+    },
+    {
+      "chapter": "C13",
+      "anchor": "born-postulate"
+    },
+    {
+      "chapter": "C15",
+      "status": "not relied on; five hydrogen target functions verified explicitly"
+    }
+  ],
+  "results": [
+    {
+      "id": "C16-R01",
+      "anchor": "fundamental-solution",
+      "label": "16.2",
+      "statement": "Free Green function, delta sign, selected branch and compact-source resolvent limit",
+      "category": "exact conditional theorem",
+      "hypotheses_and_limits": "smooth test functions; k>0; compact bounded sources; not L2 operator-norm limit",
+      "draft": "written",
+      "proof_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not_self_accepted"
+    },
+    {
+      "id": "C16-R02",
+      "anchor": "integral-equivalence",
+      "label": "16.3",
+      "statement": "Stationary equation/radiation condition equivalent to integral equation",
+      "category": "exact conditional theorem",
+      "hypotheses_and_limits": "bounded compact interior source; smooth U for classical conclusion; stated uniform differentiated radiation estimates",
+      "draft": "written",
+      "proof_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not_self_accepted"
+    },
+    {
+      "id": "C16-R03",
+      "anchor": "born-convergence",
+      "label": "16.4",
+      "statement": "Born series converges with explicit absolute field/amplitude remainders",
+      "category": "controlled approximation",
+      "hypotheses_and_limits": "alpha<1; bounded compact U",
+      "draft": "written",
+      "proof_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not_self_accepted"
+    },
+    {
+      "id": "C16-R04",
+      "anchor": "flux-cross-section",
+      "label": "16.5",
+      "statement": "Cross section equals squared length amplitude",
+      "category": "model plus exact flux computation",
+      "hypotheses_and_limits": "ideal stationary flux-counting detector; subtracted smooth nonaxial aperture; not arbitrary arrival-time density",
+      "draft": "written",
+      "proof_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not_self_accepted"
+    },
+    {
+      "id": "C16-R05",
+      "anchor": "optical-theorem",
+      "label": "16.6",
+      "statement": "Forward imaginary amplitude equals total scattered cross section times k/(4pi)",
+      "category": "exact conditional theorem",
+      "hypotheses_and_limits": "real U and contraction stationary solution",
+      "draft": "written",
+      "proof_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not_self_accepted"
+    },
+    {
+      "id": "C16-R06",
+      "anchor": "radial-step",
+      "label": "16.7",
+      "statement": "Exact radial matching and unit-modulus S0",
+      "category": "exact result in a model",
+      "hypotheses_and_limits": "real step; k>0; full-amplitude association only within established existence class",
+      "draft": "written",
+      "proof_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not_self_accepted"
+    },
+    {
+      "id": "C16-R07",
+      "anchor": "low-energy",
+      "label": "16.8",
+      "statement": "Uniform full-amplitude k→0 bound and radial scattering length",
+      "category": "exact conditional theorem",
+      "hypotheses_and_limits": "bounded radial compact U; alpha<1; resonance cases explicitly excluded",
+      "draft": "written",
+      "proof_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not_self_accepted"
+    },
+    {
+      "id": "C16-R08",
+      "anchor": "finite-channels",
+      "label": "16.9",
+      "statement": "Finite Hermitian-channel contraction and velocity-weighted cross sections",
+      "category": "exact conditional theorem plus detector model",
+      "hypotheses_and_limits": "N finite; bounded compact U; alphaN<1; incident open channel; nonthreshold E",
+      "draft": "written",
+      "proof_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not_self_accepted"
+    },
+    {
+      "id": "C16-R09",
+      "anchor": "channel-optical",
+      "label": "16.10",
+      "statement": "Multichannel optical identity; real-symmetric time-reversal reciprocity",
+      "category": "exact conditional theorem",
+      "hypotheses_and_limits": "Hermitian U for conservation; real symmetric U for reciprocity",
+      "draft": "written",
+      "proof_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not_self_accepted"
+    },
+    {
+      "id": "C16-R10",
+      "anchor": "coulomb-phase",
+      "label": "16.11",
+      "statement": "Fixed-swave sharp-screened Coulomb logarithmic phase limit",
+      "category": "exact conditional theorem",
+      "hypotheses_and_limits": "fixed k>0, real eta, sharpR→infinity, regular radial origin; not full angular result",
+      "draft": "written",
+      "proof_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not_self_accepted"
+    },
+    {
+      "id": "C16-R11",
+      "anchor": "one-dimensional-jost",
+      "label": "16.12",
+      "statement": "Ordered factorial construction and reflection/transmission flux",
+      "category": "exact conditional theorem",
+      "hypotheses_and_limits": "bounded continuous real compact1DU; k>0; no small coupling required",
+      "draft": "written",
+      "proof_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not_self_accepted"
+    },
+    {
+      "id": "C16-R12",
+      "anchor": "hydrogen-form-factors",
+      "label": "16.13",
+      "statement": "Exact1s,2s,Cartesian2p integrals; their electrostatic first Born use",
+      "category": "exact integrals plus formal first order",
+      "hypotheses_and_limits": "fixed proton; distinguishable projectile; no exchange/spin/ionization; no nonperturbative remainder",
+      "draft": "written",
+      "proof_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not_self_accepted"
+    },
+    {
+      "id": "C16-R13",
+      "anchor": "hydrogen-total",
+      "label": "16.14",
+      "statement": "Exact integration and controlled limits of hydrogen Born cross sections",
+      "category": "exact within first-order model",
+      "hypotheses_and_limits": "fixed positive gap/mass ratio; retains speed weighting; not error bound for full atom",
+      "draft": "written",
+      "proof_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not_self_accepted"
+    },
+    {
+      "id": "C16-R14",
+      "anchor": "born-angular-integral",
+      "label": "unnumbered auxiliary",
+      "statement": "Angular free-wave endpoint asymptote with explicit inverse-radius-squared error",
+      "category": "exact conditional estimate",
+      "hypotheses_and_limits": "azimuthal average h_n in C2 with uniform endpoint and derivative bounds; not normalized packets",
+      "draft": "written",
+      "proof_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not_self_accepted"
+    },
+    {
+      "id": "C16-R15",
+      "anchor": "born-dipole-model",
+      "label": "historical model",
+      "statement": "Conjugated original ray functional; cosine-integral evaluation and limitations",
+      "category": "historical formal approximation plus exact evaluation within model",
+      "hypotheses_and_limits": "core excluded; ray replacement not identified with full3D scattering; Dba includes SI Coulomb factor",
+      "draft": "written",
+      "proof_review": "pending",
+      "history_review": "pending",
+      "acceptance": "not_self_accepted"
+    }
+  ],
+  "later_interfaces": [
+    {
+      "destination": "C17",
+      "anchor": "finite-channels",
+      "convention": "mathfrak f_ba=sqrt(kb/ka) f_ba",
+      "sent_to_owner": true
+    }
+  ],
+  "closed_source_obligations": [
+    {
+      "id": "C16-O01",
+      "task": "Acquire and inspect original German Born1926b",
+      "status": "closed author access/inspection: all25original pages viewed; independent history review pending",
+      "evidence": "ch16-original-extraction.json"
+    },
+    {
+      "id": "C16-O07",
+      "task": "Inspect original Wentzel590–593",
+      "status": "closed author access/inspection: all4pages viewed; independent history review pending",
+      "evidence": "ch16-original-extraction.json"
+    }
+  ],
+  "open_obligations": [
+    {
+      "id": "C16-O02",
+      "destination": "expanded scattering bridge before general long-range claims",
+      "task": "Full exact angular Coulomb amplitude/forward distribution/general long-range operator normalization",
+      "status": "not proved; fixedswave theorem supplied"
+    },
+    {
+      "id": "C16-O03",
+      "destination": "later scattering bridge",
+      "task": "General wave operators, packet preparation, asymptotic completeness beyond contraction model",
+      "status": "not claimed"
+    },
+    {
+      "id": "C16-O04",
+      "destination": "C19 radiation/angular treatment and atomic scattering extension",
+      "task": "Polarimetric emission inference, exchange, continuum ionization and full target truncation control",
+      "status": "open; finite channel assumptions explicit"
+    },
+    {
+      "id": "C16-O05",
+      "destination": "Born full-life portrait",
+      "task": "Substantial original-document life portrait separate from chapter aside",
+      "status": "required, not satisfied by section16.14"
+    },
+    {
+      "id": "C16-O06",
+      "destination": "Born corpus audit across later assigned chapters",
+      "task": "Later probability/adiabatic/molecular/lattice and related corpus; selected references not complete lifetime oeuvre",
+      "status": "open bookwide"
+    }
+  ],
+  "source_ledger": "ch16-source-ledger.json",
+  "figures": "ch16-figure-manifest.json",
+  "numerics": "../code/ch16-results.json"
+}

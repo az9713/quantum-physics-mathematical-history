@@ -1,0 +1,35 @@
+{
+  "definition": "omega/mA = sqrt(1+(k/mA)^2), comparison omega/mA=k/mA",
+  "units": "natural units, k and omega measured in mA",
+  "domain": [
+    0,
+    3
+  ],
+  "samples": 301,
+  "selected": {
+    "0": {
+      "massive": 1.0,
+      "massless": 0.0
+    },
+    "1": {
+      "massive": 1.4142135623730951,
+      "massless": 1.0
+    },
+    "2": {
+      "massive": 2.23606797749979,
+      "massless": 2.0
+    },
+    "3": {
+      "massive": 3.1622776601683795,
+      "massless": 3.0
+    }
+  },
+  "mode_count": "three Proca polarizations; massless Maxwell comparison has two",
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.2.6",
+  "matplotlib": "3.9.3",
+  "files": {
+    "svg": "2b4514186195cfd293ce940cf239ee651afe0a35077ff747f0fd7780d5e5ec11",
+    "png": "fa7bf3a69d23a9fe54ef2914e3138220e3473b1d66d4bef170f8efac620d70ac"
+  }
+}

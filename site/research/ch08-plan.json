@@ -1,0 +1,428 @@
+{
+  "chapter_id": "C08",
+  "title": "Relativity for quantum physics: Einstein and Minkowski",
+  "author_model": "inherited parent model; exact runtime identifier unavailable to this author agent",
+  "manuscript": "book/chapters/ch08.html",
+  "status": "full_author_draft_pending_independent_review",
+  "acceptance": {
+    "mathematics": "pending different-model independent reconstruction",
+    "history": "pending independent source review",
+    "visuals": "author computation and browser inspection; independent scientific review pending",
+    "book_completion": "not claimed"
+  },
+  "baseline": "Multivariable calculus, finite-dimensional real linear algebra, classical mechanics and Maxwell equations. No relativity or quantum mechanics assumed. C01 read in full as accepted prose/rigor baseline.",
+  "spine": [
+    "operational event coordinates",
+    "explicit homogeneity/isotropy/light/reciprocity assumptions",
+    "boost with scale normalization",
+    "rapidity and velocities",
+    "interval and causal order",
+    "proper time and clock hypothesis",
+    "specified action and energy-momentum",
+    "phase and exact Doppler/aberration",
+    "smooth Maxwell tensor covariance",
+    "scalar wave and first-order factorization bridge"
+  ],
+  "result_ledger": [
+    {
+      "id": "C08-R01",
+      "anchors": [
+        "clock-rule",
+        "assumptions"
+      ],
+      "category": "definition_and_physical_premises",
+      "statement": "Midpoint synchronization, global consistency, same standards, continuous homogeneous coordinate increments, spatial isotropy, reciprocal standard boosts, invariant vacuum light speed, calibration at identity.",
+      "units": "SI; x0=ct in meters",
+      "boundary": "No rotating global clock lattice or gravitational field assumed",
+      "original": "Einstein1905 pp893–895",
+      "proof_status": "premises locally distinguished from deductions"
+    },
+    {
+      "id": "C08-R02",
+      "anchors": [
+        "linearity",
+        "boost-theorem",
+        "einstein-argument"
+      ],
+      "category": "exact_conditional_theorem_and_original_argument_reconstruction",
+      "statement": "The stated increment homogeneity and continuity give an affine map; coincident zeros give a linear map. With standard-axis isotropy and reciprocal equal calibration, Bx(b) has longitudinal gamma(1,-b;-b,1), transverse identity. Einstein midpoint functional equation yields his time-mixing term, translated explicitly.",
+      "hypotheses": [
+        "C08-R01",
+        "|b|<1"
+      ],
+      "equations": "8.2–8.7",
+      "boundary": "Light-cone preservation without isotropic scale fixing permits a nonunit common dilation",
+      "proof_status": "full author derivation; independent review pending"
+    },
+    {
+      "id": "C08-R03",
+      "anchors": [
+        "rapidity-law",
+        "velocity-law"
+      ],
+      "category": "exact_conditional_theorem",
+      "statement": "Rapidity chi=atanh(b) composes additively for collinear boosts; b12=(b1+b2)/(1+b1b2). General particle velocities transform by differentiating coordinate maps and preserve timelike/null type.",
+      "equations": "8.8–8.13",
+      "dependencies": [
+        "C08-R02"
+      ],
+      "boundary": "Noncollinear boosts do not form the same one-parameter subgroup; an exercise derives their infinitesimal rotational commutator",
+      "proof_status": "full author derivation; independent review pending"
+    },
+    {
+      "id": "C08-R04",
+      "anchors": [
+        "metric-invariance",
+        "causal-order"
+      ],
+      "category": "exact_conditional_theorem",
+      "statement": "Interval preservation is equivalent to Lambda^T eta Lambda=eta. Timelike separations admit endpoint rest frames; spacelike separations admit simultaneous and opposite-order frames. Future cone is preserved.",
+      "equations": "8.14–8.16",
+      "dependencies": [
+        "C08-R02"
+      ],
+      "boundary": "Geometric cone invariance is separate from a physical no-superluminal-signal premise",
+      "proof_status": "full author derivation; independent review pending"
+    },
+    {
+      "id": "C08-R05",
+      "anchors": [
+        "proper-time",
+        "maximal-time",
+        "fourvelocity"
+      ],
+      "category": "invariant_definition_and_exact_conditional_theorem",
+      "statement": "Proper-time integral is coordinate invariant along future piecewise smooth timelike paths. Straight timelike path maximizes proper time between fixed endpoints in flat spacetime. Fourvelocity has norm c^2 and acceleration is orthogonal.",
+      "equations": "8.17–8.19",
+      "dependencies": [
+        "C08-R04"
+      ],
+      "boundary": "Ideal-clock identification is an added physical hypothesis; no curved-spacetime maximality asserted",
+      "proof_status": "full author derivation; independent review pending"
+    },
+    {
+      "id": "C08-R06",
+      "anchors": [
+        "momentum",
+        "fourmomentum",
+        "closed-systems"
+      ],
+      "category": "specified_dynamical_model_and_exact_consequences",
+      "statement": "The postulated free action -mc^2 integral(dproper-time) gives p=m gamma u, E=m gamma c^2, p4=mU, the positive mass shell, and free conservation. Conserved additive total fourmomentum remains conserved in every frame.",
+      "equations": "8.20–8.25",
+      "dependencies": [
+        "C08-R05"
+      ],
+      "boundary": "Interacting conservation is a separate dynamical law; massless particles cannot be obtained by keeping the massive proper-time parameter and setting m=0",
+      "proof_status": "full author variation, Legendre transform, and invariant calculation; independent review pending"
+    },
+    {
+      "id": "C08-R07",
+      "anchors": [
+        "nonrelativistic-limit"
+      ],
+      "category": "controlled_approximation",
+      "statement": "Gamma expansion through q^2 has remainder at most (5/16)(1-q0)^(-7/2)q^3 for q=u^2/c^2 in [0,q0], q0<1. It gives Newtonian kinetic energy and leading correction.",
+      "equations": "8.26–8.27",
+      "proof_status": "Taylor derivatives and uniform bound written; numerical example executed"
+    },
+    {
+      "id": "C08-R08",
+      "anchors": [
+        "waves"
+      ],
+      "category": "phase_model_and_exact_conditional_consequences",
+      "statement": "Scalar plane-wave phase implies four-wavevector covariance. Vacuum Maxwell plane-wave substitution gives omega=c|k| before its use. D=gamma(1-b cos(theta)) and aberration follow. First-order expansions have uniform remainder away from |b|=1.",
+      "equations": "8.28–8.30",
+      "dependencies": [
+        "C08-R02",
+        "C08-R04",
+        "classical Maxwell plane-wave calculation supplied in place"
+      ],
+      "boundary": "No E=hbar omega premise needed; propagation angle is defined relative to positive x",
+      "proof_status": "full author derivation; independent review pending"
+    },
+    {
+      "id": "C08-R09",
+      "anchors": [
+        "maxwell-covariance",
+        "field-boost",
+        "force-law",
+        "potentials"
+      ],
+      "category": "classical_field_model_and_exact_conditional_theorem",
+      "statement": "F0i=-Ei/c, Fij=-epsilonijk Bk with upper indices, partial_mu Fmunu=mu0 Jnu and cyclic lower-index identity reproduce SI Maxwell. Tensor and chain rules prove covariance. Explicit multiplication gives all six field boosts; covariant Lorentz force reproduces electric work and three-force. A given smooth fourpotential yields homogeneous Maxwell and gauge invariance.",
+      "equations": "8.31–8.42",
+      "dependencies": [
+        "C08-R04",
+        "C08-R05",
+        "C08-R06"
+      ],
+      "hypotheses": "Sufficient ordinary smoothness, constant Lorentz matrices, invariant electric charge premise for stream current model",
+      "boundary": "No singular point-field analysis, no claim that every global domain admits one potential, no quantization",
+      "proof_status": "full author index and component derivations; independent review pending"
+    },
+    {
+      "id": "C08-R10",
+      "anchors": [
+        "representations",
+        "wave-operator",
+        "dirac-bridge"
+      ],
+      "category": "definitions_and_exact_algebraic_condition",
+      "statement": "Representation composition is defined for scalar/vector/tensor fields. Box is scalar-covariant. A postulated massive scalar wave equation has the massive dispersion relation. First-order constant-matrix factorization requires Clifford anticommutators.",
+      "equations": "8.43–8.46",
+      "boundary": "Spinor existence/transformations, quantum probability and field quantization are not claimed. E=hbar omega and p=hbar k explicitly added only as quantum identifications.",
+      "proof_status": "author chain-rule and coefficient comparison; independent review pending"
+    }
+  ],
+  "history_ledger": [
+    {
+      "id": "C08-H01",
+      "claim": "Einstein1905 opens with magnet/conductor asymmetry and constructs simultaneity before transformations",
+      "source": "einstein1905_sr_de.pdf",
+      "pages": "891–895; PDF1–5",
+      "access": "original page images inspected"
+    },
+    {
+      "id": "C08-H02",
+      "claim": "Original boost proof retains a scale phi and fixes it by inverse composition and directional symmetry",
+      "source": "einstein1905_sr_de.pdf",
+      "pages": "898–902; PDF8–12",
+      "access": "original page images inspected",
+      "translation": "V->c; original beta->gamma; original final tau->tprime; auxiliary original xprime->xbar"
+    },
+    {
+      "id": "C08-H03",
+      "claim": "Original velocity composition, transformed Maxwell fields, and Doppler/aberration are distinct paper sections",
+      "source": "einstein1905_sr_de.pdf",
+      "pages": "905–912; PDF15–22",
+      "access": "original page images inspected"
+    },
+    {
+      "id": "C08-H04",
+      "claim": "Minkowski address September21,1908; printed1909; worldlines, hyperboloid geometry, explicit Einstein credit, and proper time",
+      "source": "minkowski1908_de.pdf",
+      "pages": "75–81,83–84; PDF2–8,10–11",
+      "access": "original page images inspected"
+    },
+    {
+      "id": "C08-H05",
+      "claim": "Minkowski names Planck work on relativistic dynamics and cites his own electromagnetism work",
+      "source": "minkowski1908_de.pdf",
+      "pages": "84 footnotes",
+      "access": "original page image inspected",
+      "boundary": "Supports contemporary scientific reception; no private discussions inferred"
+    },
+    {
+      "id": "C08-H06",
+      "claim": "Minkowski was Einstein's teacher at Zurich Polytechnic; Grossmann lecture notes archived as Hs421:27–31",
+      "source": "https://library.ethz.ch/sammlungen-und-archive/kurzportraets/hermann-minkowski-1864-1909.html",
+      "location": "Zusammenarbeit mit Einstein; Bestand",
+      "access": "institutional page opened and relevant passages read",
+      "boundary": "No claim that Einstein learned1908 geometry in earlier lectures; no claim of close mentorship"
+    },
+    {
+      "id": "C08-H07",
+      "claim": "Einstein calls Besso friend and colleague and acknowledges valuable suggestions",
+      "source": "einstein1905_sr_de.pdf",
+      "pages": "921; PDF31",
+      "access": "original page image inspected",
+      "boundary": "No invented content for suggestions or dialogue"
+    },
+    {
+      "id": "C08-H08",
+      "claim": "Einstein1905 local rest electron dynamics and work integral, neglecting radiation",
+      "source": "einstein1905_sr_de.pdf",
+      "pages": "917–921; PDF27–31",
+      "access": "all original page images in this section inspected",
+      "reconstruction": "#original-electron-work supplies longitudinal acceleration transformation and full work integral; modern action not attributed to Einstein1905"
+    }
+  ],
+  "sources": [
+    {
+      "file": "book/sources/primary/einstein1905_sr_de.pdf",
+      "url": "https://zenodo.org/records/7113360/files/J%201905%20Einstein%20Zur%20Elektrodynamik%20bewegter%20Koerper%201905_17_891-921.pdf?download=1",
+      "role": "original German mathematical and historical authority",
+      "pdf_pages": 31,
+      "notes": "JHU route blocked; Zenodo scan obtained. Image-only PDF; page images generated with PyMuPDF.",
+      "sha256": "5b368b416cd283e0995e6385fba3dbc45494585143ffd4a361f05b3e3a06d4ad"
+    },
+    {
+      "file": "book/sources/primary/einstein1905_sr_en.pdf",
+      "url": "https://sites.pitt.edu/~jdnorton/teaching/Einstein_graduate/pdfs/Einstein_STR_1905_English.pdf",
+      "role": "scanned English reading aid",
+      "pdf_pages": 31,
+      "notes": "Original German controls claims; image-only PDF.",
+      "sha256": "a8e51b9b000b2dc221ec623100b59baf75938b5580a73928bfc2c817e5c8d4f4"
+    },
+    {
+      "file": "book/sources/primary/minkowski1908_de.pdf",
+      "url": "https://math.nyu.edu/~tschinke/papers/yuri/14minkowski/raum-und-zeit.pdf",
+      "role": "original printed1909 German address",
+      "pdf_pages": 15,
+      "notes": "Repository cover on PDF1; printed75 on PDF2.",
+      "sha256": "56acb5517341ea770e7d52cd80ae95fe1981b093ce17bb414e9549372028b18d"
+    },
+    {
+      "file": "book/sources/primary/minkowski1908_en.pdf",
+      "url": "https://mathweb.ucsd.edu/~b3tran/cgm/Minkowski_SpaceAndTime_1909.pdf",
+      "role": "2012 English translation reading aid, Fritz Lewertoff and Vesselin Petkov",
+      "pdf_pages": 68,
+      "notes": "Address is Chapter2, PDF49–63, printed39–53. Editorial introduction belongs to2012 editors and is not treated as Minkowski testimony. An initial Washington lecture compilation was replaced because it was not the full address.",
+      "sha256": "52174488ec9aca1516d7ec6755e744f2bf0a76dfaaea395806c57548a152cb83"
+    },
+    {
+      "url": "https://www.bipm.org/en/measurement-units/si-defining-constants",
+      "role": "modern exact SI numerical value of light speed",
+      "access": "official table opened"
+    }
+  ],
+  "notation": [
+    {
+      "symbols": "c,h,hbar",
+      "meaning": "existing book constants",
+      "units": "m/s,J s,J s"
+    },
+    {
+      "symbols": "X,xmu,x0,ct,t,r",
+      "meaning": "event coordinate column; all xmu in meters, x0=ct; coordinate time and spatial position",
+      "units": "m;s;m"
+    },
+    {
+      "symbols": "v,b,gamma,chi",
+      "meaning": "frame velocity, b=v/c, boost factor, rapidity",
+      "units": "m/s; remaining dimensionless",
+      "collision_avoidance": "b avoids global statistical beta; original Einstein beta explicitly translated to gamma"
+    },
+    {
+      "symbols": "Lambda,Bx,eta",
+      "meaning": "Lorentz matrix, standard x boost, metric diag(+1,-1,-1,-1)",
+      "units": "dimensionless"
+    },
+    {
+      "symbols": "Delta_s_squared,tau,Umu,amu",
+      "meaning": "squared interval, proper time, fourvelocity, fouracceleration",
+      "units": "m2;s;m/s;m/s2"
+    },
+    {
+      "symbols": "u,m,p,E,K,M",
+      "meaning": "particle threevelocity, rest mass, momentum, total energy, kinetic energy, system invariant mass",
+      "units": "m/s;kg;kg m/s;J;J;kg",
+      "collision_note": "K without index denotes kinetic energy; Kmu explicitly denotes wavevector only in wave sections"
+    },
+    {
+      "symbols": "mathcalS,L,q",
+      "meaning": "free action, Lagrangian, local low-speed squared ratio q=u2/c2",
+      "units": "J s;J;dimensionless",
+      "scope": "q local to low-speed subsection, distinct from C01 canonical q"
+    },
+    {
+      "symbols": "Phi,Kmu,omega,k,n,theta,D",
+      "meaning": "wave phase, fourwavevector, angular frequency, spatial wavevector, propagation unit direction, propagation angle, Doppler factor",
+      "units": "dimensionless;m-1;s-1;m-1;dimensionless;rad;dimensionless"
+    },
+    {
+      "symbols": "Emagnetic_notation",
+      "meaning": "bold E electric, bold B magnetic; neither is coordinate boost matrix Bx",
+      "units": "V/m;T"
+    },
+    {
+      "symbols": "Fmunu,Jmu,rho,j,partial_mu",
+      "meaning": "field tensor, fourcurrent, charge density, spatial current density, coordinate derivative",
+      "units": "T;A/m2;C/m3;A/m2;m-1",
+      "signs": "F upper0i=-Ei/c; F upperij=-epsilonijk Bk; partial_lower0=c^-1 dt"
+    },
+    {
+      "symbols": "q_e,epsilon0,mu0",
+      "meaning": "electric charge, vacuum permittivity, vacuum permeability",
+      "units": "C;F/m;H/m"
+    },
+    {
+      "symbols": "Amu,phi,A,zeta",
+      "meaning": "fourpotential, electric potential, spatial vector potential, gauge scalar",
+      "units": "T m;V;T m;V s",
+      "signs": "Amu=(phi/c,A); gauge Amu+=partial_upper_mu zeta"
+    },
+    {
+      "symbols": "psi,D(Lambda),Box,Gammamu",
+      "meaning": "generic representation-valued field, representation matrix, wave operator, candidate first-order matrices",
+      "units": "model-dependent;dimensionless;m-2;dimensionless"
+    }
+  ],
+  "figures": [
+    {
+      "id": "8.1",
+      "path": "book/figures/ch08-frames.svg",
+      "definition": "Lorentz-transformed unit basis at b0.6; exact A,Q coordinates; unit timelike hyperbola parametrized by cosh,sinh",
+      "units": "horizontal x and vertical ct in light-seconds",
+      "checks": "metric identity, inverse transformation, hyperbola equation on every sample; pending independent scientific and rendered review"
+    },
+    {
+      "id": "8.2",
+      "path": "book/figures/ch08-clocks.svg",
+      "definition": "prescribed worldlines O0,0 to R10,0 in ct,x; traveler via ct5,x3; proper-time accumulation t and0.8t",
+      "units": "spacetime light-seconds; proper-time plot seconds",
+      "checks": "each leg sqrt(25-9)=4 light-seconds; independent review pending",
+      "limitation": "instantaneous turnaround idealization; no force or acceleration model"
+    }
+  ],
+  "computation": {
+    "source": "book/code/ch08_compute.py",
+    "output": "book/code/ch08-results.json",
+    "execution": "passed",
+    "samples": 600,
+    "random_seed": 802,
+    "tolerance": 3e-12,
+    "scope": "finite numerical identities, not theorem proofs"
+  },
+  "validation": {
+    "source": "book/code/ch08_validate.py",
+    "output": "book/research/ch08-validation.json",
+    "status": "author desktop/mobile DOM and rendered figure inspection passed; independent review pending",
+    "skill_scripts": "check_links and check_proofs passed; check_prose no flags. Skill checktex/checklt found0 math spans because they expect dollar delimiters; those outputs do not validate this chapter's backslash-delimited math. Actual MathJax DOM check required.",
+    "actual": {
+      "desktop": {
+        "MathJax_containers": 682,
+        "math_errors": 0,
+        "page_width": 1200,
+        "viewport": 1200,
+        "missing_images": 0,
+        "page_errors": [],
+        "wide_math_reachable": true,
+        "print_open_solutions": 6
+      },
+      "mobile": {
+        "MathJax_containers": 682,
+        "math_errors": 0,
+        "page_width": 390,
+        "viewport": 390,
+        "missing_images": 0,
+        "page_errors": [],
+        "wide_math_reachable": true,
+        "print_open_solutions": 6
+      }
+    },
+    "structural": {
+      "ids": 46,
+      "numbered_equations": 46,
+      "local_links_and_assets": "all resolved"
+    },
+    "svg": {
+      "ch08-frames.svg": {
+        "out_of_viewbox_elements": []
+      },
+      "ch08-clocks.svg": {
+        "out_of_viewbox_elements": []
+      }
+    },
+    "source_images_inspected": "Einstein printed891–902,905–912,916–921; Minkowski75–81,83–84. Images retained under ch08-unique research names.",
+    "rendered_inspection": "Author inspected desktop/mobile opening, both generated figure/caption screenshots; labels moved off worldlines and null rays; figure checks remain author-only."
+  },
+  "unresolved": [
+    "Independent different-model mathematical reconstruction not yet performed",
+    "Independent historical/source review not yet performed",
+    "Independent scientific figure review not yet performed",
+    "Not an exhaustive corpus or priority history of special relativity; Lorentz and Poincare original contributions not comprehensively reconstructed in this supporting chapter"
+  ]
+}

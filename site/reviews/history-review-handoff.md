@@ -1,0 +1,14 @@
+# Independent source history handoff | 9 December 2026
+
+Stop at requested model change. No successor launched here. Root assigns S02 history next. No S02 verdict or inspection in this stream. Confirm current owner, author brief and actual saved author hash before reviewing. Read full narrative, check each documentary claim at controlling pages, report original versus edition and modern dependencies, route substantive findings directly to owner and recheck revised saved hash. Preserve all shared and author files.
+
+Latest full documentary reports in book/reviews (this directory):
+
+- life-born-history.md, 776e4aa8532d84c8791c946f721ffb30456f4c75167ea5fa8f0420b0c4d76b8f. PASS. 76 paragraphs, 22 relationship records, authentic raster matched pixel-by-pixel. Restored τ tier, conflicting locations/rank and itinerary, Raman, Dirac note, 1914 plural title. Letters, 1939 certificate, archival and whole-lifetime corpus limits persist.
+- ch35-history.md, 6d4a350a747f5bffe1aa884a76db16dd4f15cc1fe7f8ecab4ca8b886c0fe1b05. PASS. Corrected W versus Ω tileable regions p408, literal b/2 separation. Full archival correspondence and later general determinant/extension proof bibliography outside scope. Verify any later math hash by delta.
+- ch38-history.md, 18d24e4b491f381fdb4e1ee0369edd44b24666de8638998ef1adc754732deaa1. PASS. Complete Fermi preliminary only in edited collection plus reproduced first leaf. No original rejection letter, full 1932 Sargent paper, universal multiplier/correction audit, full K–U or 1958 priority. Original Hulme, Sargent 1933, KRP both and Gamow–Teller controlling evidence preserved as history-review38-*.
+- ch42-history.md, c9b4675975ae602f83840837c0624548063f9416a84271dab70ed1c88a434549. PASS. Original earlier negative-sign claim was false, corrected to +ihc in JP(III), (III′) with explicit modern convention change. Keep enlarged history-review42-JP156,157,162,163,164.png. Bose–Kar full ten-page 1994 reprint, not first issue. Bhabha 1939 boundary conditions and French Proca 1936 technical original unavailable. HP II only inspected as 1970 facsimile. Author and mathematics/browser reviewers own separate final gates.
+
+Earlier source reviews C18,20,24,26,27,30,31,33,41 preserved. C28 here was additional only, not the different-model verdict. No authorization to edit shared statuses. No broad archival or mathematical certification.
+
+Ancillary C39 lead delivered to author_ch20, not an assigned review. Nature vol134 p668, 27 Oct 1934 issue3391, possible unsigned Research Items rather than original five-author article. Neighboring identifiers 134665a0 and 134669a0 bracket it but no individual DOI inferred. Lincei item100 is a collected edition, third-person text, original page still needed. Do not conflate Italian 105a five names with 106a Fermi, Pontecorvo, Rasetti. Leave direct source acquisition and claims to assigned owner.

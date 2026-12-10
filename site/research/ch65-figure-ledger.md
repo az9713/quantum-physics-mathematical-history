@@ -1,0 +1,6 @@
+# C65 figure manifest (working)
+
+1. `book/figures/ch65-matching.svg` SHA256 73cad7899fa3618572e2703c3fac242cc922cd7b5bb9325277a2af47da19e610. Code `book/code/ch65-matching-figure.py`, input z∈[0,.8], 401 points, float64, matplotlib 3.9.3, Python 3.13.5. Output/data `ch65-matching-output.json` and CSV. At z=.8 the exact bounds/errors for N=0,1,2 are 4,3.2,2.56. Author viewed `ch65-matching-preview.png`; mobile scrolling and final print not checked.
+2. `book/figures/ch65-pion-partial.svg` SHA256 8f2e87cec43b84fced549a07c9b38e61e2e33ac534483b3f60caf8871d93b179. Code `book/code/ch65-pion-figure.py`, input s/m²∈[4,8], 401 points, float64; values are tree partial waves times F²/m², not fitted data. Output/data `ch65-pion-output.json` and CSV. Author viewed `ch65-pion-preview.png`; mobile and print not checked. Both SVGs are locally generated scientific graphics, not archival images; scientific independent review still required.
+
+Author rasterized both figures at 680 px (shared CSS minimum image width) and inspected 334 px left/right crops at ch65-*-mobile-left/right.png. Labels and curves visible within each scroll segment; this is a static graphic check, not a live mobile page or print check. Re-running both generators yielded identical SVG/CSV hashes.

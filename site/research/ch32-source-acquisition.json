@@ -1,0 +1,43 @@
+[
+  {
+    "name": "anderson1961",
+    "url": "https://electronicsandbooks.com/edt/manual/Magazine/P/Physical%20Review/Physical%20Review%201960-1962/root/data/PhysRev%201960-1962/pdf/PR/v124/i1/PR_v124_p41_1.pdf",
+    "original_images_viewed": [],
+    "failure": "HTTPSConnectionPool(host='electronicsandbooks.com', port=443): Max retries exceeded with url: /edt/manual/Magazine/P/Physical%20Review/Physical%20Review%201960-1962/root/data/PhysRev%201960-1962/pdf/PR/v124/i1/PR_v124_p41_1.pdf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x00000236FFF72E40>, 'Connection to electronicsandbooks.com timed out. (connect timeout=40)'))"
+  },
+  {
+    "name": "kondo1964",
+    "url": "https://fceia.unr.edu.ar/~luisman/manybody/notas/exp4.pdf",
+    "original_images_viewed": [],
+    "status": 200,
+    "final_url": "https://fceia.unr.edu.ar/~luisman/manybody/notas/exp4.pdf",
+    "bytes": 599321,
+    "sha256": "9cc2a527e8694bef05d9f04c039cbe7719be1aa7ee26481b63a344bd4720706a",
+    "pdf_pages": 6,
+    "file": "research\\ch32-source-kondo1964.pdf"
+  },
+  {
+    "name": "schriefferwolff1966",
+    "url": "https://electronicsandbooks.com/edt/manual/Magazine/P/Physical%20Review/Physical%20Review%201966/root/data/PhysRev%201966/pdf/PR/v149/i2/PR_v149_p491_1.pdf",
+    "original_images_viewed": [],
+    "failure": "HTTPSConnectionPool(host='electronicsandbooks.com', port=443): Max retries exceeded with url: /edt/manual/Magazine/P/Physical%20Review/Physical%20Review%201966/root/data/PhysRev%201966/pdf/PR/v149/i2/PR_v149_p491_1.pdf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x00000236800BF4D0>, 'Connection to electronicsandbooks.com timed out. (connect timeout=40)'))"
+  },
+  {
+    "name": "anderson1970",
+    "url": "https://iopscience.iop.org/article/10.1088/0022-3719/3/12/008/pdf",
+    "original_images_viewed": [],
+    "status": 403,
+    "final_url": "https://iopscience.iop.org/article/10.1088/0022-3719/3/12/008/pdf",
+    "bytes": 5231,
+    "failure": "No accessible original PDF response"
+  },
+  {
+    "name": "wilson1975",
+    "url": "https://harvest.aps.org/v2/journals/articles/10.1103/RevModPhys.47.773/fulltext",
+    "original_images_viewed": [],
+    "status": 401,
+    "final_url": "https://harvest.aps.org/v2/journals/articles/10.1103/RevModPhys.47.773/fulltext",
+    "bytes": 65,
+    "failure": "No accessible original PDF response"
+  }
+]

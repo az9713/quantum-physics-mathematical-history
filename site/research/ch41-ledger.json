@@ -1,0 +1,150 @@
+{
+  "chapter": "C41",
+  "manuscript_sha256": "58eb3a03d66145c884e7e81961aadbe8e60e9a341aae7f2aa0cd5d089ab9c2e3",
+  "status": "author freeze; independent mathematics and history reviews pending",
+  "created_utc": "2026-12-09T13:52:02.560102+00:00",
+  "audience": "advanced mathematics reader with little quantum mechanics/relativity",
+  "results": [
+    {
+      "anchor": "canonical",
+      "claim": "Canonical bracket and general closed-form inverse Jacobi",
+      "hypotheses_or_status": "exact algebra; smooth nondegenerate closed form",
+      "author_analytic_proof": "in chapter",
+      "independent_review": "pending"
+    },
+    {
+      "anchor": "regular-constraints",
+      "claim": "Regular ideal lemma and restriction distinction",
+      "hypotheses_or_status": "local inverse function theorem; regular gradients",
+      "author_analytic_proof": "in chapter",
+      "independent_review": "pending"
+    },
+    {
+      "anchor": "legendre-theorem",
+      "claim": "Local singular Legendre graph, connected fibers and projectable energy; EL equivalence",
+      "hypotheses_or_status": "smooth constant Hessian rank, invertible principal block; reconstructed velocity in chosen connected chart and phase point on primary graph",
+      "author_analytic_proof": "in chapter",
+      "independent_review": "pending"
+    },
+    {
+      "anchor": "algorithm-theorem",
+      "claim": "Terminated consistency algorithm necessity and local sufficiency",
+      "hypotheses_or_status": "spatial d_zPhi independent, constant multiplier rank, smooth admissible solved multiplier coefficients; coefficient vector field and substituted-Hamiltonian extra chi X_u distinguished; finite termination only with stated progress hypothesis",
+      "author_analytic_proof": "in chapter",
+      "independent_review": "pending"
+    },
+    {
+      "anchor": "irregular-example",
+      "claim": "Irregular secondary q squared can hide momentum condition",
+      "hypotheses_or_status": "exact counterexample to regularity-free algorithm",
+      "author_analytic_proof": "in chapter",
+      "independent_review": "pending"
+    },
+    {
+      "anchor": "gauge-chain",
+      "claim": "First/second class local split, closure, linked primary/secondary generator",
+      "hypotheses_or_status": "regular constant bracket rank; trajectory example does not refute every Dirac conjecture",
+      "author_analytic_proof": "in chapter",
+      "independent_review": "pending"
+    },
+    {
+      "anchor": "dirac-theorem",
+      "claim": "Reduced symplectic form, tangent Hamilton vectors, extension independence, neighborhood Dirac Jacobi",
+      "hypotheses_or_status": "regular independent even second-class set; invertible C; full pullback and inverse-derivative cancellations",
+      "author_analytic_proof": "in chapter",
+      "independent_review": "pending"
+    },
+    {
+      "anchor": "dirac-bracket",
+      "claim": "First-class quotient descent and moving-surface evolution",
+      "hypotheses_or_status": "smooth quotient submersion assumed; time-dependent second-class matrix invertible",
+      "author_analytic_proof": "in chapter",
+      "independent_review": "pending"
+    },
+    {
+      "anchor": "sphere",
+      "claim": "Full sphere constraint chain and multiplier fixing; brackets; angular momentum; great-circle dynamics",
+      "hypotheses_or_status": "m,R>0; q.q=R squared and q.p=0; stationary branch separate",
+      "author_analytic_proof": "in chapter",
+      "independent_review": "pending"
+    },
+    {
+      "anchor": "sphere-quantum",
+      "claim": "Geometric momentum commutators and ordering shift; self-adjoint closures",
+      "hypotheses_or_status": "scalar L2(S2,dOmega) chosen; C-infinity common invariant core; embedded Hamiltonian defined as closure of core sum by sandwich proof, no maximal-square-domain intersection claim; no unique quantization claim",
+      "author_analytic_proof": "in chapter",
+      "independent_review": "pending"
+    },
+    {
+      "anchor": "rotor-domain",
+      "claim": "Harmonic-polynomial decomposition/density and self-adjoint rotor domain",
+      "hypotheses_or_status": "scalar rotor model; complete proof independent of unrepaired C15",
+      "author_analytic_proof": "in chapter",
+      "independent_review": "pending"
+    },
+    {
+      "anchor": "clock",
+      "claim": "Mass shell, reparametrization generator, moving-clock Dirac correction, energy branch",
+      "hypotheses_or_status": "m>0, future timelike; negative action canonical covector p=-P; x0=c*t clock",
+      "author_analytic_proof": "in chapter",
+      "independent_review": "pending"
+    },
+    {
+      "anchor": "maxwell",
+      "claim": "Finite Fourier identities, primary/secondary Gauss, action gauge generator",
+      "hypotheses_or_status": "finite symmetric reciprocal set including0; real periodic gauge parameters; SI free model",
+      "author_analytic_proof": "in chapter",
+      "independent_review": "pending"
+    },
+    {
+      "anchor": "transverse-projector",
+      "claim": "Coulomb second-class projector and explicit inverse",
+      "hypotheses_or_status": "mean-zero inverse only; exact finite matrix proof",
+      "author_analytic_proof": "in chapter",
+      "independent_review": "pending"
+    },
+    {
+      "anchor": "coulomb",
+      "claim": "Test-function projection kernel, independent zero modes, polarization and oscillator decomposition",
+      "hypotheses_or_status": "finite K, all L2 smearing legitimate via finite sums; zero frequency not an oscillator",
+      "author_analytic_proof": "in chapter",
+      "independent_review": "pending"
+    },
+    {
+      "anchor": "group-averaging",
+      "claim": "Trivial normalizable gauge kernel and positive translation-averaging quotient",
+      "hypotheses_or_status": "Schwartz representatives, finite-dimensional noncompact translation group, selected flat physical inner product; Hamiltonian intertwining only absent/external time-only primary multipliers, variable-coefficient counterexample shown",
+      "author_analytic_proof": "in chapter",
+      "independent_review": "pending"
+    },
+    {
+      "anchor": "maxwell-domain",
+      "claim": "Physical Hamiltonian self-adjointness/core/evolution; no full ground vector",
+      "hypotheses_or_status": "real diagonal multiplication on zero momentum times finite-mode boson occupations; explicit Hilbert membership plus energy-square integrability even K={0},M=0",
+      "author_analytic_proof": "in chapter",
+      "independent_review": "pending"
+    },
+    {
+      "anchor": "physical-states",
+      "claim": "Self-adjoint real smeared field observables",
+      "hypotheses_or_status": "finite linear field model; multiplication/constant derivative domains; common Schwartz core",
+      "author_analytic_proof": "in chapter",
+      "independent_review": "pending"
+    }
+  ],
+  "counts": {
+    "sections": 15,
+    "numbered_equations": 43,
+    "theorems": 7,
+    "complete_problems": 7,
+    "quantitative_figures": 3
+  },
+  "prerequisite_interfaces": {
+    "C08": "#momentum,#fourmomentum: negative free action and physical future four-momentum; canonical covector sign explained here",
+    "C13": "#oscillator-ladder,#hermite-completeness,#separable-oscillators read: normalized complete finite tensor oscillator realization",
+    "C14": "#states,#plancherel-theorem,#spectral-evolution: probability postulates, Fourier unitarity, self-adjoint evolution; Stone converse not assumed",
+    "C29": "owner confirmed Fock± #fock-definition, #creators, #ccr-car, #number; frozen draft c90d919f925cdcf98940ecbc4c609cd92249bc4351e4f3a8979ba4b7ff4c7a3e reviews pending; finite transverse positive omega only"
+  },
+  "checks": "code/ch41-results.json; research/ch41-validation.json",
+  "full_corpus_complete": false
+}

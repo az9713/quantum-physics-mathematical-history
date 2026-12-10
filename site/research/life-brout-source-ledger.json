@@ -1,0 +1,128 @@
+{
+  "subject": "Robert Hyman Brout (1928-06-14 to 2011-05-03)",
+  "owner": "history_ch36_luna",
+  "sources": [
+    {
+      "id": "S01",
+      "type": "primary_publication",
+      "title": "Broken Symmetry and the Mass of Gauge Vector Mesons",
+      "authors": [
+        "François Englert",
+        "Robert Brout"
+      ],
+      "publication": "Physical Review Letters 13 (1964), 321-323",
+      "doi": "10.1103/PhysRevLett.13.321",
+      "url": "https://doi.org/10.1103/PhysRevLett.13.321",
+      "local_file": "book/research/life-brout-prl1964.pdf",
+      "sha256": "15AE44333CCF1A56AE83C61247902E153BBC77356DD7F9F4B2520A9EF705C66",
+      "access": "Original p. 321 visibly gives byline in this order; all three original journal-page images visually inspected for title, byline, receipt date and argument.",
+      "supports": [
+        "authorship and contents of joint 1964 paper"
+      ]
+    },
+    {
+      "id": "S02",
+      "type": "first_person_colleague_obituary",
+      "title": "Robert Brout",
+      "author": "François Englert",
+      "publication": "Physics Today 64(8), 2011-08-01",
+      "doi": "10.1063/PT.3.1225",
+      "url": "https://physicstoday.aip.org/obituaries/robert-brout",
+      "access": "Full publisher online text read; retrospective written by collaborator and friend.",
+      "supports": [
+        "birth/death and Cornell/Belgium career",
+        "scientific collaboration and teaching",
+        "obituary's claim that the Columbia PhD was in physics"
+      ]
+    },
+    {
+      "id": "S03",
+      "type": "scholarly_family_and_colleague_memoir",
+      "title": "Robert Hyman Brout, Scientist and Humanist",
+      "authors": [
+        "Dillon Brout",
+        "Serge Massar"
+      ],
+      "publication": "Notes and Records of the Royal Society; published online 2026",
+      "doi": "10.1098/rsnr.2025.0064",
+      "url": "https://royalsocietypublishing.org/rsnr/article-pdf/doi/10.1098/rsnr.2025.0064/6168041/rsnr.2025.0064.pdf",
+      "access": "Publisher-indexed text and page excerpts for pp.1-9 read. Direct PDF GET returned 403; no bypass; page images not visually inspected. Retrospective source.",
+      "supports": [
+        "family background and education",
+        "research history and Brout-Englert relationship",
+        "family life, interests and later career",
+        "article's claim that Columbia doctorate was chemistry"
+      ]
+    },
+    {
+      "id": "S04",
+      "type": "first_person_retrospective_lecture",
+      "title": "The BEH Mechanism and its Scalar Boson",
+      "author": "François Englert",
+      "date": "2013-12-08",
+      "publication": "The Nobel Prizes 2013, printed pp.7-27",
+      "url": "https://www.nobelprize.org/uploads/2018/06/englert-lecture.pdf",
+      "local_file": "book/research/life-englert-nobel-lecture.pdf",
+      "sha256": "1B94A596753497439E2BFE05A2810D6AA94D330F1ADBC91981DDDBF28D5FD846",
+      "access": "Official PDF acquired; opening and selected pages visually inspected. Retrospective by collaborator.",
+      "supports": [
+        "intellectual context of the Brout-Englert work"
+      ]
+    },
+    {
+      "id": "S05",
+      "type": "official_award_record",
+      "title": "The Nobel Prize in Physics 2013",
+      "author": "Nobel Foundation",
+      "date": "2013-10-08",
+      "url": "https://www.nobelprize.org/prizes/physics/2013/press-release/",
+      "access": "Official press release read online.",
+      "supports": [
+        "award roster and rationale"
+      ]
+    },
+    {
+      "id": "S06",
+      "type": "archival_finding_aid",
+      "title": "Archives de Robert Brout",
+      "author": "Université libre de Bruxelles",
+      "url": "https://catalogue.archives.ulb.be/index.php/archives-de-brout-robert",
+      "access": "Catalogue finding aid read; no archival files inspected.",
+      "supports": [
+        "general collection description and surviving record types only"
+      ]
+    },
+    {
+      "id": "S07",
+      "type": "archival_authority_metadata",
+      "title": "Robert Brout",
+      "author": "Université libre de Bruxelles",
+      "url": "https://catalogue.archives.ulb.be/index.php/brout-robert-2",
+      "access": "Authority/career metadata read; not personnel records.",
+      "supports": [
+        "reported ULB title chronology; conflicts with later memoir"
+      ]
+    },
+    {
+      "id": "S08",
+      "type": "licensed_photograph",
+      "title": "Robert Brout.jpg",
+      "original_uploader": "Pnicolet (Commons file page)",
+      "photographer": "not independently identified by consulted Commons page",
+      "url": "https://commons.wikimedia.org/wiki/File:Robert_Brout.jpg",
+      "local_file": "book/research/life-brout-portrait-commons.jpg",
+      "sha256": "BE30AEC67F4BC3E3D18C550451B81206165889AB005022BBCBC4F0CEACD7EC1C",
+      "license": "CC BY-SA 3.0 and GFDL as listed on Commons",
+      "access": "Commons page read, image visually inspected. Page states Brout provided it with permission. Capture date not established.",
+      "supports": [
+        "image and reuse attribution"
+      ]
+    }
+  ],
+  "unresolved_access": [
+    "Direct Royal Society PDF request returned 403; publisher indexed text only, no page image inspection.",
+    "No Columbia transcript inspected; degree field differs between Englert and Brout-Massar accounts.",
+    "ULB archival records are metadata only; no private archive file or course record opened.",
+    "No medical records or private correspondence consulted."
+  ]
+}

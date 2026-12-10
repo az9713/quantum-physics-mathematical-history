@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" aria-labelledby="title desc">
+<title id="title">Planck 1911 continuous absorption and threshold emission model</title>
+<desc id="desc">Dimensionless oscillator energy rises continuously with time. At selected integer thresholds, emission removes the full current energy and returns the oscillator to zero. Other threshold crossings pass without emission.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#f2ba64"/></marker></defs>
+<style>
+text{font-family:system-ui,Segoe UI,sans-serif;fill:#e8edf3}.title{font-size:23px;font-weight:700}.label{font-size:15px;fill:#f2ba64}.tick{font-size:14px;fill:#b0bdcb;text-anchor:end}.axis{stroke:#d0d9e2;stroke-width:2}.threshold{stroke:#71808e;stroke-width:1.2;stroke-dasharray:6 6}.trajectory{fill:none;stroke:#7dd3c7;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}.event{fill:#f2ba64;stroke:#11161c;stroke-width:2}.callout{stroke:#f2ba64;stroke-width:1.5;stroke-dasharray:4 3}.note{font-size:14px;fill:#b0bdcb}
+</style>
+<rect width="900" height="500" rx="14" fill="#11161c"/>
+<text x="55" y="48" class="title">Continuous absorption, threshold emission</text>
+<line x1="100" y1="302" x2="760" y2="302" class="threshold"/><text x="68" y="307" class="tick">1ε</text><line x1="100" y1="214" x2="760" y2="214" class="threshold"/><text x="68" y="219" class="tick">2ε</text><line x1="100" y1="126" x2="760" y2="126" class="threshold"/><text x="68" y="131" class="tick">3ε</text>
+<line x1="100" y1="390" x2="778" y2="390" class="axis" marker-end="url(#arrow)"/>
+<line x1="100" y1="390" x2="100" y2="106" class="axis" marker-end="url(#arrow)"/>
+<path d="M100,390 L210,302 L320,214 M320,390 L430,302 L540,214 M540,390 L650,302 L760,214" class="trajectory"/>
+<circle cx="320" cy="214" r="5" class="event"/><path d="M327,220 L327,382" class="callout" marker-end="url(#arrow)"/><text x="336" y="190" class="label">emission: U → 0</text><circle cx="540" cy="214" r="5" class="event"/><path d="M547,220 L547,382" class="callout" marker-end="url(#arrow)"/><text x="556" y="190" class="label">emission: U → 0</text>
+<text x="760" y="422" class="note" text-anchor="end">time, in units ε / absorption-rate</text>
+<text x="35" y="210" class="note" text-anchor="middle" transform="rotate(-90 35,210)">oscillator energy U</text>
+<text x="120" y="454" class="note">Dashed lines mark nε. At a threshold, emission is possible; the pictured event sequence is illustrative.</text>
+</svg>

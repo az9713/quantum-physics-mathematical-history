@@ -1,0 +1,73 @@
+{
+  "sha256": "3ec74257c5037991ff1baaca46bc06b02fd6fc9302844a0f729578400c54849f",
+  "svg": [
+    {
+      "figure": "dimer",
+      "curve": "exact",
+      "points": 401,
+      "error": 1.9104081649956584e-09
+    },
+    {
+      "figure": "dimer",
+      "curve": "quadratic",
+      "points": 401,
+      "error": 1.9141856988369454e-09
+    },
+    {
+      "figure": "dimer",
+      "curve": "charge",
+      "points": 401,
+      "error": 1.9027745906674554e-09
+    },
+    {
+      "figure": "magnon",
+      "curve": "exact",
+      "points": 513,
+      "error": 1.4246412161078581e-08
+    },
+    {
+      "figure": "magnon",
+      "curve": "quadratic",
+      "points": 513,
+      "error": 2.3230390056028227e-08
+    },
+    {
+      "figure": "magnon",
+      "curve": "ring markers",
+      "points": 16,
+      "error": 9.787805677063943e-09
+    }
+  ],
+  "browser": [
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "math": 1023,
+      "errors": [],
+      "failed": 0,
+      "solutions": {
+        "count": 7,
+        "expanded": true,
+        "restored": true
+      }
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "math": 1023,
+      "errors": [],
+      "failed": 0,
+      "figure_scroll": {
+        "figure": 680,
+        "client": 354,
+        "anchor": 0,
+        "anchorClient": 0
+      },
+      "solutions": {
+        "count": 7,
+        "expanded": true,
+        "restored": true
+      }
+    }
+  ]
+}

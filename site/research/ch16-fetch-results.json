@@ -1,0 +1,53 @@
+[
+  {
+    "id": "born1926b-original",
+    "url": "https://kirkmcd.princeton.edu/examples/QM/born_zp_38_803_26.pdf",
+    "error": "HTTP Error 401: Unauthorized"
+  },
+  {
+    "id": "born1926b-springer",
+    "url": "https://link.springer.com/content/pdf/10.1007/BF01397184.pdf",
+    "final_url": "https://link.springer.com/content/pdf/10.1007/BF01397184.pdf",
+    "type": "text/html; charset=utf-8",
+    "path": "research\\ch16-sources\\born1926b-springer.html",
+    "bytes": 3038,
+    "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea"
+  },
+  {
+    "id": "born1954-lecture",
+    "url": "https://www.nobelprize.org/uploads/2018/06/born-lecture.pdf",
+    "final_url": "https://www.nobelprize.org/uploads/2018/06/born-lecture.pdf",
+    "type": "application/pdf",
+    "path": "research\\ch16-sources\\born1954-lecture.pdf",
+    "bytes": 220402,
+    "sha256": "b9dad46ccc992f0dd9e13de0ce322fe28f071e4fe497c61cd7ec34c1d8848842",
+    "pages": 12
+  },
+  {
+    "id": "born-bibliography",
+    "url": "https://netlib.org/bibnet/authors/b/born-max.bib",
+    "final_url": "https://netlib.org/bibnet/authors/b/born-max.bib",
+    "type": null,
+    "path": "research\\ch16-sources\\born-bibliography.bib",
+    "bytes": 1099307,
+    "sha256": "5f50f77948491c6b27853f95c4073ae402927ae31b1f77d02ac0866f82095c1e"
+  },
+  {
+    "id": "born-gdz-mets",
+    "url": "https://gdz.sub.uni-goettingen.de/mets/PPN252457811_1926.xml",
+    "final_url": "https://gdz.sub.uni-goettingen.de/mets/PPN252457811_1926.mets.xml",
+    "type": "application/xml",
+    "path": "research\\ch16-sources\\born-gdz-mets.xml",
+    "bytes": 474332,
+    "sha256": "d7110e6f5b036ee102f09020d042f2238893daaa2f8ae1d4178b59181e9aeb8d"
+  },
+  {
+    "id": "born-life",
+    "url": "https://www.deutsche-biographie.de/dbo016338.html",
+    "final_url": "https://www.deutsche-biographie.de/dbo016338.html",
+    "type": "text/html;charset=UTF-8",
+    "path": "research\\ch16-sources\\born-life.html",
+    "bytes": 139697,
+    "sha256": "c04240773008610ab414bfe4ca68035ccf0a6c5bf3aa9cc00b32a990807a8a38"
+  }
+]

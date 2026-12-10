@@ -1,0 +1,237 @@
+{
+  "chapter": "C15",
+  "author_status": "All original-review repairs implemented; author analytic/numerical/browser checks passed; revised independent recheck requested, acceptance ON HOLD",
+  "dependencies": [
+    {
+      "file": "chapters/ch14.html",
+      "anchors": [
+        "plancherel-theorem",
+        "differential-realization",
+        "borel-calculus"
+      ],
+      "use": "C14 multidimensional Fourier unitarity and Borel resolvent calculus; the required 3D weak-derivative H2/free-core bridge now proved locally at free-three-dimensional",
+      "source_state": "C14 author-frozen; independent review status controlled by root",
+      "local_bridge": "free-three-dimensional"
+    },
+    {
+      "file": "chapters/ch13.html",
+      "anchors": [
+        "driving"
+      ],
+      "use": "Why dipole amplitudes enter first-order prescribed-field transitions"
+    },
+    {
+      "file": "chapters/ch12.html",
+      "anchors": [
+        "angular-momentum"
+      ],
+      "use": "Historical/angular background only; all required vector factors reproved locally"
+    }
+  ],
+  "results": [
+    {
+      "id": "C15.P1",
+      "anchor": "two-body",
+      "type": "exact model theorem",
+      "claim": "Center and relative kinetic separation, reduced mass",
+      "proof": "Chain rule and unit-Jacobian linear map",
+      "equations": "15.1"
+    },
+    {
+      "id": "C15.L1",
+      "anchor": "hardy",
+      "type": "proved analytic lemma",
+      "claim": "Hardy inequality and arbitrarily small Coulomb relative operator bound",
+      "proof": "Divergence integration and Fourier Cauchy–Schwarz",
+      "equations": "15.2"
+    },
+    {
+      "id": "C15.T1",
+      "anchor": "coulomb-selfadjoint",
+      "type": "proved analytic theorem",
+      "claim": "Coulomb H selfadjoint on H2 with full-space smooth core",
+      "proof": "Graph equivalence, nonreal onto Neumann series and adjoint-domain test",
+      "equations": "15.3"
+    },
+    {
+      "id": "C15.T2",
+      "anchor": "spherical-harmonics",
+      "type": "proved angular theorem",
+      "claim": "Integer spherical harmonics, normalization, ladder and completeness",
+      "proof": "Rodrigues, endpoint integrations, harmonic polynomial decomposition, exponential approximate identity; corrected rotation covariance/maximal domains and explicit D(Lz) counterexample at angular-domains; reducing individual angular projections at angular-reducing",
+      "equations": "15.4–15.8"
+    },
+    {
+      "id": "C15.P2",
+      "anchor": "rotor-spectrum",
+      "type": "exact constrained model theorem",
+      "claim": "Complete sphere rotor spectrum and separate circle rotor",
+      "proof": "Angular coefficient adjoint test and Fourier periodic domain",
+      "equations": "15.9"
+    },
+    {
+      "id": "C15.L2",
+      "anchor": "radial-endpoints",
+      "type": "proved endpoint lemma",
+      "claim": "Regular cusp branch and exponential negative-eigenstate tail",
+      "proof": "Explicit factorial Frobenius majorant; exact cutoff Agmon identity without division by cutoff; Fatou plus direct weighted derivative bound",
+      "equations": "15.10–15.13"
+    },
+    {
+      "id": "C15.T3",
+      "anchor": "bound-spectrum",
+      "type": "exact Coulomb theorem",
+      "claim": "All negative eigenspaces have principal integer n, energy -Escale/(2n2), dimension n2",
+      "proof": "Radial factorization and polynomial existence, separate angular completeness",
+      "equations": "15.14–15.17"
+    },
+    {
+      "id": "C15.L3",
+      "anchor": "negative-discreteness",
+      "type": "proved spectral lemma",
+      "claim": "No negative continuous spectral sector",
+      "proof": "Compact singular-potential resolvent product and elementary closed-range alternative",
+      "equations": "unnumbered local proof"
+    },
+    {
+      "id": "C15.P3",
+      "anchor": "normalized-hydrogen",
+      "type": "proved normalization",
+      "claim": "Normalized hydrogen waves",
+      "proof": "Laguerre Rodrigues integrations and three-term moments",
+      "equations": "15.18–15.23"
+    },
+    {
+      "id": "C15.O1",
+      "anchor": "original-laplace",
+      "type": "original-method reconstruction plus modern proof",
+      "claim": "Laplace contour first-order equation, residue waves, nonzero growing coefficient unless terminating",
+      "proof": "Contour integration by parts and gamma/beta endpoint argument",
+      "equations": "15.24–15.26 and following unnumbered proof",
+      "scope_limit": "Noninteger Hankel asymptotics explicitly reported as original steps with unproved cuts/nonvanishing gap; complete separate Kummer beta/derivative/back-integration proof supplies necessity"
+    },
+    {
+      "id": "C15.L4",
+      "anchor": "ordered-identities",
+      "type": "exact local differential identities",
+      "claim": "All ordered Runge–Lenz commutators, scalar orthogonality and square including hbar2",
+      "proof": "Explicit component contractions, product table and singular derivative calculation",
+      "equations": "15.27–15.33"
+    },
+    {
+      "id": "C15.L5",
+      "anchor": "bound-invariance",
+      "type": "proved domain transfer",
+      "claim": "Runge–Lenz preserves finite negative eigenspaces",
+      "proof": "Explicit B_i(H_ell F) product formula; cusp cancels n_iH_ell constant; convergent polynomial/radial series and vanishing weak-derivative sphere flux",
+      "scope_limit": "No global closure selfadjointness or strong commutation theorem asserted"
+    },
+    {
+      "id": "C15.P4",
+      "anchor": "pauli-spectrum",
+      "type": "proved finite algebra theorem",
+      "claim": "Equal commuting angular triples fix energy relation",
+      "proof": "Finite highest-weight ladders and tensor multiplicity",
+      "equations": "15.34–15.36",
+      "additional_original_proof": "pauli-original-recurrence supplies original adjacent-angular matrix recurrence and termination"
+    },
+    {
+      "id": "C15.P5",
+      "anchor": "vector-reduction",
+      "type": "proved finite vector theorem",
+      "claim": "Full j-to-j,j±1 selection and all projection factors",
+      "proof": "Multiplicity-one tensor decomposition; double-commutator Jacobi recurrence; all three branch solutions; both circular commutators; leading-power/Hermitian Legendre coefficients",
+      "equations": "15.37–15.40"
+    },
+    {
+      "id": "C15.P6",
+      "anchor": "parabolic-basis",
+      "type": "exact bound-state basis theorem",
+      "claim": "Normalized parabolic waves and diagonal projected z",
+      "proof": "Metric, separation, moments, orthogonality and dimension",
+      "equations": "15.41–15.45"
+    },
+    {
+      "id": "C15.P7",
+      "anchor": "bounded-degenerate",
+      "type": "controlled approximation theorem",
+      "claim": "Bounded degenerate perturbation with finite effective matrix and norm remainder",
+      "proof": "Finite positive gap; complement Neumann inverse; Schur equation; spectral projection sign/rank; proved Hermitian min-max; monotone ordered roots and explicit endpoints/multiplicity",
+      "equations": "15.46–15.48",
+      "scope_limit": "Uniform-field formula is first-coefficient limit; no full all-space Stark isolated-bound-level theorem"
+    },
+    {
+      "id": "C15.P8",
+      "anchor": "pauli-replacement",
+      "type": "exact compressed identity and formal first-order physical model",
+      "claim": "Projected coordinate equals 3A/(4E); crossed linear fields diagonalize in two angular triples",
+      "proof": "Equal-energy momentum, dilation commutator and separate finite rotations",
+      "equations": "15.49–15.50"
+    },
+    {
+      "id": "C15.P9",
+      "anchor": "complete-dipole-formula",
+      "type": "exact leading dipole calculation",
+      "claim": "Every component as finite factorial sum, first four source tables, general Lyman/Balmer totals",
+      "proof": "Azimuthal integration, Jacobian, finite monomial integration, trace and Laplace moments; explicit F0/Dk recurrence, all substituted moment factors and normalization products for arbitrary n",
+      "equations": "15.51–15.59",
+      "scope_limit": "Dipole strength is distinct from sample population, measured intensity, spontaneous rate and finite-field wave correction"
+    }
+  ],
+  "notation": [
+    {
+      "symbol": "mu",
+      "meaning": "Reduced relative mass, except crossed fixed-nucleus field section explicitly mu=me",
+      "units": "kg"
+    },
+    {
+      "symbol": "kappa",
+      "meaning": "Ze2/(4pi epsilon0), attractive Coulomb coupling",
+      "units": "J m"
+    },
+    {
+      "symbol": "a",
+      "meaning": "hbar2/(mu kappa), Coulomb length",
+      "units": "m"
+    },
+    {
+      "symbol": "Escale",
+      "meaning": "mu kappa2/hbar2",
+      "units": "J"
+    },
+    {
+      "symbol": "n,ell,m",
+      "meaning": "Principal, orbital and axial labels in spherical basis",
+      "domain": "n>=1;0<=ell<n;-ell<=m<=ell"
+    },
+    {
+      "symbol": "A,B,M,Jplus,Jminus",
+      "meaning": "Ordered eccentricity vector; its momentum/angular numerator; energy-rescaled vector; commuting angular triples",
+      "units": "A:Jm; B:kg Jm; M and J:action"
+    },
+    {
+      "symbol": "i,j,m,s",
+      "meaning": "Parabolic nonnegative radial integers, signed axial integer, absolute axial integer",
+      "domain": "i,j>=0;s=abs(m);n=i+j+s+1"
+    },
+    {
+      "symbol": "g",
+      "meaning": "Internal electric potential gradient, eF for neutral H or fixed nucleus",
+      "units": "J/m"
+    },
+    {
+      "symbol": "Dq,Sq",
+      "meaning": "Spherical position amplitude and its squared magnitude",
+      "units": "m,m2"
+    }
+  ],
+  "author_checks": {
+    "exact_code": "code/ch15_compute.py",
+    "distinct_method_checks": "code/ch15_math_checks.py",
+    "figures": "code/ch15_figures.py",
+    "layout": "code/ch15_check.py",
+    "repairs": "code/ch15_repair_checks.py:270exact finite vector commutators and symbolic general-n moment factors"
+  },
+  "independent_reviews": "Original reviews requested revisions; separate revised-hash review by review_ch15_recheck in progress. No independent acceptance claimed by author.",
+  "manuscript_sha256": "c335dfa5543f7f0560b3a1de449b0f28daf5e3462881ff2240936e9cdc472e52"
+}

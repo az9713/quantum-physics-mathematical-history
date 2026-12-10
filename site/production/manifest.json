@@ -1,0 +1,2829 @@
+{
+  "objective": "Complete the quantum-physics textbook at or above the accepted C01 standard, including all core scientists and quantum-relevant contributions.",
+  "author_acceptance": {
+    "C01": "accepted by user 2026-12-08"
+  },
+  "chapters": [
+    {
+      "id": "C01",
+      "title": "Planck: an equation before a quantum theory",
+      "manuscript": "accepted_baseline",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "pass",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "54e9f3b6557b4b604513834bd66b1ca47c3e805db9c58fbfdc5b3f7955ea672e",
+      "current_version_binding": {
+        "chapter": "C01",
+        "html_sha256": "54e9f3b6557b4b604513834bd66b1ca47c3e805db9c58fbfdc5b3f7955ea672e",
+        "review_version_binding": {
+          "raw_sha256": "54e9f3b6557b4b604513834bd66b1ca47c3e805db9c58fbfdc5b3f7955ea672e",
+          "review_hash_candidates": [
+            "54e9f3b6557b4b604513834bd66b1ca47c3e805db9c58fbfdc5b3f7955ea672e",
+            "bbe0ff30df3516621229280b796a8295467be1eecf1695e8e664159dff502469"
+          ],
+          "navigation_stripped_sha256": "bbe0ff30df3516621229280b796a8295467be1eecf1695e8e664159dff502469",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch01-terra-current-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/early-main-current-bindings-luna.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C02",
+      "title": "Einstein's light quantum: entropy, emission and the photoelectric effect",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "author_checks_pass_parent_recheck_pending",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "91815f03ce0f8c98ec39355371feae3cb316332c6aa2f0911613e41601ea7511",
+      "current_version_binding": {
+        "chapter": "C02",
+        "html_sha256": "91815f03ce0f8c98ec39355371feae3cb316332c6aa2f0911613e41601ea7511",
+        "review_version_binding": {
+          "raw_sha256": "91815f03ce0f8c98ec39355371feae3cb316332c6aa2f0911613e41601ea7511",
+          "review_hash_candidates": [
+            "91815f03ce0f8c98ec39355371feae3cb316332c6aa2f0911613e41601ea7511",
+            "851bcf868ec062e11751e5fba7c8ee6acb106b1f61cf8fbd105c4e4deb861eea"
+          ],
+          "navigation_stripped_sha256": "851bcf868ec062e11751e5fba7c8ee6acb106b1f61cf8fbd105c4e4deb861eea",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch02-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/early-main-current-bindings-luna.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C03",
+      "title": "Atoms made countable: Brownian motion and quantum specific heats",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "author_checks_pass_parent_recheck_pending",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "documentary_image_review": "bounded_pass",
+      "html_sha256_at_integration": "5b629b7d55bbadd81de5ae4c18e32a6becfd599692cf4f4c13d18e23d4e54d26",
+      "current_version_binding": {
+        "chapter": "C03",
+        "html_sha256": "5b629b7d55bbadd81de5ae4c18e32a6becfd599692cf4f4c13d18e23d4e54d26",
+        "review_version_binding": {
+          "raw_sha256": "5b629b7d55bbadd81de5ae4c18e32a6becfd599692cf4f4c13d18e23d4e54d26",
+          "review_hash_candidates": [
+            "5b629b7d55bbadd81de5ae4c18e32a6becfd599692cf4f4c13d18e23d4e54d26",
+            "9794f9e2aa8936600f08378dadd17dc130c99fe89abdcdf6e2d2b17fa266f706"
+          ],
+          "navigation_stripped_sha256": "9794f9e2aa8936600f08378dadd17dc130c99fe89abdcdf6e2d2b17fa266f706",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch03-terra-current-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/early-main-current-bindings-luna.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C04",
+      "title": "Radiation as a kinetic process: Einstein's A and B coefficients",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "author_checks_pass_parent_recheck_pending",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "a306062959487f84b9c6daad5f386c70f36ecd2d7c8c6550d9c0b5d67e6a2991",
+      "current_version_binding": {
+        "chapter": "C04",
+        "html_sha256": "a306062959487f84b9c6daad5f386c70f36ecd2d7c8c6550d9c0b5d67e6a2991",
+        "review_version_binding": {
+          "raw_sha256": "a306062959487f84b9c6daad5f386c70f36ecd2d7c8c6550d9c0b5d67e6a2991",
+          "review_hash_candidates": [
+            "a306062959487f84b9c6daad5f386c70f36ecd2d7c8c6550d9c0b5d67e6a2991",
+            "baf5164c0f5ccaf7a03be3a29abdbc07acd8ab4e89b3f617e0f8285f47a2755f"
+          ],
+          "navigation_stripped_sha256": "baf5164c0f5ccaf7a03be3a29abdbc07acd8ab4e89b3f617e0f8285f47a2755f",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch04-terra-current-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/early-main-current-bindings-luna.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C05",
+      "title": "Rutherford: transformations, scattering and the nuclear atom",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "desktop_mobile_mathjax_links_print_pass",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "29509a59402638fb47db3e1ecc1dfb8017f1bb9041d15d5d04006af3d515979f",
+      "current_version_binding": {
+        "chapter": "C05",
+        "html_sha256": "29509a59402638fb47db3e1ecc1dfb8017f1bb9041d15d5d04006af3d515979f",
+        "review_version_binding": {
+          "raw_sha256": "29509a59402638fb47db3e1ecc1dfb8017f1bb9041d15d5d04006af3d515979f",
+          "review_hash_candidates": [
+            "29509a59402638fb47db3e1ecc1dfb8017f1bb9041d15d5d04006af3d515979f",
+            "f62d47c88cf2435e0a74e46ff6d9f29341f86b8765e0c33ddc806d87b5f7e3ac"
+          ],
+          "navigation_stripped_sha256": "f62d47c88cf2435e0a74e46ff6d9f29341f86b8765e0c33ddc806d87b5f7e3ac",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch05-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/early-main-current-bindings-luna.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C06",
+      "title": "Bohr's atom: a successful model with incompatible premises",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "desktop_mobile_mathjax_links_print_pass",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "a044204b2f1b92534c45fa0833924819c790b241fa6634caf17e3065ea6fcf64",
+      "current_version_binding": {
+        "chapter": "C06",
+        "html_sha256": "a044204b2f1b92534c45fa0833924819c790b241fa6634caf17e3065ea6fcf64",
+        "review_version_binding": {
+          "raw_sha256": "a044204b2f1b92534c45fa0833924819c790b241fa6634caf17e3065ea6fcf64",
+          "review_hash_candidates": [
+            "a044204b2f1b92534c45fa0833924819c790b241fa6634caf17e3065ea6fcf64",
+            "5ebc51bc85163be1a5e63edf7b8567283c8db7b895129290df66434e0d046232"
+          ],
+          "navigation_stripped_sha256": "5ebc51bc85163be1a5e63edf7b8567283c8db7b895129290df66434e0d046232",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch06-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/early-main-current-bindings-luna.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C07",
+      "title": "Correspondence, action variables and the breakdown of the old quantum theory",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "desktop_mobile_mathjax_pass",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "288b79b3c5048fc600bd1a443a78002fb45b00fece645d5389d36d2234ac33de",
+      "current_version_binding": {
+        "chapter": "C07",
+        "html_sha256": "288b79b3c5048fc600bd1a443a78002fb45b00fece645d5389d36d2234ac33de",
+        "review_version_binding": {
+          "raw_sha256": "288b79b3c5048fc600bd1a443a78002fb45b00fece645d5389d36d2234ac33de",
+          "review_hash_candidates": [
+            "288b79b3c5048fc600bd1a443a78002fb45b00fece645d5389d36d2234ac33de",
+            "6644a6f21351052f90fbda0f89e04a0fc61164d02287447defe63f55cf17d06c"
+          ],
+          "navigation_stripped_sha256": "6644a6f21351052f90fbda0f89e04a0fc61164d02287447defe63f55cf17d06c",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch07-luna-current-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/early-main-current-bindings-luna.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C08",
+      "title": "Relativity for quantum physics: Einstein and Minkowski",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "author_checks_pass_parent_recheck_pending",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "387ccf5d0b87f6f2e5f129621019cf87f7ecc99f535be3ac944a2de91bf279ad",
+      "current_version_binding": {
+        "chapter": "C08",
+        "html_sha256": "387ccf5d0b87f6f2e5f129621019cf87f7ecc99f535be3ac944a2de91bf279ad",
+        "review_version_binding": {
+          "raw_sha256": "387ccf5d0b87f6f2e5f129621019cf87f7ecc99f535be3ac944a2de91bf279ad",
+          "review_hash_candidates": [
+            "387ccf5d0b87f6f2e5f129621019cf87f7ecc99f535be3ac944a2de91bf279ad",
+            "e24f9cb0662b5efd81fd4a8a6d60a1048993764381b9d9accaac0f9e3e2dcaa0"
+          ],
+          "navigation_stripped_sha256": "e24f9cb0662b5efd81fd4a8a6d60a1048993764381b9d9accaac0f9e3e2dcaa0",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch08-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/early-main-current-bindings-luna.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C09",
+      "title": "De Broglie: phase harmony and the wave nature of matter",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "author_desktop_mobile_mathjax_links_print_pass",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "5f2b3b8e8cc1f001eb5f0b24f5f4885a762661929aa2af4db58a3c58bb39b5c9",
+      "current_version_binding": {
+        "chapter": "C09",
+        "html_sha256": "5f2b3b8e8cc1f001eb5f0b24f5f4885a762661929aa2af4db58a3c58bb39b5c9",
+        "review_version_binding": {
+          "raw_sha256": "5f2b3b8e8cc1f001eb5f0b24f5f4885a762661929aa2af4db58a3c58bb39b5c9",
+          "review_hash_candidates": [
+            "5f2b3b8e8cc1f001eb5f0b24f5f4885a762661929aa2af4db58a3c58bb39b5c9",
+            "452b21e0dcaa4e214e241721d8102795bc70ba31afb105d60159ac9524685be1"
+          ],
+          "navigation_stripped_sha256": "452b21e0dcaa4e214e241721d8102795bc70ba31afb105d60159ac9524685be1",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch09-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch09-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C10",
+      "title": "Bose and Einstein: counting indistinguishable excitations",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "desktop_mobile_mathjax_links_print_pass",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "c5b9263e195c0f3cd29cbf08ed7538d8c9d469270f6cd6a01852a46f96ce5bbe",
+      "current_version_binding": {
+        "chapter": "C10",
+        "html_sha256": "c5b9263e195c0f3cd29cbf08ed7538d8c9d469270f6cd6a01852a46f96ce5bbe",
+        "review_version_binding": {
+          "raw_sha256": "c5b9263e195c0f3cd29cbf08ed7538d8c9d469270f6cd6a01852a46f96ce5bbe",
+          "review_hash_candidates": [
+            "c5b9263e195c0f3cd29cbf08ed7538d8c9d469270f6cd6a01852a46f96ce5bbe",
+            "3b9cd53a02f305b83afdcb7b65f3fa95ead730b23c31847895a161ec8615d751"
+          ],
+          "navigation_stripped_sha256": "3b9cd53a02f305b83afdcb7b65f3fa95ead730b23c31847895a161ec8615d751",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch10-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch10-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C11",
+      "title": "Heisenberg's transition arrays: rebuilding mechanics from spectra",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "desktop_mobile_mathjax_links_print_pass",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "f76e95219b63774595d9b5d26c1b024a16bd457824778f51fd1e35aa2728fbba",
+      "current_version_binding": {
+        "chapter": "C11",
+        "html_sha256": "f76e95219b63774595d9b5d26c1b024a16bd457824778f51fd1e35aa2728fbba",
+        "review_version_binding": {
+          "raw_sha256": "f76e95219b63774595d9b5d26c1b024a16bd457824778f51fd1e35aa2728fbba",
+          "review_hash_candidates": [
+            "f76e95219b63774595d9b5d26c1b024a16bd457824778f51fd1e35aa2728fbba",
+            "65d220c8f131ea00fca8a160ffdd3065d02c80fb5f0186eca5b6cb3b9d710379"
+          ],
+          "navigation_stripped_sha256": "65d220c8f131ea00fca8a160ffdd3065d02c80fb5f0186eca5b6cb3b9d710379",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch11-luna-current-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/early-main-current-bindings-luna.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C12",
+      "title": "Born and Jordan: canonical quantum mechanics becomes an algebra",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "8e00421e01acbec578f6de5c9892deb7f297f887c5d8bfcafec4203ca710579b",
+      "current_version_binding": {
+        "chapter": "C12",
+        "html_sha256": "8e00421e01acbec578f6de5c9892deb7f297f887c5d8bfcafec4203ca710579b",
+        "review_version_binding": {
+          "raw_sha256": "8e00421e01acbec578f6de5c9892deb7f297f887c5d8bfcafec4203ca710579b",
+          "review_hash_candidates": [
+            "8e00421e01acbec578f6de5c9892deb7f297f887c5d8bfcafec4203ca710579b",
+            "987f88f8fe6eaf07cd7a30b7e875f5f9977b59254dd7bb699a7f848569edc05f"
+          ],
+          "navigation_stripped_sha256": "987f88f8fe6eaf07cd7a30b7e875f5f9977b59254dd7bb699a7f848569edc05f",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch12-luna-current-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/early-main-current-bindings-luna.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C13",
+      "title": "Schrödinger's wave equation: a variational route to spectra",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "desktop_mobile_mathjax_links_print_pass_before_local_prose_repair; final_recheck_pending",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "adcd53f6215bcc80571cb1bbe3881213f8798f1377e39f29b35959d20f3016f8",
+      "current_version_binding": {
+        "chapter": "C13",
+        "html_sha256": "adcd53f6215bcc80571cb1bbe3881213f8798f1377e39f29b35959d20f3016f8",
+        "review_version_binding": {
+          "raw_sha256": "adcd53f6215bcc80571cb1bbe3881213f8798f1377e39f29b35959d20f3016f8",
+          "review_hash_candidates": [
+            "adcd53f6215bcc80571cb1bbe3881213f8798f1377e39f29b35959d20f3016f8",
+            "41684ff02d696e4c1da5c4d7a9bc1ce01f41bb69620cc415b8a46b4f02f0fa17"
+          ],
+          "navigation_stripped_sha256": "41684ff02d696e4c1da5c4d7a9bc1ce01f41bb69620cc415b8a46b4f02f0fa17",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch13-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/early-main-current-bindings-luna.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C14",
+      "title": "States, observables and spectra: the mathematical bridge",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "author_checks_pass_parent_integration_pending",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "9d96ef4c83fc0bdd734771ad5edfe539bee7bc31a321616730b977f27f981535",
+      "current_version_binding": {
+        "chapter": "C14",
+        "html_sha256": "9d96ef4c83fc0bdd734771ad5edfe539bee7bc31a321616730b977f27f981535",
+        "review_version_binding": {
+          "raw_sha256": "9d96ef4c83fc0bdd734771ad5edfe539bee7bc31a321616730b977f27f981535",
+          "review_hash_candidates": [
+            "9d96ef4c83fc0bdd734771ad5edfe539bee7bc31a321616730b977f27f981535",
+            "0d8e0d44187be9f90a0f351a5293059a897565149642efd83d911ab7887b6a45"
+          ],
+          "navigation_stripped_sha256": "0d8e0d44187be9f90a0f351a5293059a897565149642efd83d911ab7887b6a45",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch14-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch14-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C15",
+      "title": "Hydrogen beyond Bohr: Schrödinger and Pauli",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "author_checks_pass_parent_integration_pending",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "e2cf9b03fc1a23c85c4ad5bffd221d7326a6a300867c6acdd43e8a5d3bd4749f",
+      "current_version_binding": {
+        "chapter": "C15",
+        "html_sha256": "e2cf9b03fc1a23c85c4ad5bffd221d7326a6a300867c6acdd43e8a5d3bd4749f",
+        "review_version_binding": {
+          "raw_sha256": "e2cf9b03fc1a23c85c4ad5bffd221d7326a6a300867c6acdd43e8a5d3bd4749f",
+          "review_hash_candidates": [
+            "e2cf9b03fc1a23c85c4ad5bffd221d7326a6a300867c6acdd43e8a5d3bd4749f",
+            "c335dfa5543f7f0560b3a1de449b0f28daf5e3462881ff2240936e9cdc472e52"
+          ],
+          "navigation_stripped_sha256": "c335dfa5543f7f0560b3a1de449b0f28daf5e3462881ff2240936e9cdc472e52",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch15-recheck.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch15-recheck.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C16",
+      "title": "Born's scattering theory and the meaning of an amplitude",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "4d17b531e583d06c5a6b25a0f969e4d50363bce2fe06c4e78b0c5209396d5a4e",
+      "current_version_binding": {
+        "chapter": "C16",
+        "html_sha256": "4d17b531e583d06c5a6b25a0f969e4d50363bce2fe06c4e78b0c5209396d5a4e",
+        "review_version_binding": {
+          "raw_sha256": "4d17b531e583d06c5a6b25a0f969e4d50363bce2fe06c4e78b0c5209396d5a4e",
+          "review_hash_candidates": [
+            "4d17b531e583d06c5a6b25a0f969e4d50363bce2fe06c4e78b0c5209396d5a4e",
+            "155a803a5e9e87ed9bcc8048977e5a29a371be913a3c47f906e209055bca3cbd"
+          ],
+          "navigation_stripped_sha256": "155a803a5e9e87ed9bcc8048977e5a29a371be913a3c47f906e209055bca3cbd",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch16-terra-current-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch16-history-review-claim-map.md",
+          "reviews/ch16-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C17",
+      "title": "Dirac and Jordan: transformation theory and quantum representations",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "186284264f1ddb060ce1b61b6864922d23df3466cf50da5dee2aec9987df7681",
+      "current_version_binding": {
+        "chapter": "C17",
+        "html_sha256": "186284264f1ddb060ce1b61b6864922d23df3466cf50da5dee2aec9987df7681",
+        "review_version_binding": {
+          "raw_sha256": "186284264f1ddb060ce1b61b6864922d23df3466cf50da5dee2aec9987df7681",
+          "review_hash_candidates": [
+            "186284264f1ddb060ce1b61b6864922d23df3466cf50da5dee2aec9987df7681",
+            "4004debaac5ab4d32223952495082d0afc290cfd11f748c2f8309a498381ad42"
+          ],
+          "navigation_stripped_sha256": "4004debaac5ab4d32223952495082d0afc290cfd11f748c2f8309a498381ad42",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch17-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch17-history-review-claim-map.md",
+          "reviews/ch17-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C18",
+      "title": "Heisenberg's uncertainty: theorem, measurement and interpretation",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "2282aef072e31726f16d2c2d1d1e7c01a1b5ad951fd6358ff67915b43465eeb2",
+      "current_version_binding": {
+        "chapter": "C18",
+        "html_sha256": "2282aef072e31726f16d2c2d1d1e7c01a1b5ad951fd6358ff67915b43465eeb2",
+        "review_version_binding": {
+          "raw_sha256": "2282aef072e31726f16d2c2d1d1e7c01a1b5ad951fd6358ff67915b43465eeb2",
+          "review_hash_candidates": [
+            "2282aef072e31726f16d2c2d1d1e7c01a1b5ad951fd6358ff67915b43465eeb2",
+            "e3415d3cdbf21ecd5534ab000d4d6cc00c7dcd97a5026573441f61ad63a54c0c"
+          ],
+          "navigation_stripped_sha256": "e3415d3cdbf21ecd5534ab000d4d6cc00c7dcd97a5026573441f61ad63a54c0c",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch18-terra-current-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch18-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C19",
+      "title": "Pauli's two-valuedness, electron spin and exclusion",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "7ab912b9325d1d911035776c17112e918242314b4a67e1c94e4e84268d8abe78",
+      "current_version_binding": {
+        "chapter": "C19",
+        "html_sha256": "7ab912b9325d1d911035776c17112e918242314b4a67e1c94e4e84268d8abe78",
+        "review_version_binding": {
+          "raw_sha256": "7ab912b9325d1d911035776c17112e918242314b4a67e1c94e4e84268d8abe78",
+          "review_hash_candidates": [
+            "7ab912b9325d1d911035776c17112e918242314b4a67e1c94e4e84268d8abe78",
+            "01f295eecd1a1020b786df7a1a715463866972a5390cb8f930537dbf149f263b"
+          ],
+          "navigation_stripped_sha256": "01f295eecd1a1020b786df7a1a715463866972a5390cb8f930537dbf149f263b",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch19-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch19-history-review-claim-map.md",
+          "reviews/ch19-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C20",
+      "title": "Dirac's electron: relativistic quantum mechanics and its limits",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "22d30050c8f79b2d0a3631aab94d675740da52397b9ecebfe4b66371bb1c6653",
+      "current_version_binding": {
+        "chapter": "C20",
+        "html_sha256": "22d30050c8f79b2d0a3631aab94d675740da52397b9ecebfe4b66371bb1c6653",
+        "review_version_binding": {
+          "raw_sha256": "22d30050c8f79b2d0a3631aab94d675740da52397b9ecebfe4b66371bb1c6653",
+          "review_hash_candidates": [
+            "22d30050c8f79b2d0a3631aab94d675740da52397b9ecebfe4b66371bb1c6653",
+            "328c804a71da6805de3ad330973781e41d8e57c18334e1e035162a384cdf6a22"
+          ],
+          "navigation_stripped_sha256": "328c804a71da6805de3ad330973781e41d8e57c18334e1e035162a384cdf6a22",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch20-mathematics.md",
+          "reviews/ch20-terra-current-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch20-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C21",
+      "title": "Carl Anderson: positrons, muons and the inference from a track",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "34e6ad60913bcbc2c64ce562451503d3fdfbd8e8025e251c5c02abbb46c70060",
+      "current_version_binding": {
+        "chapter": "C21",
+        "html_sha256": "34e6ad60913bcbc2c64ce562451503d3fdfbd8e8025e251c5c02abbb46c70060",
+        "review_version_binding": {
+          "raw_sha256": "34e6ad60913bcbc2c64ce562451503d3fdfbd8e8025e251c5c02abbb46c70060",
+          "review_hash_candidates": [
+            "34e6ad60913bcbc2c64ce562451503d3fdfbd8e8025e251c5c02abbb46c70060",
+            "eda39711a0e69163f694856f0a2ecdd5d31cef49b13e475dbd0da913fb4463bf"
+          ],
+          "navigation_stripped_sha256": "eda39711a0e69163f694856f0a2ecdd5d31cef49b13e475dbd0da913fb4463bf",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch21-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch21-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C22",
+      "title": "Fermi and Dirac: statistics of indistinguishable fermions",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "root_rerun_1440_390_mathjax_links_print_pass_727_expressions",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "75da2d31cdc52c1159880fa4495061ba95d52ccde1dfffb834bbc98c2eb310a5",
+      "current_version_binding": {
+        "chapter": "C22",
+        "html_sha256": "75da2d31cdc52c1159880fa4495061ba95d52ccde1dfffb834bbc98c2eb310a5",
+        "review_version_binding": {
+          "raw_sha256": "75da2d31cdc52c1159880fa4495061ba95d52ccde1dfffb834bbc98c2eb310a5",
+          "review_hash_candidates": [
+            "75da2d31cdc52c1159880fa4495061ba95d52ccde1dfffb834bbc98c2eb310a5",
+            "03ae5896b87d6c1f33cbceedb9db67e4376f27dcf4408e03464312e91c10df00"
+          ],
+          "navigation_stripped_sha256": "03ae5896b87d6c1f33cbceedb9db67e4376f27dcf4408e03464312e91c10df00",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch22-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch22-history-review-claim-map.md",
+          "reviews/ch22-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C23",
+      "title": "Einstein, Bohr and Schrödinger: completeness and entanglement",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "f57b0a4cf1cfa4fcf9da9e5f592f9691393de6c26d0de305050c1f1aecfb0612",
+      "current_version_binding": {
+        "chapter": "C23",
+        "html_sha256": "f57b0a4cf1cfa4fcf9da9e5f592f9691393de6c26d0de305050c1f1aecfb0612",
+        "review_version_binding": {
+          "raw_sha256": "f57b0a4cf1cfa4fcf9da9e5f592f9691393de6c26d0de305050c1f1aecfb0612",
+          "review_hash_candidates": [
+            "f57b0a4cf1cfa4fcf9da9e5f592f9691393de6c26d0de305050c1f1aecfb0612",
+            "1916fe9056022c95cdcca570beb01a8dc10908443e60502372878d97b0c76011"
+          ],
+          "navigation_stripped_sha256": "1916fe9056022c95cdcca570beb01a8dc10908443e60502372878d97b0c76011",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch23-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch23-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C24",
+      "title": "Measurement as dynamics: what the early theory left unresolved",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "a1f1add84bd9bcaeca45484128f43300e99f72220efcd44d4ed6a04aa02dd453",
+      "current_version_binding": {
+        "chapter": "C24",
+        "html_sha256": "a1f1add84bd9bcaeca45484128f43300e99f72220efcd44d4ed6a04aa02dd453",
+        "review_version_binding": {
+          "raw_sha256": "a1f1add84bd9bcaeca45484128f43300e99f72220efcd44d4ed6a04aa02dd453",
+          "review_hash_candidates": [
+            "a1f1add84bd9bcaeca45484128f43300e99f72220efcd44d4ed6a04aa02dd453",
+            "36a078122fed76a8dc96f89fb5ff104324f13519592f638890775676c0db54e0"
+          ],
+          "navigation_stripped_sha256": "36a078122fed76a8dc96f89fb5ff104324f13519592f638890775676c0db54e0",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch24-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch24-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C25",
+      "title": "Born's crystals: quantum lattice dynamics",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "636be3fc6a961a96ee8eca02e97b2c4e40c146f9cba6cf557c1ba42cab7e0d20",
+      "current_version_binding": {
+        "chapter": "C25",
+        "html_sha256": "636be3fc6a961a96ee8eca02e97b2c4e40c146f9cba6cf557c1ba42cab7e0d20",
+        "review_version_binding": {
+          "raw_sha256": "636be3fc6a961a96ee8eca02e97b2c4e40c146f9cba6cf557c1ba42cab7e0d20",
+          "review_hash_candidates": [
+            "636be3fc6a961a96ee8eca02e97b2c4e40c146f9cba6cf557c1ba42cab7e0d20",
+            "a8ae0d05619b3fd97e59cc7897b4e1ee915be07c5d59bc591cb43712b9b1a0b2"
+          ],
+          "navigation_stripped_sha256": "a8ae0d05619b3fd97e59cc7897b4e1ee915be07c5d59bc591cb43712b9b1a0b2",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch25-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch25-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C26",
+      "title": "Born–Oppenheimer: separating electrons and nuclei",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "674e3b5f95b6b657cc503126831f6a0506ae4524e097abfbc67a509769a71c30",
+      "current_version_binding": {
+        "chapter": "C26",
+        "html_sha256": "674e3b5f95b6b657cc503126831f6a0506ae4524e097abfbc67a509769a71c30",
+        "review_version_binding": {
+          "raw_sha256": "674e3b5f95b6b657cc503126831f6a0506ae4524e097abfbc67a509769a71c30",
+          "review_hash_candidates": [
+            "674e3b5f95b6b657cc503126831f6a0506ae4524e097abfbc67a509769a71c30",
+            "e03f116a89456d8f6843d190ca8e3d6d1418085f1c1859444c8a024359934799"
+          ],
+          "navigation_stripped_sha256": "e03f116a89456d8f6843d190ca8e3d6d1418085f1c1859444c8a024359934799",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch26-terra-current-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch26-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C27",
+      "title": "Fermi's statistical atom and the semiclassical many-electron limit",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "a08e868f803ef21895ddcaf37e818fd4a7527a9fbaae4262c426ee090d9bbfd9",
+      "current_version_binding": {
+        "chapter": "C27",
+        "html_sha256": "a08e868f803ef21895ddcaf37e818fd4a7527a9fbaae4262c426ee090d9bbfd9",
+        "review_version_binding": {
+          "raw_sha256": "a08e868f803ef21895ddcaf37e818fd4a7527a9fbaae4262c426ee090d9bbfd9",
+          "review_hash_candidates": [
+            "a08e868f803ef21895ddcaf37e818fd4a7527a9fbaae4262c426ee090d9bbfd9",
+            "1148f1ffb7bd9ce092f544cad6fc473b6fd3b68f996ece13187d5ff26969d95f"
+          ],
+          "navigation_stripped_sha256": "1148f1ffb7bd9ce092f544cad6fc473b6fd3b68f996ece13187d5ff26969d95f",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch27-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch27-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C28",
+      "title": "Heisenberg exchange and quantum magnetism",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "1c66f7a4d90a1c1574f41946e24bda7bac00e8f6007051119811435aad034550",
+      "current_version_binding": {
+        "chapter": "C28",
+        "html_sha256": "1c66f7a4d90a1c1574f41946e24bda7bac00e8f6007051119811435aad034550",
+        "review_version_binding": {
+          "raw_sha256": "1c66f7a4d90a1c1574f41946e24bda7bac00e8f6007051119811435aad034550",
+          "review_hash_candidates": [
+            "1c66f7a4d90a1c1574f41946e24bda7bac00e8f6007051119811435aad034550",
+            "3ec74257c5037991ff1baaca46bc06b02fd6fc9302844a0f729578400c54849f"
+          ],
+          "navigation_stripped_sha256": "3ec74257c5037991ff1baaca46bc06b02fd6fc9302844a0f729578400c54849f",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch28-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch28-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C29",
+      "title": "Jordan, Wigner and the algebra of many-particle quantum fields",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "3ee9e9ce52f0b9ed53c52465f929b9327d5feb2176cb28b28c0ab151c6d0976e",
+      "current_version_binding": {
+        "chapter": "C29",
+        "html_sha256": "3ee9e9ce52f0b9ed53c52465f929b9327d5feb2176cb28b28c0ab151c6d0976e",
+        "review_version_binding": {
+          "raw_sha256": "3ee9e9ce52f0b9ed53c52465f929b9327d5feb2176cb28b28c0ab151c6d0976e",
+          "review_hash_candidates": [
+            "3ee9e9ce52f0b9ed53c52465f929b9327d5feb2176cb28b28c0ab151c6d0976e",
+            "c7f7b095f80d0a431f58aa29f072f9167c26d0d6fb554c9bd82daffffc3ca963"
+          ],
+          "navigation_stripped_sha256": "c7f7b095f80d0a431f58aa29f072f9167c26d0d6fb554c9bd82daffffc3ca963",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch29-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch29-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C30",
+      "title": "Quantum gases revisited: degeneracy, condensation and correlations",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "96dd66634a2f5a31be34b30d18a7f80b6a0b9810ca1394f8ef2ccc13bb528b9e",
+      "current_version_binding": {
+        "chapter": "C30",
+        "html_sha256": "96dd66634a2f5a31be34b30d18a7f80b6a0b9810ca1394f8ef2ccc13bb528b9e",
+        "review_version_binding": {
+          "raw_sha256": "96dd66634a2f5a31be34b30d18a7f80b6a0b9810ca1394f8ef2ccc13bb528b9e",
+          "review_hash_candidates": [
+            "96dd66634a2f5a31be34b30d18a7f80b6a0b9810ca1394f8ef2ccc13bb528b9e",
+            "30051da941d15cae8f5300d3d54ff4fbcff7f6af7aaf4d1eb58bdb5b35c25310"
+          ],
+          "navigation_stripped_sha256": "30051da941d15cae8f5300d3d54ff4fbcff7f6af7aaf4d1eb58bdb5b35c25310",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch30-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch30-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C31",
+      "title": "Philip Anderson: superexchange and local magnetic moments",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "f94f392cf6ab5a96166d7e16630a148f72fb64c82d100e9462c4ea1d565ae61c",
+      "current_version_binding": {
+        "chapter": "C31",
+        "html_sha256": "f94f392cf6ab5a96166d7e16630a148f72fb64c82d100e9462c4ea1d565ae61c",
+        "review_version_binding": {
+          "raw_sha256": "f94f392cf6ab5a96166d7e16630a148f72fb64c82d100e9462c4ea1d565ae61c",
+          "review_hash_candidates": [
+            "f94f392cf6ab5a96166d7e16630a148f72fb64c82d100e9462c4ea1d565ae61c",
+            "b9c49b76e68b1fcb67d806793277b2c695984577d725fea369bfca1262fbbb2e"
+          ],
+          "navigation_stripped_sha256": "b9c49b76e68b1fcb67d806793277b2c695984577d725fea369bfca1262fbbb2e",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch31-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch31-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C32",
+      "title": "The Anderson impurity, the Kondo problem and scaling",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "63941d7920c59599f9fc065f5a8ba16371b13e9b8d60ab0c86a0e12cab76dc5a",
+      "current_version_binding": {
+        "chapter": "C32",
+        "html_sha256": "63941d7920c59599f9fc065f5a8ba16371b13e9b8d60ab0c86a0e12cab76dc5a",
+        "review_version_binding": {
+          "raw_sha256": "63941d7920c59599f9fc065f5a8ba16371b13e9b8d60ab0c86a0e12cab76dc5a",
+          "review_hash_candidates": [
+            "63941d7920c59599f9fc065f5a8ba16371b13e9b8d60ab0c86a0e12cab76dc5a",
+            "402ecce8422ba94133443b1d9b9ffe7a7bbaf674d3f3892b20a53f566a07a639"
+          ],
+          "navigation_stripped_sha256": "402ecce8422ba94133443b1d9b9ffe7a7bbaf674d3f3892b20a53f566a07a639",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch32-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch32-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C33",
+      "title": "Anderson localization: interference in a disordered quantum world",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "44723c8d6e2101d299e65a43aa3b052303ff2a3648976e71e875091dae258ce2",
+      "current_version_binding": {
+        "chapter": "C33",
+        "html_sha256": "44723c8d6e2101d299e65a43aa3b052303ff2a3648976e71e875091dae258ce2",
+        "review_version_binding": {
+          "raw_sha256": "44723c8d6e2101d299e65a43aa3b052303ff2a3648976e71e875091dae258ce2",
+          "review_hash_candidates": [
+            "44723c8d6e2101d299e65a43aa3b052303ff2a3648976e71e875091dae258ce2",
+            "fe948f0e7affb1590ff47d89e2d23bb9ee01ad69f9a3db179d0cf7a054da0b0b"
+          ],
+          "navigation_stripped_sha256": "fe948f0e7affb1590ff47d89e2d23bb9ee01ad69f9a3db179d0cf7a054da0b0b",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch33-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch33-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C34",
+      "title": "Edwards–Anderson spin glasses: disorder, frustration and order",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "06e54f85e5dba601c8c034876f9a4b7a60489eeaa868437633c916c78e660972",
+      "current_version_binding": {
+        "chapter": "C34",
+        "html_sha256": "06e54f85e5dba601c8c034876f9a4b7a60489eeaa868437633c916c78e660972",
+        "review_version_binding": {
+          "raw_sha256": "06e54f85e5dba601c8c034876f9a4b7a60489eeaa868437633c916c78e660972",
+          "review_hash_candidates": [
+            "06e54f85e5dba601c8c034876f9a4b7a60489eeaa868437633c916c78e660972",
+            "6e2c320c6e7c9d10f5fc96d42d94311cdde8abb29c544075b7ce7f5810137332"
+          ],
+          "navigation_stripped_sha256": "6e2c320c6e7c9d10f5fc96d42d94311cdde8abb29c544075b7ce7f5810137332",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch34-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch34-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C35",
+      "title": "Lee and Yang: zeros, phase transitions and exact magnetization",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "b5aa16271530a90bbf45fb61e7d5bac4da93b08cc0556625d4ecfef29d90e156",
+      "current_version_binding": {
+        "chapter": "C35",
+        "html_sha256": "b5aa16271530a90bbf45fb61e7d5bac4da93b08cc0556625d4ecfef29d90e156",
+        "review_version_binding": {
+          "raw_sha256": "b5aa16271530a90bbf45fb61e7d5bac4da93b08cc0556625d4ecfef29d90e156",
+          "review_hash_candidates": [
+            "b5aa16271530a90bbf45fb61e7d5bac4da93b08cc0556625d4ecfef29d90e156",
+            "6d4a350a747f5bffe1aa884a76db16dd4f15cc1fe7f8ecab4ca8b886c0fe1b05"
+          ],
+          "navigation_stripped_sha256": "6d4a350a747f5bffe1aa884a76db16dd4f15cc1fe7f8ecab4ca8b886c0fe1b05",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch35-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch35-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C36",
+      "title": "Yang's integrable systems and the Yang–Baxter structure",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "44b18f213bbcd32d6cf45ab3ed4a6f6bf7b53f956a7b844d96f9d639eb00644c",
+      "current_version_binding": {
+        "chapter": "C36",
+        "html_sha256": "44b18f213bbcd32d6cf45ab3ed4a6f6bf7b53f956a7b844d96f9d639eb00644c",
+        "review_version_binding": {
+          "raw_sha256": "44b18f213bbcd32d6cf45ab3ed4a6f6bf7b53f956a7b844d96f9d639eb00644c",
+          "review_hash_candidates": [
+            "44b18f213bbcd32d6cf45ab3ed4a6f6bf7b53f956a7b844d96f9d639eb00644c",
+            "ba802a68fe1be488bc83128bd1f158a275010d3c802dba12e7fc1163bff1d557"
+          ],
+          "navigation_stripped_sha256": "ba802a68fe1be488bc83128bd1f158a275010d3c802dba12e7fc1163bff1d557",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch36-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch36-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C37",
+      "title": "Nambu's generalized Hamiltonian dynamics",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "113deaf2cef8782d5fca0278ed821d96a3b886e379b7ee609603e5e729e7e48c",
+      "current_version_binding": {
+        "chapter": "C37",
+        "html_sha256": "113deaf2cef8782d5fca0278ed821d96a3b886e379b7ee609603e5e729e7e48c",
+        "review_version_binding": {
+          "raw_sha256": "113deaf2cef8782d5fca0278ed821d96a3b886e379b7ee609603e5e729e7e48c",
+          "review_hash_candidates": [
+            "113deaf2cef8782d5fca0278ed821d96a3b886e379b7ee609603e5e729e7e48c",
+            "1264049b8b3afb2be64c4d9c3f6baf4a27cc5ffc61a2e4a5f4b4bee7dbe298e8"
+          ],
+          "navigation_stripped_sha256": "1264049b8b3afb2be64c4d9c3f6baf4a27cc5ffc61a2e4a5f4b4bee7dbe298e8",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch37-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch37-history-review-claim-map.md",
+          "reviews/ch37-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C38",
+      "title": "Pauli's neutrino and Fermi's theory of beta decay",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "d7d89c5ff38d54a875be34edc5bc7450c3805d4282ac8944b52b311b69b16765",
+      "current_version_binding": {
+        "chapter": "C38",
+        "html_sha256": "d7d89c5ff38d54a875be34edc5bc7450c3805d4282ac8944b52b311b69b16765",
+        "review_version_binding": {
+          "raw_sha256": "d7d89c5ff38d54a875be34edc5bc7450c3805d4282ac8944b52b311b69b16765",
+          "review_hash_candidates": [
+            "d7d89c5ff38d54a875be34edc5bc7450c3805d4282ac8944b52b311b69b16765",
+            "18d24e4b491f381fdb4e1ee0369edd44b24666de8638998ef1adc754732deaa1"
+          ],
+          "navigation_stripped_sha256": "18d24e4b491f381fdb4e1ee0369edd44b24666de8638998ef1adc754732deaa1",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch38-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch38-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C39",
+      "title": "Fermi's neutron physics: scattering, moderation and quantum inference",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "d6d0feb1163b77e726e38cfc74bc430d7881b5d49ac221512577d82f8c408881",
+      "current_version_binding": {
+        "chapter": "C39",
+        "html_sha256": "d6d0feb1163b77e726e38cfc74bc430d7881b5d49ac221512577d82f8c408881",
+        "review_version_binding": {
+          "raw_sha256": "d6d0feb1163b77e726e38cfc74bc430d7881b5d49ac221512577d82f8c408881",
+          "review_hash_candidates": [
+            "d6d0feb1163b77e726e38cfc74bc430d7881b5d49ac221512577d82f8c408881",
+            "08a456bc3f0756377f9fbc0fd44abe2d9972e1aad8cabff9b94fb9711054a4c9"
+          ],
+          "navigation_stripped_sha256": "08a456bc3f0756377f9fbc0fd44abe2d9972e1aad8cabff9b94fb9711054a4c9",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch39-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch39-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C40",
+      "title": "Fermi's later laboratories: pion scattering and nonlinear recurrence",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "a2f233c015527a5360774a6f2f6c7da55372584a889e0cd9e39cadc6b58deb28",
+      "current_version_binding": {
+        "chapter": "C40",
+        "html_sha256": "a2f233c015527a5360774a6f2f6c7da55372584a889e0cd9e39cadc6b58deb28",
+        "review_version_binding": {
+          "raw_sha256": "a2f233c015527a5360774a6f2f6c7da55372584a889e0cd9e39cadc6b58deb28",
+          "review_hash_candidates": [
+            "a2f233c015527a5360774a6f2f6c7da55372584a889e0cd9e39cadc6b58deb28",
+            "eac48fbec6191f274d3658fc415096f00db339bdad4551eba7c53004f2b99376"
+          ],
+          "navigation_stripped_sha256": "eac48fbec6191f274d3658fc415096f00db339bdad4551eba7c53004f2b99376",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch40-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch40-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C41",
+      "title": "Dirac constraints: quantization when coordinates contain redundancy",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "daf3ad9b6a087dc75ea12711526f17780250fd6a0f5083235730c0fa11286d7e",
+      "current_version_binding": {
+        "chapter": "C41",
+        "html_sha256": "daf3ad9b6a087dc75ea12711526f17780250fd6a0f5083235730c0fa11286d7e",
+        "review_version_binding": {
+          "raw_sha256": "daf3ad9b6a087dc75ea12711526f17780250fd6a0f5083235730c0fa11286d7e",
+          "review_hash_candidates": [
+            "daf3ad9b6a087dc75ea12711526f17780250fd6a0f5083235730c0fa11286d7e",
+            "58eb3a03d66145c884e7e81961aadbe8e60e9a341aae7f2aa0cd5d089ab9c2e3"
+          ],
+          "navigation_stripped_sha256": "58eb3a03d66145c884e7e81961aadbe8e60e9a341aae7f2aa0cd5d089ab9c2e3",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch41-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch41-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C42",
+      "title": "Free relativistic fields: from particles to local quantum operators",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "2822381225908ecbe67a8b4aac8a8bc1418c0e4eeebf7eecbdd2030e400ad18e",
+      "current_version_binding": {
+        "chapter": "C42",
+        "html_sha256": "2822381225908ecbe67a8b4aac8a8bc1418c0e4eeebf7eecbdd2030e400ad18e",
+        "review_version_binding": {
+          "raw_sha256": "2822381225908ecbe67a8b4aac8a8bc1418c0e4eeebf7eecbdd2030e400ad18e",
+          "review_hash_candidates": [
+            "2822381225908ecbe67a8b4aac8a8bc1418c0e4eeebf7eecbdd2030e400ad18e",
+            "c9b4675975ae602f83840837c0624548063f9416a84271dab70ed1c88a434549"
+          ],
+          "navigation_stripped_sha256": "c9b4675975ae602f83840837c0624548063f9416a84271dab70ed1c88a434549",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch42-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch42-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C43",
+      "title": "Dirac fields and Pauli's spin–statistics problem",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "pending_actual_hash_recheck",
+      "history": "pending_actual_hash_recheck",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "987b3b61c8fa2e149dc62b9a83646a0edbd38eed7760be201da2f759a9fd459d",
+      "current_version_binding": {
+        "chapter": "C43",
+        "html_sha256": "987b3b61c8fa2e149dc62b9a83646a0edbd38eed7760be201da2f759a9fd459d",
+        "review_version_binding": {
+          "raw_sha256": "987b3b61c8fa2e149dc62b9a83646a0edbd38eed7760be201da2f759a9fd459d",
+          "review_hash_candidates": [
+            "987b3b61c8fa2e149dc62b9a83646a0edbd38eed7760be201da2f759a9fd459d",
+            "6c91d852b45718c23d0f3d7b6edcf668ffff51e8176879205144e78c2b739a15"
+          ],
+          "navigation_stripped_sha256": "6c91d852b45718c23d0f3d7b6edcf668ffff51e8176879205144e78c2b739a15",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "full author manuscript; bounded history and selected mathematics reviews recorded, current reader/print gates blocked and original-normalization question unresolved",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch43-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch43-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C44",
+      "title": "Interactions, scattering and the mathematical content of diagrams",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "pending_actual_hash_recheck",
+      "history": "pending_actual_hash_recheck",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "48f193e19e19a592cb0a1d6495684ebea0cd555f9f4b9a25ca677f5206beab07",
+      "current_version_binding": {
+        "chapter": "C44",
+        "html_sha256": "48f193e19e19a592cb0a1d6495684ebea0cd555f9f4b9a25ca677f5206beab07",
+        "review_version_binding": {
+          "raw_sha256": "48f193e19e19a592cb0a1d6495684ebea0cd555f9f4b9a25ca677f5206beab07",
+          "review_hash_candidates": [
+            "48f193e19e19a592cb0a1d6495684ebea0cd555f9f4b9a25ca677f5206beab07",
+            "dbf9278fc3556456658e0d25fd9a7459989476e4b1280ab4f4b4febb28d6f6e7"
+          ],
+          "navigation_stripped_sha256": "dbf9278fc3556456658e0d25fd9a7459989476e4b1280ab4f4b4febb28d6f6e7",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "full author manuscript; bounded mathematics/history reviews recorded; current reader/print blocked and original normalization questions remain",
+        "current_hash_present_in_math_reports": [],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch44-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C45",
+      "title": "Jordan's observable algebras, axioms and CPT",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "75f51946dfeef3ade6d5d60f4d22d50b1307bfc882db4908fb4609353c4674fa",
+      "current_version_binding": {
+        "chapter": "C45",
+        "html_sha256": "75f51946dfeef3ade6d5d60f4d22d50b1307bfc882db4908fb4609353c4674fa",
+        "review_version_binding": {
+          "raw_sha256": "75f51946dfeef3ade6d5d60f4d22d50b1307bfc882db4908fb4609353c4674fa",
+          "review_hash_candidates": [
+            "75f51946dfeef3ade6d5d60f4d22d50b1307bfc882db4908fb4609353c4674fa",
+            "a0d037b3c9a2b208b3d4af27c215d5dcda95dcd86f595d94461bf43429b17278"
+          ],
+          "navigation_stripped_sha256": "a0d037b3c9a2b208b3d4af27c215d5dcda95dcd86f595d94461bf43429b17278",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/b11-crossref-luna.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/b11-crossref-luna.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C46",
+      "title": "Renormalization, Pauli–Villars and the scale of a quantum theory",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "pending_actual_hash_recheck",
+      "history": "pending_actual_hash_recheck",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "507ec96d5daa091246be2df83704ca9b819dc908584e23736e539ae5e88261b0",
+      "current_version_binding": {
+        "chapter": "C46",
+        "html_sha256": "507ec96d5daa091246be2df83704ca9b819dc908584e23736e539ae5e88261b0",
+        "review_version_binding": {
+          "raw_sha256": "507ec96d5daa091246be2df83704ca9b819dc908584e23736e539ae5e88261b0",
+          "review_hash_candidates": [
+            "507ec96d5daa091246be2df83704ca9b819dc908584e23736e539ae5e88261b0",
+            "c39be82886cef9dbabdc64c61a050008bc3455e50421b97617cadbe02d9fb2b8"
+          ],
+          "navigation_stripped_sha256": "c39be82886cef9dbabdc64c61a050008bc3455e50421b97617cadbe02d9fb2b8",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded author manuscript; selected mathematics/history reviewed; original factor collation remains open; current reader/print gates blocked",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch46-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch46-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C47",
+      "title": "Dirac monopoles and the geometry of quantum phase",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "ae7ed42f25f3c8cbf4699a6104a25d55929bf99f0e229f7571728c002d6b8331",
+      "current_version_binding": {
+        "chapter": "C47",
+        "html_sha256": "ae7ed42f25f3c8cbf4699a6104a25d55929bf99f0e229f7571728c002d6b8331",
+        "review_version_binding": {
+          "raw_sha256": "ae7ed42f25f3c8cbf4699a6104a25d55929bf99f0e229f7571728c002d6b8331",
+          "review_hash_candidates": [
+            "ae7ed42f25f3c8cbf4699a6104a25d55929bf99f0e229f7571728c002d6b8331",
+            "ef8bece88863e19c91e4d888e5a4b03a7fcc05e0a3007422ed2e0007a5a95a4a"
+          ],
+          "navigation_stripped_sha256": "ef8bece88863e19c91e4d888e5a4b03a7fcc05e0a3007422ed2e0007a5a95a4a",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch47-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch47-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C48",
+      "title": "Yang and Mills: local internal symmetry becomes dynamics",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "51b7d9b13155900070df79a2553e1fb5c3bab608649102fad2d9fb49805e815c",
+      "current_version_binding": {
+        "chapter": "C48",
+        "html_sha256": "51b7d9b13155900070df79a2553e1fb5c3bab608649102fad2d9fb49805e815c",
+        "review_version_binding": {
+          "raw_sha256": "51b7d9b13155900070df79a2553e1fb5c3bab608649102fad2d9fb49805e815c",
+          "review_hash_candidates": [
+            "51b7d9b13155900070df79a2553e1fb5c3bab608649102fad2d9fb49805e815c",
+            "a10746beb2b3bc087aff6c506af1d84500e4e2cef812b068e6a910d84f51a8b6"
+          ],
+          "navigation_stripped_sha256": "a10746beb2b3bc087aff6c506af1d84500e4e2cef812b068e6a910d84f51a8b6",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch48-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch48-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C49",
+      "title": "Lee and Yang: turning parity into an experimental question",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "70c7c6f1eb2f7c2368d51e44b92078f893e670f87c7208ad4307771b9f02b601",
+      "current_version_binding": {
+        "chapter": "C49",
+        "html_sha256": "70c7c6f1eb2f7c2368d51e44b92078f893e670f87c7208ad4307771b9f02b601",
+        "review_version_binding": {
+          "raw_sha256": "70c7c6f1eb2f7c2368d51e44b92078f893e670f87c7208ad4307771b9f02b601",
+          "review_hash_candidates": [
+            "70c7c6f1eb2f7c2368d51e44b92078f893e670f87c7208ad4307771b9f02b601",
+            "f33d383e52f05372dbd7a35afb5bd99263b511a40930ca7e06cdabec849e5e5b"
+          ],
+          "navigation_stripped_sha256": "f33d383e52f05372dbd7a35afb5bd99263b511a40930ca7e06cdabec849e5e5b",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch49-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch49-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C50",
+      "title": "Wu's experiments: weak handedness and quantum correlations",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "e4bbb5dba83c43a1b5ac27fe6f419f73f644ad1083ddda8c54586046cb02194e",
+      "current_version_binding": {
+        "chapter": "C50",
+        "html_sha256": "e4bbb5dba83c43a1b5ac27fe6f419f73f644ad1083ddda8c54586046cb02194e",
+        "review_version_binding": {
+          "raw_sha256": "e4bbb5dba83c43a1b5ac27fe6f419f73f644ad1083ddda8c54586046cb02194e",
+          "review_hash_candidates": [
+            "e4bbb5dba83c43a1b5ac27fe6f419f73f644ad1083ddda8c54586046cb02194e",
+            "55927ece138603fc8022e0af2533229fb0e1f93f0cb7076da5077b547147ea89"
+          ],
+          "navigation_stripped_sha256": "55927ece138603fc8022e0af2533229fb0e1f93f0cb7076da5077b547147ea89",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch50-gamma-m3-terra-review.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch50-gamma-m3-terra-review.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C51",
+      "title": "Weak interactions after Fermi: chirality, universality and the Lee model",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "2ff7aa5796a66eaa5e93db43d924fe54c250405a4a8da4f77be488cc808c41d9",
+      "current_version_binding": {
+        "chapter": "C51",
+        "html_sha256": "2ff7aa5796a66eaa5e93db43d924fe54c250405a4a8da4f77be488cc808c41d9",
+        "review_version_binding": {
+          "raw_sha256": "2ff7aa5796a66eaa5e93db43d924fe54c250405a4a8da4f77be488cc808c41d9",
+          "review_hash_candidates": [
+            "2ff7aa5796a66eaa5e93db43d924fe54c250405a4a8da4f77be488cc808c41d9",
+            "1eae23f8170564e5307b12dbec66ddcc41d0ec6f14f05522cfd6f4272d88b38a"
+          ],
+          "navigation_stripped_sha256": "1eae23f8170564e5307b12dbec66ddcc41d0ec6f14f05522cfd6f4272d88b38a",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch51-appendix2-terra-review.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch51-appendix2-terra-review.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C52",
+      "title": "Nambu: superconductivity, chiral symmetry and dynamical mass",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "bc32449db87d8cb7091e07ff50c6a35b09e88839f5aa08cd49a655ecbacb17ac",
+      "current_version_binding": {
+        "chapter": "C52",
+        "html_sha256": "bc32449db87d8cb7091e07ff50c6a35b09e88839f5aa08cd49a655ecbacb17ac",
+        "review_version_binding": {
+          "raw_sha256": "bc32449db87d8cb7091e07ff50c6a35b09e88839f5aa08cd49a655ecbacb17ac",
+          "review_hash_candidates": [
+            "bc32449db87d8cb7091e07ff50c6a35b09e88839f5aa08cd49a655ecbacb17ac",
+            "7515fd61a4da3a4a7f95890aaeeb2bea40b65d542ba75e9738966361f0263d01"
+          ],
+          "navigation_stripped_sha256": "7515fd61a4da3a4a7f95890aaeeb2bea40b65d542ba75e9738966361f0263d01",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch52-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch52-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C53",
+      "title": "Goldstone: the theorem and its hypotheses",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "4812d82ec61730cf24aba313c150495663ccd6d284cc8ae56bc0fae8e1400e2d",
+      "current_version_binding": {
+        "chapter": "C53",
+        "html_sha256": "4812d82ec61730cf24aba313c150495663ccd6d284cc8ae56bc0fae8e1400e2d",
+        "review_version_binding": {
+          "raw_sha256": "4812d82ec61730cf24aba313c150495663ccd6d284cc8ae56bc0fae8e1400e2d",
+          "review_hash_candidates": [
+            "4812d82ec61730cf24aba313c150495663ccd6d284cc8ae56bc0fae8e1400e2d",
+            "7ba24b4f40ee25058a6512d4fa0a268f3a3a1c2e9cf6d5237776f78bcb0be6ac"
+          ],
+          "navigation_stripped_sha256": "7ba24b4f40ee25058a6512d4fa0a268f3a3a1c2e9cf6d5237776f78bcb0be6ac",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch53-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch53-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C54",
+      "title": "Anderson: charged collective modes, superconductivity and mass",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "760884cdc246e1a38e66df0deb8b85f195ce1f0e2d1c405905a2bc45f6f27cc0",
+      "current_version_binding": {
+        "chapter": "C54",
+        "html_sha256": "760884cdc246e1a38e66df0deb8b85f195ce1f0e2d1c405905a2bc45f6f27cc0",
+        "review_version_binding": {
+          "raw_sha256": "760884cdc246e1a38e66df0deb8b85f195ce1f0e2d1c405905a2bc45f6f27cc0",
+          "review_hash_candidates": [
+            "760884cdc246e1a38e66df0deb8b85f195ce1f0e2d1c405905a2bc45f6f27cc0",
+            "d0a1d8d1b6bb0357af368cc289969b4d865bf96ab6957bda5988c1ca92880a68"
+          ],
+          "navigation_stripped_sha256": "d0a1d8d1b6bb0357af368cc289969b4d865bf96ab6957bda5988c1ca92880a68",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch54-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch54-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C55",
+      "title": "Englert and Brout: a relativistic route to massive vector particles",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "pending_actual_hash_recheck",
+      "history": "pending_actual_hash_recheck",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "5fd9ae76abe03f2ace525d708e5360f6a5b6531838118c1fcbb7174071260cda",
+      "current_version_binding": {
+        "chapter": "C55",
+        "html_sha256": "5fd9ae76abe03f2ace525d708e5360f6a5b6531838118c1fcbb7174071260cda",
+        "review_version_binding": {
+          "raw_sha256": "5fd9ae76abe03f2ace525d708e5360f6a5b6531838118c1fcbb7174071260cda",
+          "review_hash_candidates": [
+            "5fd9ae76abe03f2ace525d708e5360f6a5b6531838118c1fcbb7174071260cda",
+            "3160c5ffd4d1612024130013b6205dd750afd1c281de13fecec4bbd8092adae8"
+          ],
+          "navigation_stripped_sha256": "3160c5ffd4d1612024130013b6205dd750afd1c281de13fecec4bbd8092adae8",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "full author manuscript; selected finite-cutoff gap/response/pole proofs reviewed; current reader/print blocked; original unregulated and broader theory remain open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch55-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch55-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C56",
+      "title": "Higgs and the other 1964 papers: spectrum, scalar and gauge redundancy",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "d8a29ea60d8e627224abdb6fa0cd18fdb6eddfd23cdbf81ed5017fe33a4c5d5d",
+      "current_version_binding": {
+        "chapter": "C56",
+        "html_sha256": "d8a29ea60d8e627224abdb6fa0cd18fdb6eddfd23cdbf81ed5017fe33a4c5d5d",
+        "review_version_binding": {
+          "raw_sha256": "d8a29ea60d8e627224abdb6fa0cd18fdb6eddfd23cdbf81ed5017fe33a4c5d5d",
+          "review_hash_candidates": [
+            "d8a29ea60d8e627224abdb6fa0cd18fdb6eddfd23cdbf81ed5017fe33a4c5d5d",
+            "fb3d1a57a3d3ccdda415a03a9bb28cc3c7fb70f3639964952508f13344c8ed1a"
+          ],
+          "navigation_stripped_sha256": "fb3d1a57a3d3ccdda415a03a9bb28cc3c7fb70f3639964952508f13344c8ed1a",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch56-history.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch56-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C57",
+      "title": "Gell-Mann: strangeness, flavor symmetry and the Eightfold Way",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "a1303b31c27def040327ec7fe778a810b1f7228b5cac9002f28c0c61c4bdf2a7",
+      "current_version_binding": {
+        "chapter": "C57",
+        "html_sha256": "a1303b31c27def040327ec7fe778a810b1f7228b5cac9002f28c0c61c4bdf2a7",
+        "review_version_binding": {
+          "raw_sha256": "a1303b31c27def040327ec7fe778a810b1f7228b5cac9002f28c0c61c4bdf2a7",
+          "review_hash_candidates": [
+            "a1303b31c27def040327ec7fe778a810b1f7228b5cac9002f28c0c61c4bdf2a7",
+            "13d99255222e9f7442008af25f8d9a9c48d31668ef07cf84fa5c38c38d730cc5"
+          ],
+          "navigation_stripped_sha256": "13d99255222e9f7442008af25f8d9a9c48d31668ef07cf84fa5c38c38d730cc5",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch57-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch57-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C58",
+      "title": "Zweig and Gell-Mann: constituents before a complete dynamical theory",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "d37e083c5bdf429accddc8e18fb11d79b77791d33e35bcb4ffd5cfbad3ca7867",
+      "current_version_binding": {
+        "chapter": "C58",
+        "html_sha256": "d37e083c5bdf429accddc8e18fb11d79b77791d33e35bcb4ffd5cfbad3ca7867",
+        "review_version_binding": {
+          "raw_sha256": "d37e083c5bdf429accddc8e18fb11d79b77791d33e35bcb4ffd5cfbad3ca7867",
+          "review_hash_candidates": [
+            "d37e083c5bdf429accddc8e18fb11d79b77791d33e35bcb4ffd5cfbad3ca7867",
+            "b7952538b41c63eef8ed446d3429142853747ad49805f194b7e2b55e1b050563"
+          ],
+          "navigation_stripped_sha256": "b7952538b41c63eef8ed446d3429142853747ad49805f194b7e2b55e1b050563",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch58-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch58-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C59",
+      "title": "Color, currents and QCD: from classification to gauge dynamics",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "04617fc7c432f74ee6291dd538af3deb5eaa78cc267046d1ad13e7a400e82617",
+      "current_version_binding": {
+        "chapter": "C59",
+        "html_sha256": "04617fc7c432f74ee6291dd538af3deb5eaa78cc267046d1ad13e7a400e82617",
+        "review_version_binding": {
+          "raw_sha256": "04617fc7c432f74ee6291dd538af3deb5eaa78cc267046d1ad13e7a400e82617",
+          "review_hash_candidates": [
+            "04617fc7c432f74ee6291dd538af3deb5eaa78cc267046d1ad13e7a400e82617",
+            "fc46b576577a2788849821580f2a858cbcdb5d303ea08d876402645bbf6d1a60"
+          ],
+          "navigation_stripped_sha256": "fc46b576577a2788849821580f2a858cbcdb5d303ea08d876402645bbf6d1a60",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch59-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch59-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C60",
+      "title": "Weinberg and Salam: the electroweak synthesis",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "pending_actual_hash_recheck",
+      "history": "pending_actual_hash_recheck",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "fb8e3743916f66222c6b1e56572b50a6036f523e74bdb8e3bec35cdcc3dae163",
+      "current_version_binding": {
+        "chapter": "C60",
+        "html_sha256": "fb8e3743916f66222c6b1e56572b50a6036f523e74bdb8e3bec35cdcc3dae163",
+        "review_version_binding": {
+          "raw_sha256": "fb8e3743916f66222c6b1e56572b50a6036f523e74bdb8e3bec35cdcc3dae163",
+          "review_hash_candidates": [
+            "fb8e3743916f66222c6b1e56572b50a6036f523e74bdb8e3bec35cdcc3dae163",
+            "aa1465fc3b5651ecc5b922d1870a5f973541e52eb354cd29e6f73a1d18350447"
+          ],
+          "navigation_stripped_sha256": "aa1465fc3b5651ecc5b922d1870a5f973541e52eb354cd29e6f73a1d18350447",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "full author manuscript; bounded mathematics/history review records and source-only successor rechecks; reader/print blocked; original convention questions explicit",
+        "current_hash_present_in_math_reports": [],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch60-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C61",
+      "title": "Quantum consistency of broken gauge theories",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "pending_actual_hash_recheck",
+      "history": "pending_actual_hash_recheck",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "926d2fb3fa06e31a268f4237823929f7eb2c914aa91e7e8ec7fe02080df6643e",
+      "current_version_binding": {
+        "chapter": "C61",
+        "html_sha256": "926d2fb3fa06e31a268f4237823929f7eb2c914aa91e7e8ec7fe02080df6643e",
+        "review_version_binding": {
+          "raw_sha256": "926d2fb3fa06e31a268f4237823929f7eb2c914aa91e7e8ec7fe02080df6643e",
+          "review_hash_candidates": [
+            "926d2fb3fa06e31a268f4237823929f7eb2c914aa91e7e8ec7fe02080df6643e",
+            "3ab52748447368c81738b1ebfd4df86c30dd4c4bfb1c4825f8941cb59666112b"
+          ],
+          "navigation_stripped_sha256": "3ab52748447368c81738b1ebfd4df86c30dd4c4bfb1c4825f8941cb59666112b",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "full author manuscript; multi-leg tree equivalence theorem independently reviewed; all-orders renormalization/QAP/cohomology remain open",
+        "current_hash_present_in_math_reports": [],
+        "current_hash_present_in_history_reports": [],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C62",
+      "title": "Gross and Wilczek: asymptotic freedom",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "cd2f12f87ed0d4042449a61402cd8c78001194a9670cd2edf7fe13748426fd9e",
+      "current_version_binding": {
+        "chapter": "C62",
+        "html_sha256": "cd2f12f87ed0d4042449a61402cd8c78001194a9670cd2edf7fe13748426fd9e",
+        "review_version_binding": {
+          "raw_sha256": "cd2f12f87ed0d4042449a61402cd8c78001194a9670cd2edf7fe13748426fd9e",
+          "review_hash_candidates": [
+            "cd2f12f87ed0d4042449a61402cd8c78001194a9670cd2edf7fe13748426fd9e",
+            "237b4255aa5fed5ff912817e2c120a8ea2c93d52fd15f6400efd20e67586f137"
+          ],
+          "navigation_stripped_sha256": "237b4255aa5fed5ff912817e2c120a8ea2c93d52fd15f6400efd20e67586f137",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch62-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch62-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C63",
+      "title": "Politzer's independent calculation and the QCD scale",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "14fdf9012197d21ca7cedd803f3c1016c2e2b66aebf68a44a130daf74d90f9af",
+      "current_version_binding": {
+        "chapter": "C63",
+        "html_sha256": "14fdf9012197d21ca7cedd803f3c1016c2e2b66aebf68a44a130daf74d90f9af",
+        "review_version_binding": {
+          "raw_sha256": "14fdf9012197d21ca7cedd803f3c1016c2e2b66aebf68a44a130daf74d90f9af",
+          "review_hash_candidates": [
+            "14fdf9012197d21ca7cedd803f3c1016c2e2b66aebf68a44a130daf74d90f9af",
+            "839b4ee094ac35d3be530388029b60931bafa084bd2909ca5e58d02330fef25f"
+          ],
+          "navigation_stripped_sha256": "839b4ee094ac35d3be530388029b60931bafa084bd2909ca5e58d02330fef25f",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch63-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch63-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C64",
+      "title": "Confinement, mass gap and the limits of the short-distance calculation",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "df7c11e58fc0539261736e402df7e64c94d5285b4777ef71ddd977e243cc042a",
+      "current_version_binding": {
+        "chapter": "C64",
+        "html_sha256": "df7c11e58fc0539261736e402df7e64c94d5285b4777ef71ddd977e243cc042a",
+        "review_version_binding": {
+          "raw_sha256": "df7c11e58fc0539261736e402df7e64c94d5285b4777ef71ddd977e243cc042a",
+          "review_hash_candidates": [
+            "df7c11e58fc0539261736e402df7e64c94d5285b4777ef71ddd977e243cc042a",
+            "a4f40d5a8bff2280b2b6b53f43bdfe1f06cc27f789ef487fda791a560b705e71"
+          ],
+          "navigation_stripped_sha256": "a4f40d5a8bff2280b2b6b53f43bdfe1f06cc27f789ef487fda791a560b705e71",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch64-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch64-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C65",
+      "title": "Weinberg's effective theories, soft limits and chiral dynamics",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "18838a66a94edc078f7e84da4e904b0ff93f7eda6ce37acc810a7bcafbf73bb8",
+      "current_version_binding": {
+        "chapter": "C65",
+        "html_sha256": "18838a66a94edc078f7e84da4e904b0ff93f7eda6ce37acc810a7bcafbf73bb8",
+        "review_version_binding": {
+          "raw_sha256": "18838a66a94edc078f7e84da4e904b0ff93f7eda6ce37acc810a7bcafbf73bb8",
+          "review_hash_candidates": [
+            "18838a66a94edc078f7e84da4e904b0ff93f7eda6ce37acc810a7bcafbf73bb8",
+            "589ea95dc1aa1f2bfcaac98698741cdf99058662e1a9b57b398a7b2355e94b04"
+          ],
+          "navigation_stripped_sha256": "589ea95dc1aa1f2bfcaac98698741cdf99058662e1a9b57b398a7b2355e94b04",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/history-s02-luna-ch65-successor-binding.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/history-s02-luna-ch65-successor-binding.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C66",
+      "title": "Wilczek: anyons and quantum topology",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "5810bd9e2a7382296c47659a78d13623b26ddbb10514232a059d01b664ed2fb6",
+      "current_version_binding": {
+        "chapter": "C66",
+        "html_sha256": "5810bd9e2a7382296c47659a78d13623b26ddbb10514232a059d01b664ed2fb6",
+        "review_version_binding": {
+          "raw_sha256": "5810bd9e2a7382296c47659a78d13623b26ddbb10514232a059d01b664ed2fb6",
+          "review_hash_candidates": [
+            "5810bd9e2a7382296c47659a78d13623b26ddbb10514232a059d01b664ed2fb6",
+            "6acad01ba7a758bcd83651fbf1c5ebcc1ce3b0e205bfd5cfc5b7348201c98f15"
+          ],
+          "navigation_stripped_sha256": "6acad01ba7a758bcd83651fbf1c5ebcc1ce3b0e205bfd5cfc5b7348201c98f15",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch66-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch66-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C67",
+      "title": "The strong CP problem and axions",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "19197cad9a01cd90eb19d87adb5d695c98af4f40c10b24a691c975fafd46f4d9",
+      "current_version_binding": {
+        "chapter": "C67",
+        "html_sha256": "19197cad9a01cd90eb19d87adb5d695c98af4f40c10b24a691c975fafd46f4d9",
+        "review_version_binding": {
+          "raw_sha256": "19197cad9a01cd90eb19d87adb5d695c98af4f40c10b24a691c975fafd46f4d9",
+          "review_hash_candidates": [
+            "19197cad9a01cd90eb19d87adb5d695c98af4f40c10b24a691c975fafd46f4d9",
+            "dbd0171bee5a59bffc490edac762d906a16d97a286cce39583459b7121504724"
+          ],
+          "navigation_stripped_sha256": "dbd0171bee5a59bffc490edac762d906a16d97a286cce39583459b7121504724",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch67-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch67-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C68",
+      "title": "Dense quark matter and color superconductivity",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "f1e1d063bb573a20286885671731cbfe261df41c3e47f7339a6d21bf01f43157",
+      "current_version_binding": {
+        "chapter": "C68",
+        "html_sha256": "f1e1d063bb573a20286885671731cbfe261df41c3e47f7339a6d21bf01f43157",
+        "review_version_binding": {
+          "raw_sha256": "f1e1d063bb573a20286885671731cbfe261df41c3e47f7339a6d21bf01f43157",
+          "review_hash_candidates": [
+            "f1e1d063bb573a20286885671731cbfe261df41c3e47f7339a6d21bf01f43157",
+            "975a65f8014c986f87ba54679c060065d197de987245dda4a0d772693ec576f0"
+          ],
+          "navigation_stripped_sha256": "975a65f8014c986f87ba54679c060065d197de987245dda4a0d772693ec576f0",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch68-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch68-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C69",
+      "title": "Relativistic geometry supporting the quantum story",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "7fb88b2fdb4c7b5a62387cb5e6255d660c7b9c56d11a92120774f17bed0e81be",
+      "current_version_binding": {
+        "chapter": "C69",
+        "html_sha256": "7fb88b2fdb4c7b5a62387cb5e6255d660c7b9c56d11a92120774f17bed0e81be",
+        "review_version_binding": {
+          "raw_sha256": "7fb88b2fdb4c7b5a62387cb5e6255d660c7b9c56d11a92120774f17bed0e81be",
+          "review_hash_candidates": [
+            "7fb88b2fdb4c7b5a62387cb5e6255d660c7b9c56d11a92120774f17bed0e81be",
+            "f5698a94bd3dae45735a85ec860e486abe925d37ef1eafcc5cf6c4dd3bc40621"
+          ],
+          "navigation_stripped_sha256": "f5698a94bd3dae45735a85ec860e486abe925d37ef1eafcc5cf6c4dd3bc40621",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch69-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch69-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C70",
+      "title": "Nambu's string dynamics and Gross's quantum extensions",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "e8d42e7be1d720a1727e8a41368584198913d16046473c050591cab0115f1434",
+      "current_version_binding": {
+        "chapter": "C70",
+        "html_sha256": "e8d42e7be1d720a1727e8a41368584198913d16046473c050591cab0115f1434",
+        "review_version_binding": {
+          "raw_sha256": "e8d42e7be1d720a1727e8a41368584198913d16046473c050591cab0115f1434",
+          "review_hash_candidates": [
+            "e8d42e7be1d720a1727e8a41368584198913d16046473c050591cab0115f1434",
+            "ea2331532671ebe289b4def115ef0d6163840d44def1609d57a6cf994d2d0cdd"
+          ],
+          "navigation_stripped_sha256": "ea2331532671ebe289b4def115ef0d6163840d44def1609d57a6cf994d2d0cdd",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch70-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch70-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C71",
+      "title": "Salam's wider quantum-field programs and unification",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "717b8de87400c550811282177f2fe1f7f9b519b0853fce1240513aef34aef79e",
+      "current_version_binding": {
+        "chapter": "C71",
+        "html_sha256": "717b8de87400c550811282177f2fe1f7f9b519b0853fce1240513aef34aef79e",
+        "review_version_binding": {
+          "raw_sha256": "717b8de87400c550811282177f2fe1f7f9b519b0853fce1240513aef34aef79e",
+          "review_hash_candidates": [
+            "717b8de87400c550811282177f2fe1f7f9b519b0853fce1240513aef34aef79e",
+            "254d84841e4c957fa1cfba00c1ca7043a9528de215bb60381ab92272f7b66471"
+          ],
+          "navigation_stripped_sha256": "254d84841e4c957fa1cfba00c1ca7043a9528de215bb60381ab92272f7b66471",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch71-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch71-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    },
+    {
+      "id": "C72",
+      "title": "Born–Infeld fields and the quantum questions they raise",
+      "manuscript": "full_author_manuscript",
+      "mathematics": "bounded_pass_in_existing_reports",
+      "history": "bounded_pass_in_existing_reports",
+      "presentation": "not_yet_checked",
+      "source_audit": "Chapter source/read limits explicit; whole corpus not closed",
+      "contribution_coverage": "ongoing_corpus_audit",
+      "html_sha256_at_integration": "6e079bac635a03d4268d0f1c439e6e575e25a8e44f293448e8ae27490450e8eb",
+      "current_version_binding": {
+        "chapter": "C72",
+        "html_sha256": "6e079bac635a03d4268d0f1c439e6e575e25a8e44f293448e8ae27490450e8eb",
+        "review_version_binding": {
+          "raw_sha256": "6e079bac635a03d4268d0f1c439e6e575e25a8e44f293448e8ae27490450e8eb",
+          "review_hash_candidates": [
+            "6e079bac635a03d4268d0f1c439e6e575e25a8e44f293448e8ae27490450e8eb",
+            "dea5151907d68b148b4afe01eaec9788e1478fb9efed5f44f6375ae1cccf5f8e"
+          ],
+          "navigation_stripped_sha256": "dea5151907d68b148b4afe01eaec9788e1478fb9efed5f44f6375ae1cccf5f8e",
+          "nav_eol_variants": {
+            "head": "LF",
+            "top": "LF",
+            "bottom": "LF"
+          },
+          "navigation_manifest": "research/chapter-navigation-manifest.json",
+          "navigation_review": "reviews/navigation-history-luna.md"
+        },
+        "chapter_review_status": "bounded mathematical and historical chapter reviews recorded; wider corpus audit open",
+        "current_hash_present_in_math_reports": [
+          "reviews/ch72-mathematics.md"
+        ],
+        "current_hash_present_in_history_reports": [
+          "reviews/ch72-history.md"
+        ],
+        "final_integrity_note": "Report lists may bind actual raw bytes or the exactly recovered navigation-stripped scientific bytes; review_version_binding distinguishes them. Navigation links do not close any mathematical/source obligation.",
+        "scientist_corpus_complete": false
+      }
+    }
+  ],
+  "new_requirements": [
+    "Originalpublicationtrailsforcoveredcontributions",
+    "Sourcedhumanlifestoriesforeveryscientist",
+    "Authenticdocumentfacsimileswhereavailableandappropriate"
+  ],
+  "supplements": [
+    {
+      "id": "C11-S01",
+      "manuscript": "full_first_mathematical_manuscript",
+      "mathematics": "independent_review_in_progress",
+      "original_source_corpus": "two1924Kramersnotes_read;1925KH_andThomasKuhn_fullcollation_unfinished",
+      "presentation": "462MathJax0errors;7printsolutions;2scientificfigures;19pageprint"
+    }
+  ]
+}

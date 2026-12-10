@@ -1,0 +1,54 @@
+{
+  "url": "[local-preview]/book/lives/englert.html",
+  "http_status": 200,
+  "desktop_1440": {
+    "title": "François Englert — a documented life",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "documentWidth": 1440,
+    "documentHeight": 6811,
+    "bodyWidth": 1440,
+    "image": {
+      "complete": true,
+      "naturalWidth": 808,
+      "naturalHeight": 1082
+    },
+    "claimCount": 14,
+    "brokenFragments": [],
+    "localLinks": [
+      "../index.html",
+      "higgs.html",
+      "brout.html"
+    ]
+  },
+  "mobile_390": {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 390,
+    "documentHeight": 13050,
+    "bodyWidth": 390,
+    "mainWidth": 390,
+    "imageWidth": 354
+  },
+  "source_navigation_works": true,
+  "print_mode": {
+    "active": true,
+    "htmlBackground": "rgb(255, 255, 255)",
+    "bodyBackground": "rgb(255, 255, 255)",
+    "documentWidth": 390
+  },
+  "pdf_bytes": 537080,
+  "console_errors": [],
+  "page_errors": [],
+  "failed_requests": [],
+  "bad_responses": [],
+  "screenshots": [
+    "life-englert-desktop-1440.png",
+    "life-englert-mobile-390.png"
+  ],
+  "pdf": "life-englert-print-letter.pdf"
+}

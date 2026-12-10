@@ -1,0 +1,101 @@
+{
+  "chapter": "46",
+  "equations": [
+    {
+      "label": "46.1",
+      "meaning": "PV cancellation moments",
+      "status": "Independent math review completed by Terra: no further defect identified; Euclidean quadrature supports the calculation. Browser/print validation and final root review remain pending."
+    },
+    {
+      "label": "46.2",
+      "meaning": "Correlated-mass regulated one-loop vacuum-polarization tensor as the Feynman insertion i Pi",
+      "status": "Independent math review completed by Terra: no further defect identified; Euclidean quadrature supports the calculation. Browser/print validation and final root review remain pending."
+    },
+    {
+      "label": "46.3",
+      "meaning": "Finite-regulator transversality Ward check",
+      "status": "Independent math review completed by Terra: no further defect identified; Euclidean quadrature supports the calculation. Browser/print validation and final root review remain pending."
+    },
+    {
+      "label": "46.4",
+      "meaning": "Euclidean radial representation for squared denominator",
+      "status": "Independent math review completed by Terra: no further defect identified; Euclidean quadrature supports the calculation. Browser/print validation and final root review remain pending."
+    },
+    {
+      "label": "46.5",
+      "meaning": "PV logarithmic scalar before subtraction",
+      "status": "Independent math review completed by Terra: no further defect identified; Euclidean quadrature supports the calculation. Browser/print validation and final root review remain pending."
+    },
+    {
+      "label": "46.6",
+      "meaning": "Finite-regulator subtraction at Q0",
+      "status": "Independent math review completed by Terra: no further defect identified; Euclidean quadrature supports the calculation. Browser/print validation and final root review remain pending."
+    },
+    {
+      "label": "46.7",
+      "meaning": "Regulator-independent subtracted polarization",
+      "status": "Independent math review completed by Terra: no further defect identified; Euclidean quadrature supports the calculation. Browser/print validation and final root review remain pending."
+    },
+    {
+      "label": "46.8",
+      "meaning": "Exact one-electron threshold slope integral",
+      "status": "Independent math review completed by Terra: no further defect identified; Euclidean quadrature supports the calculation. Browser/print validation and final root review remain pending."
+    },
+    {
+      "label": "46.9",
+      "meaning": "Low-Q asymptotic slope",
+      "status": "Independent math review completed by Terra: no further defect identified; Euclidean quadrature supports the calculation. Browser/print validation and final root review remain pending."
+    },
+    {
+      "label": "46.10",
+      "meaning": "High-Q slope",
+      "status": "Independent math review completed by Terra: no further defect identified; Euclidean quadrature supports the calculation. Browser/print validation and final root review remain pending."
+    },
+    {
+      "label": "46.11",
+      "meaning": "One-loop beta coefficients in alpha and e",
+      "status": "Independent math review completed by Terra: no further defect identified; Euclidean quadrature supports the calculation. Browser/print validation and final root review remain pending."
+    },
+    {
+      "label": "46.12",
+      "meaning": "Solution of truncated one-loop flow equation",
+      "status": "Independent math review completed by Terra: no further defect identified; Euclidean quadrature supports the calculation. Browser/print validation and final root review remain pending."
+    }
+  ],
+  "notation": {
+    "alpha,e": "Renormalized coupling and charge, e^2=4 pi alpha.",
+    "Pi_munu,Pi": "Photon 1PI tensor and transverse dimensionless scalar.",
+    "ci,Mi": "Algebraic PV weights and masses; i=0 is the physical electron.",
+    "Q,Q0,m": "Euclidean momentum magnitudes, subtraction point, electron mass.",
+    "DeltaPi": "Subtracted polarization after regulator removal at fixed momenta.",
+    "beta": "Derivative with respect to log Q at stated perturbative order.",
+    "s": "x(1-x) inside Feynman-parameter integrals.",
+    "rho(kappa),R(a)": "Signed regulator mass spectrum and its Fourier transform, respectively.",
+    "S1,U": "First perturbative generator and time-dependent unitary transformation in PV1949 §3.",
+    "I2,J2": "Regulated radial integrals used in PV1949 §5 magnetic-moment calculation."
+  },
+  "remaining_technical": [
+    "Independent re-derive the sign and normalization of equations 46.2 and 46.5 in the declared insertion convention.",
+    "Expand the trace/Feynman-parameter/tensor-reduction calculation sufficiently to independently verify the claimed coefficient and surface-term cancellation.",
+    "Clarify whether two moment conditions suffice for every asserted Euclidean absolute-convergence step in the exact integrand, including after contraction and shift.",
+    "Check full print equation glyph bounds, since only static print CSS has been added so far."
+  ],
+  "supplementary_derivations": [
+    {
+      "label": "PV1949 §2",
+      "meaning": "Fourier transform of the discrete/continuous mass measure, equivalent zero moments, and Eq. (6) decoupling bound",
+      "status": "Continuous-spectrum Fourier derivative explicitly assumes finite total variation and finite first absolute moment; Terra review supports the moment/removal argument. Original-page image collation remains open."
+    },
+    {
+      "label": "PV1949 §3",
+      "meaning": "Time-dependent unitary transformation of Hamiltonian and observables; Schrödinger/interaction-picture first-order generator conditions and second-order expansion",
+      "status": "First-order generator corrected and independently checked; formal expansion only, original-page image collation remains open."
+    },
+    {
+      "label": "PV1949 §5",
+      "meaning": "Gordon decomposition, I2/J2 radial integrals and regulator-sensitive magnetic-moment contribution",
+      "status": "Unresolved text-layer Eq. (58) versus adjacent I2 value discrepancy; do not treat as independently derived. Original-page collation and historical/mathematical review remain open."
+    }
+  ],
+  "independent_review": "Independent math reviewer Terra found no further error in the selected one-loop mass conditions, Euclidean tensor reduction, scalar sign and 2 alpha/pi factor, fixed-path subtraction, threshold limits, beta coefficients, or truncated ODE. Reviewer also ran independent Euclidean quadrature; it supports, but does not prove, transversality/normalization."
+}

@@ -1,0 +1,329 @@
+{
+  "status": "author source inspection; independent history review pending",
+  "sources": [
+    {
+      "id": "Born1926a",
+      "edition": "original German scan",
+      "file": "born1926a.pdf",
+      "title": "Zur Quantenmechanik der Stoßvorgänge. [Vorläufige Mitteilung.]",
+      "authors": [
+        "Max Born"
+      ],
+      "journal": "Zeitschrift für Physik",
+      "volume": 37,
+      "pages": "863–867",
+      "year": 1926,
+      "receipt": "1926-06-25",
+      "doi": "10.1007/BF01397477",
+      "url": "https://www.fisicafundamental.net/relicario/doc/Born-1926.pdf",
+      "inspected_images": [
+        "863",
+        "864",
+        "865",
+        "866",
+        "867"
+      ],
+      "not_inspected_images": [],
+      "claims": [
+        "receipt on863",
+        "printed correction footnote865",
+        "philosophical qualification866"
+      ],
+      "issue_closure": "1926-07-10; original contentsVII image ch16-vol37-contents.png",
+      "publication_month": "publisher metadata December differs from original July closure; actual public-availability date unresolved",
+      "access_date": "2026-12-09",
+      "sha256": "81ace4732c03810c221e1dddc813338e11c60aecf82ba847ef004bffe76e2bab",
+      "bytes": 243679,
+      "rights": "No facsimile embedded in reader. Public viewability not used as a reuse license."
+    },
+    {
+      "id": "Born1926bOriginal",
+      "edition": "original German journal article extracted from public IA whole-volume scan",
+      "file": "born1926b-original-german.pdf",
+      "authors": [
+        "Max Born"
+      ],
+      "title": "Quantenmechanik der Stoßvorgänge",
+      "journal": "Zeitschrift für Physik",
+      "volume": 38,
+      "issue": "11–12",
+      "pages": "803–827",
+      "year": 1926,
+      "doi": "10.1007/BF01397184",
+      "receipt_printed": "1926-07-21",
+      "issue_closure": "1926-09-14; original contentsVII image ch16-vol38-contents.png",
+      "url": "https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1926_38",
+      "provenance": "ch16-original-extraction.json; shared C17 master preserved unchanged",
+      "inspected_images": [
+        803,
+        804,
+        805,
+        806,
+        807,
+        808,
+        809,
+        810,
+        811,
+        812,
+        813,
+        814,
+        815,
+        816,
+        817,
+        818,
+        819,
+        820,
+        821,
+        822,
+        823,
+        824,
+        825,
+        826,
+        827
+      ],
+      "passages": {
+        "805": "Wiener acknowledgment and mode weights",
+        "805–808": "energy and continuum normalization",
+        "809–810": "ordered factorial construction",
+        "811–814": "auxiliary real-wave energy balance",
+        "815–816": "angular endpoint asymptote",
+        "816–819": "3D iteration and outgoing/Fourier conventions",
+        "820–823": "inelastic channels and excitation/de-excitation",
+        "823–825": "provisional dipole/ray/Ci model and core exclusion",
+        "826–827": "Dymond letter report and practical indeterminism qualification"
+      },
+      "limits": "All page images viewed; independent scientific/history review pending. No broad convergence theorem inferred from original assertion816. Reported Einstein remark804 is not a dated verbatim transcript.",
+      "access_date": "2026-12-09",
+      "sha256": "798f1afbef2192f1ff2a73fe7990d89171c62e7adf248a8640351401f4af1ff6",
+      "bytes": 1093055,
+      "rights": "No facsimile embedded in reader. Public viewability not used as a reuse license."
+    },
+    {
+      "id": "Born1926bTranslation",
+      "edition": "D. H. Delphenich English translation, NOT original",
+      "file": "born1926b-delphenich-translation.pdf",
+      "authors": [
+        "Max Born"
+      ],
+      "title_original": "Quantenmechanik der Stoßvorgänge",
+      "journal": "Zeitschrift für Physik",
+      "volume": 38,
+      "original_pages": "803–827",
+      "year": 1926,
+      "doi": "10.1007/BF01397184",
+      "url": "https://www.informationphilosopher.com/solutions/scientists/born/QMCollisions2_1926.pdf",
+      "receipt_in_translation": "1926-07-21",
+      "receipt_publisher_metadata": "1926-07-21",
+      "issue_month_publisher_metadata": "November1926; actual release date unresolved",
+      "translation_header_year": 1927,
+      "access_history": "Initial Princeton HTTP401 and Springer HTML failures superseded by successful original IA acquisition; translation retained as separate edition.",
+      "inspected_translation_images": [
+        "1",
+        "13",
+        "19"
+      ],
+      "inspected_text": "Selected passages §§1–4,6–9; §5 angular asymptote on translation p13. Original German subsequently inspected and controls comparisons.",
+      "claims": [
+        "normalization conventions",
+        "ordered 1D factorial estimate",
+        "3D iteration without modern norm bound",
+        "inelastic wave numbers",
+        "Wiener acknowledgment in introduction",
+        "reported Dymond communication, not original letter"
+      ],
+      "access_date": "2026-12-09",
+      "sha256": "714d9efbb7eaddbcda54b850ff273c7b17d6823d867853c76ade9d384f529113",
+      "bytes": 171268,
+      "rights": "No facsimile embedded in reader. Public viewability not used as a reuse license."
+    },
+    {
+      "id": "BornGottingen",
+      "edition": "original German page images",
+      "authors": [
+        "Max Born"
+      ],
+      "title": "Zur Wellenmechanik der Stoßvorgänge",
+      "journal": "Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse aus dem Jahre 1926",
+      "pages": "146–160",
+      "volume_designation": 1926,
+      "presentation_printed": "1927-01-14",
+      "url": "https://gdz.sub.uni-goettingen.de/id/PPN252457811_1926",
+      "manifest": "ch16-gdz-manifest.json",
+      "inspected_images": [
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160
+      ],
+      "claims": [
+        "hydrogen projected interactions and amplitudes",
+        "current speed ratio155",
+        "total cross sections157–158",
+        "limiting coefficients159",
+        "absence of atomic hydrogen measurements160"
+      ],
+      "discrepancies": "p158eq41 printsPLUS before positive rational term; exact primitive requiresMINUS. PrintedPLUS propagates to p159eq43 threshold14.9 vs direct integration2048/729. p159eq44 full highenergy expression compared with modern result in log(3K/d_star) convention: close leading logarithmic coefficients, materially different constant sign/value. Independent mathematical reviewer located source signs; final recheck pending.",
+      "access_date": "2026-12-09",
+      "rights": "No facsimile embedded in reader. Public viewability not used as a reuse license."
+    },
+    {
+      "id": "Born1927Statistics",
+      "edition": "original German issue scan",
+      "file": "born1927-statistik-issue.pdf",
+      "authors": [
+        "Max Born"
+      ],
+      "title": "Quantenmechanik und Statistik",
+      "journal": "Die Naturwissenschaften",
+      "volume": 15,
+      "issue": 10,
+      "date_printed": "1927-03-11",
+      "pages": "238–242",
+      "doi": "10.1007/BF01504193",
+      "url": "https://dlibra.bibliotekaelblaska.pl/Content/61401/PDF/10.pdf",
+      "inspected_images": [
+        "238",
+        "239",
+        "240",
+        "241",
+        "242"
+      ],
+      "claims": [
+        "Runge memorial issue",
+        "statistical interpretation final-state coefficients",
+        "adiabatic discussion scoped to later chapter",
+        "scattering/excitation qualitative scope242"
+      ],
+      "access_date": "2026-12-09",
+      "sha256": "6001df7bf370941a63a9723ab39212f56f89e564462cf261a341137a1f73e024",
+      "bytes": 19796336,
+      "rights": "No facsimile embedded in reader. Public viewability not used as a reuse license."
+    },
+    {
+      "id": "Wentzel1926",
+      "edition": "original German scan extracted from public IA volume40",
+      "file": "wentzel1926-original.pdf",
+      "authors": [
+        "Gregor Wentzel"
+      ],
+      "title": "Zwei Bemerkungen über die Zerstreuung korpuskularer Strahlen als Beugungserscheinung",
+      "journal": "Zeitschrift für Physik",
+      "volume": 40,
+      "issue": 8,
+      "pages": "590–593",
+      "year": 1926,
+      "doi": "10.1007/BF01390457",
+      "receipt_printed": "1926-11-19",
+      "issue_closure_printed": "1926-12-22",
+      "url": "https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1927_40",
+      "inspected_images": [
+        590,
+        591,
+        592,
+        593
+      ],
+      "inspected_contents": "VI; ch16-vol40-contents.png",
+      "claims": [
+        "screened Born integral592–593",
+        "Born citations590 and named method592",
+        "Born146 advance-knowledge acknowledgment"
+      ],
+      "metadata_limit": "Crossref August1926 precedes printed receipt19November1926; not actual publication date. IA identifier1927 spans November1926–January1927.",
+      "access_date": "2026-12-09",
+      "sha256": "199994644cc56c7fe01188b4f5fad2bd20d418ded8cbe3d911d247260ece02bf",
+      "bytes": 171134,
+      "rights": "No facsimile embedded in reader. Public viewability not used as a reuse license."
+    },
+    {
+      "id": "LippmannSchwinger1950",
+      "edition": "original scan",
+      "file": "lippmann1950.pdf",
+      "authors": [
+        "B. A. Lippmann",
+        "Julian Schwinger"
+      ],
+      "title": "Variational Principles for Scattering Processes. I",
+      "journal": "Physical Review",
+      "volume": 79,
+      "pages": "469–480",
+      "date_printed": "1950-08-01",
+      "receipt": "1950-04-10",
+      "doi": "10.1103/PhysRev.79.469",
+      "url": "https://www.fisicafundamental.net/relicario/doc/Lippmann-Schwinger.pdf",
+      "inspected_images": [
+        "469",
+        "473",
+        "474",
+        "475"
+      ],
+      "claims": [
+        "stationary equations1.57–1.61p474",
+        "optical conservation discussion475"
+      ],
+      "limit": "Complete variational theory and later installments not claimed reconstructed.",
+      "access_date": "2026-12-09",
+      "sha256": "d41df614cfd2780e0c30722b8d3c86b25efc924bc6630ddd26ebbb5490dbc143",
+      "bytes": 1799988,
+      "rights": "No facsimile embedded in reader. Public viewability not used as a reuse license."
+    },
+    {
+      "id": "Born1954",
+      "edition": "official English Nobel lecture PDF; retrospective",
+      "file": "born1954-lecture.pdf",
+      "authors": [
+        "Max Born"
+      ],
+      "title": "The statistical interpretation of quantum mechanics",
+      "date": "1954-12-11",
+      "url": "https://www.nobelprize.org/uploads/2018/06/born-lecture.pdf",
+      "inspected_images": [
+        "opening page",
+        "printed257"
+      ],
+      "claims": [
+        "retrospective interpretation of contribution",
+        "continued objections by founders"
+      ],
+      "access_date": "2026-12-09",
+      "sha256": "b9dad46ccc992f0dd9e13de0ce322fe28f071e4fe497c61cd7ec34c1d8848842",
+      "bytes": 220402,
+      "rights": "No facsimile embedded in reader. Public viewability not used as a reuse license."
+    },
+    {
+      "id": "BornLife",
+      "edition": "scholarly secondary biography",
+      "file": "born-life.html",
+      "url": "https://www.deutsche-biographie.de/dbo016338.html",
+      "inspected": "genealogy, chronology, Emigration und Rückkehr, selected works",
+      "limit": "Table Edinburgh1936 vs narrative1937 unresolved. Original letters and legal/pension records not inspected.",
+      "access_date": "2026-12-09",
+      "sha256": "c04240773008610ab414bfe4ca68035ccf0a6c5bf3aa9cc00b32a990807a8a38",
+      "bytes": 139697,
+      "rights": "No facsimile embedded in reader. Public viewability not used as a reuse license."
+    },
+    {
+      "id": "BornBibliography",
+      "edition": "catalogue only",
+      "file": "born-bibliography.bib",
+      "url": "https://netlib.org/bibnet/authors/b/born-max.bib",
+      "inspected": "entries Born1926QSGa/QSGb/WSG and Born1927QSG plus selected-work reprints",
+      "limit": "Not a complete lifetime corpus reading. Metadata does not certify mathematics.",
+      "access_date": "2026-12-09",
+      "sha256": "5f50f77948491c6b27853f95c4073ae402927ae31b1f77d02ac0866f82095c1e",
+      "bytes": 1099307,
+      "rights": "No facsimile embedded in reader. Public viewability not used as a reuse license."
+    }
+  ],
+  "retrieval_log": "ch16-fetch-results.json"
+}

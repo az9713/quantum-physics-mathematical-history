@@ -1,0 +1,90 @@
+{
+  "chapter_sha256": "099ef23a818e119e4ef15a758b8ac511700bcc553b9259f03a04990e50456f25",
+  "desktop": {
+    "viewport": 1440,
+    "documentWidth": 1440,
+    "formulas": 295,
+    "mathErrors": 0,
+    "brokenAnchors": [],
+    "rawMath": false,
+    "svgCount": 327,
+    "details": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "figureOverflow": [
+      {
+        "width": 864,
+        "scroll": 864
+      }
+    ]
+  },
+  "mobile": {
+    "viewport": 390,
+    "documentWidth": 390,
+    "formulas": 295,
+    "mathErrors": 0,
+    "svgWidth": 354,
+    "figureWidth": 354
+  },
+  "page_errors": [],
+  "failed_requests": [],
+  "local_links": [
+    {
+      "href": "../index.html",
+      "exists": true
+    },
+    {
+      "href": "ch67.html",
+      "exists": true
+    },
+    {
+      "href": "../research/ch67-source-ledger.md",
+      "exists": true
+    },
+    {
+      "href": "../research/ch67-s01-proof-ledger.md",
+      "exists": true
+    },
+    {
+      "href": "../research/ch67-s01-source-ledger.md",
+      "exists": true
+    },
+    {
+      "href": "../research/ch67-s01-equation-ledger.md",
+      "exists": true
+    },
+    {
+      "href": "../research/ch67-s01-restart-checkpoint.md",
+      "exists": true
+    },
+    {
+      "href": "../research/ch67-s01-check.py",
+      "exists": true
+    }
+  ],
+  "all_local_links_exist": true,
+  "beforeprint": {
+    "initial": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "allOpen": true,
+    "count": 4
+  },
+  "restored_states": [
+    true,
+    false,
+    true,
+    false
+  ],
+  "pdf": "workspace\\book\\research\\ch67-s01-print.pdf",
+  "screenshots": [
+    "ch67-s01-reader-1440.png",
+    "ch67-s01-reader-390.png"
+  ]
+}

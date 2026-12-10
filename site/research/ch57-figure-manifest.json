@@ -1,0 +1,36 @@
+{
+  "chapter": "C57",
+  "script": "ch57_compute.py",
+  "generator": "Python standard library",
+  "inputs": {
+    "multiplet_weights": "explicit rows in the script and CSV",
+    "charge_rule": "Q/e=I3+Y/2"
+  },
+  "outputs": [
+    "ch57-weight-data.csv",
+    "ch57-weight-diagrams.svg"
+  ],
+  "checks": {
+    "multiplet_dimensions": {
+      "Meson octet": 8,
+      "Baryon octet": 8,
+      "Baryon decuplet": 10
+    },
+    "charge_is_half_integer": true,
+    "octet_weights_share_origin_count": 4,
+    "decuplet_row_counts_by_Y": {
+      "1": 4,
+      "0": 3,
+      "-1": 2,
+      "-2": 1
+    },
+    "omega_equal_spacing_prediction_MeV": 1685,
+    "observed_candidate_MeV": 1686,
+    "quoted_uncertainty_MeV": 12,
+    "candidate_minus_prediction_MeV": 1
+  },
+  "sha256": {
+    "ch57-weight-data.csv": "78f93e783f41c6911913fa94ca59af04387362779736cbd3bb459b999fcac89b",
+    "ch57-weight-diagrams.svg": "153537732e776a0deb37e92f0856da5d5663ac14dd1d235b9c0cdb27f86418ff"
+  }
+}

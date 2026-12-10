@@ -1,0 +1,239 @@
+{
+  "claims": [
+    {
+      "id": "C25-R01",
+      "anchor": "hessian",
+      "claim": "exact local Taylor and acoustic sumrule",
+      "hypotheses": "C3realpotential,translationinvariance;finiteN",
+      "proof_location": "25.1-25.4",
+      "dependencies": [],
+      "historical_sources": [
+        "C25-S01",
+        "C25-S05"
+      ],
+      "category": "exactconditionalmodernmodelresult",
+      "author_draft": "written",
+      "proof_review": "pendingdifferentmodel",
+      "history_review": "pendingdifferentmodel",
+      "acceptance": "notaccepted"
+    },
+    {
+      "id": "C25-R02",
+      "anchor": "fourier",
+      "claim": "exactfiniteunitaryFourierreduction",
+      "hypotheses": "periodiccelltranslation;positivemasses",
+      "proof_location": "25.5-25.6",
+      "dependencies": [
+        "C25-R01"
+      ],
+      "historical_sources": [
+        "C25-S03"
+      ],
+      "category": "exactconditionalmodernmodelresult",
+      "author_draft": "written",
+      "proof_review": "pendingdifferentmodel",
+      "history_review": "pendingdifferentmodel",
+      "acceptance": "notaccepted"
+    },
+    {
+      "id": "C25-R03",
+      "anchor": "polarizations",
+      "claim": "realnormalcoordinatesand3rN-3count",
+      "hypotheses": "Hessiankernel exactly3translations",
+      "proof_location": "Proposition25.2",
+      "dependencies": [
+        "C25-R02"
+      ],
+      "historical_sources": [
+        "C25-S03"
+      ],
+      "category": "exactconditionalmodernmodelresult",
+      "author_draft": "written",
+      "proof_review": "pendingdifferentmodel",
+      "history_review": "pendingdifferentmodel",
+      "acceptance": "notaccepted"
+    },
+    {
+      "id": "C25-R04",
+      "anchor": "diatomic",
+      "claim": "exacttwomassbranches/vectors",
+      "hypotheses": "nearestneighborscalarpositivespring",
+      "proof_location": "25.7-25.11",
+      "dependencies": [
+        "C25-R02"
+      ],
+      "historical_sources": [
+        "C25-S01"
+      ],
+      "category": "exactconditionalmodernmodelresult",
+      "author_draft": "written",
+      "proof_review": "pendingdifferentmodel",
+      "history_review": "pendingdifferentmodel",
+      "acceptance": "notaccepted"
+    },
+    {
+      "id": "C25-R05",
+      "anchor": "continuum",
+      "claim": "relaxedSchuracousticlimit",
+      "hypotheses": "thirdmoment;opticalgap;positivity;uniformpositiveG",
+      "proof_location": "25.12-25.16",
+      "dependencies": [
+        "C25-R02"
+      ],
+      "historical_sources": [
+        "C25-S05"
+      ],
+      "category": "exactconditionalmodernmodelresult",
+      "author_draft": "written",
+      "proof_review": "pendingdifferentmodel",
+      "history_review": "pendingdifferentmodel",
+      "acceptance": "notaccepted"
+    },
+    {
+      "id": "C25-R06",
+      "anchor": "quantization",
+      "claim": "finitequantumspectrum/operator",
+      "hypotheses": "finitepositiveoscillators;C13oscillatorbasis",
+      "proof_location": "25.17-25.18",
+      "dependencies": [
+        "C25-R03"
+      ],
+      "historical_sources": [
+        "C25-S05"
+      ],
+      "category": "exactconditionalmodernmodelresult",
+      "author_draft": "written",
+      "proof_review": "pendingdifferentmodel",
+      "history_review": "pendingdifferentmodel",
+      "acceptance": "notaccepted"
+    },
+    {
+      "id": "C25-R07",
+      "anchor": "quantization",
+      "claim": "thermalcovariance",
+      "hypotheses": "Tpositive;translationsremoved",
+      "proof_location": "25.19-25.20",
+      "dependencies": [
+        "C25-R06"
+      ],
+      "historical_sources": [],
+      "category": "exactconditionalmodernmodelresult",
+      "author_draft": "written",
+      "proof_review": "pendingdifferentmodel",
+      "history_review": "pendingdifferentmodel",
+      "acceptance": "notaccepted"
+    },
+    {
+      "id": "C25-R08",
+      "anchor": "thermodynamics",
+      "claim": "bulkheatcapacity/highT",
+      "hypotheses": "summableperiodizedconstants;fixedT;allLgrow",
+      "proof_location": "25.21-25.24",
+      "dependencies": [
+        "C25-R07"
+      ],
+      "historical_sources": [
+        "C25-S01",
+        "C25-S03"
+      ],
+      "category": "exactconditionalmodernmodelresult",
+      "author_draft": "written",
+      "proof_review": "pendingdifferentmodel",
+      "history_review": "pendingdifferentmodel",
+      "acceptance": "notaccepted"
+    },
+    {
+      "id": "C25-R09",
+      "anchor": "low-temperature",
+      "claim": "acousticcubiclawandconstant",
+      "hypotheses": "3linearuniformacousticbranches;positivec;othermodegap;bulkfirst",
+      "proof_location": "25.25-25.30",
+      "dependencies": [
+        "C25-R08"
+      ],
+      "historical_sources": [
+        "C25-S02"
+      ],
+      "category": "exactconditionalmodernmodelresult",
+      "author_draft": "written",
+      "proof_review": "pendingdifferentmodel",
+      "history_review": "pendingdifferentmodel",
+      "acceptance": "notaccepted"
+    },
+    {
+      "id": "C25-R10",
+      "anchor": "inverse",
+      "claim": "onephononweights/countinference",
+      "hypotheses": "linearweakscatter;specifiedrealb;calibratedresponse;independentPoissoncounts",
+      "proof_location": "25.31-25.35",
+      "dependencies": [
+        "C25-R07"
+      ],
+      "historical_sources": [],
+      "category": "exactconditionalmodernmodelresult",
+      "author_draft": "written",
+      "proof_review": "pendingdifferentmodel",
+      "history_review": "pendingdifferentmodel",
+      "acceptance": "notaccepted"
+    },
+    {
+      "id": "C25-R11",
+      "anchor": "anharmonic",
+      "claim": "quasiharmonicpressure/expansion",
+      "hypotheses": "finitepositiveC2volume-dependentfrequencies;positivebulkmodulus;localsolution",
+      "proof_location": "25.36-25.38",
+      "dependencies": [
+        "C25-R06",
+        "C25-R08"
+      ],
+      "historical_sources": [],
+      "category": "exactconditionalmodernmodelresult",
+      "author_draft": "written",
+      "proof_review": "pendingdifferentmodel",
+      "history_review": "pendingdifferentmodel",
+      "acceptance": "notaccepted"
+    },
+    {
+      "id": "C25-R12",
+      "anchor": "trap",
+      "claim": "kineticdepletion/peak/area",
+      "hypotheses": "positiveE,s,b;knownramp;constantyield;noretrapping",
+      "proof_location": "25.40-25.42",
+      "dependencies": [],
+      "historical_sources": [
+        "C25-S06"
+      ],
+      "category": "exactconditionalmodernmodelresult",
+      "author_draft": "written",
+      "proof_review": "pendingdifferentmodel",
+      "history_review": "pendingdifferentmodel",
+      "acceptance": "notaccepted"
+    },
+    {
+      "id": "C25-R13",
+      "anchor": "trap",
+      "claim": "fulltraceinverseuniqueness",
+      "hypotheses": "noiselessfullpositivecurve;completeemptying;constantyield",
+      "proof_location": "25.43",
+      "dependencies": [
+        "C25-R12"
+      ],
+      "historical_sources": [],
+      "category": "exactconditionalmodernmodelresult",
+      "author_draft": "written",
+      "proof_review": "pendingdifferentmodel",
+      "history_review": "pendingdifferentmodel",
+      "acceptance": "notaccepted"
+    }
+  ],
+  "notation_ledger": "chapters/ch25.html#scope-ledger",
+  "remaining_corpus_ledger": "research/ch25-author-handoff.md",
+  "solutions": [
+    "problem-mono",
+    "problem-relax",
+    "problem-observation",
+    "problem-dimension",
+    "problem-glow",
+    "problem-yield"
+  ]
+}

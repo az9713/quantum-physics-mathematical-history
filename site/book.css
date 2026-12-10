@@ -1,0 +1,82 @@
+:root{color-scheme:dark;--bg:#11161c;--panel:#1a232d;--fg:#e8edf3;--muted:#b0bdcb;--accent:#a9d8ef;--gold:#dec48e;--rule:#354451}*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:24px}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.8 Georgia,'Times New Roman',serif}main{max-width:920px;margin:44px auto 90px;padding:0 28px}h1,h2,h3,nav,summary,.eyebrow,label,button,select{font-family:system-ui,sans-serif}h1{font-size:clamp(2.2rem,5.7vw,3.8rem);line-height:1.12;letter-spacing:-.04em;margin:18px 0 24px}h2{font-size:1.5rem;line-height:1.35;border-bottom:1px solid var(--rule);padding-bottom:10px;margin:48px 0 20px}h3{font-size:1.05rem;line-height:1.5;margin:28px 0 12px}.eyebrow{font-size:.76rem;letter-spacing:.13em;text-transform:uppercase;color:var(--gold)}a{color:var(--accent);text-underline-offset:4px}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:3px}p{margin:17px 0}.lead{font-size:1.2rem}.small,.source-note,figcaption{font-size:.88rem;color:var(--muted)}.notice,.def,.prop,.lem,.thm,.history-note{background:var(--panel);border-left:3px solid var(--accent);padding:16px 21px;margin:24px 0}.notice,.history-note{border-color:var(--gold)}.proof{border-left:1px solid var(--rule);padding-left:22px;margin:22px 0}.proof-title{font-style:italic;font-weight:bold}.qed{white-space:nowrap}.toc{background:var(--panel);padding:20px 24px;margin:30px 0}.toc ol{padding-left:24px}.toc li{margin:7px 0}nav{display:flex;flex-wrap:wrap;gap:12px 24px;font-size:.85rem;border-block:1px solid var(--rule);padding:13px 0}figure{margin:30px 0;counter-increment:fig}body{counter-reset:fig}figure img,figure svg{display:block;width:100%;height:auto}figcaption{margin-top:12px;line-height:1.65}figcaption:before{content:'Fig. 1.' counter(fig) '. ';font-weight:bold;color:var(--accent)}.table-scroll{overflow-x:auto;max-width:100%}table{border-collapse:collapse;width:100%;font-size:.9rem;margin:24px 0}th,td{padding:11px 14px;text-align:left;border:1px solid var(--rule);vertical-align:top}th{background:var(--panel)}details{margin:20px 0;border:1px solid var(--rule);padding:15px 19px}summary{cursor:pointer;font-size:.9rem;color:var(--accent)}code,pre{font-family:Consolas,monospace}code{font-size:.85em}pre{background:var(--panel);padding:20px;overflow:auto;font-size:.8rem;line-height:1.55}mjx-container:not([display="true"]){display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;vertical-align:middle}mjx-container:not([display="true"])::-webkit-scrollbar{display:none}mjx-container[display="true"]{max-width:100%;overflow-x:auto;overflow-y:hidden;padding-block:3px}.references li{margin-bottom:15px}li{margin-bottom:9px}.problem{margin:25px 0}.wide main{max-width:1150px}.chapter-plan summary{font-size:1rem;font-weight:650}.chapter-plan .meta{font:13px/1.7 system-ui,sans-serif;color:var(--muted);margin:10px 0}.controls{display:flex;flex-wrap:wrap;gap:13px;align-items:center;margin:24px 0}select,input,button{background:var(--panel);color:var(--fg);border:1px solid #657b8d;padding:11px 14px;border-radius:4px;font:15px system-ui,sans-serif}input{min-width:190px;flex:1}button{cursor:pointer}.map{background:var(--panel);padding:15px;margin:24px 0;overflow-x:auto}.map svg{min-width:600px;max-width:100%;height:auto}.map text{font-family:system-ui,sans-serif;fill:var(--fg)}.map .edge{stroke:#86a6ba;fill:none;stroke-width:1.5}.map .bridge-edge{stroke-dasharray:5 4}.map .node{fill:#202d39;stroke:#69879b}.map .root{fill:#31455a;stroke:var(--gold)}.map a{cursor:pointer}.footer{border-top:1px solid var(--rule);padding-top:20px;margin-top:50px;color:var(--muted);font-size:.85rem}@media(max-width:650px){main{padding:0 18px;margin-top:28px}.proof{padding-left:14px}body{font-size:17px}h2{font-size:1.32rem}.notice,.prop,.lem,.def{padding:13px 15px}}@media print{body{background:white;color:#111;font-size:11pt}main{max-width:none;margin:0;padding:0}nav,.controls{display:none}.notice,.prop,.lem,.thm,.def,.toc,.history-note,th{background:transparent;color:#111}.small,.source-note,figcaption,.footer{color:#444}a{color:#111}.proof{break-inside:auto}h2,h3{break-after:avoid}figure{break-inside:avoid}details{display:block}details>*{display:block}.map{background:white}.map text{fill:#111}}
+
+select{max-width:100%;min-width:0}.chapter-plan p{overflow-wrap:anywhere}
+
+mjx-container[display="true"]{min-width:0!important;width:100%;max-width:100%;display:block;overflow-x:auto;overflow-y:hidden}figure{overflow-x:auto}figure img{min-width:680px}@media print{figure img{min-width:0}}
+
+body{--chapter-number:"1"}figcaption:before{content:"Fig. " var(--chapter-number) "." counter(fig) ". "}
+body[data-chapter="1"]{--chapter-number:"1"}
+body[data-chapter="2"]{--chapter-number:"2"}
+body[data-chapter="3"]{--chapter-number:"3"}
+body[data-chapter="4"]{--chapter-number:"4"}
+body[data-chapter="5"]{--chapter-number:"5"}
+body[data-chapter="6"]{--chapter-number:"6"}
+body[data-chapter="7"]{--chapter-number:"7"}
+body[data-chapter="8"]{--chapter-number:"8"}
+body[data-chapter="9"]{--chapter-number:"9"}
+body[data-chapter="10"]{--chapter-number:"10"}
+body[data-chapter="11"]{--chapter-number:"11"}
+body[data-chapter="12"]{--chapter-number:"12"}
+body[data-chapter="13"]{--chapter-number:"13"}
+body[data-chapter="14"]{--chapter-number:"14"}
+body[data-chapter="15"]{--chapter-number:"15"}
+body[data-chapter="16"]{--chapter-number:"16"}
+body[data-chapter="17"]{--chapter-number:"17"}
+body[data-chapter="18"]{--chapter-number:"18"}
+body[data-chapter="19"]{--chapter-number:"19"}
+body[data-chapter="20"]{--chapter-number:"20"}
+body[data-chapter="21"]{--chapter-number:"21"}
+body[data-chapter="22"]{--chapter-number:"22"}
+body[data-chapter="23"]{--chapter-number:"23"}
+body[data-chapter="24"]{--chapter-number:"24"}
+body[data-chapter="25"]{--chapter-number:"25"}
+body[data-chapter="26"]{--chapter-number:"26"}
+body[data-chapter="27"]{--chapter-number:"27"}
+body[data-chapter="28"]{--chapter-number:"28"}
+body[data-chapter="29"]{--chapter-number:"29"}
+body[data-chapter="30"]{--chapter-number:"30"}
+body[data-chapter="31"]{--chapter-number:"31"}
+body[data-chapter="32"]{--chapter-number:"32"}
+body[data-chapter="33"]{--chapter-number:"33"}
+body[data-chapter="34"]{--chapter-number:"34"}
+body[data-chapter="35"]{--chapter-number:"35"}
+body[data-chapter="36"]{--chapter-number:"36"}
+body[data-chapter="37"]{--chapter-number:"37"}
+body[data-chapter="38"]{--chapter-number:"38"}
+body[data-chapter="39"]{--chapter-number:"39"}
+body[data-chapter="40"]{--chapter-number:"40"}
+body[data-chapter="41"]{--chapter-number:"41"}
+body[data-chapter="42"]{--chapter-number:"42"}
+body[data-chapter="43"]{--chapter-number:"43"}
+body[data-chapter="44"]{--chapter-number:"44"}
+body[data-chapter="45"]{--chapter-number:"45"}
+body[data-chapter="46"]{--chapter-number:"46"}
+body[data-chapter="47"]{--chapter-number:"47"}
+body[data-chapter="48"]{--chapter-number:"48"}
+body[data-chapter="49"]{--chapter-number:"49"}
+body[data-chapter="50"]{--chapter-number:"50"}
+body[data-chapter="51"]{--chapter-number:"51"}
+body[data-chapter="52"]{--chapter-number:"52"}
+body[data-chapter="53"]{--chapter-number:"53"}
+body[data-chapter="54"]{--chapter-number:"54"}
+body[data-chapter="55"]{--chapter-number:"55"}
+body[data-chapter="56"]{--chapter-number:"56"}
+body[data-chapter="57"]{--chapter-number:"57"}
+body[data-chapter="58"]{--chapter-number:"58"}
+body[data-chapter="59"]{--chapter-number:"59"}
+body[data-chapter="60"]{--chapter-number:"60"}
+body[data-chapter="61"]{--chapter-number:"61"}
+body[data-chapter="62"]{--chapter-number:"62"}
+body[data-chapter="63"]{--chapter-number:"63"}
+body[data-chapter="64"]{--chapter-number:"64"}
+body[data-chapter="65"]{--chapter-number:"65"}
+body[data-chapter="66"]{--chapter-number:"66"}
+body[data-chapter="67"]{--chapter-number:"67"}
+body[data-chapter="68"]{--chapter-number:"68"}
+body[data-chapter="69"]{--chapter-number:"69"}
+body[data-chapter="70"]{--chapter-number:"70"}
+body[data-chapter="71"]{--chapter-number:"71"}
+body[data-chapter="72"]{--chapter-number:"72"}
+figure.document img{min-width:0;max-width:100%;height:auto;background:white}figure.document a{display:block}.document-transcript{border-left:2px solid var(--gold);padding-left:18px}.document-transcript p{margin:8px 0}
+body:not([data-chapter]) figure.document figcaption:before{content:"Document " counter(fig) ". "}
+@media print{details>summary{color:#111!important}}

@@ -1,0 +1,362 @@
+{
+  "chapter": "C17",
+  "status": "Author source investigation; independent history review pending",
+  "read_limit": "Acquired full masters and extracts are not claims that all their pages were read. Image inspection and extracted-text reading are distinguished below.",
+  "primary_sources": [
+    {
+      "id": "D25",
+      "authors": [
+        "P. A. M. Dirac"
+      ],
+      "title": "The Fundamental Equations of Quantum Mechanics",
+      "journal": "Proceedings of the Royal Society of London, Series A",
+      "volume": "109",
+      "pages": "642-653",
+      "year": 1925,
+      "doi": "10.1098/rspa.1925.0150",
+      "master": "sources/primary/ch17_dirac1925.pdf",
+      "image_pages_viewed": [
+        642,
+        648,
+        649,
+        651
+      ],
+      "text_passages_read": "645-651",
+      "claims": [
+        "Receipt 7 November 1925 on first page",
+        "Commutator derivations and ordering qualifications",
+        "Canonical relations and Poisson correspondence are not unrestricted quantization-map theorem"
+      ],
+      "rights": "Research source linked, no facsimile embedded",
+      "metadata_qualification": "Issue date1December1925 comes from prepended JSTOR metadata sheet, not a facsimile original issue cover"
+    },
+    {
+      "id": "D26",
+      "authors": [
+        "P. A. M. Dirac"
+      ],
+      "title": "Quantum Mechanics and a Preliminary Investigation of the Hydrogen Atom",
+      "journal": "Proceedings of the Royal Society of London, Series A",
+      "volume": "110",
+      "pages": "561-579",
+      "year": 1926,
+      "doi": "10.1098/rspa.1926.0034",
+      "master": "sources/primary/ch17_rspa110_volume.pdf",
+      "extract": "sources/primary/ch17_dirac1926hydrogen_extract.pdf",
+      "master_pdf_pages_one_based": [
+        578,
+        596
+      ],
+      "image_pages_viewed": [
+        561,
+        562,
+        564
+      ],
+      "text_passages_read": "No OCR text in acquired original PDF",
+      "claims": [
+        "Receipt 22 January 1926",
+        "Independent Born-Heisenberg-Jordan acknowledgment footnote561",
+        "q-number terminology and no-zero-divisor assumption562"
+      ],
+      "limits": "No claim to reconstruct later hydrogen argument here"
+    },
+    {
+      "id": "J26a",
+      "authors": [
+        "P. Jordan"
+      ],
+      "title": "Über kanonische Transformationen in der Quantenmechanik",
+      "journal": "Zeitschrift für Physik",
+      "volume": "37",
+      "pages": "383-386",
+      "year": 1926,
+      "doi": "10.1007/BF01397110",
+      "extract": "sources/primary/ch17_jordan1926canonicali_extract.pdf",
+      "image_pages_viewed": [
+        383,
+        384,
+        385,
+        386
+      ],
+      "claims": [
+        "Receipt27April1926",
+        "Formal similarity and differential equation383-384",
+        "Point transformations and Hermitian ordering385-386",
+        "Wentzel credited footnote383"
+      ],
+      "limits": "Source formal power-series argument is not promoted to general unbounded-operator theorem"
+    },
+    {
+      "id": "J26b",
+      "authors": [
+        "P. Jordan"
+      ],
+      "title": "Über kanonische Transformationen in der Quantenmechanik. II",
+      "journal": "Zeitschrift für Physik",
+      "volume": "38",
+      "pages": "513-517",
+      "year": 1926,
+      "doi": "10.1007/BF01397170",
+      "extract": "sources/primary/ch17_jordan1926canonicalii_extract.pdf",
+      "image_pages_viewed": [
+        513,
+        514,
+        515,
+        516,
+        517
+      ],
+      "claims": [
+        "Receipt6July1926",
+        "Ordered exponential definition513",
+        "Earlier Hermiticity proof correction515",
+        "Convergence definition reservation and singular inverse516-517"
+      ],
+      "modern_reconstruction": "Finite-vector ladder sum T(c)e_m=(1-epsilon*c)^m e_m, exact domain and unitarity conditions",
+      "literal_formula_checks": [
+        "Page515 equation3 p=P s+Vprime gives P=(p-Vprime)/s in the written right-multiplier order; printed6 instead has plus; one-variable corrected rearrangement and symmetric momentum fully derived, no cause/novelty claim",
+        "Page516 singular contradiction uses reciprocal of canonical alpha; ladder alpha=a-dagger has no right inverse because its range excludes vacuum; convergent ladder model does not share source cancellation hypothesis"
+      ]
+    },
+    {
+      "id": "D27",
+      "authors": [
+        "P. A. M. Dirac"
+      ],
+      "title": "The Physical Interpretation of the Quantum Dynamics",
+      "journal": "Proceedings of the Royal Society of London, Series A",
+      "volume": "113",
+      "pages": "621-641",
+      "year": 1927,
+      "doi": "10.1098/rspa.1927.0012",
+      "master": "sources/primary/ch17_dirac1927.pdf",
+      "image_pages_viewed": [
+        621,
+        625,
+        628,
+        631,
+        633,
+        634,
+        636,
+        637,
+        638,
+        641
+      ],
+      "text_passages_read": "621-641 selected relevant passages including623-630,632-640",
+      "claims": [
+        "Receipt2December1926",
+        "JSTOR metadata issue1January1927",
+        "Delta caveat625",
+        "Similarity and label changes628-630",
+        "Composition631",
+        "Differential substitution633-636",
+        "Average postulate637 and interval indicators638",
+        "Concluding interpretation641"
+      ],
+      "literal_issue": "Taylor delta-series argument on633 is not valid for all Schwartz tests; explicit smooth nonanalytic counterexample given",
+      "metadata_qualification": "Issue date1January1927 comes from prepended JSTOR metadata sheet, not a facsimile original issue cover"
+    },
+    {
+      "id": "JN",
+      "authors": [
+        "P. Jordan"
+      ],
+      "title": "Über eine neue Begründung der Quantenmechanik",
+      "journal": "Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse",
+      "volume_designation": "1926",
+      "pages": "161-169",
+      "presentation_date": "1927-01-14",
+      "archive": "https://gdz.sub.uni-goettingen.de/download/pdf/PPN252457811_1926/LOG_0020.pdf",
+      "master": "sources/primary/ch17_jordan1926note.pdf",
+      "image_pages_viewed": [
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169
+      ],
+      "claims": [
+        "Presented by Born14January1927 despite1926boundvolume",
+        "Pauli credit and two postulates161-162",
+        "Supplementary amplitude164",
+        "Explicit plausibility rather than rigorous proof165",
+        "Point indicator identity kernel166-167",
+        "Generalized jump interpretation168-169"
+      ],
+      "literal_issue": "Ordinary function one at equality and zero elsewhere cannot be Lebesgue identity kernel; distributional modern repair explicitly separated"
+    },
+    {
+      "id": "J27a",
+      "authors": [
+        "P. Jordan"
+      ],
+      "title": "Über eine neue Begründung der Quantenmechanik",
+      "journal": "Zeitschrift für Physik",
+      "volume": "40",
+      "pages": "809-838",
+      "year": 1927,
+      "doi": "10.1007/BF01390903",
+      "extract": "sources/primary/ch17_jordan1927i_extract.pdf",
+      "image_pages_viewed": [
+        809,
+        811,
+        812,
+        813,
+        814,
+        832,
+        835
+      ],
+      "text_passages_read": "809-815 and835-838 selected passages",
+      "other_images_viewed": [
+        "volume40contentsviii"
+      ],
+      "claims": [
+        "Receipt18December1926",
+        "Issue closed18January1927, not identified as universal first public availability",
+        "London/Dirac proof note809",
+        "Born/Pauli interpretation811-812",
+        "PostulatesA-D813-814",
+        "Convergence/continuous notation caveat814"
+      ],
+      "correction": "J27b p1 footnote corrects J27a p832eq1; not silently omitted",
+      "limits": "Full relativistic and second-stage matrix reconstruction remains separate obligation",
+      "literal_formula_checks": [
+        "Page814 equation18 x is momentum p, y is coordinate q: forward exp(-ipq/hbar)",
+        "Page814 equation20 visibly prints dy while its free/integrated labels require source-critical collation; not silently transcribed in chapter",
+        "Page832 equation1 original phi/psi-star corrected explicitly by J27b1 to phi-star/psi; complete local corrected integral displayed"
+      ]
+    },
+    {
+      "id": "J27b",
+      "authors": [
+        "P. Jordan"
+      ],
+      "title": "Über eine neue Begründung der Quantenmechanik. II",
+      "journal": "Zeitschrift für Physik",
+      "volume": "44",
+      "pages": "1-25",
+      "year": 1927,
+      "doi": "10.1007/BF01391714",
+      "extract": "sources/primary/ch17_jordan1927ii_extract.pdf",
+      "image_pages_viewed": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        16,
+        17,
+        18,
+        23,
+        24,
+        25
+      ],
+      "text_passages_read": "1-3,14-19,22-25 selected passages",
+      "other_images_viewed": [
+        "volume44firstdoubleissuecontents"
+      ],
+      "claims": [
+        "Receipt3June1927",
+        "Issue closed27July1927",
+        "Correction toJ27ap832formula1 in firstpagefootnote",
+        "Repeated discussions withDirac acknowledged3",
+        "Representation shift16-17",
+        "Proof/hypothesis reservation18",
+        "Pauli matrices23-24 and half-angle weights25",
+        "Bohr/InternationalEducationBoard acknowledgment25"
+      ],
+      "limits": "Full simultaneous spectral theorem and physical spin representation not proved by this chapter's finite basis algebra",
+      "literal_formula_checks": [
+        "Pages6(C)-7 explicitly use plus-i phase in pair labels, distinguishing minus-i in I",
+        "Page1 correction: phi to phi-star, psi-star to psi; Heisenberg matrices identified with I835 scheme(1;W,t)",
+        "Page24 equation10 matrices have factor1/2 and negative usual sigma-y sign; C17 displays exact signs and angular-momentum scaling"
+      ]
+    },
+    {
+      "id": "DT26",
+      "authors": [
+        "P. A. M. Dirac"
+      ],
+      "title": "On the Theory of Quantum Mechanics",
+      "journal": "Proceedings of the Royal Society of London, Series A",
+      "volume": "112",
+      "year": 1926,
+      "pages": "661-677",
+      "doi": "10.1098/rspa.1926.0133",
+      "url": "https://ethw-images.s3.us-east-va.perf.cloud.ovh.us/ieee/0/06/P2_Proc._R._Soc._Lond._A-1926-Dirac-661-77.pdf",
+      "master": "sources/primary/ch17_dirac1926theory.pdf",
+      "image_pages_viewed": [
+        661,
+        677
+      ],
+      "claims": [
+        "Receipt26August1926;coverpublication1October1926",
+        "Literalplus-signmomentumsubstitution661",
+        "Coherentphaseaveragingqualification677"
+      ],
+      "limits": "Complete article acquired, only first/final page images inspected; remaining technical argument separate obligation",
+      "metadata_qualification": "Publication date1October1926 from modern publisher metadata front matter, original first-page receipt26August1926 separately inspected"
+    },
+    {
+      "id": "G46",
+      "authors": [
+        "H. J. Groenewold"
+      ],
+      "title": "On the Principles of Elementary Quantum Mechanics",
+      "journal": "Physica",
+      "volume": "12",
+      "year": 1946,
+      "pages": "405-460",
+      "doi": "10.1016/S0031-8914(46)80059-4",
+      "url": "https://www.rug.nl/research/vsi/events/groenewold/groenewold-article.pdf",
+      "master": "sources/primary/ch17_groenewold1946.pdf",
+      "image_pages_viewed": [
+        449,
+        450
+      ],
+      "claims": [
+        "Cubicbracketobstruction4.06-4.13; C17specializationsetsadditionalsquare/cubicconstantstozero"
+      ],
+      "limits": "No reconstruction of rest of article"
+    }
+  ],
+  "secondary_and_metadata": [
+    {
+      "id": "DJ",
+      "source": "Duncan and Janssen2013; accessed2012preprint",
+      "file": "sources/primary/ch17_duncan_janssen2013.pdf",
+      "read": "pp2-3,29-34 and selected reconstruction passages",
+      "claims": "Contemporary correspondence reproduced through scholarly transcription, not inspected manuscriptletter",
+      "literal_issue": "p2 parenthetical1916 conflicts with sameparagraph/context1926; chapter uses explicitly contextual1926"
+    },
+    {
+      "id": "DA26",
+      "doi": "10.1017/S0305004100015231",
+      "access": "Bibliographic and abstract record only; original not inspected",
+      "obligation": "q-number algebra continuation remains in contribution ledger"
+    },
+    {
+      "id": "L26",
+      "access": "Duke institutional publication list; Jordan809 original acknowledgment",
+      "obligation": "London originals and full contribution reconstruction not claimed"
+    }
+  ],
+  "metadata_conflicts": [
+    {
+      "source": "Springer webpageBF01390903",
+      "display": "received18October1926; issueNovember1927",
+      "controlling_original": "p809received18December1926; contentsissueclosed18January1927"
+    },
+    {
+      "source": "Springer webpageBF01391714",
+      "display": "issueJanuary1927",
+      "controlling_original": "p1received3June1927; firstdoubleissueclosed27July1927"
+    }
+  ],
+  "acceptance": "No independent historical acceptance yet",
+  "access_date": "2026-12-09",
+  "repair_status": "Actual independent mathematical/source-use repair recheck PASS at 4004debaac5ab4d32223952495082d0afc290cfd11f748c2f8309a498381ad42; reviews/ch17-mathematics.md. Separate historical acceptance remains pending root integration."
+}

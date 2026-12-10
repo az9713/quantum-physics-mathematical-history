@@ -1,0 +1,38 @@
+{
+  "model": "one-dimensional harmonic oscillator",
+  "n": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "up": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "down": [
+    0,
+    -1,
+    -2,
+    -3,
+    -4,
+    -5
+  ],
+  "sum": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "check_all_unity": true,
+  "figure_sha256": "77cb85e16060eefe20fb2be7291b3172c80a4ee8285c101d200db6ea74635996",
+  "matplotlib": "3.9.3"
+}

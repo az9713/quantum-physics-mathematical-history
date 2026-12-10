@@ -1,0 +1,55 @@
+{
+  "chapter": "C41",
+  "manuscript_sha256": "58eb3a03d66145c884e7e81961aadbe8e60e9a341aae7f2aa0cd5d089ab9c2e3",
+  "status": "author freeze; independent mathematics and history reviews pending",
+  "created_utc": "2026-12-09T13:52:02.560102+00:00",
+  "items": [
+    {
+      "symbol": "\\(\\approx\\)",
+      "meaning": "Equality after restriction to the specified regular constraint surface; it does not license differentiation of a substituted equation."
+    },
+    {
+      "symbol": "Primary / secondary",
+      "meaning": "Origin in the Legendre image / consistency; separate from first / second class."
+    },
+    {
+      "symbol": "First class",
+      "meaning": "Bracket zero on the surface with every complete constraint; full gauge generators require the action and linked parameters."
+    },
+    {
+      "symbol": "\\(\\{\\ ,\\ \\}_D\\)",
+      "meaning": "Second-class Dirac bracket; ordinary product of classical functions still commutes."
+    },
+    {
+      "symbol": "\\(\\omega,\\Pi^{ab}\\)",
+      "meaning": "Symplectic form and its Poisson tensor \\(-\\Omega^{-1}\\); not the Maxwell momentum \\(\\Pi\\)."
+    },
+    {
+      "symbol": "\\(\\phi,\\chi\\) in the particle example",
+      "meaning": "Mass-shell constraint and moving clock; canonical covector \\(p_\\mu=-P_\\mu\\) for the chosen negative action."
+    },
+    {
+      "symbol": "\\(\\varphi,\\Pi,\\pi_\\varphi\\)",
+      "meaning": "Maxwell scalar potential, vector canonical momentum \\(-\\varepsilon_0E\\), and scalar primary momentum."
+    },
+    {
+      "symbol": "\\(K,K_+,d,M\\)",
+      "meaning": "Finite symmetric reciprocal set, one half of its nonzero pairs, scalar dimension \\(1+2|K_+|\\), positive-frequency oscillator dimension \\(4|K_+|\\)."
+    },
+    {
+      "symbol": "\\(\\Delta^{-1}\\)",
+      "meaning": "Only the explicit inverse on mean-zero modes, extended by zero on the mean when defining projections."
+    },
+    {
+      "symbol": "Quantum constraint",
+      "meaning": "A specified operator/domain or physical averaging prescription; no automatic replacement of every weak classical equality by an operator identity."
+    }
+  ],
+  "conventions": [
+    "omega=sum dq wedge dp; i_XF omega=dF; X_G F={F,G}; Poisson tensor=-Omega inverse",
+    "canonical particle covector p_mu=-physical P_mu because S=-mc proper length",
+    "Maxwell Pi=-epsilon0 E; scalar potential varphi; all finite classical coefficients real",
+    "quantum inner product conjugate-linear first; commutator identities on stated invariant cores",
+    "SI electromagnetic units; numerical figures dimensionless and separately normalized"
+  ]
+}

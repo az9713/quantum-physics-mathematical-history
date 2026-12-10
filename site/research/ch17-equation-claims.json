@@ -1,0 +1,306 @@
+[
+  {
+    "id": "C17-E01",
+    "equation": "17.1",
+    "statement": "Rotated two-state outcome",
+    "hypotheses_domain": "Finite normalized pure state; Born postulate",
+    "category": "Exact model consequence",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E02",
+    "equation": "17.2",
+    "statement": "Complete-basis transformation",
+    "hypotheses_domain": "Complete orthonormal bases; ell2 coordinates",
+    "category": "Exact theorem",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E03",
+    "equation": "17.3",
+    "statement": "Two orthogonality identities",
+    "hypotheses_domain": "Complete bases; Cauchy-Schwarz convergence",
+    "category": "Exact theorem",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E04",
+    "equation": "17.4",
+    "statement": "Amplitude composition",
+    "hypotheses_domain": "Complete intermediate orthonormal basis",
+    "category": "Exact theorem",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E05",
+    "equation": "17.5",
+    "statement": "Transported operator and domain",
+    "hypotheses_domain": "Unitary onto V; densely defined A",
+    "category": "Definition",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E06",
+    "equation": "17.6",
+    "statement": "Adjoint domain transport",
+    "hypotheses_domain": "Same hypotheses; full adjoint test",
+    "category": "Exact theorem",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E07",
+    "equation": "17.7",
+    "statement": "Spectral projection invariance",
+    "hypotheses_domain": "Self-adjoint A; C14 spectral theorem",
+    "category": "Exact theorem",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E08",
+    "equation": "17.8",
+    "statement": "Diagonal operator domain",
+    "hypotheses_domain": "Real diagonal multiplier; weighted ell2",
+    "category": "Exact realization",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E09",
+    "equation": "17.9",
+    "statement": "Boundary-phase momentum transport",
+    "hypotheses_domain": "AC functions, L2 derivative, twisted boundary",
+    "category": "Exact realization",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E10",
+    "equation": "17.10",
+    "statement": "Interference cross terms",
+    "hypotheses_domain": "Finite sums; direct coherent process",
+    "category": "Exact algebra",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E11",
+    "equation": "17.11",
+    "statement": "Nonunitary similarity counterexample",
+    "hypotheses_domain": "C2 fixed Euclidean metric",
+    "category": "Exact counterexample",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E12",
+    "equation": "17.12",
+    "statement": "Physical Fourier kernel",
+    "hypotheses_domain": "Schwartz absolute integral; L2 extension C14",
+    "category": "Exact model",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E13",
+    "equation": "17.13",
+    "statement": "Gaussian regularized completeness",
+    "hypotheses_domain": "epsilon>0; S(R2) test pairing",
+    "category": "Exact theorem",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E14",
+    "equation": "17.14",
+    "statement": "Test limit and quantitative bound",
+    "hypotheses_domain": "S(R2); integrable derivative supremum",
+    "category": "Exact bound",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E15",
+    "equation": "17.15",
+    "statement": "Delta-square divergence",
+    "hypotheses_domain": "Nonnegative compact smooth test nonzero at0",
+    "category": "Exact counterexample",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E16",
+    "equation": "17.16",
+    "statement": "Fourier operator transport",
+    "hypotheses_domain": "Full weighted/weak derivative domains C14",
+    "category": "Exact realization",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E17",
+    "equation": "17.17",
+    "statement": "Hermite wave-sequence map",
+    "hypotheses_domain": "C13 Hermite completeness",
+    "category": "Exact model",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E18",
+    "equation": "17.18",
+    "statement": "Weak Hermite kernel completeness",
+    "hypotheses_domain": "Product L2 test pairing; norm limit",
+    "category": "Exact theorem",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E19",
+    "equation": "17.19",
+    "statement": "Mixed block unitary",
+    "hypotheses_domain": "C directsum L2; normalized g",
+    "category": "Exact model",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E20",
+    "equation": "17.20",
+    "statement": "Four mixed kernels",
+    "hypotheses_domain": "Delta denotes identity; rank-one terms bounded",
+    "category": "Exact model",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E21",
+    "equation": "17.21",
+    "statement": "Reference measure reweighting",
+    "hypotheses_domain": "0<w<infinity a.e.; nu=w*mu",
+    "category": "Exact theorem",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E22",
+    "equation": "17.22",
+    "statement": "Two-channel energy transform",
+    "hypotheses_domain": "Free line particle; E>0; counting signs+dE",
+    "category": "Exact model",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E23",
+    "equation": "17.23",
+    "statement": "Nonlinear point coordinate unitary",
+    "hypotheses_domain": "F=ell*sinh(x/ell); flat dx,dy",
+    "category": "Exact model",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E24",
+    "equation": "17.24",
+    "statement": "Old observables in new coordinates",
+    "hypotheses_domain": "Cc infinity common core; chain rule",
+    "category": "Exact model",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E25",
+    "equation": "17.25",
+    "statement": "New self-adjoint pair domains",
+    "hypotheses_domain": "Pi=V inverse P_y V; Q real multiplication",
+    "category": "Exact realization",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E26",
+    "equation": "17.26",
+    "statement": "Symmetric derivative momentum",
+    "hypotheses_domain": "Core action plus transported closure",
+    "category": "Exact model",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E27",
+    "equation": "17.27",
+    "statement": "Incompatible global quantization axioms",
+    "hypotheses_domain": "Polynomial assignment; common invariant test domain",
+    "category": "No-go hypothesis",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E28",
+    "equation": "17.28",
+    "statement": "Normal-order identities",
+    "hypotheses_domain": "[X,P]=i hbar on invariant domain",
+    "category": "Exact algebra",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E29",
+    "equation": "17.29",
+    "statement": "First quartic prescription",
+    "hypotheses_domain": "Cubic power and Poisson rule hypotheses",
+    "category": "Exact conditional algebra",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E30",
+    "equation": "17.30",
+    "statement": "Products of forced cubic operators",
+    "hypotheses_domain": "Common invariant domain",
+    "category": "Exact algebra",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E31",
+    "equation": "17.31",
+    "statement": "Inconsistent second quartic prescription",
+    "hypotheses_domain": "Same hypotheses; differs hbar squared/3",
+    "category": "Exact contradiction",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E32",
+    "equation": "17.32",
+    "statement": "Jordan ordered exponential realization",
+    "hypotheses_domain": "Finite oscillator vectors; epsilon=-i hbar",
+    "category": "Exact model; not general convergence",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E33",
+    "equation": "17.33",
+    "statement": "Original eigenkernel equation",
+    "hypotheses_domain": "Source formal equation; concrete free/oscillator repairs",
+    "category": "Historical formula and proved models",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E34",
+    "equation": "17.34",
+    "statement": "Moving frame generator",
+    "hypotheses_domain": "Finite-dimensional C1 unitary and continuous Hermitian H",
+    "category": "Exact theorem",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E35",
+    "equation": "17.35",
+    "statement": "Finite moment-to-Born rule",
+    "hypotheses_domain": "Specified finite support plus moment postulate",
+    "category": "Exact conditional theorem",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E36",
+    "equation": "17.36",
+    "statement": "Jordan conjugate differential equations",
+    "hypotheses_domain": "Original written order; explicit Fourier solution only",
+    "category": "Historical/formal generality; exact example",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E37",
+    "equation": "17.37",
+    "statement": "Eigenvector commutator obstruction",
+    "hypotheses_domain": "SA B; vector in both AB and BA domains",
+    "category": "Exact theorem",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  },
+  {
+    "id": "C17-E38",
+    "equation": "17.38",
+    "statement": "Finite Fourier and clock-shift",
+    "hypotheses_domain": "Finite N; geometric sum",
+    "category": "Exact model",
+    "proof_status": "Argument independently mathematically reviewed PASS at matching frozen HTML hash; scope in reviews/ch17-mathematics.md"
+  }
+]

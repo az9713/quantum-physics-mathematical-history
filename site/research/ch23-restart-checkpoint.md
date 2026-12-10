@@ -1,0 +1,5 @@
+# C23 repair checkpoint
+
+Current repaired freeze `1916fe9056022c95cdcca570beb01a8dc10908443e60502372878d97b0c76011`. All routed independent mathematical/source findings repaired with full proofs. Browser1440/390:510MathJax containers,0errors,0documentoverflow,79local links;39mobile displays scroll locally. Print solutions/open-state restoration and both SVG bboxes pass. New repair regression script and original computation pass. Handed saved hash to `/root/review_ch26_math` for substantive recheck. Read final independent report once saved; no self-acceptance. Initial history pass was at prior77edb837...freeze; technical-source additions need bounded recheck. C32 source/proof-design checkpoint saved separately, no C32 chapter prose yet. Resume C32 after author ledger completion while awaiting actual review followups.
+
+Independent mathematical recheck complete: bounded PASS on same1916fe90 hash, full report read. Root notified and requested bounded history recheck of added source distinctions. Preserve HTML. Resume assigned C32 from its separate checkpoint; no further C23 mutation unless actual new findings routed.

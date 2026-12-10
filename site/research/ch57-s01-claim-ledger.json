@@ -1,0 +1,68 @@
+{
+  "supplement": "C57-S01",
+  "status": "Author derivation complete; independent review pending against exact hash",
+  "claims": [
+    {
+      "id": "S01-WE-IDENTITY",
+      "statement": "First-order octet-operator multiplicities on R are dim Hom_SU3(8, End(R)) = dim Hom_SU3(R, 8 tensor R).",
+      "kind": "Exact representation-theoretic theorem",
+      "scope": "Finite-dimensional complex SU(3) representations; Hermitian mass operators are obtained by real coefficients in a Hermitian tensor basis.",
+      "proof": "S01-P3 in ch57-s01-proof-ledger.md",
+      "status": "Author derivation complete; independent review pending"
+    },
+    {
+      "id": "S01-OCTET-MULTIPLICITY",
+      "statement": "8 tensor 8 contains two copies of 8, giving exactly two independent octet reduced matrix elements on the octet.",
+      "kind": "Exact representation-theoretic theorem",
+      "scope": "Adjoint octet acting on the adjoint representation; full decomposition derived from trace-free tensor and C57 tensor-product results.",
+      "proof": "S01-P1 through S01-P3",
+      "status": "Author derivation complete; independent review pending"
+    },
+    {
+      "id": "S01-DECUPLET-MULTIPLICITY",
+      "statement": "bar(10) tensor 10 contains one copy of 8, giving exactly one first-order octet reduced matrix element on the decuplet.",
+      "kind": "Exact representation-theoretic theorem",
+      "scope": "10=Sym^3(C^3); trace-free symmetric tensor filtration derived explicitly.",
+      "proof": "S01-P1 and S01-P3",
+      "status": "Author derivation complete; independent review pending"
+    },
+    {
+      "id": "S01-BARYON-GMO-COMPLETE",
+      "statement": "With a single isoscalar first-order octet spurion and electromagnetism off, the complete baryon-octet mass-centroid space is span{1,Y,I(I+1)-Y^2/4}; its unique relation is 2 M_N + 2 M_Xi = 3 M_Lambda + M_Sigma.",
+      "kind": "Exact conditional model result",
+      "scope": "Linear spurion order, isospin limit, baryon mass operator; no claim of exact QCD equality.",
+      "proof": "S01-P4 and exact rank/nullspace checks",
+      "status": "Author derivation complete; independent review pending"
+    },
+    {
+      "id": "S01-DECUPLET-SPACING-COMPLETE",
+      "statement": "With a single isoscalar first-order octet spurion and electromagnetism off, the complete decuplet centroid space is span{1,Y}; its two independent relations are equal adjacent spacings.",
+      "kind": "Exact conditional model result",
+      "scope": "Linear spurion order, isospin-averaged baryon decuplet; no claim of exact measured equality.",
+      "proof": "S01-P4 and exact rank/nullspace checks",
+      "status": "Author derivation complete; independent review pending"
+    },
+    {
+      "id": "S01-EM-U-SPIN",
+      "statement": "For an order-e^2 electromagnetic insertion built covariantly only from Q tensor Q with Q=diag(2/3,-1/3,-1/3), U-spin invariance implies the charged-octet Coleman-Glashow relation, subject to the stated strong-isovector and neutral-mixing conditions.",
+      "kind": "Exact conditional symmetry result",
+      "scope": "QED spurion order e^2; do not generalize to arbitrary 1+8+27 sources or unqualified physical mass fits.",
+      "proof": "S01-P5",
+      "status": "Author derivation complete; independent review pending"
+    },
+    {
+      "id": "S01-MESON-GMO",
+      "statement": "A real pseudoscalar octet with a symmetric mass-squared operator linear in an isoscalar octet spurion has the conditional mass-squared GMO relation if singlet mixing is absent.",
+      "kind": "Exact conditional model result",
+      "scope": "Added modern assumption; not attributed to Gell-Mann's 1961 report, which explicitly cautions against assuming a meson analogue.",
+      "proof": "S01-P5",
+      "status": "Author derivation complete; independent review pending"
+    }
+  ],
+  "open_obligations": [
+    "Independent Terra mathematics/history review and exact-hash browser/print review.",
+    "If the main C57 chapter is later amended, root integrates the supplement; this author will not alter ch57.html without authorization.",
+    "Original Okubo page images remain unavailable in the recorded source path; no page-verified claims from that paper are required for the proof."
+  ],
+  "held_html_sha256": "d3f3dc2d53ecc47a7dd011b6ad67215b57ef3a15e6892e42fe2fcd29fc5c1d3b"
+}

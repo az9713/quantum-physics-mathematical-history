@@ -1,0 +1,44 @@
+{
+  "chapter": "C41",
+  "manuscript_sha256": "58eb3a03d66145c884e7e81961aadbe8e60e9a341aae7f2aa0cd5d089ab9c2e3",
+  "status": "author freeze; independent mathematics and history reviews pending",
+  "created_utc": "2026-12-09T13:52:02.560102+00:00",
+  "generator": "code/ch41-compute.py",
+  "results": "code/ch41-results.json",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.2.6",
+    "sympy": "1.14.0",
+    "matplotlib": "3.9.3"
+  },
+  "precision": "exact symbolic or IEEE754 binary64",
+  "tolerance": 2e-12,
+  "figures": [
+    {
+      "path": "figures\\ch41-legendre.svg",
+      "sha256": "839d0c0bfdc297511364899dacfdbbc292d8238c330d53059fa17a2f817d57f9",
+      "inspection": "actual HTML-host render viewed at1440and390; mobileleft/right scroll captures saved; standaloneSVGviewBoxgeometry checked",
+      "source": "equation-derived, no empirical data",
+      "units": "dimensionless examples; sphere m=R=1; L=2*pi for Fourier checks"
+    },
+    {
+      "path": "figures\\ch41-sphere.svg",
+      "sha256": "920d247bbf40c4316375c2e1783e4702c604a339314797da5819bf909bfb2c69",
+      "inspection": "actual HTML-host render viewed at1440and390; mobileleft/right scroll captures saved; standaloneSVGviewBoxgeometry checked",
+      "source": "equation-derived, no empirical data",
+      "units": "dimensionless examples; sphere m=R=1; L=2*pi for Fourier checks"
+    },
+    {
+      "path": "figures\\ch41-projector.svg",
+      "sha256": "0d049de6f301446ba40e6dd1b3eff6e0c51fd9a8c6dc06c103202f0ef55af1ca",
+      "inspection": "actual HTML-host render viewed at1440and390; mobileleft/right scroll captures saved; standaloneSVGviewBoxgeometry checked",
+      "source": "equation-derived, no empirical data",
+      "units": "dimensionless examples; sphere m=R=1; L=2*pi for Fourier checks"
+    }
+  ],
+  "scopes": {
+    "legendre": "L=(v1+q1v2)^2/2,q1=1,w=-1,0,1; primary graph beforesecondary",
+    "sphere": "m=R=1,q0=(1,0,0),p0=(0,.6,.8),721times0–2pi;3Dcoordinatesnotdecorativeellipse",
+    "projector": "exact I-kkT/k2,kparallel(1,2,2),fractionannotations,colorlimits[-1,1]"
+  }
+}

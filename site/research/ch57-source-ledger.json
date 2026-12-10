@@ -1,0 +1,140 @@
+{
+  "chapter": "C57",
+  "status": "bounded independent historical/source review PASS on final C57 hash; per-record access limits remain",
+  "records": [
+    {
+      "id": "GM53",
+      "citation": "M. Gell-Mann, ‘Isotopic Spin and New Unstable Particles,’ Physical Review 92 (1953), 833–834. DOI: 10.1103/PhysRev.92.833. Received 21 Aug 1953.",
+      "source": "ch57-gellmann-pr92-833-original.pdf; local page renders ch57-view-gellmann-pr92-833-original-pdf01.png and -pdf02.png",
+      "inspected": [
+        "Both original printed pages 833–834, including title, opening, conclusion and references"
+      ],
+      "finding": "A short isospin-based alternative for new unstable particles; strong production and weak decay are distinguished. It does not formulate the later additive-strangeness quantum number in the later notation.",
+      "limitations": "Two-page letter only; background papers it cites were not technically inspected.",
+      "sha256": "65C0010DF76390C4C43AB69006CE1E75A84379D432F8EDEEB3ABB7DA1792E24E"
+    },
+    {
+      "id": "GM56",
+      "citation": "M. Gell-Mann, ‘The Interpretation of the New Particles as Displaced Charge Multiplets,’ Nuovo Cimento Suppl. 4 (1956), 848–866. DOI: 10.1007/BF02748000.",
+      "source": "ch57-gellmann-nuovocim-1956-original.pdf; rendered and inspected printed pp.848, 851–855, 856–859, 865–866 as recorded below",
+      "inspected": [
+        "Title page p.848",
+        "Eq. (3.1) and definitions p.852",
+        "associated-production and electromagnetic/minimal-coupling discussion p.853",
+        "weak-rule caveats pp.856–857",
+        "then-current tau/theta parity discussion p.858",
+        "cross-section caveat p.859",
+        "possible S=-3 Omega singlet p.865",
+        "references and Gell-Mann's credit to Japanese proposals p.866"
+      ],
+      "finding": "Defines the strangeness bookkeeping relation Q/e=I3+B/2+S/2; develops strong-production/weak-decay distinctions; lists an Omega-minus possibility as a baryon singlet before the later decuplet argument.",
+      "limitations": "Image scan; exact page-level inspection is limited to enumerated pages. The OCR text companion is incomplete and not used as evidence.",
+      "sha256": "75FE016CD228F8DFD719D57CA008660CD431C999F251C93EC255C93E3E73AA22"
+    },
+    {
+      "id": "GM61",
+      "citation": "M. Gell-Mann, The Eightfold Way: A Theory of Strong Interaction Symmetry, Report CTSL-20, California Institute of Technology, 15 Mar 1961; preliminary version circulated 20 Jan 1961. DOI: 10.2172/4008239.",
+      "source": "ch57-gellmann-CTSL20-original.pdf; UNT archive https://digital.library.unt.edu/ark:/67531/metadc867161/",
+      "inspected": [
+        "Title page",
+        "printed pp.4–5: SU(3), generators, octets and predicted neutral pseudoscalar",
+        "printed pp.13–17: formal unitary-spin baryon construction; inequivalent 3 and 3-bar; explicit statement that auxiliary ell/L particles have no physical significance",
+        "printed p.22 Eq. (4.8): conditional baryon mass relation and warning against assuming a meson analogue"
+      ],
+      "finding": "Constructs the eightfold-way organization and states its baryon mass sum rule under a first-order symmetry-breaking assumption. The formal triplets are mathematical devices in this report, not a claim of physical quarks.",
+      "limitations": "The title page dates the report 15 March 1961 and states that a preliminary version circulated 20 January; page references here refer to printed pagination, not PDF page numbers.",
+      "sha256": "DBE6228234800DB5FD8FEB0D994726CAEC9CCAB6409D0CB788C1AD592AD66CEF"
+    },
+    {
+      "id": "GM62CERN",
+      "citation": "G. A. Snow, “Strong Interactions of Strange Particles,” in Plenary Session VI, with M. Gell-Mann discussion remark, International Conference on High-Energy Physics (CERN, Geneva, 1962), original p. 805; excerpt pp. 795–806.",
+      "source": "ch57-CERN1962-proceedings-original.pdf; official CERN/Inspire-hosted excerpt; original printed pp.805–806 rendered to ch57-CERN1962-page-11.png and -12.png",
+      "inspected": [
+        "Original p.805: Gell-Mann’s unlabeled floor discussion during the Snow session, including conditional decuplet assignment, equal spacing, listed masses, 1685 MeV Omega prediction and possible production reaction"
+      ],
+      "finding": "The decuplet prediction is conditional on the J=3/2+ resonance assignment and the proposed symmetry pattern; it is not the first mention of an Omega-minus possibility.",
+      "limitations": "Only the 12-page excerpt was accessed, not the complete conference volume. Gell-Mann’s discussion is not printed under a separate title; p.806 proceeds to Adair and Ely.",
+      "sha256": "D4FB368837ABC6957AABE5DC247BE73B87CE7F48434BA43462BC1A4005800FE5"
+    },
+    {
+      "id": "NISHI53",
+      "citation": "T. Nakano and K. Nishijima, ‘Charge Independence for V-particles,’ Progress of Theoretical Physics 10 (1953), 581–582. DOI: 10.1143/PTP.10.581.",
+      "source": "Publisher record and indexed PDF text; original page images not accessed.",
+      "inspected": [
+        "Metadata and indexed text only; text-layer formula and footnote reported by independent reviewer"
+      ],
+      "finding": "Contemporaneous independent charge-independence proposal with its own bookkeeping and a footnote saying the authors learned of Gell-Mann's similar theory after their work was complete.",
+      "limitations": "Not visually verified; receipt/issue metadata ordering is inconsistent on publisher record. No priority claim is inferred from that metadata."
+    },
+    {
+      "id": "NISHI54",
+      "citation": "K. Nishijima, ‘Some Remarks on the Even-odd Rule,’ Progress of Theoretical Physics 12 (1954), 107–108. DOI: 10.1143/PTP.12.107.",
+      "source": "Publisher metadata only; Gell-Mann 1956 p.866 cites a Nishijima item ‘to be published’ but does not identify it as this 1954 article.",
+      "inspected": [
+        "Bibliographic trail only"
+      ],
+      "finding": "Part of the contemporaneous Japanese V-particle charge-independence trail.",
+      "limitations": "No technical claim from the article is asserted."
+    },
+    {
+      "id": "NISHI55",
+      "citation": "K. Nishijima, “Charge Independence Theory of V Particles,” Progress of Theoretical Physics 13 (1955), 285–304. DOI: 10.1143/PTP.13.285. Publisher metadata gives received 11 Feb 1955.",
+      "source": "Official OUP metadata and indexed PDF text; the publisher PDF page images were not inspected in this chapter.",
+      "inspected": [
+        "Metadata and text-layer section 4; the indexed text calls the charge eta-charge and cites Gell-Mann 1953 in note 16."
+      ],
+      "finding": "Nishijima develops the charge-independence formalism in an extended article; it should not be described as independent of all prior awareness of Gell-Mann.",
+      "limitations": "Text layer only; original page images not inspected. No claim is made about exact priority, direct contact, or the accuracy of OCR in any formula."
+    },
+    {
+      "id": "NEEMAN61",
+      "citation": "Y. Ne’eman, ‘Derivation of Strong Interactions from a Gauge Invariance,’ Nuclear Physics 26 (1961), 222–229. DOI: 10.1016/0029-5582(61)90134-1.",
+      "source": "Publisher metadata/abstract and reproduced opening-page record; full publisher paper unavailable in inspected source set.",
+      "inspected": [
+        "Metadata and opening-page reproduction; receipt date 13 Feb 1961 reported there"
+      ],
+      "finding": "A near-contemporaneous independent SU(3)-based strong-interaction scheme; later sources describe it alongside Gell-Mann's eightfold way.",
+      "limitations": "Full eight-page technical paper not read. ‘Independent’ is bounded to the publication evidence and not a claim about private chronology."
+    },
+    {
+      "id": "GM62PR",
+      "citation": "M. Gell-Mann, ‘Symmetries of Baryons and Mesons,’ Physical Review 125 (1962), 1067–1084. DOI: 10.1103/PhysRev.125.1067.",
+      "source": "APS searchable article text and publisher metadata; publisher PDF/page images not locally inspected.",
+      "inspected": [
+        "Abstract and searchable article text, including distinction between abstract symmetry and a field-theoretic model"
+      ],
+      "finding": "Gell-Mann names the Ne’eman–Gell-Mann eightfold way and presents both abstract-symmetry and model discussions.",
+      "limitations": "Do not claim original page images were viewed; use only the bounded searchable text for historical wording."
+    },
+    {
+      "id": "OKUBO62",
+      "citation": "S. Okubo, ‘Note on Unitary Symmetry in Strong Interactions,’ Progress of Theoretical Physics 27 (1962), 949–966. DOI: 10.1143/PTP.27.949.",
+      "source": "Official OUP metadata and searchable PDF text; direct retrieval was blocked by publisher protection, so no bypass was attempted.",
+      "inspected": [
+        "Publisher metadata and full-text text layer"
+      ],
+      "finding": "A first-order symmetry-breaking mass relation and generalization; historical attribution is distinguished from Gell-Mann's earlier special relation.",
+      "limitations": "No page-image inspection; original technical prose is not quoted as page-verified."
+    },
+    {
+      "id": "GM64",
+      "citation": "M. Gell-Mann, ‘A Schematic Model of Baryons and Mesons,’ Physics Letters 8 (1964), 214–215. DOI: 10.1016/S0031-9163(64)92001-3.",
+      "source": "Caltech author archive record and searchable reprint text; original issue page images not yet inspected.",
+      "inspected": [
+        "Metadata and reprint text only"
+      ],
+      "finding": "Introduces a triplet constituent model as an additional microscopic hypothesis; the representation decompositions alone do not entail that ontology.",
+      "limitations": "Do not claim original scan inspection or treat the constituent proposal as part of the 1961 formal triplet construction."
+    },
+    {
+      "id": "BARNES64",
+      "citation": "V. E. Barnes, P. L. Connolly, D. C. Crennell, B. B. Culwick, W. C. Delaney, W. B. Fowler, P. E. Hagerty, E. L. Hart, N. Horwitz, P. V. C. Hough, J. E. Jensen, J. K. Kopp, K. W. Lai, J. Leitner, J. L. Lloyd, G. W. London, T. W. Morris, Y. Oren, R. B. Palmer, A. G. Prodell, D. Radojičić, D. C. Rahm, C. R. Richardson, N. P. Samios, J. R. Sanford, R. P. Shutt, J. R. Smith, D. L. Stonehill, R. C. Strand, A. M. Thorndike, M. S. Webster, W. J. Willis, and S. S. Yamamoto, “Observation of a Hyperon with Strangeness Minus Three,” Physical Review Letters 12 (1964), 204–206. DOI 10.1103/PhysRevLett.12.204.",
+      "source": "APS metadata and Cambridge historical collection reproducing the original article text; APS original issue pages not accessible in this review.",
+      "inspected": [
+        "Indexed reproduction text, including report of one event and authors' decision to defer detailed mass assessment"
+      ],
+      "finding": "The source reports a candidate Omega event with 1686±12 MeV/c² and explicitly defers a detailed mass/systematics discussion pending more events.",
+      "limitations": "Reproduced text is not an APS original-page scan; do not overstate the single event as a mature mass determination."
+    }
+  ]
+}

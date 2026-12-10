@@ -1,0 +1,29 @@
+{
+  "all_parities": "PASS",
+  "cases": [
+    {
+      "field_parity": 0,
+      "variation_parity": 0,
+      "Euler_contact_sign": 1,
+      "ordinary_source_sign": 1
+    },
+    {
+      "field_parity": 0,
+      "variation_parity": 1,
+      "Euler_contact_sign": 1,
+      "ordinary_source_sign": 1
+    },
+    {
+      "field_parity": 1,
+      "variation_parity": 0,
+      "Euler_contact_sign": 1,
+      "ordinary_source_sign": 1
+    },
+    {
+      "field_parity": 1,
+      "variation_parity": 1,
+      "Euler_contact_sign": -1,
+      "ordinary_source_sign": -1
+    }
+  ]
+}

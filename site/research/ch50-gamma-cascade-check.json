@@ -1,0 +1,57 @@
+{
+  "model": "5+ thermal parent; main allowed-GT 5+→4+ branch; traced unobserved rank-one lepton spin; first 4+→2+ E2-dominant line; traced first photon; second 2+→0+ E2 line; ideal point-direction ratio; selected dominant cascade only; no competing 347.14-keV branch, internal conversion, detector acceptance/background, or finite M3 correction",
+  "checks": {
+    "cg_max_rows_normalized": true,
+    "beta_partial_trace_normalized": true,
+    "gamma_partial_trace_normalized": true,
+    "line_densities_normalized": true,
+    "compact_rank2_rank4_identity": true,
+    "two_e2_line_distributions_equal": true,
+    "nonnegative_densities": true,
+    "even_gamma_under_field_reversal": true,
+    "isotropic_at_zero_field": true
+  },
+  "omitted_physics": [
+    "weak 347.14-keV competing gamma branch",
+    "nonzero internal conversion",
+    "0.12% beta branch",
+    "1173-keV M3 admixture",
+    "detector acceptance and background"
+  ],
+  "x_samples": {
+    "0.0": {
+      "P5": 0.0,
+      "R1173": 0.9999999999999997,
+      "R1332": 0.9999999999999991
+    },
+    "1.0": {
+      "P5": 0.8836414029815665,
+      "R1173": 0.33856144347925315,
+      "R1332": 0.33856144347925327
+    },
+    "2.0": {
+      "P5": 0.9686964720637498,
+      "R1173": 0.11345442738751017,
+      "R1332": 0.11345442738751017
+    }
+  },
+  "max_density_normalization_error": 3.874320545971255e-05,
+  "files": {
+    "ch50-gamma-cascade.py": {
+      "sha256": "10eea1222dfb43087746c20c4b844ab368e21f7369a2143e81e994c3fc70170b",
+      "bytes": 10127
+    },
+    "ch50-gamma-cascade.csv": {
+      "sha256": "3d2bc9136a6821e3af60d02622d5320171e85938d8d30b699302c6c5c878d6df",
+      "bytes": 11777
+    },
+    "ch50-figure-gamma-cascade.svg": {
+      "sha256": "711283b89d33d263f9622b46ecd245a39e531606d6f3b703132d318ff5f3026f",
+      "bytes": 72050
+    },
+    "ch50-figure-gamma-cascade.png": {
+      "sha256": "8f774b0f9d6e0ef129a90ba1c1f22d34bcc7478b1a51e820d408b3a96c495c42",
+      "bytes": 149979
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "chapter": "C07",
+  "status": "full_manuscript_bounded_reviews_passed",
+  "owner": "root",
+  "exact_results": [
+    {
+      "id": "C07-R01",
+      "statement": "For a positive-energy classical harmonic oscillator, oriented phase-space action J equals 2pi E/omega; adopting J=nh gives E=nh nu.",
+      "classification": "exact classical identity followed by independent historical quantization postulate"
+    },
+    {
+      "id": "C07-R02",
+      "statement": "For omega(t)=Omega(epsilon t), Omega positive C2 on a fixed slow-time interval, a nonzero oscillator solution obeys |log(I(t)/I(0))| <= C epsilon up to time S/epsilon, with explicit constants.",
+      "classification": "proved modern conditional theorem; not a universal adiabatic theorem"
+    },
+    {
+      "id": "C07-R03",
+      "statement": "Planar bound Kepler radial action equals 2pi(mu kappa/sqrt(-2mu E)-L), yielding the principal-quantum-number degeneracy under two independent action rules.",
+      "classification": "derived exact classical identity and conditional old-quantum consequence"
+    },
+    {
+      "id": "C07-R04",
+      "statement": "Fixed-center relativistic Coulomb radial action gives Sommerfeld levels and controlled weak-coupling expansion, with fall-to-center condition and no spin claim.",
+      "classification": "derived conditional relativistic model"
+    },
+    {
+      "id": "C07-R05",
+      "statement": "Marked Poisson parents give the stated joint generating function, Poisson singles and covariance rc chi T. Independent finite-window streams give coincidence mean lambdaA lambdaB(2delta T-delta squared) and the explicitly derived non-Poisson all-pairs variance.",
+      "classification": "derived exact measurement model; not claimed identical to the full historical BKS theory"
+    },
+    {
+      "id": "C07-R06",
+      "statement": "A C4 periodic dipole has a twice differentiable uniformly convergent Fourier reconstruction; Parseval gives the stated dipole-radiation harmonics. Frequency and transition-rate correspondence are separately qualified.",
+      "classification": "proved Fourier result plus declared physical approximation and correspondence prescription"
+    },
+    {
+      "id": "C07-R07",
+      "statement": "Primitive torus-cycle changes preserve the integer action lattice exactly for GL(d,Z), under the stated canonical-torus assumptions.",
+      "classification": "conditional algebraic result; no global torus-existence theorem"
+    },
+    {
+      "id": "C07-R08",
+      "statement": "The collinear electron-pair potential has nonzero mixed derivative and therefore prevents additive separation in that Cartesian coordinate pair.",
+      "classification": "local coordinate-specific obstruction; not a proof of full nonintegrability"
+    },
+    {
+      "id": "C07-R09",
+      "statement": "A finite-window independent-Poisson all-pairs coincidence statistic has exact mean and variance (7.56–7.58), a conservative Chebyshev null bound, and separately qualified timing capture model.",
+      "classification": "proved modern measurement model; not an inferred historical likelihood"
+    }
+  ],
+  "source_dossier": [
+    {
+      "id": "BOHR1918",
+      "original": "On the Quantum Theory of Line-Spectra, Part I (1918), Danish Academy memoir, original pp.1–36",
+      "accessed": "University of Barcelona retypesetting, 40PDFpages, introduction and general-principles passages read; full retypesetting saved",
+      "file": "sources/primary/bohr1918_linespectra_retypeset.pdf",
+      "url": "https://www.ub.edu/hcub/hfq/sites/default/files/Bohr_1918.pdf",
+      "caution": "Not an original page facsimile; visible transcription errors include energy-difference typography. Original controls eventual collation."
+    },
+    {
+      "id": "BOHR_GUTENBERG",
+      "url": "https://www.gutenberg.org/ebooks/47167",
+      "accessed": "Landingpage checked; offers independently prepared PartI/II TeX andPDF; fulltext not yet collated"
+    },
+    {
+      "id": "BKS1924",
+      "original": "N.Bohr,H.A.Kramers,J.C.Slater,The Quantum Theory of Radiation,Philosophical Magazine47,785–802(1924)",
+      "german_edition": "Über die Quantentheorie der Strahlung,Zeitschrift für Physik24,69–87(1924)",
+      "accessed": "Original English journal scan obtained; independently viewed p786,792–793,799, accompanying text799–800 checked. German version accessed through Delphenich translation, not original German facsimile.",
+      "url": "https://neo-classical-physics.info/uploads/3/4/3/6/34363841/bohr_kramers_slater_-_radiation.pdf",
+      "original_images": "Selected original English images independently collated; see historical review"
+    },
+    {
+      "id": "WILSON1915",
+      "original": "William Wilson,The quantum-theory of radiation and line spectra,Philosophical Magazine29,795–802(1915)",
+      "doi": "10.1080/14786440608635362",
+      "accessed": "Publisher searchmetadata verified; fulloriginal notyetread"
+    },
+    {
+      "id": "EINSTEIN1917_ACTION",
+      "original": "Albert Einstein,Zum Quantensatz von Sommerfeld und Epstein,Verhandlungen der Deutschen Physikalischen Gesellschaft19,82–92(1917)",
+      "accessed": "CollectedPapers bibliographicalregister verified:1917d,presented11May,published30May; fulloriginalnotyetread",
+      "url": "https://assets.press.princeton.edu/books/einstein11/e_biblio.pdf"
+    },
+    {
+      "id": "SOMMERFELD1916",
+      "file": "sources/primary/sommerfeld1916_spectra_I_II_de.pdf",
+      "accessed": "Independent mathematics reviewer viewed original p9,44–46,49–55 for action, relativistic levels and expansion; does not imply all94pages read."
+    },
+    {
+      "id": "EHRENFEST1916_17",
+      "file": "sources/primary/ehrenfest1916_17_adiabatic_en.pdf",
+      "accessed": "Original printed576–579 independently viewed; KNAW catalogue1917 versus communicated24June1916 distinguished."
+    },
+    {
+      "id": "COINCIDENCE_EXPERIMENTS",
+      "accessed": "Bothe–Geiger and Compton–Simon original abstracts inspected; Compton subsequent Solvay report selected pages80–82. Full original experimental articles/rawrecords not read; no new historical pvalue inferred."
+    }
+  ],
+  "source_gaps": [
+    "Full Wilson1915 original and full Ehrenfest German edition",
+    "Einstein1917 action original",
+    "Complete Bothe–Geiger and Compton–Simon experimental papers and underlying records",
+    "Further original Bohr line-spectra installments and contribution-corpus reconciliation",
+    "Full lifetime portraits for Sommerfeld, Ehrenfest, Kramers, Slater and experimenters remain separate work"
+  ],
+  "independent_review": {
+    "mathematics": "bounded_pass_all60equations_8solutions_2figures; reviews/ch07-mathematics.md",
+    "history": "bounded_pass_with_explicit_original_source_limits; reviews/ch07-history.md"
+  },
+  "not_claimed": [
+    "Global Liouville–Arnold theorem",
+    "General classical or quantum adiabatic theorem",
+    "Proof of nonintegrability of the full multielectron Coulomb problem",
+    "BKS uniquely equivalent to independent Poisson events",
+    "Complete primary-source corpus or all experiments reconstructed"
+  ],
+  "section_count": 8,
+  "numbered_equations": 60,
+  "fully_solved_problems": 8,
+  "computed_figures": 2
+}

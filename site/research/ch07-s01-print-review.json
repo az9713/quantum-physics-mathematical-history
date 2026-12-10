@@ -1,0 +1,70 @@
+{
+  "chapter": "C07-S01",
+  "chapter_sha256": "53fbe956847989d23d8bdf75b5b00f4cd0c86940411c9db37236ed2cf9603e3c",
+  "pdf": "book/research/ch07-s01-print-check.pdf",
+  "pdf_sha256": "52e4402c1af0bbbbfba0dcd0d3add7ca509211816886b39682d3e96823c714e6",
+  "format": "A4",
+  "page_count": 13,
+  "page_size_points": [
+    594.96,
+    841.92
+  ],
+  "text_bounds_check": {
+    "all_text_within_page": true,
+    "overall_extents_points": [
+      28.5,
+      35.16,
+      567.68,
+      802.66
+    ],
+    "configured_page_margins_mm": [
+      12,
+      10,
+      12,
+      10
+    ]
+  },
+  "visual_pages_rendered_and_inspected": [
+    1,
+    7,
+    9,
+    13
+  ],
+  "page_renders": [
+    "book/research/ch07-s01-print-page-01.png",
+    "book/research/ch07-s01-print-page-07.png",
+    "book/research/ch07-s01-print-page-09.png",
+    "book/research/ch07-s01-print-page-13.png"
+  ],
+  "reader_checks": [
+    {
+      "width": 1440,
+      "docWidth": 1440,
+      "bodyWidth": 1440,
+      "displayMath": 31,
+      "typesetContainers": 352,
+      "mathMLerrors": 0,
+      "svgErrors": 0,
+      "mjxErrors": 0,
+      "brokenImages": [],
+      "brokenFragments": [],
+      "consoleErrors": [],
+      "missingLocalFiles": []
+    },
+    {
+      "width": 390,
+      "docWidth": 390,
+      "bodyWidth": 390,
+      "displayMath": 31,
+      "typesetContainers": 352,
+      "mathMLerrors": 0,
+      "svgErrors": 0,
+      "mjxErrors": 0,
+      "brokenImages": [],
+      "brokenFragments": [],
+      "consoleErrors": [],
+      "missingLocalFiles": []
+    }
+  ],
+  "disposition": "Regenerated after chapter-local A4 margin/white-background repair; page text bbox checks in-page and four pages visually reviewed."
+}

@@ -1,0 +1,14 @@
+{
+  "domain": "s/m² in [4,8], m>0; leading-order tree",
+  "grid_points": 401,
+  "threshold_scaled": {
+    "t00": 0.06963028760270422,
+    "t02": -0.019894367886486918,
+    "t11": 0.0
+  },
+  "python": "3.13.5",
+  "numpy": "2.2.6",
+  "matplotlib": "3.9.3",
+  "svg_sha256": "8f2e87cec43b84fced549a07c9b38e61e2e33ac534483b3f60caf8871d93b179",
+  "csv_sha256": "27fc377ab275e5d3fb15b7ee0b4c2fce14bce841f732fd688a84c8e574725831"
+}

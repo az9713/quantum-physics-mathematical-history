@@ -1,0 +1,161 @@
+[
+  {
+    "record": "https://authors.library.caltech.edu/records/kdeta-qmz63",
+    "status": 200,
+    "pdf_leads": [
+      "https://authors.library.caltech.edu/records/kdeta-qmz63/files/ANDpr36.pdf?download=1"
+    ]
+  },
+  {
+    "record": "https://authors.library.caltech.edu/records/45wxv-rfz74",
+    "status": 200,
+    "pdf_leads": [
+      "https://authors.library.caltech.edu/records/45wxv-rfz74/files/NEDpr37.pdf?download=1"
+    ]
+  },
+  {
+    "record": "https://authors.library.caltech.edu/records/44qws-yk633",
+    "status": 200,
+    "pdf_leads": [
+      "https://authors.library.caltech.edu/records/44qws-yk633/files/ANDpr32.pdf?download=1"
+    ]
+  },
+  {
+    "record": "https://authors.library.caltech.edu/records/y7bw6-vtt26",
+    "status": 200,
+    "pdf_leads": [
+      "https://authors.library.caltech.edu/records/y7bw6-vtt26/files/PhysRev.44.406.pdf?download=1"
+    ]
+  },
+  {
+    "name": "anderson1933",
+    "copied_existing": "workspace\\book\\sources\\primary\\ch20_anderson1933.pdf",
+    "origin": "https://authors.library.caltech.edu/records/3cqmp-9q965"
+  },
+  {
+    "name": "anderson1932",
+    "url": "http://hep.ucsb.edu/courses/ph225a/andersonscience.pdf",
+    "tls_certificate_verified": true,
+    "status": 200,
+    "bytes": 185091,
+    "final_url": "http://hep.ucsb.edu/courses/ph225a/andersonscience.pdf",
+    "saved": "workspace\\book\\research\\ch21-anderson1932.pdf"
+  },
+  {
+    "name": "street1937",
+    "url": "https://kirkmcd.princeton.edu/examples/QED/street_pr_52_1003_37.pdf",
+    "tls_certificate_verified": false,
+    "status": 401,
+    "bytes": 381,
+    "final_url": "https://kirkmcd.princeton.edu/examples/QED/street_pr_52_1003_37.pdf"
+  },
+  {
+    "name": "street1937",
+    "url": "https://harvest.aps.org/v2/journals/articles/10.1103/PhysRev.52.1003/fulltext",
+    "status": 401,
+    "bytes": 63,
+    "final_url": "https://harvest.aps.org/v2/journals/articles/10.1103/PhysRev.52.1003/fulltext",
+    "cached_failure": true
+  },
+  {
+    "name": "street1937",
+    "url": "https://web.ihep.su/dbserv/compas/src/street37b/eng.pdf",
+    "error": "HTTPSConnectionPool(host='web.ihep.su', port=443): Max retries exceeded with url: /dbserv/compas/src/street37b/eng.pdf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000024986B45450>, 'Connection to web.ihep.su timed out. (connect timeout=15)'))",
+    "cached_failure": true
+  },
+  {
+    "name": "street1937",
+    "url": "https://journals.aps.org/pr/pdf/10.1103/PhysRev.52.1003",
+    "status": 403,
+    "bytes": 173629,
+    "final_url": "https://journals.aps.org/pr/pdf/10.1103/PhysRev.52.1003",
+    "cached_failure": true
+  },
+  {
+    "name": "blackett1933",
+    "url": "http://hep.ucsb.edu/courses/ph225a/blackettocchialini.pdf",
+    "tls_certificate_verified": true,
+    "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+    "name": "blackett1933",
+    "url": "https://hep.ucsb.edu/courses/ph225a/blackettocchialini.pdf",
+    "error": "HTTPSConnectionPool(host='hep.ucsb.edu', port=443): Max retries exceeded with url: /courses/ph225a/blackettocchialini.pdf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000024986B46350>, 'Connection to hep.ucsb.edu timed out. (connect timeout=15)'))",
+    "cached_failure": true
+  },
+  {
+    "name": "blackett1933",
+    "url": "https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.1933.0048",
+    "status": 403,
+    "bytes": 5141,
+    "final_url": "https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.1933.0048",
+    "cached_failure": true
+  },
+  {
+    "name": "nobel1936",
+    "url": "https://www.nobelprize.org/uploads/2018/06/anderson-lecture.pdf",
+    "tls_certificate_verified": true,
+    "status": 200,
+    "bytes": 230202,
+    "final_url": "https://www.nobelprize.org/uploads/2018/06/anderson-lecture.pdf",
+    "saved": "workspace\\book\\research\\ch21-nobel1936.pdf"
+  },
+  {
+    "name": "conversi1947",
+    "url": "https://kirkmcd.princeton.edu/examples/QED/conversi_pr_71_209_47.pdf",
+    "tls_certificate_verified": false,
+    "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+    "name": "lattes1947",
+    "url": "https://kirkmcd.princeton.edu/examples/QED/lattes_nature_159_694_47.pdf",
+    "tls_certificate_verified": false,
+    "status": 401,
+    "bytes": 381,
+    "final_url": "https://kirkmcd.princeton.edu/examples/QED/lattes_nature_159_694_47.pdf"
+  },
+  {
+    "name": "anderson1933-followup",
+    "url": "https://authors.library.caltech.edu/records/y7bw6-vtt26/files/PhysRev.44.406.pdf?download=1",
+    "tls_certificate_verified": true,
+    "status": 200,
+    "bytes": 2877063,
+    "final_url": "https://s3.us-west-2.amazonaws.com/caltechauthors/f1/fb/13a0-8d0a-41f2-a549-126285055dc3/data",
+    "saved": "workspace\\book\\research\\ch21-anderson1933-followup.pdf"
+  },
+  {
+    "file": "workspace\\book\\research\\ch21-anderson1932-energies.pdf",
+    "pages": 30,
+    "sha256": "baae38b442f4e9a6834ed4d665b62d9fe20c6b0c5d4c166069d4771874e29ddf"
+  },
+  {
+    "file": "workspace\\book\\research\\ch21-anderson1932.pdf",
+    "pages": 3,
+    "sha256": "8d36f5930b91d40e0803cdb9efa7780b486bd0accfa76a8fdb688f094cb65832"
+  },
+  {
+    "file": "workspace\\book\\research\\ch21-anderson1933-followup.pdf",
+    "pages": 18,
+    "sha256": "e0a9aedad82b3dc08ea176e02e0bd6fa20f35e150aa5d039f2a1a045cbe522ce"
+  },
+  {
+    "file": "workspace\\book\\research\\ch21-anderson1933.pdf",
+    "pages": 8,
+    "sha256": "b22d25be65ca0600d58572ef8573cc7933a9f1d4e4eba56ffc84fc9dafda359f"
+  },
+  {
+    "file": "workspace\\book\\research\\ch21-anderson1936.pdf",
+    "pages": 23,
+    "sha256": "1b720659218e115a5d730bd28bbec9f9c7172f0cba6bdab3ce2e637ba915e4b2"
+  },
+  {
+    "file": "workspace\\book\\research\\ch21-neddermeyer1937.pdf",
+    "pages": 3,
+    "sha256": "7f89d069580baa8916b3f2b26a6c097e325b0d2bc58818bbbce2625407766e60"
+  },
+  {
+    "file": "workspace\\book\\research\\ch21-nobel1936.pdf",
+    "pages": 12,
+    "sha256": "4a74ca584eba85dc0fe8b24902120fe90655e0a37377f1d262099038fd1e6d7b"
+  }
+]

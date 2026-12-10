@@ -1,0 +1,26 @@
+# C54-S01 author ledger — disorder and pairing
+
+Candidate HTML SHA-256 829ED7C7D193AACA1532282C12AE0376688D9D9D1FCCB392047BC76982CED40B. Independent bounded mathematics and history reviews PASS at this exact successor; see book/reviews/ch54-s01-mathematics.md and ch54-s01-history.md. C54 parent chapter remains unchanged.
+
+## Original source and claim map
+P. W. Anderson, “Theory of Dirty Superconductors,” Journal of Physics and Chemistry of Solids 11, 26–30 (1959), received 3 March 1959, DOI 10.1016/0022-3697(59)90036-8, public course copy https://www.physics.rutgers.edu/~eyuzbash/602/paper2.pdf. All original page images inspected. p26 sets elastic scattering, large scattering regime and diagonalization before phonon coupling. p27 eqs1–2 define eigenstates/time reversal; eq3 is the weighted phonon kernel with energy denominators; eq4 normalizes coefficients. Supplement equation S54.1a transcribes this kernel and exact constant-fraction normalization, while explicitly marking the full virtual-state derivation as not supplied by the paper and no claim of proving its approximations. p28 supplies random-mixing/average argument and finite-size/magnetic caveats; p29 acknowledges Abrahams and Weiss, Bardeen and Mattis, Cooper, Pippard and Heine, Herring and Suhl; p30 references. Original comparison of pure/dirty gaps is not elevated to a general theorem. Inference P. R. Weiss identified in APS https://journals.aps.org/pr/abstract/10.1103/PhysRev.111.722; Anderson's own p29 gives surnames only; source text does not assert that the 1958 Weiss-Abrahams paper is exactly the independently similar calculation acknowledged on p29.
+
+## Results/equations and hypotheses
+S54.1: projected contact kernel (spin-rotation-invariant scalar disorder, normalized real orbital basis, instantaneous local attraction); it is not Anderson's phonon kernel. S54.1a reproduces source eq3 with denominator nonzero, discrete finite sums and source sign. S54.2: exact finite number-conserving reduced model; S54.3–4 mean-field decoupling and exact finite BdG sector/partition-function algebra within that approximation. S54.5 finite constant interaction onset and gap; invariance applies only identical energy multisets, coupling and cutoff, not generic disorder. S54.6 bulk fixed DOS integral and unique solution; S54.7 weak-coupling logarithm plus rigorous exponential remainder. Worked examples isolate finite-state symmetry, changed kernels and finite-level threshold. No physical theorem that time reversal alone preserves Tc; no claim all dirty superconductors or anisotropic pairings are protected.
+
+## Notation
+n labels one Kramers pair, xi is one-electron energy relative to chemical potential, V volume, u/g energy times volume, G_nm energy, nu pair density per energy per volume, lambda=g nu dimensionless, Omega energy, beta=(kBT)^-1; all spin and DOS factors defined in manuscript.
+
+## Figure and validation
+ch54-s01-figure.py uses NumPy, SciPy quad/brentq and matplotlib; 110 lambda points from 0.15 to 0.9, dimensionless root kB Tc/Omega. Integrator epsabs=1e-11, maximum tested residual 4.99556e-12; endpoint roots 0.00144299609256 and 0.390026231314. SVG SHA-256 B6EBC2E1067F49BBFFC93C7BD97DF6D46525963F7AF5AC0F6136589E2067AAFC, CSV FE2E0F3B5DA41584EAC676255F04F9D1E49EF7A11FE0CCDC709C87C72082C7B4, code B4AB4BCE6F0C99DBE7008AE7A2C12F80AC7BE09AF2E57D484E6973F23B1F87C2. Final 1440 and 390: document width equals viewport, 140 MathJax containers, zero merror/page errors/failed images/missing internal fragments; all 21 local references/assets exist. Figure viewed in mobile screenshot; actual A4 7-page print, sampled page1 and final page7 after source compression; white margins, solutions included, no orphan. Author checks are not independent acceptance.
+
+## Remaining / distinct helium-3 obligation
+Anderson–Morel 1961 PR123 1911–1934 DOI 10.1103/PhysRev.123.1911, Anderson–Brinkman 1973 PRL30 1108–1111 DOI 10.1103/PhysRevLett.30.1108, and Brinkman–Anderson 1973 PRA8 2732–2734 DOI 10.1103/PhysRevA.8.2732. Full original pages and corrections not inspected; publisher abstracts and metadata inspected. Separate supplement must obtain original pages legally, derive anisotropic spin/orbital pairing and free-energy stability under stated assumptions, identify 3He phases and limits, check competing work and observations, and undergo independent review. This queue is not a completion claim.
+
+Luna-review successor: finite Gibbs state explicitly U(1)-invariant rather than implying fixed N; 1440/390, MathJax, links and print regenerated. Review recheck completed; see final verdict below.
+
+Luna print finding repaired by splitting S54.7 into three aligned lines, verified original A4 p6 visually; compressed print bibliography to keep footer on 7 pages. Exact successor recheck completed; see final verdict below.
+
+Reviewer requested production-status footer removed; scientific scope statement replaces it, successor recheck completed.
+
+Final independent bounded PASS at exact 829ED7C7D193AACA1532282C12AE0376688D9D9D1FCCB392047BC76982CED40B; reviewer checked 1440/390 and all seven A4 pages. Original 1959 pp26–30 inspected; He-3 original papers remain separate uninspected scope.

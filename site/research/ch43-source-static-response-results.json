@@ -1,0 +1,7 @@
+{
+  "response": "-e*phi*(E_k - E_l)**2/(2*E_k*E_l*V*(E_k + E_l))",
+  "angular_integral": "2*pi*zeta**2/(3*c*hbar*k**3)",
+  "box_radial_coefficient": "V*zeta**2/(12*pi**2*c*hbar*k)",
+  "rho_zeta_log_coefficient": "-e*phi*zeta**2/(24*pi**2*c*hbar)",
+  "scope": "conditional finite-box pair response; no source intent or correction claim"
+}

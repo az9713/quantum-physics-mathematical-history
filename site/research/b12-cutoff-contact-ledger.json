@@ -1,0 +1,35 @@
+{
+  "artifact": "bridges/b12-cutoff-contact.html",
+  "html_sha256": "6460c321d56fb8b0a31fe99ae92a67c758d9c5b5864fcec13bd4d2b467cd3ccc",
+  "status": "bounded independent mathematics, source attribution, scientific figure and exact reader/print PASS",
+  "author": "root",
+  "model": "positive-mass four-dimensional Euclidean scalar cutoff-contact family; delta>0",
+  "proved_claims": [
+    "Gaussian inverse transform and fixed-test uniform estimate",
+    "pointwise-zero versus nonzero-loop limit with exact log2 coefficient",
+    "positivity/monotonicity/large-a bound and limit",
+    "closed E1 integral expression",
+    "p-dependent compact-uniform limit via explicit majorant",
+    "global polynomial growth and tempered limit",
+    "position-space local delta coefficient",
+    "three fully solved checks"
+  ],
+  "scope_exclusions": [
+    "general QAP",
+    "gauge/BRST identity or anomaly",
+    "all forest/contact cancellations",
+    "massless external-momentum family"
+  ],
+  "source_note": "zero-momentum example from research/b12-contact-cutoff-work.md; root derived p-dependent extension; no historical original derivation attribution",
+  "figure_manifest": "figures/b12-cutoff-contact-manifest.json",
+  "baseline": [
+    "Schwartz Fourier inversion and transform continuity from B04",
+    "real Gaussian integration",
+    "dominated convergence and absolute/nonnegative Fubini",
+    "ordinary real calculus"
+  ],
+  "review_reports": [
+    "reviews/b12-cutoff-contact-luna.md"
+  ],
+  "figure_manifest_sha256": "4f80c84ec8785de308206fbd138f883925f22cc16218383a7b33dad53526393f"
+}

@@ -1,0 +1,22 @@
+{
+  "scope": "Bounded supplement reviews, not original-publication-corpus closure or whole-book acceptance",
+  "supplements": [
+    {
+      "id": "C11-S02",
+      "manuscript": "chapters/ch11-s02.html",
+      "html_sha256": "f10d102aeff2f3fc530b4bbcd62ce623259555bfae1c9cf053260dcdc7e437de",
+      "mathematics": "reviews\\ch11-s02-mathematics.md",
+      "history": "reviews\\ch11-s02-history.md",
+      "source_only_transfer_snapshot": "research/ch11-s02-before-root-dirac-access-update.html",
+      "repairs": [
+        "common-domain/form hypotheses for continuum strength identity",
+        "exact finite-time Dyson prefactor and T-matrix distinction"
+      ],
+      "remaining": [
+        "full historical phase and detector model identification",
+        "Dirac1927 technical reconstruction in C44, separately reviewed"
+      ],
+      "status": "bounded mathematics and history passes at current hash"
+    }
+  ]
+}

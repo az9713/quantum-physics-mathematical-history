@@ -1,0 +1,30 @@
+# C54 independent historical and source review
+
+## Verdict
+
+Bounded source-attribution PASS for the chapter at SHA-256 `D0A1D8D1B6BB0357AF368CC289969B4D865BF96AB6957BDA5988C1CA92880A68`. The historical prose stays within the available evidence: the full four-page 1963 Anderson article was inspected; the 1958 papers are represented only by reproduced title/abstract or first-page fragments plus publisher metadata, and the text does not claim their full arguments were read. This is not a historical PASS on the full 1958 derivations.
+
+## Claim-to-evidence map
+
+| Chapter claim | Evidence actually inspected | Assessment and scope |
+|---|---|---|
+| Anderson was at Bell Telephone Laboratories; the 1958 coherent-states paper is titled “Coherent Excited States in the Theory of Superconductivity: Gauge Invariance and the Meissner Effect,” in *Physical Review* 110, 827–835 (1958), received 27 January 1958. | A reproduction of the paper’s first page in Witten’s lecture, local image `book/research/ch54-witten-p5.png`, visually inspected; publisher record/DOI metadata for 10.1103/PhysRev.110.827. | Supports byline/title/affiliation/date/abstract and the displayed opening only. Original pp. 828–835 were not inspected. The chapter says so locally and does not attribute its full effective-model derivation to Anderson. |
+| Anderson’s second 1958 article, “Random-Phase Approximation in the Theory of Superconductivity,” *Physical Review* 112, 1900–1916, received 28 July; its abstract reports neutral longitudinal sound and a charged plasma mode within the approximation. | Original title/header fragment `book/research/ch54-fayard-p46.png` and bibliographic record; reproduced title/abstract on slide 8 of Shimano’s lecture, image `book/research/ch54-shimano-p8.png`, visually inspected. APS publisher page gives metadata/abstract; full PDF not accessible in this review. | Supports metadata and the abstract-level attribution only. pp. 1900–1916, including the derivation, remain uninspected. The chapter explicitly distinguishes the reproduced abstract from the unread full derivation. |
+| Anderson’s 1963 “Plasmons, Gauge Invariance, and Mass,” *Physical Review* 130, 439–442, received 8 November 1962. | All four scanned journal-page images from `book/research/ch54-anderson1963.pdf`, visually inspected; local images `ch54-anderson63-1.png` through `-4.png`. | Verified directly. Printed pp. 439–440 contain the plasma/vector response comparison and self-consistent denominator; p. 441 discusses the spectrum and states that non-Abelian groups are not treated and conservation laws require demonstration; p. 442 gives acknowledgments. The chapter’s schematic algebra is labeled as a schematic reading of Anderson’s conventions, while the SI calculation is separately derived. |
+| Anderson acknowledges John R. Klauder for conversations and corrections and John G. Taylor for drawing attention to Schwinger’s work. | 1963 original p. 442, visually inspected. | Verified as the printed acknowledgment. The chapter properly avoids inferring a private priority dispute or stronger mentorship claim from it. |
+| The 1963 article begins from Julian Schwinger’s proposal; Schwinger’s “Gauge Invariance and Mass” articles appeared in *Physical Review* 125, 397–398 and 128, 2425–2429 (1962). | Anderson 1963 p. 439 visually inspected for the reference/context; APS bibliographic records for the two Schwinger items; Witten lecture’s secondary discussion. Schwinger originals were not inspected. | The relationship as attributed by Anderson and bibliographic metadata are supported. No claim is made here about independently verifying Schwinger’s full arguments. |
+| Englert and Brout, Higgs, and Guralnik, Hagen, and Kibble made separate contributions in 1964. | Bibliographic records and the chapter’s forward chapter navigation; no underlying 1964 original pages inspected in this C54 review. | The wording is a brief transition, not a priority ranking or detailed historical claim. The exact publication-history account belongs to C55 and is not independently certified by this review. |
+| Secondary RPA equations are used as a comparison. | Cambridge University Press chapter, printed pp. 89–90, source images `ch54-secondary-rpa-18.png` and `-19.png`, visually inspected. | Equations (4.63)–(4.79) were checked as a later treatment. The chapter identifies this as secondary and does not pass it off as Anderson’s original derivation. |
+
+## Source access and exact limits
+
+- **Anderson 1958 coherent-states paper:** only the reproduced original first-page image, publisher metadata, and DOI `10.1103/PhysRev.110.827` were examined. Full original pp. 828–835 were not seen.
+- **Anderson 1958 RPA paper:** only a reproduced title/header fragment, reproduced title/abstract image, and publisher metadata/abstract for DOI `10.1103/PhysRev.112.1900` were examined. Full original pp. 1900–1916 were not seen. The accessible publisher page did not provide the full paper; no credentials or access challenge were bypassed.
+- **Anderson 1963 paper:** all original journal pages 439–442 were visually inspected. This supports the specific page locators in the historical prose, not a broad claim about all of Anderson’s work.
+- **Schwinger 1962 papers:** bibliographic metadata and Anderson’s own p. 439 attribution were checked; the original Schwinger papers were not reconstructed.
+- **Cambridge secondary source:** only the cited pages 89–90 were visually inspected. It is used as secondary confirmation, not primary evidence for the historical attribution.
+- **1964 papers:** metadata-level transition only in this review; no original page inspection.
+
+The working `book/research/ch54-ledger.md` contains historical hash/status entries from earlier draft states and says independent reviews are still required. The chapter file currently hashes to the value in this report; the ledger should be reconciled to the frozen candidate and these review results before the chapter package is considered frozen.
+
+This is an independent AI source review, not a human historical certification. The 1958 source gap remains an explicit limitation.

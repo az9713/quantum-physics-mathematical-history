@@ -1,0 +1,100 @@
+{
+  "chapter": "C57",
+  "status": "Final author freeze at exact hash; bounded independent mathematics and history/source reviews PASS; final candidate presentation and print checks PASS. Open access/completeness limitations remain explicit.",
+  "claims": [
+    {
+      "id": "QM-BOOKKEEPING",
+      "claim": "Q/e=I3+(B+S)/2 and Y=B+S; examples obey additive quantum-number accounting",
+      "target": "§57.1 and Problems 1–2",
+      "assumptions": "Hadron-level labels in the strong-isospin convention; B=+1 baryon, -1 antibaryon, 0 meson; S assigned additively",
+      "proof_state": "Author algebra/numerical validation and independent bounded mathematics review PASS."
+    },
+    {
+      "id": "SU3-8-1",
+      "claim": "V⊗V̄=8⊕1",
+      "target": "§57.2",
+      "assumptions": "Complexified defining representation of SU(3); conjugation action on End(V)",
+      "proof_state": "Author algebra/numerical validation and independent bounded mathematics review PASS."
+    },
+    {
+      "id": "SU3-3CUBE",
+      "claim": "V⊗V⊗V=10⊕8⊕8⊕1",
+      "target": "§57.2",
+      "assumptions": "Defining three-dimensional SU(3) representation V",
+      "proof_state": "Author algebra/numerical validation and independent bounded mathematics review PASS."
+    },
+    {
+      "id": "OCTET-WEIGHTS",
+      "claim": "The meson and baryon octet weight patterns match the stated I,Y multiplets",
+      "target": "§57.3 / generated figure",
+      "assumptions": "Y=B+S; Q=I3+Y/2; exact isospin limit for degenerate multiplet rows",
+      "proof_state": "Author algebra/numerical validation and independent bounded mathematics review PASS."
+    },
+    {
+      "id": "GMO-BARYON",
+      "claim": "The declared two-coupling projected anticommutator/commutator octet-mass ansatz implies the baryon GMO relation.",
+      "target": "§57.3",
+      "assumptions": "Isospin-symmetric octet B; the explicitly declared two-coupling projected anticommutator/commutator mass ansatz linear in lambda8; unrestricted completeness of all first-order reduced matrix elements is not proved.",
+      "proof_state": "Author algebra/numerical validation and independent bounded mathematics review PASS."
+    },
+    {
+      "id": "DECUPLET-SPACING",
+      "claim": "The declared one-body summed-hypercharge ansatz on the symmetric decuplet implies equal adjacent mass spacings.",
+      "target": "§57.3",
+      "assumptions": "Isospin limit; explicit one-body summed-generator ansatz on the formal symmetric tensor; arbitrary first-order operator uniqueness is not proved.",
+      "proof_state": "Author algebra/numerical validation and independent bounded mathematics review PASS."
+    },
+    {
+      "id": "OMEGA-MASS",
+      "claim": "CERN 1962 conditional extrapolation gives 1685 MeV from listed rounded masses",
+      "target": "§57.4 / computed comparison",
+      "assumptions": "Use the source's listed 1238, 1385, 1535 MeV values and equal-spacing hypothesis",
+      "proof_state": "Author algebra/numerical validation and independent bounded mathematics review PASS."
+    }
+  ],
+  "solutions": [
+    {
+      "id": "P1",
+      "target": "charge, hypercharge and strangeness for listed states",
+      "status": "Complete solution; independent reviewer verified algebra and confirmed all five print."
+    },
+    {
+      "id": "P2",
+      "target": "associated-production and weak-decay conservation audit",
+      "status": "Complete solution; independent reviewer verified algebra and confirmed all five print."
+    },
+    {
+      "id": "P3",
+      "target": "dimensions versus explicit representation proofs",
+      "status": "Complete solution; independent reviewer verified algebra and confirmed all five print."
+    },
+    {
+      "id": "P4",
+      "target": "baryon mass relation by parameter elimination",
+      "status": "Complete solution; independent reviewer verified algebra and confirmed all five print."
+    },
+    {
+      "id": "P5",
+      "target": "conditional Omega mass extrapolation and reported-value comparison",
+      "status": "Complete solution; independent reviewer verified algebra and confirmed all five print."
+    }
+  ],
+  "known_numerical_checks": {
+    "omega_prediction_mev": 1685,
+    "candidate_reported_mev": 1686,
+    "reported_uncertainty_mev": 12,
+    "difference_mev": 1
+  },
+  "open_obligations": [
+    "Historical primary-page access for Nakano/Nishijima, Ne’eman, Okubo, the 1964 constituent paper and Barnes discovery paper remains partial as specified in ch57-source-ledger.json.",
+    "Do not equate the Gell-Mann 1956 Omega singlet possibility with the later decuplet mass prediction.",
+    "Independent mathematics, history and presentation reviews pending.",
+    "A full Wigner–Eckart or explicit invariant-tensor completeness proof for all first-order octet mass operators on the baryon octet and decuplet remains open; chapter restricts its mass theorems to displayed ansätze."
+  ],
+  "candidate": {
+    "html": "book/chapters/ch57.html",
+    "sha256": "13d99255222e9f7442008af25f8d9a9c48d31668ef07cf84fa5c38c38d730cc5",
+    "bytes": 35398,
+    "state": "final author freeze; bounded mathematics, history/source, desktop, mobile, MathJax, links and print checks PASS"
+  }
+}

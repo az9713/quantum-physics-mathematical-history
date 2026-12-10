@@ -1,0 +1,498 @@
+{
+  "chapter": "C29",
+  "manuscript": "book/chapters/ch29.html",
+  "date": "2026-12-09",
+  "status": {
+    "draft": "repaired author manuscript frozen for independent recheck after substantive math/source findings",
+    "proofs": "scoped proofs and six solutions written; repairs and author checks do not constitute independent acceptance",
+    "history": "Selected original pages inspected; source discrepancies explicitly recorded; unassessed contour, normalization and counting conventions remain bounded historical questions",
+    "independent_math_review": "findings repaired by author; root-assigned reviewer recheck pending",
+    "independent_history_review": "source discrepancies repaired by author; independent source recheck pending",
+    "acceptance": "not independently accepted; no corpus completeness claim"
+  },
+  "prerequisites": [
+    {
+      "chapter": "C14",
+      "anchors": [
+        "states",
+        "tensor",
+        "domains",
+        "closed-adjoint",
+        "self-adjoint-spectral",
+        "spectral-evolution"
+      ],
+      "use": "Hilbert products, adjoints, spectral resolvent bound; exact Fock direct-sum adjoint/core arguments proved locally",
+      "inspection": "actual HTML extracted and relevant sections read; not relying only on plan"
+    },
+    {
+      "chapter": "C12",
+      "anchors": [
+        "many-degrees",
+        "matrix-electrodynamics",
+        "field-fluctuations",
+        "thermal-moments",
+        "spatial-window",
+        "window-limit"
+      ],
+      "use": "finite ladder and earlier Poynting/window results; actual source limitations retained; original continuum and momentum obligations expanded locally",
+      "inspection": "actual HTML relevant final sections and original sources read"
+    },
+    {
+      "chapter": "C10",
+      "anchors": [
+        "exact-count",
+        "ensemble",
+        "product-convergence",
+        "fluctuations"
+      ],
+      "use": "Bose finite count/geometric weights; needed formulas independently rederived here",
+      "inspection": "actual opening counting/ensemble sections read"
+    },
+    {
+      "chapter": "C19",
+      "anchors": [
+        "pauli-algebra"
+      ],
+      "use": "Pauli conventions; direct local matrices independently checked here",
+      "status": "concurrent author interface; no independent acceptance inferred"
+    },
+    {
+      "chapter": "C22",
+      "anchors": [
+        "statistics-postulate",
+        "slater-basis"
+      ],
+      "use": "conditional antisymmetry/Slater crosslink; CAR proof self-contained here",
+      "status": "concurrent author interface; no independent acceptance inferred"
+    }
+  ],
+  "result_ledger": [
+    {
+      "id": "C29-R01",
+      "anchor": "symmetrizers",
+      "claim": "Symmetric/antisymmetric finite/countable-mode complete occupation construction",
+      "category": "exact Hilbert-space theorem after symmetry postulate",
+      "domain": "separable complex one-particle Hilbert space; all finite N",
+      "proof": "projection multiplication, normalization, repeated-label cancellation and density fully written",
+      "equations": "29.1â€“29.3"
+    },
+    {
+      "id": "C29-R02",
+      "anchor": "creators",
+      "claim": "Insertion/contraction operators with maximal direct-sum domains; mutual adjoints, closedness and finite-particle graph cores",
+      "category": "exact operator theorem",
+      "domain": "finite/countable modes; finite-particle core for arbitrary f; finite basis core invariant only for finite-support f",
+      "equations": "29.4â€“29.7"
+    },
+    {
+      "id": "C29-R03",
+      "anchor": "ccr-car",
+      "claim": "CCR on finite-particle invariant core; bounded CAR on full fermion Fock space",
+      "category": "exact model theorem",
+      "proof": "occupation signs, sector approximation, norm identity; no nonrelativistic spin-statistics theorem",
+      "equations": "29.8â€“29.10"
+    },
+    {
+      "id": "C29-R04",
+      "anchor": "number",
+      "claim": "Self-adjoint number, second quantization, diagonal unbounded energy and exact derivative domain",
+      "category": "exact operator theorem",
+      "proof": "one-sector adjoint test; finite-section strong convergence; occupation-coordinate diagonal adjoint/core; dominated convergence/Fatou",
+      "equations": "29.11â€“29.14"
+    },
+    {
+      "id": "C29-R05",
+      "anchor": "pair-interaction",
+      "claim": "Normal-ordered bounded two-body interaction equals sum over distinct particle pairs",
+      "category": "exact model theorem",
+      "domain": "bounded self-adjoint swap-invariant w; finite/countable modes; strong finite-section interpretation",
+      "equations": "29.15â€“29.16"
+    },
+    {
+      "id": "C29-R06",
+      "anchor": "bounded-perturbation",
+      "claim": "Diagonal unbounded plus bounded per-sector couplings is self-adjoint; maximal direct sum and cores",
+      "category": "exact conditional theorem",
+      "proof": "Neumann resolvent and both nonreal surjectivity points, graph closure and direct-sum adjoint",
+      "equation": "29.17",
+      "boundary": "not arbitrary singular Coulomb/contact or number-changing polynomial"
+    },
+    {
+      "id": "C29-R07",
+      "anchor": "fields",
+      "claim": "Smeared fields, coordinate-wave contraction isometry, commuting/exterior differential models",
+      "category": "exact representation theorem",
+      "domain": "L2 smearing; no pointwise delta operators",
+      "equations": "29.18â€“29.19"
+    },
+    {
+      "id": "C29-R08",
+      "anchor": "jw-theorem",
+      "claim": "All finite-chain CAR; explicit inverse and unitary Fock identification; finite irreducible uniqueness",
+      "category": "exact finite theorem",
+      "source": "JW1928pp638â€“640,643â€“647,650â€“651",
+      "equations": "29.20â€“29.22",
+      "boundary": "no classification of infinite representations"
+    },
+    {
+      "id": "C29-R09",
+      "anchor": "boundary-parity",
+      "claim": "Open-chain hopping and exact ring closing-bond sign; even antiperiodic/odd periodic, physical parity restriction",
+      "category": "exact finite model theorem",
+      "equations": "29.23â€“29.26",
+      "checks": "finite CAR and ring spectrum computed against spin matrix"
+    },
+    {
+      "id": "C29-R10",
+      "anchor": "bose-rates",
+      "claim": "Bose matter+radiation count; exact finite ratios and large-population equilibrium; nonunique dynamics and initial absorption",
+      "category": "historical reconstruction plus exact finite count/conditional rate model",
+      "source": "Bose1924collectedGerman104â€“113,English116â€“121",
+      "equations": "29.27â€“29.31",
+      "boundary": "equilibrium does not select absolute rates"
+    },
+    {
+      "id": "C29-R11",
+      "anchor": "linear-coupling",
+      "claim": "n and n+1 squared matrix factors; finite-time probability kernel and conditional reservoir rate limit",
+      "category": "exact matrix element; perturbative finite-time and reservoir approximation separated",
+      "equations": "29.32â€“29.33",
+      "boundary": "modern proof not attributed to Bose1924; single mode is not an irreversible reservoir"
+    },
+    {
+      "id": "C29-R12",
+      "anchor": "local-energy",
+      "claim": "Full finite-cutoff string local energy with difference and sum-frequency kernels",
+      "category": "exact regulated model identity",
+      "source": "BHJ1926pp611â€“612eqs41â€“46",
+      "equations": "29.34â€“29.40"
+    },
+    {
+      "id": "C29-R13",
+      "anchor": "variance-theorem",
+      "claim": "Exact finite thermal local-band mean and variance, including pair/vacuum boundary term",
+      "category": "exact finite-mode model result",
+      "proof": "all four-operator cases and geometric factorial moments written",
+      "equations": "29.41â€“29.45",
+      "checks": "sparse direct local-energy matrix vs normal-order and thermal variance"
+    },
+    {
+      "id": "C29-R14",
+      "anchor": "sinc-proof",
+      "claim": "sinc-squared approximate identity normalization, tails, finite-interval endpoints",
+      "category": "exact analysis lemma",
+      "proof": "integration by parts, damped sine integral and uniform improper-tail bound",
+      "equations": "29.47â€“29.48"
+    },
+    {
+      "id": "C29-R15",
+      "anchor": "bulk-variance",
+      "claim": "Fixed-band continuum and large-interval asymptotic; original classical and quantum square/cross coefficients, leading zero-point cancellation",
+      "category": "exact conditional limiting theorem and source reconstruction",
+      "source": "BHJ1926pp612â€“615eqs47â€“55",
+      "equations": "29.46â€“29.55",
+      "limits": "lâ†’infinity fixed a and positive compact I, then aâ†’infinity; UV cutoff not removed",
+      "boundary": "product-state hypotheses explicit; general diagonal joint covariance formula proved; finite second occupation moments required; cross cancels leading vacuum square, not linear particle term; BHJ47 Kprime squared confirmed; UV/time-average limits retained"
+    },
+    {
+      "id": "C29-R16",
+      "anchor": "momentum-balance",
+      "claim": "Ordered Maxwell stress, g=S/cÂ², local and integral energy/momentum balance",
+      "category": "exact finite-matrix differential theorem",
+      "source": "BJ1925p886eqs97â€“99",
+      "domain": "C1 Hermitian finite matrix fields, vacuum Maxwell equations; integral statement continuous up to piecewise-smooth boundary",
+      "equations": "29.56â€“29.63",
+      "source_qualification": "Printed97 diagonal magnetic group lacks prefactor; corrected common electric/magnetic prefactor justified by local balance, not asserted literal."
+    },
+    {
+      "id": "C29-R17",
+      "anchor": "outgoing-wave",
+      "claim": "Hertz construction, full retarded dipole field, separate outgoing radiation condition and far-zone ordered power",
+      "category": "exact smooth finite-matrix differential theorem and source-critical reconstruction",
+      "source": "BJ1925pp886â€“887eqs100â€“105",
+      "domain": "C3 dipole, r>0; no source-free claim at origin",
+      "equations": "29.64â€“29.71",
+      "repair": "Printed101 has one outgoing exponential and unspecified integral limits. Modern real-S2 identity29.66 has difference; complex/unbounded Debye contour unassessed. Printed104 differs from derived ordered flux and105; no cause asserted."
+    },
+    {
+      "id": "C29-R18",
+      "anchor": "mode-amplitudes",
+      "claim": "Normalized permanent/determinant mode transformation,unitary composition and dilute rare-event finite-cell probability bound",
+      "category": "exact finite model and controlled dilute limit",
+      "proof": "projection normalization;stars-and-bars ratio and explicit logarithmic bound",
+      "source": "Jordan1927waves767â€“774",
+      "boundary": "not a universal formula for all field states"
+    },
+    {
+      "id": "C29-R19",
+      "anchor": "jordan-klein-original",
+      "claim": "Finite-mode compressed bounded-kernel pair energy and exact finite projection-kernel self-field contraction",
+      "category": "exact regulated model reconstruction",
+      "source": "JordanKlein1927pp753â€“762;Jordanwaves774â€“775",
+      "proof": "finite mode expansion,CCR middle-factor reorder,r-fold tensor contraction",
+      "boundary": "uncompressed multiplication not equated with finite polynomial; continuous diagonal representative needed for formal delta substitution; mixed contact +4pi delta vs Laplacian -4pi delta only for free-space translation-invariant Green function; singular magnetic reconstruction open"
+    },
+    {
+      "id": "C29-R20",
+      "anchor": "number-window",
+      "claim": "Exact finite CAR/CCR spatial-window variance with one ordered pair sum, covariance replacement, positive-band bulk limit",
+      "hypotheses": "occupation-diagonal states finite second number moments; factorization only product states; fixed-band and l then a limits; uniform variance bound",
+      "proof": "distinct-mode returning contraction, compressed projection kernel, Riemann sum, sinc identity, Cauchy-Schwarz cross bound",
+      "source_boundary": "Jordan1927 ordered-pair/two-ordering apparent double count and JW1928 cell average not literal same-mode n(1-n); JW printed62 normalization differs from71â€“73 isometry"
+    }
+  ],
+  "equation_ledger": {
+    "numbered": "29.1 through29.71, unique sequential tags",
+    "original_mapping": {
+      "BHJ41â€“44": "29.34â€“29.37",
+      "BHJ45â€“47": "29.50â€“29.53",
+      "BHJ48": "29.47â€“29.48",
+      "BHJ49â€“52": "classical paragraph in continuum section and29.49",
+      "BHJ53": "occupation lowering/raising29.5 and diagonal moments29.51",
+      "BHJ54â€“55": "29.54â€“29.55",
+      "BJ97â€“99": "29.57â€“29.63 corrected diagonal common prefactor; printed discrepancy stated",
+      "BJ100â€“102": "29.64â€“29.69 modern reconstruction;29.66 NOT literal101; source integral contour unassessed",
+      "JW31â€“44": "29.20â€“29.22",
+      "JW66aâ€“66c": "29.13,29.15â€“29.16",
+      "BJ103â€“105": "29.68â€“29.71 derived fields/flux/power; printed104 discrepancy stated",
+      "JW57â€“59": "number-window distinct-mode reconstruction, frequency-cell bars distinguished from same-mode zero",
+      "JW62/62a/71â€“73": "normalized29.2 isometry differs from printed coefficient",
+      "Jordan1927(5)â€“(17)": "number-window one ordered sum; apparent printed factor discrepancy flagged"
+    }
+  },
+  "notation": [
+    {
+      "symbol": "inner product",
+      "convention": "conjugate-linear first, linear second; annihilator conjugate-linear in f"
+    },
+    {
+      "symbol": "mathfrak h,FockÂ±",
+      "meaning": "one-particle space and boson/fermion Fock spaces"
+    },
+    {
+      "symbol": "D0,Ffin",
+      "meaning": "D0 finite occupation span; annihilation invariant for all f, creation invariant iff f finitely supported; Ffin common invariant graph core for arbitrary f"
+    },
+    {
+      "symbol": "h,dGamma(h),Gamma(u)",
+      "units": "h and dGamma(h) J when energy; Gamma(u) dimensionless"
+    },
+    {
+      "symbol": "b,c,Z,P",
+      "meaning": "site lowerer, fermion lowerer, local and total parity; n=(Iâˆ’Z)/2"
+    },
+    {
+      "symbol": "l,a,omega,nu",
+      "units": "string speed-one units; omega=pi j/l,nu=omega/(2pi); physical speed restoration explicit"
+    },
+    {
+      "symbol": "band B vs matrix B_jk",
+      "meaning": "set of regulated modes vs pair coefficient, explicitly distinguished"
+    },
+    {
+      "symbol": "E,H,S,g,T,Z in29.14â€“15",
+      "meaning": "Gaussian electromagnetic fields, flux, momentum, stress and Hertz vector; section-local symbols"
+    }
+  ],
+  "sources": [
+    {
+      "id": "BHJ1926",
+      "authors": [
+        "Max Born",
+        "Werner Heisenberg",
+        "Pascual Jordan"
+      ],
+      "title": "Zur Quantenmechanik. II.",
+      "publication": "ZPhys35,557â€“615(1926)",
+      "doi": "10.1007/BF01379806",
+      "file": "book/sources/primary/ch12_born_heisenberg_jordan1926_de.pdf",
+      "images_viewed": [
+        606,
+        607,
+        608,
+        609,
+        610,
+        611,
+        612,
+        613,
+        614,
+        615
+      ],
+      "status": "original German pages visually inspected"
+    },
+    {
+      "id": "BJ1925",
+      "authors": [
+        "Max Born",
+        "Pascual Jordan"
+      ],
+      "title": "Zur Quantenmechanik",
+      "publication": "ZPhys34,858â€“888(1925)",
+      "doi": "10.1007/BF01328531",
+      "file": "book/sources/primary/ch12_born_jordan1925_de.pdf",
+      "images_viewed": [
+        886,
+        887,
+        888
+      ],
+      "status": "original German pages visually inspected; earlier source text for90â€“96 also consulted",
+      "source_qualification": "101 single exponential; real-S2 difference reconstruction conditional; printed97 diagonal prefactor and104 flux discrepancies; alternative Debye contour unassessed"
+    },
+    {
+      "id": "JW1928",
+      "authors": [
+        "Pascual Jordan",
+        "Eugene Wigner"
+      ],
+      "title": "Ãœber das Paulische Ã„quivalenzverbot",
+      "publication": "ZPhys47,631â€“651(1928)",
+      "doi": "10.1007/BF01331938",
+      "file": "book/sources/primary/ch29_jw1928.pdf",
+      "url": "https://www.fisicafundamental.net/relicario/doc/JordanWigner-1928.pdf",
+      "edition": "Original journal pages reproduced in an unidentified later paginated compilation;11rotated spreads;original printed631â€“651retained",
+      "images_viewed": "all original printed631â€“651 in rotated spread images0â€“10",
+      "dates": "received26January1928 original631; publisher issueSeptember1928; historical bibliographyMarch16 conflict not resolved",
+      "source_qualification": "62/62a division by sqrt(N!) differs from normalization required by71â€“73;57â€“59 frequency-cell bars not literal same-mode product"
+    },
+    {
+      "id": "Bose1924second",
+      "authors": [
+        "Satyendra Nath Bose"
+      ],
+      "appendix_author": "Albert Einstein",
+      "title": "WÃ¤rmegleichgewicht im Strahlungsfeld bei Anwesenheit von Materie",
+      "publication": "ZPhys27,384â€“393(1924)",
+      "file": "book/research/bose-corpus-audit-volume.pdf",
+      "edition": "collected German reprint and English translation, original bound issue not inspected",
+      "images_viewed": "German PDF112â€“121 all, EnglishPDF124â€“129 all",
+      "dates": "author dateline14June1924; received7July1924; not the first-paper postcard"
+    },
+    {
+      "id": "Jordan1927",
+      "title": "Zur Quantenmechanik der Gasentartung",
+      "publication": "ZPhys44,473â€“480(1927)",
+      "doi": "10.1007/BF01397395",
+      "status": "all original printed473â€“480visually inspected",
+      "access_failures": "Springer PDF endpoint HTML; ADS403",
+      "dates": "publisher received7July1927 but issueJune1927; conflict preserved",
+      "file": "book/sources/primary/ch29_jordan1927.pdf",
+      "master": "book/sources/primary/ch17_zphys44_volume.pdf",
+      "public_archive": "https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1927_44",
+      "first_source_pdf_page": 489,
+      "last_source_pdf_page": 496,
+      "primary_issue_closure": "volume44 original contentsV, masterPDF13: issues6â€“7 closed16August1927; received7July; modernJune metadata conflicts; closure not public availability"
+    },
+    {
+      "id": "JordanKlein1927",
+      "authors": [
+        "Pascual Jordan",
+        "Oskar Klein"
+      ],
+      "title": "Zum MehrkÃ¶rperproblem der Quantentheorie",
+      "publication": "ZPhys45,751â€“765(1927)",
+      "doi": "10.1007/BF01329553",
+      "status": "all original printed751â€“765visually inspected; scoped electrostatic/normal-order reconstruction; magnetic contact analysis remains separate",
+      "dates": "received4October1927; issueNovember1927",
+      "file": "book/sources/primary/ch29_jklein1927.pdf",
+      "master": "book/sources/primary/ch29_zphys45_volume.pdf",
+      "public_archive": "https://archive.org/details/zeitschrift-fuer-physik-a-atoms-and-nuclei_1927_45",
+      "first_source_pdf_page": 767,
+      "last_source_pdf_page": 781,
+      "primary_issue_closure": "volume45 original contentsVII, masterPDF15: issues11â€“12 closed18November1927; received4October; closure not public availability"
+    },
+    {
+      "id": "Dirac1927",
+      "title": "The Quantum Theory of the Emission and Absorption of Radiation",
+      "publication": "ProcRSocA114,243â€“265(1927)",
+      "doi": "10.1098/rspa.1927.0039",
+      "status": "bibliographic trail and originalJWcontemporary citation; not full original derivation collation"
+    },
+    {
+      "id": "JordanWaves1927",
+      "author": "Pascual Jordan",
+      "title": "Ãœber Wellen und Korpuskeln in der Quantenmechanik",
+      "publication": "ZPhys45,766â€“775(1927)",
+      "file": "book/sources/primary/ch29_jordan1927waves.pdf",
+      "images_viewed": "all original766â€“775",
+      "received": "11October1927,p766",
+      "master": "book/sources/primary/ch29_zphys45_volume.pdf",
+      "first_source_pdf_page": 782,
+      "last_source_pdf_page": 791,
+      "technical_scope": "normalized symmetric amplitudes,unitary covariance,full probability versus variance,higher-body lifts;modern finite-cell rare-event dilute limit explicitly a reconstruction",
+      "primary_issue_closure": "volume45 original contentsVII, masterPDF15: issues11â€“12 closed18November1927; received11October; closure not public availability"
+    }
+  ],
+  "figures": [
+    {
+      "id": "C29-F01",
+      "file": "book/figures/ch29-ring.svg",
+      "definition": "all parity-allowed sums of six one-particle ring energies; J1,mu0",
+      "code": "book/code/ch29_compute.py",
+      "inspection": "author viewed final PNG and browser SVG; scientific dimensions/counts checked in code",
+      "limitation": "coincident marks hide degeneracy; caption discloses"
+    },
+    {
+      "id": "C29-F02",
+      "file": "book/figures/ch29-kernels.svg",
+      "definition": "DÂ²/aÂ²,SÂ²/aÂ² at a8,omegaPrime2; fixed-band continuum variance/a for a1â€“64",
+      "inputs": "omega band[1,3],hbar1,beta1,wavespeed1; Simpson801/1601 convergence check",
+      "code": "book/code/ch29_compute.py",
+      "inspection": "author viewed final PNG and browser SVG; axis/units/limits checked",
+      "limitation": "finite quadrature supports but does not prove continuum theorem"
+    }
+  ],
+  "computations": {
+    "script": "book/code/ch29_compute.py",
+    "results": "book/code/ch29-results.json",
+    "checks": 263,
+    "role": "author-side algebra/numerical support, not independent proof review"
+  },
+  "presentation": {
+    "status": "1440/390 browser MathJax, all links/images, document widths, wide math scrolling, SVG transformed text bounds, six-solution print and state restoration passed on repaired freeze",
+    "report": "book/research/ch29-validation.json",
+    "math_containers": 1156,
+    "math_errors": 0,
+    "failed_images": 0,
+    "document_widths": [
+      1440,
+      390
+    ],
+    "print_pdf_pages": 44,
+    "solutions_printed": 6,
+    "open_state_restored": true
+  },
+  "remaining": "book/research/ch29-remaining-obligations.md",
+  "freeze": {
+    "html_sha256": "c7f7b095f80d0a431f58aa29f072f9167c26d0d6fb554c9bd82daffffc3ca963",
+    "html_bytes": 136488,
+    "handoff": "book/research/ch29-handoff.md",
+    "independent_acceptance": "pending historical reviewer recheck after original contents closure-date repair"
+  },
+  "repair_audit": {
+    "reviewer": "root/review_ch26_math; findings routed by root",
+    "zoom_images_actually_viewed": [
+      "ch29-review-eq101.png",
+      "ch29-review-eq97.png",
+      "ch29-review-eq104.png",
+      "ch29-review-eq47.png"
+    ],
+    "additional_source_images_viewed_this_pass": [
+      "ch29-jw-spread6.png",
+      "ch29-jw-spread7.png",
+      "ch29-jw-spread8.png",
+      "ch29-jordan1927-pdf5.png",
+      "ch29-jordan1927-pdf6.png",
+      "ch29-jordan1927-pdf7.png"
+    ],
+    "prior_reading_correction": "Earlier author claim that original101 printed a difference was false; high-resolution view confirms one exponential. All author claims and ledgers corrected; independent acceptance still pending.",
+    "issue_closure_source_images_actually_viewed": [
+      "book/reviews/history-review29-44-contents-13.png",
+      "book/reviews/history-review29-45-contents-15.png"
+    ],
+    "issue_closure_notes": {
+      "J1927": "volume44 original contentsV, masterPDF13: issues6â€“7 closed16August1927; received7July; modernJune metadata conflicts; closure not public availability",
+      "JK1927": "volume45 original contentsVII, masterPDF15: issues11â€“12 closed18November1927; received4October; closure not public availability",
+      "Jwaves1927": "volume45 original contentsVII, masterPDF15: issues11â€“12 closed18November1927; received11October; closure not public availability"
+    }
+  }
+}

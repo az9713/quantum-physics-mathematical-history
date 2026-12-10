@@ -1,0 +1,53 @@
+{
+  "purpose": "Finite numerical checks supplement, rather than prove, the analytic formulas.",
+  "python": "3.13.5",
+  "numpy": "2.2.6",
+  "matplotlib": "3.9.3",
+  "samples": 321,
+  "max_absolute_matrix_formula_residual": 3.3306690738754696e-16,
+  "midpoint": [
+    0.7853981633974483,
+    0.5000000000000002,
+    -0.5000000000000001
+  ],
+  "channel_checks": [
+    {
+      "gamma": 0.0,
+      "choi_eigenvalues": [
+        0.0,
+        0.0,
+        0.0,
+        2.0
+      ]
+    },
+    {
+      "gamma": 0.1,
+      "choi_eigenvalues": [
+        -5.551115123125783e-17,
+        0.0,
+        0.1,
+        1.9
+      ]
+    },
+    {
+      "gamma": 0.5,
+      "choi_eigenvalues": [
+        0.0,
+        0.0,
+        0.5000000000000001,
+        1.5
+      ]
+    },
+    {
+      "gamma": 1.0,
+      "choi_eigenvalues": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "svg_sha256": "180d93af0c40dd7fc2e1df675f3c661f7a2bbdf0b710d4a41cc5fbfe1d116a28",
+  "csv_sha256": "90679aa5e8db7a2d4005d6e143c4ae16f5ea1c5843edc9770b136f44c7c2cc5c"
+}

@@ -1,0 +1,9 @@
+# Planck 1916 spherical top and central force: independent bounded review
+
+PASS for `book/research/corpus-planck-luna-1916-spherical-top-central-work.md`, SHA-256 `80b92184aa0dc53a83de693c56ae60b2aad4ea14a94cc8fc2a17132ee2ac7de1`, within the declared regular-orbit and model boundaries. I independently checked the spherical-top momentum square completion, Jacobian sin θ, SO(3) angle volume 8π², 3-ball factor, Γ=(32π³/3)(2JE)^(3/2)=(4/3)g³, and the resulting model boundary energies. For the central-force case, the angular momentum-plane Jacobian and annulus integration give 8π²L dL=d[(2πL)²]; the two radial branches give ∂E g=2m∫dr/p_r. Their Jacobian proves dΓ=dg d[(g′)²] on a regular simple-turning-point interval. Polar chart seams and L=0 are measure-zero/boundary cases, not regular coordinates.
+
+I personally inspected original pp.404–407, especially p.405 (46)–(49), p.406 (50)–(52), and p.407 (54), consistent with the stated source mapping. The source's stated occupancy rule is a separate physical assumption; the asymmetric top, singular turning points, global uniqueness and complete 1916 source derivation remain outside this verdict. This is a note review, not a chapter render or full supplement acceptance.
+
+## Chapter integration successor 5ddb421c5894ab6db2ca93c76a71563b69cc957e6ec128ff4fe2f261f78e522e
+
+Bounded math/source/reader PASS for the §12–13 integration. The added equations transfer the reviewed spherical-top and regular central-force calculations correctly; the raw interval signs found in the first candidate are repaired. Independent 1440/390 run gave 691 formulas and no MathJax/page errors, broken images or document overflow. A4 export has 31 pages and no off-page text; I visually inspected pages 18–19 containing the full integrated block. Singular orbits, asymmetric top, source-version comparison and full supplement acceptance remain open.

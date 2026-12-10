@@ -1,0 +1,52 @@
+{
+  "chapter": "C42",
+  "manuscript_sha256": "c9b4675975ae602f83840837c0624548063f9416a84271dab70ed1c88a434549",
+  "created_utc": "2026-12-09T17:49:51.223141+00:00",
+  "status": "author freeze for independent mathematics and history review; no self acceptance",
+  "external_mathematics_review": {
+    "status": "bounded PASS at exact saved hash",
+    "report": "reviews/ch42-mathematics.md",
+    "author_acceptance": false
+  },
+  "external_history_review": {
+    "status": "bounded PASS at exact saved hash",
+    "report": "reviews/ch42-history.md",
+    "author_acceptance": false
+  },
+  "obligations": [
+    {
+      "id": "BOSE-O05",
+      "status": "Substantive original-language source and both mathematical routes reconstructed; documentary Bhabha comparison explicitly remaining",
+      "done": [
+        "All10Bose–Karreprintimagesactuallyviewed",
+        "source+surface retarded/advanced13/14",
+        "Bessel/4πc normalization and cone/vertexsupport",
+        "Love total-versus-fixed derivative cancellation, originalpartialdiscrepancy",
+        "analyticχpole/log and oldYnormalization; contourhypotheses and derivativebounds",
+        "moving-worldline root/Jacobian",
+        "controlled finitehistorymasslesslimit and infinitehistoryqualification"
+      ],
+      "remaining": "Read Bhabha1939actualboundaryassumptions before assessing Bose–Kar criticism; no entireBosecorpusclosure",
+      "owner": "root documentary integration or source supplement; shared contribution-obligations.json not edited"
+    },
+    {
+      "id": "C42-Proca-source",
+      "status": "open original technical acquisition",
+      "remaining": "Acquire and inspect1936original and relevant1937trail before fuller historical attribution",
+      "owner": "root source supplement"
+    },
+    {
+      "id": "C42-PW-interactions",
+      "status": "explicit C43 interface",
+      "remaining": "C43fullPauli–Weisskopf/Fierz–Pauli/higher-spin/statistics scope; master shared read-only",
+      "owner": "repair_ch15 authorC43"
+    },
+    {
+      "id": "C42-interacting-QFT",
+      "status": "outside proved scope",
+      "remaining": "Interacting4DQED existence, renormalization, infrared sectors, full spin–statistics theorem not claimed",
+      "owner": "later chapters with their own hypotheses"
+    }
+  ],
+  "all_bose_corpus_closed": false
+}

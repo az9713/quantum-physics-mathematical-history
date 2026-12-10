@@ -1,0 +1,31 @@
+{
+  "author_only": true,
+  "independent_acceptance": "Not claimed",
+  "python": "3.13.5",
+  "exact_checks": {
+    "complex_linear_order_reversing_transfer": "passed",
+    "weighted_match_Hermitian_hypothesis": "passed",
+    "finite_record_first_unitary": "passed",
+    "zero_partial_sums_unit_weight_and_normalization": "passed",
+    "orthogonal_label_inference": "passed"
+  },
+  "numeric_abs_tolerance": 2e-11,
+  "correlated_pointer": {
+    "coupling_g": 2.0,
+    "correlation_phase_a": 0.7,
+    "same_pointer_kernel_residual": 0.0,
+    "X_Pi_covariances": [
+      -0.7000000000000001,
+      0.7000000000000001
+    ],
+    "noise_RMS_squared_both_states": 0.25000000000000006,
+    "disturbance_RMS_squared_both_states": 2.9600000000000004
+  },
+  "original_3D_oscillator": {
+    "radial_normalization": 1.0000000000000002,
+    "outside_classical_energy_radius_probability": 0.11161022509471259,
+    "closed_formula_residual": 2.7755575615628914e-17,
+    "one_dimensional_variant_erfc1": 0.15729920705028516
+  },
+  "manuscript_sha256": "1916fe9056022c95cdcca570beb01a8dc10908443e60502372878d97b0c76011"
+}

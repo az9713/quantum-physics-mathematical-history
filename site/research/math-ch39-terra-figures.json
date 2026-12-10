@@ -1,0 +1,29 @@
+{
+  "well": {
+    "a_over_R": -4.681443277907314,
+    "effective_range_over_R": 1.08638813291658
+  },
+  "oscillator": [
+    {
+      "x": 0.3,
+      "sum_over_4pi_b2": 0.5823381567398316
+    },
+    {
+      "x": 1.5,
+      "sum_over_4pi_b2": 0.30902200185885087
+    },
+    {
+      "x": 2.8,
+      "sum_over_4pi_b2": 0.2615426364732966
+    },
+    {
+      "x": 4.0,
+      "sum_over_4pi_b2": 0.24696242703713195
+    }
+  ],
+  "moderation": {
+    "mean_first_crossing_u10": 11,
+    "fixed_10_mean": 10,
+    "fixed_10_variance": 10
+  }
+}

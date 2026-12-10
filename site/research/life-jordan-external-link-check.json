@@ -1,0 +1,84 @@
+{
+  "method": "HTTP GET with one-byte range, link accessibility only, not content verification",
+  "count": 13,
+  "results": [
+    {
+      "url": "https://as.amphilsoc.org/agents/people/6206",
+      "status": 403,
+      "ok": false,
+      "note": "HTTP GET one-byte range; link status only, not content verification"
+    },
+    {
+      "url": "https://as.amphilsoc.org/repositories/2/archival_objects/27702",
+      "status": 403,
+      "ok": false,
+      "note": "HTTP GET one-byte range; link status only, not content verification"
+    },
+    {
+      "url": "https://assets.press.princeton.edu/chapters/i11327.pdf",
+      "status": 206,
+      "ok": true,
+      "note": "HTTP GET one-byte range; link status only, not content verification"
+    },
+    {
+      "url": "https://dserver.bundestag.de/btp/03/03031.pdf",
+      "status": 206,
+      "ok": true,
+      "note": "HTTP GET one-byte range; link status only, not content verification"
+    },
+    {
+      "url": "https://history.aip.org/exhibits/heisenberg/breakthrough.html",
+      "status": 200,
+      "ok": true,
+      "note": "HTTP GET one-byte range; link status only, not content verification"
+    },
+    {
+      "url": "https://history.aip.org/history/catalog/icos/3408.html",
+      "status": 206,
+      "ok": true,
+      "note": "HTTP GET one-byte range; link status only, not content verification"
+    },
+    {
+      "url": "https://knowledge.uchicago.edu/records/b7ea2-sws48",
+      "status": 200,
+      "ok": true,
+      "note": "HTTP GET one-byte range; link status only, not content verification"
+    },
+    {
+      "url": "https://www.aps.org/apsnews/2025/07/werner-heisenberg-pioneers-quantum-mechanics",
+      "status": 403,
+      "ok": false,
+      "note": "HTTP GET one-byte range; link status only, not content verification"
+    },
+    {
+      "url": "https://www.bundestag.de/resource/blob/194572/0373973beac93d81b30fce065947a99b/1949-1999_alphabetisch-data.pdf",
+      "status": 206,
+      "ok": true,
+      "note": "HTTP GET one-byte range; link status only, not content verification"
+    },
+    {
+      "url": "https://www.deutsche-biographie.de/dbo075663.html",
+      "status": 200,
+      "ok": true,
+      "note": "HTTP GET one-byte range; link status only, not content verification"
+    },
+    {
+      "url": "https://www.deutsche-biographie.de/dbo075663.html?language=en",
+      "status": 200,
+      "ok": true,
+      "note": "HTTP GET one-byte range; link status only, not content verification"
+    },
+    {
+      "url": "https://www.mpiwg-berlin.mpg.de/research/projects/pascual-jordan-science-and-politics-three-germanies",
+      "status": 200,
+      "ok": true,
+      "note": "HTTP GET one-byte range; link status only, not content verification"
+    },
+    {
+      "url": "https://www.mpiwg-berlin.mpg.de/sites/default/files/Preprints/P248.pdf",
+      "status": 206,
+      "ok": true,
+      "note": "HTTP GET one-byte range; link status only, not content verification"
+    }
+  ]
+}

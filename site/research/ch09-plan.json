@@ -1,0 +1,345 @@
+{
+  "chapter": "C09",
+  "status": "author_draft_selfchecked_ready_for_different_model_review",
+  "scope": "Matter waves, phase harmony, action cycles, controlled wave packets, diffraction, and a precisely delimited pilot-wave/double-solution bridge.",
+  "source_inspection": [
+    {
+      "id": "1923a",
+      "author": "Louis de Broglie",
+      "title": "Ondes et quanta",
+      "publication": "Comptes rendus 177 (10 September 1923), 507–510",
+      "local": "../sources/primary/debroglie1923a_ch09.pdf",
+      "url": "https://www.academie-sciences.fr/pdf/dossiers/Broglie/Broglie_pdf/CR1923_p507.pdf",
+      "inspected": "All four original printed pages visually inspected; Academy wrapper excluded",
+      "warning": "Foundation bibliography misprints 517–519; original has 507–510"
+    },
+    {
+      "id": "1923b",
+      "author": "Louis de Broglie",
+      "title": "Quanta de lumière, diffraction et interférences",
+      "publication": "Comptes rendus 177 (24 September 1923), 548–550",
+      "local": "../sources/primary/debroglie1923b_ch09.pdf",
+      "url": "https://www.academie-sciences.fr/pdf/dossiers/Broglie/Broglie_pdf/CR1923_p548.pdf",
+      "inspected": "All three original printed pages visually inspected",
+      "correction": "Footnote p548 removes the first note's restriction on variable high speeds",
+      "warning": "Academy wrapper misprints terminal page 560; original ends550"
+    },
+    {
+      "id": "1923c",
+      "author": "Louis de Broglie",
+      "title": "Les quanta, la théorie cinétique des gaz et le principe de Fermat",
+      "publication": "Comptes rendus 177 (8 October 1923), 630–632",
+      "local": "../sources/primary/debroglie1923c_ch09.pdf",
+      "url": "https://www.academie-sciences.fr/pdf/dossiers/Broglie/Broglie_pdf/CR1923_p630.pdf",
+      "inspected": "All three original printed pages visually inspected"
+    },
+    {
+      "id": "thesis",
+      "author": "Louis de Broglie",
+      "title": "Recherches sur la théorie des quanta",
+      "publication": "Paris thesis defended 25 November 1924; Annales de Physique, 10th series 3, 22–128 (January–February 1925).",
+      "doi": "10.1051/anphys/192510030022",
+      "local": "../sources/primary/debroglie1925_ch09.pdf",
+      "url": "https://gilles.montambaux.com/files/histoire-physique/De-Broglie-1925.pdf",
+      "edition": "1992Foundation reproduction of original journal typesetting, with added PDF/reprint page numbers",
+      "page_map": "For substantive scanned text, originaljournalpage = PDFpage+19; check visually against printed header, not OCR marginal reprint number",
+      "inspected": "Selected text in chapters I–III, chapter VII pp. 113–122, and conclusion pp. 125–128; original phase-harmony p. 35 image checked. Not a full thesis audit.",
+      "not_claimed": "Full thesis or complete lifetime oeuvre audited"
+    },
+    {
+      "id": "1927",
+      "author": "Louis de Broglie",
+      "title": "La Mécanique ondulatoire et la structure atomique de la matière et du rayonnement",
+      "publication": "Le Journal de Physique et le Radium, 6th series 8, no. 5, 225–241 (May 1927); manuscript received 1 April 1927.",
+      "local": "../sources/primary/debroglie1927_ch09.pdf",
+      "url": "https://fondationlouisdebroglie.org/LDB-oeuvres/LDB-oeuvres-a/TAP1927Mai.pdf",
+      "edition": "Original separate offprint; PDFpages2–18 correspond journal225–241; do not substitute OCRoffprintnumbers for journalpages",
+      "inspected": "Selected text: introduction, free wave, guidance/double solution, statistics, and final pilot-wave postulate; final received-line image checked. PDF pages 2–18 map to journal pp. 225–241. No entire-paper formula audit."
+    },
+    {
+      "id": "1952",
+      "author": "Louis de Broglie",
+      "title": "Sur la possibilité d'une interprétation causale et objective de la Mécanique ondulatoire",
+      "publication": "Comptes rendus 234, 265–268, session 14 January 1952.",
+      "local": "../sources/primary/debroglie1952_ch09.pdf",
+      "url": "https://fondationlouisdebroglie.org/LDB-oeuvres/LDB-oeuvres-a/TAP1952_14Jan.pdf",
+      "inspected": "All four offprint pages read in text; original title page visually checked. It prints 234, 265–268, not OCR 205–208. Open program, obstruction, and Bohm/Vigier roles separated."
+    },
+    {
+      "id": "DGfull",
+      "authors": [
+        "Clinton Davisson",
+        "Lester H. Germer"
+      ],
+      "title": "Diffraction of Electrons by a Crystal of Nickel",
+      "publication": "Physical Review 30, 705–740 (December 1927); author end-date 27 August 1927.",
+      "doi": "10.1103/PhysRev.30.705",
+      "local": "../sources/primary/davisson_germer1927_ch09.pdf",
+      "url": "https://www.if.ufrj.br/~maximo/Lab-1_arquivos/Davisson-Germer_Diffraction-Electrons-1927.pdf",
+      "inspected": "Selectedtext705–714,721–732,739–740; precise boundedclaims only"
+    },
+    {
+      "id": "DGnote",
+      "authors": [
+        "C. Davisson",
+        "L. H. Germer"
+      ],
+      "title": "The Scattering of Electrons by a Single Crystal of Nickel",
+      "publication": "Nature 119, 558–560 (16 April 1927); letter dated 3 March 1927.",
+      "doi": "10.1038/119558a0",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/The_Scattering_of_Electrons_by_a_Single_Crystal_of_Nickel.pdf",
+      "inspected": "Web originalscan text allarticle; localdownload403",
+      "warning": "Commons metadata date1April is not issue date; scan has16April"
+    },
+    {
+      "id": "TR",
+      "authors": [
+        "G. P. Thomson",
+        "A. Reid"
+      ],
+      "title": "Diffraction of Cathode Rays by a Thin Film",
+      "publication": "Nature 119, 890 (18 June 1927); letter dated 24 May 1927.",
+      "doi": "10.1038/119890a0",
+      "local": "../sources/primary/thomson_reid1927_ch09.pdf",
+      "url": "https://dbc.wroc.pl/Content/30955/PDF/33845.pdf",
+      "inspected": "Originalp890(PDFpage10)fullarticletext; surroundingissue not audited"
+    },
+    {
+      "id": "Nye",
+      "author": "Mary Jo Nye",
+      "title": "Aristocratic Culture and the Pursuit of Science: The De Broglies in Modern France",
+      "publication": "Isis88(3),397–421(1997)",
+      "doi": "10.1086/383768",
+      "access": "Scholarlyarticle text reproduction via StudyLib; publisheraccessunavailable",
+      "inspected": "Selectedpp404–406 for family/education and archivalfootnotes; no claim of personallyreading citedfamilyletters"
+    },
+    {
+      "id": "1923Nature",
+      "title": "Waves and Quanta",
+      "author": "Louis de Broglie",
+      "publication": "Nature112,540,13October1923; letterdated12September",
+      "local": "../sources/primary/debroglie1923nature_ch09.pdf",
+      "inspected": "Articletextread"
+    },
+    {
+      "id": "1924PhilMag",
+      "title": "XXXV. A Tentative Theory of Light Quanta",
+      "author": "Louis de Broglie",
+      "publication": "PhilosophicalMagazine6thseries47,no278,446–458(February1924)",
+      "doi": "10.1080/14786442408634378",
+      "local": "../sources/primary/debroglie1924philmag_ch09.pdf",
+      "edition": "2006facsimilereprintwithseparatewrapper/DOI,notoriginalpublicationdate",
+      "inspected": "Original446–452imagesviewed; nofullphotonmodelaudit"
+    },
+    {
+      "id": "1924July",
+      "title": "Sur la définition générale de la correspondance entre onde et mouvement",
+      "author": "Louis de Broglie",
+      "publication": "CR179,39–40,7July1924",
+      "local": "../sources/primary/debroglie1924july_ch09.pdf",
+      "inspected": "Bothpagesarticletextread"
+    },
+    {
+      "id": "Thomson1928",
+      "title": "Experiments on the Diffraction of Cathode Rays",
+      "author": "G.P.Thomson",
+      "publication": "ProcRoyalSocA117,600–609,1February1928;received4November1927",
+      "doi": "10.1098/rspa.1928.0022",
+      "local": "../sources/primary/thomson1928_ch09.pdf",
+      "inspected": "600–601originalimagesviewed(metadata,receiveddate,modelopening),nofullpaperdataaudit"
+    },
+    {
+      "id": "Einsteinedition",
+      "type": "criticaleditioneditorialintroduction",
+      "publication": "CollectedPapersvol15(2018),introductionlxxxiii,identifiesvol14docs398–399",
+      "url": "https://assets.press.princeton.edu/chapters/i11327.pdf#page=45",
+      "inspected": "Editorialdiscussionof16December1924letter; manuscriptletterNOTread"
+    },
+    {
+      "id": "1927January",
+      "title": "La structure atomique de la matière et du rayonnement et la Mécanique ondulatoire",
+      "author": "Louis de Broglie",
+      "publication": "CR184,273–274,31January1927",
+      "url": "https://fondationlouisdebroglie.org/LDB-oeuvres/LDB-oeuvres-a/TAP1927_31Jan.pdf",
+      "inspected": "Bothpagesarticletextread"
+    },
+    {
+      "id": "1926precursor",
+      "title": "Sur la possibilité de relier les phénomènes d’interférence et de diffraction à la théorie des quanta de lumière",
+      "publication": "CR183(1926),447–448",
+      "inspected": "NOTread; metadataandrolein1927paperidentified; explicitC24inspectionobligation; noprecisecontentclaim"
+    }
+  ],
+  "contribution_crosswalk": [
+    {
+      "inventory": "de_broglie-C01",
+      "destination": "C09 phaseharmony and action correspondence",
+      "status": "author_draft_written_selfchecked_not_independently_accepted"
+    },
+    {
+      "inventory": "de_broglie-C02",
+      "destination": "C09 packets, actioncycles and explicit restrictions",
+      "status": "author_draft_written_selfchecked_not_independently_accepted"
+    },
+    {
+      "inventory": "de_broglie-C03",
+      "destination": "C09 one-particle guidance algebra; C24 full theory and historical corpus.",
+      "proof_obligations_C24": [
+        "Many-particle configuration-space dynamics and nonlocal dependence.",
+        "Existence and uniqueness with nodes and singular potentials under exact hypotheses.",
+        "Equivariance versus extra equilibrium and measurement assumptions.",
+        "Original 1927 Solvay report and Pauli exchange source audit; Bohm 1952 both parts, corrections, and later extensions."
+      ]
+    },
+    {
+      "inventory": "de_broglie-C04",
+      "destination": "C09 formal program and 1952 obstruction; C24 detailed corpus and theory.",
+      "proof_obligations_C24": [
+        "Precisely formulated singular/nonlinear field model and boundary conditions.",
+        "Existence, stability, localization, and guidance compatibility; do not fabricate an open existence theorem.",
+        "Interacting physical-space u fields versus configuration-space psi.",
+        "Original 1951, 1953, 1956, and later program publications and collaborators: remaining corpus audit."
+      ]
+    }
+  ],
+  "notation": {
+    "metric": "+---, as in C08.",
+    "phase": "Phi=(Et-p.x)/hbar; complex carrier exp(-i Phi).",
+    "m": "Positive invariant rest mass, kg.",
+    "k": "Angular wave number, m^-1; signed in one dimension.",
+    "lambda": "Matter wavelength 2 pi/abs(k)=h/abs(p); not c/nu for massive waves.",
+    "S": "Hamilton principal function p.x-Et=-hbar Phi.",
+    "A": "Packet spectral amplitude; norm convention explicitly proved.",
+    "angles": "Nickel colatitude Theta from outward normal; deflection pi-Theta; Bragg glancing angle theta_B; film deflection vartheta=2theta_B only in the assigned Bragg model."
+  },
+  "archival_images": {
+    "inserted": "Davisson–Germer 1927 printed acknowledgments, p. 740 / PDF page 36.",
+    "provenance": "book/research/ch09-archive-provenance.json",
+    "rights": "U.S. public domain: original U.S. 1927 publication; Cornell 2026 chart verified. No worldwide determination asserted.",
+    "author_visual": "Source crop and rendered desktop/mobile images actually viewed. Independent historical review pending.",
+    "debroglie_manuscript": "Authentic Academy manuscript link only; no verified reuse clearance or transcription, so no embedded manuscript image."
+  },
+  "checks": {
+    "numerical": "ch09-results.json and ch09-numerical-validation.json passed",
+    "browser": "book/research/ch09-validation.json: 559 MathJax expressions; zero math errors and no page overflow at 1440 and 390 px; 103 local links; five loaded figures; six print solutions opened and restored.",
+    "math_layout": "rigorous-explainer check_math_layout.py passed 1440 and 390 px; wide expressions scroll locally; zero blocked overflow.",
+    "math_review": "pending independentdifferentmodelreview",
+    "history_review": "pending independentdifferentmodelreview",
+    "visual_review": "Author viewed all five desktop figure screenshots and selected mobile left/right views; independent visual review pending.",
+    "static_scripts": "check_links/prose/proofs/code/svg returned zero hard findings. checktex and checklt recognize zero of this file’s backslash-delimited expressions, so their zero-findings output is not evidence of math coverage. The custom checker covers 559 actual expressions, balanced delimiters/braces and browser MathJax rendering.",
+    "print": "27-page A4 export generated; six solutions open at beforeprint and restore closed afterward. No claim of every printed page visually reviewed.",
+    "visual_notes": "Scientific figures intentionally scroll horizontally on narrow screens under shared CSS. Both left and right portions were viewed. The shared figure container also scrolls the caption; this is existing house behavior, not changed here."
+  },
+  "proof_nodes": [
+    {
+      "node": "9.1",
+      "result": "phaseharmony",
+      "premises": [
+        "restquantumfrequency",
+        "spatiallyuniformrestphase",
+        "scalarphase",
+        "freeparticlemechanics"
+      ],
+      "status": "fullyderivedconditional"
+    },
+    {
+      "node": "9.2",
+      "result": "Fouriernormidentity",
+      "hypotheses": "Schwartzfunctions;Gaussianregulator;Fubiniandapproximateidentitylimitsprovided",
+      "status": "provedusedspecialcase"
+    },
+    {
+      "node": "9.3",
+      "result": "packettranslationanddispersionbounds",
+      "hypotheses": "fixedpositivefreemass;positivebranch;momentsfinite",
+      "status": "proved"
+    },
+    {
+      "node": "9.4",
+      "result": "NRnormerror",
+      "hypotheses": "moment8finite;restphasefactored;controlledtime",
+      "status": "proved"
+    },
+    {
+      "node": "9.5",
+      "result": "action/phasecycle",
+      "hypotheses": "classicalextremalslocalbranch;independentglobaltorusphaseassumption",
+      "status": "conditionalnotuniversalatomicstability"
+    },
+    {
+      "node": "9.6",
+      "result": "standingmodecount",
+      "hypotheses": "scalarDirichletcube;thermodynamiclimitbeforethinshell",
+      "status": "proved"
+    },
+    {
+      "node": "9.7",
+      "result": "diffractionarrayandmeasurement",
+      "hypotheses": "coherentelasticSingleScattering/farfield;detectorresponseextra",
+      "status": "model-derivednotunconditionalinverseproof"
+    },
+    {
+      "node": "9.8",
+      "result": "polarwaveequation/guidance/equivariance",
+      "hypotheses": "smoothnonzeroamplitude;regularone-to-oneflow;assignedinitialensemble",
+      "status": "provedconditional;globalnodes/manyparticleallocatedC24"
+    },
+    {
+      "node": "9.9",
+      "result": "double-solutionexteriorfield",
+      "hypotheses": "r>0;freeKG;fixedrestfrequency",
+      "status": "explicitexteriorsolution;sourceatcenterandnonlocalizationdemonstrated;nonlinearprogramopen"
+    }
+  ],
+  "source_file_checksums": [
+    {
+      "file": "book\\sources\\primary\\davisson_germer1927_ch09.pdf",
+      "sha256": "befdd392d189502ec5e0c6a039ef499a17e5bac359c967ae422fc53009116ad7"
+    },
+    {
+      "file": "book\\sources\\primary\\debroglie1923a_ch09.pdf",
+      "sha256": "10e884ea0a2db20f9ba155003e717184dabfbd233c9640b50f92fd14e517b6b6"
+    },
+    {
+      "file": "book\\sources\\primary\\debroglie1923b_ch09.pdf",
+      "sha256": "8720ef33a1627baec6d2c4cc16ae59af0dba01dcb8932868c2c6b98ba155a640"
+    },
+    {
+      "file": "book\\sources\\primary\\debroglie1923c_ch09.pdf",
+      "sha256": "dc6c34a7394a97d5a0ac2e3c24e3c41ffe798f825f25cdbc801e3af6cb5ead8c"
+    },
+    {
+      "file": "book\\sources\\primary\\debroglie1923nature_ch09.pdf",
+      "sha256": "0756aa1a50205c5217634011daaa073708c37fd59f016b6d57c8608139433c0b"
+    },
+    {
+      "file": "book\\sources\\primary\\debroglie1924july_ch09.pdf",
+      "sha256": "4d889bd3382de683c182b75cd39ff4e7aa1bcbd2fcdb55d9260793168019cabb"
+    },
+    {
+      "file": "book\\sources\\primary\\debroglie1924philmag_ch09.pdf",
+      "sha256": "bb8b42e8d34ec7e8b95f2b41e8be643b6083c57afaae7ebd869d0abc6a99dd49"
+    },
+    {
+      "file": "book\\sources\\primary\\debroglie1925_ch09.pdf",
+      "sha256": "faf6e17dfccadc2d0ec6729fc81b455a3b94069c973e78af3d2d582c1d5f0390"
+    },
+    {
+      "file": "book\\sources\\primary\\debroglie1927_ch09.pdf",
+      "sha256": "29a51e3d07d4f15bb908a8acec946360709adb12f55b4ddcf608444a8e7be1d2"
+    },
+    {
+      "file": "book\\sources\\primary\\debroglie1952_ch09.pdf",
+      "sha256": "cee6bcb31c7ee799cb64bd2860b6cb066e2759d9e2267fc5d42a8e70391b2721"
+    },
+    {
+      "file": "book\\sources\\primary\\thomson1928_ch09.pdf",
+      "sha256": "637fc05ce1aff0875aa511419f75fc0111de87d398fd45194922b7108d5605a2"
+    },
+    {
+      "file": "book\\sources\\primary\\thomson_reid1927_ch09.pdf",
+      "sha256": "afa98e1345ccd4c67ab0302f23acd56fac003ce5c70f013c80c9517454d527c4"
+    }
+  ],
+  "manuscript_sha256": "52170d13acf5cb2f087dd5f5bff5f0a20560fe874dec05c7acb47a1dec4b7d26"
+}

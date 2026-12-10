@@ -1,0 +1,56 @@
+{
+  "sha256": "245536c722b99e20a60328937347f98c4cf854eb4d41cd29f8034c56c5f2bbd5",
+  "views": {
+    "1440": {
+      "width": 1440,
+      "docWidth": 1440,
+      "math": 306,
+      "mathErrors": 0,
+      "brokenImages": [],
+      "details": 3,
+      "pageErrors": []
+    },
+    "390": {
+      "width": 390,
+      "docWidth": 390,
+      "math": 306,
+      "mathErrors": 0,
+      "brokenImages": [],
+      "details": 3,
+      "pageErrors": []
+    }
+  },
+  "print": {
+    "before": [
+      true,
+      false,
+      true
+    ],
+    "during": [
+      {
+        "open": true,
+        "visible": true
+      },
+      {
+        "open": true,
+        "visible": true
+      },
+      {
+        "open": true,
+        "visible": true
+      }
+    ],
+    "after": [
+      true,
+      false,
+      true
+    ],
+    "after_pdf": [
+      true,
+      false,
+      true
+    ],
+    "restored": true,
+    "all_open_visible": true
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.2.6",
+    "scipy": "1.16.0",
+    "sympy": "1.14.0",
+    "matplotlib": "3.9.3"
+  },
+  "units": "nondimensional",
+  "a": [
+    1.0,
+    0.5,
+    0.3333333333333333
+  ],
+  "ell_squared": 1.0,
+  "epsilon": 0.4,
+  "A": 0.316227766016838,
+  "B": 0.632455532033676,
+  "D": 0.9486832980505138,
+  "k_squared": 0.33333333333333354,
+  "omega": 0.31622776601683794,
+  "period": 21.932506523359628,
+  "max_DOP853_vs_elliptic_error": 1.8898771436681727e-12,
+  "max_sphere_residual": 1.7763568394002505e-14,
+  "max_energy_residual": 5.9396931817445875e-15,
+  "polynomial_FI_residual": "0",
+  "operator_FI_residual": "Matrix([[0, 0, 0], [0, 0, 1], [0, 1, 0]])",
+  "operator_unit_bracket": "Matrix([[0, 1, 0], [-1, 0, 0], [0, 0, 0]])",
+  "operator_Leibniz_residual": "Matrix([[0, 0, 1], [0, 0, 0], [0, 0, 0]])",
+  "six_dimensional_FI_residual": "-1",
+  "Jordan_associator_matrix_identity": "D(B,C;A)=[A,[B,C]]/4",
+  "Takhtajan_six_ordered_products": [
+    {
+      "order": "123",
+      "sign": 1,
+      "coefficient": "rho*(w**2 - w) + w**3 - w**2"
+    },
+    {
+      "order": "132",
+      "sign": -1,
+      "coefficient": "rho*(3*w**2 - 3*w) + w**3 - 3*w + 1"
+    },
+    {
+      "order": "213",
+      "sign": -1,
+      "coefficient": "w**3"
+    },
+    {
+      "order": "231",
+      "sign": 1,
+      "coefficient": "rho*(w**2 + w) + w**3 + 2*w**2 + w"
+    },
+    {
+      "order": "312",
+      "sign": 1,
+      "coefficient": "rho*(4*w**2 - 2) + w**3 + 2*w**2 - 4*w - 1"
+    },
+    {
+      "order": "321",
+      "sign": -1,
+      "coefficient": "rho*(3*w**2 + 3*w) + w**3 + 3*w**2 - 1"
+    }
+  ],
+  "Takhtajan_shift_triple_constant_recomputed": "-2*rho - 1",
+  "octonion_associator_Leibniz_residual": "Matrix([[0], [0], [4], [0], [0], [0], [0], [0]])",
+  "octonion_fixed_D_derivation_basis_products_tested": 64,
+  "operator_inputs": [
+    "E11",
+    "E22",
+    "E11",
+    "E12+E21",
+    "E13+E31"
+  ],
+  "tolerances": {
+    "DOP853_rtol": 2e-12,
+    "DOP853_atol": 2e-14,
+    "elliptic_comparison_gate": 1e-09
+  },
+  "samples": 1601,
+  "time_interval": [
+    0,
+    43.865013046719255
+  ],
+  "figure_projection": "orthographic",
+  "figure_axis_limits_common": [
+    -1.2,
+    1.2
+  ],
+  "figure_axis_box_aspect": [
+    1,
+    1,
+    1
+  ]
+}

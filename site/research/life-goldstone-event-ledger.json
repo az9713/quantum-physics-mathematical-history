@@ -1,0 +1,232 @@
+{
+  "subject": "Jeffrey Goldstone",
+  "events": [
+    {
+      "id": "LGE01",
+      "date": "1933-09-03",
+      "event": "Born in Manchester, England.",
+      "claim_ids": [
+        "LG01"
+      ],
+      "source_ids": [
+        "s-mit-profile",
+        "s-trinity"
+      ]
+    },
+    {
+      "id": "LGE02",
+      "date": "1951",
+      "event": "Entered Trinity College, Cambridge, after Manchester Grammar School; the entrance-score detail is a later College report.",
+      "claim_ids": [
+        "LG01",
+        "LG02"
+      ],
+      "source_ids": [
+        "s-trinity"
+      ]
+    },
+    {
+      "id": "LGE03",
+      "date": "1954",
+      "event": "Received a BA in mathematics from Trinity.",
+      "claim_ids": [
+        "LG03"
+      ],
+      "source_ids": [
+        "s-mit-profile"
+      ]
+    },
+    {
+      "id": "LGE04",
+      "date": "1956-1960",
+      "event": "Held a Trinity research fellowship; 1957 paper acknowledges advice from Bethe and Eden and a DSIR grant.",
+      "claim_ids": [
+        "LG05",
+        "LG06"
+      ],
+      "source_ids": [
+        "s-trinity",
+        "s-brueckner",
+        "s-mit-profile"
+      ]
+    },
+    {
+      "id": "LGE05",
+      "date": "1956-08-24 / 1957",
+      "event": "1957 Brueckner many-body paper received and published.",
+      "claim_ids": [
+        "LG04",
+        "LG05"
+      ],
+      "source_ids": [
+        "s-brueckner"
+      ]
+    },
+    {
+      "id": "LGE06",
+      "date": "1958",
+      "event": "Completed a PhD, according to MIT’s profile.",
+      "claim_ids": [
+        "LG03"
+      ],
+      "source_ids": [
+        "s-mit-profile"
+      ]
+    },
+    {
+      "id": "LGE07",
+      "date": "1959-1961",
+      "event": "Pursued field-theory work with lower-symmetry solutions and zero-mass bosons; exact 1961 paper received 8 September 1960.",
+      "claim_ids": [
+        "LG07",
+        "LG08",
+        "LG09"
+      ],
+      "source_ids": [
+        "s-trinity",
+        "s-goldstone1961"
+      ]
+    },
+    {
+      "id": "LGE08",
+      "date": "1960",
+      "event": "Nambu published a related superconductivity and gauge-invariance paper before Goldstone’s 1961 paper.",
+      "claim_ids": [
+        "LG10"
+      ],
+      "source_ids": [
+        "s-nambu1960"
+      ]
+    },
+    {
+      "id": "LGE09",
+      "date": "1962",
+      "event": "Published “Broken Symmetries” with Abdus Salam and Steven Weinberg.",
+      "claim_ids": [
+        "LG10",
+        "LG11",
+        "LG12"
+      ],
+      "source_ids": [
+        "s-broken",
+        "s-royal"
+      ]
+    },
+    {
+      "id": "LGE10",
+      "date": "1962-1976",
+      "event": "Worked at Cambridge as a professor and taught at Trinity.",
+      "claim_ids": [
+        "LG13"
+      ],
+      "source_ids": [
+        "s-mit-profile",
+        "s-trinity"
+      ]
+    },
+    {
+      "id": "LGE11",
+      "date": "early 1970s",
+      "event": "Collaborated on relativistic string theory and quantum soliton research.",
+      "claim_ids": [
+        "LG15",
+        "LG16"
+      ],
+      "source_ids": [
+        "s-mit-profile",
+        "s-mit-memorial"
+      ]
+    },
+    {
+      "id": "LGE12",
+      "date": "1976-11",
+      "event": "Wrote to Sidney Coleman about the difficulty of moving from Cambridge; source is MIT’s later quotation, not inspected letter.",
+      "claim_ids": [
+        "LG17"
+      ],
+      "source_ids": [
+        "s-mit-memorial"
+      ]
+    },
+    {
+      "id": "LGE13",
+      "date": "1977",
+      "event": "Joined MIT; elected to Royal Society and American Academy that year.",
+      "claim_ids": [
+        "LG18",
+        "LG19"
+      ],
+      "source_ids": [
+        "s-mit-profile",
+        "s-mit-memorial",
+        "s-royal",
+        "s-aaas"
+      ]
+    },
+    {
+      "id": "LGE14",
+      "date": "1983-1989",
+      "event": "Held the Cecil and Ida Green professorship and directed MIT’s Center for Theoretical Physics.",
+      "claim_ids": [
+        "LG18"
+      ],
+      "source_ids": [
+        "s-mit-profile"
+      ]
+    },
+    {
+      "id": "LGE15",
+      "date": "1997 onward",
+      "event": "Collaborated on quantum-computing research with Farhi, Gutmann, and others.",
+      "claim_ids": [
+        "LG21",
+        "LG22"
+      ],
+      "source_ids": [
+        "s-mit-profile",
+        "s-adqc",
+        "s-qaoa",
+        "s-trinity"
+      ]
+    },
+    {
+      "id": "LGE16",
+      "date": "2004",
+      "event": "Retired from MIT while continuing research.",
+      "claim_ids": [
+        "LG21",
+        "LG23"
+      ],
+      "source_ids": [
+        "s-mit-profile",
+        "s-trinity",
+        "s-mit-memorial"
+      ]
+    },
+    {
+      "id": "LGE17",
+      "date": "2000 / 2014",
+      "event": "Published an adiabatic-evolution preprint with Farhi, Gutmann, and Sipser, then the QAOA preprint with Farhi and Gutmann.",
+      "claim_ids": [
+        "LG21"
+      ],
+      "source_ids": [
+        "s-adqc",
+        "s-qaoa"
+      ]
+    },
+    {
+      "id": "LGE18",
+      "date": "2026-10-12",
+      "event": "Died aged 93, according to MIT and Trinity institutional notices.",
+      "claim_ids": [
+        "LG23"
+      ],
+      "source_ids": [
+        "s-mit-profile",
+        "s-trinity",
+        "s-mit-memorial"
+      ]
+    }
+  ]
+}

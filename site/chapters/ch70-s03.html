@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C70-S03. The free heterotic torus trace</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../book.css">
+<style>
+@page{size:A4;margin:12mm 11mm}main{max-width:1050px;margin:auto;padding:1rem}
+.theorem,.note{border-left:4px solid #65b5c9;padding:.8rem 1rem;background:rgba(70,120,150,.12);margin:1rem 0}
+.map{display:grid;grid-template-columns:1fr;gap:.45rem;max-width:900px;margin:1rem auto}.step{padding:.8rem;border:1px solid #60788a;border-radius:.5rem;background:rgba(73,121,148,.12);text-align:center}
+table{border-collapse:collapse;width:100%;margin:.8rem 0}th,td{border:1px solid #687988;padding:.45rem;text-align:left}
+details{border:1px solid #516273;border-radius:.5rem;padding:.65rem .9rem;margin:.8rem 0}summary{cursor:pointer;font-weight:650}
+@media(min-width:800px){.map{grid-template-columns:repeat(4,1fr)}}@media(max-width:680px){main{padding:.8rem}mjx-container[display="true"]{max-width:100%;overflow-x:auto;overflow-y:hidden}}
+@media print{:root{color-scheme:light!important}html,body{background:white!important;color:#111!important}main{max-width:none;padding:0}a{color:#111;text-decoration:none}details[open]>summary{display:list-item}details:not([open])>*{display:block!important}mjx-container[display="true"]{overflow:visible!important}mjx-container[display="true"]>svg{max-width:100%;height:auto}}
+</style>
+<script>let s03PrintStates=null;window.addEventListener('beforeprint',()=>{s03PrintStates=[...document.querySelectorAll('details')].map(d=>d.open);document.querySelectorAll('details').forEach(d=>d.open=true)});window.addEventListener('afterprint',()=>{if(s03PrintStates){document.querySelectorAll('details').forEach((d,i)=>d.open=s03PrintStates[i]);s03PrintStates=null}});</script>
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],tags:'ams'},svg:{fontCache:'global'}};</script><script defer src="../vendor/mathjax-3.2.2-tex-mml-svg.js"></script>
+<!-- CHAPTER-NAV:head:BEGIN --><link rel="stylesheet" href="../chapter-navigation.css"><!-- CHAPTER-NAV:head:END -->
+</head><body data-chapter="70"><main>
+<!-- CHAPTER-NAV:top:BEGIN --><nav class="chapter-nav" aria-label="Chapter navigation"><a rel="prev" href="ch70-s02.html">Previous · C70-S02</a><a href="../index.html">Index</a><a href="../history.html">History &amp; lives</a><a href="ch70.html">Parent · Chapter 70</a><a rel="next" href="ch71.html">Next · Chapter 71</a><div class="chapter-nav-supplements"><a href="ch70-s01.html">C70-S01</a><a href="ch70-s02.html">C70-S02</a></div></nav><!-- CHAPTER-NAV:top:END -->
+<div class="eyebrow">Chapter 70 supplement · C70-S03</div><h1>The free heterotic torus trace</h1>
+<p class="lead">A modularly consistent one-loop trace combines the left-moving momentum lattice, right-moving fermion spin structures, and oscillator determinants. We derive that free genus-one block, show how the GSO projection removes the NS tachyon, and count massless states. This is a bounded free-theory calculation in a fixed flat background, not a proof of an interacting or all-genus string theory.</p>
+<aside class="theorem"><strong>Result and hypotheses.</strong> For the free light-cone heterotic system with eight common transverse bosons, eight right-moving RNS fermions, and a positive rank-16 even unimodular internal lattice, the GSO-projected torus integrand is modular invariant and its vacuum supertrace vanishes. Level matching gives a nonnegative mass spectrum. The internal lattice contributes 496 gauge currents at zero mass; the common transverse sector gives the graviton, two-form, and dilaton polarizations. The lattice theorem is a reviewed C70-S02 dependency.</aside>
+<figure class="map" aria-label="Four ingredients of the free torus trace"><div class="step"><strong>Left compact bosons</strong><br>lattice theta series</div><div class="step"><strong>Right RNS fermions</strong><br>GSO spin-structure sum</div><div class="step"><strong>Modular transformations</strong><br>S and T phases cancel</div><div class="step"><strong>Physical spectrum</strong><br>level matching and massless states</div><figcaption>Dependency map; each step is derived below.</figcaption></figure>
+<nav><a href="#conventions">Conventions</a> · <a href="#jacobi">Jacobi identity</a> · <a href="#modular">Modular GSO</a> · <a href="#torus">Torus trace</a> · <a href="#spectrum">Spectrum</a> · <a href="#problems">Worked problems</a> · <a href="#sources">Sources</a></nav>
+
+<h2 id="conventions">1. Conventions and field content</h2>
+<p>Set \(q=e^{2\pi i\tau}\), with \(\tau_2=\operatorname{Im}\tau>0\), and define</p>
+\[\eta(\tau)=q^{1/24}\prod_{n=1}^{\infty}(1-q^n),\quad \theta_3=\sum_{n\in\mathbb Z}q^{n^2/2},\quad \theta_4=\sum_{n\in\mathbb Z}(-1)^nq^{n^2/2},\quad \theta_2=\sum_{n\in\mathbb Z}q^{(n+1/2)^2/2}.\tag{S03.1}\]
+<p>The \(SO(8)\) spin characters are</p>
+\[O_8={\theta_3^4+\theta_4^4\over2\eta^4},\quad V_8={\theta_3^4-\theta_4^4\over2\eta^4},\quad S_8=C_8={\theta_2^4\over2\eta^4}.\tag{S03.2}\]
+<p>\(S_8,C_8\) label the two inequivalent chiral spinor representations, although their uninserted theta functions coincide. Define \(\Theta_\Lambda(\tau)=\sum_{p\in\Lambda}q^{p^2/2}\). The reviewed C70-S02 theorem supplies positive definiteness, evenness, self-duality, rank 16, and 480 norm-two lattice vectors. It is used as an explicit input, not reproved here.</p>
+<p>Light-cone gauge leaves eight common transverse noncompact bosons. Their zero modes supply \(\tau_2^{-4}\) per unit target volume; oscillators supply \(|\eta|^{-16}\). Sixteen left-moving compact chiral bosons contribute \(\Theta_\Lambda/\eta^{16}\). Right-moving fermions contribute a spin-character sum. The minus sign in the vacuum loop subtracts spacetime fermions.</p>
+
+<h2 id="jacobi">2. Direct proof of Jacobi’s identity</h2>
+<p>The GSO cancellation requires \(\theta_3^4-\theta_4^4=\theta_2^4\). We prove it from absolutely convergent double sums. Put \(a=\theta_3(2\tau)\), \(b=\theta_2(2\tau)\).</p>
+<p>For \(\theta_3(\tau)^2\), sum over \(m,n\in\mathbb Z\), then set \(u=m+n,\ v=m-n\). The inverse formulas \(m=(u+v)/2,\ n=(u-v)/2\) are integral exactly when \(u,v\) have the same parity. Also \(m^2+n^2=(u^2+v^2)/2\). The even-even sector contributes \(a^2\); the odd-odd sector contributes \(b^2\). Thus</p>
+\[\theta_3(\tau)^2=a^2+b^2.\tag{S03.3}\]
+<p>In \(\theta_4^2\), each term gains \((-1)^{m+n}=(-1)^u\). This is positive in the even-even sector and negative in the odd-odd sector:</p>
+\[\theta_4(\tau)^2=a^2-b^2.\tag{S03.4}\]
+<p>For \(\theta_2^2\), write odd integers \(r=2m+1,\ s=2n+1\), then \(u=(r+s)/2,\ v=(r-s)/2\). These integers have opposite parity, and the exponent becomes \((u^2+v^2)/4\). If \(u=2k,\ v=2\ell+1\), the summand factors as \(q^{k^2}q^{(\ell+1/2)^2}\), giving \(ab\). The exchanged sector \(u\) odd, \(v\) even gives another \(ab\). Hence</p>
+\[\theta_2(\tau)^2=2ab.\tag{S03.5}\]
+<p>Absolute convergence for \(\operatorname{Im}\tau>0\) justifies regrouping. Subtraction and factorization finish the proof:</p>
+\[\theta_3^4-\theta_4^4=(a^2+b^2)^2-(a^2-b^2)^2=4a^2b^2=\theta_2^4.\tag{S03.6}\]
+<p>Therefore \(V_8-S_8=0\). The vacuum supertrace vanishes; the state space does not.</p>
+
+<h2 id="modular">3. Spin structures and modular GSO phases</h2>
+<p>Poisson summation of the Gaussian theta series gives the \(S\) transformations below; direct phase evaluation of the sums gives \(T:\tau\mapsto\tau+1\). The square root is the analytic branch positive at \(\tau=i\).</p>
+\[\begin{array}{lll}
+\theta_3(-1/\tau)=(-i\tau)^{1/2}\theta_3(\tau),&\theta_2(-1/\tau)=(-i\tau)^{1/2}\theta_4(\tau),&\theta_4(-1/\tau)=(-i\tau)^{1/2}\theta_2(\tau),\\
+\theta_3(\tau+1)=\theta_4(\tau),&\theta_4(\tau+1)=\theta_3(\tau),&\theta_2(\tau+1)=e^{i\pi/4}\theta_2(\tau).
+\end{array}\tag{S03.7}\]
+<p>The eta multipliers are</p>
+\[\eta(-1/\tau)=(-i\tau)^{1/2}\eta(\tau),\qquad \eta(\tau+1)=e^{i\pi/12}\eta(\tau).\tag{S03.8}\]
+<p>The \(T\) law follows from the product. For \(S\), the Jacobi triple-product formulas give \(\theta_2\theta_3\theta_4=2\eta^3\); multiplying the Poisson laws gives the cube of the eta law, and evaluation at \(\tau=i\) fixes its constant to 1. This triple-product formula is a named q-series input for the eta multiplier; the abstruse identity used for the GSO cancellation was proved directly in §2.</p>
+<p>First derive which traces the GSO characters represent. The eight real NS fermions have half-integer modes \(r=n-\tfrac12>0\). Their unprojected trace and the trace with fermion parity inserted are</p>
+\[\begin{aligned}
+Z_{\rm NS}&=q^{-1/6}\prod_{n=1}^{\infty}(1+q^{n-1/2})^8={\theta_3^4\over\eta^4},\\
+Z_{\rm NS}^{(-1)^F}&=q^{-1/6}\prod_{n=1}^{\infty}(1-q^{n-1/2})^8={\theta_4^4\over\eta^4}.
+\end{aligned}\tag{S03.8a}\]
+<p>The exponent \(q^{-1/6}\) is the eight-real-fermion NS vacuum energy \(-8/48\). The projector onto odd fermion number is \((1-(-1)^F)/2\), hence its trace is \(V_8=(Z_{\rm NS}-Z_{\rm NS}^{(-1)^F})/2\). In the R sector, eight zero modes generate a 16-dimensional Clifford module, split by chirality into two 8-dimensional pieces. The unprojected trace is \(q^{1/3}16\prod_{n\ge1}(1+q^n)^8=\theta_2^4/\eta^4\). On the full Ramond Fock space the GSO operator is \(\Gamma_* (-1)^{F_{\rm osc}}\): zero-mode chirality is correlated with nonzero-mode fermion parity. The projector is \((1\pm\Gamma_* (-1)^{F_{\rm osc}})/2\). Its inserted trace is represented by the \(\theta_1\) product; at zero fugacity \(\theta_1(\tau,0)=0\), consistently with \(\operatorname{tr}_0\Gamma_*=0\). Thus each projected unrefined trace is \(\theta_2^4/(2\eta^4)=S_8\) or \(C_8\). The parity correlation matters for excited Ramond states even though the inserted unrefined trace vanishes.</p>
+<p>For modular mixing, retain four independent Cartan fugacities \(z_1,\ldots,z_4\) for the four complex fermion pairs. Explicitly, \(\theta_3(\tau,z)=\sum_n q^{n^2/2}e^{2\pi inz}\), \(\theta_4(\tau,z)=\sum_n(-1)^nq^{n^2/2}e^{2\pi inz}\), \(\theta_2(\tau,z)=\sum_nq^{(n+1/2)^2/2}e^{2\pi i(n+1/2)z}\), and \(\theta_1(\tau,z)=-i\sum_n(-1)^nq^{(n+1/2)^2/2}e^{2\pi i(n+1/2)z}\). This convention gives \(\theta_1(\tau,0)=0\). Define the refined characters by</p>
+\[\begin{aligned}
+O_8(\tau,\mathbf z)&={\prod_j\theta_3(\tau,z_j)+\prod_j\theta_4(\tau,z_j)\over2\eta^4},&
+V_8(\tau,\mathbf z)&={\prod_j\theta_3(\tau,z_j)-\prod_j\theta_4(\tau,z_j)\over2\eta^4},\\
+S_8(\tau,\mathbf z)&={\prod_j\theta_2(\tau,z_j)+\prod_j\theta_1(\tau,z_j)\over2\eta^4},&
+C_8(\tau,\mathbf z)&={\prod_j\theta_2(\tau,z_j)-\prod_j\theta_1(\tau,z_j)\over2\eta^4}.
+\end{aligned}\tag{S03.8b}\]
+<p>At generic \(\mathbf z\) these are independent; at \(\mathbf z=0\), \(S_8=C_8\). Poisson summation with linear sources gives the refined \(S\) law with \(z_j\mapsto z_j/\tau\) and common automorphy factor \(\exp(i\pi\sum_jz_j^2/\tau)\); the characteristic permutation gives the displayed mixing matrix after factoring out that common factor. Direct characteristic phases give \(T\). This use of fugacities is necessary: the unrefined functions alone do not determine a unique four-by-four matrix.</p>
+<table><thead><tr><th>Character</th><th>S transform</th><th>T transform</th></tr></thead><tbody>
+<tr><td>\(O_8\)</td><td>\((O_8+V_8+S_8+C_8)/2\)</td><td>\(e^{-i\pi/3}O_8\)</td></tr>
+<tr><td>\(V_8\)</td><td>\((O_8+V_8-S_8-C_8)/2\)</td><td>\(e^{2i\pi/3}V_8\)</td></tr>
+<tr><td>\(S_8\)</td><td>\((O_8-V_8+S_8-C_8)/2\)</td><td>\(e^{2i\pi/3}S_8\)</td></tr>
+<tr><td>\(C_8\)</td><td>\((O_8-V_8-S_8+C_8)/2\)</td><td>\(e^{2i\pi/3}C_8\)</td></tr>
+</tbody></table>
+<p>Applying the mixing matrix to \(V_8-S_8\) gives the same combination under \(S\), with the common fugacity automorphy factor understood; its \(T\)-phase is \(e^{2i\pi/3}\). Its antiholomorphic counterpart has the conjugate phase. The alternative chirality \(V_8-C_8\) transforms the same way. At zero fugacity these reduce to the ordinary modular laws for the spin-structure sum.</p>
+<p>For the even unimodular rank-16 lattice, Gaussian Poisson summation and evenness give</p>
+\[ \Theta_\Lambda(-1/\tau)=(-i\tau)^8\Theta_{\Lambda^*}(\tau)=(-i\tau)^8\Theta_\Lambda(\tau),\qquad \Theta_\Lambda(\tau+1)=\Theta_\Lambda(\tau).\tag{S03.9}\]
+<p>Thus \(\Theta_\Lambda/\eta^{16}\) is S-invariant and has T-phase \(e^{-4i\pi/3}\). The transverse factor \(\tau_2^{-4}|\eta|^{-16}\) is invariant: under S, its two factors acquire \(|\tau|^8\) and \(|\tau|^{-8}\). Under T, \(|\eta|\) is unchanged. The T phases cancel, \(e^{-4i\pi/3}e^{-2i\pi/3}=1\). The modular measure \(d^2\tau/\tau_2^2\) is invariant by the fractional-linear Jacobian. This checks the free torus integrand before the Jacobi identity sets it to zero.</p>
+
+<h2 id="torus">4. The one-loop free-theory trace</h2>
+<p>A bosonic mode of frequency \(n\) contributes \(\operatorname{Tr}q^{nN}=(1-q^n)^{-1}\); multiplying gives the eta oscillator factors. The internal zero modes sum to \(\Theta_\Lambda\), and the noncompact zero modes give \(\tau_2^{-4}\). The right-moving GSO spin sum is antiholomorphic. Up to a conventional constant and target volume,</p>
+\[Z_{\rm torus}(\tau,\bar\tau)=\tau_2^{-4}|\eta(\tau)|^{-16}{\Theta_\Lambda(\tau)\over\eta(\tau)^{16}}\,\overline{V_8(\tau)-S_8(\tau)}.\tag{S03.10}\]
+<p>There is no separate \(bc\) determinant: light-cone gauge has already removed the longitudinal modes and their gauge redundancy. This is not a covariant ghost calculation. The modular-invariant modulus integral, when defined with an infrared prescription, is proportional to \(\int_{\mathcal F}d^2\tau\,Z_{\rm torus}/\tau_2^2\). It vanishes pointwise by Jacobi’s identity. A supersymmetric vacuum supertrace is not a positive state count.</p>
+
+<h2 id="spectrum">5. GSO projection, level matching, and massless states</h2>
+<p>In the NS sector the unprojected fermion vacuum has oscillator level zero and intercept \(1/2\), hence shifted level \(N_R=-1/2\). The GSO projection keeps odd NS fermion number, removing this vacuum. The first retained states \(\psi^i_{-1/2}|0\rangle\) have oscillator level \(1/2\), therefore \(N_R=0\); all retained levels are nonnegative. In the R sector eight real zero modes generate a 16-dimensional Clifford module, split into two chiral 8-dimensional pieces. GSO chooses one, and the Ramond intercept is zero, so the ground has \(N_R=0\).</p>
+<p>Let \(N_L\ge0\) be the left oscillator number and \(p\in\Lambda\) an internal momentum. In the original GMR convention \(\alpha'=1/2\), the chiral mass-shell equations are</p>
+\[{ \alpha'M^2\over4}=N_R=N_L-1+{p^2\over2}.\tag{S03.11}\]
+<p>The equality is level matching. GSO implies \(\alpha'M^2=4N_R\ge0\), so this selected free spectrum has no tachyon. Evenness makes \(p^2/2\) an integer, and positive definiteness makes it nonnegative. Modular invariance alone would not prove this conclusion.</p>
+<p>At zero mass \(N_R=0\), so \(N_L-1+p^2/2=0\). The only possibilities are \(p=0,N_L=1\), or \(p^2=2,N_L=0\). The former has 8 common transverse and 16 internal oscillator states. The latter has 480 norm-two momenta by C70-S02. The internal oscillator and root currents give \(16+480=496\) gauge directions. The common left \(8_v\) with the right NS \(8_v\) gives \(8\otimes8=35+28+1=64\): symmetric traceless, antisymmetric, and trace polarizations of the graviton, two-form, and dilaton.</p>
+<p>The right R ground is one chiral \(8_s\) (or \(8_c\) for the other GSO choice). Its product with the common left \(8_v\) splits into a gamma-traceless vector-spinor of dimension \(8\cdot8-8=56\), plus gamma trace dimension 8. The gamma map is onto since \(\sum_{i=1}^8\gamma_i\gamma_i\chi=8\chi\). These are the gravitino and dilatino polarizations. Pairing the spinor with 496 gauge currents gives 3968 gaugino polarizations; gauge bosons likewise give \(496\cdot8=3968\). Thus bosons total \(64+3968=4032\) and fermions total \(56+8+3968=4032\). This free flat-background count does not derive the interacting supergravity action or anomaly cancellation.</p>
+
+<h2 id="problems">6. Worked problems</h2>
+<details><summary>Problem 1. Verify the parity split in the theta proof.</summary><p>Explain why integer sums map to same-parity \(u,v\), while the half-integer theta sum maps to opposite parity.</p><p><strong>Solution.</strong> For integer \(m,n\), \(u=m+n,v=m-n\) have the same parity, and the inverse formulas are integral precisely for that parity condition. For odd \(r=2m+1,s=2n+1\), the values \(u=(r+s)/2,v=(r-s)/2\) are integers; their sum is r, which is odd, so their parity differs. The exponent transforms to \((u^2+v^2)/4\), producing the products in (S03.3)–(S03.5).</p></details>
+<details><summary>Problem 2. Check the left-block T phase.</summary><p>Derive the T-phase of \(\Theta_\Lambda/\eta^{16}\) and show its cancellation.</p><p><strong>Solution.</strong> Each lattice term gains \(e^{\pi i p^2}=1\) by evenness. Eta has phase \(e^{i\pi/12}\), hence eta to power \(-16\) has phase \(e^{-4i\pi/3}\). The antiholomorphic GSO character has \(e^{-2i\pi/3}\). Their product is \(e^{-2i\pi}=1\).</p></details>
+<details><summary>Problem 3. List the zero-mass lattice sectors.</summary><p>Use the level equation to enumerate allowed \((p^2/2,N_L)\).</p><p><strong>Solution.</strong> Set \(M^2=N_R=0\) in (S03.11). Then the nonnegative integers \(N_L,p^2/2\) sum to 1. The ordered pairs are \((0,1)\) and \((1,0)\), corresponding to \(p=0,N_L=1\) and \(p^2=2,N_L=0\). The latter has 480 momenta by the reviewed lattice result.</p></details>
+<details><summary>Problem 4. Count the NS gravity polarizations.</summary><p>Split an \(8\times8\) transverse tensor into irreducible symmetry types and count dimensions.</p><p><strong>Solution.</strong> Its symmetric part has dimension \(8(9)/2=36\); subtracting the trace leaves 35. The antisymmetric part has \(8(7)/2=28\), and the trace is one. The sum is \(35+28+1=64\), the physical transverse count for graviton, two-form, and dilaton.</p></details>
+<details><summary>Problem 5. Interpret the zero vacuum trace.</summary><p>Give one valid consequence of Jacobi’s identity and one invalid conclusion.</p><p><strong>Solution.</strong> The identity sets \(V_8-S_8\) to zero, so the spacetime-supersymmetric one-loop vacuum supertrace vanishes pointwise. It subtracts fermionic states from bosonic states; it is not a positive count. It cannot imply an empty Hilbert space, higher-genus consistency, or anomaly cancellation.</p></details>
+
+<h2 id="sources">7. Sources and limits</h2>
+<p>Gross, Harvey, Martinec and Rohm, “Heterotic String,” <i>Physical Review Letters</i> 54 (1985), 502–505, <a href="https://doi.org/10.1103/PhysRevLett.54.502">doi:10.1103/PhysRevLett.54.502</a>. The author inspected the coauthor-hosted four-page scan. Printed p.503 gives the compactification momenta and Eq. (9); p.504 gives level matching Eq. (10), the 16 neutral plus 480 charged massless-vector count, and says hexagon diagrams had not yet been calculated. This is the original Green–Schwarz organization, distinct from the RNS derivation above.</p>
+<p>Gross, Harvey, Martinec and Rohm, “Heterotic String Theory I: The Free Heterotic String,” <i>Nucl. Phys. B</i> 256 (1985), 253–284, <a href="https://doi.org/10.1016/0550-3213(85)90394-3">doi:10.1016/0550-3213(85)90394-3</a>; page-specific inspection is recorded in the C70-S02 source ledger. Gliozzi, Scherk and Olive, “Supersymmetry, supergravity theories and the dual spinor model,” <i>Nucl. Phys. B</i> 122 (1977), 253–290, <a href="https://doi.org/10.1016/0550-3213(77)90206-1">doi:10.1016/0550-3213(77)90206-1</a>: publisher metadata and abstract only were accessible; no original pages were inspected for this chapter.</p>
+<p>The result is limited to the free torus trace and spectrum in a fixed flat background. No interacting, all-genus, spacetime-anomaly, or nonperturbative conclusion is claimed.</p>
+<script>document.querySelectorAll('details').forEach(d=>d.open=false);</script>
+</main></body></html>

@@ -1,0 +1,121 @@
+{
+  "sha256": "6d4a350a747f5bffe1aa884a76db16dd4f15cc1fe7f8ecab4ca8b886c0fe1b05",
+  "data_checks": {
+    "chain theta 0.3": 0.0,
+    "chain theta 0.8": 0.0,
+    "chain theta 1.6": 0.0,
+    "correlations 0.7": 1.5543122344752192e-15,
+    "order limit 0.7": 0.0,
+    "correlations 0.9": 3.1086244689504383e-15,
+    "order limit 0.9": 0.0,
+    "correlations 0.98": 2.220446049250313e-15,
+    "order limit 0.98": 0.0,
+    "log gap 4": 3.497202527569243e-15,
+    "log gap 6": 4.454769886308441e-15,
+    "log gap 8": 4.6629367034256575e-15
+  },
+  "svg": [
+    {
+      "figure": "circle",
+      "axes": 1,
+      "markers": 48,
+      "data_error": 6.627963447696525e-09
+    },
+    {
+      "figure": "circle",
+      "axes": 2,
+      "markers": 48,
+      "data_error": 6.431468028530084e-09
+    },
+    {
+      "figure": "circle",
+      "axes": 3,
+      "markers": 48,
+      "data_error": 7.163623324441346e-09
+    },
+    {
+      "figure": "density",
+      "K": 0.3,
+      "vertices": 75,
+      "data_error": 1.7506767546748847e-07
+    },
+    {
+      "figure": "density",
+      "K": 0.8,
+      "vertices": 65,
+      "data_error": 6.220511283849817e-07
+    },
+    {
+      "figure": "density",
+      "K": 1.6,
+      "vertices": 48,
+      "data_error": 3.349759657211848e-06
+    },
+    {
+      "figure": "order",
+      "axes": 1,
+      "vertices": 48,
+      "point_error": 6.568442369966455e-07
+    },
+    {
+      "figure": "order",
+      "axes": 2,
+      "vertices": 64,
+      "point_error": 6.304004812064764e-07
+    },
+    {
+      "figure": "order",
+      "axes": 2,
+      "vertices": 2,
+      "point_error": 4.1837440534209236e-07
+    },
+    {
+      "figure": "order",
+      "axes": 2,
+      "vertices": 64,
+      "point_error": 6.297856816018895e-07
+    },
+    {
+      "figure": "order",
+      "axes": 2,
+      "vertices": 2,
+      "point_error": 1.4360338695951214e-08
+    },
+    {
+      "figure": "order",
+      "axes": 2,
+      "vertices": 64,
+      "point_error": 5.574740500083494e-07
+    },
+    {
+      "figure": "order",
+      "axes": 2,
+      "vertices": 2,
+      "point_error": 4.3743261812778655e-07
+    },
+    {
+      "figure": "transfer",
+      "axes": 1,
+      "vertices": 24,
+      "point_error": 5.582541117437715e-07
+    },
+    {
+      "figure": "transfer",
+      "axes": 1,
+      "vertices": 24,
+      "point_error": 5.243154892546193e-07
+    },
+    {
+      "figure": "transfer",
+      "axes": 1,
+      "vertices": 24,
+      "point_error": 5.484902111764481e-07
+    },
+    {
+      "figure": "transfer",
+      "axes": 1,
+      "vertices": 24,
+      "point_error": 5.5394055498537e-07
+    }
+  ]
+}

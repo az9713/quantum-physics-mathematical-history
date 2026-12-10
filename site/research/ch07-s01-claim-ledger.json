@@ -1,0 +1,72 @@
+{
+  "contribution": "C07-S01 / BOSE-O02",
+  "status": "author claim map; independent historical review pending",
+  "claims": [
+    {
+      "id": "H1",
+      "claim": "Original title and author byline; publisher indexes Satyendra Nath Basu; later archive form S. N. Bose is used while original form is retained.",
+      "support": "Original scan p. 619, image book/research/ch07-s01-original-pm-page-631.png; publisher record metadata; S. N. Bose National Centre archive.",
+      "inspection": "Original p. 619 visually inspected; archive nomenclature checked as metadata/context."
+    },
+    {
+      "id": "H2",
+      "claim": "Philosophical Magazine Sixth Series vol. 40, issue 239, pp. 619–627, November 1920; no exact receipt day claimed.",
+      "support": "Original volume contents scan p. 10 and article p. 619; article pages 619–627 correspond local scan pp. 631–639.",
+      "inspection": "Contents and all nine article pages visually inspected. Primary scan SHA-256 in source ledger."
+    },
+    {
+      "id": "H3",
+      "claim": "Publisher’s online publication date is digitization metadata, not a 1920 event.",
+      "support": "Publisher record’s online date, contrasted with original bound-volume issue designation.",
+      "inspection": "Metadata-level distinction; no date of receipt inferred."
+    },
+    {
+      "id": "H4",
+      "claim": "Bose p. 619 states empirical term form ν=N/(m_s+α+β/m_s²)²; p. 625 compares Rydberg and Ritz forms.",
+      "support": "Original pp. 619 and 625; local scan pp. 631 and 637.",
+      "inspection": "Both original page images visually inspected; not inferred from OCR."
+    },
+    {
+      "id": "H5",
+      "claim": "Bose cites Bohr (July 1913), Sommerfeld (Annalen der Physik 51, 1916), Sommerfeld/Kossel (1919 series-spectrum paper), and Landé (Phys. Zeit. 1919).",
+      "support": "Bose original pp. 619, 625–626; Sommerfeld bibliography entry at https://sommerfeld.userweb.mwn.de/WWW/AS_Bib1.html.",
+      "inspection": "Bose citation text visually inspected. Sommerfeld/Kossel coauthor, title and pages verified in bibliography only; 1919 paper not technically inspected. Landé item remains unidentified."
+    },
+    {
+      "id": "H6",
+      "claim": "The scanned p. 626 footnote says Landé 1919, while the shared corpus audit says 1909.",
+      "support": "Original p. 626 scan and book/research/bose-corpus-audit.md.",
+      "inspection": "Original page image visually inspected; supplement follows original. Shared audit not edited."
+    },
+    {
+      "id": "H7",
+      "claim": "Bose calls the result qualitative, notes uncertainty in dipole strength and says a simple dipole term cannot exactly represent a real core; p. 627 conjectures that L may vary with radial quantum number.",
+      "support": "Original pp. 626–627, local scan pp. 638–639.",
+      "inspection": "Both page images visually inspected. No fit or actual-core parameter inferred."
+    },
+    {
+      "id": "H8",
+      "claim": "The source records published citations and a Calcutta university affiliation; it establishes no personal collaboration, mentorship, friendship or private correspondence.",
+      "support": "Original title/byline and cited references; no letters/lab records in this source packet.",
+      "inspection": "Affiliation/byline visually inspected; personal-network negative is bounded to sources reviewed."
+    },
+    {
+      "id": "H9",
+      "claim": "The bound outer-electron model is a controlled simplification, not an exact many-electron atomic potential or an empirical fit.",
+      "support": "The multipole approximation derived in this supplement and Bose’s own caveats on original p. 626.",
+      "inspection": "Mathematical model reconstruction plus original-page caveat; no spectral dataset was fit."
+    },
+    {
+      "id": "H10",
+      "claim": "The dipole is treated as fixed over the emission interval; this is an approximation for the short emission time, not a measured static core.",
+      "support": "Original Bose p. 620, local scan pp. 632; mathematical model statement in §7.S1.2.",
+      "inspection": "Original scan p. 620 visually inspected; no laboratory record or independent core measurement inspected."
+    },
+    {
+      "id": "H11",
+      "claim": "Bose begins from Bohr’s 1913 hydrogen quantum account and Sommerfeld’s generalized action-quantization context.",
+      "support": "Original Bose p. 619, local scan p. 631.",
+      "inspection": "Original p. 619 visually inspected; the cited Bohr and Sommerfeld source papers were not technically collated in this supplement."
+    }
+  ]
+}

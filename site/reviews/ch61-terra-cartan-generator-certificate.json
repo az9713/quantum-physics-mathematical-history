@@ -1,0 +1,10 @@
+{
+  "scope": "minimal unshifted field/source jets; odd left constant-ghost contraction; g=1",
+  "component_checks": 75,
+  "W_c_KW_L_Kphi_phi_checked": true,
+  "gamma_square_on_fields_checked_in": "ch61-terra-brst-generator-nilpotency-check.py",
+  "KT_contraction_reason": "KT maps independent of ghosts, so anticommutator with constant-ghost contraction vanishes on each generator",
+  "derivative_commutation_reason": "contraction annihilates positive-derivative ghost jets; total derivative of a constant is zero",
+  "full_source_s_nilpotency_asserted": false,
+  "Lorentz_invariance_proved": false
+}

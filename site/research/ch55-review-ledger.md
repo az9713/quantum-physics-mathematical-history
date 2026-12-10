@@ -1,0 +1,33 @@
+# C55 source, claims, notation, figure and remaining-work ledger
+
+Draft HTML SHA256 bd709a9e50da5576276ae8c5fa224be70667dd67c16f6765f4ade9ee4786b69a. Author draft, no independent acceptance. Static-only check 287 MathJax fragments, 13 local refs present, 11 tagged equations, no duplicate IDs. Book's C43 snapshot remains held; no changes to shared files or C43 during C55 drafting.
+
+## Original source and documented chronology
+- F. Englert and R. Brout, “Broken Symmetry and the Mass of Gauge Vector Mesons,” Phys. Rev. Lett. 13 (1964), 321–323, DOI 10.1103/PhysRevLett.13.321, APS record received 26 June, published 31 August. Original three page images personally viewed: ch55-englert-brout1964-1.png through -3.png; article starts in lower half p321, the top preceding article is not attributed to them. Source scan ch55-englert-brout1964.pdf SHA256 15ae44333cccf1a56ae83c61247902e153bbc77356dd7f9f4b2520a9ef705c66, public URL https://etienneklein.fr/wp-content/uploads/2016/04/Brout-Englert-1964.pdf. p321 assumes broken vacuum, p322 Eq2–3 and Fig1 pole/contact, compact group Eq4–6 and acknowledgment that arbitrary order not proved, p322–323 fermion Eqs7–12 and path-regularized current. Author reconstructed Ward expansion and source Eq10, but has NOT evaluated the full self-consistent Eq10 loop or established dynamical broken vacuum. Original authors estimate axial mass scale under their approximation; a full exact prefactor is not asserted.
+- Source p322 Eq5 has explicit λ² and Eq6 prints the generator bilinear without explicit λ². Treat as conditional notation comparison, no cause/correction assertion. Modern Gram formula derives coupling g² from the stated covariant derivative.
+- Schwinger 1962 Phys Rev 125, 397–398 DOI 10.1103/PhysRev.125.397: APS metadata and abstract checked, original pages not inspected. Date receipt 20 Jul 1961, publication 1 Jan 1962. Paper cited by original EB as reference 1; no invented interpersonal inference.
+- Higgs 1964 Phys Lett 12,132–133 DOI 10.1016/0031-9163(64)91136-9; 1964 PRL13,508–509 DOI 10.1103/PhysRevLett.13.508 received 31 Aug, published 19 Oct; Guralnik/Hagen/Kibble PRL13,585–587 DOI 10.1103/PhysRevLett.13.585 received 12 Oct, published 16 Nov. Metadata verified, detailed original-paper ownership belongs to C56. No derived priority motive or private knowledge.
+
+## Result and notation ledger
+- C55-R1: Abelian quadratic action, φ=(v+h+iπ)/√2, η=(+---), D=∂−igA, mA²=g²v², mh²=2λv². Exact in classical quadratic model; independent proof review pending. C56 author informed same convention.
+- C55-R2: integrating phase with fixed inverse □ yields m² PT; inverse prescribed and q²=0 locus separately. Classical stationary quadratic calculation, no global causal Green choice asserted.
+- C55-R3: B=A−∂π/(gv), Proca divergence, three modes and positive reduced Hamiltonian. Local sector/gauge quotient and boundary assumptions explicit. Rξ gauge cancellation and field-strength pole: free quadratic only.
+- C55-R4: finite-dimensional compact group generator Gram mass matrix g²(Ta v,Tb v), rank kernel. Classical quadratic; not proof interacting continuum physics.
+- C55-R5: source axial Ward identity and singular longitudinal vertex conditional on C² Σ1,Σ2, no anomaly and nonzero Σ1. Scalar toy hard cutoff surface term is explicit math, not numerical evaluation of source loop. A constant-mass Euclidean finite-cutoff trace and radial integral are now derived and separately checked by ch55-fermion-check.py; full gauge-compatible self-consistent fermion loop/regulator/gap remains open.
+- C55-R6: all five problems have full solutions. Their claims need independent math review.
+- Figure dispersion: code book/code/ch55-dispersion.py, data ch55-dispersion-data.json, axes k/mA and ω/mA, k∈[0,3], 301 samples; SVG SHA256 2b4514186195cfd293ce940cf239ee651afe0a35077ff747f0fd7780d5e5ec11, PNG fa7bf3a69d23a9fe54ef2914e3138220e3473b1d66d4bef170f8efac620d70ac. Generated PNG personally viewed, labels/axes and spectrum match values. It is a free-model theoretical curve, no data measurement.
+
+## Remaining substantive work and gates
+- A nonperturbative self-consistent fermionic Eq10 loop and gap are not constructed: the source itself assumes a broken solution. The chapter derives the Ward pole and a specified finite-cutoff diagnostic loop, and explicitly marks the full dynamical/regulator boundary. Do not claim complete original-paper derivation from the Ward identity alone.
+- More numerical examples / figure class as meaningful, inspect outputs and original source images, and audit first-use notation.
+- Follow exact independent mathematics and source/history review, fix all findings; no acceptance yet.
+- C55 current desktop/mobile/print/MathJax and link verification unperformed. C43/C44/C46 browser policy block is distinct; do not use a browser route to bypass their refusal. Ensure root-coordinated allowed C55 rendering only, and never load or rehost blocked chapters.
+- Full C43 review/repair duty persists; preserve frozen C43 bytes while reviewer works.
+
+- Figure rank: ch55-rank.py and ch55-rank-data.json; SVG SHA baa710a27f4554351089ad83176562c90e6be7fbf07508f82b62866e77229146, PNG 95f14bd5bfa368dd7c8351fda764bce487c2405a34e17aad830f2b7ccbef89c7; PNG visually inspected. Finite matrix eigenvalues, t∈[0,3], represent quadratic model only.
+- Prop 55.3b uses an explicitly local gauge-invariant current, whose linearization vmB gives a tree-level massive pole; interacting composite operator and nonperturbative spectral result are not asserted.
+- On independent C55 file-URL attempt, CUA explicitly rejected the browser action and forbade alternate browser/server/CDP workarounds. Current live-render, MathJax and print gates BLOCKED/UNVERIFIED; tell root and use only permitted manual review, do not repeat or rehost. No C43/C44/C46 was navigated.
+
+- Later primary retrospective: Nathalie Gobbe interview with Englert, Esprit Libre 30, pp6–7 (2013), https://www2.ulb.ac.be/espritlibre/docs/Esprit_Libre_30.pdf#page=7, indexed text consulted. Englert recalls friendship with Brout and a 1961 Cornell meeting with Nambu; this is expressly labeled later testimony, not contemporaneous evidence.
+- High-resolution source reread of Eq9 confirmed gamma5 in the axial path exponential; chapter transcription corrected before freeze. Eq10 and Eq11–12 also cross-checked against original p323 hi-res image.
+- C55 browser preview attempted once through CUA and explicitly refused on file-URL policy; no alternate browser, server, CDP, or indirect path was attempted. Root informed. Desktop, mobile, MathJax runtime and print remain BLOCKED/UNVERIFIED.

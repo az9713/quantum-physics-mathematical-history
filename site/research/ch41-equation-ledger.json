@@ -1,0 +1,223 @@
+{
+  "chapter": "C41",
+  "manuscript_sha256": "58eb3a03d66145c884e7e81961aadbe8e60e9a341aae7f2aa0cd5d089ab9c2e3",
+  "status": "author freeze; independent mathematics and history reviews pending",
+  "created_utc": "2026-12-09T13:52:02.560102+00:00",
+  "equations": [
+    {
+      "number": "41.1",
+      "tex": "\\omega=\\sum_i dq^i\\wedge dp_i,\\qquad\n\\{F,G\\}=\\sum_i(F_{q^i}G_{p_i}-F_{p_i}G_{q^i}).\\tag{41.1}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.2",
+      "tex": "\\partial_a\\Omega_{bc}+\\partial_b\\Omega_{ca}+\\partial_c\\Omega_{ab}=0.\n\\tag{41.2}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.3",
+      "tex": "\\Pi^{ad}\\partial_d\\Pi^{bc}+\\Pi^{bd}\\partial_d\\Pi^{ca}+\\Pi^{cd}\\partial_d\\Pi^{ab}\n=-\\Pi^{ad}\\Pi^{be}\\Pi^{cf}\n(\\partial_d\\Omega_{ef}+\\partial_e\\Omega_{fd}+\\partial_f\\Omega_{de})=0.\\tag{41.3}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.4",
+      "tex": "F(y,\\Phi)=\\sum_a\\Phi_a F^a(y,\\Phi),\\qquad\nF^a=\\int_0^1\\partial_{\\Phi_a}F(y,s\\Phi)\\,ds.\\tag{41.4}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.5",
+      "tex": "\\chi_\\alpha(q,p)=p_\\alpha-f_\\alpha(q,p_A)=0.\n\\tag{41.5}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.6",
+      "tex": "\\partial_{v^\\beta}P_\\alpha\n=W_{\\alpha\\beta}-W_{\\alpha A}(W_{AB})^{-1}W_{B\\beta}=0.\\tag{41.6}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.7",
+      "tex": "dE=v^i dp_i-L_{q^i}dq^i\n=(v^A+v^\\alpha f_{\\alpha,p_A})dp_A\n+(v^\\alpha f_{\\alpha,q^i}-L_{q^i})dq^i.\\tag{41.7}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.8",
+      "tex": "\\dot q^\\alpha=u^\\alpha,\\qquad\n\\dot q^A=H_{c,p_A}-u^\\alpha f_{\\alpha,p_A}=v^A,\n\\qquad \\dot p_i=-H_{c,q^i}+u^\\alpha f_{\\alpha,q^i}=L_{q^i},\\tag{41.8}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.9",
+      "tex": "0\\approx\\partial_t\\Phi_a+\\{\\Phi_a,H_c\\}\n+u^\\alpha\\{\\Phi_a,\\chi_\\alpha\\}\n=b_a+A_{a\\alpha}u^\\alpha.\\tag{41.9}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.10",
+      "tex": "b_R-A_{RP}A_{PP}^{-1}b_P\n+(A_{RQ}-A_{RP}A_{PP}^{-1}A_{PQ})u_Q=0.\\tag{41.10}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.11",
+      "tex": "p_1=\\dot q^1-q^2,\\quad p_2=0,\\quad\nH_T=\\tfrac12p_1^2+q^2p_1+u p_2,\n\\quad \\dot p_2=-p_1.\\tag{41.11}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.12",
+      "tex": "G[\\epsilon]=\\epsilon p_1+\\dot\\epsilon p_2,\n\\quad \\delta q^1=\\epsilon,\\quad\\delta q^2=\\dot\\epsilon,\n\\quad\\delta u=\\ddot\\epsilon.\\tag{41.12}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.13",
+      "tex": "\\delta S=[p_i\\delta q^i-G]_{t_i}^{t_f}\n+\\int[\\partial_tG+\\{G,H_T\\}-\\delta u^\\alpha\\chi_\\alpha]dt.\\tag{41.13}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.14",
+      "tex": "X_F^S=X_F-X_{\\chi_a}(C^{-1})^{ab}\\{\\chi_b,F\\}.\n\\tag{41.14}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.15",
+      "tex": "\\boxed{\\{F,G\\}_D=\\{F,G\\}-\\{F,\\chi_a\\}(C^{-1})^{ab}\\{\\chi_b,G\\}.}\\tag{41.15}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.16",
+      "tex": "\\Omega_{ij}(z_{ac}^iz_b^j+z_a^iz_{bc}^j\n+z_{ba}^iz_c^j+z_b^iz_{ca}^j\n+z_{cb}^iz_a^j+z_c^iz_{ab}^j).\\tag{41.16}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.17",
+      "tex": "\\dot F=F_t+\\{F,H\\}_D\n-\\{F,\\chi_a\\}(C^{-1})^{ab}\\chi_{b,t}.\\tag{41.17}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.18",
+      "tex": "p_\\lambda=0,\\quad\n\\chi_1=\\tfrac12(q^2-R^2)=0,\\quad\n\\chi_2=q\\cdot p=0,\\quad\n\\chi_3=\\lambda+\\frac{p^2}{mR^2}=0.\\tag{41.18}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.19",
+      "tex": "\\{q_i,q_j\\}_D=0,\\qquad\n\\{q_i,p_j\\}_D=\\delta_{ij}-\\frac{q_iq_j}{R^2},\\qquad\n\\{p_i,p_j\\}_D=\\frac{p_iq_j-q_ip_j}{R^2}.\\tag{41.19}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.20",
+      "tex": "\\{L_{ij},L_{kl}\\}_D\n=\\delta_{ik}L_{jl}-\\delta_{il}L_{jk}\n-\\delta_{jk}L_{il}+\\delta_{jl}L_{ik},\\qquad\n\\{L_i,L_j\\}_D=\\epsilon_{ijk}L_k.\\tag{41.20}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.21",
+      "tex": "q(t)=q_0\\cos\\omega t+\\frac{p_0}{m\\omega}\\sin\\omega t,\n\\qquad p(t)=p_0\\cos\\omega t-m\\omega q_0\\sin\\omega t.\\tag{41.21}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.22",
+      "tex": "\\widehat p_i=-\\frac{i\\hbar}{R}(D_i-n_i)\n\\quad\\hbox{on }C^\\infty(S^2).\\tag{41.22}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.23",
+      "tex": "[\\widehat q_i,\\widehat p_j]=i\\hbar(\\delta_{ij}-n_in_j),\\qquad\n[\\widehat p_i,\\widehat p_j]=-\\frac{i\\hbar}{R^2}\\widehat L_{ij},\n\\quad\\widehat L_{ij}=-i\\hbar(n_iD_j-n_jD_i).\\tag{41.23}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.24",
+      "tex": "\\sum_i\\widehat p_i^2=-\\frac{\\hbar^2}{R^2}(\\Delta_{S^2}-1),\\qquad\n\\sum_i\\widehat L_i^2=-\\hbar^2\\Delta_{S^2}.\\tag{41.24}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.25",
+      "tex": "D(H_{\\rm rot})=\\left\\{\\sum c_{la}Y_{la}:\\sum_{l,a}\n\\left[\\frac{\\hbar^2l(l+1)}{2mR^2}\\right]^2|c_{la}|^2&lt;\\infty\\right\\}.\n\\tag{41.25}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.26",
+      "tex": "\\Delta(r^{2s}h_m)=2s(2m+2s+1)r^{2s-2}h_m.\\tag{41.26}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.27",
+      "tex": "P_N f(n)=\\int_{S^2}\\frac{N+1}{4\\pi}\n\\left(\\frac{1+n\\cdot m}{2}\\right)^N f(m)d\\Omega_m.\\tag{41.27}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.28",
+      "tex": "S=-mc\\int\\sqrt{\\eta_{\\mu\\nu}\\dot x^\\mu\\dot x^\\nu}\\,d\\tau,\n\\qquad p_\\mu=-mc\\frac{\\eta_{\\mu\\nu}\\dot x^\\nu}{\\sqrt{\\dot x^2}}.\n\\tag{41.28}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.29",
+      "tex": "\\phi=\\tfrac12(\\eta^{\\mu\\nu}p_\\mu p_\\nu-m^2c^2)=0,\n\\qquad H_T=u\\phi,\\qquad\n\\dot x^\\mu=u p^\\mu,\\quad \\dot p_\\mu=0.\\tag{41.29}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.30",
+      "tex": "C=\\begin{pmatrix}0&-p_0\\\\p_0&0\\end{pmatrix},\\qquad\nC^{-1}=\\begin{pmatrix}0&1/p_0\\\\-1/p_0&0\\end{pmatrix}.\n\\tag{41.30}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.31",
+      "tex": "e_0=V^{-1/2},\\quad\ne_{kc}=\\sqrt{2/V}\\cos(k\\cdot x),\\quad\ne_{ks}=\\sqrt{2/V}\\sin(k\\cdot x),\\qquad k\\in K_+.\n\\tag{41.31}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.32",
+      "tex": "D_i=\\begin{pmatrix}0&k_i\\\\-k_i&0\\end{pmatrix},\\quad\nD_i^T=-D_i,\\quad [D_i,D_j]=0,\\quad\n\\Delta=\\sum_iD_i^2=-|k|^2I,\\tag{41.32}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.33",
+      "tex": "\\mathcal L=\\frac{\\varepsilon_0}{2}\\|\\dot A+\\operatorname{grad}\\varphi\\|^2\n-\\frac1{2\\mu_0}\\|\\operatorname{curl}A\\|^2.\n\\tag{41.33}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.34",
+      "tex": "H_T=\\frac{\\|\\Pi\\|^2}{2\\varepsilon_0}\n+\\frac{\\|\\operatorname{curl}A\\|^2}{2\\mu_0}\n+\\langle\\varphi,\\operatorname{div}\\Pi\\rangle\n+\\langle u,\\pi_\\varphi\\rangle.\n\\tag{41.34}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.35",
+      "tex": "G[\\alpha]=-\\langle\\alpha,\\operatorname{div}\\Pi\\rangle\n-\\langle\\dot\\alpha,\\pi_\\varphi\\rangle,\n\\quad\\delta A=\\operatorname{grad}\\alpha,\\quad\n\\delta\\varphi=-\\dot\\alpha,\\quad\\delta u=-\\ddot\\alpha.\n\\tag{41.35}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.36",
+      "tex": "\\{\\langle\\alpha,\\mathcal C\\rangle,\n\\langle\\beta,\\mathcal G\\rangle\\}\n=\\langle\\alpha,-\\Delta\\beta\\rangle.\n\\tag{41.36}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.37",
+      "tex": "P_L=\\operatorname{grad}\\Delta^{-1}\\operatorname{div},\n\\qquad P_T=I-P_L.\n\\tag{41.37}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.38",
+      "tex": "\\{A_{ai},\\Pi_{bj}\\}_D=(P_T)_{ai,bj},\\qquad\n\\{A_{ai},A_{bj}\\}_D=\\{\\Pi_{ai},\\Pi_{bj}\\}_D=0.\\tag{41.38}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.39",
+      "tex": "K_K(x,y)=\\sum_a e_a(x)e_a(y)\n=\\frac1V\\sum_{k\\in K}e^{ik\\cdot(x-y)}.\n\\tag{41.39}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.40",
+      "tex": "H_{\\rm red}=\\frac{|\\Pi_0|^2}{2\\varepsilon_0}\n+\\sum_{j=1}^{M}\\left(\\frac{P_j^2}{2\\varepsilon_0}\n+\\frac{\\varepsilon_0\\omega_j^2Q_j^2}{2}\\right),\n\\quad M=4|K_+|,\\quad\\omega_j=c|k_j|>0.\n\\tag{41.40}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.41",
+      "tex": " (f,g)_{\\rm phys}=\\int_{\\mathbb R^{M+3}}\n\\overline{\\eta f(x)}\\eta g(x)dx\n=\\int_{\\mathbb R^{2d-1}} da\\,\\langle f,U(a)g\\rangle_{\\rm kin},\n\\quad U(a)g(x,y)=g(x,y+a),\\tag{41.41}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.42",
+      "tex": "a_j=\\sqrt{\\frac{\\varepsilon_0\\omega_j}{2\\hbar}}Q_j\n+\\frac{iP_j}{\\sqrt{2\\hbar\\varepsilon_0\\omega_j}},\\qquad\nH_{\\rm osc}=\\sum_j\\hbar\\omega_j(a_j^*a_j+\\tfrac12).\n\\tag{41.42}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    },
+    {
+      "number": "41.43",
+      "tex": "E(\\Pi_0,\\boldsymbol n)=\\frac{|\\Pi_0|^2}{2\\varepsilon_0}\n+\\sum_{j=1}^{M}\\hbar\\omega_j(n_j+\\tfrac12),\n\\qquad\nD(H)=\\left\\{\\Psi\\in L^2(\\mathbb R^3_{\\Pi_0})\\otimes\\mathcal F_+(\\mathbb C^M):\\sum_{\\boldsymbol n}\\int E^2|\\Psi_{\\boldsymbol n}(\\Pi_0)|^2d\\Pi_0&lt;\\infty\\right\\}.\n\\tag{41.43}",
+      "status": "proved identity or specified model definition in adjacent context; assumptions retained"
+    }
+  ]
+}

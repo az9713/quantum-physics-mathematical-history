@@ -1,0 +1,181 @@
+{
+  "author_only": true,
+  "manuscript_sha256": "1916fe9056022c95cdcca570beb01a8dc10908443e60502372878d97b0c76011",
+  "original_asset_hashes": [
+    {
+      "id": "EPR1935",
+      "sha256_match": true,
+      "size_match": true,
+      "page_images_actually_viewed": [
+        777,
+        778,
+        779,
+        780
+      ]
+    },
+    {
+      "id": "Bohr1935",
+      "sha256_match": true,
+      "size_match": true,
+      "page_images_actually_viewed": [
+        696,
+        697,
+        698,
+        699,
+        700,
+        701,
+        702
+      ]
+    },
+    {
+      "id": "Schrodinger1935NatI",
+      "sha256_match": true,
+      "size_match": true,
+      "page_images_actually_viewed": [
+        807,
+        808,
+        809,
+        810,
+        811,
+        812
+      ]
+    },
+    {
+      "id": "Schrodinger1935NatII",
+      "sha256_match": true,
+      "size_match": true,
+      "page_images_actually_viewed": [
+        823,
+        824,
+        825,
+        826,
+        827,
+        828
+      ]
+    },
+    {
+      "id": "Schrodinger1935NatIII",
+      "sha256_match": true,
+      "size_match": true,
+      "page_images_actually_viewed": [
+        844,
+        845,
+        846,
+        847,
+        848,
+        849
+      ]
+    },
+    {
+      "id": "Schrodinger1935Cambridge",
+      "sha256_match": true,
+      "size_match": true,
+      "page_images_actually_viewed": [
+        555,
+        556,
+        557,
+        558,
+        559,
+        560,
+        561,
+        562,
+        563
+      ]
+    },
+    {
+      "id": "Schrodinger1936Cambridge",
+      "sha256_match": true,
+      "size_match": true,
+      "page_images_actually_viewed": [
+        446,
+        447,
+        448,
+        449,
+        450,
+        451,
+        452
+      ]
+    },
+    {
+      "id": "BohmAharonov1957",
+      "sha256_match": true,
+      "size_match": true,
+      "page_images_actually_viewed": [
+        1070,
+        1071,
+        1072,
+        1073,
+        1074,
+        1075,
+        1076
+      ]
+    },
+    {
+      "id": "Bell1964",
+      "sha256_match": true,
+      "size_match": true,
+      "page_images_actually_viewed": [
+        195,
+        196,
+        197,
+        198,
+        199,
+        200
+      ]
+    },
+    {
+      "id": "CHSH1969",
+      "sha256_match": true,
+      "size_match": true,
+      "page_images_actually_viewed": [
+        880,
+        881,
+        882,
+        883,
+        884
+      ]
+    },
+    {
+      "id": "Cirelson1980",
+      "sha256_match": true,
+      "size_match": true,
+      "page_images_actually_viewed": [
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ]
+    }
+  ],
+  "bounded_mechanical_checks": [
+    {
+      "script": "check_proofs.py",
+      "exit_code": 0,
+      "stdout": "[check_proofs] book\\chapters\\ch23.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings � an unproved sibling law is a judgement call this can't see.)\n",
+      "stderr": ""
+    },
+    {
+      "script": "check_prose.py",
+      "exit_code": 0,
+      "stdout": "[check_prose] book\\chapters\\ch23.html: 0 advisory prose flag(s)\n  (advisory � verify each; then read every paragraph aloud, generator-script prose included)\n",
+      "stderr": ""
+    },
+    {
+      "script": "checklt.py",
+      "exit_code": 0,
+      "stdout": "[checklt] book\\chapters\\ch23.html: 0 math segment(s) with raw < or >\n",
+      "stderr": ""
+    },
+    {
+      "script": "check_svg.py",
+      "exit_code": 0,
+      "stdout": "[check_svg] book\\chapters\\ch23.html: 0 hard issue(s), 0 advisory\n",
+      "stderr": ""
+    }
+  ],
+  "scope": "Asset integrity and bounded mechanical tools only; no mathematical/historical acceptance implied. checklt does not count backslash TeX; chapter-specific actual parser/render is recorded separately."
+}

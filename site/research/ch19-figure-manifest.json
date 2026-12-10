@@ -1,0 +1,43 @@
+{
+  "figures": [
+    {
+      "file": "figures/ch19-rotation.svg",
+      "equation": "19.3",
+      "coordinate_maps": {
+        "x": [
+          65,
+          725,
+          0,
+          12.566370614359172
+        ],
+        "y": [
+          315,
+          65,
+          -1,
+          1
+        ]
+      },
+      "data": "research/ch19-rotation-data.json",
+      "type": "exact analytic curves; double precision samples",
+      "sha256": "bb1447b47d86698ff69fbf521954c7dc4cbb736529fc2fd39431064599833f43"
+    },
+    {
+      "file": "figures/ch19-zeeman.svg",
+      "equation": "Proposition19.5 table",
+      "x_map": [
+        80,
+        710,
+        -2,
+        2
+      ],
+      "y_baselines": [
+        255,
+        525
+      ],
+      "y_scale": 150,
+      "data": "zeeman_sticks in research/ch19-computation-results.json",
+      "type": "exact rational finite strengths",
+      "sha256": "44c5e3436af936d872f1f351488c563fb259dfbcc90c376a50bf9dd939e7c031"
+    }
+  ]
+}

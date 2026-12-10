@@ -1,0 +1,3 @@
+# B12 c196 diff provenance correction
+
+The pre-existing `history-b12-luna-c196-diff.txt` was generated at 2026-12-09 19:51:30, after the 59314 successor snapshot was written at 19:50:10. Its header says 2688→c196, but its scroll-note/accessibility changes are absent from the preserved c196 snapshot and belong to 59314. Do not use that old text as the exact 2688→c196 diff. The older artifact is preserved for provenance; use `history-b12-luna-2688-to-c196-diff.txt` for the exact predecessor delta and `history-b12-luna-c196-to-59314-diff.txt` for the accessibility-only successor delta. Both are generated directly from preserved, hash-verified snapshots.

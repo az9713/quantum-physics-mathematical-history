@@ -1,0 +1,39 @@
+{
+  "html_sha256": "2d877aa90ac94f81f224fd4bce0b77822534b5af3fe21bb8e314465beaceef15",
+  "html_claim_count": 20,
+  "claims": 20,
+  "source_count": 21,
+  "events": 16,
+  "relationship_edges": 10,
+  "unknown_source_ids": [],
+  "broken_fragments": [],
+  "local_targets": [
+    {
+      "href": "../book.css",
+      "exists": true
+    },
+    {
+      "href": "../index.html",
+      "exists": true
+    },
+    {
+      "href": "yang.html",
+      "exists": true
+    },
+    {
+      "href": "lee.html",
+      "exists": true
+    },
+    {
+      "href": "weinberg.html",
+      "exists": true
+    },
+    {
+      "href": "../research/life-salam-portrait.jpg",
+      "exists": true
+    }
+  ],
+  "image_hash_expected": "12b997074c6a372dc0411ee672b4389ed8dc7c8a7d3e78140d4ee455bd202338",
+  "image_hash_actual": "12b997074c6a372dc0411ee672b4389ed8dc7c8a7d3e78140d4ee455bd202338",
+  "pass": true
+}

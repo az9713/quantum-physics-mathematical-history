@@ -1,0 +1,23 @@
+{
+  "coupling_s": 1.5,
+  "j": 1.5,
+  "x_min": -1,
+  "x_max": 1,
+  "samples": 601,
+  "density": "2π|Y|² per unit x; integral of each curve = 1",
+  "sum_exact": 2,
+  "max_sum_error": 6.661338147750939e-16,
+  "python": "3.13.5",
+  "numpy": "2.2.6",
+  "matplotlib": "3.9.3",
+  "files": [
+    {
+      "file": "ch47-s01-density.svg",
+      "sha256": "76ed4eb8250a175faa20ef4340b90ed049eeced8a74d97cefdb8ac0675dc1119"
+    },
+    {
+      "file": "ch47-s01-density.png",
+      "sha256": "fd863520d4ac08e6c528e7b0f6a698d12de6a0d798b87aebfa47858ba950b28a"
+    }
+  ]
+}

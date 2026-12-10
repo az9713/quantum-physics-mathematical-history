@@ -1,0 +1,81 @@
+{
+  "sha256": "402ecce8422ba94133443b1d9b9ffe7a7bbaf674d3f3892b20a53f566a07a639",
+  "spectral": {
+    "exterior_energy": 1.0349521503674612,
+    "exterior_weight_each": 0.12254184293129679,
+    "band_mass": 0.7549163141374122
+  },
+  "thermal_kernel": [
+    {
+      "beta": 1.0,
+      "time": 0.1,
+      "infinite_error": 0.0,
+      "cut_error": 7.448465216485992,
+      "bound": 7.482854998750234
+    },
+    {
+      "beta": 1.0,
+      "time": 0.5,
+      "infinite_error": 4.440892098500626e-16,
+      "cut_error": 0.8781359630887748,
+      "bound": 0.8925206405937193
+    },
+    {
+      "beta": 2.0,
+      "time": 1.7,
+      "infinite_error": 0.0,
+      "cut_error": 0.7438824809925446,
+      "bound": 0.7438868877706545
+    }
+  ],
+  "thermal_constant": 0.8187801401720233,
+  "thermal_remainders": [
+    {
+      "a": 1.0,
+      "error": 0.09089461344032235,
+      "bound": 0.1353352832366127
+    },
+    {
+      "a": 2.0,
+      "error": 0.007484310703133268,
+      "bound": 0.00915781944436709
+    },
+    {
+      "a": 5.0,
+      "error": 8.31374116272432e-06,
+      "bound": 9.07998595249697e-06
+    },
+    {
+      "a": 10.0,
+      "error": 1.9671808626497977e-10,
+      "bound": 2.061153622438558e-10
+    }
+  ],
+  "transport_log_constant": 0.2606614015078119,
+  "chains": [
+    {
+      "q": 0.5,
+      "M": 5,
+      "size": 11,
+      "orthogonality": 2.7332377159985797e-16,
+      "recurrence_residual": 1.1944896680538237e-16,
+      "spectrum_error": 5.551115123125783e-16
+    },
+    {
+      "q": 0.8,
+      "M": 12,
+      "size": 25,
+      "orthogonality": 4.977513125234633e-16,
+      "recurrence_residual": 2.3154719642112424e-16,
+      "spectrum_error": 5.551115123125783e-16
+    },
+    {
+      "q": 0.95,
+      "M": 8,
+      "size": 17,
+      "orthogonality": 4.3327611678305976e-16,
+      "recurrence_residual": 4.050328648852435e-16,
+      "spectrum_error": 4.440892098500626e-16
+    }
+  ]
+}

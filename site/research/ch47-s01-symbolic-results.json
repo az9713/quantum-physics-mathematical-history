@@ -1,0 +1,41 @@
+{
+  "symbolic_eigen_equation": [
+    {
+      "s": "1/2",
+      "m": "1/2",
+      "n": 0,
+      "j": "1/2",
+      "result": "pass"
+    },
+    {
+      "s": "1/2",
+      "m": "-1/2",
+      "n": 1,
+      "j": "3/2",
+      "result": "pass"
+    },
+    {
+      "s": "1",
+      "m": "0",
+      "n": 1,
+      "j": "2",
+      "result": "pass"
+    },
+    {
+      "s": "-3/2",
+      "m": "1/2",
+      "n": 1,
+      "j": "5/2",
+      "result": "pass"
+    },
+    {
+      "s": "0",
+      "m": "2",
+      "n": 1,
+      "j": "3",
+      "result": "pass"
+    }
+  ],
+  "sympy": "1.14.0",
+  "note": "finite examples support but do not prove general formula"
+}

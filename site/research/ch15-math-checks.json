@@ -1,0 +1,168 @@
+{
+  "python": "3.13.5",
+  "sympy": "1.14.0",
+  "units": "hbar=mu=kappa=a=1",
+  "radial_closed_form_checks": [
+    {
+      "n": 3,
+      "ell": 0,
+      "low_ell": 1,
+      "direct_integral_squared": "214990848/244140625"
+    },
+    {
+      "n": 3,
+      "ell": 1,
+      "low_ell": 0,
+      "direct_integral_squared": "2293235712/244140625"
+    },
+    {
+      "n": 3,
+      "ell": 2,
+      "low_ell": 1,
+      "direct_integral_squared": "27518828544/1220703125"
+    },
+    {
+      "n": 4,
+      "ell": 0,
+      "low_ell": 1,
+      "direct_integral_squared": "2097152/14348907"
+    },
+    {
+      "n": 4,
+      "ell": 1,
+      "low_ell": 0,
+      "direct_integral_squared": "2621440/1594323"
+    },
+    {
+      "n": 4,
+      "ell": 2,
+      "low_ell": 1,
+      "direct_integral_squared": "41943040/14348907"
+    },
+    {
+      "n": 5,
+      "ell": 0,
+      "low_ell": 1,
+      "direct_integral_squared": "1728000000000/33232930569601"
+    },
+    {
+      "n": 5,
+      "ell": 1,
+      "low_ell": 0,
+      "direct_integral_squared": "19906560000000/33232930569601"
+    },
+    {
+      "n": 5,
+      "ell": 2,
+      "low_ell": 1,
+      "direct_integral_squared": "221184000000000/232630513987207"
+    },
+    {
+      "n": 6,
+      "ell": 0,
+      "low_ell": 1,
+      "direct_integral_squared": "6561/262144"
+    },
+    {
+      "n": 6,
+      "ell": 1,
+      "low_ell": 0,
+      "direct_integral_squared": "76545/262144"
+    },
+    {
+      "n": 6,
+      "ell": 2,
+      "low_ell": 1,
+      "direct_integral_squared": "229635/524288"
+    },
+    {
+      "n": 7,
+      "ell": 0,
+      "low_ell": 1,
+      "direct_integral_squared": "516526169600000000/36472996377170786403"
+    },
+    {
+      "n": 7,
+      "ell": 1,
+      "low_ell": 0,
+      "direct_integral_squared": "674646425600000000/4052555153018976267"
+    },
+    {
+      "n": 7,
+      "ell": 2,
+      "low_ell": 1,
+      "direct_integral_squared": "26446139883520000000/109418989131512359209"
+    },
+    {
+      "n": 8,
+      "ell": 0,
+      "low_ell": 1,
+      "direct_integral_squared": "21134460321792/2384185791015625"
+    },
+    {
+      "n": 8,
+      "ell": 1,
+      "low_ell": 0,
+      "direct_integral_squared": "249650812551168/2384185791015625"
+    },
+    {
+      "n": 8,
+      "ell": 2,
+      "low_ell": 1,
+      "direct_integral_squared": "1775294667030528/11920928955078125"
+    }
+  ],
+  "lyman_norm_checks": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "differential_test_function": "x**2*y**3*z + x*z**2 + 2*y + 1",
+  "points": [
+    [
+      3,
+      4,
+      12
+    ],
+    [
+      2,
+      3,
+      6
+    ]
+  ],
+  "differential_jets": [
+    {
+      "identity": "H_Ax",
+      "exact_residuals": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "identity": "Ax_Ay",
+      "exact_residuals": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "identity": "A_square",
+      "exact_residuals": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "identity": "L_dot_A",
+      "exact_residuals": [
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "status": "Author calculation only; analytic proof and independent review separate"
+}

@@ -1,0 +1,86 @@
+{
+  "figure": "ch47-patches.svg",
+  "subject": "Schematic northern/southern monopole patches and overlap transition phase",
+  "field_model": "B = g r / r^3 on R^3 minus the origin",
+  "potential_one_forms": {
+    "north": "A_N = g(1 - cos(theta)) d(phi)",
+    "south": "A_S = -g(1 + cos(theta)) d(phi)"
+  },
+  "unit_convention": "Gaussian electromagnetic units",
+  "charge_parameter": "q g / (hbar c) = 1/2",
+  "transition_winding_n": 1,
+  "transition_function": "t(phi) = exp(i n phi)",
+  "coordinate_system": "S^2 represented as an orthographic schematic; overlap shown as equatorial band",
+  "phase_plot": "unit circle in complex t plane for phi from 0 to 2 pi",
+  "data_source": "Exact formulas derived in book/chapters/ch47.html, equations 47.6-47.11; no empirical data",
+  "generator": "book/code/ch47_figure.py",
+  "sample_points": [
+    {
+      "phi_rad": 0.0,
+      "real_t": 1.0,
+      "imag_t": 0.0
+    },
+    {
+      "phi_rad": 0.78539816,
+      "real_t": 0.70710678,
+      "imag_t": 0.70710678
+    },
+    {
+      "phi_rad": 1.57079633,
+      "real_t": 0.0,
+      "imag_t": 1.0
+    },
+    {
+      "phi_rad": 2.35619449,
+      "real_t": -0.70710678,
+      "imag_t": 0.70710678
+    },
+    {
+      "phi_rad": 3.14159265,
+      "real_t": -1.0,
+      "imag_t": 0.0
+    },
+    {
+      "phi_rad": 3.92699082,
+      "real_t": -0.70710678,
+      "imag_t": -0.70710678
+    },
+    {
+      "phi_rad": 4.71238898,
+      "real_t": -0.0,
+      "imag_t": -1.0
+    },
+    {
+      "phi_rad": 5.49778714,
+      "real_t": 0.70710678,
+      "imag_t": -0.70710678
+    },
+    {
+      "phi_rad": 6.28318531,
+      "real_t": 1.0,
+      "imag_t": -0.0
+    }
+  ],
+  "overlap_scope": "The actual chart overlap U_N intersect U_S is S^2 with both poles removed; the dashed equatorial band is a selected subset, shown schematically.",
+  "sampling": {
+    "phi_interval_rad": [
+      0,
+      6.283185307179586
+    ],
+    "samples": 361,
+    "step_rad": "2*pi/360",
+    "stored_sample_stride": 45,
+    "rounding_decimal_places": 8
+  },
+  "numeric_checks": {
+    "sample_count": 361,
+    "max_unit_circle_radius_error": 1.1102230246251565e-16,
+    "closed_loop_endpoint_gap": 2.4492935982947064e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  "environment": {
+    "python": "3.13.5",
+    "runtime": "Python standard library; math double precision"
+  }
+}

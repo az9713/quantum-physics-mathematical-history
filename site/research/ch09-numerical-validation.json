@@ -1,0 +1,28 @@
+{
+  "quadratic_gaussian_integral_max_absolute_error": 8.441528768080324e-17,
+  "exact_relativistic_packet_norm_in_x": 1.0,
+  "spectral_norm": 1.0,
+  "phase_harmony_max_dimensionless_defect": 3.3306690738754696e-16,
+  "standing_mode_lattice_bounds": [
+    {
+      "radius_in_lattice_steps": 4.5,
+      "count": 26,
+      "lower_bound": 11.103834103160397,
+      "upper_bound": 47.71293842639498
+    },
+    {
+      "radius_in_lattice_steps": 10.0,
+      "count": 410,
+      "lower_bound": 295.9320617206618,
+      "upper_bound": 523.5987755982989
+    },
+    {
+      "radius_in_lattice_steps": 20.0,
+      "count": 3719,
+      "lower_bound": 3192.0376668072017,
+      "upper_bound": 4188.790204786391
+    }
+  ],
+  "guided_gaussian_transport": "checked density times flow Jacobian at3times/101initialpoints",
+  "status": "all stated numerical checks passed; not an independent mathematical review"
+}

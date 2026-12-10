@@ -1,0 +1,81 @@
+{
+  "purpose": "Numerical checks supplement the analytic derivations in ch70-s03.html and proof-notes.md.",
+  "precision_decimal_digits": 60,
+  "theta_sum_cutoff": 90,
+  "samples": [
+    {
+      "tau": [
+        "0.31",
+        "0.83"
+      ],
+      "jacobi": true,
+      "S_theta_eta": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "T_theta_eta": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "tau": [
+        "-0.27",
+        "1.17"
+      ],
+      "jacobi": true,
+      "S_theta_eta": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "T_theta_eta": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "tau": [
+        "0.11",
+        "1.6"
+      ],
+      "jacobi": true,
+      "S_theta_eta": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "T_theta_eta": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "exact_count_checks": {
+    "massless_pairs_p2half_NL": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "internal_currents": 496,
+    "gravity_sector": 64,
+    "boson_polarizations": 4032,
+    "fermion_polarizations": 4032
+  },
+  "caveat": "Finite numerical theta sums and integer counts are checks, not proofs of modular identities or the lattice theorem."
+}

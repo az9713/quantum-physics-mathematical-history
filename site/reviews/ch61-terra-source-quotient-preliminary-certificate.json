@@ -1,0 +1,205 @@
+{
+  "scope": "source-component quotient of minimal invariant finite jet complex, g=1, at gh0 and gh1; source-free images discarded; independent source-map verification pending",
+  "basis_certificate_sha256": "f7657182e160bc092e68cace8bcd4c339b857f529fd545ef057fed8e4cb8ce9e",
+  "source_map_certificate_sha256": "5817c64593f77ed12545600ba874a5b906c43093ddcf2a8ae8e1d82c6d560372",
+  "source_gamma_ranks": [
+    2,
+    6,
+    1
+  ],
+  "source_current_divergence_ranks": [
+    1,
+    1
+  ],
+  "source_gamma_squared_zero": true,
+  "source_gamma_d_compatible": true,
+  "gh0_relative_kernel_basis": [
+    [
+      "0",
+      "-1",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "1"
+    ],
+    [
+      "0",
+      "-1/2",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "gh0_denominator_pivots": [
+    0,
+    5,
+    6
+  ],
+  "gh0_primitive_coordinates": [
+    [
+      "-1",
+      "0",
+      "1"
+    ],
+    [
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "gh1_relative_kernel_basis": [
+    [
+      "1",
+      "-1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "gh1_denominator_pivots": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "gh1_primitive_coordinates": [
+    [
+      "-1",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "-1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "-1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "-1",
+      "0",
+      "0"
+    ]
+  ],
+  "source_relative_H0_dimension": 0,
+  "source_relative_H1_dimension": 0,
+  "source_primitive_witnesses_verified": true,
+  "full_source_extended_cohomology_claim": false
+}

@@ -1,0 +1,31 @@
+{
+  "domain": "q²/M² in [0,0.8], away from pole",
+  "grid_points": 401,
+  "results": [
+    {
+      "N": 0,
+      "rho": 0.8,
+      "max_abs_remainder_times_M2": 4.000000000000001,
+      "bound_times_M2": 4.000000000000001
+    },
+    {
+      "N": 1,
+      "rho": 0.8,
+      "max_abs_remainder_times_M2": 3.200000000000001,
+      "bound_times_M2": 3.2000000000000015
+    },
+    {
+      "N": 2,
+      "rho": 0.8,
+      "max_abs_remainder_times_M2": 2.5600000000000005,
+      "bound_times_M2": 2.5600000000000014
+    }
+  ],
+  "float": "IEEE float64",
+  "tolerance": 1e-12,
+  "python": "3.13.5",
+  "numpy": "2.2.6",
+  "matplotlib": "3.9.3",
+  "svg_sha256": "73cad7899fa3618572e2703c3fac242cc922cd7b5bb9325277a2af47da19e610",
+  "csv_sha256": "d58de1e1e37321910e846b50bb032fc70eb37cdf6b4c1215a3cb1784fc9b67a3"
+}

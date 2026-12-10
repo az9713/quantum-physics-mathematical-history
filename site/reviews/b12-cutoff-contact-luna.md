@@ -1,0 +1,27 @@
+# B12 cutoff-contact bridge: independent review
+
+## Scope and exact bytes
+
+I independently checked `book/bridges/b12-cutoff-contact.html` at SHA-256 `6460c321d56fb8b0a31fe99ae92a67c758d9c5b5864fcec13bd4d2b467cd3ccc`. Its source note accurately presents the calculation as modern work and does not attribute the derivation to an original historical source. I checked the analytic claims, all three solved checks, the reproducibility script/data, Chromium reader output, and a locally rendered print copy. This report accepts only those bounded calculations. It does not establish a general QAP, gauge/BRST identity, forest/contact cancellation, or the massless external-momentum family.
+
+## Mathematical review: bounded pass
+
+The Fourier convention is stated explicitly. Multiplication by `exp(-δ(k²+m²))` transforms to the normalized heat kernel multiplied by `exp(-δm²)`, with the factor `(4πδ)^−2`; the one-dimensional Gaussian derivation and four-dimensional factorization are correct. The approximate-identity estimate in CC.3 follows from the mean-value bound under `y=√t z`. The heat-semigroup argument in CC.4 then gives the stated `δ(m²||f||∞+||Δf||∞)` bound. The qualification that this controls cutoff-dependent loop tests only under a uniform test-norm bound is necessary and present.
+
+For CC.5–CC.8, radial measure, substitution `u=δ|k|²`, and cancellation of the `δ` powers give `Iδ=F(δm²)/(16π²)`. The positive majorant is `(e^(−u)−e^(−2u))/u=∫_1^2e^(−tu)dt`, whose integral is `log 2`; dominated convergence yields the nonzero limit `log 2/(16π²)`. This is a rescaled-variable argument and does not incorrectly apply dominated convergence in the original momentum variable.
+
+CC.9’s derivative, monotonicity, `3/(4a²)` bound and large-`a` limit follow from the displayed integrable exponential weight. The E1 expression in CC.10 follows by differentiating `B_c(a)=e^(ca)E1(ca)` and splitting `u=(u+a)−a`; the text correctly restricts it to positive `a` and does not subtract separate divergent endpoint expressions.
+
+For CC.11–CC.15, `A≤C_p B` follows from `|r|²≤2|r+√δp|²+2δ|p|²` and `δ|p|²=(|p|²/m²)a`. Positivity gives `1/(AB)≤C_p/|r|⁴`; the resulting radial majorant is integrable at both zero and infinity. It proves pointwise and compact-uniform convergence, with the annulus/tail split stated, and the global quadratic bound `Jδ(p)≤C(2+2|p|²/m²)` for `C=log 2/(16π²)`. CC.16–CC.17 correctly use Schwartz duality and the stated inverse-transform convention to identify the limit as `C δ⁽⁴⁾(x)`.
+
+All three solved checks are consistent with the derivation: changing the second cutoff profile to fixed `λ>1` changes the coefficient to `log λ/(16π²)`; the fixed-test estimate is distinguished from singular cutoff-dependent loop families; and positive mass is identified as necessary for this particular global momentum bound, not for the isolated `p=0,m=0` integral.
+
+## Figure/data check
+
+At final manifest SHA-256 `4f80c84ec8785de308206fbd138f883925f22cc16218383a7b33dad53526393f`, all four listed asset hashes match the current files. The final plotting script uses 16-point base text, 14.5-point titles and 14-point legends; the scientific data JSON is byte-identical to the prior version. The script has 161 positive-`a` quadrature rows and four 301-point integrand profiles. I independently recomputed the integral by split adaptive quadrature and compared it with the E1 expression: maximum discrepancy against the displayed data was `3.34e−16`; independently against the closed form it was `7.55e−15`. All sampled monotonicity and upper-bound checks held. The plot is mathematically faithful and scope-labeled as theoretical, not experimental. In my six-page A4 rendering of the final asset, the figure is on page 3. The enlarged axis and legend labels are readable on inspection, and neither panel is clipped. The figure remains dense at whole-page scale, as expected for a two-panel plot, but the final typography is a clear improvement over the predecessor.
+
+## Reader/presentation finding
+
+My independent local Chromium run at 1440 px and 390 px found 111 rendered MathJax expressions at each width, no MathJax errors, failed images, duplicate IDs, broken local links, or page errors; document/body width stayed within the viewport. At 390 px the `.figure-scroll` region is 354 px wide with an 850 px image, `tabIndex=0`, and an accessible region label; focusing it and pressing ArrowRight scrolls the image and retains focus. Print produced six pages, includes all three solved checks, and has minimum text bounds 25.86 pt left, 34.58 pt top, 28.73 pt right, and 46.97 pt bottom. All content stays inside the page bounds; no clipping is visible.
+
+The figure instruction is implemented by `.figure-scroll`, not the enclosing `<figure>`. I retested the correct element at 390 px: it has `clientWidth=354`, `scrollWidth=850`, `tabIndex=0`, `role=region`; focusing it and pressing ArrowRight moves `scrollLeft` from 0 to 4, with the focus retained. The earlier probe inspected the wrong element; there is no keyboard-accessibility defect. Reader behavior passes at this hash. This report binds to final HTML `6460c321d56fb8b0a31fe99ae92a67c758d9c5b5864fcec13bd4d2b467cd3ccc` and manifest `4f80c84ec8785de308206fbd138f883925f22cc16218383a7b33dad53526393f`. The bounded calculation, figure-data, reader, and print checks pass under the stated exclusions.

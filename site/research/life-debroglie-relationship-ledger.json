@@ -1,0 +1,101 @@
+{
+  "manuscript": "book/lives/de_broglie.html",
+  "relationships": [
+    {
+      "id": "LDB-R01",
+      "subject": "Victor de Broglie",
+      "relationship_type": "Father; politician and diplomat",
+      "evidence_and_limit": "Biography and national parliamentary record; no private correspondence inspected. Source",
+      "source_ids": [
+        "s-victor"
+      ],
+      "independent_historical_review": "pending"
+    },
+    {
+      "id": "LDB-R02",
+      "subject": "Maurice de Broglie",
+      "relationship_type": "Older brother, educator and physicist",
+      "evidence_and_limit": "Louis’s 1931 self-report, Academy records and their coauthored 1928 book; intimate family letters not read. Source Source",
+      "source_ids": [
+        "s-notice",
+        "s-academie"
+      ],
+      "independent_historical_review": "pending"
+    },
+    {
+      "id": "LDB-R03",
+      "subject": "Pauline de Broglie",
+      "relationship_type": "Sister; later novelist and literary scholar",
+      "evidence_and_limit": "Nye publisher abstract only; article body not inspected. Source",
+      "source_ids": [
+        "s-nye"
+      ],
+      "independent_historical_review": "pending"
+    },
+    {
+      "id": "LDB-R04",
+      "subject": "An elder sister, not identified here by name",
+      "relationship_type": "Family source for reported childhood recollections",
+      "evidence_and_limit": "APS account says its description draws on her letters; the letters and their shelfmarks were not inspected. Source",
+      "source_ids": [
+        "s-aps"
+      ],
+      "independent_historical_review": "pending"
+    },
+    {
+      "id": "LDB-R05",
+      "subject": "Paul Langevin",
+      "relationship_type": "Teacher and thesis supervisor",
+      "evidence_and_limit": "De Broglie’s 1931 report names Langevin as his thesis director; the Academy finding aid lists course notebooks and a report. The notebooks/report were not read. Source Source",
+      "source_ids": [
+        "s-notice",
+        "s-archives"
+      ],
+      "independent_historical_review": "pending"
+    },
+    {
+      "id": "LDB-R06",
+      "subject": "Albert Einstein",
+      "relationship_type": "Senior physicist who praised the thesis",
+      "evidence_and_limit": "Reported by later biographical sources; Einstein’s original letter is not inspected here. Source Source",
+      "source_ids": [
+        "s-ewb",
+        "s-aps"
+      ],
+      "independent_historical_review": "pending"
+    },
+    {
+      "id": "LDB-R07",
+      "subject": "Erwin Schrödinger",
+      "relationship_type": "Scientific contemporary and correspondent",
+      "evidence_and_limit": "De Broglie’s 1931 account says Schrödinger shared his findings before publication; the Academy archive also lists a correspondence file. The correspondence was not read. Source Source",
+      "source_ids": [
+        "s-notice",
+        "s-archives"
+      ],
+      "independent_historical_review": "pending"
+    },
+    {
+      "id": "LDB-R08",
+      "subject": "Jean-Pierre Vigier and younger colleagues",
+      "relationship_type": "Research collaborators on the later interpretive program",
+      "evidence_and_limit": "Academy selected bibliography lists a 1953 work with Vigier; the Nobel biography describes de Broglie’s renewed work with younger colleagues. Source Source",
+      "source_ids": [
+        "s-academie",
+        "s-nobel-biography"
+      ],
+      "independent_historical_review": "pending"
+    },
+    {
+      "id": "LDB-R09",
+      "subject": "Jean Hamburger",
+      "relationship_type": "Académie française colleague and eulogist",
+      "evidence_and_limit": "His 1987 formal eulogy records a visit and his own impression of de Broglie; a ceremonial retrospective, not a neutral diary. Source",
+      "source_ids": [
+        "s-hamburger"
+      ],
+      "independent_historical_review": "pending"
+    }
+  ],
+  "count": 9
+}

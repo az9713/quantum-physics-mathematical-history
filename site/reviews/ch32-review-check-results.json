@@ -1,0 +1,173 @@
+{
+  "sha256": "402ecce8422ba94133443b1d9b9ffe7a7bbaf674d3f3892b20a53f566a07a639",
+  "SW": [
+    {
+      "scale": 0.01,
+      "coefficient_error": 4.440898419101939e-16,
+      "generator_norm": 0.013823363666256904,
+      "remainder": 7.763329752326773e-06,
+      "bound": 1.2324287849274518e-05
+    },
+    {
+      "scale": 0.05,
+      "coefficient_error": 4.447403528917542e-16,
+      "generator_norm": 0.06911681833128457,
+      "remainder": 0.0009698895625435147,
+      "bound": 0.0017206761170918282
+    },
+    {
+      "scale": 0.2,
+      "coefficient_error": 2.221584195321395e-16,
+      "generator_norm": 0.27646727332513826,
+      "remainder": 0.06154800671588584,
+      "bound": 0.16671758919622123
+    }
+  ],
+  "shell": {
+    "rho_J2_log_coefficient": 1,
+    "spin_flip_delta_M": 0.5,
+    "normalization": "M=J*S.sigma/2; per-spin rho; log integral per electron/hole shell"
+  },
+  "history": [
+    {
+      "trace_error": 6.07087979554246e-14,
+      "two_insertions_error": 5.773159728050814e-15
+    },
+    {
+      "trace_error": 8.881784197001252e-16,
+      "two_insertions_error": 1.7852165294699933e-14
+    },
+    {
+      "trace_error": 5.709267256288867e-14,
+      "two_insertions_error": 3.794299872214038e-15
+    }
+  ],
+  "orthogonality": [
+    {
+      "alpha": 0.1,
+      "N": 1,
+      "determinant_error": 0.0,
+      "log_asymptotic_error": 0.0006711907971258466,
+      "bound": 0.020151515151515156
+    },
+    {
+      "alpha": 0.1,
+      "N": 3,
+      "determinant_error": 3.469446951953614e-17,
+      "log_asymptotic_error": 8.886293512981938e-05,
+      "bound": 0.006683501683501685
+    },
+    {
+      "alpha": 0.1,
+      "N": 11,
+      "determinant_error": 7.632783294297951e-17,
+      "log_asymptotic_error": 6.801498353772167e-06,
+      "bound": 0.0018194340095166546
+    },
+    {
+      "alpha": 0.1,
+      "N": 41,
+      "determinant_error": 8.604228440844963e-16,
+      "log_asymptotic_error": 4.906923995358359e-07,
+      "bound": 0.000487895011987814
+    },
+    {
+      "alpha": 0.3,
+      "N": 1,
+      "determinant_error": 0.0,
+      "log_asymptotic_error": 0.0056049044486715105,
+      "bound": 0.19335164835164834
+    },
+    {
+      "alpha": 0.3,
+      "N": 3,
+      "determinant_error": 5.551115123125783e-17,
+      "log_asymptotic_error": 0.0007363264510547585,
+      "bound": 0.06148351648351648
+    },
+    {
+      "alpha": 0.3,
+      "N": 11,
+      "determinant_error": 1.6653345369377348e-16,
+      "log_asymptotic_error": 5.627432661234333e-05,
+      "bound": 0.016473980564889655
+    },
+    {
+      "alpha": 0.3,
+      "N": 41,
+      "determinant_error": 2.220446049250313e-16,
+      "log_asymptotic_error": 4.0594075454980505e-06,
+      "bound": 0.0043981865843852755
+    },
+    {
+      "alpha": -0.4,
+      "N": 1,
+      "determinant_error": 0.0,
+      "log_asymptotic_error": 0.009274891833105703,
+      "bound": 0.36571428571428577
+    },
+    {
+      "alpha": -0.4,
+      "N": 3,
+      "determinant_error": 5.551115123125783e-17,
+      "log_asymptotic_error": 0.0012100446301245293,
+      "bound": 0.11174603174603177
+    },
+    {
+      "alpha": -0.4,
+      "N": 11,
+      "determinant_error": 3.3306690738754696e-16,
+      "log_asymptotic_error": 9.235822378450553e-05,
+      "bound": 0.02946871310507675
+    },
+    {
+      "alpha": -0.4,
+      "N": 41,
+      "determinant_error": 1.3322676295501878e-15,
+      "log_asymptotic_error": 6.661655009621015e-06,
+      "bound": 0.007832072745814567
+    }
+  ],
+  "truncation": [
+    {
+      "coupling_norm": 0.2452805458520343,
+      "min_lower_bound_slack": 0.02182458492200451
+    },
+    {
+      "coupling_norm": 0.21426517276070808,
+      "min_lower_bound_slack": 0.016843524243589425
+    },
+    {
+      "coupling_norm": 0.1951855788212657,
+      "min_lower_bound_slack": 0.0157148997486688
+    },
+    {
+      "coupling_norm": 0.29803830419657656,
+      "min_lower_bound_slack": 0.03781811950506499
+    },
+    {
+      "coupling_norm": 0.260536559920911,
+      "min_lower_bound_slack": 0.023431985808603305
+    },
+    {
+      "coupling_norm": 0.3547658268555781,
+      "min_lower_bound_slack": 0.0519048079473306
+    },
+    {
+      "coupling_norm": 0.24923097581748058,
+      "min_lower_bound_slack": 0.013314548781637625
+    },
+    {
+      "coupling_norm": 0.2506405851211319,
+      "min_lower_bound_slack": 0.025591773118450692
+    },
+    {
+      "coupling_norm": 0.3200830255409338,
+      "min_lower_bound_slack": 0.0369900372274137
+    },
+    {
+      "coupling_norm": 0.27704268123735337,
+      "min_lower_bound_slack": 0.026340653305248554
+    }
+  ]
+}

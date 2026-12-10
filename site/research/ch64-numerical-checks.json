@@ -1,0 +1,30 @@
+{
+  "numeric_integral_tests": [
+    {
+      "beta": 0.1,
+      "integral_ratio": 0.04993760398793893,
+      "scipy_ratio": 0.049937603987938936,
+      "beta_times_one_minus_ratio": 0.09500623960120612
+    },
+    {
+      "beta": 1.0,
+      "integral_ratio": 0.4463899658965345,
+      "scipy_ratio": 0.4463899658965345,
+      "beta_times_one_minus_ratio": 0.5536100341034655
+    },
+    {
+      "beta": 10.0,
+      "integral_ratio": 0.9485998259548456,
+      "scipy_ratio": 0.9485998259548458,
+      "beta_times_one_minus_ratio": 0.5140017404515418
+    },
+    {
+      "beta": 100.0,
+      "integral_ratio": 0.9949873730051688,
+      "scipy_ratio": 0.9949873730051689,
+      "beta_times_one_minus_ratio": 0.5012626994831071
+    }
+  ],
+  "two_state_eigenvalue_tests": "pass",
+  "status": "numerical support only, not proof"
+}

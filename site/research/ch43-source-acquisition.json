@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pauli1940",
+    "url": "https://dydaktyka.fizyka.umk.pl/elementarne/Pauli_pr_58_716_40.pdf",
+    "images_viewed": [],
+    "failure": "HTTPSConnectionPool(host='dydaktyka.fizyka.umk.pl', port=443): Max retries exceeded with url: /elementarne/Pauli_pr_58_716_40.pdf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000027CCD64AE40>, 'Connection to dydaktyka.fizyka.umk.pl timed out. (connect timeout=30)'))"
+  },
+  {
+    "id": "fierzpauli1939",
+    "url": "https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.1939.0140",
+    "images_viewed": [],
+    "status": 403,
+    "bytes": 5191,
+    "final_url": "https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.1939.0140",
+    "failure": "No original PDF response"
+  },
+  {
+    "id": "pauli1950",
+    "url": "https://academic.oup.com/ptp/article-pdf/5/4/526/5430141/5-4-526.pdf",
+    "images_viewed": [],
+    "status": 403,
+    "bytes": 5214,
+    "final_url": "https://academic.oup.com/ptp/article-pdf/5/4/526/5430141/5-4-526.pdf",
+    "failure": "No original PDF response"
+  },
+  {
+    "id": "pauliweisskopf1934",
+    "url": "https://www.e-periodica.ch/download/hpa-001:1934:7::1034/pdf?bot=1",
+    "doi": "10.5169/seals-110395",
+    "path": "book\\research\\ch43-source-pauliweisskopf1934.pdf",
+    "pages": 24,
+    "sha256": "0fa66dd2199ab0df1673f3bbd55dcfcadc08c194ed371539bcb0baede38c1546",
+    "provenance": "Actual DOI landing/download interstitial advertised bot link; copied unaltered C42-author-acquired master",
+    "images_viewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "scope": "Moderncover separatelyidentified; alloriginal709–731 actuallyvisuallyinspected byC43author."
+  }
+]

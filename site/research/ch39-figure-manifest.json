@@ -1,0 +1,88 @@
+{
+  "chapter": "C39",
+  "generator": "book/code/ch39_compute.py",
+  "execution_record": "book/research/ch39-computation-results.json",
+  "status": "executed author constructions; three updated SVG and PNG hashes recorded; final browser review pending",
+  "figures": [
+    {
+      "file": "figures\\ch39-scattering.svg",
+      "png": "research\\ch39-scattering.png",
+      "sha256": "6c9111ca23126d76a3ba31fe7dc048342203279f4db06e31123d15a56ecae994",
+      "definition": "Exact attractive spherical well of range R; a=R[1−tanχ/χ], matched K; contact and effective-range radial models.",
+      "inputs": {
+        "depth_plot": [
+          0.05,
+          3.05,
+          2200
+        ],
+        "pole_exclusion": 0.018,
+        "amplitude_depth": 1.45,
+        "kR": [
+          0.0001,
+          1.2,
+          501
+        ],
+        "a_over_R": -4.681443277907316,
+        "effective_range_over_R": 1.08638813291658
+      },
+      "units": "explicit dimensionless variables in axes",
+      "status": "executed author quantitative construction; independent review pending",
+      "png_sha256": "f6a549eaa83f60b3464b9e337a3e0bfe3f0c07d99aa681a0bb261d1576105aff",
+      "png_bytes": 147143
+    },
+    {
+      "file": "figures\\ch39-moderation.svg",
+      "png": "research\\ch39-moderation.png",
+      "sha256": "f3fd0ec6d8a8905ff5f480d2b5b09d80ee97609e7bf902ba400c160126c9f386",
+      "definition": "Exact independent equal-mass stationary-target isotropic model: Poisson count and gamma lethargy densities.",
+      "inputs": {
+        "lethargy_threshold": 10,
+        "plotted_N": [
+          0,
+          26
+        ],
+        "fixed_counts": [
+          5,
+          10,
+          20
+        ],
+        "lethargy_grid": [
+          0,
+          42,
+          1401
+        ],
+        "mean_first_threshold_count": 11
+      },
+      "units": "explicit dimensionless variables in axes",
+      "status": "executed author quantitative construction; independent review pending",
+      "png_sha256": "2fad1987925dfe2a395785872137ad63eb41c5574cf13dfad73f19c19592c883",
+      "png_bytes": 153958
+    },
+    {
+      "file": "figures\\ch39-bound-proton.svg",
+      "png": "research\\ch39-bound-proton.png",
+      "sha256": "927ace9ab92cb8f075a110e2ae2536fd80eab3724708ad7d5fba41c3ae8261fe",
+      "definition": "Stationary first Born oscillator coefficients, not exact full scattering: angular integral of Eq39.23 with F=1, equal masses and ground-state target. Legend identifies the horizontal free-proton reference as a low-energy coefficient.",
+      "inputs": {
+        "x": [
+          0.001,
+          4,
+          801
+        ],
+        "channels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "angular_quadrature": 96,
+        "threshold_at_4": "N4 has zero flux exactly at x4; absent below4",
+        "scattering_length_relation": "b=2a"
+      },
+      "units": "explicit dimensionless variables in axes",
+      "status": "executed author quantitative construction; independent review pending",
+      "png_sha256": "1798eb2276e9ae85aa40652db56952092f861c1e167f5718c232e92c4ea6e840",
+      "png_bytes": 122189
+    }
+  ]
+}

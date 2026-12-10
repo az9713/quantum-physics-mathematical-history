@@ -1,0 +1,9 @@
+# Planck 1925 Academy entropy: independent bounded review
+
+Reviewer Terra. Exact note SHA-256 `147F94FC1FA4CCFF06600271C11674EEC02AA6EADF2EBA1185B2C26B91927B6C`. Bounded mathematics PASS for the stated model and original-source claim check limited to printed pp.447–448, which I independently viewed in the Google Books original-page viewer. This is not a full primary-source or Planck-corpus review.
+
+Stars and bars gives the displayed oscillator shell count. Stirling at fixed positive energy per oscillator yields the stated entropy density and Planck factor. The finite-class multinomial with degeneracies gives the entropy maximizer as claimed; for countably many classes the note correctly requires finite partition function, feasible mean and controlled entropy tails, or uses the qualified KL identity. For f geometric degrees, the negative-binomial partition function gives mean f/(e^x−1), variance f e^x/(e^x−1)² and relative variance e^x/f. The adjacent-probability ratio yields largest mode floor((f−1)/(e^x−1)) and tied adjacent modes at positive integer equality.
+
+Original p.447 explicitly displays that ratio and chooses the integer nearest its real equality root; p.448 gives the corresponding approximate peak energy and prints the mean and relative fluctuation. These agree with the note's source distinction. In the exact distribution, f=2, e^(−x)=6/11 gives root 0.2 while the unique integer mode is 1; no historical erratum is inferred. The prior internal A3/A4/A10 cross-reference defects are repaired on these bytes.
+
+The p.442 formula is not independently inspected here; its partial obstruction and p.451 promised clarification of Planck's P remain source limits. The note distinguishes the defined exact-shell count from Planck's incompletely clarified P and does not claim complete original equation collation or equivalence to the separate 1926 papers. Classical CLT is a weak convergence statement, not a finite-f continuous density.

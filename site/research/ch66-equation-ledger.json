@@ -1,0 +1,114 @@
+{
+  "chapter": "C66",
+  "scope": "Displayed numbered equations only. Each entry records the derivation route and assumptions; the Artin presentation and screened Laughlin norm are explicitly conditional inputs.",
+  "equations": [
+    {
+      "number": "66.1",
+      "result": "F_N(R^2)={(r_1,...,r_N): r_i != r_j}",
+      "route": "Definition of ordered collision-free configurations; collision diagonals removed.",
+      "assumptions": "Point particles in the plane."
+    },
+    {
+      "number": "66.2",
+      "result": "C_N(R^2)=F_N(R^2)/S_N",
+      "route": "Quotient by the free coordinate-permutation action; ordered-to-unordered map is an N!-sheeted cover.",
+      "assumptions": "Coincidences excluded, so the S_N action is free."
+    },
+    {
+      "number": "66.3",
+      "result": "pi_1(C_2(R^2))=Z",
+      "route": "Relative coordinate has angular period pi after r~-r; radial factor is contractible and quotient angle is S^1.",
+      "assumptions": "Two identical collision-free planar particles."
+    },
+    {
+      "number": "66.4",
+      "result": "Artin presentation for B_N",
+      "route": "Stated as the topological input; local projected moves explain relations but do not prove the converse classification.",
+      "assumptions": "Full generic-position and move-classification proof remains open."
+    },
+    {
+      "number": "66.5",
+      "result": "one exchange -> e^(i theta); full relative winding -> e^(2 i theta)",
+      "route": "Full relative turn is concatenation of two half-turn exchange loops; reverse orientation conjugates holonomy.",
+      "assumptions": "Flat U(1) line-bundle model and two-particle quotient."
+    },
+    {
+      "number": "66.6",
+      "result": "u_i^2 u_(i+1)=u_(i+1)^2 u_i",
+      "route": "Apply a one-dimensional character to the Artin adjacent braid relation; divide by nonzero phases to get equality of adjacent u_i.",
+      "assumptions": "Conditional on (66.4); U(1) phases are nonzero."
+    },
+    {
+      "number": "66.7",
+      "result": "psi(r,phi+pi)=e^(i theta)psi; psi(r,phi+2pi)=e^(2 i theta)psi",
+      "route": "Lift the relative angle to phi in R and impose the chosen exchange holonomy; apply the condition twice.",
+      "assumptions": "Wavefunction on universal cover of punctured relative space; not necessarily single-valued downstairs."
+    },
+    {
+      "number": "66.8",
+      "result": "H_l=-(hbar^2/m)(d2/dr2+r^-1 d/dr-l^2/r^2)",
+      "route": "Separate center of mass; reduced mass m/2 gives coefficient hbar^2/m, then separate angular eigenfunction e^(i l phi).",
+      "assumptions": "Two equal masses m, free relative motion away from coincidence."
+    },
+    {
+      "number": "66.9",
+      "result": "integral_0^epsilon r^(1-2 nu)dr finite iff nu<1",
+      "route": "Evaluate improper power integral; for exponent p, convergence at zero iff p>-1.",
+      "assumptions": "Radial measure r dr; nu=|l|>0. nu=0 treated by the repeated-root solutions separately."
+    },
+    {
+      "number": "66.10",
+      "result": "lim_(r->0) r(R_1*R_2'-R_1'^*R_2)=2 nu(B_1* A_2-A_1* B_2)",
+      "route": "Substitute maximal-domain boundary coefficients A r^nu+B r^-nu with differentiable asymptotic remainders into Green's boundary form; like-power terms cancel.",
+      "assumptions": "0<nu<1, fixed angular channel; alternatively define coefficients by maximal-domain traces. Domain family stated in text preserves angular momentum."
+    },
+    {
+      "number": "66.11",
+      "result": "gamma_AB=(q/hbar) integral A.dl=q Phi/hbar; A=Phi/(2 pi r) phihat",
+      "route": "Use the exterior vector potential and dl=r dphi phihat; integrate once around the flux tube.",
+      "assumptions": "SI units, ideal thin flux, path outside core."
+    },
+    {
+      "number": "66.12",
+      "result": "exchange factor exp(i q Phi/hbar)=e^(2 pi i alpha); full-winding factor exp(2 i q Phi/hbar)",
+      "route": "During one exchange, each of the two charge constituents traverses a half-circle around the other's flux; add their equal q Phi/(2 hbar) phases. Square for two exchanges.",
+      "assumptions": "Identical composites with equal attached flux, ideal exterior paths; underlying fermionic exchange adds an extra minus sign."
+    },
+    {
+      "number": "66.13",
+      "result": "N-particle exterior minimal-coupling Hamiltonian with pairwise grad arg(r_i-r_j)",
+      "route": "Insert A_i=(Phi/2 pi) sum_(j != i) grad_i arg(r_i-r_j) into sum_i (-i hbar grad_i-q A_i)^2/(2m).",
+      "assumptions": "No self-flux/core term; formula applies away from coincidence and does not choose the operator domain."
+    },
+    {
+      "number": "66.14",
+      "result": "Laughlin wavefunction Psi_m=C prod_(i<j)(z_i-z_j)^m exp[-sum_j |z_j|^2/(4 ell_B^2)]",
+      "route": "Declared model state and magnetic length; not derived from a many-body Hamiltonian in this chapter.",
+      "assumptions": "Odd positive integer m, filling 1/m, B=-B0 zhat with B0>0 and holomorphic z convention."
+    },
+    {
+      "number": "66.15",
+      "result": "tilde Psi_eta=prod_j(z_j-eta)Psi_m; Psi_eta=Z^-1/2 tilde Psi_eta",
+      "route": "Define quasihole insertion and normalize by its squared norm.",
+      "assumptions": "Plane Laughlin trial-state family; Z=<tilde Psi|tilde Psi>."
+    },
+    {
+      "number": "66.16",
+      "result": "<Psi|dPsi>=1/2(partial_eta ln Z d eta-partial_bar_eta ln Z d bar eta); d gamma=i<Psi|dPsi>",
+      "route": "Differentiate Z using holomorphic ket dependence, then differentiate Z^-1/2 and combine conjugate terms.",
+      "assumptions": "Normalized analytic family and stated Berry-connection convention."
+    },
+    {
+      "number": "66.17",
+      "result": "ln Z_2=(|eta_1|^2+|eta_2|^2)/(2m ell_B^2)-(1/m)ln(|eta_1-eta_2|^2/ell_B^2)+constant+o(1)",
+      "route": "Assumed screened-plasma asymptotic for two separated test holes; it is not proven from screening alone here.",
+      "assumptions": "Thermodynamic bulk, holes separated from each other and edge; derivative or loop-integrated derivative of the remainder also tends to zero."
+    },
+    {
+      "number": "66.18",
+      "result": "d gamma_mutual=+d phi/m; full circuit +2 pi/m; exchange +pi/m",
+      "route": "Differentiate the mutual logarithm in (66.17), substitute in (66.16), use dr/r=i dphi and dbar r/bar r=-i dphi; full turn is 2 pi and exchange is pi.",
+      "assumptions": "Same screening, derivative-regularity, adiabatic, localization and field-orientation hypotheses as the conditional calculation in §66.5."
+    }
+  ]
+}

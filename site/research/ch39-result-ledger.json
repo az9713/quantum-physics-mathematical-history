@@ -1,0 +1,98 @@
+{
+  "chapter": "C39",
+  "records": [
+    {
+      "id": "R39-ERE",
+      "claim": "finite-range radial effective-range expansion and Bethe integral identity under stated half-line hypotheses",
+      "sections": [
+        "39.2",
+        "39.3"
+      ],
+      "status": "author proof in text; Terra bounded derivation/check; final independent review pending",
+      "evidence": "ch39-review-slice.json; math-ch39-terra-check.json"
+    },
+    {
+      "id": "R39-ACT",
+      "claim": "activation apparatus response, identifiability and count-process corrections",
+      "sections": [
+        "39.4",
+        "39.5"
+      ],
+      "status": "author model derivation; independent history/model review pending",
+      "evidence": "AF34 pp483-500"
+    },
+    {
+      "id": "R39-KIN",
+      "claim": "stationary isotropic collision kernel and hydrogen Poisson moderation law",
+      "sections": [
+        "39.6",
+        "39.7"
+      ],
+      "status": "author derivation; bounded independent checks; final recheck pending",
+      "evidence": "AF35 p524; computation results"
+    },
+    {
+      "id": "R39-THERM",
+      "claim": "selected moving-target detailed balance, contact Hamiltonian, oscillator Born coefficient, dipole prescriptions",
+      "sections": [
+        "39.8",
+        "39.9",
+        "39.10",
+        "39.11"
+      ],
+      "status": "explicitly bounded model claims; final review pending",
+      "evidence": "F36 edited pages, FM35 p570, author/reviewer numerical records"
+    },
+    {
+      "id": "R39-LOSS",
+      "claim": "complex-boundary S matrix, loss cross sections and finite-rank resonance unitarity",
+      "sections": [
+        "39.12"
+      ],
+      "status": "corrected during independent continuation; recheck requested",
+      "evidence": "equations39.31-33"
+    },
+    {
+      "id": "R39-DIFF",
+      "claim": "finite-rate classical transport existence/uniqueness and selected finite-time diffusion limit",
+      "sections": [
+        "39.13"
+      ],
+      "status": "author proof included; independent full derivation/recheck pending",
+      "evidence": "equations39.34-39"
+    },
+    {
+      "id": "R39-AGE",
+      "claim": "Gaussian solution of stated age PDE, thermal Green function and cube Dirichlet spectrum",
+      "sections": [
+        "39.14"
+      ],
+      "status": "exact within defined PDEs; PDE approximation from collisions remains qualified"
+    },
+    {
+      "id": "R39-BRANCH",
+      "claim": "Galton-Watson extinction fixed point and one-speed diffusion cube eigenvalue threshold",
+      "sections": [
+        "39.15"
+      ],
+      "status": "exact under stated assumptions; independent proof review pending"
+    },
+    {
+      "id": "R39-F36-SPACE",
+      "claim": "Fermi edited reprint equation16 collision-density spatial second moment; constant mean-path specialization",
+      "sections": [
+        "39.16"
+      ],
+      "status": "modern reconstruction in text; original Eq20 mixed case open pending Marshak Eq108"
+    },
+    {
+      "id": "R39-HISTORY",
+      "claim": "primary source/date/team distinctions, including unsigned Nature summary and original Science pile article",
+      "sections": [
+        "39.17"
+      ],
+      "status": "partially sourced; AF35 image gap, fission trail, life linkage and source ledger remain open"
+    }
+  ],
+  "acceptance": "not declared; independent mathematical and historical review plus repairs remain pending"
+}

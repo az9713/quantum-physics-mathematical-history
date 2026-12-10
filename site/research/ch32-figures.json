@@ -1,0 +1,122 @@
+{
+  "manuscript_sha256": "402ecce8422ba94133443b1d9b9ffe7a7bbaf674d3f3892b20a53f566a07a639",
+  "entry_point": "book/code/ch32_more_figures.py",
+  "also_executes": "book/code/ch32_figures.py",
+  "figures": [
+    {
+      "number": "32.1",
+      "anchor": "fig-spectral",
+      "files": [
+        {
+          "file": "figures\\ch32-spectral.svg",
+          "sha256": "006e4fcb4491747306f948529f25e5841203bda9f3cb11a030e54604a916162c",
+          "bytes": 53869
+        },
+        {
+          "file": "figures\\ch32-spectral.png",
+          "sha256": "c5faddcf7f87b83293bd056e6cabcf54650bf880c4fc6e997f21c82edc7405b0",
+          "bytes": 131613
+        }
+      ],
+      "input_record": "ch32-figure-data.json#spectral",
+      "actual_visual_inspection": "FinalPNG and actualChromeSVG rendering inspected; axes/units/normalization/geometric scope checked",
+      "data_kind": "Computed declared model, no measured dataset"
+    },
+    {
+      "number": "32.2",
+      "anchor": "fig-hf",
+      "files": [
+        {
+          "file": "figures\\ch32-hf.svg",
+          "sha256": "1060e826236e6cce9fe7cac2c6140543e2b5f53b0aafdfde25afc44b6dd91da3",
+          "bytes": 84977
+        },
+        {
+          "file": "figures\\ch32-hf.png",
+          "sha256": "fd5ad69d090c2b0d1f5f75313f56ade6778c2fc5c47b4f086bd5ee0d3bfce384",
+          "bytes": 100763
+        }
+      ],
+      "input_record": "ch32-figure-data.json#hf",
+      "actual_visual_inspection": "FinalPNG and actualChromeSVG rendering inspected; axes/units/normalization/geometric scope checked",
+      "data_kind": "Computed declared model, no measured dataset"
+    },
+    {
+      "number": "32.3",
+      "anchor": "fig-local",
+      "files": [
+        {
+          "file": "figures\\ch32-local.svg",
+          "sha256": "0fecbd38f7580a5496a1de1a7333974f6ffc43376d0df0674f8ab894957b62ab",
+          "bytes": 60724
+        },
+        {
+          "file": "figures\\ch32-local.png",
+          "sha256": "605f2ce6ab8b15ce2ea1dcad48398d77f7abbcb47a1335198587745876ac89ee",
+          "bytes": 119229
+        }
+      ],
+      "input_record": "ch32-figure-data.json#local",
+      "actual_visual_inspection": "FinalPNG and actualChromeSVG rendering inspected; axes/units/normalization/geometric scope checked",
+      "data_kind": "Computed declared model, no measured dataset"
+    },
+    {
+      "number": "32.4",
+      "anchor": "fig-scaling",
+      "files": [
+        {
+          "file": "figures\\ch32-scaling.svg",
+          "sha256": "35e33bb9f39a309dac98ca7c411bcdf54b8616985d0b613a4a646c1efd7ecea5",
+          "bytes": 38066
+        },
+        {
+          "file": "figures\\ch32-scaling.png",
+          "sha256": "b9a00cca590f416ba6f3d2a86a9cfcb3ff130e9992ff97745a7d7a1f264149e3",
+          "bytes": 99908
+        }
+      ],
+      "input_record": "ch32-figure-data.json#scaling",
+      "actual_visual_inspection": "FinalPNG and actualChromeSVG rendering inspected; axes/units/normalization/geometric scope checked",
+      "data_kind": "Computed declared model, no measured dataset"
+    },
+    {
+      "number": "32.5",
+      "anchor": "fig-orthogonality",
+      "files": [
+        {
+          "file": "figures\\ch32-orthogonality.svg",
+          "sha256": "32e6389f150588f93d4c04f01a9c62698f9df8462a95aaa4b92ef2c6b3566449",
+          "bytes": 64076
+        },
+        {
+          "file": "figures\\ch32-orthogonality.png",
+          "sha256": "ec86590d98b692ca50227c06d4914bff577e6ebff4e68b199252cf9b1ebd9d4c",
+          "bytes": 111297
+        }
+      ],
+      "input_record": "ch32-figure-data.json#orthogonality",
+      "actual_visual_inspection": "FinalPNG and actualChromeSVG rendering inspected; axes/units/normalization/geometric scope checked",
+      "data_kind": "Computed declared model, no measured dataset"
+    },
+    {
+      "number": "32.6",
+      "anchor": "fig-chain",
+      "files": [
+        {
+          "file": "figures\\ch32-chain.svg",
+          "sha256": "d70a7fda6c5574b3c937f4f489074e467c5e14d838969f9a3f7cf214bfa826f3",
+          "bytes": 41255
+        },
+        {
+          "file": "figures\\ch32-chain.png",
+          "sha256": "b4ef4966937539ff47c78228d7be900dd72267d98003403c4f9f5e4e59e112a8",
+          "bytes": 103208
+        }
+      ],
+      "input_record": "ch32-figure-data.json#chain",
+      "actual_visual_inspection": "FinalPNG and actualChromeSVG rendering inspected; axes/units/normalization/geometric scope checked",
+      "data_kind": "Computed declared model, no measured dataset"
+    }
+  ],
+  "source_document_reuse": "Original page scans linked as provenance, not embedded or represented as permission to republish archival images"
+}

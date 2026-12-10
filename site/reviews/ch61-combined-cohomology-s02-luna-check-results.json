@@ -1,0 +1,32 @@
+{
+  "result": "PASS",
+  "freeze_manifest_sha256": "e39e48891a3e21910d6dcff95840792aa996afc6c2e7f664e2c44ef6ee5c21e9",
+  "frozen_file_count": 14,
+  "source_gamma_ranks": [
+    2,
+    6,
+    1
+  ],
+  "source_divergence_ranks": [
+    1,
+    1
+  ],
+  "source_relative_H0_kernel_and_image_rank": [
+    3,
+    3
+  ],
+  "source_relative_H1_kernel_and_image_rank": [
+    6,
+    6
+  ],
+  "connecting_kernel_dimension": 4,
+  "connecting_current_coordinates_zero": true,
+  "connecting_field_relation_coordinates": [
+    "1",
+    "-lambda",
+    "lambda"
+  ],
+  "other_three_connecting_images_are_divergences": true,
+  "relative_connecting_image_rank": 1,
+  "live_connecting_inputs_verified": 12
+}

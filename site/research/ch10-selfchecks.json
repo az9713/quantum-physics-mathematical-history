@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "finite_counts": "35 small exact cases, stars-and-bars and labeled multiplicities",
+    "canonical_recurrence": "exact rational enumeration N=0..5, three modes",
+    "canonical_conditioning": "exact rational identity, N=4",
+    "geometric_cumulants": "direct normalized sums at x=.1,.5,.9",
+    "fixed_mean_heat_capacity": {
+      "covariance_formula": 1.5773034080091044,
+      "centered_difference": 1.577303407995778,
+      "abs_difference": 1.3326451053785604e-11
+    },
+    "critical_shell_bounds": "exact shell polynomials and sum below conservative bound"
+  },
+  "status": "passed"
+}

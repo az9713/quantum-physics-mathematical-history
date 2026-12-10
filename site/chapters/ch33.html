@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>33. Anderson localization: disorder, resolvents and transport scaling</title><link rel="stylesheet" href="../book.css">
+<style>figure{overflow:visible}.figure-scroll{overflow-x:auto;max-width:100%}figcaption::before{content:none}@media print{mjx-container[jax="SVG"]>svg{max-width:100%;height:auto}mjx-container{overflow:visible!important}.table-scroll{overflow:visible}}</style>
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],tags:'ams'},svg:{fontCache:'global'}};</script><script defer src="../vendor/mathjax-3.2.2-tex-mml-svg.js"></script>
+<!-- CHAPTER-NAV:head:BEGIN -->
+<link rel="stylesheet" href="../chapter-navigation.css">
+<!-- CHAPTER-NAV:head:END -->
+</head><body data-chapter="33"><main>
+<!-- CHAPTER-NAV:top:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, beginning"><a rel="prev" href="ch32.html">Previous · Chapter 32: The Anderson impurity, the Kondo problem and scaling</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-next" rel="next" href="ch34.html">Next · Chapter 34: Edwards–Anderson spin glasses</a></nav>
+<!-- CHAPTER-NAV:top:END -->
+
+<div class="eyebrow">Part III · Disorder and quantum transport · Chapter 33</div>
+<h1>Anderson localization: disorder, resolvents and transport scaling</h1>
+<p class="lead">A wave can fail to diffuse even when every site is connected to its neighbors. The obstruction is quantum propagation through mismatched random energies, with amplitudes repeatedly interfering. To say exactly what remains localized, one must specify the random operator, the observable, and the order in which size and time limits are taken.</p>
+<nav><a href="../index.html">Book home</a><a href="#contents">Contents</a><a href="#references">Original sources</a></nav>
+<p class="small" id="review-status">Author manuscript prepared for independent review. Exact model results, original physical reasoning, scaling hypotheses and numerical diagnostics are distinguished. Independent mathematical and historical/source review remains required.</p>
+<div class="toc" id="contents"><strong>Contents</strong><ol>
+<li><a href="#question">What absence of diffusion means</a></li><li><a href="#model">The random lattice model</a></li><li><a href="#resolvent">Resolvents and site removal</a></li><li><a href="#fractional">A strong-disorder fractional-moment bound</a></li><li><a href="#averaging">From resolvents to all-time localization</a></li><li><a href="#transfer">Transfer matrices and open-chain transport</a></li><li><a href="#original">Anderson's original reasoning</a></li><li><a href="#tree">Self-consistency on a tree</a></li><li><a href="#scaling">Conductance and one-parameter scaling</a></li><li><a href="#numerics">What finite calculations test</a></li><li><a href="#problems">Problems with complete solutions</a></li><li><a href="#references">Notation, sources and remaining limits</a></li>
+</ol></div>
+
+<h2 id="question">33.1 What absence of diffusion means</h2>
+<p>In a clean translation-invariant lattice, a one-particle amplitude can be a coherent superposition of extended modes. Disorder changes the energies of the local states, so a transition to a neighboring site may be far off resonance. That statement alone is insufficient: distant resonant sites exist, and an unbounded number of paths can connect them. The localization question concerns the combined effect of those paths, rather than the absence of an edge in a classical connectivity graph.</p>
+<p>Anderson's 1958 paper began with spin diffusion and impurity-band conduction, not a universal assertion that random matter cannot conduct. It placed random energies on localized sites and studied a wave initially placed at one site. The later 1979 scaling paper by E. Abrahams, P. W. Anderson, D. C. Licciardello and T. V. Ramakrishnan asks a different, connected question: how does the conductance of a coherent finite sample change with its size? Its original text explicitly calls one-parameter dependence a hypothesis and its proposed scaling curves a construction based on asymptotics and regularity arguments. We will reconstruct those arguments without promoting their full physical generality to a theorem. <a href="#ref-a58">[A58, pp. 1492–1494]</a> <a href="#ref-aalr79">[AALR79, pp. 673–675]</a></p>
+<p>Several definitions must be kept separate. A normalized eigenfunction is exponentially localized about a center if its amplitude is bounded by a constant times an exponentially falling function of distance from that center. <dfn>Pure-point spectrum</dfn>, in the part of the Hilbert space being discussed, means that eigenvectors span that part. Pure-point spectrum by itself does not specify uniform bounds on the localization lengths, and is not the same statement as a bounded spreading moment. <dfn>Dynamical localization</dfn> here will mean an explicitly stated, uniform-in-time bound on propagation or on spatial moments for a state initially confined to one site. These are definitions; none follows from the name “disorder.”</p>
+<p>A finite matrix always has an orthonormal eigenbasis and quasiperiodic evolution, even in a completely clean sample. Therefore finite pure-point spectrum does not diagnose localization of an infinite system. A large inverse participation ratio for one finite eigenvector is also not a proof about an infinite lattice. The theorem below instead gives bounds uniform in the finite interval, passes to an infinite operator, and only then takes the supremum over all times. It proves a strong dynamical statement for a deliberately specified strong-disorder regime. It does not claim the sharp disorder threshold, all one-dimensional disorder models, a general three-dimensional mobility edge or interacting many-body localization.</p>
+
+<h2 id="model">33.2 The random lattice model</h2>
+<h3>States and a probability model</h3>
+<p>The lattice sites are integers \(x\in\mathbb Z\). A one-particle state is a square-summable sequence \(\psi=(\psi_x)\), with inner product \(\langle\phi,\psi\rangle=\sum_x\overline{\phi_x}\psi_x\). The squared norm is \(\|\psi\|^2=\sum_x|\psi_x|^2\). For a normalized state, \(|\psi_x|^2\) is the stipulated probability of a position measurement at site \(x\), and \(\delta_x\) denotes the sequence equal to one at that site and zero elsewhere. This is a one-particle model; no electron–electron interaction, thermal reservoir or inelastic transition is included.</p>
+<p>Let \(t_0&gt;0\) be a nearest-neighbor hopping energy and \(\lambda&gt;0\) the half-width of the disorder distribution. The on-site energies \(v_x\) are independent and identically distributed, each uniform on \([-\lambda,\lambda]\). In finite sets, this means their joint density is the product of \((2\lambda)^{-1}\boldsymbol1_{[-\lambda,\lambda]}\). For the infinite lattice we use the corresponding countable product probability model. Expectation over this <em>quenched</em> disorder is denoted \(\mathbb E\): a realization is fixed throughout the subsequent quantum evolution, rather than redrawn as time passes. The full width is \(W=2\lambda\); quoting a disorder threshold without its width convention can introduce a factor of two.</p>
+<p>Countably many independent uniforms can, if desired, be realized using the binary digits of one uniform random number in \([0,1]\). Except for the null set of dyadic ambiguities, each finite binary word has probability \(2^{-n}\), since it specifies a dyadic interval of that length. Split the digits into countably many disjoint infinite subsequences by a fixed bijection \(\mathbb N\leftrightarrow\mathbb Z\times\mathbb N\), and interpret each subsequence as the binary expansion of \(U_x\in[0,1]\). Finite collections of dyadic interval conditions fix disjoint finite sets of digits, whose probabilities multiply. Approximation of intervals by dyadic intervals extends this to independent uniform coordinates. Then \(v_x=\lambda(2U_x-1)\) realizes the stated law. Thus the probability model includes independence, not merely equal one-site histograms.</p>
+
+<h3>The finite and infinite Hamiltonians</h3>
+<p>For a finite integer interval \(\Lambda=[a,b]\cap\mathbb Z\), impose open, or Dirichlet, boundary conditions \(\psi_{a-1}=\psi_{b+1}=0\), and define
+\[
+(H_\Lambda\psi)_x=v_x\psi_x-t_0\psi_{x-1}-t_0\psi_{x+1},
+\qquad x\in\Lambda.
+\tag{33.1}
+\]
+The hopping is real and symmetric. It conserves particle number but mixes local amplitudes. A different sign of every nearest-neighbor hopping on this open bipartite chain can be removed by \(\psi_x\mapsto(-1)^x\psi_x\); we fix the minus sign to make every subsequent dispersion and transfer convention explicit.</p>
+<p>On \(\ell^2(\mathbb Z)\) use the same formula for all sites. Multiplication by the real bounded sequence \(v_x\) has norm at most \(\lambda\). Each lattice shift preserves the norm, because reindexing its absolutely convergent squared-norm sum changes nothing. The triangle inequality therefore gives
+\[
+\|H\psi\|\le K\|\psi\|,\qquad K=\lambda+2t_0.
+\tag{33.2}
+\]
+The finite operators obey the same bound, by zero extension of the state. Hence the infinite Hamiltonian has the full Hilbert space as its domain. There is no unbounded-potential domain issue hidden in this selected bounded-disorder model.</p>
+<div class="proof"><p class="proof-title">Completeness and self-adjointness in this setting.</p><p>For completeness of \(\ell^2\), let \(\psi^{(n)}\) be norm Cauchy. Every coordinate is Cauchy, since \(|\psi_x^{(n)}-\psi_x^{(m)}|\le\|\psi^{(n)}-\psi^{(m)}\|\), and has a limit \(\psi_x\). For any finite set \(F\), taking the coordinate limit in its squared sum gives \(\sum_{x\in F}|\psi_x^{(n)}-\psi_x|^2\le\liminf_m\|\psi^{(n)}-\psi^{(m)}\|^2\). Increasing \(F\) to the lattice gives the same bound for the full nonnegative sum. A Cauchy tail therefore converges to \(\psi\) in norm; the triangle inequality also gives \(\psi\in\ell^2\). Finite-support sequences are dense by truncating their squared-norm tails.</p>
+<p>For finite-support sequences, reindexing the two hopping sums proves \(\langle\phi,H\psi\rangle=\langle H\phi,\psi\rangle\). Boundedness and density extend this equality to all vectors. To identify the adjoint without invoking an unbounded spectral theorem, a vector \(\phi\) belongs to its domain precisely when \(\psi\mapsto\langle\phi,H\psi\rangle\) is a bounded functional representable by an inner product. The displayed equality represents it by \(H\phi\) for every \(\phi\), so the adjoint has full domain and equals \(H\). Equivalently, its matrix is a bounded Hermitian operator. The same argument is elementary matrix Hermiticity in finite volume. ∎</p></div>
+
+<h3>Evolution, normalization and finite-volume convergence</h3>
+<p>Write physical time as \(\tau\), so it is never confused with \(t_0\). For the bounded operator define
+\[
+U(\tau)=e^{-i\tau H/\hbar}
+=\sum_{n=0}^\infty\frac{(-i\tau H/\hbar)^n}{n!}.
+\tag{33.3}
+\]
+The operator-norm tail is bounded by the scalar exponential tail with argument \(|\tau|K/\hbar\), so the series converges absolutely and uniformly on each compact time interval. Its adjoint is \(U(-\tau)\). Multiplying the absolutely convergent series, using that powers of \(H\) commute and applying the binomial identity to each total power, proves \(U(\tau)U(\sigma)=U(\tau+\sigma)\). In particular \(U(-\tau)U(\tau)=I\), and \(U\) is unitary. Termwise differentiation is justified by the same uniform exponential bound and gives \(i\hbar\partial_\tau U=HU\). It follows that \(\sum_y|\langle\delta_y,U(\tau)\delta_x\rangle|^2=1\). These facts establish the evolution and its probabilities without an assumed general infinite-dimensional eigenbasis.</p>
+<p>For an increasing exhaustion by intervals \(\Lambda_n\), let \(P_n\) truncate to \(\Lambda_n\), and extend \(H_n=P_nHP_n\) by zero on its complement. Then \(P_n\to I\) strongly, meaning on each vector in norm. Also \(H_n\to H\) strongly: write \(H_n-H=P_nH(P_n-I)+(P_n-I)H\), and use the fixed bound \(K\). By induction, every fixed power \(H_n^j\psi\) converges to \(H^j\psi\). In the induction step, separate \(H_n(H_n^{j-1}\psi-H^{j-1}\psi)\) and \((H_n-H)H^{j-1}\psi\). The first is controlled by \(K\), the second by strong convergence. Approximate the exponential uniformly on \(|\tau|\le T\) by a fixed finite polynomial; its tail is independent of \(n\). This proves
+\[
+\sup_{|\tau|\le T}\|(U_n(\tau)-U(\tau))\psi\|\longrightarrow0.
+\tag{33.4}
+\]
+No interchange of an infinite time limit with volume has been made. The later localization estimate is what permits a bound uniform over all times.</p>
+
+<h2 id="resolvent">33.3 Resolvents and site removal</h2>
+<h3>Existence off the real axis</h3>
+<p>For \(z=E+i\eta\), \(\eta&gt;0\), define the resolvent \(G(z)=(H-zI)^{-1}\), with matrix elements \(G_{xy}=\langle\delta_x,G\delta_y\rangle\). This sign convention makes its imaginary part positive. First prove that the inverse exists. Since \(\langle\psi,H\psi\rangle\) is real,
+\[
+\eta\|\psi\|^2
+=|\operatorname{Im}\langle\psi,(H-z)\psi\rangle|
+\le\|\psi\|\|(H-z)\psi\|.
+\tag{33.5}
+\]
+Thus \(H-z\) is injective, its inverse on its range has norm at most \(1/\eta\), and its range is closed: a Cauchy image sequence has a Cauchy preimage by this inequality, which converges by completeness, and boundedness supplies the image limit. A vector orthogonal to that range obeys \((H-\overline z)\phi=0\) by self-adjointness; (33.5) gives \(\phi=0\). The range is therefore dense as well as closed, hence all of the Hilbert space. This proves the claimed inverse and
+\(\|G(E+i\eta)\|\le\eta^{-1}\).</p>
+<p>The resolvent identity is an algebraic consequence of the two inverse equations:
+\[
+G(z)-G(w)=(z-w)G(z)G(w),\qquad
+\operatorname{Im}G(z)=\eta\,G(z)^*G(z)\ge0.
+\tag{33.6}
+\]
+For the second equality take \(w=\overline z\), use \(G(\overline z)=G(z)^*\), divide by \(2i\), and note that the two resolvents commute by the first identity. Positivity means \(\langle\psi,\operatorname{Im}G\psi\rangle\ge0\) for every vector. Compressing (33.6) to finite vectors also gives a direct normalization check on diagonal Green functions.</p>
+
+<h3>The Schur complement, with its disorder independence exposed</h3>
+<p>Remove a site \(x\) from a finite sample and write \(H^{(x)}\) for the matrix with its row and column deleted. Let \(b\) be the remaining column of hoppings from that site, so \(b_u=-t_0\) for its retained nearest neighbors and zero otherwise. In the decomposition into site \(x\) and the other sites,
+\[
+H-z=\begin{pmatrix}v_x-z&b^*\\b&H^{(x)}-z\end{pmatrix}.
+\tag{33.7}
+\]
+Solving the second row of \((H-z)\xi=\delta_x\) gives \(\xi_{\rm rest}=-(H^{(x)}-z)^{-1}b\,\xi_x\). Insert it into the first row. The result and the analogous column equation are
+\[
+G_{xx}=\frac1{v_x-a_x(z)},\quad
+a_x(z)=z+b^*G^{(x)}(z)b,\qquad
+G_{xy}=-G_{xx}\sum_u b_u^*G^{(x)}_{uy}\quad(x\ne y).
+\tag{33.8}
+\]
+The denominator cannot vanish by (33.5); also \(\operatorname{Im}a_x\ge\eta\) by (33.6). Most importantly, \(a_x\) and every entry of \(G^{(x)}\) depend on all the other site energies, but not on \(v_x\). The full off-diagonal Green function and its full diagonal factor are correlated; one may not replace their averaged product by a product of averages. Site removal is what permits the conditional integration used below.</p>
+<p>Deleting a site from an interval splits the remaining matrix into its left and right intervals, with no hopping between them. If \(x&lt;y\), only the neighbor \(x+1\) lies in the component containing \(y\); the other term in (33.8) is exactly zero. Repeating the deletion along the interval therefore follows one path, and never revisits an already integrated random variable. On a general graph there are many such self-avoiding paths; their number competes with the smallness of each fractional factor.</p>
+
+<h2 id="fractional">33.4 A strong-disorder fractional-moment bound</h2>
+<h3>Why the power is smaller than one</h3>
+<p>A resolvent denominator can be arbitrarily close to resonance. Its ordinary absolute first moment need not be finite. For example, at a real energy inside a uniform one-site band, \(\int|v-E|^{-1}dv\) diverges logarithmically. We instead use a power \(0&lt;s&lt;1\), for which the resonance singularity is integrable. This is the elementary mechanism of the fractional-moment method developed much later than Anderson's original argument. The proof here is a selected bounded-disorder reconstruction, not an attribution of these exact lemmas to the 1958 paper. <a href="#ref-am93">[AM93]</a></p>
+<div class="lem" id="fractional-integral"><strong>Lemma 33.1 — a uniform conditional denominator bound.</strong> For any complex \(a\) and \(0&lt;s&lt;1\), with a uniform on-site variable \(v\in[-\lambda,\lambda]\),
+\[
+\frac1{2\lambda}\int_{-\lambda}^{\lambda}|v-a|^{-s}dv
+\le A_s,\qquad A_s=\frac{\lambda^{-s}}{1-s}.
+\tag{33.9}
+\]
+At a real singular point the integral is an improper Lebesgue integral. Its value is finite in this power range.</div>
+<div class="proof"><p class="proof-title">Proof, including the maximum over the resonance position.</p><p>Replacing \(a\) by its real part can only decrease the absolute denominator and increase the integrand. Put \(c=\operatorname{Re}a\). If \(|c|\le\lambda\), the integral equals
+\[
+\frac{(\lambda+c)^{1-s}+(\lambda-c)^{1-s}}
+{2\lambda(1-s)}.
+\]
+For \(c&gt;0\) its derivative has the sign of \((\lambda+c)^{-s}-(\lambda-c)^{-s}\), which is negative; symmetry handles negative \(c\). Thus its maximum is at zero and equals \(A_s\). If \(c\ge\lambda\), increasing \(c\) increases every distance to the integration interval, so the maximum in that outside region is at \(c=\lambda\), already bounded by the inside maximum. The other side follows by reflection. Integrability at \(c\) is exactly \(\int_0^\epsilon u^{-s}du=\epsilon^{1-s}/(1-s)&lt;\infty\). ∎</p></div>
+<p>The other elementary ingredient is subadditivity: \(|z_1+\cdots+z_n|^s\le\sum_j|z_j|^s\). For nonnegative \(u\), the function \((1+u)^s-1-u^s\) starts at zero and has nonpositive derivative because \(s-1&lt;0\). Rescaling proves \((a+b)^s\le a^s+b^s\) for \(a,b\ge0\); combine it with the triangle inequality and induction. It is an inequality for each realization, not an assumption that different paths are independent.</p>
+
+<div class="prop" id="fractional-theorem"><strong>Theorem 33.2 — uniform fractional resolvent localization on an interval.</strong> For the iid uniform model (33.1), every finite interval \(\Lambda\), every \(x,y\in\Lambda\), every \(E\in\mathbb R\) and \(\eta&gt;0\) obey
+\[
+\mathbb E|G_{\Lambda,xy}(E+i\eta)|^s
+\le A_s a_s^{|x-y|},\qquad
+a_s=\frac1{1-s}\left(\frac{t_0}{\lambda}\right)^s.
+\tag{33.10}
+\]
+In particular it is exponentially decreasing in distance when \(a_s&lt;1\). The bound is uniform in the energy, imaginary regulator and endpoints of the finite interval.</div>
+<div class="proof"><p class="proof-title">Proof by conditional integration and irreversible site removal.</p><p>For \(x=y\), fix all other site variables in (33.8). The self-energy \(a_x(z)\) is now a fixed complex number independent of \(v_x\), so Lemma 33.1 gives the bound \(A_s\). Integrating the remaining variables preserves it. If \(x&lt;y\), deletion of \(x\) disconnects the left neighbor from \(y\), leaving exactly
+\[
+|G_{xy}|^s=t_0^s|G_{xx}|^s|G^{(x)}_{x+1,y}|^s.
+\]
+Hold the depleted matrix fixed and average only over \(v_x\). The last factor does not depend on that variable, so the average is bounded by \(t_0^s A_s|G^{(x)}_{x+1,y}|^s=a_s|G^{(x)}_{x+1,y}|^s\). The remaining on-site energies retain their independent uniform distribution. Iterate from \(x+1\) toward \(y\), always in the smaller right interval. After exactly \(y-x\) steps only a diagonal resolvent at \(y\) remains, whose conditional average is at most \(A_s\). Multiplication of the bounds gives (33.10). For \(x&gt;y\), follow the left interval instead. No random variable is integrated twice, and no mean of a correlated full-matrix product is factorized. ∎</p></div>
+<p>This is a sufficient strong-disorder criterion, not a sharp transition. Taking \(s=1/2\) gives \(a_s=2\sqrt{t_0/\lambda}&lt;1\) when \(\lambda&gt;4t_0\), equivalently full width \(W&gt;8t_0\). Failure of this estimate at a smaller disorder does not imply extended states. It only removes the conclusion supplied by this proof.</p>
+
+<h3>What changes on a general graph</h3>
+<p>For a finite graph of maximum degree \(D\), with deterministic Hermitian hoppings of magnitude at most \(t_0\) and the same independent on-site law, subadditivity and conditional integration give
+\[
+\mathbb E|G_{xy}|^s\le a_s\sum_{u\sim x}
+\mathbb E|G^{(x)}_{uy}|^s\qquad(x\ne y).
+\tag{33.11}
+\]
+Iterate until reaching \(y\). The removed sites cannot be revisited. Every surviving term is a self-avoiding path from \(x\) to \(y\), with one factor \(a_s\) per edge and a final diagonal bound \(A_s\). A finite graph has no residual infinite path. If \(r\) is graph distance, there are at most \(D^n\) paths of length \(n\), so, whenever \(q=Da_s&lt;1\),
+\[
+\mathbb E|G_{xy}|^s\le
+ A_s\sum_{\substack{\gamma:x\to y\\\text{self-avoiding}}}a_s^{|\gamma|}
+\le\frac{A_s q^r}{1-q}.
+\tag{33.12}
+\]
+Disconnected sites have zero Green function and need no finite-distance bound. This explains both why dimension enters crude strong-disorder estimates through connectivity and why the unique-path interval bound is better. It is not a proof of a weak-disorder metal in three dimensions.</p>
+
+<h3>The infinite-volume resolvent limit</h3>
+<p>The strong convergence established in §33.2 also gives a resolvent limit for each fixed \(\eta&gt;0\). Indeed,
+\[
+(H_n-z)^{-1}-(H-z)^{-1}
+=(H_n-z)^{-1}(H-H_n)(H-z)^{-1}.
+\tag{33.13}
+\]
+The rightmost vector is fixed, the middle factor tends strongly to zero, and the first factor is uniformly bounded by \(1/\eta\). Thus each matrix element converges. Nonnegative Fatou applied to its \(s\)-th power gives the infinite-lattice version of (33.10). This step first fixes a nonreal spectral parameter; it does not set \(\eta=0\) inside a random denominator without justification.</p>
+
+<h2 id="averaging">33.5 From resolvents to all-time localization</h2>
+<p>An exponentially small fractional Green function is not yet a written proof of an all-time propagation estimate. We supply that conversion for our one-dimensional model. Its additional ingredients are finite matrix eigenvectors, one-site spectral averaging and an explicitly justified infinite-volume limit. No general infinite-dimensional spectral decomposition is assumed.</p>
+
+<h3>Finite spectral measures and simple Jacobi eigenvalues</h3>
+<p>A finite Hermitian matrix has an orthonormal eigenbasis by the following finite-dimensional argument. Its real Rayleigh quotient attains a minimum on the compact unit sphere. Differentiating along every tangent vector, or using a Lagrange multiplier for the norm, shows that a minimizing vector \(\phi\) satisfies \(H\phi=E\phi\) with real \(E\). Its orthogonal complement is invariant because \(\langle\phi,H\psi\rangle=\langle H\phi,\psi\rangle=0\) there. Induction on dimension completes the orthonormal basis. The bound (33.2) puts every eigenvalue in \([-K,K]\).</p>
+<p>For the connected tridiagonal matrix (33.1), each eigenvalue is simple. If an eigenvector had zero left-end amplitude, the endpoint equation would force its next amplitude to vanish, and the recurrence would force all amplitudes to vanish. Given the nonzero left-end amplitude and its eigenvalue, the endpoint equation and the same recurrence determine every subsequent component. Hence the eigenspace has dimension at most one. Hermitian diagonalization then makes the eigenvalues distinct, for every choice of real site energies, not just almost every realization.</p>
+<p>Write the normalized eigenvectors as \(\phi_j\) and eigenvalues as \(E_j\). The local finite spectral measure is
+\[
+\mu_x(B)=\sum_{E_j\in B}|\phi_j(x)|^2,\qquad
+G_{xx}(z)=\sum_j\frac{|\phi_j(x)|^2}{E_j-z}.
+\tag{33.14}
+\]
+It is a positive measure of total mass one. For later use define the eigenfunction correlator on an energy set \(I\) by \(Q_{xy}(I)=\sum_{E_j\in I}|\phi_j(x)\phi_j(y)|\). Cauchy–Schwarz bounds its full-spectrum value by one. The triangle inequality in the finite spectral expansion gives \(\sup_\tau|\langle\delta_x,U_\Lambda(\tau)\delta_y\rangle|\le Q_{xy}([-K,K])\).</p>
+
+<div class="lem" id="spectral-averaging"><strong>Lemma 33.3 — one-site spectral averaging.</strong> Fix every matrix entry except the real diagonal energy \(v_x\). For any nonnegative Borel function \(F\) that does not depend on \(v_x\),
+\[
+\frac1{2\lambda}\int_{-\lambda}^{\lambda}
+ \left(\int F(E)\,\mu_x^{(v_x)}(dE)\right)dv_x
+\le\frac1{2\lambda}\int_{\mathbb R}F(E)dE.
+\tag{33.15}
+\]
+The fixed entries, and therefore \(F\), may depend on all the other disorder variables.</div>
+<div class="proof"><p class="proof-title">Proof from a positive Poisson kernel.</p><p>For \(z=E+i\eta\), (33.8) gives
+\(\operatorname{Im}G_{xx}(z)=\operatorname{Im}a_x(z)/[(v_x-\operatorname{Re}a_x(z))^2+(\operatorname{Im}a_x(z))^2]\).
+The self-energy is independent of \(v_x\), and its imaginary part is positive. Integrating over the whole real diagonal parameter therefore gives
+\(\pi^{-1}\int_{\mathbb R}\operatorname{Im}G_{xx}(E+i\eta)dv_x=1\), by the antiderivative of the Cauchy kernel.</p>
+<p>For a nonnegative continuous compactly supported function \(F\), the finite spectral expansion (33.14) gives
+\[
+\frac1\pi\int F(E)\operatorname{Im}G_{xx}(E+i\eta)dE
+=\sum_j|\phi_j(x)|^2(P_\eta*F)(E_j),\quad
+P_\eta(u)=\frac{\eta}{\pi(u^2+\eta^2)}.
+\]
+This converges to \(\int F\,d\mu_x\). To check the approximate identity directly, its mass is one; on \(|u|\le\delta\), use uniform continuity of \(F\), and on the complement use the tail estimate \(\int_{|u|&gt;\delta}P_\eta(u)du\le2\eta/(\pi\delta)\). First choose \(\delta\), then let \(\eta\to0\).</p>
+<p>Tonelli and the whole-line diagonal integral show that integrating the regularized expression over all \(v_x\) gives exactly \(\int F(E)dE\). Fatou in \(v_x\) bounds the limiting spectral integral by the same quantity. Restricting \(v_x\) to its uniform band lowers that whole-line integral; dividing the resulting inequality by \(2\lambda\) then gives (33.15) for continuous compactly supported \(F\). For each bounded interval, continuous compactly supported outer approximants with excess support length tending to zero give the interval bound. Covering a Borel set by open intervals of total length arbitrarily close to its Lebesgue outer measure gives the measure inequality. Positive simple functions and monotone convergence give every nonnegative Borel \(F\), including unbounded ones. All kernels are Borel measurable: ordered eigenvalues of finite Hermitian matrices are continuous in the entries, as the minimum-over-subspaces variational characterization bounds each eigenvalue change by the perturbation norm; in the simple case the projections are the polynomials \(P_j=\prod_{\ell\ne j}(H-E_\ell I)/(E_j-E_\ell)\). The variational characterization follows by diagonalizing: for increasing eigenvalues, every j-dimensional subspace intersects the span of eigenvectors j through n, giving its maximal Rayleigh quotient at least \(E_j\), whereas the span of eigenvectors 1 through j attains \(E_j\). This also verifies the continuity assertion without choosing eigenvector phases. ∎</p></div>
+
+<h3>Eigenvector ratios remove the remaining correlated weight</h3>
+<p>For \(x\ne y\), define
+\[
+R_{xy}(z)=\frac{G_{xy}(z)}{G_{xx}(z)}
+=-\sum_u b_u^*G^{(x)}_{uy}(z).
+\tag{33.16}
+\]
+It is independent of \(v_x\). Define its real boundary value to be zero at the finitely many depleted poles; this gives a Borel function of energy and remaining disorder. Fix a deterministic Borel energy set \(I\). Discard zero-amplitude product terms before forming ratios. At a simple full-matrix eigenvalue with \(\phi_j(x)\ne0\), the ratio of resolvent residues has magnitude \(|\phi_j(y)|/|\phi_j(x)|\). The finite set of depleted eigenvalues has zero averaged local spectral weight by Lemma 33.3, after fixing the other variables. Thus the arbitrary definition at those poles does not affect the averaged inequality.</p>
+<p>Split the eigenvector terms into those with ratio \(r=|\phi_j(y)|/|\phi_j(x)|\le1\) and those with \(r&gt;1\). In the first group, \(|\phi_j(x)\phi_j(y)|=|\phi_j(x)|^2r\le|\phi_j(x)|^2r^s\). In the second group use \(|\phi_j(y)|^2r^{-1}\le|\phi_j(y)|^2r^{-s}\). Extend each positive sum to all eigenvalues in \(I\). This gives, outside the zero averaged exceptional weight,
+\[
+Q_{xy}(I)\le\int_I|R_{xy}(E+i0)|^s\mu_x(dE)
++\int_I|R_{yx}(E+i0)|^s\mu_y(dE).
+\tag{33.17}
+\]
+The two ratios are averaged over their own removed-site variables separately; there is no assertion that the two integrals are independent.</p>
+<p>If \(r=|x-y|\ge1\), the unique-path bound (33.10), applied in the depleted interval, gives \(\mathbb E|R_{xy}(E+i\eta)|^s\le t_0^s A_s a_s^{r-1}=a_s^r\). For finite matrices the boundary values exist except at finitely many real poles for each realization. Fatou on the product of energy integration and remaining disorder yields
+\(\int_I\mathbb E|R_{xy}(E+i0)|^s dE\le |I|a_s^r\).
+This is a justified integrated boundary limit, not a bound obtained by simply replacing \(\eta\) with zero in an ordinary first moment.</p>
+<p>Apply Lemma 33.3 to the first integral in (33.17) while the other variables are fixed, then average those variables; repeat with \(y\) for the second integral. The preceding bound proves
+\[
+\mathbb E Q_{xy}(I)\le\frac{|I|}{\lambda}a_s^{|x-y|}
+\qquad(x\ne y).
+\tag{33.18}
+\]
+Here \(|I|\) is Lebesgue length, and the result is useful for bounded energy intervals. For the full spectral interval \([-K,K]\), put \(C=2K/\lambda=2+4t_0/\lambda\). The diagonal bound \(Q_{xx}=1\le C\) extends the resulting propagation estimate to \(x=y\).</p>
+
+<div class="prop" id="dynamic-theorem"><strong>Theorem 33.4 — strong dynamical localization in the selected infinite model.</strong> Suppose \(0&lt;s&lt;1\) and \(a_s=(1-s)^{-1}(t_0/\lambda)^s&lt;1\). For every pair of sites in the infinite iid uniform chain,
+\[
+\mathbb E\left[\sup_{\tau\in\mathbb R}
+ |\langle\delta_y,U(\tau)\delta_x\rangle|\right]
+\le C a_s^{|x-y|},\qquad C=2+4t_0/\lambda.
+\tag{33.19}
+\]
+Consequently a state initially at one site has an all-time bounded second position moment in expectation and almost surely.</div>
+<div class="proof"><p class="proof-title">Proof of the infinite and all-time assertions.</p><p>In finite volume, (33.18) and the eigenfunction-correlator inequality prove (33.19), with constants independent of the interval. For the exhaustion in (33.4), each matrix element converges for every fixed time and every disorder realization. It is continuous in time. Its supremum over real times is therefore the same as over rational times. For any fixed finite set of rational times the maximum of the limiting absolute entries is no greater than the lower limit of the finite-volume all-time suprema. Increase those finite sets to all rationals. It follows pointwise that the infinite all-time supremum is at most that lower limit. Fatou then bounds its expectation by the lower limit of the finite-volume expectations, giving (33.19). This also establishes measurability: every supremum used is countable, and the matrix elements are limits of measurable finite-volume expressions.</p>
+<p>The supremum of a full nonnegative weighted spatial sum is measurable too: exhaust the lattice by finite sets; each finite sum is continuous in time and its supremum equals a rational-time supremum. The increasing limit of these finite-sum suprema equals the supremum of the infinite sum, because the two suprema commute. Unitarity gives each transition amplitude magnitude at most one, so its square is bounded by its magnitude. For initial site \(x\), move the time supremum inside the nonnegative spatial sum to obtain
+\[
+\begin{aligned}
+\mathbb E\sup_\tau\sum_y|y-x|^2
+ |\langle\delta_y,U(\tau)\delta_x\rangle|^2
+&\le2C\sum_{r=1}^\infty r^2a_s^r\\
+&=\frac{2C a_s(1+a_s)}{(1-a_s)^3}&lt;\infty.
+\end{aligned}\tag{33.20}
+\]
+There are two sites at each positive integer distance. To evaluate the series, differentiate \(\sum_{r\ge0}a^r=(1-a)^{-1}\) twice within \(|a|&lt;1\), using uniform convergence on smaller compact intervals; combining \(r(r-1)\) and \(r\) gives the displayed expression.</p>
+<p>A nonnegative random variable with finite expectation is finite almost surely: if it were infinite on a set of probability \(p&gt;0\), its expectation would be at least \(Np\) for every \(N\), a contradiction. Thus the all-time moment is finite almost surely. The same argument with \((1+r)^m\) gives every polynomial moment, since a polynomial times a geometric sequence is summable. For completeness, choose \(a_s&lt;b&lt;1\); the sequence \((1+r)^m(a_s/b)^r\) is bounded because its successive ratio tends to \(a_s/b&lt;1\), and the remaining \(b^r\) sum converges. Intersecting the probability-one events over countably many initial sites and integer \(m\) gives one probability-one set on which all these statements hold. ∎</p></div>
+<p>Distances in (33.20) count lattice spacings. For physical spacing \(\ell_0\), multiply the second moment by \(\ell_0^2\). A diffusion coefficient defined by a long-time mean-square displacement divided by \(2\tau\), if that convention is adopted, is therefore zero in this model and regime. The theorem already controls the infinite chain before the all-time supremum; a finite box's recurrence is not the reason for the bound. Finite-support initial superpositions inherit finite all-time moments by Cauchy–Schwarz over their finitely many initial sites and comparison of distances to a chosen center. States with a pre-existing infinite position moment are not silently included.</p>
+<p>This establishes a dynamical localization theorem, with an explicit disorder law and a nonsharp sufficient regime. We have not used an unproved general spectral theorem to replace it with a claim about every infinite-system spectral type. The exponential eigenfunction and pure-point definitions at the opening remain distinct notions; the finite matrices used in the proof are not presented as an infinite spectral classification. Higher-dimensional metallic behavior, mobility-edge critical exponents and interacting systems require additional arguments.</p>
+
+<h2 id="transfer">33.6 A sample between leads: transmission, current and conductance</h2>
+<p>A closed wave packet and a sample supplied by reservoirs are different experiments. We now specify the latter: sites \(1,\ldots,N\) carry real potentials \(v_j\); the two semi-infinite leads have zero potential; every bond has the same hopping \(-t_0\). Fix an energy strictly inside the lead band,
+\[
+E=-2t_0\cos k,\qquad 0&lt;k&lt;\pi.
+\tag{33.21}
+\]
+The stationary equation rearranges without approximation to
+\[
+\binom{\psi_{j+1}}{\psi_j}=M_j\binom{\psi_j}{\psi_{j-1}},\quad
+M_j=\begin{pmatrix}(v_j-E)/t_0&amp;-1\\1&amp;0\end{pmatrix},\quad
+M=M_N\cdots M_1,\quad\det M_j=1.
+\tag{33.22}
+\]
+The order matters. Real transfer matrices retain interference phases; replacing their entries by independent transition probabilities would change the experiment.</p>
+<div class="proof"><p class="proof-title">The conserved flux.</p><p>Differentiate \(|\psi_j|^2\) in the time-dependent equation. The real onsite term contributes zero; the two bonds give
+\[
+\frac{d|\psi_j|^2}{d\tau}=J_{j-1}-J_j,\qquad
+J_j=\frac{2t_0}{\hbar}\operatorname{Im}(\overline{\psi_j}\psi_{j+1}).
+\tag{33.23}
+\]
+Indeed \(2\operatorname{Re}(i t_0\overline\psi_j\psi_{j+1}/\hbar)=-2t_0\operatorname{Im}(\overline\psi_j\psi_{j+1})/\hbar\); the left bond has the opposite sign after conjugation. In a stationary state all currents are equal. A lead wave \(A e^{ikj}+B e^{-ikj}\) has current \((2t_0/\hbar)\sin k(|A|^2-|B|^2)\): the two cross terms in \(\overline\psi_j\psi_{j+1}\) are conjugates and their sum is real.</p></div>
+<p>For unit incidence from the left write \(\psi_j=e^{ikj}+r e^{-ikj}\) on the left and \(\psi_j=\tau_k e^{ikj}\) on the right. Here \(\tau_k\) is an amplitude, distinct from physical time \(\tau\). Put
+\[
+S=\begin{pmatrix}e^{ik}&amp;e^{-ik}\\1&amp;1\end{pmatrix},\qquad
+Q=S^{-1}MS,\qquad
+Q\binom1r=\binom{\tau_k e^{ikN}}0.
+\tag{33.24}
+\]
+The last equation follows by writing the endpoint vectors at \((1,0)\) and \((N+1,N)\); it fixes the otherwise easy-to-miss propagation phase. Since \(\det Q=1\), elimination gives
+\[
+r=-\frac{Q_{21}}{Q_{22}},\qquad
+\tau_k=\frac{e^{-ikN}}{Q_{22}},\qquad
+T=|\tau_k|^2=\frac1{|Q_{22}|^2},\qquad R=|r|^2,\quad T+R=1.
+\tag{33.25}
+\]
+There is no division by zero: current conservation for arbitrary lead coefficients says \(Q^*\mathcal JQ=\mathcal J\), \(\mathcal J=\operatorname{diag}(1,-1)\), so its second column obeys \(|Q_{22}|^2-|Q_{12}|^2=1\). Reality of \(M\), and the conjugate columns of \(S\), give \(Q_{11}=\overline Q_{22}\), \(Q_{12}=\overline Q_{21}\). These identities also prove the stated flux sum. For a single onsite barrier \(v_1=V\), direct multiplication gives \(Q_{22}=e^{-ik}[1+iV/(2t_0\sin k)]\) and
+\[
+T_1(E)=\left[1+\frac{V^2}{4t_0^2\sin^2 k}\right]^{-1}.
+\tag{33.26}
+\]
+A clean sample has \(T=1\) at every allowed energy. Band edges, where \(S\) is singular and the incident velocity vanishes, have been excluded rather than assigned the interior normalization by fiat.</p>
+<p>The transfer norm measures amplitude growth, whereas \(-\log T\) measures probability attenuation. Use the Euclidean operator norm and \(\kappa(S)=\|S\|\|S^{-1}\|\). The entry bound and Frobenius norm give \(|Q_{22}|\le\|Q\|\le2|Q_{22}|\), because the sum of squared entry magnitudes is \(4|Q_{22}|^2-2\). Similarity gives \(|\log\|M\|-\log\|Q\||\le\log\kappa(S)\). Hence
+\[
+\left|\frac{\log\|M\|}{N}-\frac{-\log T}{2N}\right|
+\le\frac{\log2+\log\kappa(S)}N.
+\tag{33.27}
+\]
+If either limiting quantity exists, they have the same limit. We have not proved its existence by naming it a Lyapunov exponent. If the common limit is \(\gamma&gt;0\), then \(\log T=-2\gamma N+o(N)\); this logarithmic assertion does not require the ratio to a pure exponential to tend to one. Defining an amplitude decay length \(\xi_\psi=1/\gamma\) and a probability decay length by \(\log T=-N/\xi_T+o(N)\) gives \(\xi_T=\xi_\psi/2\). Some publications absorb this factor into their definition of localization length.</p>
+
+<h3>Eliminating the leads and bounding transmission</h3>
+<p>The wave number \(k\) is dimensionless: site index is the length coordinate in these formulas. For spacing \(\ell_0\), physical wave number is \(k/\ell_0\). To verify the interior surface limit rather than guess a root, the quadratic \(t_0^2g^2+zg+1=0\) bounds both roots uniformly for \(z\) near a fixed interior band energy. Every subsequential limit therefore solves the real-energy quadratic. Its roots are \(e^{\pm ik}/t_0\), and positivity of the imaginary part selects only \(e^{ik}/t_0\). Every subsequence has that same possible limit, so the boundary limit exists.</p>
+<p>The surface resolvent of a clean semi-infinite lead satisfies \(g=1/(-z-t_0^2g)\): remove its endpoint and use the same Schur complement as before. The root with positive imaginary part for \(\operatorname{Im}z&gt;0\), and \(g\sim-1/z\) at infinity, has boundary value \(g(E+i0)=e^{ik}/t_0\). This can also be checked without a branch convention: substitute into the quadratic and note that \(\sin k&gt;0\). The finite sample therefore has the effective inverse matrix
+\[
+\mathcal G(E)=\left[H_{[1,N]}-E-t_0e^{ik}(P_1+P_N)\right]^{-1},
+\qquad T=4t_0^2\sin^2 k\,|\mathcal G_{N1}|^2.
+\tag{33.28}
+\]
+For \(N=1\) both endpoint terms act on the same site and must both be retained.</p>
+<div class="proof"><p class="proof-title">Boundary source, invertibility and the fractional estimate.</p><p>At the right boundary \(\psi_{N+1}=e^{ik}\psi_N\). At the left, solving \(\psi_1=e^{ik}+r e^{-ik}\) for \(r\) gives \(\psi_0=1-e^{2ik}+e^{ik}\psi_1\). Substitution into the sample equation produces the source \(t_0(1-e^{2ik})\delta_1=-2it_0e^{ik}\sin k\,\delta_1\). Its propagated endpoint amplitude has modulus \(2t_0\sin k|\mathcal G_{N1}|\), proving (33.28). To show invertibility, a null vector has imaginary quadratic form \(-t_0\sin k(|\psi_1|^2+|\psi_N|^2)=0\). Both endpoints vanish; the endpoint recurrence then forces every component to vanish. A finite square matrix with trivial kernel is invertible.</p>
+<p>The one-site integration remains valid with these absorbing boundary terms: the remaining inverse has nonnegative imaginary part, since for \(A=B-iC\), \(B=B^*\), \(C\ge0\), the identity \(\operatorname{Im}A^{-1}=A^{-*}CA^{-1}\) follows by subtracting the inverse adjoints. An additional positive \(\eta\) first makes every depleted inverse exist; its removal is legitimate by finite matrix continuity at the invertible full matrix and Fatou for the nonnegative moments. The conditional denominator shift has nonnegative imaginary part, exactly the hypothesis of Lemma 33.1. Unique-path depletion consequently gives \(\mathbb E|\mathcal G_{N1}|^s\le A_s a_s^{N-1}\). Thus
+\[
+\mathbb E T\le\mathbb E T^{s/2}
+\le (2t_0\sin k)^s A_s a_s^{N-1},\qquad
+A_s=\frac{\lambda^{-s}}{1-s}.
+\tag{33.29}
+\]
+The first inequality uses \(0\le T\le1\) and \(s/2&lt;1\). This is an exact exponentially decreasing upper bound for the specified random open chain when \(a_s&lt;1\), not an inference from a finite eigenvector plot. ∎</p></div>
+
+<h3>Where the conductance formula adds physics</h3>
+<p>For right incidence, put the right incoming amplitude equal to one and the left incoming amplitude equal to zero. Then \(Q(0,\tau_R)^T=(r_Re^{ikN},e^{-ikN})^T\), so \(\tau_R=e^{-ikN}/Q_{22}\). Thus the two incidence directions have equal transmission probability. Reservoir populations below are incoherent with one another, with \(0\le f_L,f_R\le1\); no fixed relative incoming phase is imposed. Energy integrals run only over the propagating lead band. The sample Hamiltonian is fixed independently of the infinitesimal applied bias, the Fermi energy lies strictly inside the band, and both chemical potentials approach it. These assumptions are needed for the difference-of-populations formula and its derivative.</p>
+<p>Now postulate ideal noninteracting reservoirs that populate the incoming lead modes independently, with occupation functions \(f_L(E),f_R(E)\); outgoing modes are absorbed. A right-moving mode in a lead of normalization length \(L\) has density \(L\,dk/(2\pi)\) and velocity \(v=(1/\hbar)dE/dk\). Multiplying its probability flux \(v/L\) by that density gives \(dE/(2\pi\hbar)=dE/h\). Therefore the net particle current is \(h^{-1}\int T(E)[f_L-f_R]dE\). For positive elementary charge magnitude \(e\), define the magnitude-oriented electrical response using \(\mu_L-\mu_R=eV\). At zero temperature the occupations are steps. If \(T\) is continuous at the common Fermi energy, division by \(V\) and the elementary limit of an integral average give
+\[
+G_{\rm two\ terminal}=\frac{e^2}{h}T(E_F),\qquad
+g_h=\frac{h}{e^2}G_{\rm two\ terminal}=T(E_F).
+\tag{33.30}
+\]
+This is a single spinless channel. Independent spin or transverse channels contribute a sum of their transmissions; an asserted factor two requires that degeneracy. The reservoir occupations and ideal contacts are physical modeling inputs. They do not follow from the closed-chain unitary evolution. Nor is this two-terminal observable automatically identical to the boundary-sensitivity conductance used by the 1979 scaling paper.</p>
+
+<h2 id="original">33.7 What Anderson actually argued in 1958</h2>
+<p><em>Absence of Diffusion in Certain Random Lattices</em> was received on 10 October 1957 and appeared in the 1 March 1958 issue of <em>Physical Review</em>, 109, 1492–1505. The sole author was P. W. Anderson, Bell Telephone Laboratories. Its starting examples include spin diffusion and impurity conduction, not a generic claim that all randomness stops all transport. A state with one reversed spin can propagate through exchange matrix elements; random local energies can obstruct that propagation. The model deliberately omits an external heat reservoir. Actual relaxation supplied by a reservoir is therefore a separate process. [<a href="#ref-a58">1</a>, pp. 1492–1494]</p>
+<p>Anderson's final acknowledgments name discussions with E. Abrahams, G. Feher, C. Herring, D. Pines and G. H. Wannier. Footnote 11 credits L. R. Walker with suggesting the Markoff method for the probability calculation. Footnote 14 thanks P. A. Wolff for discussions and for pointing out that equation (43) is true only in the sense of the perturbation series. Abrahams later coauthored the 1979 scaling paper. These are documented intellectual connections, not evidence for invented private dialogue or an unsupported division of credit. The top of the scan's first page contains the preceding M. S. Steinberg article; its acknowledgments are excluded. [<a href="#ref-a58">1</a>, p. 1505 and footnotes 11, 14 on pp. 1498, 1500]</p>
+<h3>From a time history to a Green function</h3>
+<p>The paper uses energy in frequency units, effectively \(\hbar=1\), and more general positions and hopping than our chain. Write its evolution as \(i\dot a_j=E_j a_j+\sum_kV_{jk}a_k\), initially \(a_j(0)=\delta_{j0}\). For \(s&gt;0\), the Laplace transform \(f_j(s)=\int_0^\infty e^{-s\tau}a_j(\tau)d\tau\) obeys \(i[sf_j-\delta_{j0}]=E_jf_j+\sum_kV_{jk}f_k\). Integration by parts is justified in our bounded model by bounded amplitudes and bounded derivatives. In our resolvent convention,
+\[f(s)=-i(H-is)^{-1}\delta_0=-iG(is)\delta_0.\tag{33.31}\]
+The source's Green function \(\mathcal W=(is-H)^{-1}\) equals \(-G(is)\), with opposite imaginary-part sign. Its width symbol \(W\) is distinct from this matrix. We use full disorder width \(W=2\lambda\), and \(\mathcal W\) for the historical Green matrix. [<a href="#ref-a58">1</a>, eqs. (1)–(4), (37)–(41)]</p>
+<p>Iteration yields products of hopping elements and energy denominators. It is an actual convergent Neumann series if \(D-z\) is invertible and \(\|(D-z)^{-1}V\|=r&lt;1\): the norm-convergent sum \(\sum_{n\ge0}[-(D-z)^{-1}V]^n\) multiplies \(I+(D-z)^{-1}V\) to the identity, its tail bounded by \(r^{n+1}/(1-r)\). Near the random spectrum this condition need not hold. An onsite energy arbitrarily near the target can make a denominator arbitrarily large. Unqualified continuation of the same expansion to \(s\downarrow0\) would be a formal series.</p>
+<p>The paper sums repeated returns into diagonal self-energies before estimating nonrepeating paths, in equations (13), (16), and (44)–(47). Our Schur formula realizes that principle with removed sites specified exactly. A two-site example shows why small bare denominators cannot all be counted independently:
+\[
+H_2=\begin{pmatrix}E_0&amp;V\\V&amp;E_1\end{pmatrix},\qquad
+G_{00}(z)=\left[E_0-z-\frac{V^2}{E_1-z}\right]^{-1},\quad
+E_\pm=\frac{E_0+E_1}{2}\pm\sqrt{\frac{(E_0-E_1)^2}{4}+V^2}.
+\tag{33.32}\]
+The characteristic polynomial gives \(E_\pm\); \((E_0-E_\pm)u+Vv=0\) gives their mixing. For \(V\ne0\), the self-energy pole at \(E_1\) is a zero of \(G_{00}\), not a physical eigenvalue. If \(|V|\ll|E_1-E_0|\), mixing is of order \(|V/(E_1-E_0)|\); at degeneracy both eigenvectors have equal site weights. Resonant clusters require treatment before independent-denominator intuition.</p>
+<h3>The first-order positive sum and its heavy tail</h3>
+<p>For the nondegenerate density below assume \(n,W&gt;0\) and \(0&lt;\int|V|d^3r&lt;\infty\). If the integral or intensity is zero, \(X=0\) almost surely instead: the law is a point mass, and none of the positive-density or divergent-mean assertions applies.</p>
+<p>Anderson examines \(X(s)=\sum_kV_{0k}^2/(E_k^2+s^2)\), a first-order measure of amplitude renormalization, and distinguishes typical size from divergent mean. His three-dimensional continuum calculation uses random positions and an energy density approximated by \(1/W\) near zero. It is a different ensemble from our fixed lattice. We can make the selected approximation precise and check its normalization. [<a href="#ref-a58">1</a>, §§II–III, eqs. (28)–(36)]</p>
+<p>Postulate a Poisson random measure of points \((r,E)\in\mathbb R^3\times\mathbb R\) of intensity \((n/W)d^3r\,dE\), and \(X=\sum V(r)^2/E^2\). The constant energy density on all real energies deliberately replaces the finite physical width: this is an intensity with infinitely many energy marks, not a normalized single-mark density. Assume \(\int|V(r)|d^3r&lt;\infty\), including a short-distance cutoff if needed. For a finite partition, a Poisson count of mean \(m\) contributes \(\mathbb Ee^{-ucN}=\exp[m(e^{-uc}-1)]\), by summing \(e^{-m}m^j/j!\). Independence multiplies these factors. Positive simple-function approximation on increasing finite-measure sets and monotone convergence give
+\[
+\mathbb Ee^{-uX}=\exp\!\left[-\frac nW\int d^3r\int_{\mathbb R}(1-e^{-uV(r)^2/E^2})dE\right]=e^{-a\sqrt u},\quad
+a=\frac{2n\sqrt\pi}{W}\int|V(r)|d^3r.
+\tag{33.33}\]
+Indeed substitute \(E=|V|\sqrt u\,y\) and use \(\int_0^\infty(1-e^{-1/y^2})dy=\int_0^\infty(1-e^{-z^2})z^{-2}dz=2\int_0^\infty e^{-z^2}dz=\sqrt\pi\). The integration-by-parts boundary vanishes since the numerator is \(O(z^2)\) at zero and bounded at infinity. The Gaussian integral follows by squaring and using polar coordinates. As \(u\downarrow0\), the transform tends to one; monotone convergence gives \(\mathbb P(X&lt;\infty)=1\).</p>
+<div class="proof"><p class="proof-title">Normalized law, including its constant.</p><p>The density is
+\[
+p_a(X)=\frac{a}{2\sqrt\pi}X^{-3/2}\exp[-a^2/(4X)],\qquad X&gt;0.
+\tag{33.34}\]
+For a direct transform check let \(F(b)=\int_0^\infty e^{-t^2-b^2/t^2}dt\), \(b&gt;0\). Differentiation on compact positive \(b\)-intervals is justified by exponential domination at both endpoints. Substitution \(t=b/y\) in the derivative gives \(F'(b)=-2F(b)\). Dominated convergence gives \(F(0)=\sqrt\pi/2\), so \(F(b)=(\sqrt\pi/2)e^{-2b}\). Substitution \(t=a/(2\sqrt X)\) in the density transform gives \((2/\sqrt\pi)F(a\sqrt u/2)=e^{-a\sqrt u}\), including normalization at \(u=0\).</p>
+<p>Uniqueness does not require a formal Fourier inversion. Equal Laplace transforms at nonnegative integers give equal polynomial moments for \(Y=e^{-X}\in[0,1]\). The Bernstein polynomials \(B_nf(y)=\sum_{j=0}^nf(j/n)\binom nj y^j(1-y)^{n-j}\) approximate continuous \(f\) uniformly: their binomial weights have mean \(y\), variance \(y(1-y)/n\le1/(4n)\), as differentiation of \((1-y+yz)^n\) verifies. On \(|j/n-y|\le\delta\), uniform continuity bounds the error by its modulus; outside, Markov's inequality bounds the weight by \(1/(4n\delta^2)\). First choose \(\delta\), then \(n\). Thus all continuous-function integrals agree, and continuous approximations to intervals determine the measure.</p>
+<p>The tail \(p_a(X)\sim aX^{-3/2}/(2\sqrt\pi)\) gives \(\mathbb EX=\infty\), although \(X\) is finite almost surely. The logarithmic derivative vanishes at the density’s unique maximum, \(X=a^2/6\). The distribution function is \(\operatorname{erfc}[a/(2\sqrt X)]\), where \(\operatorname{erfc}(z)=(2/\sqrt\pi)\int_z^\infty e^{-t^2}dt\), by the same substitution. Finite typical scales and an infinite mean coexist. ∎</p></div>
+<p><strong>Source normalization note.</strong> The actual printed equation (33), p. 1498, has prefactor \(n\langle V\rangle/(WX^{3/2})\) and exponential \(\exp\{-[2n\Gamma(1/2)\langle V\rangle/W]^2/X\}\). Literally integrated on \(X&gt;0\) for positive \(\langle V\rangle\), it gives \(1/2\). The normalized exponent with that prefactor is \(-[n\sqrt\pi\langle V\rangle/W]^2/X\). Equation (33.34) is our normalized recomputation of the stipulated Poisson approximation. The source says its distribution is valid at least for large \(X\); its tail exponent survives this constant issue. We infer neither a cause nor an unseen erratum. The controlling high-resolution image and an executed integral check accompany the ledger.</p>
+<p>The spatial assumption matters: a large-radius tail \(|V|\sim r^{-3-\epsilon}\) gives \(\int r^2|V|dr\sim\int r^{-1-\epsilon}dr&lt;\infty\) for \(\epsilon&gt;0\), while \(r^{-3}\) is logarithmically marginal. For \(V=A/r^3\), the original retains \(s&gt;0\) and obtains a scale containing \(\operatorname{arsinh}(W/(2s))\), which diverges logarithmically as \(s\downarrow0\). This is a three-dimensional long-range-hopping calculation, not a threshold theorem for our finite-range chain or every dimension.</p>
+<h3>Products, path counts and the original convergence estimate</h3>
+<p>In this product calculation assume a nonzero common hopping \(V\), integer \(L\ge1\), and, when the hole is retained, \(0&lt;\Delta&lt;W\). These are domains of the logarithms and of the normalized truncated density.</p>
+<p>High orders compete an exponentially growing path count against small products. Ignore self-energy correlations temporarily and take \(|E_j|\) uniform on \((0,W/2)\). Then \(Y_j=-\log(2|E_j|/W)\) has density \(e^{-y}\) on \(y&gt;0\), since \(\mathbb P(Y_j&gt;y)=e^{-y}\). Along \(L\) independent surrogate denominators,
+\[
+p_L(S)=\frac{e^{-S}S^{L-1}}{(L-1)!},\quad S=\sum_jY_j,\qquad
+|T_L|=\left(\frac{2|V|}{W}\right)^Le^S.
+\tag{33.35}\]
+Convolution proves the density inductively: \(e^{-S}\int_0^S u^{L-1}du/(L-1)!=e^{-S}S^L/L!\). The change \(S=\log|T_L|-L\log(2|V|/W)\), derivative \(1/|T_L|\), gives a \(|T_L|^{-2}\) magnitude-density factor times a power of that logarithm. Extremes among many paths matter even when the logarithmic variable has an ordinary mean. Distinct paths share denominators; this surrogate independence within a path gives no independence between paths.</p>
+<p>Anderson introduces a hole \(|\epsilon|&lt;\Delta/2\), estimating \(\Delta\gtrsim4V^2/W\). For its uniform magnitude density on \([\Delta/2,W/2]\),
+\[
+\mathbb Ee^{-pY}=\frac{1-(\Delta/W)^{p+1}}{(p+1)(1-\Delta/W)},\qquad
+Y=-\log(2|\epsilon|/W).
+\tag{33.36}\]
+Integrate \((2\epsilon/W)^p2d\epsilon/(W-\Delta)\); at \(p=-1\) take the continuous logarithmic limit. Independence in this surrogate law raises the transform to power \(L\). Saddle-point inversion retains its leading exponential in \(L\). The hole approximates return-induced correlations; it is not a derived iid law for exact self-energies. The power-law-hopping extension explicitly lists additional crude approximations, including dropping the nonrepeating-path restriction. [<a href="#ref-a58">1</a>, pp. 1500–1503, eqs. (50)–(80)]</p>
+<p>For constant coupling and effective connectivity \(K_{\rm conn}\), the no-hole upper estimate and finite-hole best estimate respectively give
+\[
+w=eK_{\rm conn}\log w,\qquad w=\frac{2K_{\rm conn}\log w}{1-w^{-2}},\qquad
+w=\frac{W}{2|V|}.
+\tag{33.37}\]
+These are source equations (84) and (85); connectivity differs from our norm bound \(K=\lambda+2t_0\). For approximate simple-cubic \(K_{\rm conn}=4.5\), it quotes about \(w=45\) for the first; direct roots of the displayed equations are approximately \(47.13\) and \(30.91\), respectively. They are historical convergence estimates under approximations, not exact modern three-dimensional critical disorder values. Any small transcendental root lies outside the intended strong-disorder branch. Our one-dimensional theorem uses conditional fractional integrability instead of independent path-product claims.</p>
+<p>Finally, §V discusses energy-dependent poles, distant eigenstates with tiny local weights, and the difficulty of assigning original sites one-to-one to exact perturbed states. Anderson explicitly says he cannot prove that assignment, and allows a very small exceptional set within his argument. These limits belong to the original reasoning. Our narrower complete dynamical theorem does not retrospectively turn every 1958 estimate into a theorem. [<a href="#ref-a58">1</a>, pp. 1504–1505, eqs. (86)–(95)]</p>
+
+<h2 id="tree">33.8 Self-consistency: exact recursion on a specified tree</h2>
+<p>Before changing geometry, two original-source details finish the preceding calculation. A separate printed summary near the top of p. 1498 gives \((W/V)_0=26\) for \(K_{\rm conn}=4.5\), without the factor two in that ratio. It differs from the later \(W/(2V)\) convention and the computed roots. Figure 3 on p. 1504 places its lower \(W/(2V)\) curve near 31 at connectivity 4.5. We retain the literal statements separately and infer no cause for the discrepancy. The following proof supplies the exponential-rate calculation behind (33.37) before the tree construction begins.</p>
+<div class="proof"><p class="proof-title">Deriving the exponential balance in (33.37).</p><p>Put \(q=\log w&gt;1\) and consider the independent-denominator surrogate's event \(S_L\ge Lq\), equivalent to \(|T_L|\ge1\). For the no-hole exponential law its moment-generating function is \(Z(\theta)=\mathbb Ee^{\theta Y}=(1-\theta)^{-1}\), \(\theta&lt;1\). For \(\theta\ge0\), the exponential Markov bound gives \(\mathbb P(S_L\ge Lq)\le[Z(\theta)e^{-\theta q}]^L\); differentiation minimizes this at \(\theta_*=1-1/q\), yielding base \(eqe^{-q}=e\log w/w\). For the cut-off law with \(b=\log(W/\Delta)\), \(Z(\theta)=(e^{(\theta-1)b}-1)/[(\theta-1)(1-e^{-b})]\). Under \(\Delta/W=w^{-2}\), \(b=2q\). At \(\theta_*=1\), the tilted density \(e^{\theta y}p(y)/Z(\theta)\) is uniform on \([0,2q]\), with mean \(q\), so it minimizes the same expression. The resulting base is \(2\log w/[w(1-w^{-2})]\).</p>
+<p>These bases are actual logarithmic rates for the independent surrogate, not merely upper bounds. Tilt by a slightly larger parameter \(\theta\) whose tilted mean is \(q+\epsilon\). Such a parameter exists near \(\theta_*\): the derivative of the tilted mean is its strictly positive variance, obtained by differentiating the finite moment integrals. Its finite variance gives \(\mathbb P_\theta(|S_L/L-(q+\epsilon)|&lt;\epsilon)\to1\) by the bound \(\operatorname{Var}_\theta(Y)/(L\epsilon^2)\). On this event, undoing the tilt gives the lower bound \(Z(\theta)^L e^{-\theta L(q+2\epsilon)}\) times a probability tending to one. Taking \(L\)th roots and then \(\epsilon\downarrow0\) recovers the upper base. A count of approximately \(K_{\rm conn}^L\) candidate paths multiplies the expected number exceeding threshold by that factor, so the exponential balance is \(K_{\rm conn}\) times the corresponding base equal to one, precisely (33.37). The union bound needs no independence between paths, but only gives an upper bound on existence. Turning this surrogate balance into the full correlated operator's sharp transition would require additional arguments; we do not do so.</p></div>
+<p>The relevant 1973 publication is <em>A selfconsistent theory of localization</em>, by R. Abou-Chacra, P. W. Anderson and D. J. Thouless, <em>Journal of Physics C: Solid State Physics</em> 6, 1734–1752. A first-page reproduction identifies the original author order, Birmingham affiliation for Abou-Chacra and Thouless, Cambridge and Bell Laboratories for Anderson, and receipt on 12 January 1973. The 1974 sequel, <em>Self-consistent theory of localization. II. Localization near the band edges</em>, is by R. Abou-Chacra and D. J. Thouless; Anderson is not its coauthor. The complete original texts of these installments have not yet been acquired for this chapter. Their full technical audit remains an explicit corpus obligation, rather than an assertion that a lecture's first-page image constitutes inspection of nineteen pages. The derivation below is consequently our own exact finite-tree construction, not a purported equation-by-equation account of unseen original pages. [<a href="#ref-act73">3</a>, <a href="#ref-act74">4</a>]</p>
+<p>Take a rooted finite tree, with real onsite potentials and hopping \(-t_0\) on each edge. For an oriented edge \(x\to p\), remove its parent edge and let \(g_{x\to p}(z)\) be the diagonal resolvent at \(x\) of the component on its side. Removing \(x\) now separates its children into disjoint components. The Schur complement therefore gives the exact recursion
+\[
+g_{x\to p}(z)=\frac1{v_x-z-t_0^2\sum_{u\in\mathcal C(x)}g_{u\to x}(z)},
+\qquad g_{\rm leaf}(z)=\frac1{v_{\rm leaf}-z}.
+\tag{33.38}\]
+This is an algorithm from leaves to root; no nonlinear fixed point has been assumed. With iid potentials, the child variables are independent because they depend on disjoint finite sets of independent coordinates. Each is independent of \(v_x\). That independence fails for neighboring full resolvents on a graph with loops.</p>
+<p>On a depth-\(n\) rooted tree with exactly \(b\) children per nonleaf, the law of the depth-\(n\) cavity variable is exactly the push-forward
+\[
+g^{(n+1)}\ \overset{\rm law}=
+\left[v-z-t_0^2\sum_{j=1}^b g_j^{(n)}\right]^{-1},
+\tag{33.39}\]
+with independent copies \(g_j^{(n)}\) and independent \(v\). For an actual infinite bounded-degree tree with the uniformly bounded iid box potentials of section 33.2, define the bounded self-adjoint operator as in §33.2, using \(\|V_{\rm hop}\|\le Dt_0\). The latter follows from Cauchy–Schwarz at each vertex: \(|\sum_{y\sim x}\psi_y|^2\le D\sum_{y\sim x}|\psi_y|^2\), and summing counts each \(|\psi_y|^2\) at most \(D\) times. Finite-depth compressions converge strongly; the resolvent limit at fixed \(\operatorname{Im}z&gt;0\) follows from (33.13). Thus the actual infinite cavity variables satisfy (33.38), with independent branches, and on the homogeneous rooted tree their common law satisfies the corresponding distributional fixed-point equation. This establishes existence of that particular resolvent law. It does not assert uniqueness among every formal probability-law solution of a nonlinear recursion, nor exchange depth and \(\operatorname{Im}z\downarrow0\).</p>
+<p>Taking imaginary parts of the exact reciprocal gives
+\[
+\operatorname{Im}g_{x\to p}
+=|g_{x\to p}|^2\left[\eta+t_0^2\sum_{u\in\mathcal C(x)}\operatorname{Im}g_{u\to x}\right].
+\tag{33.40}\]
+For a proposed real cavity solution at \(\eta=0\) with every denominator nonzero, fix the real energy and perturb only leaf imaginary inputs, keeping interior regulators zero. One may study the linearized propagation of small imaginary perturbations with weights \(t_0^2|g|^2\). Repeated differentiation of the finite recursion yields a sum of products of these weights along root-to-leaf paths. It is not generally the product of their means: an ancestor's real denominator depends on its descendants, so successive weights along a path are correlated. Linear stability of a formal real solution is a diagnostic requiring a justified limiting law and limit order before it becomes a spectral assertion.</p>
+<p>Tree geometry changes the counting problem. A depth-\(n\) \(b\)-ary tree has \(b^n\) leaves and \((b^{n+1}-1)/(b-1)\) vertices for \(b&gt;1\), so its boundary fraction tends to \((b-1)/b\), not zero. This follows by summing the geometric series. A finite tree with its many leaves, an infinite rooted tree, a regular Bethe lattice and a finite random regular graph are distinct objects. Locally tree-like structure does not remove long loops from a finite graph. These distinctions prevent an attractive recursion from becoming an unsupported universal three-dimensional phase boundary.</p>
+
+<h2 id="scaling">33.9 The 1979 scaling argument: a conditional flow, with conventions</h2>
+<p>The original <em>Scaling Theory of Localization: Absence of Quantum Diffusion in Two Dimensions</em> has four authors: E. Abrahams, P. W. Anderson, D. C. Licciardello and T. V. Ramakrishnan. It was received on 7 December 1978 and published on 5 March 1979, <em>Physical Review Letters</em> 42, 673–676. The institutional lines place Abrahams at Rutgers and the other three at Princeton, with Anderson also at Bell Laboratories and Ramakrishnan on leave from the Indian Institute of Technology, Kanpur. These facts connect laboratories and authors; they do not authorize an invented account of the collaboration's private origins. The paper explicitly builds on Thouless and coauthors and on Wegner. Its references also identify contemporary work by Schuster, Aharony and Imry. [<a href="#ref-aalr79">2</a>, pp. 673, 675–676]</p>
+<h3>Which conductance is being scaled?</h3>
+<p>The paper characterizes a finite cube by a characteristic energy response \(\Delta E\) to changing boundary conditions, compared with its mean level spacing \(\delta E=dE/dN\). It uses a geometric-mean energy shift, not a claim that every level shift is identical. In a diffusive interpretation, a spreading time \(\tau_D\sim L^2/D\) gives an energy scale \(E_{\rm Th}\sim\hbar/\tau_D\); if the density of states per volume is \(\rho\), the spacing scales as \((\rho L^d)^{-1}\), so their ratio scales as \(\hbar D\rho L^{d-2}\). Those estimates motivate a conductance-like variable but are physical inputs, not a proof that an arbitrary cube attached to arbitrary contacts has exactly that two-terminal conductance.</p>
+<p>Its equation (3) fixes the displayed convention
+\[
+g_{79}=\frac{\Delta E}{\delta E}=\frac{G}{e^2/(2\hbar)},\qquad
+g_h=\frac{hG}{e^2}\quad\Longrightarrow\quad g_{79}=\frac{g_h}{\pi}
+\quad\text{for the same }G.
+\tag{33.41}\]
+The source's discussion of an embedded small cube on p. 674, and its conductivity matching on p. 675, use order-one prefactors with \(e^2/\hbar\) rather than preserving that exact factor two everywhere. We retain the explicit equation-(3) conversion when comparing units, and do not manufacture an exact contact-independent identity from the later order-of-magnitude matching. The generalized boundary-sensitivity \(G\) is not automatically the open-chain \(G_{\rm two\ terminal}\) of (33.30).</p>
+<p>The beta function is
+\[
+\beta(g)=\frac{d\log g}{d\log L}.
+\tag{33.42}\]
+Multiplying conductance by a fixed positive constant changes its horizontal label, but not the derivative along a given flow: if \(\widetilde g=cg\), then \(\widetilde\beta(\widetilde g)=\beta(\widetilde g/c)\). A critical conductance and coefficients of powers of \(1/g\) do change numerically. A different convention \(dg/d\log L\) equals \(g\beta(g)\); at a critical point its derivative with respect to g equals \(g_c\beta′(g_c)=d\beta/d\log g\), exactly the critical slope used below; derivatives in other variable pairings differ.</p>
+<p>The <em>one-parameter hypothesis</em> says that the size change of the chosen effective conductance is specified by its current value alone: \(g(bL)=f_b(g(L))\), with the composition law \(f_{bc}=f_b\circ f_c\). Differentiability in \(\log b\) yields the autonomous equation (33.42). Conversely, a locally Lipschitz autonomous beta function gives such a local composition law by uniqueness: subtract two solutions, integrate their difference, and the estimate \(|u(t)-v(t)|\le M\int_0^t|u-v|ds\) forces equality by iteration \(\le C M^nt^n/n!\to0\). This is a conditional equivalence of descriptions. It does not derive closure of a whole random conductance distribution from a single mean. [<a href="#ref-aalr79">2</a>, eqs. (4)–(6)]</p>
+<h3>Two asymptotes and the additional interpolation hypothesis</h3>
+<p>The local-flow existence assertion used above also has a short proof. For \(u'=F(u)\), choose a closed interval about its initial value on which \(|F|\le M\) and \(F\) has Lipschitz constant \(L_F\). On a time interval of length \(h\) with \(hM\) smaller than that interval's radius and \(hL_F&lt;1\), the map \(Tu(t)=u_0+\int_0^tF(u(s))ds\) preserves continuous paths in the interval and contracts their supremum distance by at most \(hL_F\). Its iterates are uniformly Cauchy by a geometric-series bound. The uniform limit satisfies the integral equation, and continuity of \(F\) makes it differentiable. The earlier difference estimate proves uniqueness; repeating locally gives the composition law wherever the solutions remain in the domain.</p>
+<p>Ohm's law for a homogeneous cube gives \(G=\sigma L^{d-2}\): cross-section \(L^{d-1}\), length \(L\). If a scale-independent bulk \(\sigma\) is a valid large-conductance approximation, then \(\beta\to d-2\). In a localized description \(g=g_a e^{-L/\xi}\), direct differentiation gives \(\beta=-L/\xi=\log(g/g_a)\). This \(\xi\) is a conductance decay length, not automatically an amplitude length. The original large-\(g\) correction and small-\(g\) ansatz read schematically
+\[
+\beta(g)=d-2-\frac{\alpha_{\rm hi}}g+\cdots,\qquad
+\beta(g)=\log(g/g_a)[1+\alpha_{\rm lo}g+\cdots].
+\tag{33.43}\]
+The source discusses positive coefficients in these expansions. For \(g&lt;g_a\), multiplying the negative logarithm by \(1+\alpha_{\rm lo}g\) makes the signed beta function more negative; one must not describe this as a positive signed correction merely by quoting a positive coefficient. [<a href="#ref-aalr79">2</a>, eqs. (7)–(9)]</p>
+<p>The famous curves also assume continuity and a physically chosen monotone interpolation between asymptotes, with no additional relevant scaling variable in the selected problem. In \(d&gt;2\), a curve rising from a negative localized branch to positive \(d-2\) has a zero. If increasing through that zero, it is unstable: larger \(g\) flows upward with increasing \(L\), smaller \(g\) downward. In \(d=2\), the negative large-\(g\) correction approaches zero from below; the proposed monotone curve stays negative and predicts an eventual insulating flow. These are consequences of the hypothesis and sign information, not the missing general microscopic proof of that interpolation.</p>
+<p>They concern the noninteracting, phase-coherent, ordinary time-reversal-invariant disordered-electron setting of the argument. Extra interactions, spin-dependent hopping, magnetic/topological responses or inelastic processes require their own variables and analyses. This chapter proves no universal assertion about all two-dimensional quantum Hamiltonians. Even within the selected setting, the paper expressly notes an unresolved mean-free-path dependence in its perturbative discussion on p. 675. Its scaling construction should not be advertised as a complete controlled derivation of every weak-localization coefficient.</p>
+<h3>What produces a logarithm in a diffusive return model</h3>
+<p>One can isolate the geometric reason for the two-dimensional logarithm without pretending to derive an entire microscopic response theory. Postulate a diffusive return contribution of the form \(\delta\sigma=-\mathcal C(e^2D/\hbar)\int d^dq/(2\pi)^d[Dq^2+\tau_\phi^{-1}]^{-1}\), with \(\mathcal C&gt;0\), elastic lower length cutoff \(\ell\), and phase-coherence time \(\tau_\phi\). This response kernel and its coefficient are model inputs here. In \(d=2\), integrate radially over \(L^{-1}\le q\le\ell^{-1}\) to get
+\[
+\delta\sigma=-\frac{\mathcal C e^2}{4\pi\hbar}
+\log\!\frac{D/\ell^2+\tau_\phi^{-1}}{D/L^2+\tau_\phi^{-1}}.
+\tag{33.44}\]
+The angular factor is \(2\pi/(2\pi)^2\); the primitive of \(q/(Dq^2+\tau_\phi^{-1})\) is \((2D)^{-1}\log(Dq^2+\tau_\phi^{-1})\). In the coherent limit this reduces to \(-\mathcal C e^2\log(L/\ell)/(2\pi\hbar)\). At finite coherence length \(L_\phi=\sqrt{D\tau_\phi}\), growth saturates for \(L\gg L_\phi\). A negative logarithmic correction remains perturbative only while its magnitude is small compared with the starting conductivity. Extrapolating it beyond that regime is a scaling hypothesis, not a controlled error estimate supplied by this integral.</p>
+<h3>Critical exponents: exactly what follows conditionally</h3>
+<p>Suppose the postulated beta function has a simple zero at \(g_c\). Write \(x=\log(g/g_c)\), \(l=\log(L/L_0)\), and assume explicitly \(dx/dl=s_cx+R(x)\), \(s_c&gt;0\), \(|R(x)|\le Bx^2\) for small \(|x|\). The exactly linear approximation gives \(x(l)=x_0e^{s_cl}\). The full remainder-controlled statement follows by defining the crossover at fixed small \(|x|=\delta\), with \(B\delta&lt;s_c/2\):
+\[
+\log\frac{\xi}{L_0}
+=\int_{x_0}^{\operatorname{sgn}(x_0)\delta}\frac{dx}{s_cx+R(x)}
+=\frac1{s_c}\log\frac{\delta}{|x_0|}+O(1),\qquad
+\nu=\frac1{s_c}.
+\tag{33.45}\]
+For either sign, subtract \(1/(s_cx)\); the absolute difference is at most \(2B/s_c^2\), so the correction integral has an absolute bound independent of \(x_0\), and approaches a finite limit as \(x_0\to0\) on that side. Thus \(\xi=C_\pm L_0|x_0|^{-\nu}[1+O(|x_0|)]\) for this assumed remainder. Since \(x_0=\log(1+\epsilon)=\epsilon+O(\epsilon^2)\), the same exponent uses \(\epsilon=(g_0-g_c)/g_c\). The logarithm estimate follows from \(\log(1+\epsilon)-\epsilon=-\int_0^\epsilon u/(1+u)du\), bounded by a constant times \(\epsilon^2\) for \(|\epsilon|&lt;1/2\).</p>
+<p>Matching the metallic side at \(L\) of order \(\xi\) to an Ohmic bulk gives \(\sigma\) proportional to \(\xi^{2-d}\), hence a conductivity exponent \(\nu(d-2)\), provided that matching introduces no other singular scale. These are conditional scaling relations. The 1979 text proposes a slope \(s_c&gt;1\); that inequality is not forced by the two asymptotes and monotonicity alone, and is not imposed on our theorem or offered as a current exact critical exponent. A smooth change confined near \(g_c\) can alter the local slope while leaving both remote asymptotes unchanged.</p>
+<p>For the two-dimensional large-conductance approximation, the original writes a logarithmic decrease of the form \(g(L)\approx g_0-A g_c\log(L/L_0)\). Setting this approximation equal to \(g_c\) gives \(L_1/L_0\approx\exp[(g_0/g_c-1)/A]\). This can be enormous when \(g_0\) is large. A finite sample or finite phase-coherence length can therefore show weak scale dependence for accessible lengths while the hypothesized asymptotic flow is insulating. One must distinguish this crossover argument from a proof of delocalization or localization based solely on a finite observed conductance. [<a href="#ref-aalr79">2</a>, eqs. (10)–(16)]</p>
+<p>Finally, a random \(T\) has distinct arithmetic and geometric means. Whenever \(T&gt;0\) and its logarithm is integrable, \(\mathbb E\log T\le\log\mathbb ET\): apply \(\log u\le u-1\) to \(u=T/\mathbb ET\), then average. The inequality \(\log u\le u-1\) follows because their difference has its minimum zero at \(u=1\). Truncation handles an infinite negative logarithmic mean. A few resonant transparent samples can lift \(\mathbb ET\) far above \(\exp(\mathbb E\log T)\). A beta function for one statistic is not automatically a closed flow for all statistics of a broad distribution.</p>
+
+<h2 id="numerics">33.10 What the finite calculations verify</h2>
+<p class="small">On narrow screens, figures scroll horizontally so that their axes remain readable.</p>
+<p>The four figures below are computed illustrations with \(t_0=\hbar=\ell_0=1\), not copied archival images. Their generating program, disorder inputs, seeds, scalar checks, probability-profile vectors, mean-square-displacement series, raw transmission logarithms and sampled-moment summaries are saved with the chapter. Full time-dependent amplitude arrays are reproducible by that program rather than tabulated in the output. The program checks independent transfer and Green descriptions, full boundary-equation residuals and flux conservation, exact sine eigenpairs, unitary normalization and energy, a larger-box comparison, tridiagonal versus dense inversion, and the literal original-density normalization. Thirty-four checks pass at their recorded tolerances. These checks support the displayed calculations; the infinite-system theorem rests on §§33.2–33.5.</p>
+<h3>Finite eigenvectors and participation ratios</h3>
+<p>The clean open chain has normalized sine modes
+\[
+\phi_m(j)=\sqrt{\frac2{N+1}}\sin\frac{\pi mj}{N+1},\quad
+E_m=-2t_0\cos\frac{\pi m}{N+1},\quad1\le m,j\le N.
+\tag{33.46}\]
+The addition formula for sine verifies the recurrence and both zero endpoint values. Orthogonality can be checked by product-to-sum or follows from distinct real energies and Hermiticity. For normalization, the geometric sum of \(e^{2\pi imj/(N+1)}\) over \(j=0,\ldots,N\) is zero, hence the cosine sum over \(1,\ldots,N\) is \(-1\); inserting \(\sin^2\theta=(1-\cos2\theta)/2\) gives \((N+1)/2\). There are \(N\) orthonormal modes, so they form the entire finite basis.</p>
+<p>The inverse participation ratio is \(\mathrm{IPR}(\phi)=\sum_j|\phi(j)|^4\) for a unit vector. It lies between \(1/N\) and one: Cauchy–Schwarz gives \(1=(\sum p_j)^2\le N\sum p_j^2\), and \(\sum p_j^2\le\sum p_j=1\). For a sine mode with \(2m\ne N+1\), use \(\sin^4\theta=(3-4\cos2\theta+\cos4\theta)/8\); both cosine sums are \(-1\), giving \(\mathrm{IPR}=3/[2(N+1)]\). At the exceptional central mode of odd \(N\), \(\cos4\theta\) sums to \(N\), giving \(2/(N+1)\) instead. Neither formula is an infinite localization certificate.</p>
+<figure id="fig-profiles"><div class="figure-scroll"><img src="../figures/ch33-profiles.svg" alt="Normalized clean sine probability and a strongly concentrated random-chain eigenvector"></div><figcaption>Figure 33.1. Open chains with \(N=160\). The clean mode \(m=80\) has IPR \(0.00931677\); the eigenvector nearest zero energy in one iid uniform \([-8,8]\) sample has IPR \(0.395543\). The lower plot floors displayed probabilities at \(10^{-30}\). Dense floating-point diagonalization does not resolve arbitrarily small components: numerical zeroes or values near the floor are not certified exact tails. Seed 3301; the full probability vectors and potentials are recorded.</figcaption></figure>
+<h3>An exact infinite clean benchmark</h3>
+<div class="proof"><p class="proof-title">Ballistic second moment without assuming a Fourier spectral theorem.</p><p>Let \(S\delta_j=\delta_{j+1}\), \(X\delta_j=j\delta_j\), and \(H_0=-t_0(S+S^*)\) on the infinite chain. On finite-support vectors, \([H_0,X]=t_0(S-S^*)\). Thus \(V=(i/\hbar)[H_0,X]=(it_0/\hbar)(S-S^*)\) is bounded and commutes with \(H_0\). This formal commutator can be justified for the initial site state directly: \(H_0^n\delta_0\) is supported on \([-n,n]\), so \(\|XH_0^n\delta_0\|\le n(2t_0)^n\). Both the exponential series and its \(X\)-weighted series converge absolutely, uniformly on compact time intervals. The multiplication operator \(X\) is closed, since convergence of a vector and its \(X\)-image fixes each coordinate's limit. Hence termwise commutator algebra is legitimate on this evolved vector. The identity \([X,H_0^n]=nH_0^{n-1}[X,H_0]\), obtained by telescoping and commutation, sums to \(XU_0(\tau)\delta_0=\tau U_0(\tau)V\delta_0\). Therefore
+\[
+\sum_jj^2|\langle\delta_j,U_0(\tau)\delta_0\rangle|^2
+=\tau^2\|V\delta_0\|^2
+=2\left(\frac{t_0\tau}{\hbar}\right)^2.
+\tag{33.47}\]
+The last step uses the orthogonality of \(\delta_1\) and \(\delta_{-1}\). Multiply by \(\ell_0^2\) for physical displacement. This exact quadratic growth is ballistic, in contrast to a diffusive second moment proportional to time and to the bounded moments of our strong-disorder theorem. ∎</p></div>
+<figure id="fig-spreading"><div class="figure-scroll"><img src="../figures/ch33-spreading.svg" alt="Probability spreading in clean and disordered finite chains and their mean-square displacement"></div><figcaption>Figure 33.2. Exact finite-matrix evolution for \(N=301\), 91 times from 0 to \(45\hbar/t_0\), and initial central site. Heatmap pixels are centered on the actual sites and times; colors saturate at probability 0.10. Clean mean-square displacement agrees with \(2\tau^2\), reaching 4050; the selected disorder realization reaches about 0.09482. A clean \(N=401\) comparison agrees on the central 301 amplitudes within the recorded \(2\times10^{-12}\) tolerance. This selected time-window check does not license an all-time finite-box limit.</figcaption></figure>
+<h3>Transmission statistics and fractional moments</h3>
+<figure id="fig-transmission"><div class="figure-scroll"><img src="../figures/ch33-transmission.svg" alt="Mean log transmission and log mean transmission versus chain length for two disorder strengths"></div><figcaption>Figure 33.3. At \(E=0\), 500 independent samples per disorder strength, using common realization prefixes for the seven lengths. Solid markers show sample mean \(\log T\) with one estimated standard error; dashed curves show \(\log\) of sample mean \(T\). Errors at different lengths are correlated. The error bars are descriptive estimated standard errors, not simultaneous confidence bands or a guarantee of adequate sampling of rare resonances. Products are rescaled at each step to avoid overflow; the logarithmic scale is retained separately. Seed 3302.</figcaption></figure>
+<p>For these samples \(k=\pi/2\), \(S/\sqrt2\) is unitary. Each transfer matrix has norm at most \(|v_j|+1\), by writing it as the sum of \(v_j\operatorname{diag}(1,0)\) and a norm-one rotation. Thus \(-2N\log(1+\lambda)\le\log T\le0\). The finite-sample logarithms have finite variance, but a small estimated standard error for \(\log T\) does not control the relative error in a rare-event-dominated arithmetic mean of \(T\).</p>
+<figure id="fig-fractional"><div class="figure-scroll"><img src="../figures/ch33-fractional.svg" alt="Sample fractional Green moment and its proved exponential upper bound"></div><figcaption>Figure 33.4. \(s=1/2\), \(\lambda=8\), \(E=0\), \(\eta=0.15\), \(N=61\), 1500 independent samples. The dashed line is the uniform analytic bound \(A_s a_s^r\), with \(A_s=a_s=1/\sqrt2\) in the chosen energy units. Markers and estimated standard errors describe one fixed nonzero-regulator experiment; they do not establish the energy-uniform or \(\eta\downarrow0\) theorem. Seed 3303.</figcaption></figure>
+<p>A rigorous but loose sampling bound illustrates this distinction. Here \(Y=|G_{xy}(E+i\eta)|^s\) lies in \([0,M]\), \(M=\eta^{-s}\), by the resolvent norm. Its variance is at most \(M^2/4\): \(\operatorname{Var}Y=\min_c\mathbb E(Y-c)^2\le\mathbb E(Y-M/2)^2\le M^2/4\). Independent samples give variance of their mean at most \(M^2/(4n)\), since centered cross terms vanish. Markov's inequality applied to its squared error gives \(\mathbb P(|\overline Y-\mathbb EY|\ge\epsilon)\le M^2/(4n\epsilon^2)\). A union bound multiplies this by the number of displayed distances for a simultaneous guarantee, with no independence between distances required. This absolute-error bound is too loose to certify tiny long-distance moments from this sample size. Its weakness does not weaken the analytic bound.</p>
+<p>The order of limits remains essential. Fixed positive regulator and finite size are safe computational observables. The proof controls size uniformly before taking a justified integrated boundary limit; the infinite dynamical theorem then controls all times. A plot obtained by increasing \(N\), decreasing \(\eta\), and increasing the time window together without estimates would not replace those steps.</p>
+
+<h2 id="problems">33.11 Problems with complete solutions</h2>
+<div class="problem" id="problem-1"><strong>Problem 33.1 — optimize the sufficient disorder condition.</strong> For \(\rho=\lambda/t_0\), determine whether there exists \(s\in(0,1)\) with \(a_s=\rho^{-s}/(1-s)&lt;1\). Does the answer identify the physical localization threshold?</div>
+<details class="solution"><summary>Solution 33.1</summary><p>Let \(f(s)=\log a_s=-s\log\rho-\log(1-s)\). Then \(f'(s)=-\log\rho+(1-s)^{-1}\), \(f''(s)=(1-s)^{-2}&gt;0\), and \(f(0)=0\). If \(\log\rho\le1\), the derivative is nonnegative on \([0,1)\), so no positive \(s\) gives \(f&lt;0\). If \(\rho&gt;e\), the unique minimum is at \(s_*=1-1/\log\rho\in(0,1)\), with \(a_{s_*}=e\log\rho/\rho&lt;1\). The last inequality follows because \(\rho/e-\log\rho\) is zero at \(e\) and has positive derivative \(1/e-1/\rho\) above it. Thus this proof certifies strong dynamical localization whenever \(\lambda&gt;et_0\), or full width \(W&gt;2et_0\), after optimizing \(s\). At \(s=1/2\) the simpler sufficient condition is \(\lambda&gt;4t_0\). Neither is a physical threshold: failure of an upper-bound method to contract gives no delocalization theorem.</p><p>The factors have units: \(A_s\) is energy\(^{-s}\), \(a_s\) is dimensionless, and \(C=2+4t_0/\lambda\) is dimensionless. Optimizing an exponential rate need not optimize a finite-distance bound with its prefactor.</p></details>
+
+<div class="problem" id="problem-2"><strong>Problem 33.2 — a finite typical value with divergent mean.</strong> Compute the range of powers \(p\) for which the Poisson-model law (33.34) has finite \(\mathbb EX^p\), and compute that moment. Explain why replacing a random denominator by its ordinary mean can fail.</div>
+<details class="solution"><summary>Solution 33.2</summary><p>Assume \(a&gt;0\). Set \(y=a^2/(4X)\). The density transforms to \(y^{-1/2}e^{-y}dy/\sqrt\pi\) with reversed integration endpoints. Consequently
+\[
+\mathbb EX^p=\left(\frac{a^2}4\right)^p\frac{\Gamma(1/2-p)}{\sqrt\pi},\qquad p&lt;\tfrac12,
+\tag{33.48}\]
+where \(\Gamma(q)=\int_0^\infty y^{q-1}e^{-y}dy\) for \(q&gt;0\). This integral converges at infinity by exponential decay and at zero exactly when \(q&gt;0\). For \(p\ge1/2\), the tail integral is proportional to \(\int^\infty X^{p-3/2}dX\), which diverges (logarithmically at equality). All negative moments are finite because the density is exponentially suppressed at zero. An infinite ordinary mean is compatible with any finite quantile and the finite mode \(a^2/6\). Our resolvent proof uses powers \(0&lt;s&lt;1\), because a first-power inverse linear denominator has a different singularity from the squared denominator in this \(X\). Fractional exponents are chosen to match the actual singularity, not to replace rare events by an unproved typical-value rule.</p></details>
+
+<div class="problem" id="problem-3"><strong>Problem 33.3 — exact scattering and a contact factor.</strong> Compute reflection and transmission for one site of potential \(V\), check current conservation, and explain why a clean spinless channel has a finite two-terminal resistance despite perfect transmission.</div>
+<details class="solution"><summary>Solution 33.3</summary><p>At \(N=1\), (33.28) has denominator \(V-E-2t_0e^{ik}=V-2it_0\sin k\). The source is \(-2it_0e^{ik}\sin k\), hence \(\psi_1=e^{ik}/[1+iV/(2t_0\sin k)]\) and \(\tau_k=\psi_1e^{-ik}=1/(1+iu)\), \(u=V/(2t_0\sin k)\). The left matching gives \(r=e^{ik}(\psi_1-e^{ik})\), whose modulus is \(|u|/\sqrt{1+u^2}\); its phase depends on the site-origin convention. Therefore \(T=1/(1+u^2)\), \(R=u^2/(1+u^2)\), and \(T+R=1\). At \(V=0\), \(T=1\) and the reservoir model gives \(G=e^2/h\), not infinite conductance. Its two-terminal resistance is \(h/e^2\). A hypothetical intrinsic voltage drop inside a ballistic sample is a different observable from the imposed reservoir chemical-potential difference. No bulk Ohmic resistivity has been inferred from a clean one-channel contact resistance.</p></details>
+
+<div class="problem" id="problem-4"><strong>Problem 33.4 — why a logarithmic rate is weaker than ratio asymptotics.</strong> Take \(t_0=1\), \(E=0\), and \(v_j=3\) on all \(N\) sites. Compute \(\lim_{N\to\infty}T_Ne^{2N\eta}\), where \(\eta&gt;0\) and \(\cosh\eta=3/2\), and compare with the logarithmic rate.</div>
+<details class="solution"><summary>Solution 33.4</summary><p>The single-site matrix \(M_0=\begin{pmatrix}3&amp;-1\\1&amp;0\end{pmatrix}\) obeys \(M_0^2-3M_0+I=0\) by multiplication. Induction using \(2\cosh\eta=3\) gives
+\(M_0^N=[\sinh(N\eta)/\sinh\eta]M_0-[\sinh((N-1)\eta)/\sinh\eta]I\): it holds for \(N=1,2\), and both sides obey the same second-order recurrence. At \(k=\pi/2\), the off-diagonal entry of \(S^{-1}M_0S\) has magnitude \(3/2\); the identity contributes no off-diagonal entry. Thus \(|Q_{21}|=(3/2)\sinh(N\eta)/\sinh\eta\). Flux gives
+\[
+T_N=\left[1+\frac9{4\sinh^2\eta}\sinh^2(N\eta)\right]^{-1},\qquad
+T_Ne^{2N\eta}\longrightarrow\frac{16\sinh^2\eta}{9}=\frac{20}{9}.
+\tag{33.49}\]
+Here \(\sinh^2\eta=9/4-1=5/4\). Nevertheless \(-\log T_N/(2N)\to\eta\). The limiting logarithmic rate fixes the exponent and leaves a nonunit prefactor. This deterministic barrier is not an example of random-disorder localization; it is an exact test of a commonly overstated asymptotic inference.</p></details>
+
+<div class="problem" id="problem-5"><strong>Problem 33.5 — an exact clean tree check.</strong> In a homogeneous cavity with \(b\) children, zero onsite potential and common hopping \(-t_0\), solve the formal equal-cavity equation at \(\operatorname{Im}z&gt;0\), and identify its interior real-energy boundary imaginary part. Why does it not settle the disordered transition?</div>
+<details class="solution"><summary>Solution 33.5</summary><p>For integer \(b\ge1\), equal cavity values obey \(g=1/(-z-bt_0^2g)\), hence \(bt_0^2g^2+zg+1=0\). Choose the root with \(g\sim-1/z\) at large \(z\) and positive imaginary part; these conditions select the actual resolvent branch obtained from the infinite bounded tree. For real \(|E|&lt;2t_0\sqrt b\), the selected root and its imaginary part are
+\[
+g(E+i0)=\frac{-E+i\sqrt{4bt_0^2-E^2}}{2bt_0^2},\qquad
+\operatorname{Im}g=\frac{\sqrt{4bt_0^2-E^2}}{2bt_0^2}.
+\tag{33.50}\]
+Bounded quadratic roots and the unique positive-imaginary root prove the interior limit as for the lead. At exterior real energies, continuation from infinity selects a real root. This calculation is for the clean deterministic cavity. In the random problem the law is not a point mass, so replacing \(\mathbb E[1/(v-z-t_0^2\sum g)]\) by the reciprocal of a mean denominator is unjustified. A nonzero regulator also gives positive imaginary part in every finite sample, which is not by itself a delocalization test. For \(b=0\) the isolated cavity is simply \(-1/z\), outside the quadratic division formula.</p><p>For the preceding clean-tree root, the other algebraic root has the opposite imaginary sign: their product is the positive real number \(1/(bt_0^2)\), and at an interior energy the two nonreal roots are conjugates. This is an additional direct algebraic branch check.</p></details>
+
+<div class="problem" id="problem-6"><strong>Problem 33.6 — scaling units and a critical slope.</strong> A postulated beta function in dimensionless \(g\) has \(\beta(g_c)=0\). Compare its derivative with the derivative of \(dg/d\log L\), and derive the conductivity exponent from a simple critical zero under the assumptions of (33.45).</div>
+
+<details class="solution"><summary>Solution 33.6</summary><p>Put \(B(g)=dg/d\log L=g\beta(g)\). Then \(B'(g_c)=\beta(g_c)+g_c\beta'(g_c)=g_c\beta'(g_c)=s_c\), equal to \(d\beta/d\log g\) at the zero. In contrast, \(\beta'(g_c)\) itself is \(s_c/g_c\), and \(dB/d\log g\) is \(g_cs_c\). Replacing \(g\) by \(cg\) leaves \(s_c\) invariant but shifts the critical coordinate. The quadratic-remainder calculation gives \(\xi\propto|\epsilon|^{-1/s_c}\). If metallic matching has finite nonzero dimensionless conductance at scale \(\xi\), \(G\propto\sigma\xi^{d-2}\) makes \(\sigma\propto\xi^{2-d}\propto|\epsilon|^{(d-2)/s_c}\). Thus \(\nu=1/s_c\), conductivity exponent \(\nu(d-2)\). This is a theorem about the stipulated flow and matching assumptions. It supplies neither the correct microscopic \(s_c\) nor a proof of one-parameter closure. The original convention \(g_{79}=g_h/\pi\) for the same \(G\) shifts coefficients and \(g_c\), not these logarithmic exponents.</p></details>
+
+<div class="problem" id="problem-7"><strong>Problem 33.7 — finite localization diagnostics can disagree.</strong> Give examples showing why finite pure-point spectrum, one large IPR, and a small average transmission are different observations. Quantify a rare-transparency effect.</div>
+
+<details class="solution"><summary>Solution 33.7</summary><p>Every finite clean chain has a pure-point orthonormal eigenbasis, yet its sine modes have IPR of order \(1/N\), and its perfectly matched transmission is one. A single deep deterministic impurity can create a concentrated finite eigenvector while other energies still transmit; the IPR of that vector cannot classify all energies. A long constant barrier, as in Problem 33.4, has exponentially small transmission at an energy outside its interior propagating band without random interference being necessary. Conversely, set a toy random transmission to one with probability \(p\), and to \(e^{-A}\) otherwise, \(0&lt;p&lt;1\). Then \(\mathbb ET=p+(1-p)e^{-A}\), whereas \(\exp(\mathbb E\log T)=e^{-(1-p)A}\). For fixed \(p\) and large \(A\), the first tends to \(p\) and the second to zero. This elementary model exhibits a broad-distribution obstruction to interchanging mean conductance and typical attenuation; it is not asserted to be an exact law of the random chain.</p><p>The concentrated-state example has a quantitative certificate. For \(H=\begin{pmatrix}-D&amp;-t_0\\-t_0&amp;0\end{pmatrix}\), \(D&gt;0\), its lower eigenvalue is \(E_-=(-D-\sqrt{D^2+4t_0^2})/2\le-D\). The second row gives \(|\psi_2/\psi_1|=t_0/|E_-|\le t_0/D\). If this ratio is \(r\), normalization gives IPR \((1+r^4)/(1+r^2)^2\to1\) as \(D/t_0\to\infty\). With matched leads there is only one nonzero onsite barrier, so (33.26) gives positive interior-band transmission at every finite \(D\). A concentrated eigenvector and nonzero transmission elsewhere can coexist.</p></details>
+
+<div class="problem" id="problem-8"><strong>Problem 33.8 — a bound, a limit and a sampling error.</strong> Use Theorem 33.4 at \(\lambda=8t_0\), \(s=1/2\) to give a numerical all-time mean-square-displacement upper bound. Explain why the much smaller selected-sample displacement in Figure 33.2 neither saturates nor tests sharpness of the theorem. Give a valid absolute sampling-error bound for Figure 33.4.</div>
+<details class="solution"><summary>Solution 33.8</summary><p>Here \(a_s=1/\sqrt2\), \(C=2.5\). Formula (33.20) gives
+\(\mathbb E\sup_\tau\sum_y|y-x|^2|U_{yx}|^2\le5a_s(1+a_s)/(1-a_s)^3\), approximately \(240.21\) lattice spacings squared. This expectation of an all-time supremum differs from one realization's value at time 45, and every preceding inequality can be loose. The figure is a finite box and finite set of times; the theorem controls the infinite system and all times by a proof independent of that figure.</p><p>For the fractional-moment experiment, \(M=\eta^{-s}=1/\sqrt{0.15}\), so \(M^2=20/3\). With \(n=1500\), a single-distance error exceeds \(\epsilon\) with probability at most \(1/(900\epsilon^2)\). For 31 displayed distances, the union bound is \(31/(900\epsilon^2)\), capped at one. Requiring this crude simultaneous bound to be at most 0.05 needs \(\epsilon\ge\sqrt{31/45}\approx0.8300\). This is an absolute bound, much larger than many plotted moments; a visually tiny estimated error bar must not be mistaken for a rigorous relative-error guarantee in the tails.</p></details>
+
+<h2 id="references">33.12 Notation, original sources and the boundary of the result</h2>
+<div class="table-scroll"><table><thead><tr><th>Symbol</th><th>Meaning and units</th></tr></thead><tbody>
+<tr><td>\(x,j,N,\ell_0\)</td><td>Integer site, site index, finite sample length in sites; physical spacing \(\ell_0\).</td></tr>
+<tr><td>\(t_0,\lambda,W,v_x\)</td><td>Positive hopping energy, positive disorder half-width, full width \(W=2\lambda\), iid uniform onsite energy.</td></tr>
+<tr><td>\(\tau,\tau_k\)</td><td>Physical time; transmitted complex amplitude at lead wave number \(k\).</td></tr>
+<tr><td>\(z=E+i\eta,G(z)\)</td><td>Energy with positive regulator; \((H-z)^{-1}\), with positive imaginary part. Entries have inverse-energy units.</td></tr>
+<tr><td>\(s,A_s,a_s,C,K\)</td><td>Fractional power \(0&lt;s&lt;1\); energy\(^{-s}\) prefactor; dimensionless contraction; dimensionless dynamical prefactor; energy norm bound \(K=\lambda+2t_0\).</td></tr>
+<tr><td>\(Q_{xy}(I),Q\)</td><td>Eigenfunction correlator; separately, a two-by-two flux transfer matrix in §33.6.</td></tr>
+<tr><td>\(T,R,G_{\rm two\ terminal}\)</td><td>Transmission and reflection probabilities; reservoir electrical conductance, distinct from the Green matrix.</td></tr>
+<tr><td>\(g_h,g_{79},\beta,s_c,\nu\)</td><td>Stated dimensionless conductance conventions; \(d\log g/d\log L\); critical slope with respect to \(\log g\); conditional length exponent \(1/s_c\).</td></tr>
+<tr><td>\(K_{\rm conn},b,g_{x\to p}\)</td><td>Historical path connectivity; children per vertex; cavity resolvent. Connectivity differs from the norm bound \(K\).</td></tr>
+<tr><td>\(n,a,X\) in §33.7</td><td>Poisson spatial intensity, positive Levy-law scale, first-order squared-denominator sum.</td></tr>
+</tbody></table></div>
+<p>The fractional-moment method belongs to the later mathematical development associated especially with Michael Aizenman and Stanislav Molchanov. Their 1993 paper treats broader random operators than our chain. We give the verified publication record for attribution, separating our complete local proof from technical assertions about original pages we have not acquired. Our strong all-time moment result is not presented as a proof of every infinite-volume spectral classification or mobility-edge assertion in that literature. [<a href="#ref-am93">5</a>]</p>
+<ol class="references">
+<li id="ref-a58"><strong>A58 / 1.</strong> P. W. Anderson, <cite>Absence of Diffusion in Certain Random Lattices</cite>, <cite>Physical Review</cite> <strong>109</strong> (1958), 1492–1505. Received 10 October 1957; issue 1 March 1958. <a href="https://doi.org/10.1103/PhysRev.109.1492">DOI</a>; <a href="https://www.lcf.institutoptique.fr/sites/default/files/2019-05/anderson_physrev58.pdf">Institut d'Optique scan</a>. All fourteen original pages actually inspected, including the final spectral qualifications. Printed constants and width conventions are discussed in §33.7. No original image is reproduced as an illustration.</li>
+<li id="ref-aalr79"><strong>AALR79 / 2.</strong> E. Abrahams, P. W. Anderson, D. C. Licciardello and T. V. Ramakrishnan, <cite>Scaling Theory of Localization: Absence of Quantum Diffusion in Two Dimensions</cite>, <cite>Physical Review Letters</cite> <strong>42</strong> (1979), 673–676. Received 7 December 1978; published 5 March 1979. <a href="https://doi.org/10.1103/PhysRevLett.42.673">DOI</a>; <a href="https://users.ictp.it/~mkiselev/Problems/Club/abra1.pdf">ICTP course scan</a>. All four original pages actually inspected. Equation-(3) normalization, later order-one prefactors, interpolation hypotheses and the mean-free-path caveat are retained. The next article on p. 676 is excluded.</li>
+<li id="ref-act73"><strong>ACT73 / 3.</strong> R. Abou-Chacra, P. W. Anderson and D. J. Thouless, <cite>A selfconsistent theory of localization</cite>, <cite>Journal of Physics C: Solid State Physics</cite> <strong>6</strong> (1973), 1734–1752. <a href="https://doi.org/10.1088/0022-3719/6/10/009">DOI</a>. Header in <a href="https://giamarchi.unige.ch/wp-content/php_code/notes/cuso/Altshuler/4th_lecture.pdf#page=56">B. L. Altshuler's lecture, PDF p. 56</a> actually inspected for author order, affiliations and receipt 12 January 1973. This header reproduction is not the complete paper. Full original technical pages remain unavailable through attempted routes. The tree proofs are our own construction, not a completed technical audit of that paper.</li>
+<li id="ref-act74"><strong>AT74 / 4.</strong> R. Abou-Chacra and D. J. Thouless, <cite>Self-consistent theory of localization. II. Localization near the band edges</cite>, <cite>Journal of Physics C: Solid State Physics</cite> <strong>7</strong> (1974), 65–75. <a href="https://doi.org/10.1088/0022-3719/7/1/015">DOI and publisher record</a>. Bibliographic continuation identified; full original not acquired or technically inspected. Its results are not imported as proved statements.</li>
+<li id="ref-am93"><strong>AM93 / 5.</strong> M. Aizenman and S. Molchanov, <cite>Localization at Large Disorder and at Extreme Energies: An Elementary Derivation</cite>, <cite>Communications in Mathematical Physics</cite> <strong>157</strong> (1993), 245–278. <a href="https://doi.org/10.1007/BF02099760">DOI</a>; <a href="https://projecteuclid.org/journals/communications-in-mathematical-physics/volume-157/issue-2/Localizationat-large-disorder-and-at-extreme-energies--an/cmp/1104253939.full">Project Euclid record</a>; <a href="https://www.researchgate.net/publication/227014761_Localization_at_Large_Disorder_and_at_Extreme_Energies_an_Elementary_Derivation">author-upload record</a>. Metadata and abstract checked; download responses were HTML or access-denied pages, not a saved PDF master. OCR availability is not claimed as original-image inspection. The broader original technical audit remains open; our selected proof is fully written independently.</li>
+</ol>
+<p>The established result is concrete: iid box disorder and bounded nearest-neighbor hopping on the infinite chain, with an explicit sufficient contraction, imply uniform-in-time propagation and moment bounds. The transmission bound adds clean leads; electrical conductance adds ideal incoherent reservoirs. The original reasoning and scaling construction address broader physical questions with their limits visible. General three-dimensional mobility edges, exact critical exponents, arbitrary disorder laws, interacting systems and universal two-dimensional claims have not been proved here.</p>
+<p>Extended source work remains assigned to this contribution's ledger: complete ACT73 and AT74 technical originals; AM93 controlling images and broader hypotheses; original Thouless, Wegner and other precursors cited by AALR79; source-specific corrections if located; and later symmetry-dependent theories and experiments if scope expands. A full Anderson life portrait and other scientific contributions are separate book obligations. Coauthorship and acknowledgments do not stand in for that biography or evidence of private motives.</p>
+<div class="footer">Prerequisites: <a href="ch13.html#operator">states and operators</a>, <a href="ch16.html">finite transition channels</a>, and <a href="ch29.html#bounded-perturbation">bounded operator perturbations</a>. Essential one-particle lattice estimates are derived locally. Independent mathematical and historical/source review remains required.</div>
+<script>
+const solutionStates=new Map();
+window.addEventListener('beforeprint',()=>{document.querySelectorAll('details.solution').forEach(d=>{solutionStates.set(d,d.open);d.open=true;});});
+window.addEventListener('afterprint',()=>{for(const[d,open]of solutionStates)d.open=open;solutionStates.clear();});
+</script>
+
+<!-- CHAPTER-NAV:bottom:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, end"><a rel="prev" href="ch32.html">Previous · Chapter 32: The Anderson impurity, the Kondo problem and scaling</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-next" rel="next" href="ch34.html">Next · Chapter 34: Edwards–Anderson spin glasses</a></nav>
+<!-- CHAPTER-NAV:bottom:END -->
+</main></body></html>

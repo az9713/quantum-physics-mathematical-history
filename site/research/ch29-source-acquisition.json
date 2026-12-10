@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-09",
+  "route": "public Internet Archive full-volume files;shared44master supplied byC17;45downloaded directly after publicmetadata",
+  "failures_before_success": [
+    "SpringerPDFreturnedHTML",
+    "ADS403/502",
+    "mistypedrelcariohost404;correctrelicarioJWPDFsucceeded"
+  ],
+  "files": [
+    {
+      "path": "book/sources/primary/ch29_jw1928.pdf",
+      "bytes": 6625102,
+      "sha256": "82bbe1618d015d61fba3d18d0ded9ad094765a46abd0ab9e67e749751db99011"
+    },
+    {
+      "path": "book/sources/primary/ch29_jordan1927.pdf",
+      "bytes": 339857,
+      "sha256": "6178f762b5a9d7016a90f38211473d28979628c3f8180d331719900ad7b03786"
+    },
+    {
+      "path": "book/sources/primary/ch29_jklein1927.pdf",
+      "bytes": 701753,
+      "sha256": "225417494c4a76a2e4cec9058cadb66f5500868fa13225fa2367dccf5dca22c5"
+    },
+    {
+      "path": "book/sources/primary/ch29_jordan1927waves.pdf",
+      "bytes": 480561,
+      "sha256": "625e908fd65057bffb3f1f6c240c0406cca0211f4afcd938cc4b6bd43b57be8e"
+    },
+    {
+      "path": "book/sources/primary/ch29_zphys45_volume.pdf",
+      "bytes": 46873513,
+      "sha256": "da13e3b0c2aac28389b3660e28b3e8d89712a0cdf02d98d93c86d35935e57f53"
+    }
+  ],
+  "repair_source_inspection": {
+    "reviewer": "root/review_ch26_math; findings routed by root",
+    "zoom_images_actually_viewed": [
+      "ch29-review-eq101.png",
+      "ch29-review-eq97.png",
+      "ch29-review-eq104.png",
+      "ch29-review-eq47.png"
+    ],
+    "additional_source_images_viewed_this_pass": [
+      "ch29-jw-spread6.png",
+      "ch29-jw-spread7.png",
+      "ch29-jw-spread8.png",
+      "ch29-jordan1927-pdf5.png",
+      "ch29-jordan1927-pdf6.png",
+      "ch29-jordan1927-pdf7.png"
+    ],
+    "prior_reading_correction": "Earlier author claim that original101 printed a difference was false; high-resolution view confirms one exponential. All author claims and ledgers corrected; independent acceptance still pending."
+  },
+  "primary_issue_closure": {
+    "J1927": "volume44 original contentsV, masterPDF13: issues6–7 closed16August1927; received7July; modernJune metadata conflicts; closure not public availability",
+    "JK1927": "volume45 original contentsVII, masterPDF15: issues11–12 closed18November1927; received4October; closure not public availability",
+    "Jwaves1927": "volume45 original contentsVII, masterPDF15: issues11–12 closed18November1927; received11October; closure not public availability"
+  },
+  "issue_contents_images_actually_viewed": [
+    "book/reviews/history-review29-44-contents-13.png",
+    "book/reviews/history-review29-45-contents-15.png"
+  ]
+}

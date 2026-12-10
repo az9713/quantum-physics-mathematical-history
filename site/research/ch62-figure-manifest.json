@@ -1,0 +1,25 @@
+{
+  "figure": "ch62-asymptotic-freedom.svg",
+  "svg_sha256": "0fa091c91ee82aef1e9bbad54fe9a58557c2bcb18fe5677c1485991865b553ba",
+  "mobile_figure": "ch62-asymptotic-freedom-mobile.svg",
+  "mobile_svg_sha256": "c2a589b7bdca04d01955817bcaa2e777e9d7d0d4dee4035f4238717d284105ce",
+  "units": {
+    "n_f": "dimensionless integer count",
+    "beta0": "dimensionless",
+    "Q_over_mu0": "dimensionless",
+    "alpha_s": "dimensionless"
+  },
+  "assumptions": "SU(3), no scalars, massless fixed n_f for beta0; right panel uses fixed n_f=5 and illustrative alpha_s(10 GeV)=0.18 without threshold matching",
+  "running_parameters": {
+    "N_c": 3,
+    "n_f": 5,
+    "beta0_exact": "23/3",
+    "mu0_GeV": "10",
+    "alpha0": "0.18",
+    "precision_decimal_digits": 40
+  },
+  "environment": {
+    "python": "3.13.5",
+    "arithmetic": "Fraction exact for coefficient; Decimal 40-digit for listed running values; binary64 for SVG coordinates"
+  }
+}

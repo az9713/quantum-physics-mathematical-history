@@ -1,0 +1,11 @@
+{
+  "input_note_sha256": "5885559411A4D2419F542F6833047AFDB801C2371728DB26CABB7B1E7254F6C8",
+  "verdict": "PASS selected independent identities; not full source/complete-theory certification",
+  "crossed_1212_CA": "(4*d*m - d*s - 2*t)/(2*d - 2)",
+  "crossed_1212_CB": "(4*d*m**2 - 4*d*m*s + d*s**2 + 12*m**2 - 4*m*s - 8*m*t + 2*s*t)/(4*d - 4)",
+  "threshold_bubble_T0_in_1_over_16pi2": "49*x**2",
+  "threshold_bubble_T2_in_1_over_16pi2": "4*x**2",
+  "threshold_log_T0": "-63*L*x**2/2",
+  "threshold_log_T2": "-3*L*x**2",
+  "barred_thresholds_match_Knecht_Nehme_Eq17": true
+}

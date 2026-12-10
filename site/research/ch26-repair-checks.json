@@ -1,0 +1,84 @@
+{
+  "dipole_counterexample": [
+    {
+      "R": 1.5,
+      "absolute_electronic_moment": 1.0128558556767442,
+      "signed_reduced_element": 0.0
+    },
+    {
+      "R": 2.0,
+      "absolute_electronic_moment": 1.8006326323142121,
+      "signed_reduced_element": 0.0
+    },
+    {
+      "R": 4.0,
+      "absolute_electronic_moment": 7.2025305292568484,
+      "signed_reduced_element": 0.0
+    },
+    {
+      "R": 10.0,
+      "absolute_electronic_moment": 45.015815807855304,
+      "signed_reduced_element": 0.0
+    }
+  ],
+  "absolute_integral_truncations": [
+    {
+      "upper_R": 2,
+      "integral": 0.4501581580785531,
+      "operator_squared_norm_truncated": 0.7777777777777778
+    },
+    {
+      "upper_R": 10,
+      "integral": 4.051423422706978,
+      "operator_squared_norm_truncated": 111.0
+    },
+    {
+      "upper_R": 100,
+      "integral": 44.56565764977675,
+      "operator_squared_norm_truncated": 111111.0
+    }
+  ],
+  "signed_displacement_max_error": 3.3306690738754696e-16,
+  "signed_displacement_count": 36,
+  "degenerate_zero_block": [
+    {
+      "kappa": 0.1,
+      "scaled_energy": -0.0008995953640904479,
+      "predicted_second_coefficient": -0.09,
+      "coefficient_error": 4.0463590955219786e-05
+    },
+    {
+      "kappa": 0.05,
+      "scaled_energy": -0.00022497469319371466,
+      "predicted_second_coefficient": -0.09,
+      "coefficient_error": 1.0122722514147031e-05
+    },
+    {
+      "kappa": 0.025,
+      "scaled_energy": -5.6248418057731805e-05,
+      "predicted_second_coefficient": -0.09,
+      "coefficient_error": 2.5311076291278933e-06
+    }
+  ],
+  "selected_third_eigenblock": [
+    {
+      "fourth_coefficient": 0.4873423781544448,
+      "zeroth_residual": 0.0,
+      "first_residual": 0.0,
+      "second_residual": 1.2509268882771003e-16,
+      "free_kernel_component_norm": 1.0
+    },
+    {
+      "fourth_coefficient": 1.1814076218455551,
+      "zeroth_residual": 0.0,
+      "first_residual": 0.0,
+      "second_residual": 1.2498739826353643e-16,
+      "free_kernel_component_norm": 1.0
+    }
+  ],
+  "matrix_holonomy": {
+    "transport_equation_max_residual": 7.646648488821522e-16,
+    "matrix_entry_change_norm": 0.8390478198920228,
+    "trace_change": 3.3766115072321297e-16
+  }
+}

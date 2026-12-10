@@ -1,0 +1,32 @@
+{
+  "equations": "64.6 and 64.10",
+  "beta_range": [
+    0.05,
+    8,
+    400
+  ],
+  "R_range": [
+    0,
+    3,
+    401
+  ],
+  "sigma": 1.0,
+  "pair_energy": 2.0,
+  "mixing": 0.15,
+  "crossing_gap": 0.30001041648582816,
+  "models": "dimensionless illustrative; not measured QCD data",
+  "python": "3.13.5",
+  "numpy": "2.2.6",
+  "scipy": "1.16.0",
+  "matplotlib": "3.9.3",
+  "files": [
+    {
+      "file": "ch64-controlled-models.svg",
+      "sha256": "efb03f7259e5fcd1e4dd6ff53296e7cd2173a33c90efe7e0867c4310c76c4a7b"
+    },
+    {
+      "file": "ch64-controlled-models.png",
+      "sha256": "9f0465f5a4a33dd53e407486dcb764f8fac746533607e6cf4bb7cd71094b74bf"
+    }
+  ]
+}

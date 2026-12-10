@@ -1,0 +1,10 @@
+{
+  "units": "hbar=c=1 except source cgs and explicit restoration; widths/hbar are rates",
+  "masses": "m>0 electron,mu>=0neutral,Mi>Mf+m+mu for continuum; E includesrest",
+  "weak": "RealG energy^-2,lambda realdimensionless,rho integrable; original weakg distinct from Coulombg",
+  "coulomb": "g=Zalpha,0<|g|<sqrt3/2; eta=gE/p, zetagm/p, gamma=sqrt(1-g²) for±1; originaleta=p/m",
+  "radial": "Psi=(G Omega,iF Omega-)/r; radialdr, continuumdp; fullfactor4 vs explicitlyrestricted scomponentfactor2(1+gamma)",
+  "limits": "PeriodicboxL infinity atfixedUV/time then t infinity second-order coefficient; radialwallL infinity oncompactp>0; no uniformthresholdor exactUVtheorem",
+  "Q": "Q projection onto pair sector in finite-time theorem; Q=E0-m kineticrelease in worked asymptotics, context explicit",
+  "sources": "delta originalFermi antisymmetricmatrix distinct from gamma5; sourceh=2pi hbar"
+}

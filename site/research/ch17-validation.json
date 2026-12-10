@@ -1,0 +1,84 @@
+{
+  "status": "Author execution evidence; independent review state recorded separately in ch17-freeze.json",
+  "sha256": "4004debaac5ab4d32223952495082d0afc290cfd11f748c2f8309a498381ad42",
+  "math_segments": 804,
+  "equation_tags": 38,
+  "local_links": 109,
+  "unique_ids": 61,
+  "viewports": [
+    {
+      "width": 1440,
+      "math": 804,
+      "errors": 0,
+      "overflow": false,
+      "images": true,
+      "caption": "\"Fig. 17.\" counter(fig) \". \""
+    },
+    {
+      "width": 390,
+      "math": 804,
+      "errors": 0,
+      "overflow": false,
+      "images": true,
+      "caption": "\"Fig. 17.\" counter(fig) \". \""
+    }
+  ],
+  "svg": [
+    {
+      "viewBox": [
+        0,
+        0,
+        576,
+        259.20001220703125
+      ],
+      "content": [
+        0,
+        0,
+        576,
+        259.20001220703125
+      ],
+      "clipped": false,
+      "file": "ch17-interference.svg"
+    },
+    {
+      "viewBox": [
+        0,
+        0,
+        576,
+        259.20001220703125
+      ],
+      "content": [
+        0,
+        0,
+        576,
+        259.20001220703125
+      ],
+      "clipped": false,
+      "file": "ch17-ordered.svg"
+    }
+  ],
+  "print_math_overflow": 0,
+  "print": {
+    "open_during": 6,
+    "before": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "after": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "original_state_restored": true
+  },
+  "page_errors": [],
+  "failed_requests": [],
+  "browser": "159.0.8154.58"
+}

@@ -1,0 +1,48 @@
+{
+  "chapter": "C41",
+  "manuscript_sha256": "58eb3a03d66145c884e7e81961aadbe8e60e9a341aae7f2aa0cd5d089ab9c2e3",
+  "status": "author freeze; independent mathematics and history reviews pending",
+  "created_utc": "2026-12-09T13:52:02.560102+00:00",
+  "items": [
+    {
+      "chapter_anchor": "legendre-theorem",
+      "original": "Dirac1950pp130–132 eqs2–11",
+      "relationship": "original weakvariational energy/primaryequations; chapter supplies modern constant-rank/fiber localtheorem with explicitSchurcomplement andEL equivalence"
+    },
+    {
+      "chapter_anchor": "algorithm-theorem",
+      "original": "Dirac1950pp135–138 eqs22–33; Lecture1pp12–17 eqs1.20–1.35",
+      "relationship": "consistency alternatives/multipliers; chapter states regularity/progressassumptions and proves terminated tangency sufficiency"
+    },
+    {
+      "chapter_anchor": "gauge-chain",
+      "original": "Dirac1950p136eq26 andp141eq43; Lecture1p18eq1.36",
+      "relationship": "firstclassdefinition andclosure; chapter derives localsplit and trajectory/action generator test separately"
+    },
+    {
+      "chapter_anchor": "dirac-theorem",
+      "original": "Dirac1950pp138–139eqs34–38 andpp147–148eqs57–61",
+      "relationship": "originalnewbracket/Casimir/Jacobi appendix; chapter geometricpullback plusinverseclosed-form proof is modern reconstruction, not literal transcription"
+    },
+    {
+      "chapter_anchor": "clock",
+      "original": "Dirac1950pp134–135eqs18–21 homogeneous velocities",
+      "relationship": "modern workedmassiveparticle/negativeaction/movingclock example; no attribution of exactmodern formulas tooriginal"
+    },
+    {
+      "chapter_anchor": "maxwell",
+      "original": "Dirac1951pp20–23eqs85–100",
+      "relationship": "originalelectromagneticfirstclassconstraints/gaugeextension; chapter finiteperiodicmodel andfullactiongenerator/zero mode/domainproof are separatelyconstructed"
+    },
+    {
+      "chapter_anchor": "sphere-quantum",
+      "original": "Dirac1950pp145–146quantizationdiscussion",
+      "relationship": "originalexplicitorderingcaution; spheregeometricmomentum/rotordomain is modernworkedmodel, notcurvedspacelikehypersurfacelecture"
+    },
+    {
+      "chapter_anchor": "physical-states",
+      "original": "Dirac1951p23eq100",
+      "relationship": "originalformalwaveconstraints; chapter proves finite noncompactgaugekinematicalkernelzero and constructsphysicalinnerproduct; doesnotupgradeoriginalinfinitefieldstatement"
+    }
+  ]
+}

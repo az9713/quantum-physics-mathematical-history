@@ -1,0 +1,78 @@
+{
+  "html_sha256": "3342c4f4be290196fdb50f8b387b617b406fcbc59feb2d87499853e8f2cd2f7d",
+  "data_sha256": "9b37d1acb4978d9021945357c261538549e2228b65ee869f1689e96461327c98",
+  "checks": {
+    "embedded_data_unchanged": true,
+    "unique_html_ids": true,
+    "default_31_people_10_records_6_bundled_links": true,
+    "default_person_mode_einstein": true,
+    "all_31_core_people_in_exactly_one_column": true,
+    "filters_start_collapsed": true,
+    "detail_panel_below_map": true,
+    "selecting_name_changes_focus_and_preserves_positions": true,
+    "keyboard_bundle_opens_record_choices": true,
+    "individual_record_preserves_claim_and_evidence": true,
+    "individual_record_direction_qualified": true,
+    "all_quantum_records_available": true,
+    "bridges_only_cross_columns": true,
+    "type_filter_changes_records": true,
+    "full_context_all_41_people_79_records": true,
+    "json_export_unchanged": true,
+    "csv_has_all_79_source_records": true,
+    "svg_export_contains_41_people_and_all_source_evidence": true,
+    "period_filter_matches_record_dates": true,
+    "search_reduces_roster": true,
+    "empty_state_is_explicit": true,
+    "carl_anderson_identity": true,
+    "philip_anderson_identity": true,
+    "thematic_thread_available": true,
+    "clear_selection_leaves_quiet_map": true,
+    "tab_keyboard_navigation": true,
+    "table_available": true,
+    "print_contains_sources_and_relationships": true,
+    "mobile_document_fits_with_scrollable_map": true,
+    "mobile_scientist_selection_reveals_correct_column": true,
+    "hide_unrelated_names_works": true,
+    "no_page_errors": true,
+    "desktop_labels_inside_canvas": true,
+    "desktop_no_label_overlaps": true,
+    "desktop_document_fits": true,
+    "mobile_labels_inside_canvas": true,
+    "mobile_no_label_overlaps": true,
+    "mobile_document_fits": true,
+    "context_labels_inside_canvas": true,
+    "context_no_label_overlaps": true
+  },
+  "viewports": [
+    {
+      "name": "desktop",
+      "audit": {
+        "width": 1440,
+        "doc": 1440,
+        "inside": true,
+        "overlaps": [],
+        "minimumFont": 20.9998779296875
+      }
+    },
+    {
+      "name": "mobile",
+      "audit": {
+        "width": 390,
+        "doc": 390,
+        "inside": true,
+        "overlaps": [],
+        "minimumFont": 18
+      }
+    }
+  ],
+  "full_context_label_audit": {
+    "width": 1440,
+    "doc": 1440,
+    "inside": true,
+    "overlaps": [],
+    "minimumFont": 21
+  },
+  "print_pages": 10,
+  "page_errors": [],
+  "status": "PASS"
+}

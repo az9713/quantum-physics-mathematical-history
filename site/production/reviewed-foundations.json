@@ -1,0 +1,86 @@
+{
+  "scope": "Bounded reviewed checkpoints; live successors pending review are explicitly distinguished",
+  "foundations": [
+    {
+      "id": "B02",
+      "title": "Counting, entropy and controlled limits",
+      "path": "bridges/b02.html",
+      "html_sha256": "1ff48c6e432065295d53de2fe68b90b75329f1041922f15e404070a16a93b6f8",
+      "review_reports": [
+        "reviews/b02-terra-mathematics.md",
+        "reviews/b02-mathematics.md"
+      ],
+      "scope": "finite counting/entropy/concentration; interacting and continuum limits excluded"
+    },
+    {
+      "id": "B03",
+      "title": "Self-adjoint operators and Stone evolution",
+      "path": "bridges/b03.html",
+      "html_sha256": "615b4645db2335c34010278aa14d3a6d17c1694e820bafa531d24267daa9ad38",
+      "review_reports": [
+        "reviews/b03-mathematics.md"
+      ],
+      "scope": "selected unbounded spectral and Stone/domain results; bounded unitary spectral theorem is explicit baseline"
+    },
+    {
+      "id": "B04",
+      "title": "Fourier analysis and free propagation",
+      "path": "bridges/b04.html",
+      "html_sha256": "7f5f1981e4d60bd519856483a06446f219ca8c2da7c46266013aa53e5d107ade",
+      "review_reports": [
+        "reviews/b04-mathematics-terra.md",
+        "reviews/b04-mathematics.md"
+      ],
+      "scope": "Schwartz/L2/distribution and free-model proofs; general scattering and distribution products excluded"
+    },
+    {
+      "id": "B06",
+      "title": "Composite states and positive maps",
+      "path": "bridges/b06.html",
+      "html_sha256": "fbd44d5782ca798b6ddcdd6a6ee6d92f404b91f5a0b81abd7873c156a84a7417",
+      "review_reports": [
+        "reviews/b06-terra-mathematics.md",
+        "reviews/b06-luna-proof-sources.md"
+      ],
+      "scope": "finite-dimensional core and separable trace-class marginal only"
+    },
+    {
+      "id": "B11",
+      "title": "CPT and spin–statistics",
+      "path": "bridges/b11.html",
+      "html_sha256": "e33c756cc9c15afb10380765ebc112db5dad315385b91740a1e83b2891d756ab",
+      "review_reports": [
+        "reviews/b11-mathematics.md"
+      ],
+      "scope": "stated finite-multiplet functional and field-first spectral-support results under explicit domain, covariance and regularity hypotheses"
+    },
+    {
+      "id": "B12",
+      "title": "Regulators and subtraction",
+      "path": "bridges/b12.html",
+      "html_sha256": "146601d12d082f1e34a61c3a5cc7783238dc7329afcf661827d6d43ceeadc318",
+      "review_reports": [
+        "reviews/b12-forest-reader-luna.md"
+      ],
+      "scope": "massive scalar fixed-order forest convergence under the stated complete-boundary inside-first convention; general QAP, gauge extension and identification with other historical subtraction prescriptions remain open",
+      "proof_volume": {
+        "path": "bridges/b12-forest-proof.html",
+        "html_sha256": "cdeca89533685a833c6390754c8a4e9cd6f00c1af2a1e2c67b09e5ea1ff3acb6",
+        "review_reports": [
+          "reviews/b12-forest-reader-luna.md",
+          "reviews/b12-forest-typeset-luna.md"
+        ],
+        "status": "bounded full stated scalar proof and exact typeset transcription/reader PASS; historical prescription equivalence and general QAP/gauge extension excluded"
+      },
+      "worked_example": {
+        "path": "bridges/b12-double-bubble.html",
+        "html_sha256": "4df78c64c48a399cf7c52e8948e66ca9615c779972d6ecb23e8ce288f59f6df4",
+        "review_reports": [
+          "reviews/b12-double-bubble-terra-review.md",
+          "reviews/b12-double-bubble-luna.md"
+        ],
+        "status": "two-model bounded proof/source PASS with final mobile keyboard/print and status-only successor transfer"
+      }
+    }
+  ]
+}

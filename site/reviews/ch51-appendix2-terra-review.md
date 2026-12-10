@@ -1,0 +1,9 @@
+# Chapter 51 Appendix II: independent bounded review
+
+Reviewed HTML SHA-256: `1eae23f8170564e5307b12dbec66ddcc41d0ec6f14f05522cfd6f4272d88b38a`. Verdict: PASS for the specified charged-scalar Appendix II identity and the checked presentation, subject to the explicit assumptions below. This is not a whole-chapter or full-source-corpus verdict.
+
+I independently checked the oscillator equation and retarded Fourier sign, the pole-projected proper-vertex factorization and normalization, the two positive bare/physical overlaps, and the equal-energy commutator leading to (51.16)–(51.20). I personally inspected original Lee 1954 printed pp. 1333–1334, including Appendix II A10–A16 and A19–A24. The proof requires the stated positive Hilbert norm, nonzero coupling and residue, isolated degenerate nucleon poles, asymptotic oscillator and stable neutron-sector threshold, phase conventions, and the indicated retarded/connected projection; it does not establish removal of the cutoff or existence of the interacting model.
+
+On the exact successor, independent browser checks at 1440 and 390 CSS pixels reported 357 rendered math containers, no math or page errors, broken images or document overflow; the local link/ID check found 11 IDs with no duplicates or broken links. A4 printing at 12/10 mm margins produced 15 pages; I visually inspected pages 10–11, including the new derivation, with white margins and visible equation tags. A second print check reported all three solutions. Its mixed-details state list was empty, so it does not independently establish restoration of mixed disclosure states; the author reports a separate mixed-state check.
+
+Disclosure clarification: source inspection confirms this exact chapter contains no `<details>` widgets. The check's empty state list is therefore expected, and mixed disclosure-state restoration is not applicable. All three solution passages were included in the actual PDF.

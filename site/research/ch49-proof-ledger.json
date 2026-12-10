@@ -1,0 +1,116 @@
+{
+  "chapter": "C49",
+  "status": "author derivations written; independent mathematics review pending",
+  "claims": [
+    {
+      "id": "proof-49.1",
+      "statement": "Under the unitary representation of spatial inversion and the rotation representation, angular momentum generators are invariant under parity; momentum reverses; J dot p is parity odd.",
+      "category": "exact conditional theorem",
+      "hypotheses": [
+        "Parity acts on position and momentum by spatial inversion.",
+        "Parity commutes with the proper-rotation representation.",
+        "Common invariant domain for the generators used in differentiation."
+      ],
+      "derivation": "Orbital L is invariant because both X and p change sign. Intrinsic J is invariant by differentiating P U(R) P^-1=U(R). Dotting invariant J with reversed p gives a minus sign.",
+      "independent_review": "pending"
+    },
+    {
+      "id": "proof-49.2",
+      "statement": "The Dirac vector current transforms as a polar four-vector and the axial current as a pseudovector under psi'(t,x)=eta_P gamma^0 psi(t,-x), with metric (+---).",
+      "category": "exact representation identity",
+      "hypotheses": [
+        "Clifford algebra {gamma^mu,gamma^nu}=2g^{mu nu}I.",
+        "|eta_P|=1.",
+        "gamma^5=i gamma^0 gamma^1 gamma^2 gamma^3."
+      ],
+      "derivation": "Conjugate the field transformation, insert gamma^0 Gamma gamma^0 in each bilinear, and use gamma^0 gamma^i gamma^0=-gamma^i and gamma^0 gamma^5 gamma^0=-gamma^5.",
+      "independent_review": "pending"
+    },
+    {
+      "id": "proof-49.3",
+      "statement": "For a parity-invariant transition model with parity-invariant parent density and parity-even inclusive measurement, even- and odd-parity amplitude interference vanishes.",
+      "category": "exact conditional theorem",
+      "hypotheses": [
+        "P rho P^-1=rho.",
+        "P F P^-1=F.",
+        "P M_plus P^-1=M_plus.",
+        "P M_minus P^-1=-M_minus.",
+        "The final-state sum/measurement is parity symmetric."
+      ],
+      "derivation": "Expand Tr(rho M^dagger F M); the cross trace changes sign under conjugating the full trace by P, so it equals its own negative and vanishes.",
+      "independent_review": "pending"
+    },
+    {
+      "id": "proof-49.4",
+      "statement": "In the truncated angular model dGamma/dOmega=Gamma/(4pi)(1+A P dot p_hat), an axial prepared polarization and polar electron momentum make the linear coefficient parity sensitive; full-acceptance hemispheres yield alpha=2(NF-NB)/(NF+NB).",
+      "category": "exact integral identity within declared angular model",
+      "hypotheses": [
+        "Rotationally covariant leading monopole plus dipole angular model.",
+        "The parent is at rest in the frame where the polar axis is defined.",
+        "Full uniform azimuth and polar acceptance for the hemisphere formula.",
+        "alpha=A|P| and |alpha|<=1 for nonnegative density."
+      ],
+      "derivation": "Integrate sin(theta) and cos(theta)sin(theta) over each hemisphere; sum and subtract the resulting counts.",
+      "independent_review": "pending"
+    },
+    {
+      "id": "proof-49.5",
+      "statement": "For four Poisson mean counts mu_sd=E_s D_d N0(1+s d q), the double ratio cancels factorizable exposure and arm efficiencies and returns q=(r-1)/(r+1).",
+      "category": "exact conditional algebraic result",
+      "hypotheses": [
+        "Positive means and |q|<1.",
+        "The nuisance factors factorize as E_s D_d N0.",
+        "No unmodeled orientation-by-arm efficiency interaction.",
+        "The relation is stated for means; a finite-count estimator has sampling fluctuations."
+      ],
+      "derivation": "Multiply the two same-sign and two opposite-sign means, cancel common factors, take the positive root, and solve the fractional-linear equation.",
+      "independent_review": "pending"
+    },
+    {
+      "id": "proof-49.6",
+      "statement": "The delta-method approximate variance for the double-ratio estimator is equation (49.11).",
+      "category": "large-sample approximation",
+      "hypotheses": [
+        "Four independent Poisson counts with sufficiently large means.",
+        "Smooth estimator away from zero counts.",
+        "Nuisance parameters treated as fixed for this simplified formula."
+      ],
+      "derivation": "Apply Var(log N) approximately 1/mu, propagate through one-half signed log-count sum, and use dq/dlog r=(1-q^2)/2.",
+      "independent_review": "pending"
+    },
+    {
+      "id": "proof-49.7",
+      "statement": "For a spin-zero parent and spin-zero pseudoscalar pions, a two-pion J=0 state has parity + while a three-pion J=0 rotational scalar has parity -.",
+      "category": "exact angular-momentum/parity selection rule under assumptions",
+      "hypotheses": [
+        "Each pion has intrinsic parity -1.",
+        "The final state is a total-J=0 orbital partial wave.",
+        "The parent has spin zero and a definite parity.",
+        "The decay conserves parity for the inference that one eigenstate cannot access both final parities."
+      ],
+      "derivation": "Two-body J=0 forces L=0. For three-body Jacobi orbital labels l,L, coupling to total J=0 requires l=L, making the orbital parity factor (-1)^(l+L)=+1; multiply by the intrinsic parity products.",
+      "independent_review": "pending"
+    },
+    {
+      "id": "proof-49.8",
+      "statement": "The massless two-component equation H=+sigma·p selects a one-dimensional positive-energy helicity +1 projector; reversing the Hamiltonian sign selects helicity −1. Under parity helicity changes sign.",
+      "category": "exact conditional model result",
+      "hypotheses": [
+        "Two-component Pauli algebra with sigma_i sigma_j=delta_ij I+i epsilon_ijk sigma_k.",
+        "Nonzero momentum and the massless dispersion E=|p|.",
+        "Helicity h is normalized as 2 S·p-hat with S=sigma/2.",
+        "Parity acts on spin as axial and momentum as polar."
+      ],
+      "derivation": "The chapter expands Q²=I, verifies Pi± are complementary rank-one projectors, substitutes the positive-energy plane wave, and evaluates h; the parity sign follows from S→S and p-hat→−p-hat.",
+      "independent_review": "pending"
+    }
+  ],
+  "known_boundaries": [
+    "No claim that weak parity conservation is false is derived from symmetry alone.",
+    "The linear beta angular law is a selected/truncated response model, not the complete beta-decay Hamiltonian.",
+    "No Wu experiment apparatus or measurement value has yet been reconstructed here.",
+    "No detailed Dalitz/Fabri argument is attributed without direct source-page inspection.",
+    "A parity-even measurement can constrain parity-even parameter combinations even when it cannot determine the parity-odd interference term.",
+    "The 1957 Lee–Yang two-component paper was available in this pass only through APS metadata and a web-indexed text layer; its original page images were not visually inspected. The 1957 sign conventions and citations therefore remain a source-review item."
+  ]
+}

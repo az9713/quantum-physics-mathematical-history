@@ -1,0 +1,132 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.2.6",
+    "matplotlib": "3.9.3",
+    "precision": "IEEE754binary64"
+  },
+  "constants": {
+    "e_C_exact": 1.602176634e-19,
+    "epsilon0_F_m": 8.8541878188e-12,
+    "epsilon0_source": "https://physics.nist.gov/cuu/Constants/Table/allascii.txt",
+    "e2_over_4piepsilon0_MeV_fm": 1.4399645468667817
+  },
+  "decay": {
+    "parent_half_days": 4,
+    "daughter_half_days": 1,
+    "branch": 0.8,
+    "lambda_parent_perday": 0.17328679513998632,
+    "lambda_daughter_perday": 0.6931471805599453,
+    "daughter_peak_days": 2.666666666666667,
+    "daughter_peak_N_over_N0": 0.12599210498948732,
+    "rows": [
+      {
+        "day": 0,
+        "parent": 1.0,
+        "daughter": 0.0
+      },
+      {
+        "day": 1,
+        "parent": 0.8408964152537145,
+        "daughter": 0.09090571073432387
+      },
+      {
+        "day": 4,
+        "parent": 0.5,
+        "daughter": 0.11666666666666667
+      },
+      {
+        "day": 8,
+        "parent": 0.25,
+        "daughter": 0.065625
+      },
+      {
+        "day": 16,
+        "parent": 0.0625,
+        "daughter": 0.01666259765625
+      }
+    ]
+  },
+  "orbit": {
+    "a": 1.0,
+    "b": 2.0,
+    "eccentricity": 2.23606797749979,
+    "theta_degrees": 53.13010235415598,
+    "rmin_over_a": 3.23606797749979,
+    "samplepoints": 1001,
+    "max_orbit_residual": 1.1102230246251565e-16
+  },
+  "historical_tableI": {
+    "source": "GeigerMarsden1913p609TableI",
+    "angles_degrees": [
+      150.0,
+      135.0,
+      120.0,
+      105.0,
+      75.0,
+      60.0
+    ],
+    "withfoil_permin": [
+      4.95,
+      8.3,
+      10.3,
+      10.6,
+      28.6,
+      69.2
+    ],
+    "withoutfoil_permin": [
+      0.2,
+      2.6,
+      3.8,
+      0.6,
+      0.0,
+      0.3
+    ],
+    "decay_factor": 0.683,
+    "corrected_rates_permin": [
+      6.954612005856515,
+      8.34553440702782,
+      9.51683748169839,
+      14.641288433382137,
+      41.874084919472914,
+      100.87847730600294
+    ],
+    "reduced_rates_permin": [
+      6.054078087830223,
+      6.080167388552945,
+      5.3532210834553435,
+      5.800239342287051,
+      5.750873845541121,
+      6.304904831625181
+    ],
+    "range_reduced": [
+      5.3532210834553435,
+      6.304904831625181
+    ],
+    "uncertainty": "Observation durations perrow nottranscribed; no reconstructed errorbars or significance"
+  },
+  "modern_scattering_example": {
+    "z": 2,
+    "Z": 79,
+    "E_CM_MeV": 5.0,
+    "infinite_target_mass_model": true,
+    "kappa_MeV_fm": 227.5143984049515,
+    "r_headon_fm": 45.5028796809903,
+    "differential45_fm2_sr": 6033.914324160345,
+    "differential90_fm2_sr": 517.6280148156698,
+    "integrated_above90_fm2": 1626.1763686371771,
+    "incident": 10000000000.0,
+    "areal_m-2": 1e+22,
+    "solidangle_sr": 0.01,
+    "efficiency": 0.85,
+    "expected_detected_count": 5128.827175536293,
+    "ideal_poisson_relative_Z_error": 0.006981696597515134
+  },
+  "thin_gold_kinematics": {
+    "mass_ratio_model": 0.02030456852791878,
+    "Ecm_over_Elab": 0.9800995024875622
+  },
+  "checks": {
+    "binomial_recovery_at_onehalflife": 0.5
+  }
+}

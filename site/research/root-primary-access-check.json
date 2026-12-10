@@ -1,0 +1,25 @@
+[
+  {
+    "source": "pv1949",
+    "url": "https://journals.aps.org/rmp/pdf/10.1103/RevModPhys.21.434",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "source": "proca1936-metadata",
+    "url": "https://api.crossref.org/works/10.1051/jphysrad:0193600708034700",
+    "status": 200,
+    "final_url": "https://api.crossref.org/works/10.1051/jphysrad:0193600708034700",
+    "content_type": "application/json",
+    "bytes": 1743,
+    "path": "research/root-source-proca1936-crossref.json",
+    "sha256": "c02fc1758e90c0a40cb49a6f0a7b0b0c3fc22353c8a42ef2cddba37328551f08",
+    "links": [
+      {
+        "URL": "http://jphysrad.journaldephysique.org/10.1051/jphysrad:0193600708034700/pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ]
+  }
+]

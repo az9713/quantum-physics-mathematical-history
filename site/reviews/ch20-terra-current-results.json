@@ -1,0 +1,89 @@
+{
+  "numpy": "2.2.6",
+  "sympy": "1.14.0",
+  "mpmath": "1.3.0",
+  "units": "radial and field tests hbar=m=c=1, SVGs in axis units; deterministic",
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "chapter": "328c804a71da6805de3ad330973781e41d8e57c18334e1e035162a384cdf6a22",
+  "clifford": "exact simultaneous boost and rotation, conjugation, Dirac sign map, both normalized spin sums",
+  "Bose P227": "6 signed arrays, 27 identities, rank 16, nonzero nilpotent",
+  "Landau": "both signs, n=0..7, raising and lowering including phases",
+  "angular": {
+    "cases": 1920,
+    "six strengths": [
+      "2/9",
+      "1/9",
+      "1/9",
+      "2/9",
+      "0",
+      "1/3"
+    ]
+  },
+  "Dirac II": "longitudinal flip amplitude and complementary double commutator, signed labels ±1..5",
+  "B43 example": [
+    "2*sqrt(10)",
+    "4",
+    "sqrt(2)"
+  ],
+  "differential": "KG continuity off shell, Pauli magnetic and double commutator on polynomial test jets",
+  "radial": {
+    "states": 176,
+    "precision": 70,
+    "normalized coefficient and rGF tolerance": "1e-55",
+    "I_ab": {
+      "0.0001 l=1 n=2": -0.999999999375,
+      "0.0001 l=1 n=3": -0.9999999997222222,
+      "0.0001 l=2 n=5": -0.9999999999,
+      "0.01 l=1 n=2": -0.9999937490323435,
+      "0.01 l=1 n=3": -0.9999972212125902,
+      "0.01 l=2 n=5": -0.9999989998885037,
+      "0.30 l=1 n=2": -0.9935482095121619,
+      "0.30 l=1 n=3": -0.9966237767418142,
+      "0.30 l=2 n=5": -0.9990078956721322,
+      "0.499 l=1 n=2": -0.9774127141823421,
+      "0.499 l=1 n=3": -0.9854166381626116,
+      "0.499 l=2 n=5": -0.9967795033705682
+    }
+  },
+  "dispersion": {
+    "sha256": "da2940c336bcf11a10239714f26ff59a7f20ffca845ed4c881cd8aa82bfb525a",
+    "29": [
+      23,
+      7.421077370805632e-07,
+      0.02905781389905875
+    ],
+    "30": [
+      23,
+      7.421077581697817e-07,
+      0.02905781389905875
+    ],
+    "31": [
+      44,
+      7.254256898840681e-07,
+      0.06234291372149523
+    ]
+  },
+  "zeeman": {
+    "sha256": "01ffc9901fcc54209e84bc87596dd0be51b7514239a531fcae9fdaac4546f4cc",
+    "37": [
+      29,
+      6.876650218146096e-07,
+      0.030907943573324565
+    ],
+    "38": [
+      29,
+      6.077686897046014e-07,
+      0.031089720332058673
+    ],
+    "39": [
+      3,
+      1.666666804567285e-07,
+      1.6447599616104183e-07
+    ],
+    "40": [
+      3,
+      8.333333454402236e-07,
+      7.919421044048494e-07
+    ]
+  }
+}

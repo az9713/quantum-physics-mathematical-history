@@ -1,0 +1,19 @@
+{
+  "chapter": "46",
+  "figure": "46.1",
+  "asset": "book/figures/ch46-threshold.svg",
+  "code": "book/code/ch46_threshold.py",
+  "results": "book/research/ch46-threshold-results.json",
+  "purpose": "Show the smooth one-electron threshold in the one-loop beta/alpha^2 response.",
+  "definition": "b(x)=(4/pi) integral_0^1 [u(1-u)]^2 x^2/[1+u(1-u)x^2] du, x=Q/m.",
+  "coordinates": "Horizontal axis Q/m on logarithmic scale from 0.1 to 30; vertical dimensionless beta/alpha^2.",
+  "method": "Composite Simpson quadrature with 20,000 intervals for each of 61 logarithmic samples; standard-library Python binary64.",
+  "actual_check_output": {
+    "low_x_b_over_x2": 0.042441309063272606,
+    "low_x_expected": 0.04244131815783876,
+    "high_x_b_at_1e6": 0.21220659078792056,
+    "high_x_expected": 0.2122065907891938
+  },
+  "inspection": "Numerical limit checks executed. SVG generated from saved code. Numeric vertical ticks at 0.00, 0.05, 0.10, 0.15, 0.20 and numeric horizontal ticks at 0.1, 0.3, 1, 3, 10, 30 have explicit light fill/font. Markup checked; rendered visual inspection and separate scientific review remain pending. Terra independently checked all 61 plotted vertices and labels positions from markup; figure visual/browser inspection remains blocked.",
+  "status": "Generated and numerically checked; Terra independent math review supports the definition/limits, and static markup label placement checked. Browser visual/print validation BLOCKED/UNVERIFIED."
+}

@@ -1,0 +1,1233 @@
+{
+  "person": "Ernest Rutherford",
+  "manuscript": "book/lives/rutherford.html",
+  "status": "full_life_portrait_bounded_documentary_review_passed",
+  "author_checks": "book/research/life-rutherford-validation.json",
+  "source_access_limits": [
+    "PapersPast/DOI direct opens sometimes failed; indexed excerpts distinguished from full original access",
+    "Katzir full PDF failed; inspected abstract supports bounded technical distinction",
+    "Kapitza PDF download timed out; indexed item 3 and editorial opening inspected",
+    "Chadwick 1935 Nobel PDF downloaded and text pp. 339–343 read; no image collation claimed",
+    "No embedded image or visual-verification claim"
+  ],
+  "scope": "Full-life human portrait; C05/C06 retain authority for technical derivations",
+  "chapter_alignment": [
+    "C05 original papers and source ledger consulted",
+    "1911 sign remains undetermined by specified deduction",
+    "Geiger/Marsden author vs Rutherford communicator distinction",
+    "1919 inference bounded; Kay credited",
+    "C06 contemporary 20 March 1913 letter separated from Bohr's 1958/1961 reminiscence"
+  ],
+  "sources": [
+    {
+      "number": 1,
+      "id": "s-dnzb",
+      "citation": "John Campbell, “Rutherford, Ernest,” Dictionary of New Zealand Biography (1996; updated 2002). Opening family, education, scholarship, and marriage paragraphs.",
+      "urls": [
+        "https://teara.govt.nz/en/biographies/3r37/rutherford-ernest"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 2,
+      "id": "s-young",
+      "citation": "AIP Center for History of Physics, “The Young Rutherford,” Rutherford's Nuclear World (2011). Educational and early experimental context.",
+      "urls": [
+        "https://history.aip.org/exhibits/rutherford/sections/young-rutherford.html"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 3,
+      "id": "s-dcb",
+      "citation": "Richard A. Jarrell, “Rutherford, Ernest, Baron Rutherford,” Dictionary of Canadian Biography (2019). Education, Cambridge, and appointments; used for biographical context rather than technical nuclear conclusions.",
+      "urls": [
+        "https://www.biographi.ca/en/bio/rutherford_ernest_16F.html"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 4,
+      "id": "s-cambridge-letters",
+      "citation": "George Paget Thomson, “Rutherford in 19th Century Cambridge,” Transactions of the Royal Society of New Zealand, General 1(13) (1965), from p. 143. Later lecture reproducing Rutherford's October 1895 letters to Mary; quotations also identified with Eve's pagination.",
+      "urls": [
+        "https://paperspast.natlib.govt.nz/periodicals/TRSGEN19650808.2.2"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 5,
+      "id": "s-family",
+      "citation": "AIP, “Rutherford's Nuclear Family” (2011), citing letters in A. S. Eve, Rutherford (1939), pp. 15–16, 27, 31–34, 180. Letter evidence distinguished from the exhibit's interpretation.",
+      "urls": [
+        "https://history.aip.org/exhibits/rutherford/sections/rutherfords-nuclear-family.html"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 6,
+      "id": "s-radioactivity",
+      "citation": "AIP, “Exploring Radioactivity” (2011). Thomson's McGill recommendation; Rutherford to Hahn, 6 January 1907, in Eve, pp. 153–154.",
+      "urls": [
+        "https://history.aip.org/exhibits/rutherford/sections/exploring-radioactivity.html"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 7,
+      "id": "s-mary-memoir",
+      "citation": "Stanley G. Cohen and A. J. Hobbins, “My Dear Eve…: The Remaining Letters from Eve's Rutherford File,” Fontanus 12 (2010), pp. 1–10, especially 3–7. Mary's October 1937 letters and May 1938 memorandum; Fowler's 11 March 1938 recollection. Local full issue , PDF pp. 9–18.",
+      "urls": [
+        "https://fontanus.library.mcgill.ca/article/download/188/212",
+        "../research/life-rutherford-fontanus2010.pdf"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 8,
+      "id": "s-mcgill",
+      "citation": "McGill Department of Physics, Rutherford Museum historical account . Appointment, salary, Macdonald building, departmental roles, and collaborators.",
+      "urls": [
+        "https://www.physics.mcgill.ca/museum/rutherfordcollection.html"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 9,
+      "id": "s-soddy-paper",
+      "citation": "E. Rutherford and F. Soddy, “The Cause and Nature of Radioactivity,” Philosophical Magazine 4 (1902), 370–396 and 569–585; “Radioactive Change,” 5 (1903), 576–591. Part I , Part II , 1903 original . Full argument and bibliographic dates in Chapter 5.",
+      "urls": [
+        "../sources/primary/rutherford_soddy1902_part1_ch05.pdf",
+        "../sources/primary/rutherford_soddy1902_part2_ch05.pdf",
+        "../sources/primary/rutherford_soddy1903_change_ch05.pdf"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 10,
+      "id": "s-brooks-work",
+      "citation": "Marelene and Geoffrey Rayner-Canham, “Harriet Brooks (1876–1933): Canada's First Woman Physicist,” Physics in Canada 61(1) (2005), pp. 29–32; research, correspondence, and marriage discussions pp. 30–31.",
+      "urls": [
+        "https://pic-pac.cap.ca/index.php/Issues/showpdf/article/v61n1.0-a158.pdf"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 11,
+      "id": "s-boltwood",
+      "citation": "Yale, Bertram Borden Boltwood Papers finding aid , correspondence series, Rutherford folders 84–89; APS, Ernest Rutherford–Bertram Boltwood Letters, Mss.B.R93L . APS identifies its photocopies and the originals at Yale.",
+      "urls": [
+        "https://ead-pdfs.library.yale.edu/3799.pdf",
+        "https://as.amphilsoc.org/repositories/2/resources/1769"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 12,
+      "id": "s-brooks-life",
+      "citation": "Marelene and Geoffrey Rayner-Canham, “Brooks, Harriet,” Dictionary of Canadian Biography . Barnard employment, engagement, defense of professional work, and marriage chronology.",
+      "urls": [
+        "https://www.biographi.ca/en/bio/brooks_harriet_16E.html?print=1"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 13,
+      "id": "s-nobel",
+      "citation": "Cecilia Jarlskog, “Rutherford's Nobel Prize—and the one he didn't get,” CERN Courier (8 December 2008). Study of Nobel nomination and committee records; 1908 category and consideration of Soddy.",
+      "urls": [
+        "https://cerncourier.com/a/rutherfords-nobel-prize-and-the-one-he-didnt-get/"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 14,
+      "id": "s-alpha",
+      "citation": "E. Rutherford and T. Royds, “The Nature of the α Particle from Radioactive Substances,” Philosophical Magazine 17 (1909), 281–286, especially 282–283. Original scan ; glassmaking acknowledgment retained.",
+      "urls": [
+        "../sources/primary/rutherford_royds1909_alpha_ch05.pdf"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 15,
+      "id": "s-scattering",
+      "citation": "H. Geiger and E. Marsden, “On a Diffuse Reflection of the α-Particles,” Proceedings of the Royal Society A 82 (1909), 495–500. Original scan ; Rutherford identified as communicator.",
+      "urls": [
+        "../sources/primary/geiger_marsden1909_original_ch05.pdf"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 16,
+      "id": "s-bohr",
+      "citation": "Niels Bohr, Rutherford Memorial Lecture 1958, expanded text , Proceedings of the Physical Society 78 (1961), 1083–1115, especially 1090–1092: Rutherford to Bohr, 20 March 1913. DOI 10.1088/0370-1328/78/6/301 .",
+      "urls": [
+        "https://studyres.com/doc/4220184/the-rutherford-memorial-lecture-1958-reminiscences",
+        "https://doi.org/10.1088/0370-1328/78/6/301"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 17,
+      "id": "s-nuclear-paper",
+      "citation": "E. Rutherford, “The Scattering of α and β Particles by Matter and the Structure of the Atom,” Philosophical Magazine 21 (1911), 669–688. Original scan ; sign limitation, pp. 687–688.",
+      "urls": [
+        "../sources/primary/rutherford1911_scattering_ch05.pdf"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 18,
+      "id": "s-war-tech",
+      "citation": "Shaul Katzir, “Who Knew Piezoelectricity? Rutherford and Langevin on Submarine Detection and the Invention of Sonar,” Notes and Records of the Royal Society 66 (2012), 141–157, DOI 10.1098/rsnr.2011.0049 . Its abstract explicitly distinguishes Rutherford's measuring device from Langevin's sonar.",
+      "urls": [
+        "https://cris.tau.ac.il/en/publications/who-knew-piezoelectricity-rutherford-and-langevin-on-submarine-de/",
+        "https://doi.org/10.1098/rsnr.2011.0049"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 19,
+      "id": "s-moseley",
+      "citation": "E. Rutherford, “Henry Gwyn Jeffreys Moseley,” Nature 96 (9 September 1915), 33–34, DOI 10.1038/096033a0 . Relevant obituary passage reproduced by Miral Dizdaroglu, NIST historical account (2024). No claim here that this obituary alone changed recruitment policy.",
+      "urls": [
+        "https://doi.org/10.1038/096033a0",
+        "https://www.nist.gov/news-events/news/2024/02/henry-moseley-and-periodic-table-elements"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 20,
+      "id": "s-moseley-family",
+      "citation": "Oxford History of Science Museum, Moseley's X-ray spectrometer and his mother's pocket diary ; “Dear Harry…” exhibition, aftermath . Museum records distinguish laboratory history from his family's surviving documents.",
+      "urls": [
+        "https://www.hsm.ox.ac.uk/moseleys-x-ray-spectrometer-and-pocket-diary",
+        "https://www.mhs.ox.ac.uk/moseley/aftermath/index.html"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 21,
+      "id": "s-nitrogen",
+      "citation": "E. Rutherford, “Collision of α Particles with Light Atoms. IV. An Anomalous Effect in Nitrogen,” Philosophical Magazine 37 (1919), 581–587. Original scan , conclusion and Kay acknowledgment, 586–587.",
+      "urls": [
+        "../sources/primary/rutherford1919_nitrogen_ch05.pdf"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 22,
+      "id": "s-cavendish",
+      "citation": "AIP, “Atop the Physics Wave” (2011), appointment, responsibilities, research groups, and instrumentation sections. The exhibit separates the 1919 evidence from later transmutation accounts.",
+      "urls": [
+        "https://history.aip.org/exhibits/rutherford/sections/atop-physics-wave.html"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 23,
+      "id": "s-chadwick",
+      "citation": "J. Chadwick, “The Neutron and Its Properties,” Nobel lecture, 12 December 1935 , pp. 339–343: earlier hypothesis, unsuccessful searches, the Joliot-Curies' work, and interpretation. Local text master . Original discovery paper: “The Existence of a Neutron,” Proceedings of the Royal Society A 136 (1932), 692–708, DOI 10.1098/rspa.1932.0112 ; cited bibliographically, not claimed visually collated here.",
+      "urls": [
+        "https://www.nobelprize.org/uploads/2018/06/chadwick-lecture.pdf",
+        "../research/life-rutherford-chadwick1935.pdf",
+        "https://doi.org/10.1098/rspa.1932.0112"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 24,
+      "id": "s-chadwick-memory",
+      "citation": "James Chadwick oral-history extract reproduced under “Life and Work in the Cavendish Laboratory,” AIP exhibit . Retrospective testimony about unsuccessful experiments, not a contemporary lab notebook.",
+      "urls": [
+        "https://history.aip.org/exhibits/rutherford/sections/atop-physics-wave.html"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 25,
+      "id": "s-tea",
+      "citation": "Edward Andrade and Mark Oliphant recollections, cited and excerpted in AIP, “Rutherford's Nuclear Family,” social-life section : Andrade p. 124; Oliphant pp. 52–53. Each describes a different period.",
+      "urls": [
+        "https://history.aip.org/exhibits/rutherford/sections/rutherfords-nuclear-family.html"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 26,
+      "id": "s-eileen",
+      "citation": "Jarrell, Dictionary of Canadian Biography , family and final-career paragraphs; Campbell, DNZB , Eileen's death and 1931 peerage paragraph. Month and year retained; no retrospective medical diagnosis supplied.",
+      "urls": [
+        "https://www.biographi.ca/en/bio/rutherford_ernest_16F.html",
+        "https://teara.govt.nz/en/biographies/3r37/rutherford-ernest"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 27,
+      "id": "s-aac-history",
+      "citation": "Michael Cox, “His Finest Hour? William Beveridge and the Academic Assistance Council,” LSE History (28 April 2021). Organization, differing recollections of origins, and administrative contributors.",
+      "urls": [
+        "https://blogs.lse.ac.uk/lsehistory/2021/04/28/his-finest-hour-william-beveridge-and-academic-assistance-council/"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 28,
+      "id": "s-albert-hall",
+      "citation": "“London,” JAMA 101(18) (28 October 1933), 1402–1403, DOI 10.1001/jama.1933.02740430048022 . Contemporary report of the 3 October Albert Hall meeting.",
+      "urls": [
+        "https://jamanetwork.com/journals/jama/article-abstract/245783",
+        "https://doi.org/10.1001/jama.1933.02740430048022"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 29,
+      "id": "s-aac-kohn",
+      "citation": "Ralph Kohn, “The Nazi Persecution of Scientists and the Academic Assistance Council” , Royal Society lecture (3 December 2008; circulated 2009), printed pp. 12–13 (PDF pp. 15–16). A later historical reconstruction, not a contemporary speech transcript.",
+      "urls": [
+        "https://www.cara.ngo/downloads/nazi-persecution.pdf"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 30,
+      "id": "s-aac-report",
+      "citation": "“Academic Assistance Council,” Nature 134 (24 November 1934), 804, DOI 10.1038/134804a0. Contemporary notice of Rutherford's 16 November Times report; publicly indexed text inspected.",
+      "urls": [
+        "https://www.nature.com/articles/134804a0"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 31,
+      "id": "s-kapitza",
+      "citation": "“The Discovery of Superfluidity: Letters and Documents,” Physics–Uspekhi 40(12) (1997), from 1249, introduction and item 3, Kapitza to Rutherford, 23 October 1934, p. 1250. Published English translation; detention context is editorial.",
+      "urls": [
+        "https://www.ufn.ru/ufn97/ufn97_12/ufn9712c.pdf"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 32,
+      "id": "s-moonshine",
+      "citation": "“The Mighty Atom (subheading: Lord Rutherford Declares Some Theories Moonshine),” Rotorua Morning Post (13 September 1933), p. 5, London dispatch dated 12 September. Contemporary newspaper report of the assessment; its speculative atomic details are not adopted.",
+      "urls": [
+        "https://paperspast.natlib.govt.nz/newspapers/RMPOST19330913.2.42"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 33,
+      "id": "s-abbey",
+      "citation": "Westminster Abbey, Ernest Rutherford commemoration record . Death 19 October and interment of ashes 25 October 1937.",
+      "urls": [
+        "https://www.westminster-abbey.org/abbey-commemorations/commemorations/ernest-rutherford"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    },
+    {
+      "number": 34,
+      "id": "s-mary-remembrance",
+      "citation": "Cohen and Hobbins, “My Dear Eve…” , pp. 7–8, undated Mary letter and editorial dating discussion. Source for household and archival work; no exact date inferred.",
+      "urls": [
+        "https://fontanus.library.mcgill.ca/article/download/188/212"
+      ],
+      "access": "Text passages or indexed text specified in citation inspected; no image collation claimed"
+    }
+  ],
+  "life_events": [
+    {
+      "id": "R01",
+      "date": "1871",
+      "claim": "Birth, parents, fourth of twelve",
+      "section": "family",
+      "sources": [
+        1,
+        3
+      ],
+      "evidence_type": "modern scholarly biography",
+      "exact_locator": "DNZB opening paragraphs 1–2; DCB opening and first career paragraph",
+      "passage_support": "Spring Grove, 30 August; parents' occupations and Martha's teaching",
+      "limits": "No invented inner life or claim that rural childhood caused discovery"
+    },
+    {
+      "id": "R02",
+      "date": "1876–1883",
+      "claim": "Family moves and schooling",
+      "section": "family",
+      "sources": [
+        1
+      ],
+      "evidence_type": "modern biography",
+      "exact_locator": "DNZB Foxhill/Havelock paragraphs",
+      "passage_support": "Moves tied to James's employment; Martha prepared children for school",
+      "limits": "No reconstruction of household scenes"
+    },
+    {
+      "id": "R03",
+      "date": "1887–1894",
+      "claim": "Scholarships and college activities",
+      "section": "family",
+      "sources": [
+        1,
+        2
+      ],
+      "evidence_type": "institutional historical exhibit and biography",
+      "exact_locator": "DNZB Nelson and Canterbury paragraphs; AIP education section",
+      "passage_support": "Scholarship route; rugby, societies, languages, mathematics, Bickerton",
+      "limits": "Degree-date disagreement between DCB and DNZB avoided"
+    },
+    {
+      "id": "R04",
+      "date": "1894–1895",
+      "claim": "Teaching applications and overseas scholarship contingency",
+      "section": "family",
+      "sources": [
+        1
+      ],
+      "evidence_type": "modern biography",
+      "exact_locator": "DNZB relieving-teacher and Maclaurin paragraphs",
+      "passage_support": "Unsuccessful permanent applications; initial scholarship nominee did not accept conditions",
+      "limits": "No implication that ability alone determined selection"
+    },
+    {
+      "id": "R05",
+      "date": "1895",
+      "claim": "Prepared researcher enters Cambridge",
+      "section": "family",
+      "sources": [
+        3
+      ],
+      "evidence_type": "scholarly biography",
+      "exact_locator": "DCB early magnetic research and Cambridge regulations paragraphs",
+      "passage_support": "Prior experimental work and new research-degree route",
+      "limits": "No farmboy-to-discovery myth"
+    },
+    {
+      "id": "R06",
+      "date": "1895–1896",
+      "claim": "Thomson supervision and X-ray work",
+      "section": "cambridge",
+      "sources": [
+        3
+      ],
+      "evidence_type": "scholarly biography with joint-paper identification",
+      "exact_locator": "DCB Cambridge/X-ray paragraphs",
+      "passage_support": "Move from radio waves to gas conduction; joint paper 1896",
+      "limits": "Technical results not reconstructed from biography"
+    },
+    {
+      "id": "R07",
+      "date": "October 1895",
+      "claim": "Thomson household hospitality",
+      "section": "cambridge",
+      "sources": [
+        4
+      ],
+      "evidence_type": "contemporary letters in retrospective lecture",
+      "exact_locator": "G. P. Thomson lecture, 3 October letter, Eve p. 15",
+      "passage_support": "Invitations and family introduction",
+      "limits": "1965 publication is not the letter's date"
+    },
+    {
+      "id": "R08",
+      "date": "21 February 1896",
+      "claim": "Ambition linked to marriage prospects",
+      "section": "cambridge",
+      "sources": [
+        5
+      ],
+      "evidence_type": "contemporary letter excerpt in exhibit",
+      "exact_locator": "AIP Cambridge section; Eve p. 27",
+      "passage_support": "Rutherford writes that his fortunes concern Mary too",
+      "limits": "Statement to correspondent; no proof of every private motive"
+    },
+    {
+      "id": "R09",
+      "date": "1898",
+      "claim": "McGill recommendation and appointment",
+      "section": "cambridge",
+      "sources": [
+        6
+      ],
+      "evidence_type": "contemporary recommendation quoted in exhibit",
+      "exact_locator": "AIP Exploring Radioactivity opening",
+      "passage_support": "Thomson praises ability and prospective research school",
+      "limits": "Recommendation distinguished from later fame"
+    },
+    {
+      "id": "R10",
+      "date": "1890s–1900",
+      "claim": "Mary Newton mother and daughter distinguished",
+      "section": "mary",
+      "sources": [
+        1
+      ],
+      "evidence_type": "modern scholarly biography",
+      "exact_locator": "DNZB boarding-house paragraph and marriage paragraph",
+      "passage_support": "Suffrage-active landlady is spouse's mother",
+      "limits": "No transfer of mother's activities to daughter"
+    },
+    {
+      "id": "R11",
+      "date": "May 1938 recalling 1900",
+      "claim": "Loan repayment, saving, marriage",
+      "section": "mary",
+      "sources": [
+        7
+      ],
+      "evidence_type": "retrospective first-person memorandum",
+      "exact_locator": "Cohen/Hobbins printed p. 5, May 1938 memorandum",
+      "passage_support": "Mary's sequence of financial prerequisites; 28 June wedding",
+      "limits": "Later memory, not contemporaneous financial accounts"
+    },
+    {
+      "id": "R12",
+      "date": "1939 / editorial study 2010",
+      "claim": "Mary's words used in Eve biography",
+      "section": "mary",
+      "sources": [
+        7
+      ],
+      "evidence_type": "editorial textual comparison",
+      "exact_locator": "Cohen/Hobbins p. 5 immediately following memorandum",
+      "passage_support": "Editors identify unattributed wording",
+      "limits": "Possible private agreement is not asserted"
+    },
+    {
+      "id": "R13",
+      "date": "30 March 1901",
+      "claim": "Eileen's birth",
+      "section": "mary",
+      "sources": [
+        5
+      ],
+      "evidence_type": "letter-based historical exhibit",
+      "exact_locator": "AIP family section, letter to mother",
+      "passage_support": "Only child born in Montreal",
+      "limits": "No unrecorded childbirth scene"
+    },
+    {
+      "id": "R14",
+      "date": "1907; 1919",
+      "claim": "Household moves",
+      "section": "mary",
+      "sources": [
+        5
+      ],
+      "evidence_type": "historical exhibit",
+      "exact_locator": "AIP family section",
+      "passage_support": "Manchester then Cambridge moves",
+      "limits": "Mary's domestic work not converted into unrecorded laboratory authorship"
+    },
+    {
+      "id": "R15",
+      "date": "1898",
+      "claim": "Salary and laboratory funding",
+      "section": "montreal",
+      "sources": [
+        8
+      ],
+      "evidence_type": "institutional museum history",
+      "exact_locator": "McGill appointment/building paragraphs",
+      "passage_support": "2500-dollar annual salary; Macdonald's tobacco-derived funding",
+      "limits": "Contemporary purchasing-power conversion not attempted"
+    },
+    {
+      "id": "R16",
+      "date": "1902–1903",
+      "claim": "Rutherford–Soddy collaboration",
+      "section": "montreal",
+      "sources": [
+        9
+      ],
+      "evidence_type": "contemporary scientific papers",
+      "exact_locator": "1902 Part I pp. 370–396, Part II 569–585; 1903 pp. 576–591",
+      "passage_support": "Joint authorship, separations and radioactive-change interpretation",
+      "limits": "C05 controls and early irregularities retained"
+    },
+    {
+      "id": "R17",
+      "date": "McGill years",
+      "claim": "Multiple research roles",
+      "section": "montreal",
+      "sources": [
+        8,
+        10
+      ],
+      "evidence_type": "institutional history and scholarly biography",
+      "exact_locator": "McGill collaborators list; Rayner-Canhams pp. 30–31",
+      "passage_support": "Barnes, McClung, Brooks, Eve, and visitors; Brooks's specific work",
+      "limits": "No assumption every colleague was a close friend"
+    },
+    {
+      "id": "R18",
+      "date": "1904–1924 holdings",
+      "claim": "Boltwood correspondence survives",
+      "section": "montreal",
+      "sources": [
+        11
+      ],
+      "evidence_type": "archival finding aids",
+      "exact_locator": "Yale Series I folders 84–89; APS collection description",
+      "passage_support": "Ernest and Mary letters; APS copies vs Yale originals",
+      "limits": "Catalogue used only for holdings, not unread letter contents"
+    },
+    {
+      "id": "R19",
+      "date": "1906–1907",
+      "claim": "Brooks's employment and marriage constraints",
+      "section": "women",
+      "sources": [
+        12
+      ],
+      "evidence_type": "scholarly biography using correspondence",
+      "exact_locator": "DCB Brooks, Barnard and engagements paragraphs",
+      "passage_support": "Marriage pressure, professional defense, broken Davis engagement, later Pitcher marriage",
+      "limits": "Not presented as her simple preference to abandon science"
+    },
+    {
+      "id": "R20",
+      "date": "Brooks correspondence",
+      "claim": "Rutherford's scientific encouragement",
+      "section": "women",
+      "sources": [
+        10
+      ],
+      "evidence_type": "scholarly letter-based reconstruction",
+      "exact_locator": "Rayner-Canhams p. 31, letter to Hahn and recoil discussion",
+      "passage_support": "Ability supported and earlier observation acknowledged",
+      "limits": "Encouragement did not remove institutional barriers"
+    },
+    {
+      "id": "R21",
+      "date": "1907 context",
+      "claim": "Mary encouraged Brooks's marriage",
+      "section": "women",
+      "sources": [
+        10
+      ],
+      "evidence_type": "scholarly family-correspondence reconstruction",
+      "exact_locator": "Rayner-Canhams p. 31, Pitcher proposal paragraph",
+      "passage_support": "Mary encouraged acceptance",
+      "limits": "Prestonia Martin's eugenic argument is not attributed to Mary"
+    },
+    {
+      "id": "R22",
+      "date": "6 January 1907",
+      "claim": "Move nearer scientific center and unresolved alpha problem",
+      "section": "manchester",
+      "sources": [
+        6
+      ],
+      "evidence_type": "contemporary letter excerpt",
+      "exact_locator": "AIP Exploring Radioactivity, Hahn letter; Eve pp. 153–154",
+      "passage_support": "Professional geography and need for new method",
+      "limits": "No claim Montreal lacked adequate resources"
+    },
+    {
+      "id": "R23",
+      "date": "1908",
+      "claim": "Chemistry Nobel and Soddy consideration",
+      "section": "manchester",
+      "sources": [
+        13
+      ],
+      "evidence_type": "scholarly archival committee history",
+      "exact_locator": "Jarlskog nomination and 1908 committee discussion",
+      "passage_support": "Award preceded 1911; physics/chemistry classification and sharing considered",
+      "limits": "Not a Nobel for the nuclear atom"
+    },
+    {
+      "id": "R24",
+      "date": "1909",
+      "claim": "Royds and glassmaker credit",
+      "section": "manchester",
+      "sources": [
+        14
+      ],
+      "evidence_type": "contemporary paper",
+      "exact_locator": "pp. 282–283 apparatus description",
+      "passage_support": "Collection and helium spectroscopy; Baumbach credited",
+      "limits": "Not all credit assigned to laboratory director"
+    },
+    {
+      "id": "R25",
+      "date": "1909–1911",
+      "claim": "Scattering experiment and nuclear interpretation",
+      "section": "manchester",
+      "sources": [
+        15,
+        17
+      ],
+      "evidence_type": "contemporary papers",
+      "exact_locator": "1909 author/communicator lines; 1911 closing pp. 687–688",
+      "passage_support": "Geiger/Marsden authorship; Rutherford communicator; later interpretation",
+      "limits": "1911 scattering argument did not determine charge sign"
+    },
+    {
+      "id": "R26",
+      "date": "20 March 1913",
+      "claim": "Rutherford criticism and support of Bohr",
+      "section": "manchester",
+      "sources": [
+        16
+      ],
+      "evidence_type": "contemporary letter reproduced in later memoir",
+      "exact_locator": "Bohr 1961 pp. 1090–1092",
+      "passage_support": "Specific transition-frequency objection and appreciation of spectral result",
+      "limits": "Bohr's lecture delivered 1958, elaboration published 1961"
+    },
+    {
+      "id": "R27",
+      "date": "First World War",
+      "claim": "Anti-submarine apparatus",
+      "section": "war",
+      "sources": [
+        18
+      ],
+      "evidence_type": "peer-reviewed technical history",
+      "exact_locator": "Katzir abstract and pp. 141–157",
+      "passage_support": "Rutherford's piezoelectric measuring device distinguished from Langevin sonar",
+      "limits": "No invention-of-sonar claim; full PDF fetch failed, abstract inspected"
+    },
+    {
+      "id": "R28",
+      "date": "10 August / September 1915",
+      "claim": "Moseley death and Rutherford obituary",
+      "section": "war",
+      "sources": [
+        19,
+        20
+      ],
+      "evidence_type": "contemporary obituary excerpt; museum document context",
+      "exact_locator": "Nature 96 pp. 33–34 excerpt in NIST; Oxford aftermath/diary entries",
+      "passage_support": "Killed at Gallipoli; criticism of use of scientific manpower",
+      "limits": "No claim this alone changed government policy"
+    },
+    {
+      "id": "R29",
+      "date": "1919",
+      "claim": "Nitrogen inference and Kay credit",
+      "section": "war",
+      "sources": [
+        21
+      ],
+      "evidence_type": "contemporary scientific paper",
+      "exact_locator": "pp. 581–587, conclusion and acknowledgment",
+      "passage_support": "Probably hydrogen from nitrogen; Kay's assistance",
+      "limits": "Full residual oxygen reaction not established in paper"
+    },
+    {
+      "id": "R30",
+      "date": "1919",
+      "claim": "Cavendish succession and Chadwick",
+      "section": "cavendish",
+      "sources": [
+        22
+      ],
+      "evidence_type": "institutional historical exhibit",
+      "exact_locator": "AIP appointment/duties sections",
+      "passage_support": "Authority negotiated with Thomson retaining rooms; Chadwick joins",
+      "limits": "No ceremonial seamless succession invented"
+    },
+    {
+      "id": "R31",
+      "date": "1925–1930",
+      "claim": "Royal Society presidency",
+      "section": "cavendish",
+      "sources": [
+        22
+      ],
+      "evidence_type": "institutional historical exhibit",
+      "exact_locator": "AIP duties paragraph",
+      "passage_support": "Presidency and government advisory burdens",
+      "limits": "DNZB's later 1926 start is not followed"
+    },
+    {
+      "id": "R32",
+      "date": "1920s–1930s",
+      "claim": "Independent Cavendish groups and larger equipment",
+      "section": "cavendish",
+      "sources": [
+        22
+      ],
+      "evidence_type": "institutional history",
+      "exact_locator": "Research groups and instrumentation sections",
+      "passage_support": "Aston, Blackett, Kapitza, electronics, radio, Cockcroft/Walton",
+      "limits": "Shared address does not establish one unified project"
+    },
+    {
+      "id": "R33",
+      "date": "1935 recalling 1920–1932",
+      "claim": "Chadwick neutron history",
+      "section": "cavendish",
+      "sources": [
+        23
+      ],
+      "evidence_type": "first-person retrospective scientific lecture",
+      "exact_locator": "Nobel lecture pp. 339–343",
+      "passage_support": "Failed searches, Joliot-Curies, proton-electron hypothesis limitation",
+      "limits": "1932 original bibliographic route included, not visual collation claimed"
+    },
+    {
+      "id": "R34",
+      "date": "later oral history",
+      "claim": "Unsuccessful experiments recalled",
+      "section": "cavendish",
+      "sources": [
+        24
+      ],
+      "evidence_type": "oral-history retrospective excerpt",
+      "exact_locator": "AIP Chadwick transcript under Life and Work",
+      "passage_support": "Short speculative trials with Rutherford",
+      "limits": "Not used to date specific experiments"
+    },
+    {
+      "id": "R35",
+      "date": "Cambridge student years",
+      "claim": "Townsend companionship",
+      "section": "pleasures",
+      "sources": [
+        5
+      ],
+      "evidence_type": "contemporary letter excerpt",
+      "exact_locator": "AIP Cambridge section; Eve pp. 15–16",
+      "passage_support": "Rutherford describes spending time together",
+      "limits": "Friendship not inferred merely from colleagues list"
+    },
+    {
+      "id": "R36",
+      "date": "11 March 1938 recalling earlier years",
+      "claim": "Golf and walking",
+      "section": "pleasures",
+      "sources": [
+        7
+      ],
+      "evidence_type": "retrospective Fowler letter",
+      "exact_locator": "Cohen/Hobbins pp. 5–7",
+      "passage_support": "Sunday group and conversation; Mary/Eileen sometimes walked",
+      "limits": "Fowler explicitly uncertain about dates"
+    },
+    {
+      "id": "R37",
+      "date": "Manchester and Cambridge, later memories",
+      "claim": "Tea and domestic labor",
+      "section": "pleasures",
+      "sources": [
+        25
+      ],
+      "evidence_type": "retrospective Andrade and Oliphant accounts",
+      "exact_locator": "AIP social-life section, Andrade 124 and Oliphant 52–53",
+      "passage_support": "Different-period tea recollections; Mary providing tea",
+      "limits": "Not fused into one contemporaneous scene"
+    },
+    {
+      "id": "R38",
+      "date": "1921–1930",
+      "claim": "Eileen's marriage, four children, death",
+      "section": "pleasures",
+      "sources": [
+        26
+      ],
+      "evidence_type": "scholarly biographies",
+      "exact_locator": "DCB family paragraphs; DNZB Eileen paragraph",
+      "passage_support": "Fowler marriage 1921; death December 1930 after fourth birth",
+      "limits": "No clinical diagnosis or invented Eileen voice"
+    },
+    {
+      "id": "R39",
+      "date": "1931",
+      "claim": "Peerage",
+      "section": "pleasures",
+      "sources": [
+        26
+      ],
+      "evidence_type": "scholarly biographies",
+      "exact_locator": "DNZB paragraph following Eileen's death",
+      "passage_support": "Baron Rutherford of Nelson",
+      "limits": "No claim honor compensated for bereavement"
+    },
+    {
+      "id": "R40",
+      "date": "1933",
+      "claim": "AAC presidency and collective organization",
+      "section": "politics",
+      "sources": [
+        27
+      ],
+      "evidence_type": "scholarly institutional history",
+      "exact_locator": "Cox origins, appeal, organizing staff paragraphs",
+      "passage_support": "Beveridge, Szilard, Hill, Adams, Simpson roles",
+      "limits": "No sole-founder or individual-rescuer claim"
+    },
+    {
+      "id": "R41",
+      "date": "3 October 1933",
+      "claim": "Royal Albert Hall meeting",
+      "section": "politics",
+      "sources": [
+        28
+      ],
+      "evidence_type": "contemporary press report",
+      "exact_locator": "JAMA London report 28 October, pp. 1402–1403",
+      "passage_support": "Rutherford chairs; Einstein speaks; multiple organizations",
+      "limits": "Not a verbatim speech transcript"
+    },
+    {
+      "id": "R42",
+      "date": "1933 campaign",
+      "claim": "Nonpolitical rhetoric and donor constraints",
+      "section": "politics",
+      "sources": [
+        29
+      ],
+      "evidence_type": "later historical lecture",
+      "exact_locator": "Kohn printed pp. 12–13 / PDF 15–16",
+      "passage_support": "Caution over criticism of German government and presentation as Jewish relief",
+      "limits": "Organization's debates not all assigned as Rutherford's personal beliefs"
+    },
+    {
+      "id": "R43",
+      "date": "16 / 24 November 1934",
+      "claim": "AAC placements and financial limits",
+      "section": "politics",
+      "sources": [
+        30
+      ],
+      "evidence_type": "contemporary notice of report",
+      "exact_locator": "Nature 134 p. 804 indexed full notice",
+      "passage_support": "200 permanent; 325 temporary facilities outside Germany; funding shortfall",
+      "limits": "Reported collective totals, not Rutherford's individual rescues"
+    },
+    {
+      "id": "R44",
+      "date": "23 October 1934",
+      "claim": "Kapitza's enforced absence and lab concerns",
+      "section": "politics",
+      "sources": [
+        31
+      ],
+      "evidence_type": "translated contemporary letter with editorial context",
+      "exact_locator": "Physics Uspekhi 40 p. 1250 item 3; introduction p. 1249",
+      "passage_support": "Thanks for attention to laboratory; Milner and Shoenberg named",
+      "limits": "Detention is editorial context; no uninspected later sale story"
+    },
+    {
+      "id": "R45",
+      "date": "September 1933",
+      "claim": "Atomic-power skepticism",
+      "section": "politics",
+      "sources": [
+        32
+      ],
+      "evidence_type": "contemporary newspaper reported speech",
+      "exact_locator": "Rotorua Morning Post 13 September p. 5, London 12 September dispatch",
+      "passage_support": "Moonshine assessment of obtaining power",
+      "limits": "No impossibility theorem; no adoption of newspaper's speculative atom figures"
+    },
+    {
+      "id": "R46",
+      "date": "16–19 October 1937",
+      "claim": "Illness and death",
+      "section": "last",
+      "sources": [
+        7,
+        33
+      ],
+      "evidence_type": "contemporary Mary letters; institutional commemoration",
+      "exact_locator": "Cohen/Hobbins pp. 3–4; Abbey death date",
+      "passage_support": "Operation, hopes for recovery, death 19 October",
+      "limits": "No diagnosis of malpractice or peerage-delayed surgeon myth"
+    },
+    {
+      "id": "R47",
+      "date": "25 October 1937",
+      "claim": "Abbey interment",
+      "section": "last",
+      "sources": [
+        33
+      ],
+      "evidence_type": "official commemoration record",
+      "exact_locator": "Abbey opening and date fields",
+      "passage_support": "Ashes interred near Newton and Kelvin",
+      "limits": "Interment not conflated with date of death"
+    },
+    {
+      "id": "R48",
+      "date": "undated, after death",
+      "claim": "Mary's household and archival work",
+      "section": "last",
+      "sources": [
+        34
+      ],
+      "evidence_type": "primary letter with tentative editorial dating",
+      "exact_locator": "Cohen/Hobbins pp. 7–8",
+      "passage_support": "Moving, books/furniture, correspondence extracts",
+      "limits": "No exact date supplied from editorial conjecture"
+    }
+  ],
+  "relationships": [
+    {
+      "person": "James and Martha Rutherford",
+      "documented_role": "parents, practical and educational support",
+      "sources": [
+        1,
+        3
+      ],
+      "events": [
+        "R01",
+        "R02",
+        "R11"
+      ],
+      "limit": "No additional intimacy, motive, or belief inferred from shared employment"
+    },
+    {
+      "person": "Mary Georgina Newton Rutherford",
+      "documented_role": "partner, correspondent, household organizer, memoir author",
+      "sources": [
+        5,
+        7,
+        34
+      ],
+      "events": [
+        "R08",
+        "R10",
+        "R11",
+        "R12",
+        "R14",
+        "R36",
+        "R46",
+        "R48"
+      ],
+      "limit": "No additional intimacy, motive, or belief inferred from shared employment"
+    },
+    {
+      "person": "Eileen Rutherford Fowler",
+      "documented_role": "daughter; family member with sparsely surviving voice",
+      "sources": [
+        5,
+        26
+      ],
+      "events": [
+        "R13",
+        "R36",
+        "R38"
+      ],
+      "limit": "No additional intimacy, motive, or belief inferred from shared employment"
+    },
+    {
+      "person": "J. J. Thomson and Rose Thomson",
+      "documented_role": "supervision, recommendation, and hospitality",
+      "sources": [
+        3,
+        4,
+        6
+      ],
+      "events": [
+        "R06",
+        "R07",
+        "R09",
+        "R30"
+      ],
+      "limit": "No additional intimacy, motive, or belief inferred from shared employment"
+    },
+    {
+      "person": "John Sealy Townsend",
+      "documented_role": "documented companion in Cambridge",
+      "sources": [
+        5
+      ],
+      "events": [
+        "R35"
+      ],
+      "limit": "No additional intimacy, motive, or belief inferred from shared employment"
+    },
+    {
+      "person": "Frederick Soddy",
+      "documented_role": "scientific collaborator with joint authorship",
+      "sources": [
+        9,
+        13
+      ],
+      "events": [
+        "R16",
+        "R23"
+      ],
+      "limit": "No additional intimacy, motive, or belief inferred from shared employment"
+    },
+    {
+      "person": "Harriet Brooks",
+      "documented_role": "researcher encouraged by Rutherford; unequal career conditions",
+      "sources": [
+        10,
+        12
+      ],
+      "events": [
+        "R17",
+        "R19",
+        "R20",
+        "R21"
+      ],
+      "limit": "No additional intimacy, motive, or belief inferred from shared employment"
+    },
+    {
+      "person": "Bertram Boltwood",
+      "documented_role": "research correspondent; holdings establish letters",
+      "sources": [
+        11
+      ],
+      "events": [
+        "R18"
+      ],
+      "limit": "No additional intimacy, motive, or belief inferred from shared employment"
+    },
+    {
+      "person": "Royds, Baumbach, Geiger, Marsden",
+      "documented_role": "specific experimental and craft contributions",
+      "sources": [
+        14,
+        15
+      ],
+      "events": [
+        "R24",
+        "R25"
+      ],
+      "limit": "No additional intimacy, motive, or belief inferred from shared employment"
+    },
+    {
+      "person": "Niels Bohr",
+      "documented_role": "mentorship, criticism, later reported friendship",
+      "sources": [
+        16
+      ],
+      "events": [
+        "R26"
+      ],
+      "limit": "No additional intimacy, motive, or belief inferred from shared employment"
+    },
+    {
+      "person": "Henry Moseley",
+      "documented_role": "former Manchester researcher mourned in public obituary",
+      "sources": [
+        19,
+        20
+      ],
+      "events": [
+        "R28"
+      ],
+      "limit": "No additional intimacy, motive, or belief inferred from shared employment"
+    },
+    {
+      "person": "James Chadwick and Cavendish groups",
+      "documented_role": "collaborators and separately credited researchers",
+      "sources": [
+        22,
+        23,
+        24
+      ],
+      "events": [
+        "R30",
+        "R32",
+        "R33",
+        "R34"
+      ],
+      "limit": "No additional intimacy, motive, or belief inferred from shared employment"
+    },
+    {
+      "person": "Ralph Fowler",
+      "documented_role": "son-in-law, physicist, golf companion, later witness",
+      "sources": [
+        7,
+        26
+      ],
+      "events": [
+        "R36",
+        "R38"
+      ],
+      "limit": "No additional intimacy, motive, or belief inferred from shared employment"
+    },
+    {
+      "person": "Beveridge, Szilard, Hill, Adams, Simpson",
+      "documented_role": "collective refugee-assistance work",
+      "sources": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "events": [
+        "R40",
+        "R41",
+        "R42",
+        "R43"
+      ],
+      "limit": "No additional intimacy, motive, or belief inferred from shared employment"
+    },
+    {
+      "person": "Pyotr Kapitza",
+      "documented_role": "colleague separated by state restriction; contemporary practical correspondence",
+      "sources": [
+        31
+      ],
+      "events": [
+        "R44"
+      ],
+      "limit": "No additional intimacy, motive, or belief inferred from shared employment"
+    }
+  ],
+  "document_images": [
+    {
+      "id": "R-image-1913-letter",
+      "record": "https://library.si.edu/es/digital-library/book/letters00ruth",
+      "existing_master": "book/research/ch05-rutherford1913-letters.pdf",
+      "author_preview": "book/research/life-rutherford-1913-letter-preview.png",
+      "identity": "Six-page Smithsonian letter group; first letter dated 1913 per C05 ledger; handwriting not collated in this author session",
+      "rights": "C05 catalogue lead reports Smithsonian/Internet Archive status; author has not independently settled exact page reuse",
+      "visual_check": "Attempted local view returned discarded output due cumulative image-output limit",
+      "embedded": false,
+      "crop": null,
+      "alt": null,
+      "transcription": null,
+      "translation": null,
+      "author_preview_sha256": "f92afd669a421cfd8f3cf7432f316e26b7fb66e7799a08b63cf5bf1e8e3bd9ec",
+      "existing_master_sha256": "bd2cc7a16f265dfdbb6bcf1318f582e07570c7498f316f3ab8010e91bede5c5c"
+    },
+    {
+      "id": "R-image-Mary-letters",
+      "record": "https://fontanus.library.mcgill.ca/article/download/188/212",
+      "local_master": "book/research/life-rutherford-fontanus2010.pdf",
+      "identity": "Printed documentary edition contains letter material",
+      "rights": "2010 journal; no image reuse license established",
+      "visual_check": "Text extraction inspected, no facsimile collation",
+      "embedded": false,
+      "crop": null,
+      "alt": null,
+      "transcription": null,
+      "translation": null,
+      "local_master_sha256": "04865729e065e4d8ef6facf0197243c5eccb78584d2cc5e6c784830001871dba"
+    },
+    {
+      "id": "R-image-Moseley-diary",
+      "record": "https://www.hsm.ox.ac.uk/moseleys-x-ray-spectrometer-and-pocket-diary",
+      "identity": "Oxford catalogue identifies mother's pocket diary",
+      "rights": "No reuse rights settled",
+      "visual_check": "Catalogue text only",
+      "embedded": false,
+      "crop": null,
+      "alt": null,
+      "transcription": null,
+      "translation": null
+    }
+  ],
+  "unresolved": [
+    "Different-model historical review pending",
+    "No independently visually verified reusable private-document image; conditional image request does not block text",
+    "Some source dates conflict: exact degree dates omitted; Royal Society presidency follows 1925–1930 institutional account"
+  ],
+  "manuscript_sha256": "8d789a8b8f8414b32b03b2602408f81f5139b1c97f2e1fc1b6935955648b54a4",
+  "independent_history_review": "reviews/life-rutherford-history.md; all recorded events/relationships checked at explicit source levels"
+}

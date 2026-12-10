@@ -1,0 +1,490 @@
+[
+  {
+    "chapter": "20",
+    "sha256": "328c804a71da6805de3ad330973781e41d8e57c18334e1e035162a384cdf6a22",
+    "status": "Full author manuscript in preparation for separate mathematical and historical review. Modern proofs, formal expansions, source-critical corrections, and observations are distinguished below. No independent acceptance is claimed.",
+    "anchors": [
+      {
+        "id": "scalar",
+        "title": "20.1 The scalar relativistic bridge and its interpretation"
+      },
+      {
+        "id": "kg-current",
+        "title": "Proposition 20.1 — scalar conservation does not imply positive probability. For a sufficiently differentiable solution of (20.1) with real potentials,"
+      },
+      {
+        "id": "clifford",
+        "title": "20.2 Linearization and the smallest matrix representation"
+      },
+      {
+        "id": "cover",
+        "title": "20.3 Lorentz transformations, spinors, and Bose's algebra"
+      },
+      {
+        "id": "spin-cover",
+        "title": "Proposition 20.3 — the connected Lorentz spin cover. (20.6) maps \\(SL(2,\\mathbb C)\\) onto \\(SO^+(1,3)\\), the determinant-one, time-orientation-preserv"
+      },
+      {
+        "id": "bose-algebra",
+        "title": "Bose's 1939 construction and its exceptional cases"
+      },
+      {
+        "id": "complex-factorization",
+        "title": "Proposition 20.4 — complete complex factorization, including trace zero. Every determinant-one complex orthogonal action on four coordinates factors i"
+      },
+      {
+        "id": "covariance",
+        "title": "20.4 Covariance, adjoints, and a positive density"
+      },
+      {
+        "id": "covariance-result",
+        "title": "Proposition 20.5 — spinor covariance and the adjoint. For a lift \\(S\\) of \\(\\Lambda\\in SO^+(1,3)\\),\n\\[S^{-1}\\gamma^\\mu S=\\Lambda^\\mu{}_{\\nu}\\gamma^\\nu"
+      },
+      {
+        "id": "domains",
+        "title": "20.5 The free Hamiltonian and admissible potentials"
+      },
+      {
+        "id": "potential-domain",
+        "title": "Proposition 20.8 — a proved external-potential class. Let a Hermitian multiplication operator \\(V\\) satisfy \\(\\|Vf\\|\\le a\\|H_0f\\|+b\\|f\\|\\) on \\(H^1\\),"
+      },
+      {
+        "id": "plane",
+        "title": "20.6 Plane spinors, projections, and rotations"
+      },
+      {
+        "id": "plane-completeness",
+        "title": "Proposition 20.9 — eigenspinors and complete energy projections. \\(hu_s=E_pu_s\\), \\(hw_s=-E_pw_s\\), \\(u_s^\\dagger u_t=w_s^\\dagger w_t=\\delta_{st}\\), \\"
+      },
+      {
+        "id": "nonrelativistic",
+        "title": "20.7 Magnetic coupling and relativistic corrections"
+      },
+      {
+        "id": "uniform-free",
+        "title": "A uniform field without an atom"
+      },
+      {
+        "id": "angular",
+        "title": "20.8 Angular spinors and the radial equation"
+      },
+      {
+        "id": "angular-identities",
+        "title": "Proposition 20.10 — angular identities and exact separation. The spinors (20.24) satisfy\n\\[(\\boldsymbol\\sigma\\cdot\\mathbf L+\\hbar)\\Omega_{\\kappa,m_j}="
+      },
+      {
+        "id": "coulomb",
+        "title": "20.9 Coulomb endpoints, quantization, and Sonine polynomials"
+      },
+      {
+        "id": "sonine",
+        "title": "Normalized consecutive Sonine polynomials"
+      },
+      {
+        "id": "multiplets",
+        "title": "20.10 Selection rules and line strengths"
+      },
+      {
+        "id": "zeeman",
+        "title": "20.11 Bose–Basu and the magnetic doublet"
+      },
+      {
+        "id": "exact-zeeman-compression",
+        "title": "Proposition 20.12 — the three exact compressed field entries. Put \\(d_{lm}=\\sqrt{(l+1/2)^2-m_j^2}/(2l+1)\\), and \\(I_{ab}=\\int_0^\\infty r(G_aF_b+F_aG_b"
+      },
+      {
+        "id": "negative",
+        "title": "20.12 Negative energy, holes, and experimental particles"
+      },
+      {
+        "id": "problems",
+        "title": "20.13 Problems with complete solutions"
+      },
+      {
+        "id": "sources",
+        "title": "20.14 Sources, notation, and remaining boundaries"
+      }
+    ],
+    "read_status": "Anchor inventory only during C46 checkpoint; full required theorem/domain read pending, except C29 previously authored and reviewed"
+  },
+  {
+    "chapter": "29",
+    "sha256": "c7f7b095f80d0a431f58aa29f072f9167c26d0d6fb554c9bd82daffffc3ca963",
+    "status": "Author manuscript. Proof, historical inspection, numerical and presentation checks are recorded separately in the chapter ledger . Independent mathematical and historical reviews are pending; this is not a completed corpus audit.",
+    "anchors": [
+      {
+        "id": "documents",
+        "title": "29.1 The original program and its collaborators"
+      },
+      {
+        "id": "fock",
+        "title": "29.2 From tensor products to occupation states"
+      },
+      {
+        "id": "symmetrizers",
+        "title": "Proposition 29.1 — two closed symmetry sectors. Put \\(\\eta_+(\\pi)=1\\) and \\(\\eta_-(\\pi)=\\operatorname{sgn}\\pi\\). Then\n\\[P_\\pm^{(N)}=\\frac1{N!}\\sum_{\\p"
+      },
+      {
+        "id": "creators",
+        "title": "29.3 Creation, annihilation and their domains"
+      },
+      {
+        "id": "algebras",
+        "title": "29.4 The two multiplication laws"
+      },
+      {
+        "id": "ccr-car",
+        "title": "Proposition 29.2 — CCR and CAR. On \\(\\mathcal F_{\\rm fin}\\), the boson operators obey the canonical commutation relations (CCR)\n\\[[a(f),a^\\dagger(g)]="
+      },
+      {
+        "id": "number",
+        "title": "29.5 Number and one-particle dynamics"
+      },
+      {
+        "id": "second-quantization",
+        "title": "Proposition 29.3 — the occupation formula and its generator. If \\(h\\) has a finite matrix in the selected modes, then on \\(\\mathcal F_{\\rm fin}\\)\n\\[d\\"
+      },
+      {
+        "id": "interactions",
+        "title": "29.6 Interactions and self-adjoint Hamiltonians"
+      },
+      {
+        "id": "pair-interaction",
+        "title": "Proposition 29.4 — the normal-ordered pair formula. On finite-particle vectors,\n\\[W=\\frac12\\sum_{i,j,k,l}w_{ij;kl}\\,a_i^\\dagger a_j^\\dagger a_l a_k.\\t"
+      },
+      {
+        "id": "jordan-klein-original",
+        "title": "The interacting field in Jordan and Klein's original paper"
+      },
+      {
+        "id": "bounded-perturbation",
+        "title": "Proposition 29.5 — a controlled bounded perturbation. If \\(A=A^*\\) and \\(V=V^*\\) is everywhere bounded, then \\(A+V\\) on \\(D(A)\\) is self-adjoint and c"
+      },
+      {
+        "id": "fields",
+        "title": "29.7 Smeared fields and coordinate wave functions"
+      },
+      {
+        "id": "mode-amplitudes",
+        "title": "Mode transformations and a rare-event probability"
+      },
+      {
+        "id": "jw",
+        "title": "29.8 The Jordan–Wigner string"
+      },
+      {
+        "id": "jw-theorem",
+        "title": "Theorem 29.1 — finite ordered Jordan–Wigner transformation. Define \\(P_{\\lt j}=\\prod_{k\\lt j}Z_k\\), with an empty product equal to \\(I\\), and\n\\[c_j=P_"
+      },
+      {
+        "id": "number-window",
+        "title": "Finite sine-window number fluctuation and its bulk limit. On a finite band of positive sine modes put \\(\\phi_r(x)=\\sqrt{2/l}\\sin(\\omega_rx)\\), \\(\\omeg"
+      },
+      {
+        "id": "ring",
+        "title": "29.9 An open chain and a closed ring"
+      },
+      {
+        "id": "boundary-parity",
+        "title": "Proposition 29.6 — the ring parity sign. For \\(L\\ge3\\) add the closing spin bond \\(-J(b_L^\\dagger b_1+b_1^\\dagger b_L)\\). With \\(P=\\prod_{j=1}^LZ_j=(-"
+      },
+      {
+        "id": "bose-rates",
+        "title": "29.10 Bose's second paper and dynamical rates"
+      },
+      {
+        "id": "linear-coupling",
+        "title": "Proposition 29.7 — the modern linear-coupling factors. Let an atom have states \\(|g\\rangle,|e\\rangle\\) separated by \\(\\hbar\\omega_0\\), and one boson m"
+      },
+      {
+        "id": "string",
+        "title": "29.11 The original vibrating string"
+      },
+      {
+        "id": "local-energy",
+        "title": "Proposition 29.8 — exact regulated local energy. For any finite band \\(B\\),\n\\[E_B(a)=C_B+\\sum_{j,k\\in B}A_{jk}a_j^\\dagger a_k\n+\\frac12\\sum_{j,k\\in B}B"
+      },
+      {
+        "id": "variance",
+        "title": "29.12 The full regulated energy variance"
+      },
+      {
+        "id": "variance-theorem",
+        "title": "Proposition 29.9 — local band-energy mean and variance. With the finite regulator just specified,\n\\[\\langle E_B(a)\\rangle=\\frac al\\sum_{j\\in B}\\hbar\\o"
+      },
+      {
+        "id": "continuum",
+        "title": "29.13 Continuum limits and the zero-point cancellation"
+      },
+      {
+        "id": "bulk-variance",
+        "title": "Theorem 29.2 — the regulated bulk fluctuation density. Under the specified order of limits,\n\\[\\lim_{a\\to\\infty}\\frac{V_I(a)}a\n=\\frac{\\hbar^2}\\pi\\int_I"
+      },
+      {
+        "id": "stress",
+        "title": "29.14 Ordered Maxwell momentum balance"
+      },
+      {
+        "id": "momentum-balance",
+        "title": "Theorem 29.3 — ordered local energy and momentum balance. Under (29.56),\n\\[\\partial_tu+\\boldsymbol\\nabla\\cdot\\boldsymbol S=0,\\qquad\n\\partial_t g_i=\\su"
+      },
+      {
+        "id": "hertz",
+        "title": "29.15 Hertz vectors and spherical waves"
+      },
+      {
+        "id": "outgoing-wave",
+        "title": "Proposition 29.10 — the outgoing Hertz field. Let \\(\\boldsymbol p(t)\\) be a \\(C^3\\) Hermitian matrix electric dipole moment and put\n\\[\\boldsymbol Z(\\b"
+      },
+      {
+        "id": "limits",
+        "title": "29.16 What has and has not been constructed"
+      },
+      {
+        "id": "problems",
+        "title": "29.17 Problems with full solutions"
+      },
+      {
+        "id": "glossary",
+        "title": "29.18 Notation and vocabulary"
+      },
+      {
+        "id": "references",
+        "title": "29.19 Sources and documentary notes"
+      }
+    ],
+    "read_status": "Anchor inventory only during C46 checkpoint; full required theorem/domain read pending, except C29 previously authored and reviewed"
+  },
+  {
+    "chapter": "42",
+    "sha256": "e0c45b17d2323b0f11f95f78576425e6ea2ce21e69051909e3f92f4f273cc992",
+    "status": "Author draft prepared for separate mathematics and documentary reviews. Free-model theorems, source reconstructions and remaining documentary obligations are distinguished; this status is not independent acceptance.",
+    "anchors": [
+      {
+        "id": "conventions",
+        "title": "42.1 Coordinates, units and what a field means"
+      },
+      {
+        "id": "mass-shell",
+        "title": "42.2 A positive mass shell and its invariant measure"
+      },
+      {
+        "id": "shell-theorem",
+        "title": "Theorem 42.1 — invariant positive measure and test restriction. Proper orthochronous Lorentz transformations preserve the positive mass shell and its "
+      },
+      {
+        "id": "classical-scalar",
+        "title": "42.3 The scalar Cauchy problem"
+      },
+      {
+        "id": "finite-propagation",
+        "title": "42.4 Why the causal kernel has light-cone support"
+      },
+      {
+        "id": "finite-speed",
+        "title": "Theorem 42.2 — finite propagation and the Pauli–Jordan support statement. For compact smooth data supported in a spatial ball of radius \\(R\\), the sol"
+      },
+      {
+        "id": "scalar-field",
+        "title": "42.5 The free scalar field and its common domain"
+      },
+      {
+        "id": "scalar-domain",
+        "title": "Theorem 42.3 — a tempered field on an invariant domain. Define, linearly in a complex spacetime test function,\n\\[\\phi(f)=a(R_\\kappa\\overline f)+a^\\dag"
+      },
+      {
+        "id": "scalar-locality",
+        "title": "Theorem 42.4 — positivity, commutators and local scalar fields. The vacuum two-point distribution and commutator are\n\\[W_\\kappa(z)=\\int d\\mu_\\kappa(k)"
+      },
+      {
+        "id": "poincare",
+        "title": "42.6 Positive energy and the connected Poincaré group"
+      },
+      {
+        "id": "scalar-poincare",
+        "title": "Theorem 42.5 — a covariant positive scalar representation. The maps (42.11) form a strongly continuous unitary representation with multiplication law "
+      },
+      {
+        "id": "positive-spectrum",
+        "title": "Theorem 42.6 — domains, spectrum and vacuum. The Hamiltonian in (42.13) is self-adjoint, nonnegative, with graph core \\(\\mathcal D_\\infty\\). The analo"
+      },
+      {
+        "id": "complex-scalar",
+        "title": "42.7 A complex scalar: independent particles and antiparticles"
+      },
+      {
+        "id": "charge-theorem",
+        "title": "Theorem 42.7 — a conserved charge with positive energy. Fix a nonzero charge unit \\(q\\). In the sector with \\(N_a\\) particle labels and \\(N_b\\) antipa"
+      },
+      {
+        "id": "propagators",
+        "title": "42.8 Causal Green functions and the Feynman prescription"
+      },
+      {
+        "id": "feynman-boundary",
+        "title": "Theorem 42.8 — a tested Feynman boundary prescription. With the spacetime Fourier convention of §42.1,\n\\[\\widetilde D_F(k^0,\\boldsymbol k)\n=\\frac{i}{2"
+      },
+      {
+        "id": "spacelike-correlations",
+        "title": "42.9 Spacelike correlations are compatible with locality"
+      },
+      {
+        "id": "spacelike-two-point",
+        "title": "Theorem 42.9 — a nonzero spacelike two-point function. On the spacelike region let \\(r=\\sqrt{|\\boldsymbol x|^2-s^2}>0\\). The restriction of the vacuum"
+      },
+      {
+        "id": "dirac-field",
+        "title": "42.10 A free Dirac field with two positive-energy species"
+      },
+      {
+        "id": "dirac-spin-sums",
+        "title": "Theorem 42.10 — normalized on-shell frames. Writing \\(\\not k=\\gamma^\\mu k_\\mu\\), the frames satisfy\n\\[(\\not k-\\kappa)U=0,\\quad(\\not k+\\kappa)V=0,\n\\qqu"
+      },
+      {
+        "id": "dirac-locality",
+        "title": "Theorem 42.11 — the causal Dirac anticommutator. As tested distributions,\n\\[\\{\\Psi_\\alpha(x),\\bar\\Psi_\\beta(y)\\}\n=[(i\\gamma^\\mu\\partial_\\mu+\\kappa)(-i"
+      },
+      {
+        "id": "dirac-poincare",
+        "title": "42.11 Spinor covariance, domains and the positive Dirac Hamiltonian"
+      },
+      {
+        "id": "spinor-unitarity",
+        "title": "Theorem 42.12 — unitary shell coefficients from nonunitary spin matrices. Define the unique two-by-two matrices\n\\[SU(k)=U(k')D_u(A,k),\\quad SV(k)=V(k'"
+      },
+      {
+        "id": "dirac-propagator",
+        "title": "42.12 The Dirac Feynman kernel"
+      },
+      {
+        "id": "proca",
+        "title": "42.13 A massive vector: constraints without gauge freedom"
+      },
+      {
+        "id": "massive-polarizations",
+        "title": "Theorem 42.13 — a complete positive polarization space. For each future massive k choose the three real polarizations\n\\[\\epsilon_r^0(k)=\\frac{k_r}{\\ka"
+      },
+      {
+        "id": "vector-propagator",
+        "title": "42.14 A vector propagator and a contact term"
+      },
+      {
+        "id": "maxwell",
+        "title": "42.15 The free Maxwell field on a positive physical space"
+      },
+      {
+        "id": "maxwell-locality",
+        "title": "Theorem 42.14 — local electromagnetic fields with positive norm. With all indices on F lowered, define\n\\[\\mathcal M_{\\mu\\nu,\\rho\\sigma}\n=\\eta_{\\nu\\sig"
+      },
+      {
+        "id": "coulomb-locality",
+        "title": "42.16 Why a Coulomb potential can be nonlocal"
+      },
+      {
+        "id": "vector-mass-limit",
+        "title": "42.17 What survives a vector mass limit"
+      },
+      {
+        "id": "bose-kar-kernel",
+        "title": "42.18 Bose and Kar's massive-wave problem: the normalized causal kernel"
+      },
+      {
+        "id": "massive-retarded-formula",
+        "title": "Theorem 42.15 — cone and interior response. With \\(s=x^0\\), \\(r=|x|\\), and \\(\\sigma=s^2-r^2\\), the retarded fundamental solution proved abstractly in "
+      },
+      {
+        "id": "bose-kar-boundary",
+        "title": "42.19 The complete source-plus-surface representation"
+      },
+      {
+        "id": "bose-kar-complete",
+        "title": "Theorem 42.16 — Bose–Kar representations with explicit hypotheses. For ε=±1,\n\\[\\begin{split}\n\\phi(x,t)&=\\mathcal V_\\epsilon[\\rho](x,t)\n +\\frac1{4\\pi}\\"
+      },
+      {
+        "id": "bose-kar-love",
+        "title": "The second route: total derivatives on the cone"
+      },
+      {
+        "id": "bose-kar-contour",
+        "title": "The first route: pole, branch cut, and its narrower hypotheses"
+      },
+      {
+        "id": "bose-kar-scope",
+        "title": "Massless limit and the Bhabha comparison"
+      },
+      {
+        "id": "wick-bilinears",
+        "title": "42.20 Local conserved currents: a construction of the products"
+      },
+      {
+        "id": "wick-domain",
+        "title": "Theorem 42.17 — smeared quadratic free fields. A normal-ordered quadratic polynomial in a single one of the above free multiplets of common mass and s"
+      },
+      {
+        "id": "quantitative-examples",
+        "title": "42.21 Three quantitative consequences"
+      },
+      {
+        "id": "history",
+        "title": "42.22 What the original papers did—and what has been reconstructed"
+      },
+      {
+        "id": "jordan-pauli-original",
+        "title": "Jordan and Pauli: replacing modes by spacetime commutators"
+      },
+      {
+        "id": "heisenberg-pauli-original",
+        "title": "Heisenberg and Pauli: canonical fields and the gauge obstruction"
+      },
+      {
+        "id": "pauli-weisskopf-bridge",
+        "title": "A scalar field with opposite charges"
+      },
+      {
+        "id": "problems",
+        "title": "42.23 Problems with complete solutions"
+      },
+      {
+        "id": "notation",
+        "title": "42.24 Notation and the boundary of the result"
+      },
+      {
+        "id": "sources",
+        "title": "42.25 Documentary sources and exact read limits"
+      }
+    ],
+    "read_status": "Anchor inventory only during C46 checkpoint; full required theorem/domain read pending, except C29 previously authored and reviewed"
+  },
+  {
+    "chapter": "44",
+    "sha256": "4b85d589c7a7c9e26d8b05ab51ef07fb55e21db6b8aacdc173b4655878052cc8",
+    "status": "Author manuscript in progress. Regulated exact results, conditional scattering statements and formal continuum coefficients are distinguished. Independent chapter review is separate.",
+    "anchors": [
+      {
+        "id": "experiment",
+        "title": "44.1 A photon changes direction: state, amplitude and count"
+      },
+      {
+        "id": "regulator",
+        "title": "44.2 A finite-volume model with an exact interaction"
+      },
+      {
+        "id": "bounded-dyson",
+        "title": "44.3 Time ordering and an exact bounded Dyson theorem"
+      },
+      {
+        "id": "bounded-evolution",
+        "title": "Theorem 44.1 — norm-convergent time ordering. Let B(s) be an integrable, piecewise norm-continuous bounded Hermitian operator family on [a,b]. There i"
+      },
+      {
+        "id": "photon-cutoff",
+        "title": "44.4 Removing the photon occupation cap with a quantitative estimate"
+      },
+      {
+        "id": "occupation-limit",
+        "title": "Theorem 44.2 — a unitary finite-momentum interaction and its cap error. Fix the finite sets, L and real λ, and put \\(z=C_\\lambda\\int_s^t|h(v)|dv\\). Fo"
+      }
+    ],
+    "read_status": "Anchor inventory only during C46 checkpoint; full required theorem/domain read pending, except C29 previously authored and reviewed"
+  }
+]

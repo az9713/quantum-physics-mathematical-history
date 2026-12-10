@@ -1,0 +1,3 @@
+# C70 figure ledger (working)
+
+- `book/figures/ch70-rotating.svg` SHA256 a1b4274d3e12055badcb7f79cb6333cfe11ab075906a70d4265132ac0c7adcca. Generator `book/code/ch70-rotating-figure.py`, exact inputs and output `book/research/ch70-rotating-output.json`, CSV `ch70-rotating-data.csv`. x=ωr ranges −0.98 to 0.98 with 401 points, dimensionless energy density and analytic normalized cumulative energy/angular momentum; integrable singular endpoints omitted. Python 3.13.5, NumPy 2.2.6, Matplotlib 3.9.3. Author personally viewed full preview and both 334px left/right crops of 680px rendering; no experimental-data claim. Independent scientific figure and final-hash page checks pending.

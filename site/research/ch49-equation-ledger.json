@@ -1,0 +1,104 @@
+{
+  "chapter": "C49",
+  "status": "author-side equation map; independent review pending",
+  "equations": [
+    {
+      "eq": "49.1",
+      "claim": "Parity covariance of state-preparation and measurement probabilities",
+      "kind": "conditional identity",
+      "derivation": "Unitary conjugation and cyclicity of trace",
+      "source": "Modern reconstruction; no claim attributed as a displayed equation in LY56"
+    },
+    {
+      "eq": "49.2",
+      "claim": "Even/odd transition-amplitude decomposition and cross term",
+      "kind": "algebraic expansion",
+      "derivation": "Expand Tr(rho M† F M); Proposition 49.3 proves the cross trace vanishes under parity-even assumptions",
+      "source": "Modern reconstruction; compare LY56 pp. 255-256 and Appendix"
+    },
+    {
+      "eq": "49.3",
+      "claim": "Normalized monopole-plus-dipole directional rate model",
+      "kind": "selected truncated model",
+      "derivation": "Rotational covariance permits P dot p-hat at rank one; higher multipoles are explicitly excluded from this fit",
+      "source": "Modern parameterization compared with LY56 p. 255 Eq. (2)"
+    },
+    {
+      "eq": "49.4",
+      "claim": "Polar-angle rate after azimuthal integration",
+      "kind": "exact integral within model",
+      "derivation": "dOmega=sin(theta)dtheta dphi and azimuthal integration from 0 to 2pi",
+      "source": "LY56 p. 255 Eq. (2) is the comparison target"
+    },
+    {
+      "eq": "49.5-49.6",
+      "claim": "Forward/backward hemisphere means and alpha extraction",
+      "kind": "exact integration",
+      "derivation": "Integrate sin(theta) and cos(theta)sin(theta) separately on the two hemispheres",
+      "source": "LY56 p. 255 Eq. (2)"
+    },
+    {
+      "eq": "49.7-49.8",
+      "claim": "Factorized spin-reversal/direction double ratio",
+      "kind": "exact conditional algebra",
+      "derivation": "Form products of opposite cells and cancel E_s,D_d,N_0",
+      "source": "Modern estimator, not claimed as Lee-Yang apparatus"
+    },
+    {
+      "eq": "49.9",
+      "claim": "Independent-count Poisson likelihood",
+      "kind": "statistical model",
+      "derivation": "Product of four Poisson probability masses conditional on nuisance parameters",
+      "source": "Modern inference model"
+    },
+    {
+      "eq": "49.10-49.11",
+      "claim": "Large-count delta-method variance",
+      "kind": "asymptotic approximation",
+      "derivation": "Delta method for signed log-count ratio followed by q=tanh(log(r)/2)",
+      "source": "Modern inference model; excludes systematics unless nuisance parameters are fit"
+    },
+    {
+      "eq": "49.12",
+      "claim": "Response-folded count expectation",
+      "kind": "measurement model",
+      "derivation": "Integrate differential decay rate against exposure and calibrated response; add background expectation",
+      "source": "Modern measurement reconstruction"
+    },
+    {
+      "eq": "49.13",
+      "claim": "Parity eigenstate has zero expectation of a parity-odd dipole operator",
+      "kind": "exact conditional identity",
+      "derivation": "Conjugate expectation by parity; it equals its own negative",
+      "source": "Modern reconstruction; LY56 pp. 254-255 discusses EDM sensitivity"
+    },
+    {
+      "eq": "49.14",
+      "claim": "Mirror-scattering intensity ratio for even plus odd amplitudes",
+      "kind": "exact two-amplitude model",
+      "derivation": "Mirror-related amplitudes are a_+(1+xi) and a_+(1-xi); square their moduli",
+      "source": "Modern reconstruction of the selected LY56 p. 254 comparison"
+    },
+    {
+      "eq": "49.15",
+      "claim": "Complementary helicity projectors for a massless two-component mode; positive-energy sign under the selected Hamiltonian.",
+      "kind": "exact finite-dimensional Pauli-algebra identity plus plane-wave eigenvalue calculation",
+      "derivation": "Use sigma_i sigma_j=delta_ij I+i epsilon_ijk sigma_k and symmetry of p-hat_i p-hat_j to show Q^2=I; expand Pi_±=(I±Q)/2; substitute the plane wave in H=+sigma·p.",
+      "source": "Modern derivation of the model stated in LY57 Eq. (1) and p. 1671 Eq. (3); APS metadata and indexed text inspected, original page images not visually inspected."
+    },
+    {
+      "eq": "49.16",
+      "claim": "Declared Weyl gamma-matrix basis with gamma5=diag(-I,+I).",
+      "kind": "matrix convention and exact Clifford representation",
+      "derivation": "Direct multiplication gives the declared gamma5 and alpha block signs under metric (+---).",
+      "source": "Modern convention reconstruction; not a source equation quoted from LY57."
+    },
+    {
+      "eq": "49.17",
+      "claim": "Massless Dirac Hamiltonian is block diagonal with helicity +1 on right-chiral positive-energy states and −1 on left-chiral positive-energy states.",
+      "kind": "exact block-diagonal Dirac-equation calculation",
+      "derivation": "Multiply the declared gamma matrices to get alpha^i=diag(-sigma^i,+sigma^i); solve H u=|p|u in each block.",
+      "source": "Modern convention reconstruction, not an equation quoted from LY57."
+    }
+  ]
+}

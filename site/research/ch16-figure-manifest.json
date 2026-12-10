@@ -1,0 +1,83 @@
+{
+  "figures": [
+    {
+      "id": "fig-ball",
+      "file": "ch16-ball.svg",
+      "purpose": "Diffraction shape of spherical-step Born transform",
+      "equations": [
+        "16.18"
+      ],
+      "inputs": {
+        "ka": [
+          0.2,
+          1,
+          3,
+          6
+        ],
+        "angle_degrees": [
+          0,
+          180
+        ]
+      },
+      "normalization": "|fB|²/(g²a²)",
+      "limitation": "first Born shape; no empirical data",
+      "sha256": "7c49700e97e1898033540fff1320cb63fed33061ec54b6fdfc1737735f713712",
+      "code": "../code/ch16-compute.py",
+      "data_checks": "../code/ch16-results.json",
+      "scientific_independent_review": "pending",
+      "rendered_inspection": "author viewed desktop figure screenshots; mobile opening and horizontal-figure access checked; final browser report ch16-validation.json"
+    },
+    {
+      "id": "fig-low-energy",
+      "file": "ch16-low-energy.svg",
+      "purpose": "Exact radial test of weak-coupling approximation",
+      "equations": [
+        "16.24",
+        "16.27",
+        "16.11"
+      ],
+      "inputs": {
+        "g_length": [
+          0,
+          1.8
+        ],
+        "error_curve_g": 0.6,
+        "ka": [
+          0.03,
+          10
+        ]
+      },
+      "normalization": "as/a and |f0-f0B|/a",
+      "limitation": "right curve angular-average amplitude, not forward/full differential cross section",
+      "sha256": "235f6ac476346c23aea3889a69a0e593e6310ad0aabc41916b2856b8f2e807d9",
+      "code": "../code/ch16-compute.py",
+      "data_checks": "../code/ch16-results.json",
+      "scientific_independent_review": "pending",
+      "rendered_inspection": "author viewed desktop figure screenshots; mobile opening and horizontal-figure access checked; final browser report ch16-validation.json"
+    },
+    {
+      "id": "fig-hydrogen",
+      "file": "ch16-hydrogen.svg",
+      "purpose": "Integrated elastic/excitation Born cross sections with threshold speed factor",
+      "equations": [
+        "16.52",
+        "16.53"
+      ],
+      "inputs": {
+        "mu_over_mt": 1,
+        "gamma_squared": 1,
+        "energy_over_gap": [
+          0.03,
+          100
+        ]
+      },
+      "normalization": "sigma/(pi b²)",
+      "limitation": "distinguishable projectile, fixed proton, first order, no empirical accuracy claim",
+      "sha256": "fe6abd448cf331a7fe83a0096c51fdd7ddc5cff8d8905de917bc541d58d42b8a",
+      "code": "../code/ch16-compute.py",
+      "data_checks": "../code/ch16-results.json",
+      "scientific_independent_review": "pending",
+      "rendered_inspection": "author viewed desktop figure screenshots; mobile opening and horizontal-figure access checked; final browser report ch16-validation.json"
+    }
+  ]
+}

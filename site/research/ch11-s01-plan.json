@@ -1,0 +1,98 @@
+{
+  "id": "C11-S01",
+  "title": "From optical dispersion to two-step quantum scattering",
+  "owner": "root",
+  "status": "complete mathematical manuscript; bounded mathematical and historical reviews passed; full original-source reconstruction unfinished",
+  "manuscript": "chapters/ch11-s01.html",
+  "dependency_contract": "C11 finite-array/oscillator algebra, C07 Fourier and canonical conventions, C01 Maxwell modes and C08 field conventions. All additional finite-dimensional state evolution and finite-mode coupling hypotheses explicitly stated and required response proofs supplied; not an interacting-QED construction.",
+  "sections": [
+    {
+      "id": "S01.1",
+      "title": "Two notes and an argument about negative dispersion",
+      "task": "Actual original May10/Aug30,1924 Kramers notes, Breit reply and publication-vs-letter dates; negative oscillator strengths are signed response contributions, not negative-mass particles."
+    },
+    {
+      "id": "S01.2",
+      "title": "Classical response on an explicitly assumed action-angle torus",
+      "task": "Finite Fourier dipole, retarded linearized Hamiltonian response, phase average and full derivative formula with switch-on/domain justification."
+    },
+    {
+      "id": "S01.3",
+      "title": "What correspondence replaces",
+      "task": "Normalize original ordinary-frequency/action variables to angular variables; exact Taylor finite-difference error; quantization/correspondence as postulates distinct from that theorem."
+    },
+    {
+      "id": "S01.4",
+      "title": "A finite-mode radiation model",
+      "task": "Define mode basis/normalization, canonical oscillator assumptions, dipole approximation and domain; derive two intermediate-state paths and signs."
+    },
+    {
+      "id": "S01.5",
+      "title": "The second-order time integral",
+      "task": "Exact finite-time integral, resonant limits, nonresonant transient bound, no unproved divergent time integral."
+    },
+    {
+      "id": "S01.6",
+      "title": "Energy resolution and differential cross section",
+      "task": "Prove sinc-square integral and approximate identity, explicitly justify continuum/golden-rule regime and flux/mode density factors; distinguish full model theorem from physical continuum approximation."
+    },
+    {
+      "id": "S01.7",
+      "title": "Elastic and inelastic examples",
+      "task": "Polarization, Raman shift, anti-Stokes condition, destructive path interference, nonuniqueness/selection, far-field classical cross-check."
+    },
+    {
+      "id": "S01.8",
+      "title": "Problems with complete solutions",
+      "task": "All new examples solved stepwise; scientificfigures from exact finite models."
+    }
+  ],
+  "sources": [
+    {
+      "id": "K1924MAY",
+      "file": "sources/primary/ch11s01_kramers1924_may.pdf",
+      "original": "Nature113,673–674,10May1924; letter Copenhagen25March",
+      "inspection": "Both complete original page images673–674 actually viewed/read; secondpage also contains unrelated letters, not attributed to Kramers."
+    },
+    {
+      "id": "K1924AUG",
+      "file": "sources/primary/ch11s01_kramers1924_august.pdf",
+      "original": "Nature114,310–311,30August1924; Kramers letter Copenhagen22July; Breit precedingletter310",
+      "inspection": "Both original pageimages actually viewed/read, Kramers begins bottomright310 and ends upperright311; formulas1*,2* and derivative/difference prescription read."
+    },
+    {
+      "id": "KH1925",
+      "doi": "10.1007/BF02980624",
+      "inspection": "Publisher metadata and references only; originalfull28pages unavailable through checkedroute. HTTP200 response was HTML, notPDF, and no successful original download is claimed."
+    },
+    {
+      "id": "KUHN1925",
+      "doi": "10.1007/BF01328322",
+      "inspection": "Publisher abstract/metadata; originalfulltext notobtained. An institutional offprint catalogue route located, notyetread."
+    },
+    {
+      "id": "THOMAS1925",
+      "doi": "10.1007/BF01558908",
+      "inspection": "Publisher metadata; originalfullpage notobtained."
+    }
+  ],
+  "not_claimed": [
+    "Every exactoriginal argument reconstructed before collation",
+    "Causal linewidth derived from switch-on",
+    "Complete minimal-coupling/multipolar gauge equivalence",
+    "Ultraviolet-complete interacting QED",
+    "Convergent arbitrary-order radiation perturbation",
+    "Finite-time energy delta exact",
+    "A source-access failure makes a paper unnecessary"
+  ],
+  "independent_review": "actual_mathematical_manuscript_ready_for_review; historical_full1925corpus_notclaimed",
+  "counts": {
+    "numbered_equations": 43,
+    "fully_solved_problems": 7,
+    "scientific_figures": 2,
+    "words_including_math_sources": 6643
+  },
+  "manuscript_sha256": "1d9ae6ca8ac18e45f507c535941c6b9eb9761b5ac0906815581bb429e20df6da",
+  "author_validation": "mathlayout1440/390pass462containers0errors; completebrowsercheckrunning",
+  "computations": "figures/ch11_s01_figures.py; code/ch11s01-results.json"
+}

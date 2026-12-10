@@ -1,0 +1,426 @@
+{
+  "chapter": "C03",
+  "title": "Atoms made countable: Brownian motion and quantum specific heats",
+  "manuscript": "book/chapters/ch03.html",
+  "date": "2026-12-08",
+  "status": "substantial_author_draft_independent_review_pending",
+  "drafting_model": "inherited parent model; exact identifier not exposed to author agent",
+  "prerequisites": [
+    {
+      "chapter": "C01",
+      "anchors": [
+        "canonical-proposition",
+        "canonical",
+        "mode-limit",
+        "measures"
+      ],
+      "use": "Exact geometric canonical oscillator excitation law; periodic-box lattice counting and real-mode convention; measure Jacobian comparison"
+    }
+  ],
+  "scope": {
+    "brownian": "Classical historical bridge and quantitative molecular inference; explicitly not evidence that Brownian translation requires quantization",
+    "specific_heat": "1907 transfer of Planck oscillator excitation statistics to material vibrations, original correction, classical/high/low-temperature limits",
+    "debye": "Scoped modern reconstruction of bulk isotropic acoustic density and cutoff, not exhaustive reconstruction of 51-page1912 elastic-boundary analysis",
+    "not_claimed": [
+      "General random-walk convergence theorem",
+      "Construction of a Wiener process",
+      "Arbitrary-data heat-equation uniqueness",
+      "Nonlinear fluid existence/uniqueness",
+      "Dynamical quantum harmonic-oscillator spectrum",
+      "Universality of T-cubed total heat capacity",
+      "Independent experimental reanalysis of Perrin or Weber datasets"
+    ]
+  },
+  "results": [
+    {
+      "id": "C03-R01",
+      "anchor": "osmotic-model",
+      "category": "exact_result_in_statistical_model",
+      "equations": "3.1–3.2",
+      "statement": "Ideal factorized positional weight V^M implies Pi=n k_B T",
+      "hypotheses": [
+        "Dilute independent centers",
+        "Fixed internal/solvent factors independent of partition position",
+        "Canonical free energy prescription",
+        "Fixed T,M"
+      ],
+      "proof": "Explicit volume derivative",
+      "source": "Einstein1905 §§1–2",
+      "review": "pending"
+    },
+    {
+      "id": "C03-R02",
+      "anchor": "einstein-relation",
+      "category": "conditional_transport_relation",
+      "equations": "3.3–3.8",
+      "statement": "D=mu k_B T and force-free n_t=D n_xx",
+      "hypotheses": [
+        "Ideal isothermal osmotic law",
+        "Scalar constant weak-force mobility",
+        "Constant Fick diffusion coefficient",
+        "Zero equilibrium flux",
+        "Nonzero weak test force",
+        "Number conservation and stated regularity"
+      ],
+      "proof": "Slab force balance, matching zero-flux equilibrium, interval conservation",
+      "source": "Einstein1905 §3",
+      "review": "pending"
+    },
+    {
+      "id": "C03-R03",
+      "anchor": "increment-model",
+      "category": "controlled_local_consistency",
+      "equations": "3.9–3.11",
+      "statement": "Symmetric increment update has generator D d2/dx2 on bounded-third-derivative test profiles under moment scaling",
+      "hypotheses": [
+        "Normalized homogeneous symmetric increments",
+        "Finite third absolute moment",
+        "E delta2/(2tau) tends D",
+        "E abs(delta)3/tau tends0"
+      ],
+      "proof": "Explicit Taylor integral-remainder bound",
+      "boundary": "No iterated-evolution convergence theorem claimed; physical coarse-graining intervals cannot literally shrink below inertia time",
+      "review": "pending"
+    },
+    {
+      "id": "C03-R04",
+      "anchor": "gaussian-integral",
+      "category": "analytic_lemma",
+      "equations": "3.12",
+      "statement": "Zeroth, second and fourth Gaussian integrals",
+      "proof": "Plane integral in polar coordinates, scaling, integration-by-parts recurrence",
+      "review": "pending"
+    },
+    {
+      "id": "C03-R05",
+      "anchor": "heat-kernel",
+      "category": "explicit_PDE_solution",
+      "equations": "3.13–3.20",
+      "statement": "Normalized whole-line point-source kernel, weak point initial condition, moments, smooth decaying-data convolution; explicitly scoped L2 uniqueness",
+      "hypotheses": [
+        "D>0 constant",
+        "Whole line, no boundaries",
+        "t>0",
+        "Bounded test function continuous at zero for point initial limit",
+        "Smooth rapidly decreasing initial data for convolution discussion",
+        "Explicit decay, norm-limit and differentiation conditions for uniqueness"
+      ],
+      "proof": "Gaussian ansatz, derivatives, integrals, compact/tail estimate, mean-value bound, energy identity",
+      "numerics": "50-digit quadratures for normalization, second and fourth moments at t=.25,1,4 D=1",
+      "review": "pending"
+    },
+    {
+      "id": "C03-R06",
+      "anchor": "stokes-drag",
+      "category": "exact_solution_in_creeping_flow_model",
+      "equations": "3.21–3.25",
+      "statement": "Explicit no-slip sphere field gives drag6pi eta a v and D=k_B T/(6pi eta a)",
+      "hypotheses": [
+        "Steady incompressible Newtonian creeping flow",
+        "Unbounded solvent",
+        "No slip",
+        "Continuum regime",
+        "Small Reynolds number",
+        "Linear weak-force response"
+      ],
+      "proof": "Direct divergence and vector-Laplacian component checks, surface stress, traction integration",
+      "boundary": "No uniqueness theorem claimed; near-wall/slip/molecular-scale failures noted",
+      "review": "pending"
+    },
+    {
+      "id": "C03-R07",
+      "anchor": "inverse-problem",
+      "category": "inverse_inference_under_model",
+      "equations": "3.26–3.28",
+      "statement": "Diffusion displacement inference, estimator variance2D²/K and first-order inverse sensitivities",
+      "hypotheses": [
+        "Known radius, viscosity, T, time, and molar gas constant for historical N_A inversion",
+        "Independent Gaussian displacements with known zero drift for estimator variance",
+        "Explicit independent localization-error model"
+      ],
+      "proof": "Inversion; second/fourth moments; square expansion; logarithmic differential",
+      "boundary": "Present SI definitions change inference direction; no simulation treated as experimental molecular evidence",
+      "review": "pending"
+    },
+    {
+      "id": "C03-R08",
+      "anchor": "einstein-capacity",
+      "category": "exact_result_in_oscillator_model",
+      "equations": "3.29–3.34",
+      "statement": "Classical mean k_B T versus discrete 3N oscillator C_V=3Nk_B x²e^x/(e^x-1)²; heat capacity equals energy variance/(k_BT²)",
+      "hypotheses": [
+        "3N independent one-dimensional equal-frequency oscillators",
+        "Excitation ladder j h nu_E with one state per level",
+        "Canonical probabilities",
+        "Frequency and level offsets independent of T at fixed V"
+      ],
+      "proof": "Gaussian classical means; inherited exact C01 canonical sum; explicit derivative; compact-temperature uniform summability",
+      "source": "Einstein1907 pp181–186",
+      "review": "pending"
+    },
+    {
+      "id": "C03-R09",
+      "anchor": "capacity-limits",
+      "category": "controlled_asymptotics",
+      "equations": "3.35–3.38",
+      "statement": "0<c_E<1, highT1-x²/12+x⁴/240+O(x⁶), lowT c_E~x²exp(-x)",
+      "proof": "Hyperbolic-sine inequality, Taylor remainders and reciprocal expansion, exact lowT ratio",
+      "review": "pending"
+    },
+    {
+      "id": "C03-R10",
+      "anchor": "acoustic-low-temperature",
+      "category": "exact_result_in_continuum_cutoff_model",
+      "equations": "3.39–3.44",
+      "statement": "Acoustic density proportional nu² yields C_D~9Nk_B J4(T/Theta_D)³, J4=24sum m^-4",
+      "hypotheses": [
+        "Bulk limit before Tto0",
+        "Three-dimensional isotropic linear acoustic dispersion",
+        "One longitudinal/two transverse polarizations",
+        "Frequency cutoff restoring3N modes",
+        "Mode thermal law inherited fromC01"
+      ],
+      "proof": "Prior lattice-count proof applied per branch; density normalization; differentiation under bounded mode derivative; explicit exponential integral tail; compact-uniform plus tail justification of series integration",
+      "source": "Debye1912 pp789–797",
+      "review": "pending"
+    }
+  ],
+  "historical_claims": [
+    {
+      "id": "C03-H01",
+      "claim": "1905 introduction offered a prediction and qualified identification with known Brownian motion; §5 proposed molecular-number measurement",
+      "source": "Einstein1905 introduction and §5",
+      "evidence_type": "contemporary_publication",
+      "review": "pending"
+    },
+    {
+      "id": "C03-H02",
+      "claim": "1907 specific-heat paper was received9November1906 and transferred Planck thermal statistics to matter",
+      "source": "Einstein1907 pp180–186,190",
+      "evidence_type": "contemporary_publication",
+      "review": "pending"
+    },
+    {
+      "id": "C03-H03",
+      "claim": "Diamond curve calibrated using Weber data via Landolt–Börnstein; one calibration point not independent evidence",
+      "source": "Einstein1907 pp189–190",
+      "evidence_type": "contemporary_publication_plus_explicit_modern_inference",
+      "review": "pending"
+    },
+    {
+      "id": "C03-H04",
+      "claim": "March1907 correction rejected compulsory optical activity of every thermal oscillator and positive-ion-only restriction",
+      "source": "Einstein1907 correction p800",
+      "evidence_type": "contemporary_correction",
+      "review": "pending"
+    },
+    {
+      "id": "C03-H05",
+      "claim": "Perrin retrospectively dated sedimentation route1908, credited Einstein/Smoluchowski, reported Langevin transmission and wall effect",
+      "source": "Perrin Nobellecture1926 named subsections",
+      "evidence_type": "retrospective_first_person_testimony_not_contemporary1905_record",
+      "review": "pending"
+    },
+    {
+      "id": "C03-H06",
+      "claim": "Debye1912 explicitly replaced single frequency with acoustic spectrum and finite cutoff",
+      "source": "Debye1912 pp789–794",
+      "evidence_type": "contemporary_publication",
+      "review": "pending"
+    }
+  ],
+  "sources": [
+    {
+      "id": "Einstein1905",
+      "files": [
+        "book/sources/primary/einstein_brownian1905_de.pdf",
+        "book/sources/primary/einstein_brownian1905_en.pdf"
+      ],
+      "source_urls": [
+        "https://myweb.rz.uni-augsburg.de/~eckern/adp/history/einstein-papers/1905_17_549-560.pdf",
+        "https://www.damtp.cam.ac.uk/user/gold/pdfs/teaching/einstein_brownian05.pdf"
+      ],
+      "access": "German original acquired12pages; Cowper translation11PDFpages including cover and beginning of1906paper. Translation page images inspected in two contact sheets; equations and source pagination checked.",
+      "pages": "German549–560; translation printed1–18",
+      "notation_translation": "sourceP radius ->a; sourcek viscosity ->eta; sourceN molecular number ->N_A; RT/N ->k_B T"
+    },
+    {
+      "id": "Einstein1907",
+      "files": [
+        "book/sources/primary/einstein1907_specific_de.pdf"
+      ],
+      "source_urls": [
+        "https://myweb.rz.uni-augsburg.de/~eckern/adp/history/einstein-papers/1907_22_180-190.pdf"
+      ],
+      "access": "All11originalGerman page images inspected in two contact sheets; no machine-readable text layer",
+      "pages": "180–190",
+      "notation_translation": "source beta nu/T ->h nu/(k_B T); source x=T/(beta nu) is reciprocal of ourx"
+    },
+    {
+      "id": "Einstein1907correction",
+      "files": [
+        "book/sources/primary/einstein1907_specific_correction_de.pdf"
+      ],
+      "source_urls": [
+        "https://myweb.rz.uni-augsburg.de/~eckern/adp/history/einstein-papers/1907_22_800.pdf"
+      ],
+      "access": "Full one-page original image inspected",
+      "pages": "800"
+    },
+    {
+      "id": "Perrin1926",
+      "source_urls": [
+        "https://www.mit.edu/~kardar/research/seminars/motility/PerrinNobelLecture.html"
+      ],
+      "access": "Named source sections read via webpage; retrospectivelecture explicitly labeled",
+      "pages": "Named sections rather than unstated scan-page claim"
+    },
+    {
+      "id": "Debye1912",
+      "files": [
+        "book/research/ch03-debye1912.pdf"
+      ],
+      "source_urls": [
+        "https://gilles.montambaux.com/files/histoire-physique/Debye-1912.pdf"
+      ],
+      "access": "Opening source text read; exact page images789,792,795–797inspected. Remaining elastic-analysis pages not claimed audited.",
+      "pages": "Relevant789–797; fullpaper789–839"
+    },
+    {
+      "id": "SI2026",
+      "source_urls": [
+        "https://www.bipm.org/en/publications/si-brochure"
+      ],
+      "access": "Official9thedition V4.01June2026 PDF inspected for exact defining values, §2.2 printed123–124; webpage only used to find actualPDF",
+      "pages": "123–124"
+    }
+  ],
+  "notation": [
+    {
+      "symbol": "M",
+      "meaning": "Number of suspended grains",
+      "domain": "positive integer",
+      "units": "1",
+      "scope": "Brownian sections"
+    },
+    {
+      "symbol": "n(x,t)",
+      "meaning": "grain number density homogeneous in transverse coordinates",
+      "domain": "nonnegative function",
+      "units": "m^-3",
+      "scope": "Brownian sections; not occupation index"
+    },
+    {
+      "symbol": "Pi",
+      "meaning": "osmotic pressure",
+      "units": "Pa"
+    },
+    {
+      "symbol": "F,Phi",
+      "meaning": "external force and potential energy pergrain",
+      "units": "N,J",
+      "scope": "one-coordinate Brownian force balance"
+    },
+    {
+      "symbol": "J,D,mu",
+      "meaning": "number flux, scalar diffusion coefficient, mobility",
+      "units": "m^-2 s^-1,m²/s,m/(N s)"
+    },
+    {
+      "symbol": "f,G_D",
+      "meaning": "one-coordinate probability density and whole-line heat kernel",
+      "units": "m^-1"
+    },
+    {
+      "symbol": "a,eta",
+      "meaning": "sphere radius and dynamic viscosity",
+      "units": "m,Pa s",
+      "scope": "Stokes inference"
+    },
+    {
+      "symbol": "N_A,R_gas",
+      "meaning": "Avogadro and molar gas constants",
+      "units": "mol^-1,J/(mol K)"
+    },
+    {
+      "symbol": "N",
+      "meaning": "number of atoms represented by3Noscillators",
+      "units": "1",
+      "scope": "solid sections; explicit new local scope"
+    },
+    {
+      "symbol": "q,p",
+      "meaning": "classical oscillator coordinate and momentum",
+      "units": "m,kg m/s",
+      "scope": "3.5 only; q_E distinguishes canonical occupationfactor"
+    },
+    {
+      "symbol": "nu_E,Theta_E,epsilon_E",
+      "meaning": "Einstein oscillator frequency, characteristic temperature, excitation spacing",
+      "units": "Hz,K,J"
+    },
+    {
+      "symbol": "x",
+      "meaning": "h nu_E/(k_B T)=Theta_E/T",
+      "units": "1",
+      "scope": "solid same convention asC01"
+    },
+    {
+      "symbol": "g_D,nu_D,Theta_D",
+      "meaning": "bulk cutoff mode density, cutofffrequency, characteristictemperature",
+      "units": "Hz^-1,Hz,K"
+    },
+    {
+      "symbol": "J_4",
+      "meaning": "explicit positive dimensionless acoustic integral",
+      "units": "1"
+    }
+  ],
+  "figures": [
+    {
+      "id": "3.1",
+      "file": "book/figures/ch03-diffusion.svg",
+      "definition": "Exact heatkernel D=1um²/s at .25,1,4s; probability-preserving standard-normal collapse",
+      "data_type": "computed_model",
+      "checks": "Normalization and moments quadrature; coordinate and scaled-density Jacobians stated; preview inspected",
+      "independent_visual_review": "pending"
+    },
+    {
+      "id": "3.2",
+      "file": "book/figures/ch03-capacity.svg",
+      "definition": "Exact Einstein heatcapacity and acoustic cutoff integral at equal assigned characteristictemperatures, lowT asymptote",
+      "data_type": "computed_model_no_experimental_points",
+      "checks": "Numerical derivative,50digit quadrature and series integral consistency; preview inspected",
+      "independent_visual_review": "pending"
+    }
+  ],
+  "computations": {
+    "script": "book/figures/ch03_figures.py",
+    "output": "book/code/ch03-results.json",
+    "status": "executed_pass",
+    "precision": "numpyfloat64plots;mpmath50decimaldigitquadratures",
+    "independent_numerical_review": "pending"
+  },
+  "author_validation": {
+    "script": "book/code/ch03_check.py",
+    "output": "book/research/ch03-author-checks.json",
+    "status": "passed_author_side_symbolic_TeX_links_DOM_checks",
+    "independent_review": "not_performed_by_author",
+    "summary": {
+      "rendered_math_containers": 550,
+      "math_errors": 0,
+      "desktop_width": 1440,
+      "mobile_width": 390,
+      "page_horizontal_overflow": false,
+      "figures_local_scroll_on_mobile": true,
+      "print_solutions_opened": 5,
+      "equation_tags_checked": 44,
+      "tex_segments": 552
+    }
+  },
+  "open_editorial_obligations": [
+    "Independent different-model mathematics and history review",
+    "Repair and recheck material review findings",
+    "Independent visualscientific review distinguished from author render inspection"
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "artifact": "Chen Ning Yang life portrait source ledger",
+  "ledger_version": 1,
+  "status": "author draft; independent historical review pending",
+  "sources": [
+    {
+      "id": "chronology",
+      "citation": "Chen Ning Yang, Important Events in the Life of Chen Ning Yang, Chinese-language retrospective chronology hosted by IAS Tsinghua; its first page says originally published in a 2002 book and revised by Yang in 2010.",
+      "url": "https://www.ias.tsinghua.edu.cn/en/Events2022.pdf",
+      "local_file": "book/research/life-yang-chronology-2010.pdf",
+      "sha256": "B76098EFF9F3F2695D7C938EFB2F9726BD45F3FD8F4968F21518592B8B6BDE7C",
+      "read_scope": "Chinese-language PDF, 12 pages. Pages 1-10 rendered and visually inspected as PNGs life-yang-chronology-p1.png through p10.png; pages 11-12 additionally rendered and visually inspected during repair as life-yang-luna-chronology-p11.png and p12.png. Page 11 was also independently inspected by Terra at book/reviews/life-yang-terra-chronology-p11.png. Text extraction and page images were used for locators. A separate 2011 English chronology titled Important Events of Yang exists but was not used or inspected.",
+      "evidence": "Printed p. 1 documents its stated 2002 publication / Yang 2010 revision and 1 October 1922 birth date; pp. 2-5 education, Allison work, IAS, marriage, friendship rupture, family reunions, father separation and 1971 visit; p. 10 2003-2004 events and entries labelled 2010 responses; p. 11 2015 citizenship and 2016 collider controversy; pp. 11-12 later events through 2021.",
+      "limits": "Retrospective source. Although p. 1 says Yang revised the chronology in 2010, the hosted copy includes entries through 2021; authorship or approval of post-2010 additions is not established. It does not by itself independently corroborate private memory. No associated letters or administrative files collated."
+    },
+    {
+      "id": "adler",
+      "citation": "Stephen L. Adler, Chen Ning Yang Retrospective, Institute for Advanced Study, 2026.",
+      "url": "https://www.ias.edu/ideas/chen-ning-yang-retrospective",
+      "read_scope": "Full article text accessed online; relevant passages on family, education, Chicago, IAS, scientific work, relationships, Mills, Lee, and Tsinghua return read.",
+      "evidence": "Scholarly narrative and verbatim attributed recollections from Yang's Selected Papers and Commentaries, with page citations; directly gives Weng Fan marriage date 24 December 2004 and Yang's 1965 Stony Brook acceptance / stated 1966 start.",
+      "limits": "Yang's 1983 and 2013 books were not inspected directly. Any quoted recollection is accessed through Adler's selection and framing."
+    },
+    {
+      "id": "tsinghua_bio",
+      "citation": "Tsinghua University, Chen Ning Yang – Biography, reproduced from the Nobel Lectures biography and linked vita.",
+      "url": "https://www.tsinghua.edu.cn/en/info/1244/2414.htm",
+      "read_scope": "Web text read.",
+      "evidence": "English name and aliases, parents, education, appointments, marriage, children, and account of meeting Chih-Li Tu.",
+      "limits": "Older Nobel-derived biography; states 22 September 1922, in conflict with the Chinese chronology and Royal Society record. Says Yang taught at Tu's high school; this is compatible with a later chance encounter in Princeton and does not establish an inconsistent first-meeting date."
+    },
+    {
+      "id": "royal",
+      "citation": "Royal Society, Chen Ning Yang authority record NA4028.",
+      "url": "https://catalogues.royalsociety.org/calmview/Record.aspx?id=NA4028&src=CalmView.Persons",
+      "read_scope": "Catalogue metadata read.",
+      "evidence": "Authorized English form, aliases, birth 1 October 1922, death 18 October 2025, M.Sc. 1945, spouse/marriage metadata (including Weng Fan, m. 2005), Stony Brook/institute directorship year 1965, places and scientific fields.",
+      "limits": "Authority record, not a civil registration or appointment record or personal statement; its marriage year and Stony Brook date differ in granularity from the Chinese chronology and Adler."
+    },
+    {
+      "id": "obituary",
+      "citation": "Tsinghua University, Honoring the life and legacy of Professor Chen Ning Yang, 2025.",
+      "url": "https://www.tsinghua.edu.cn/en/info/1244/14521.htm",
+      "read_scope": "Institutional obituary read.",
+      "evidence": "Death in Beijing 18 October 2025, age 103, major appointments and public contributions.",
+      "limits": "Institutional summary; not used to infer private motivations."
+    },
+    {
+      "id": "parity1956",
+      "citation": "T. D. Lee and C. N. Yang, Question of Parity Conservation in Weak Interactions, Physical Review 104, 254-258 (1956), DOI 10.1103/PhysRev.104.254.",
+      "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.104.254",
+      "local_images": [
+        {
+          "file": "book/research/ch49-lee-yang-page-1.png",
+          "sha256": "D22D10147D70F08B26D8CF2C4BF3635FF1B132AC2DD9DB14AF7C71DC3DA10EEF",
+          "scope": "first printed page; visually inspected for title, byline, affiliation, and received date"
+        },
+        {
+          "file": "book/research/ch49-lee-yang-page-2.png",
+          "sha256": "18856EA668E340FFEDBD6B96B5AE665C2A39C91E5B73B005042715E98BBA24B3",
+          "scope": "not inspected for this portrait"
+        },
+        {
+          "file": "book/research/ch49-lee-yang-page-3.png",
+          "sha256": "9E8D1F6DFCDE7A5399FB52974043576E63C7A2C37CCDD94EC11781E905B8D570",
+          "scope": "not inspected for this portrait"
+        },
+        {
+          "file": "book/research/ch49-lee-yang-page-4.png",
+          "sha256": "324A7F0F6CC0667F61B8EA4F19E8C4E3AD282EA8EF7092F949783CAB719BB814",
+          "scope": "not inspected for this portrait"
+        },
+        {
+          "file": "book/research/ch49-lee-yang-page-5.png",
+          "sha256": "E11BEA0519CDD8886858AA6EFDB9EF275CD5A538F847223EF805E6A9572A03D1",
+          "scope": "not inspected for this portrait"
+        }
+      ],
+      "read_scope": "First page image visually inspected; APS metadata and abstract record read.",
+      "evidence": "Byline order Lee then Yang; first-page received date 22 June 1956; APS metadata publication date 1 October 1956 and 1957 erratum.",
+      "limits": "Pages 255-258 not read for this portrait. No technical interpretation or complete claim of source collation."
+    },
+    {
+      "id": "yangmills1954",
+      "citation": "C. N. Yang and R. L. Mills, Conservation of Isotopic Spin and Isotopic Gauge Invariance, Physical Review 96, 191-195 (1954), DOI 10.1103/PhysRev.96.191.",
+      "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.96.191",
+      "local_file": "book/research/ch48-yang-mills-1954.pdf",
+      "sha256": "E53AD052147657136A51BB912AAB394A814931F1152C96965CB2A1924EAA8EBF",
+      "read_scope": "First page of local source excerpt visually inspected; APS metadata read.",
+      "evidence": "Title/byline, Brookhaven affiliation, received 28 June 1954 on inspected first page; APS publication date 1 October 1954, volume/pages, DOI.",
+      "limits": "The local file is an excerpt and full original article not read for this portrait. Coauthorship alone does not prove private division of labor."
+    },
+    {
+      "id": "newyorker1962",
+      "citation": "Jeremy Bernstein, A Question of Parity, The New Yorker, web page issue date displayed as 5 May 1962; print issue cited elsewhere as 12 May 1962.",
+      "url": "https://www.newyorker.com/magazine/1962/05/12/a-question-of-parity",
+      "read_scope": "Article text read online, including reporting on Lee, Yang, and experimental response.",
+      "evidence": "Contemporaneous profile and author-reported observations of close working collaboration.",
+      "limits": "Journalism, not transcript or complete private record; cannot explain the later-reported friendship rupture, establish a formal collaboration end date, or determine priority. Web page date and issue date differ."
+    },
+    {
+      "id": "leebrokenparity",
+      "citation": "T. D. Lee, Broken Parity, listed among Historical Papers in Selected Papers, vol. 3, ed. Gerald Feinberg, Birkhäuser Boston, 1986, contents start page 487.",
+      "urls": [
+        "https://link.springer.com/book/9780817633431",
+        "https://d-nb.info/860538524/04#page=2"
+      ],
+      "read_scope": "Publisher book metadata and digitized contents page inspected; essay itself not read.",
+      "evidence": "Existence/title/placement of a retrospective Lee-authored historical essay relevant to the dispute.",
+      "limits": "No assertions about its arguments or accuracy; full text was not inspected."
+    },
+    {
+      "id": "leeoralhistory",
+      "citation": "American Institute of Physics catalogue, Reminiscences of Tsung-dao Lee: Oral History, interviewer Harriet A. Zuckerman, Columbia University Oral History Research Office, 1964.",
+      "url": "https://history.aip.org/catalog/icos/5712.html",
+      "read_scope": "Catalogue entry only.",
+      "evidence": "Existence, interviewer, date, and repository description of a Lee oral history.",
+      "limits": "Transcript not accessed/read; no content claims made."
+    },
+    {
+      "id": "nobel",
+      "citation": "Nobel Prize, 1957 Physics award record and Chen Ning Yang Nobel lecture.",
+      "urls": [
+        "https://www.nobelprize.org/prizes/physics/1957/summary/",
+        "https://www.nobelprize.org/prizes/physics/1957/yang/lecture/"
+      ],
+      "read_scope": "Award record and lecture identified. Yang's banquet statement is reproduced in his 2010-amended timeline; full banquet transcript not independently collated.",
+      "evidence": "Shared 1957 award and contemporary public scientific/cultural statement.",
+      "limits": "The lecture does not settle private identity or later collaboration dispute."
+    }
+  ],
+  "claim_map": {
+    "LY01": [
+      "royal",
+      "chronology",
+      "tsinghua_bio"
+    ],
+    "LY02": [
+      "royal",
+      "obituary"
+    ],
+    "LY03": [
+      "chronology",
+      "tsinghua_bio"
+    ],
+    "LY04": [
+      "chronology",
+      "adler"
+    ],
+    "LY05": [
+      "chronology"
+    ],
+    "LY06": [
+      "chronology",
+      "tsinghua_bio",
+      "adler"
+    ],
+    "LY07": [
+      "chronology",
+      "tsinghua_bio"
+    ],
+    "LY08": [
+      "chronology",
+      "adler"
+    ],
+    "LY09": [
+      "chronology",
+      "tsinghua_bio",
+      "adler"
+    ],
+    "LY10": [
+      "adler",
+      "obituary"
+    ],
+    "LY11": [
+      "yangmills1954"
+    ],
+    "LY12": [
+      "parity1956",
+      "adler"
+    ],
+    "LY13": [
+      "parity1956",
+      "yangmills1954",
+      "nobel",
+      "chronology"
+    ],
+    "LY14": [
+      "newyorker1962",
+      "chronology"
+    ],
+    "LY15": [
+      "adler",
+      "leebrokenparity",
+      "leeoralhistory",
+      "chronology"
+    ],
+    "LY16": [
+      "newyorker1962",
+      "leebrokenparity",
+      "leeoralhistory",
+      "adler",
+      "chronology"
+    ],
+    "LY17": [
+      "chronology",
+      "tsinghua_bio",
+      "adler"
+    ],
+    "LY18": [
+      "chronology"
+    ],
+    "LY19": [
+      "chronology",
+      "adler",
+      "royal"
+    ],
+    "LY20": [
+      "chronology",
+      "obituary",
+      "royal",
+      "adler"
+    ],
+    "LY21": [
+      "nobel",
+      "chronology"
+    ],
+    "LY22": [
+      "chronology",
+      "obituary"
+    ],
+    "LY23": [
+      "chronology",
+      "adler",
+      "newyorker1962",
+      "leeoralhistory"
+    ]
+  },
+  "open_obligations": [
+    "Independent different-model history review of the exact HTML hash is pending.",
+    "The Lee oral-history transcript and his 1986 Broken Parity essay remain unread; catalogue and contents metadata are not treated as testimony.",
+    "Yang's 1983/2013 Selected Papers and his 2010 dispute-response essays have not been directly inspected; cited only through source-bounded descriptions.",
+    "The full 1956 Lee-Yang parity paper and full 1954 Yang-Mills paper were not read for this biography; only stated pages and publisher metadata were checked.",
+    "Exact first meeting with Chih-Li Tu is not established. Tsinghua says Yang taught at her school; the Chinese chronology says he chanced upon her in Princeton in 1949, which need not be their first meeting.",
+    "The Chinese chronology p. 4 says the friendship ruptured in 1962; it does not establish the formal end date of scientific collaboration. Cause and priority claims are not adjudicated.",
+    "The Royal Society catalogue lists Weng Fan marriage in 2005 while the Chinese chronology and Adler give 24 December 2004; the portrait selects 2004 and discloses the discrepancy.",
+    "The Royal Society lists 1965 for the Stony Brook institute/directorship; the Chinese chronology and Adler distinguish a 1965 appointment/offer from Yang's stated 1966 start.",
+    "Tsinghua's Chinese chronology dates the Tsinghua master's thesis to 1944; the Royal Society record lists M.Sc. 1945. The inspected evidence does not establish whether this reflects thesis submission versus degree award.",
+    "The Chinese chronology p. 1 states that Yang revised it in 2010, while the hosted copy runs through 2021; provenance/authorship of later additions is unknown."
+  ]
+}

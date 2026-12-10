@@ -1,0 +1,177 @@
+{
+  "chapter": "C18",
+  "title": "Heisenberg's uncertainty: theorem, measurement and interpretation",
+  "status": "author manuscript; source gaps tracked; not independently accepted",
+  "drafting_model": "inherited runtime; exact model identity not exposed",
+  "ownership": [
+    "chapters/ch18.html",
+    "research/ch18*",
+    "code/ch18*",
+    "figures/ch18*",
+    "sources/primary/ch18*"
+  ],
+  "dependencies_inspected": [
+    {
+      "file": "chapters/ch14.html",
+      "anchors": [
+        "states",
+        "spectral-probabilities",
+        "borel-calculus",
+        "weak-derivative",
+        "phase-extensions",
+        "plancherel-theorem",
+        "line-operators",
+        "spectral-evolution",
+        "density-decomposition",
+        "tensor"
+      ],
+      "scope": "actual authored definitions, probability postulate, spectral domains, weak derivatives, Fourier transform, line operators, evolution, mixtures and tensor construction; not independent acceptance of C14"
+    },
+    {
+      "file": "chapters/ch17.html",
+      "anchors": [
+        "domain-theorem"
+      ],
+      "scope": "actual concurrent author interface for unitary domain transport; C18 derives concrete unitary itself"
+    }
+  ],
+  "notation": {
+    "inner_product": "conjugate linear first argument",
+    "A_B": "self-adjoint observables including domains",
+    "a_b": "real preparation means",
+    "Delta": "spectral rms preparation width",
+    "C_K": "real and imaginary centered cross inner product",
+    "X_P": "line particle position and momentum, P=-i hbar derivative",
+    "Q_Pi": "probe position and momentum",
+    "s_d": "particle/probe position rms width, length",
+    "r_rp": "particle/probe dimensionless quadratic phase chirp",
+    "g": "positive dimensionless calibrated coupling",
+    "epsilon_eta": "state-dependent rms operator noise and disturbance, including bias",
+    "lambda_alpha_K": "optical wavelength, half-angle and transverse band limit; scoped optical section",
+    "tau": "hbar t/(2m s squared)",
+    "Fourier": "(2 pi hbar)^(-1/2) exp(-ipx/hbar)"
+  },
+  "results": [
+    {
+      "id": "C18-R01",
+      "anchor": "covariance-theorem",
+      "statement": "DeltaA²DeltaB² >= Re(z)²+Im(z)²",
+      "domain": "normalized psi in D(A) intersect D(B), A/B self-adjoint",
+      "proof": "complete residual projection proof and zero-variance branch",
+      "status": "author proved; independent review pending"
+    },
+    {
+      "id": "C18-R02",
+      "anchor": "commutator-theorem",
+      "statement": "operator commutator and symmetrized covariance identities",
+      "domain": "additional D(AB) intersect D(BA)",
+      "proof": "complete adjoint/product-domain calculation",
+      "status": "author proved"
+    },
+    {
+      "id": "C18-R03",
+      "anchor": "mixtures",
+      "statement": "countable mixture form inequality and common equality scalar",
+      "domain": "finite summed second moments",
+      "proof": "direct-sum norm and absolutely convergent cross sum",
+      "status": "author proved"
+    },
+    {
+      "id": "C18-R04",
+      "anchor": "domains",
+      "statement": "periodic interval boundary term and constant-state counterexample to naive CCR",
+      "domain": "periodic H1",
+      "proof": "complete boundary integration; Xpsi outside periodic momentum domain",
+      "status": "author proved"
+    },
+    {
+      "id": "C18-R05",
+      "anchor": "line-uncertainty",
+      "statement": "canonical covariance inequality and Fourier width product",
+      "domain": "H1(R) intersect D(X)",
+      "proof": "complete cutoff endpoint and tail bounds",
+      "status": "author proved"
+    },
+    {
+      "id": "C18-R06",
+      "anchor": "equality",
+      "statement": "all canonical determinant-equality vectors are chirped Gaussians; marginal-product equality iff no chirp; equality mixed states pure",
+      "domain": "same finite-variance line domain",
+      "proof": "complete weak ODE/integrating factor, normalization/moments/Fourier integral, direct-sum equality",
+      "status": "author proved"
+    },
+    {
+      "id": "C18-R07",
+      "anchor": "evolution",
+      "statement": "free Gaussian covariance evolution and focusing",
+      "domain": "Schwartz Gaussian family, free Hamiltonian",
+      "proof": "Fourier product rule and quadratic variance",
+      "status": "author proved; executed checks"
+    },
+    {
+      "id": "C18-R08",
+      "anchor": "measurement",
+      "statement": "translation pointer exact unitary, input-output, noise/change, convolution and conditional Gaussian",
+      "domain": "L2 unitary; operator identities on invariant Schwartz core; product input",
+      "proof": "Jacobian, partial Fourier, chain rule, Born density, Gaussian completion",
+      "status": "author proved"
+    },
+    {
+      "id": "C18-R09",
+      "anchor": "counterexample",
+      "statement": "swap measurement epsilon=0 and finite eta refutes unrestricted rms error-disturbance product",
+      "domain": "equal system/probe Hilbert spaces, Schwartz product input",
+      "proof": "explicit coordinate swap and second moments",
+      "status": "author proved"
+    },
+    {
+      "id": "C18-R10",
+      "anchor": "error-disturbance",
+      "statement": "epsilon eta+epsilon DeltaB+DeltaA eta >= absolute expected commutator/2",
+      "domain": "bounded SA model or explicitly invariant common product domain",
+      "proof": "complete commutator expansion, triangle and rms inequalities",
+      "status": "author proved; modern framework sourced separately"
+    },
+    {
+      "id": "C18-R11",
+      "anchor": "microscope",
+      "statement": "hard aperture first-zero scale finite, rms second moment infinite",
+      "domain": "specified scalar one-dimensional flat pupil, fixed wavelength approximation",
+      "proof": "complete Fourier integral and exact divergent truncated moment",
+      "status": "author proved; executed figure/check"
+    },
+    {
+      "id": "C18-R12",
+      "anchor": "historical-math",
+      "statement": "Gaussian width translation; Kennard residual identity; conditional angular example; record interference and finite-matrix time scale",
+      "domain": "locally stated Gaussian/H1/finite matrix assumptions",
+      "proof": "full calculations in sections18.10/18.11",
+      "status": "author proved; historical originals gaps separately recorded"
+    }
+  ],
+  "exercises": {
+    "count": 5,
+    "solutions": "all complete",
+    "core_proofs_deferred": 0
+  },
+  "figures": [
+    "figures/ch18-gaussians.svg",
+    "figures/ch18-aperture.svg"
+  ],
+  "numerical_code": "code/ch18_compute.py",
+  "numerical_output": "code/ch18-results.json",
+  "source_ledger": "research/ch18-source-ledger.md",
+  "remaining_obligations": "research/ch18-remaining-obligations.md",
+  "independent_reviews": {
+    "mathematics": "bounded mathematical pass after substantive recheck of ca8906a775d787583c4d17a9436d358108a65bba8b0a75465747702bda5bd699, R01-R12, five solutions, two figures; report reviews/ch18-mathematics.md; requested model gpt-6.2-astra, runtime identity not independently visible to reviewer",
+    "history": "root must route separate different-model review"
+  },
+  "acceptance": "not accepted: historical review and original-source access gaps remain; bounded mathematics pass recorded separately",
+  "freeze": {
+    "html_sha256": "ca8906a775d787583c4d17a9436d358108a65bba8b0a75465747702bda5bd699",
+    "html_bytes": 86140,
+    "validation": "research/ch18-validation.json",
+    "source_manifest": "research/ch18-source-manifest.json",
+    "independent_acceptance": false
+  }
+}

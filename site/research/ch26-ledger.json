@@ -1,0 +1,609 @@
+{
+  "chapter": "C26",
+  "title": "Born–Oppenheimer: electrons, nuclei and molecular geometry",
+  "status": "Repaired author draft with bounded independent mathematical pass at exact hash; separate historical review and listed source/corpus obligations remain open.",
+  "ownership": [
+    "book/chapters/ch26.html",
+    "book/research/ch26*",
+    "book/code/ch26*",
+    "book/figures/ch26*"
+  ],
+  "drafting_model": "runtime model identity not independently exposed in subagent context",
+  "independent_reviews": {
+    "mathematics": {
+      "status": "Bounded pass; all initial material findings resolved at exact repaired hash.",
+      "hash": "5a46c81bf7662dfd37beac7ba1bde5a1cccacdc3b57f617b64b6d37f79fdb9e2",
+      "report": "reviews/ch26-mathematics.md",
+      "evidence": "research/ch26-review-5a46c81b.json",
+      "requested_model": "gpt-6.2-astra per reviewer orchestration record; runtime identity not independently exposed",
+      "limits": "No formal verification, unrestricted continuum theorem, original-publication completeness, biography or historical acceptance."
+    },
+    "history": "pending root assignment"
+  },
+  "dependencies": [
+    {
+      "file": "chapters/ch13.html",
+      "anchors": [
+        "oscillator-ladder",
+        "hermite-completeness",
+        "separable-oscillators"
+      ],
+      "use": "normalized oscillator modes, completeness, product modes",
+      "status": "actual used proofs reread"
+    },
+    {
+      "file": "chapters/ch14.html",
+      "anchors": [
+        "self-adjoint-spectral",
+        "borel-calculus",
+        "plancherel-theorem"
+      ],
+      "use": "spectral representation, inverse gap estimates, Fourier domains",
+      "status": "actual used proofs reread; bounded independent review at hash0d8e0d44187be9f90a0f351a5293059a897565149642efd83d911ab7887b6a45"
+    },
+    {
+      "file": "chapters/ch15.html",
+      "anchors": [
+        "two-body",
+        "hardy",
+        "coulomb-selfadjoint",
+        "rotor-spectrum",
+        "free-three-dimensional"
+      ],
+      "use": "mass separation, Hardy, regular Coulomb realization, scalar angular spectrum, multidimensional weak derivative/core bridge",
+      "status": "Repaired C15 freeze c335dfa5543f7f0560b3a1de449b0f28daf5e3462881ff2240936e9cdc472e52; stable interfaces and new 3D bridge actually read. Repair owner reports matching-hash recheck without material blocker; root controls final acceptance."
+    }
+  ],
+  "sources": [
+    {
+      "id": "C26-SRC01",
+      "authors": [
+        "M. Born",
+        "R. Oppenheimer"
+      ],
+      "title": "Zur Quantentheorie der Molekeln",
+      "publication": "Annalen der Physik IV84(20),457–484(1927); cumulative389",
+      "doi": "10.1002/andp.19273892002",
+      "url": "https://archive.org/details/sim_annalen-der-physik_1927_84_20",
+      "master": "research/ch26-annalen1927-84-20.pdf",
+      "article": "research/ch26-born-oppenheimer1927.pdf",
+      "receipt": "25August1927 printed484",
+      "issue_public_day": "not independently established",
+      "inspection": "all28actualpageimages457–484viewed; OCR supplementary",
+      "rights": "research copies; no public deployment authorized; facsimiles not embedded in reader",
+      "access_notes": "Wiley web extraction full28pages; direct local downloads403. IA issue download200,11753482bytes; extracted source zero-based0–27.",
+      "literal_discrepancies": [
+        {
+          "pages": [
+            470,
+            472
+          ],
+          "equations": [
+            "54b",
+            "line after55",
+            "63",
+            "66"
+          ],
+          "finding": "Printed grouped signs conflict with the recurrence35 and restoring sign44–45. Modern derivation adopts plus H0 second coefficient and plus Vn second coefficient on left."
+        },
+        {
+          "pages": [
+            478
+          ],
+          "equations": [
+            "86"
+          ],
+          "finding": "No minus visible before W; oscillator recomputation uses87 and following normalized equation, with45 and109 as cross-checks."
+        },
+        {
+          "pages": [
+            478,
+            483
+          ],
+          "equations": [
+            "89",
+            "111"
+          ],
+          "finding": "Printed1/(4pi) ordinary frequency conflicts with87 and following oscillator equation; consistent value1/(2pi). Technical reviewer confirms from images; no cause, unseen erratum or novelty inferred."
+        },
+        {
+          "pages": [
+            481
+          ],
+          "equations": [
+            "99"
+          ],
+          "finding": "First numerator prints kappa squared; second equality and95,98,106 require kappa fourth. Reconstruction explicitly uses fourth."
+        }
+      ]
+    },
+    {
+      "id": "C26-SRC02",
+      "authors": [
+        "H.A.Bethe"
+      ],
+      "title": "J.Robert Oppenheimer",
+      "publication": "NAS BiographicalMemoirs71(1997),175–218; reprint from RoyalSociety14(1968),391–416",
+      "doi_original": "10.1098/rsbm.1968.0016",
+      "url": "https://www.nasonline.org/wp-content/uploads/2024/06/oppenheimer-j-robert.pdf",
+      "inspection": "web extracted text176–178; local download403; retrospective testimony",
+      "use": "Born invitation, doctorate spring1927, joint work; no private motives"
+    },
+    {
+      "id": "C26-SRC03",
+      "url": "https://www.aip.org/library/behind-the-scenes-at-the-oppenheimer-fireside-chat",
+      "inspection": "institutional webpage section NotesfromGöttingen; catalogueAR1999-6",
+      "use": "doctoral adviser and1926–1927setting; no underlying notebook collation"
+    },
+    {
+      "id": "C26-SRC04",
+      "authors": [
+        "M.Born",
+        "W.Heisenberg"
+      ],
+      "publication": "AnnalenIV74,1–31(1924); cumulative379",
+      "doi": "10.1002/andp.19243790902",
+      "inspection": "publishermetadata;1927comparisonactual457–458;1924originalnotcollated"
+    },
+    {
+      "id": "C26-SRC05",
+      "authors": [
+        "MaxBorn",
+        "KunHuang"
+      ],
+      "publication": "DynamicalTheoryofCrystalLattices,Clarendon,Oxford1954,xii+420pp",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000006137916",
+      "inspection": "cataloguemetadataonly;nooriginaltechnicalinspection"
+    },
+    {
+      "id": "C26-SRC06",
+      "authors": [
+        "M.Born",
+        "V.Fock"
+      ],
+      "publication": "BeweisdesAdiabatensatzes,ZPhys51,165–180(1928)",
+      "doi": "10.1007/BF01343193",
+      "inspection": "publishermetadataandoriginalopeningOCR165;noimagecollation",
+      "use": "separatehistoricaltrailonly;notprooftool"
+    },
+    {
+      "id": "C26-SRC07",
+      "authors": [
+        "G.Herzberg",
+        "H.C.Longuet-Higgins"
+      ],
+      "publication": "Intersectionofpotentialenergysurfacesinpolyatomicmolecules,DiscussFaradaySoc35,77–82(1963)",
+      "doi": "10.1039/DF9633500077",
+      "inspection": "publishermetadata;Berryoriginal45,50;notfulloriginal"
+    },
+    {
+      "id": "C26-SRC08",
+      "authors": [
+        "C.AldenMead",
+        "DonaldG.Truhlar"
+      ],
+      "publication": "JCP70,2284–2296(1979);Erratum78,6344(1983)",
+      "doi": "10.1063/1.437734",
+      "erratum_doi": "10.1063/1.445492",
+      "inspection": "abstract,metadata,authorbibliography;nooriginalorerratumcontentcollation",
+      "date_note": "institutionalerratumpagegives1982;authorbibliographyandvolume78give1983;recordedwithoutclaimingoriginalday"
+    },
+    {
+      "id": "C26-SRC09",
+      "authors": [
+        "M.V.Berry"
+      ],
+      "publication": "Quantalphasefactorsaccompanyingadiabaticchanges,ProcRoySocA392,45–57(1984)",
+      "doi": "10.1098/rspa.1984.0023",
+      "url": "https://michaelberryphysics.wordpress.com/wp-content/uploads/2013/07/berry120.pdf",
+      "local": "research/ch26-berry1984.pdf",
+      "inspection": "actualpageimages45–50and57viewed",
+      "equations": [
+        "4–10",
+        "12",
+        "19"
+      ],
+      "receipt": "13June1983printed45"
+    },
+    {
+      "id": "C26-SRC10",
+      "authors": [
+        "J.Franck",
+        "E.G.Dymond"
+      ],
+      "publication": "Elementaryprocessesofphotochemicalreactions,TransFaradaySoc21,536–542(1926volume)",
+      "doi": "10.1039/TF9262100536",
+      "inspection": "publishermetadata;1927citationusesFranckand1925;originalnotcollated"
+    },
+    {
+      "id": "C26-SRC11",
+      "authors": [
+        "EdwardCondon"
+      ],
+      "publication": "ATheoryofIntensityDistributioninBandSystems,PhysRev28,1182–1201(1926)",
+      "doi": "10.1103/PhysRev.28.1182",
+      "inspection": "APSmetadataabstract;receipt8Nov,publication1Dec1926;originalnotcollated"
+    },
+    {
+      "id": "C26-SRC12",
+      "authors": [
+        "E.U.Condon"
+      ],
+      "publication": "CouplingofElectronicandNuclearMotionsinDiatomicMolecules,PNAS13,462–466(1927)",
+      "doi": "10.1073/pnas.13.6.462",
+      "inspection": "PubMedmetadata;originalnotcollated"
+    },
+    {
+      "id": "C26-SRC13",
+      "title": "2022CODATA complete constants listing",
+      "url": "https://physics.nist.gov/cuu/Constants/Table/allascii.txt",
+      "inspection": "atomicmassconstant,electronmass,Planckconstantandchargevaluescheckedagainstscipyoutput",
+      "use": "physicalunitsinsyntheticmodels"
+    }
+  ],
+  "results": [
+    {
+      "id": "C26-R01",
+      "anchor": "molecular-domain",
+      "category": "exactconditionaltheorem",
+      "claim": "finiteparticleCoulombH2selfadjointdomainandlowerbound",
+      "equations": [
+        "26.1",
+        "26.2"
+      ],
+      "proof": "pairwiseHardy,Fourier,graphnorm,nonrealNeumanninverse",
+      "limitation": "nofixednucleiisolationtheorem"
+    },
+    {
+      "id": "C26-R02",
+      "anchor": "coupled-equations",
+      "category": "exactregularmodelidentity",
+      "claim": "orthonormalelectronicchannelsandderivativecouplings",
+      "equations": [
+        "26.3",
+        "26.4",
+        "26.5"
+      ],
+      "hypotheses": "completeC2finiteframe;infiniteframeconditionalgraphconvergence",
+      "proof": "productrule,orthonormalityandcompleteness"
+    },
+    {
+      "id": "C26-R03",
+      "anchor": "smooth-projection",
+      "category": "exactfiniteconditionaltheorem",
+      "claim": "localCkeigenprojectionandgapderivativeformula",
+      "equations": [
+        "26.6"
+      ],
+      "hypotheses": "Ck finite Hermitian matrix; continuous selected eigenvalue branch or fixed ordered index on each connected component; simple isolated gap.",
+      "proof": "resolventcontour,rankcontinuity,localeigenvector,inversegap"
+    },
+    {
+      "id": "C26-R04",
+      "anchor": "projected-geometry",
+      "category": "exactcompressionidentity",
+      "claim": "connection,positivegeometricpotential,andnonAbeliangaugetransformation",
+      "equations": [
+        "26.7",
+        "26.8",
+        "26.9"
+      ],
+      "proof": "P+Qinsertion,differentiateorthonormalframe,unitaryproductrule"
+    },
+    {
+      "id": "C26-R05",
+      "anchor": "fourth-root",
+      "category": "formaloriginalreconstruction",
+      "claim": "originalkappafourthroot,displacementandenergyorders",
+      "equations": [
+        "26.10",
+        "26.11",
+        "26.12"
+      ],
+      "source": "SRC01pp459–466",
+      "limitation": "quadraticminimum,fixedquantumnumbers,smoothisolatedelectronicdata"
+    },
+    {
+      "id": "C26-R06",
+      "anchor": "formal-recursion",
+      "category": "formalseriesidentity",
+      "equations": [
+        "26.13"
+      ],
+      "proof": "multiplyseriesandcollecteachcoefficient",
+      "source": "SRC01eq35"
+    },
+    {
+      "id": "C26-R07",
+      "anchor": "hierarchy",
+      "category": "formalsolvabilityreconstruction",
+      "claim": "firstorderzero,stationaryelectronicenergy,harmonicnormalmodes",
+      "equations": [
+        "26.14",
+        "26.15",
+        "26.16"
+      ],
+      "proof": "electronicprojection,HellmannFeynmanidentity,massmetricdiagonalization",
+      "source": "SRC01pp467–469"
+    },
+    {
+      "id": "C26-R08",
+      "anchor": "hierarchy",
+      "category": "formalnonresonantresultandcounterexample",
+      "claim": "thirdorderzeroatdefiniteparitynonresonantstate;oppositeparityresonancecansplit",
+      "equations": [
+        "26.17"
+      ],
+      "proof": "Simple-level parity argument; full degenerate third matrix B3, whole-kernel freedom, complementary inverse and selected third eigenspace proved at degenerate-solvability.",
+      "source": "SRC01pp470–471;modernqualification"
+    },
+    {
+      "id": "C26-R09",
+      "anchor": "hierarchy",
+      "category": "formalfourthorderresult",
+      "claim": "fourthordervibrationandplacementsecularoperator",
+      "equations": [
+        "26.18",
+        "26.19"
+      ],
+      "proof": "Full ordered electronic Schur K2,K3,K4(lambda2); simple-level formula plus degenerate C4 matrix and selected third-eigenblock solvability, with domain hypotheses and exact3x3 example.",
+      "source": "SRC01pp472–475eq69,72,73",
+      "limitation": "noasymptoticremainderforfullCoulomb"
+    },
+    {
+      "id": "C26-R10",
+      "anchor": "diatomic",
+      "category": "exactchangedlocalmodel",
+      "equations": [
+        "26.20",
+        "26.21"
+      ],
+      "claim": "normalizedradialreduction,harmonicandrotorscalings,isotopeandtailbound",
+      "proof": "radialproductrule,Hermitenormalization,sphericalbasis,Gaussianbound",
+      "numeric": "ch26-results.jsonscales"
+    },
+    {
+      "id": "C26-R11",
+      "anchor": "diatomic",
+      "category": "literalhistoricalsourcediscrepancy",
+      "claim": "printed1over4pifrequencydoesnotfollowfromeq86–87;recomputation1over2pi",
+      "source": "Actual original478 and483 plus independent technical review; computation based on87 and following oscillator equation, not literal86.",
+      "numerical": "symbolicratio0.5",
+      "limitation": "nocause,erratumorpriorityclaim"
+    },
+    {
+      "id": "C26-R12",
+      "anchor": "anharmonic-coefficient",
+      "category": "formalperturbativecoefficient",
+      "equations": [
+        "26.22"
+      ],
+      "proof": "allfourcubicladdercoefficientsandquarticnorm;finitedenominatorsum",
+      "numeric": "SymPypolynomialzero"
+    },
+    {
+      "id": "C26-R13",
+      "anchor": "rotation",
+      "category": "exactconditionalprojectionandhistoricalqualification",
+      "equations": [
+        "26.23"
+      ],
+      "proof": "sphericalproductrule;generatorvarianceidentity",
+      "source": "SRC01pp479–480eq91–93",
+      "limitation": "classicalsubstituteon480explicitlyheuristic",
+      "hypotheses": "Finite Hermitian generator, or self-adjoint generator and state in D(J²); strong derivatives justified by spectral dominated convergence."
+    },
+    {
+      "id": "C26-R14",
+      "anchor": "intensity",
+      "category": "exacttransitionamplitudewithinproductmodel",
+      "equations": [
+        "26.24"
+      ],
+      "proof": "Full-space Cauchy–Schwarz or Tonelli absolute moment, then Fubini. Explicit normalized zero-reduced-element counterexample has divergent full absolute integral.",
+      "hypotheses": "Full initial product in each dipole-component multiplication domain, or integrable weighted electronic absolute moment. Bounded reduced transition element alone controls only the reduced integral."
+    },
+    {
+      "id": "C26-R15",
+      "anchor": "intensity",
+      "category": "exactdisplacedoscillatormodel",
+      "equations": [
+        "26.25"
+      ],
+      "proof": "Hermite generating function with absolute-displacement majorant; Gaussian identity first real, then entire extension; normalized Poisson sum.",
+      "numeric": "16quadratureoverlapcomparisons"
+    },
+    {
+      "id": "C26-R16",
+      "anchor": "stretching",
+      "category": "controlledlocalTaylorapproximation",
+      "equations": [
+        "26.26",
+        "26.27"
+      ],
+      "hypotheses": "C4surface,positivecurvature,positiveradius,smallbeta",
+      "proof": "monotonicrootexistence,Taylorresidualandderivativebound",
+      "source": "SRC01pp481–484modernreconstruction"
+    },
+    {
+      "id": "C26-R17",
+      "anchor": "finite-bo-bound",
+      "category": "controlledfiniteapproximation",
+      "equations": [
+        "26.28",
+        "26.29",
+        "26.30",
+        "26.31"
+      ],
+      "hypotheses": "finitegrid,qfinite,globalbandrangegap>2etak",
+      "proof": "fullminmaxproof,blockquadraticbound,inversegap,Duhamelintegral",
+      "numeric": "all21lowenergiesandmixingratiosatfourmasses;10fstimecheck"
+    },
+    {
+      "id": "C26-R18",
+      "anchor": "crossing",
+      "category": "exactregularmodel",
+      "equations": [
+        "26.32",
+        "26.33"
+      ],
+      "proof": "normalizedeigenvectors,angularderivative,dandtausquare",
+      "numeric": "3202samplepointsnormalizationandeigenresidual"
+    },
+    {
+      "id": "C26-R19",
+      "anchor": "phase",
+      "category": "exactcompressedringmodel",
+      "equations": [
+        "26.34"
+      ],
+      "proof": "halfangleeigenvector,antiperiodicdomain,unitaryperiodicFouriermap,gaugetransform"
+    },
+    {
+      "id": "C26-R20",
+      "anchor": "exact-ring",
+      "category": "exactfullregularmodelandcontrolledbounds",
+      "equations": [
+        "26.35",
+        "26.36",
+        "26.37",
+        "26.38"
+      ],
+      "proof": "unitarymovingframe,completeFourier2x2blocks,normalizedeigenvector,rationalizedgapbounds",
+      "numeric": "fourkvalues"
+    },
+    {
+      "id": "C26-R21",
+      "anchor": "problems",
+      "category": "fullysolvedadditionalproblems",
+      "claim": "sixsolutionsincludingdilation,gauge,resonance,overlapmoments,bandbounds,ringgeometry",
+      "numeric": "problem26.5valuesexecuted"
+    },
+    {
+      "id": "C26-H01",
+      "anchor": "documents",
+      "category": "documentaryhistory",
+      "claim": "jointcoauthorship,Jordanacknowledgment,Born–Heisenbergprecursorcredit",
+      "source": "SRC01actual457–458"
+    },
+    {
+      "id": "C26-H02",
+      "anchor": "documents",
+      "category": "retrospectivememoirandinstitutionalhistory",
+      "claim": "Göttingenmentoranddoctoralsetting",
+      "source": "SRC02pp176–178;SRC03NotesfromGöttingen",
+      "limitation": "nofriendship,motiveorprivatedialogue"
+    },
+    {
+      "id": "C26-H03",
+      "anchor": "phase",
+      "category": "laterpublicationtrail",
+      "claim": "moleculargeometrypredecessorsandBerry;BornHuangnot1927",
+      "source": "SRC05,SRC07,SRC08,SRC09",
+      "limitation": "fullpredecessororiginalcollationopen"
+    },
+    {
+      "id": "C26-R22",
+      "anchor": "matrix-holonomy",
+      "category": "exact finite matrix transport identity",
+      "claim": "Non-Abelian loop conjugacy, scalar loop-factor invariance",
+      "proof": "Uniformly convergent iterated-integral ODE construction, uniqueness, unitarity, differentiation of U(t)†W(t)U(0)."
+    }
+  ],
+  "notation": {
+    "global": {
+      "inner_product": "conjugatefirst,linearsecond",
+      "hbar": "h/(2pi)",
+      "e": "positiveelementarycharge",
+      "m_e": "electronmass"
+    },
+    "modern": {
+      "r": "allelectronicpositions",
+      "R": "allnuclearpositionsorlocallydiatomicseparationexplicitly",
+      "mu_N": "nuclearreducedmasskg",
+      "E_a": "clampedelectronicenergysurfaceincludingnuclearrepulsion",
+      "chi_a": "nuclearchannelamplitude",
+      "d": "electronicderivativeconnectioninversemeters",
+      "tau": "electronicsecondderivativeinversemeterssquared",
+      "A": "i*hbar*frameadjointderivative,momentumorangularaction",
+      "G": "positivegeometricenergy",
+      "q": "finiteelectronicdimension",
+      "g": "gapinregularitylemma;energyperlengthinconicalmodelexplicitlyredefined",
+      "a": "ringkineticenergyhbar²/(2I),notgaplemmaamplitude",
+      "b": "blockoffdiagonalnormintheorem;positiveelectronichalfgapinringexplicitlyredefined"
+    },
+    "original1927": {
+      "kappa": "fourthrootmoverM",
+      "mu_l": "dimensionlessM/M_l,NOTreducedmass",
+      "x": "electroniccoordinates",
+      "X": "nuclearCartesiancoordinates",
+      "xi": "internalnuclearshapeandfixedreferencewhenexpanded",
+      "zeta": "scaledinternaldisplacement",
+      "vartheta": "translation/orientationcoordinates",
+      "W": "totalstationaryenergy",
+      "V_n": "clampedelectronicenergy",
+      "phi_n": "originalvarphi_nnormalizedelectronicwave",
+      "sigma": "harmonicnuclearwave",
+      "rho": "placementwave;moderncrossingrhoisexplicitlynewlocalfunction",
+      "superscript_j": "Taylorcoefficientincludingfactorial"
+    },
+    "massorders": "electronic0,vibrationkappa²,lowrotationkappa4;nonresonantoddorderszero;statedcounterexampleatvibrationalresonance"
+  },
+  "figures": [
+    {
+      "id": "26.1",
+      "file": "figures/ch26-scales.svg",
+      "purpose": "differentvibrationalandrotationalisotopescalings",
+      "model": "26.21",
+      "parameters": "K500N/m,R01Angstrom,reducedmass1or2u",
+      "units": "eVleft,meVright",
+      "assumptions": "harmonicwholelineandrigidrotor,synthetic"
+    },
+    {
+      "id": "26.2",
+      "file": "figures/ch26-franck-condon.svg",
+      "purpose": "normalizedoverlapprogressionchangeswithdisplacement",
+      "model": "26.25",
+      "parameters": "S0.2or2,v0..12",
+      "units": "dimensionlessprobability",
+      "tail": "savedinresults"
+    },
+    {
+      "id": "26.3",
+      "file": "figures/ch26-crossing.svg",
+      "purpose": "inversegapderivativecoupling",
+      "model": "26.32–33",
+      "parameters": "alpha1eV/Angstrom,delta0.2or0.05eV,x-1..1Angstrom",
+      "units": "eVandinverseAngstrom",
+      "assumptions": "electronicmodel,notbindingalone"
+    },
+    {
+      "id": "26.4",
+      "file": "figures/ch26-phase.svg",
+      "purpose": "halfangleelectronicvectorreversessignafteronephysicalcircuit",
+      "model": "26.34",
+      "parameters": "theta0..2pi,positivenuclearradius",
+      "units": "dimensionlessamplitudes",
+      "normalization": "pointwiseunitnorm"
+    }
+  ],
+  "equation_ledger": {
+    "numbered": "26.1through26.38consecutive",
+    "mapping": "resultsitemsabove",
+    "status": "authorproofsandcomputations;independentreviewpending",
+    "unnumbered": "Full electronic elimination inverse and K2,K3,K4 at #electronic-elimination supplement equations26.13–18."
+  },
+  "remaining_ledger": "research/ch26-remaining-obligations.md",
+  "presentation": "research/ch26-validation.json: repaired hash,1053 math containers,56 unique IDs,1440/390 no math/page errors or document overflow; A4 display overflow empty; exact print solution state restoration.",
+  "checksums": "research/ch26-source-manifest.json and code/ch26-results.json",
+  "scientific_svg_checks": "research/ch26-scientific-svg-checks.json; saved SVG vertices checked against analytic models, not imported plotting arrays.",
+  "review_repair": {
+    "original_hash": "56726bb553a04125e24f58b5e3cf887c4f3ad0d0f1d9daeabab1b4907a007678",
+    "revised_hash": "5a46c81bf7662dfd37beac7ba1bde5a1cccacdc3b57f617b64b6d37f79fdb9e2",
+    "review_file": "reviews/ch26-mathematics.md",
+    "independent_status": "Initial mathematical review requires repairs; no revised acceptance asserted.",
+    "repair_checks": "research/ch26-repair-checks.json",
+    "repair_log": "research/ch26-repair-log.md",
+    "recheck": "Independent reviewer checked actual frozen new text and ran independent checks with matching hash before/after; bounded mathematical pass."
+  }
+}

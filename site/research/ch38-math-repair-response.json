@@ -1,0 +1,31 @@
+{
+  "chapter": "C38",
+  "html_sha256": "18d24e4b491f381fdb4e1ee0369edd44b24666de8638998ef1adc754732deaa1",
+  "status": "All routed mathematical findings repaired; actual independent bounded PASS by review_ch26_math on this hash",
+  "report": "reviews/ch38-mathematics.md",
+  "resolved": [
+    "Strict physical threshold, positive masses, constructive interior pair masses and zero-volume equality.",
+    "Identifiable non-equilibrium calibration input; exact finite Hermitian free Hamiltonian, orthonormal nuclear levels, real G, ordered CAR pair basis and zero-coupling branch.",
+    "Dyson derivative majorant, positive kernel parameters, uniform Abel tails, massless zero-mode ball and continuous energy pushforward density.",
+    "Piecewise physical rates and thresholds before square roots; no endpoint 0/0; normalized probability examples distinguished from unnormalized rate-channel sums.",
+    "Nonreal Frobenius recursion with nonresonant exponents, no-zero Gamma proof and complex Laplace/Abel cutoff-tail integration.",
+    "Uniform raw radial transfer/inverse, O(r) parameter derivative, Holder1/2 outgoing amplitude and diagonal boundary-error split; no assumed smooth shell phase.",
+    "Explicit Green columns, signs and identity jump; maximal domain, singular endpoint bounds, compact finite-interval resolvent, component cores and infinite-interval deficiency proof.",
+    "Continuous Pruefer phase, strictly upward unique root crossings, adjacent spacing and squared-norm weak Riemann density rather than derivative of discrete count.",
+    "Exact complete two-channel factor4, explicit restricted s-component factor, point-series remainder and threshold integrability.",
+    "Regular/irregular interior Bessel pairs, continuous shell kink, outgoing Volterra truncation estimate, weighted relative density-error composition.",
+    "Neutral current factor1/2, pointwise gamma5 bilinear cancellation, current operator-norm factor and no arbitrary-origin-IVP inference.",
+    "Finite invisible-channel/common-factor hypotheses, response/exposure units, branch curvature and known versus unknown normalization.",
+    "Exact cross-species adjoint parity factor; source heat-ratio elimination and equal-rate/positive-time conditions.",
+    "Stable source integral evaluations, factual Sargent conversion comparison, finite vector selection proof and all six solutions.",
+    "Regenerated unclipped time figure; matched code/results/SVG hashes; all four desktop/mobile panels and selected print pages inspected."
+  ],
+  "author_evidence": [
+    "code/ch38_compute.py",
+    "code/ch38_coulomb_checks.py",
+    "research/ch38-computed-results.json",
+    "research/ch38-coulomb-results.json",
+    "research/ch38-validation.json"
+  ],
+  "limits": "Bounded mathematical review does not certify every original-paper convention, experimental fit, interacting continuum weak theory or larger corpus."
+}

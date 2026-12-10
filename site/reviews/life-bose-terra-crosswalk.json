@@ -1,0 +1,989 @@
+{
+  "sha256": "7e14a22248b0effe8ba42247549edff43baac80aa69931175f74665a10899e6f",
+  "events": [
+    {
+      "id": "LB01",
+      "current_text": "Satyendra Nath Bose was born in Calcutta on 1 January 1894. S. D. Chatterjee's Indian National Science Academy memoir identifies his parents as Surendra Nath and Amodini and places him in a household with six sisters. His father's work included employment in the railway accounts service. The same memoir describes Amodini's poor health and strain on household income. Educational opportunity coexisted with financial constraint. These are family circumstances recorded by a later biographer, rather than an autobiographical account written by the child. [1, opening family and education sections]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-insa"
+      ],
+      "audit_entry": "| LB01 | PASS I2: names, railway, six sisters, illness and finances are memoir testimony. |"
+    },
+    {
+      "id": "LB02",
+      "current_text": "The same memoir describes schooling at Hindu School and an interruption by illness before his entrance examination. He subsequently entered Presidency College and completed his BSc in 1913 and MSc in mixed mathematics in 1915. These accomplishments should not be reduced to an uninterrupted sequence of marks. Illness could delay an examination, and a successful university route required a family able to continue supporting it. The frequently retold story of a teacher awarding more than full marks is a reminiscence, not an examination register inspected for this portrait; the argument here does not depend on it. [1, childhood and student sections]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-insa"
+      ],
+      "audit_entry": "| LB02 | PASS I3–5: school, illness, degrees; teacher anecdote properly treated as retrospective. |"
+    },
+    {
+      "id": "LB03",
+      "current_text": "Mixed mathematics offered a route into theoretical physics through mechanics, differential equations and mathematical analysis. The later division between a professional mathematician and a professional physicist was not the division through which Bose initially had to pass. The important limitation was access to current scientific literature, instruction and laboratories. His subsequent work with Saha addressed those practical needs directly. Their translation volume and joint research survive as more definite evidence of that work than a retrospective claim that exceptional minds simply educated themselves without assistance. [2] [3]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-translation",
+        "s-saha-paper"
+      ],
+      "audit_entry": "| LB03 | PASS WITH LIMIT: I3,6 reports education/teaching, and translation edition and 1918 paper show work; broad interpretation of disciplinary access is historical synthesis, not a direct documented private motivation. |"
+    },
+    {
+      "id": "LB04",
+      "current_text": "In 1914, while still a student, Bose married Ushabati Ghosh. The INSA memoir gives their ages as twenty and eleven. This was a marriage between people with radically unequal educational and social positions, including an adult husband and a child bride. Naming that asymmetry is necessary to understanding their later household. It should neither be disguised as an uncomplicated romantic beginning nor used to invent Ushabati's unrecorded feelings about it. The surviving biography is much more extensive for the husband than for the wife. [1, “Marriage, Wife and Children,” printed p. 61]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-insa"
+      ],
+      "audit_entry": "| LB04 | PASS I5 printed 61: 1914 marriage, ages 20 and 11, explicitly memoir-based. |"
+    },
+    {
+      "id": "LB05",
+      "current_text": "The 1994 life volume reports resistance within the joint family to her attending school, an attempt by Bose to teach her English, and the interruption of those lessons by household responsibilities. Its editorial language also judges her personality. That judgment is not needed to establish the unequal distribution of opportunity. A household that could sustain a student's further academic work did not automatically provide the same freedom to its young bride. A physicist's family life cannot be reconstructed adequately by listing only the degrees and appointments of the person who became famous. [4, printed p. 104; PDF p. 129]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-family"
+      ],
+      "audit_entry": "| LB05 | PASS P129: joint-family resistance and interruption of English lessons; 1994 authors' personality judgment is not adopted. |"
+    },
+    {
+      "id": "LB06",
+      "current_text": "Nine children were born to the couple; two died in infancy, and five daughters and two sons survived. The memoir records the daughters' education as well as that of the sons. The infant deaths belong in the history even though the inspected sources do not supply detailed contemporary accounts of the parents' grief. There is no basis for turning that grief into an explanation of a particular scientific idea. Ushabati also survives in the record as the intended reader of a much later, affectionate travel letter, considered below. The relationship extended far beyond the few domestic sentences normally attached to the 1924 discovery. [1, family section] [4, pp. 104–105; PDF pp. 129–130]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-insa",
+        "s-family"
+      ],
+      "audit_entry": "| LB06 | PASS I5/P129–130: two infant deaths, five daughters and two sons surviving; no inferred grief or causation. |"
+    },
+    {
+      "id": "LB07",
+      "current_text": "Meghnad Saha was a fellow student, an early colleague and a coauthor. The work they published together on molecular finite volume in 1918 is a concrete record of collaboration before Bose's quantum statistics. It concerns an equation of state, rather than the counting argument that later made Bose famous. Keeping those subjects distinct matters: a friendship or collaboration can persist while the scientific questions and methods change. It is also misleading to erase Saha from the story by beginning Bose's intellectual life with the letter to Einstein. [3] [5, early-career chapters]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-saha-paper",
+        "s-life"
+      ],
+      "audit_entry": "| LB07 | PASS I3,5–6 and C83: student, coauthor and joint paper; general friendship point follows source context. |"
+    },
+    {
+      "id": "LB08",
+      "current_text": "Their The Principle of Relativity , published by the University of Calcutta in 1920, put papers by Einstein and Minkowski into English, with an introduction by P. C. Mahalanobis. The original edition identifies the translators; later reprints are not its publication date. Translation required deciding how unfamiliar concepts and mathematical conventions should be expressed. The resulting book made primary arguments available to readers who could not conveniently work through the German originals. It was a scholarly intervention in the circulation of physics, even though it was not an original discovery of relativity. [2, original title page and contents]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-translation"
+      ],
+      "audit_entry": "| LB08 | PASS translation title and contents indexed by Wikisource and Nature 1922; originals not collated line by line. |"
+    },
+    {
+      "id": "LB09",
+      "current_text": "The book did not receive uniformly flattering treatment. The 1994 life volume reproduces a strongly critical assessment of translation and mathematical reproduction, citing it through Mehra's 1975 memoir rather than supplying an independently collated original review. A contemporary Nature notice separately remarks on a missing title and reference in the treatment of a Minkowski paper. These are two different source routes. They show a published project open to criticism, without establishing that every criticism was correct. A full assessment of the translation would require comparing its passages with the German originals. [5, p. 29 and notes, PDF p. 143] [6]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-life",
+        "s-translation-review"
+      ],
+      "audit_entry": "| LB09 | PASS P38 and 143; 1922 Nature abstract separately notes missing title/reference; original full review and Mehra memoir not independently read. |"
+    },
+    {
+      "id": "LB10",
+      "current_text": "Bose joined the new University of Dhaka as a reader in physics in 1921. The appointment supplied an academic setting in which teaching and institution building accompanied research. Later accounts offer several explanations for his move: cramped facilities in Calcutta, interpersonal tensions, an improved position and opportunities for study abroad. They do not give direct access to a single private motive. The fact of the appointment is much firmer than any assertion that one of those explanations alone drove the decision. [5, printed pp. 29–30; PDF pp. 38–39]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-life"
+      ],
+      "audit_entry": "| LB10 | PASS P38–39 and Banglapedia appointment; reasons attributed to later accounts, no exclusive private motive. |"
+    },
+    {
+      "id": "LB11",
+      "current_text": "The 1994 biographers describe a scholarship rule that required recipients to be unmarried and to remain so while holding the award, and report that this restricted Bose's options. This is an account of the rule in a later biography; the original scholarship regulations have not been collated here. It nevertheless identifies an institutional question worth asking rather than treating international travel as a reward that followed merit automatically. Marriage, money, eligibility rules, leave and personal introductions all affected who could reach the European centers of research. [5, printed pp. 29–30]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-life"
+      ],
+      "audit_entry": "| LB11 | PASS P38–39: Palit restriction is the biographers' account; original rules not inspected. |"
+    },
+    {
+      "id": "LB12",
+      "current_text": "Philip Hartog's letter to Rutherford of 12 September 1924 provides a contemporary view of Dhaka's situation. Hartog praises the laboratory but explains the difficulty of getting new apparatus made locally, despite a workshop and a glassblower. That is more specific than a general statement that research in colonial India was difficult. An apparatus requires skilled fabrication, materials and supply connections as well as an idea. The letter also calls Bose “not only my colleague but also my friend.” Here friendship is documented in a contemporary letter, rather than inferred from a shared institution. [7, printed p. 48; PDF p. 73]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-hartog"
+      ],
+      "audit_entry": "| LB12 | PASS P73 image: contemporaneous Hartog letter explicitly friend, apparatus workshop and glassblower. |"
+    },
+    {
+      "id": "LB13",
+      "current_text": "The letter Bose sent Einstein on 4 June 1924 was a professional act with a specific request. He enclosed an argument for Planck's law and asked Einstein to arrange a German translation if he considered it publishable. Bose mentioned his earlier participation in translating Einstein's work. The connection was intellectual before it was personal: he could point to labor already performed on texts that Einstein had written. The letter documents his approach to a powerful scientific intermediary. It does not, by itself, establish either an intimate friendship or a complete history of an earlier journal's decision. [8, edited transcription and linked autograph]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-june-letter"
+      ],
+      "audit_entry": "| LB13 | PASS P66 image: 4 June letter and request, independently transcribed in 1994; no autograph authentication. |"
+    },
+    {
+      "id": "LB14",
+      "current_text": "Einstein translated the paper, supported its publication and appended a short assessment pointing toward an extension to an ideal gas. Bose's article and Einstein's gas papers have separate bylines. The later compound name “Bose–Einstein statistics” is not evidence that the 1924 photon paper was jointly written. The mathematical change was also more specific than saying that light particles were indistinguishable: Bose counted distributions of occupation among phase-space cells in a way that produced the Planck factor. Chapter 10 reconstructs the counting, its large-number steps and its physical assumptions. [9] [Chapter 10]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-counting"
+      ],
+      "audit_entry": "| LB14 | PASS original photon article and P67 editorial discussion: Einstein note and gas intention, distinct publication credits; scientific detail is a compressed account. |"
+    },
+    {
+      "id": "LB15",
+      "current_text": "Recognition did not mean that Einstein endorsed every subsequent argument. Bose's second 1924 radiation paper appeared with a separate, signed objection by Einstein. It proposed transition rates that could yield the same thermal distribution as Einstein's rates while predicting a different dependence on radiation intensity. An equilibrium ratio does not uniquely determine the upward and downward rates separately. This is a scientific disagreement visible in print, not a biographical inference about wounded pride, deference or hostility. The second paper must not be confused with Einstein's July postcard commenting on polarization in connection with the first. [10, original-language reprint PDF pp. 112–121, especially 120–121]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-second-paper"
+      ],
+      "audit_entry": "| LB15 | PASS C112,120–121 and 122–130: second article, signed criticism, different rates; the objection is not the July postcard. |"
+    },
+    {
+      "id": "LB16",
+      "current_text": "The two men therefore occupy several distinct relationships in the record: author and translator, an established scientist and a less internationally connected colleague seeking publication, and participants in a substantive disagreement. Each description has evidence; none supplies a complete account of their private relationship. The familiar story in which a remote genius is discovered by another genius captures the letter's outcome but loses the intellectual preparation, the mechanisms of publication and the continued possibility of criticism. Bose's authority lay in an argument that could be reconstructed, rather than in exemption from disagreement. [8] [9] [10]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-june-letter",
+        "s-counting",
+        "s-second-paper"
+      ],
+      "audit_entry": "| LB16 | PASS interpretation tied to LB13–15; no private relationship implied. |"
+    },
+    {
+      "id": "LB17",
+      "current_text": "Hartog helped turn the new recognition into a period of study abroad. His September letters to Rutherford and William Bragg describe two years of study leave and request assistance. Bose's own letter of 26 October 1924 reports arrival in Paris on the eighteenth and thanks Hartog for the letters awaiting him there. These documents show the work of an intermediary as well as the traveler. An introduction did not transfer scientific credit to Hartog; it did supply access that a young physicist could not assume would follow automatically from an article. [7, printed pp. 48–49; PDF pp. 73–74]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-hartog"
+      ],
+      "audit_entry": "| LB17 | PASS P73–74 images: Hartog's September letters and Bose's 26 October arrival report. |"
+    },
+    {
+      "id": "LB18",
+      "current_text": "One door did not open. On 20 November Hartog thanked Rutherford for a letter of 23 October and said he understood the pressure on laboratory space. The editors report that Rutherford's own letter is lost. We can establish Hartog's acknowledgment and its explanation, but cannot inspect the refusal's exact language. It would be irresponsible either to invent a prejudiced motive for it or to use an absent letter to prove that prejudice played no role in access to scientific institutions generally. For this episode, the surviving evidence is narrower: the proposed placement did not proceed, and Hartog referred to a shortage of space. [7, printed p. 50; PDF p. 75]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-hartog"
+      ],
+      "audit_entry": "| LB18 | PASS P75 image: 20 November response, pressure on space; editors say Rutherford reply lost. |"
+    },
+    {
+      "id": "LB19",
+      "current_text": "Bose found other possibilities in Paris. In an undated letter reproduced with the 1924 correspondence he reports work in Maurice de Broglie's X-ray laboratory and the prospect of facilities at Marie Curie's institute. On 22 January 1925 he tells Hartog that those facilities have been granted and that he is attending Paul Langevin's lectures. He also reports that Langevin has suggested a problem in relativity. Maurice and Louis de Broglie must not be merged into one figure here: the laboratory in this letter is Maurice's. The reports show a theoretical physicist seeking experimental experience as well as conversations about theory. [11, printed p. 50; PDF p. 75]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-paris-letters"
+      ],
+      "audit_entry": "| LB19 | PASS P73,75 images: editors identify Maurice, undated letter gives M. de Broglie and prospective Curie facilities; Jan 22 reports facilities and Langevin problem. Identification of Maurice uses editorial interpretation, not the ambiguous initial alone. |"
+    },
+    {
+      "id": "LB20",
+      "current_text": "The familiar account of Curie asking Bose to learn French before laboratory work comes from his later recollection. He remembered already having some French but leaving without explaining this during their meeting. It is a human story about an awkward encounter, but its literary dialogue is not a stenographic record. The contemporary January letter independently supports access to the laboratory; it does not independently confirm every detail of the later scene. Keeping the two sources distinct allows the episode to be read without treating memory as either worthless or infallible. [12, printed p. 51; PDF p. 76]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-curie-recollection"
+      ],
+      "audit_entry": "| LB20 | PASS P76 image: explicitly retrospective recollection; contemporary facilities letter does not independently confirm scene. |"
+    },
+    {
+      "id": "LB21",
+      "current_text": "The life volume places Bose in Berlin after his French stay and records an appointment request sent to Einstein on 8 October 1925. It describes seminars, visits and renewed conversation with the man who had translated his paper. Bose also later recalled a political conversation with Einstein about Indian self-government. That recollection is evidence of how Bose remembered their exchange; it cannot support a verbatim reconstructed scene or a definitive account of Einstein's whole political position. The scientific and political encounter took place between people shaped by different national and institutional histories. [13, printed p. 56; PDF p. 81]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-berlin"
+      ],
+      "audit_entry": "| LB21 | PASS P81 image: editorial chronology and later testimony distinguished. |"
+    },
+    {
+      "id": "LB22",
+      "current_text": "The public shorthand that reduces Bose's career to one inspired paper is contradicted by the surviving publication record. A bounded audit of the Centre's collected papers distinguishes thirty works from thirty-seven reproduced items, after translations are separated from originals. The works include a 1920 attempt to derive Rydberg's law, spectroscopy with S. K. Mukherjee, Lorentz-group algebra, massive-wave solutions with S. C. Kar, a Dirac–Zeeman calculation with K. Basu and a hydrogen integral equation. Existence of these papers does not establish that they had equal influence, but their content cannot be dismissed without examination. [14]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-corpus"
+      ],
+      "audit_entry": "| LB22 | PASS WITH BOUNDED CORPUS: C6–8 contents and author audit list 37 reproduced items including seven translation pairs = 30 distinct items; selected scientific papers in C94,146,226,237,248,263 support examples. No claim of total career completeness. |"
+    },
+    {
+      "id": "LB23",
+      "current_text": "Those projects were not interchangeable with quantum statistics. The 1929 beryllium paper contains line and band measurements with qualifications about sources and attribution. The 1943 magnetic calculation assumes a uniform field and makes an energy approximation; it is not an exact solution for every field strength. The 1945 hydrogen paper examines an integral-equation method, not merely a new numerical value for familiar energies. Preserving the methods and limits gives readers a better picture of sustained work than either exaggerating every later paper into a revolution or dismissing a career because it did not repeat 1924. [14, corresponding primary-reprint locations and outstanding derivations]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-corpus"
+      ],
+      "audit_entry": "| LB23 | PASS C146–150,248,252,255–256,263: experimental qualifications, homogeneous field/approximation, hydrogen integral-equation purpose; C263 image confirms 1945 date against erroneous OCR. |"
+    },
+    {
+      "id": "LB24",
+      "current_text": "Bose's experimental and chemical interests extended across his Dhaka and later Calcutta years. Gaganbehari Banerjee's later recollection places discussions with Pratul Rakshit and Pulin Sarkar in Dhaka and describes Bose helping Ashima Chatterjee while she was in Calcutta and he was still in Dhaka. The account then describes later Calcutta discussions with Sahairam Bose. This is a former student's testimony, not a log of every conversation. A joint report by Bose, J. Sharma and B. C. Dutta on thermoluminescence supplies a different kind of evidence: a publication describing apparatus and observations. The named collaborators matter. Laboratory labor cannot automatically be assigned to the most famous byline. [15, printed p. 83; PDF p. 108] [16]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-laboratory",
+        "s-trap-report"
+      ],
+      "audit_entry": "| LB24 | PASS AFTER REPAIR: saved LB24 now separately places Rakshit/Sarkar and assistance to Chatterjee in Dhaka-era testimony and Sahairam in Calcutta, matching the P108 image. Joint report C322–326 and coauthors are supported. |"
+    },
+    {
+      "id": "LB25",
+      "current_text": "In later reminiscences, Bose connected early efforts at popular education with night schools in Calcutta. Girijapati Bhattacharjee also remembered involvement in teaching there. These are recollections, made long after the activities, rather than inspected school registers or police files. They nevertheless show that the people remembering Bose associated education with a wider social obligation. The specific assertion that authorities suspected the schools of revolutionary activity belongs to the testimony and must remain attributed; it is not independently established here from colonial administrative records. [17, printed p. 106; PDF p. 131]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-education-recollections"
+      ],
+      "audit_entry": "| LB25 | PASS P131: night-school remarks explicitly recollections; no governmental corroboration claimed. |"
+    },
+    {
+      "id": "LB26",
+      "current_text": "His later commitment to scientific work in Bengali gave that educational concern an institutional form. The Bangiya Bijnan Parishad, founded in 1948, and its journal Jnan O Bijnan sought to make scientific discussion available beyond English-speaking specialist circles. This was consistent with the work of translating difficult physics earlier in his life, although it addressed a different readership. It is unnecessary to choose between high mathematical ambition and explanation in a language familiar to one's audience. The conceptual demands of a subject do not depend on English being its only possible medium. [1, later educational activities] [18]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-insa",
+        "s-language"
+      ],
+      "audit_entry": "| LB26 | PASS I5–6 and Banglapedia: 1948 association and journal; cross-period interpretation is editorial. |"
+    },
+    {
+      "id": "LB27",
+      "current_text": "Accounts of Bose's teaching emphasize extended, informal discussion. The Bengali practice of adda can include both social talk and prolonged intellectual exchange. The 1994 editors use it to interpret aspects of his working life; they also record admiring student memories of arguing from fundamentals. Such memories describe what people valued in a teacher. They should not be turned into evidence that every informal conversation was productive or that publication was unimportant. Conversation and a finished derivation leave different records, and a history of physics needs both without pretending that one can replace the other. [5, printed pp. 108–109; PDF pp. 133–134] [15]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-life",
+        "s-laboratory"
+      ],
+      "audit_entry": "| LB27 | PASS P108,133–134: editor and student testimony clearly distinguished from universal claims. |"
+    },
+    {
+      "id": "LB28",
+      "current_text": "Public recognition accumulated alongside these activities. Bose received the Padma Vibhushan in 1954, and the Royal Society's catalogue records his election on 20 March 1958, at sixty-four. The catalogue identifies both an election certificate and correspondence with the Society. Those records establish an institutional event; the certificate itself has not been transcribed here. The time separating the 1924 paper from this election is clear. Why a particular honor arrived when it did is a different historical question, requiring nomination and committee evidence rather than a retrospective verdict about deservingness. [19] [20, biographical editorial note]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-royal-society",
+        "s-nehru-museum"
+      ],
+      "audit_entry": "| LB28 | PASS RS indexed election 20 March 1958 at age 64 and 1954 award in N 1957 editorial note; records indexed, certificate and correspondence not transcribed. |"
+    },
+    {
+      "id": "LB29",
+      "current_text": "Bose was also a nominated member of India's Rajya Sabha. Nehru's letter to President Rajendra Prasad on 15 August 1959 records that Bose's resignation, following appointment as National Professor, had created a vacancy. The edition's note dates the resignation to 2 July. This is a stronger basis for the end of his parliamentary service than a biography that stops the term at 1958. The record does not support attributing the resignation to disillusionment or political defeat: the reason stated in this particular letter concerns the National Professor appointment. [21]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-nehru-resignation"
+      ],
+      "audit_entry": "| LB29 | PASS N 15 August 1959: resignation associated with appointment, editorial note says 2 July; no further private motive. |"
+    },
+    {
+      "id": "LB30",
+      "current_text": "His parliamentary interests included refugees, university governance and civil liberties. The life volume identifies and reproduces speeches on the University Grants Commission and preventive detention, as well as discussion of displaced people. The specific speeches need to be read as interventions in particular debates, rather than used as a shortcut to a single lifelong political label. The editors sometimes explain his conduct through supposed temperament or inner frustration. Those interpretations are not adopted here as established causes. Taking a scientist's public activities seriously includes preserving the difference between a recorded argument and a later account of what he must have felt. [22, introduction at printed p. 84; PDF p. 109, and collected speeches]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-public-speeches"
+      ],
+      "audit_entry": "| LB30 | PASS P109 introduction identifies speeches and their debate subjects; no claim of complete parliamentary audit. |"
+    },
+    {
+      "id": "LB31",
+      "current_text": "Bose served as vice-chancellor of Visva-Bharati from 1956 to 1958. The title can sound like a final, uncomplicated honor when it appears in a short biography. Surviving correspondence gives it a more demanding texture. He had to seek funds, report disputes and participate in a succession governed by legal procedures. These tasks required forms of judgment different from solving a theoretical problem. They are part of the scientific institutional life, even where they produced no equation and no identifiable discovery. [18, scoped appointment chronology] [20] [23]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-language",
+        "s-nehru-museum",
+        "s-nehru-incident"
+      ],
+      "audit_entry": "| LB31 | PASS Banglapedia and N 1957/1958 correspondence; succession participation is documented within institutional proceedings. |"
+    },
+    {
+      "id": "LB32",
+      "current_text": "On 3 August 1957, Nehru wrote to education minister Abul Kalam Azad after meeting Bose about a Tagore museum and cultural center at Santiniketan. The requested estimate was six lakh rupees in capital expenditure and 52,000 rupees annually. Nehru favored the objective while discussing financial constraints and the possibility of giving an assurance. These are proposed amounts, not proof that a grant of that size was paid. The letter shows Bose advocating for a cultural institution rather than confining his administrative attention to physics. [20, Selected Works , second series 39, pp. 166–167]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-nehru-museum"
+      ],
+      "audit_entry": "| LB32 | PASS N 3 August 1957: six lakh capital, 52,000 annual, estimate and potential assurance, no proof of payment. |"
+    },
+    {
+      "id": "LB33",
+      "current_text": "A letter of 18 November 1957 concerns something less ceremonial. Nehru responds to Bose's report of an October incident and condemns the reported striking of one professor by another, along with student indiscipline. The surviving item is Nehru's response to a report, not an adjudicated finding or a complete hearing of the people involved. Its significance for this portrait is the administrative burden it documents. There is no need to turn the incident into entertainment or to infer that it establishes Bose's competence or failure as an administrator in every other matter. [23, second series 40, p. 220]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-nehru-incident"
+      ],
+      "audit_entry": "| LB33 | PASS N 18 November 1957: reply to Bose's report, not adjudication. |"
+    },
+    {
+      "id": "LB34",
+      "current_text": "The proposed timing of his departure also became an institutional issue. Writing to K. L. Shrimali on 14 November 1958, Nehru supported asking Bose to remain until the December convocation, but rejected a suggested maneuver to delay acceptance of the resignation so as to obstruct an election. This establishes what Nehru opposed in the papers before him. It does not reveal Bose's own unrecorded reasons for resigning, nor does it make Bose the author of the proposed maneuver. The distinction matters because the famous person named in an administrative dispute is not necessarily responsible for every proposal discussed around him. [24, second series 45, pp. 609–610]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-nehru-succession"
+      ],
+      "audit_entry": "| LB34 | PASS N 14 November 1958: Nehru rejects maneuver in attached note; no attribution to Bose. |"
+    },
+    {
+      "id": "LB35",
+      "current_text": "A letter to Ushabati from Paris on 8 June 1958 places the honored physicist back inside an ordinary shared life. He reports his journey and hotel arrival, mentions poor sleep despite a comfortable seat, and reassures her about troubling newspaper reports. He asks about the weather in Santiniketan and describes relatives whose broken-down car prevented an airport farewell. These are small details, but they establish a correspondent concerned with what his wife would want to know. The published English translation is the source used here; no expertise in identifying his handwriting is claimed from it. [25, printed p. 104; PDF p. 129]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-usha-letter"
+      ],
+      "audit_entry": "| LB35 | PASS P129 image: 8 June 1958 translated letter, fatigue, reassurance, weather and breakdown. |"
+    },
+    {
+      "id": "LB36",
+      "current_text": "The letter is valuable precisely because it does not explain quantum statistics or perform the role of a public testimonial. It records fatigue, travel arrangements, reassurance and family logistics. Neither this affection nor the editors' warm description of the marriage erases the unequal educational opportunities at its beginning. Conversely, the asymmetry of that beginning does not justify pretending that later affection could not exist. The historian's task is to hold the documented facts together without manufacturing a simple moral or psychological plot for either spouse. [4] [25]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-family",
+        "s-usha-letter"
+      ],
+      "audit_entry": "| LB36 | PASS P129–130: interpretation of source hierarchy and asymmetric opportunity; no inferred emotional certainty. |"
+    },
+    {
+      "id": "LB37",
+      "current_text": "Scientific travel resumed in his later years. The life volume records European laboratory visits, a crystallographic meeting in Paris and a 1962 visit to Japan that impressed him with education through the local language. It also describes his hope of seeing Einstein again in 1955 and the impossibility of that meeting after Einstein's death. The account is retrospective; the inspected material does not include a complete set of invitations and diaries. It supports a life of renewed contacts and travel without requiring an invented final conversation or farewell between the two physicists. [26, printed p. 84; PDF p. 109]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-later-travel"
+      ],
+      "audit_entry": "| LB37 | PASS P109 image: European visits, 1954 conference, anticipated 1955 Einstein meeting, Japan in 1962; retrospective, not comprehensive travel file. |"
+    },
+    {
+      "id": "LB41",
+      "current_text": "The long life included the deaths of both parents. The INSA memoir dates Amodini's death to 1939 and Surendra Nath's to 2 June 1964, at ninety-six. Earlier in that memoir, his mother's persistent ill health and the work of maintaining the household are prominent. She should not disappear behind the father's interest in mathematics or the son's later distinction. These details do not provide a medical history or a contemporary account of bereavement, but they restore two people whose lives extended beyond their roles in the education of a famous son. [1, opening family paragraphs]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-insa"
+      ],
+      "audit_entry": "| LB41 | PASS I2 image: reported dates for both parents and maternal ill-health; no inference of diagnosis or bereavement. |"
+    },
+    {
+      "id": "LB38",
+      "current_text": "Bose lived until 4 February 1974, shortly after his eightieth birthday. The Centre's chronology records anniversary celebrations in January, and the Royal Society catalogue confirms the death date. A biography should not force those last weeks into a retrospective drama of completion. His theoretical work, teaching, writing and public activities had different periods and left different records. The surviving bibliography and correspondence continue to make some questions answerable while leaving others open. [19] [27, 1974 entry]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-royal-society",
+        "s-chronology"
+      ],
+      "audit_entry": "| LB38 | PASS RS indexed metadata and I2; chronology claim remains institutional source attribution. |"
+    },
+    {
+      "id": "LB39",
+      "current_text": "Several relationships survive this account without being compressed into one kind of bond. Saha was a collaborator in research and translation. Hartog explicitly described Bose as a friend and used his institutional position to help him travel. Einstein translated and promoted a paper, extended its reasoning and disagreed with a later proposal. Curie and Langevin appear through both contemporary reports and later recollection. Ushabati appears within a gendered household and as the reader of personal correspondence. Students and laboratory collaborators left records of work that scientific naming conventions tend to conceal. [3] [7] [10] [11] [25]",
+      "exact_ledger_match": true,
+      "source_ids": [
+        "s-saha-paper",
+        "s-hartog",
+        "s-second-paper",
+        "s-paris-letters",
+        "s-usha-letter"
+      ],
+      "audit_entry": "| LB39 | PASS synthesis of relationship evidence cited in rows above; no collapsed private friendship claim. |"
+    },
+    {
+      "id": "LB40",
+      "current_text": "This is neither the life of an isolated prodigy nor the story of a discovery explained away by its circumstances. The counting argument has to work mathematically; a shortage of equipment cannot prove it. The circumstances still determine how an argument is learned, communicated, criticized and developed into further work. A source-based life of Bose therefore belongs beside the rigorous scientific chapters. It supplies the people, decisions and institutions that the notation alone cannot contain, while refusing to replace a derivation with an inspiring anecdote. The current publication audit remains bounded and unfinished beyond its inspected collections. [Audit and outstanding contribution obligations]",
+      "exact_ledger_match": true,
+      "source_ids": [],
+      "audit_entry": "| LB40 | PASS expressly interpretive synthesis; corpus remains open. |"
+    }
+  ],
+  "relationships": [
+    {
+      "ledger": {
+        "id": "BR01",
+        "person": "Meghnad Saha",
+        "type": "student colleague, research and translation collaborator",
+        "events": [
+          "LB07",
+          "LB08"
+        ],
+        "evidence_limit": "Original coauthored publications establish collaboration; friendship context from later scholarly biography, not byline alone.",
+        "review_status": "bounded_pass"
+      },
+      "audit_entry": "| BR01 | PASS student, collaborator: I3,5–6; C83 and 1920 edition. |",
+      "event_anchors_resolve": true
+    },
+    {
+      "ledger": {
+        "id": "BR02",
+        "person": "Ushabati Ghosh Bose",
+        "type": "spouse, household and personal correspondent",
+        "events": [
+          "LB04",
+          "LB05",
+          "LB06",
+          "LB35",
+          "LB36"
+        ],
+        "evidence_limit": "Child marriage and gendered educational access from later memoir; affectionate1958letter is published translation, not inspected autograph.",
+        "review_status": "bounded_pass"
+      },
+      "audit_entry": "| BR02 | PASS spouse and correspondent I5, P129–130, limited to memoir and translated letter. |",
+      "event_anchors_resolve": true
+    },
+    {
+      "ledger": {
+        "id": "BR03",
+        "person": "P. J. Hartog",
+        "type": "vice-chancellor, explicit friend and institutional advocate",
+        "events": [
+          "LB12",
+          "LB17"
+        ],
+        "evidence_limit": "Contemporary12Sep1924 letter explicitly uses friend; practical support through recommendation letters.",
+        "review_status": "bounded_pass"
+      },
+      "audit_entry": "| BR03 | PASS friend and intermediary P73–74 edited contemporary letters. |",
+      "event_anchors_resolve": true
+    },
+    {
+      "ledger": {
+        "id": "BR04",
+        "person": "Albert Einstein",
+        "type": "translator/publication advocate, theoretical respondent and critic",
+        "events": [
+          "LB13",
+          "LB14",
+          "LB15",
+          "LB16",
+          "LB21"
+        ],
+        "evidence_limit": "Distinct bylines and signedcomment; later politicalconversation kept retrospective.",
+        "review_status": "bounded_pass"
+      },
+      "audit_entry": "| BR04 | PASS translator/publication advocate and critic P66–67, C120–121; P81 later recollection. |",
+      "event_anchors_resolve": true
+    },
+    {
+      "ledger": {
+        "id": "BR05",
+        "person": "Ernest Rutherford",
+        "type": "proposed laboratory host who could not accommodate visit",
+        "events": [
+          "LB18"
+        ],
+        "evidence_limit": "OnlyHartogacknowledgment survives here; lostRutherfordletter's words/motivesnotinferred.",
+        "review_status": "bounded_pass"
+      },
+      "audit_entry": "| BR05 | PASS P75 Hartog acknowledgement plus editors' report lost reply; exact Rutherford words unavailable. |",
+      "event_anchors_resolve": true
+    },
+    {
+      "ledger": {
+        "id": "BR06",
+        "person": "William Bragg",
+        "type": "recipient of recommendation letter",
+        "events": [
+          "LB17"
+        ],
+        "evidence_limit": "Hartogletteronly; noassumedfriendship/acceptance/reply.",
+        "review_status": "bounded_pass"
+      },
+      "audit_entry": "| BR06 | PASS P74 Hartog letter to Bragg; no reply inferred. |",
+      "event_anchors_resolve": true
+    },
+    {
+      "ledger": {
+        "id": "BR07",
+        "person": "Maurice de Broglie",
+        "type": "Paris laboratory host reported by Bose",
+        "events": [
+          "LB19"
+        ],
+        "evidence_limit": "PublishedcontemporaryBoseletter; notLouisdeBroglie.",
+        "review_status": "bounded_pass"
+      },
+      "audit_entry": "| BR07 | PASS P73 editor identifies Maurice; P75 letter gives M. de Broglie, access claimed by Bose. |",
+      "event_anchors_resolve": true
+    },
+    {
+      "ledger": {
+        "id": "BR08",
+        "person": "Marie Curie",
+        "type": "laboratory access, reported meeting",
+        "events": [
+          "LB19",
+          "LB20"
+        ],
+        "evidence_limit": "Jan1925 contemporaryreport supportsfacilities; awkwardFrenchscene retrospective.",
+        "review_status": "bounded_pass"
+      },
+      "audit_entry": "| BR08 | PASS P75 contemporary facilities statement; P76 later meeting recollection. |",
+      "event_anchors_resolve": true
+    },
+    {
+      "ledger": {
+        "id": "BR09",
+        "person": "Paul Langevin",
+        "type": "lecturer and suggested theoretical problem",
+        "events": [
+          "LB19"
+        ],
+        "evidence_limit": "ContemporaryBoseletter22Jan1925.",
+        "review_status": "bounded_pass"
+      },
+      "audit_entry": "| BR09 | PASS P75 22 January 1925 letter. |",
+      "event_anchors_resolve": true
+    },
+    {
+      "ledger": {
+        "id": "BR10",
+        "person": "S. K. Mukherjee",
+        "type": "spectroscopy coauthor",
+        "events": [
+          "LB22",
+          "LB23"
+        ],
+        "evidence_limit": "Original1929byline; personalfriendshipnotinferred.",
+        "review_status": "bounded_pass"
+      },
+      "audit_entry": "| BR10 | PASS C146 article byline. |",
+      "event_anchors_resolve": true
+    },
+    {
+      "ledger": {
+        "id": "BR11",
+        "person": "S. C. Kar",
+        "type": "massive-wave coauthor",
+        "events": [
+          "LB22"
+        ],
+        "evidence_limit": "Original1941byline; nofriendshipclaim.",
+        "review_status": "bounded_pass"
+      },
+      "audit_entry": "| BR11 | PASS C237 article byline. |",
+      "event_anchors_resolve": true
+    },
+    {
+      "ledger": {
+        "id": "BR12",
+        "person": "K. Basu",
+        "type": "Dirac–Zeeman coauthor",
+        "events": [
+          "LB22",
+          "LB23"
+        ],
+        "evidence_limit": "Original1943byline, distinctfromS.N.Bose/D.M.Bose.",
+        "review_status": "bounded_pass"
+      },
+      "audit_entry": "| BR12 | PASS C248 article byline and homogeneous-field summary. |",
+      "event_anchors_resolve": true
+    },
+    {
+      "ledger": {
+        "id": "BR13",
+        "person": "J. Sharma and B. C. Dutta",
+        "type": "thermoluminescence coauthors",
+        "events": [
+          "LB24"
+        ],
+        "evidence_limit": "Original1955jointreport; noexclusiveapparatuscreditinferred.",
+        "review_status": "bounded_pass"
+      },
+      "audit_entry": "| BR13 | PASS C322 image shows J. Sharma and B. C. Dutta coauthors. |",
+      "event_anchors_resolve": true
+    },
+    {
+      "ledger": {
+        "id": "BR14",
+        "person": "Gaganbehari Banerjee",
+        "type": "student and later witness",
+        "events": [
+          "LB24"
+        ],
+        "evidence_limit": "Retrospectivetestimony.",
+        "review_status": "bounded_pass"
+      },
+      "audit_entry": "| BR14 | PASS P108 image identifies Banerjee as former student and quotes his recollection. |",
+      "event_anchors_resolve": true
+    },
+    {
+      "ledger": {
+        "id": "BR15",
+        "person": "Ashima Chatterjee",
+        "type": "scientific interlocutor and reported practical assistance",
+        "events": [
+          "LB24"
+        ],
+        "evidence_limit": "Laterstudentaccount, notindependentchemicalexperimentrecord.",
+        "review_status": "bounded_pass"
+      },
+      "audit_entry": "| BR15 | PASS AFTER LB24 chronology repair P108: contact and aid reported in retrospective testimony, no personal-friendship inference. |",
+      "event_anchors_resolve": true
+    },
+    {
+      "ledger": {
+        "id": "BR16",
+        "person": "Jawaharlal Nehru",
+        "type": "political and institutional correspondent",
+        "events": [
+          "LB29",
+          "LB32",
+          "LB33",
+          "LB34"
+        ],
+        "evidence_limit": "Actualedited1957–1959letters; do not infer privatefriendship orassignthirdpartyproposalstoBose.",
+        "review_status": "bounded_pass"
+      },
+      "audit_entry": "| BR16 | PASS N letters 1957–1959, official correspondence without private friendship inference. |",
+      "event_anchors_resolve": true
+    }
+  ],
+  "references": [
+    {
+      "id": "s-insa",
+      "text": "S. D. Chatterjee, Satyendra Nath Bose (1894–1974), Foundation Fellow 1935 , Indian National Science Academy biographical memoir (1983), printed pp. 57–79; institutional PDF ; local copy . Later scholarly memoir, including childhood, education and family; not a birth register, marriage certificate or contemporary school record. The bibliography and selected passages were inspected; no claim that every memoir assertion has independent archival corroboration.",
+      "links": [
+        "https://insaindia.res.in/BM/BM7_8307.pdf",
+        "../research/bose-corpus-audit-INSA.pdf"
+      ],
+      "used_by": [
+        "LB01",
+        "LB02",
+        "LB04",
+        "LB06",
+        "LB26",
+        "LB41"
+      ]
+    },
+    {
+      "id": "s-translation",
+      "text": "A. Einstein and H. Minkowski, The Principle of Relativity: Original Papers , translated by M. N. Saha and S. N. Bose, introduction by P. C. Mahalanobis (University of Calcutta, 1920). original-edition scan ; page index and edition metadata . Original edition distinguished from later reprints; inspected edition/title evidence does not certify every mathematical translation.",
+      "links": [
+        "https://archive.org/details/principleofrelat00eins",
+        "https://en.wikisource.org/wiki/Index:The_principle_of_relativity_(1920).djvu"
+      ],
+      "used_by": [
+        "LB03",
+        "LB08"
+      ]
+    },
+    {
+      "id": "s-saha-paper",
+      "text": "Megh Nad Saha and Satyendra Nath Basu, On the Influence of the Finite Volume of Molecules on the Equation of State , Philosophical Magazine , ser. 6, 36 (1918), 199–203. Original-language reprint in Part I, PDF pp. 83–85 . “Basu” is the spelling on this publication; no change in authorship is implied by the later spelling Bose. This is classical background, not a joint authorship of Bose's 1924 counting paper.",
+      "links": [
+        "../research/bose-corpus-audit-volume.pdf#page=83"
+      ],
+      "used_by": [
+        "LB03",
+        "LB07",
+        "LB39"
+      ]
+    },
+    {
+      "id": "s-family",
+      "text": "C. K. Majumdar, Partha Ghose, Enakshi Chatterjee, Samik Bandyopadhyay and Santimay Chatterjee, principal editors, S N Bose: The Man and His Work , Part II: Life, Lectures and Addresses, Miscellaneous Pieces (S. N. Bose National Centre for Basic Sciences, Calcutta, 1994), family discussion, printed pp. 103–105, particularly PDF pp. 129–130 . Modern biographical interpretation is not a contemporary statement by Ushabati. Its judgments about her personality are not adopted.",
+      "links": [
+        "../research/ch10-bose-life.pdf#page=129"
+      ],
+      "used_by": [
+        "LB05",
+        "LB06",
+        "LB36"
+      ]
+    },
+    {
+      "id": "s-life",
+      "text": "The same edited life volume, early career at printed pp. 29–30 ( PDF pp. 38–39 ), and the discussion of conversation at printed pp. 108–109 ( PDF pp. 133–134 ). D. M. Bose's retrospective account of laboratory crowding and the biographers' explanations of the Dhaka move remain attributed accounts. Original scholarship regulations and the whole related correspondence were not collated.",
+      "links": [
+        "../research/ch10-bose-life.pdf#page=38",
+        "../research/ch10-bose-life.pdf#page=133"
+      ],
+      "used_by": [
+        "LB07",
+        "LB09",
+        "LB10",
+        "LB11",
+        "LB27"
+      ]
+    },
+    {
+      "id": "s-translation-review",
+      "text": "The Principle of Relativity , Nature 110 (26 August 1922), p. 275, doi:10.1038/110275b0 . The accessible contemporary abstract and original-edition metadata were inspected; it notes missing title/reference information. The more extensive criticism reproduced in Part II p. 29 is cited there through Mehra's 1975 memoir (Part II notes, PDF p. 143), and is not assigned to this Nature notice without collating its complete page. Neither route constitutes a modern translation audit.",
+      "links": [
+        "https://doi.org/10.1038/110275b0"
+      ],
+      "used_by": [
+        "LB09"
+      ]
+    },
+    {
+      "id": "s-hartog",
+      "text": "P. J. Hartog to Ernest Rutherford, 12 September and 20 November 1924; Hartog to William Bragg, 30 September 1924; Bose to Hartog, 26 October 1924. Published transcriptions in Part II, printed pp. 48–50 ( PDF pp. 73–75 ). Rutherford's 23 October letter is reported lost by the editors; no invented text or motive is supplied for it. Hartog's explicit description of friendship is limited to what his letter states.",
+      "links": [
+        "../research/ch10-bose-life.pdf#page=73"
+      ],
+      "used_by": [
+        "LB12",
+        "LB17",
+        "LB18",
+        "LB39"
+      ]
+    },
+    {
+      "id": "s-june-letter",
+      "text": "S. N. Bose to Albert Einstein, 4 June 1924, Part II, printed p. 41 ( PDF p. 66 ); institutional autograph image . The covering letter of 15 June concerns a different article. The image is linked, not reproduced: an affirmative reuse basis for copying it into this portrait has not been established.",
+      "links": [
+        "../research/ch10-bose-life.pdf#page=66",
+        "https://www.bose.res.in/Prof.S.N.Bose-Archive/objects/0169.jpg"
+      ],
+      "used_by": [
+        "LB13",
+        "LB16"
+      ]
+    },
+    {
+      "id": "s-counting",
+      "text": "S. N. Bose, Plancks Gesetz und Lichtquantenhypothese , Zeitschrift für Physik 26 (1924), 178–181, doi:10.1007/BF01327326 ; original German article . Translation and appended assessment by Einstein are distinguished from the Bose byline. Einstein's separate gas papers are fully identified in Chapter 10 . Einstein postcard : linked documentary lead, not an image reproduced with an assumed license.",
+      "links": [
+        "https://doi.org/10.1007/BF01327326",
+        "../sources/primary/bose1924_ch10.pdf",
+        "../chapters/ch10.html#references",
+        "https://www.bose.res.in/Prof.S.N.Bose-Archive/objects/0038.jpg"
+      ],
+      "used_by": [
+        "LB14",
+        "LB16"
+      ]
+    },
+    {
+      "id": "s-second-paper",
+      "text": "S. N. Bose, Wärmegleichgewicht im Strahlungsfeld bei Anwesenheit von Materie , Zeitschrift für Physik 27 (1924), 384–393, doi:10.1007/BF01328037 , with a separate signed comment by A. Einstein. German reprint, PDF pp. 112–121 ; separate English rendering at pp. 122–130. The audit inspected the decisive German comment. Full new textbook derivations remain recorded obligations; the life portrait does not certify them.",
+      "links": [
+        "https://doi.org/10.1007/BF01328037",
+        "../research/bose-corpus-audit-volume.pdf#page=112"
+      ],
+      "used_by": [
+        "LB15",
+        "LB16",
+        "LB39"
+      ]
+    },
+    {
+      "id": "s-paris-letters",
+      "text": "Bose to Hartog, undated late-1924 letter and 22 January 1925, Part II, printed p. 50 ( PDF p. 75 ). Published contemporary transcriptions, not newly authenticated autograph examinations.",
+      "links": [
+        "../research/ch10-bose-life.pdf#page=75"
+      ],
+      "used_by": [
+        "LB19",
+        "LB39"
+      ]
+    },
+    {
+      "id": "s-curie-recollection",
+      "text": "Bose's retrospective account of meeting Marie Curie, in Part II, printed p. 51 ( PDF p. 76 ). Reported speech is not presented as a contemporary verbatim transcript.",
+      "links": [
+        "../research/ch10-bose-life.pdf#page=76"
+      ],
+      "used_by": [
+        "LB20"
+      ]
+    },
+    {
+      "id": "s-berlin",
+      "text": "Part II, printed p. 56 ( PDF p. 81 ): biographical account of the October 1925 appointment request and a later Bose recollection of political conversation. The political dialogue is not reproduced as a reconstructed scene.",
+      "links": [
+        "../research/ch10-bose-life.pdf#page=81"
+      ],
+      "used_by": [
+        "LB21"
+      ]
+    },
+    {
+      "id": "s-corpus",
+      "text": "S N Bose: The Man and His Work , Part I: Collected Scientific Papers (1994), local 346-page scan ; publication-by-publication bounded audit . Thirty distinct items after seven translation pairs are separated. This is not established lifetime completeness. The audit records three unresolved journal-citation discrepancies and distinguishes inspected technical passages from title-level screening.",
+      "links": [
+        "../research/bose-corpus-audit-volume.pdf",
+        "../research/bose-corpus-audit.md"
+      ],
+      "used_by": [
+        "LB22",
+        "LB23"
+      ]
+    },
+    {
+      "id": "s-laboratory",
+      "text": "Gaganbehari Banerjee's later recollections, quoted in Part II, printed p. 83 ( PDF p. 108 ). Testimony about practical assistance and discussion; no particular chemical conversation is treated as a verified laboratory record.",
+      "links": [
+        "../research/ch10-bose-life.pdf#page=108"
+      ],
+      "used_by": [
+        "LB24",
+        "LB27"
+      ]
+    },
+    {
+      "id": "s-trap-report",
+      "text": "S. N. Bose, J. Sharma and B. C. Dutta, A Report on the Study of Thermoluminescence , Transactions of the Bose Research Institute 20 (1955), 177–180 and plate. Original reprint and plate, PDF pp. 322–326 . Distinguish the report's observations and apparatus from any later trap-release model; individual earlier measurements cited there are not all reassigned to these authors.",
+      "links": [
+        "../research/bose-corpus-audit-volume.pdf#page=322"
+      ],
+      "used_by": [
+        "LB24"
+      ]
+    },
+    {
+      "id": "s-education-recollections",
+      "text": "Bose and Girijapati Bhattacharjee on night-school activities, reproduced in Part II, printed p. 106 ( PDF p. 131 ). Retrospective first-person and witness accounts, not contemporaneous government or school documentation.",
+      "links": [
+        "../research/ch10-bose-life.pdf#page=131"
+      ],
+      "used_by": [
+        "LB25"
+      ]
+    },
+    {
+      "id": "s-language",
+      "text": "Md Mahbub Murshed, Bose, Satyendra Nath , Banglapedia , used for the scoped Calcutta/Visva-Bharati and language-education chronology, together with the INSA memoir. The page also contains imprecise descriptions of Parliament and the award; those are not adopted. This is an encyclopedia account, not primary correspondence.",
+      "links": [
+        "https://en.banglapedia.org/index.php?title=Bose,_Satyendra_Nath"
+      ],
+      "used_by": [
+        "LB26",
+        "LB31"
+      ]
+    },
+    {
+      "id": "s-royal-society",
+      "text": "Royal Society catalogue, Bose, Satyendra Nath, NA3030 ; certificate EC/1958/05, 20 March 1958; correspondence MDA/N/1/51, 19 March–10 June 1958. Catalogue metadata inspected through indexed records; direct catalogue access was intermittent, and the certificate and correspondence were not transcribed. The catalogue identifies Jagdish Mehra's 1975 memoir in volume 21, pp. 117–153; that entire memoir has not been read for this portrait.",
+      "links": [
+        "https://catalogues.royalsociety.org/CalmView/Record.aspx?id=NA3030&src=CalmView.Persons"
+      ],
+      "used_by": [
+        "LB28",
+        "LB38"
+      ]
+    },
+    {
+      "id": "s-nehru-museum",
+      "text": "Jawaharlal Nehru to Abul Kalam Azad, 3 August 1957, Selected Works of Jawaharlal Nehru , second series 39, pp. 166–167, file 40(9)/56–59-PMS, Nehru Archive transcription . The letter records proposed museum costs, not payment of a grant. The award is identified in the edition's biographical note.",
+      "links": [
+        "https://nehruarchive.in/documents/to-abul-kalam-azad-3-august-1957-zno4jy"
+      ],
+      "used_by": [
+        "LB28",
+        "LB31",
+        "LB32"
+      ]
+    },
+    {
+      "id": "s-nehru-resignation",
+      "text": "Nehru to Rajendra Prasad, 15 August 1959, second series 51, p. 206, file 48(2)/59, President's Secretariat, edited letter and notes . The letter links the vacancy to the National Professor appointment; the note specifies resignation on 2 July. This does not establish an additional private motive.",
+      "links": [
+        "https://nehruarchive.in/documents/to-rajendra-prasad-nominating-k-m-panikkar-to-the-rajya-sabha-15-august-1959-l6nn8"
+      ],
+      "used_by": [
+        "LB29"
+      ]
+    },
+    {
+      "id": "s-public-speeches",
+      "text": "Part II, collected parliamentary speeches, with the biographical discussion at printed p. 84 ( PDF p. 109 ). Speech topics and dated leads are distinguished from a full debate-by-debate audit; no claim that his political motives have thereby been established.",
+      "links": [
+        "../research/ch10-bose-life.pdf#page=109"
+      ],
+      "used_by": [
+        "LB30"
+      ]
+    },
+    {
+      "id": "s-nehru-incident",
+      "text": "Nehru to S. N. Bose, 18 November 1957, second series 40, p. 220, file 40(9)/56–59-PMS, edited letter . A response to Bose's report, not an independently adjudicated incident record. Editorial identification of the people involved is not evidence of a separate investigation.",
+      "links": [
+        "https://nehruarchive.in/documents/to-satyendra-nath-bose-18-november-1957-g5436"
+      ],
+      "used_by": [
+        "LB31",
+        "LB33"
+      ]
+    },
+    {
+      "id": "s-nehru-succession",
+      "text": "Nehru to K. L. Shrimali, 14 November 1958, second series 45, pp. 609–610, JN Collection, edited letter and notes . The proposed maneuver is not attributed to Bose, and the letter is not used to invent his reasons for departure.",
+      "links": [
+        "https://nehruarchive.in/documents/to-k-l-shrimali-14-november-1958-8z18j"
+      ],
+      "used_by": [
+        "LB34"
+      ]
+    },
+    {
+      "id": "s-usha-letter",
+      "text": "Bose to Ushabati, Paris, 8 June 1958, published English translation, Part II, printed p. 104 ( PDF p. 129 ). Source for travel and domestic details. The autograph was not independently inspected; the translation is not represented as Bose's original English prose.",
+      "links": [
+        "../research/ch10-bose-life.pdf#page=129"
+      ],
+      "used_by": [
+        "LB35",
+        "LB36",
+        "LB39"
+      ]
+    },
+    {
+      "id": "s-later-travel",
+      "text": "Part II, printed p. 84 ( PDF p. 109 ). Retrospective account of visits and the hoped-for 1955 Einstein meeting. Complete travel files, conference invitations and diaries were not collated.",
+      "links": [
+        "../research/ch10-bose-life.pdf#page=109"
+      ],
+      "used_by": [
+        "LB37"
+      ]
+    },
+    {
+      "id": "s-chronology",
+      "text": "S. N. Bose National Centre, S N Bose: Biographical Resumé , excerpted from Part II, pp. 309–320; institutional chronology , 1974 entry. This excerpt shares an editorial source with Part II and is not counted as independent corroboration of it. Unrelated Planck-date errors in the chronology are not imported into the scientific chapters.",
+      "links": [
+        "https://www2.bose.res.in/Prof.S.N.Bose-Archive/objects/Bose%27s%20e-Archive%20-%20Bose%27s%20Resume%20-%20final%20-%209.6.14%20%284%29.pdf"
+      ],
+      "used_by": [
+        "LB38"
+      ]
+    }
+  ],
+  "documentary_images": [
+    {
+      "item": "Bose4June1924letter",
+      "disposition": "institutional_image_link_only",
+      "reason": "Affirmative reusebasisnotestablished; noembeddedcopy",
+      "url": "https://www.bose.res.in/Prof.S.N.Bose-Archive/objects/0169.jpg"
+    },
+    {
+      "item": "Einstein2July1924postcard",
+      "disposition": "institutional_image_link_only",
+      "reason": "Reuseunclear; nottheprintedsignedobjectiontosecondpaper",
+      "url": "https://www.bose.res.in/Prof.S.N.Bose-Archive/objects/0038.jpg"
+    }
+  ],
+  "other_paragraphs": [
+    {
+      "class": [
+        "lead"
+      ],
+      "text": "In September 1924, the vice-chancellor of a young university wrote to Rutherford on behalf of a colleague who wanted to learn in European laboratories. He enclosed a copy of Einstein's postcard, but also described the difficulty of obtaining apparatus in Dhaka. The two details belong together. Bose had changed the counting of light quanta; he still needed leave, introductions, space and equipment. His surviving correspondence makes room for that combination of intellectual authority and practical dependence."
+    },
+    {
+      "class": [
+        "small"
+      ],
+      "text": "This portrait has passed a separate bounded historical review of all 41 event records and 16 relationship edges. Review, claim map and source limits . Contemporary published letters, later recollections, original scientific publications and modern editorial interpretations are distinguished. The scientific corpus audit remains open beyond the bounded collection described below."
+    },
+    {
+      "class": null,
+      "text": "References below identify the actual kind of evidence. Several distinct letters are published in the same 1994 volume: their separate entries are document locators, not a claim that the volume constitutes independent corroboration of itself. Its biographical commentary is distinguished from the older documents it reproduces. PDF page numbers count from one; the offset from printed pagination changes after inserted plates."
+    },
+    {
+      "class": [
+        "source-note"
+      ],
+      "text": "Documentary images: Bose's letter and Einstein's postcard are publicly viewable through the linked institutional archive. They are not embedded here without an established reuse basis. No generated document or handwriting is used. The authentic published-letter transcriptions supply the passages discussed in this portrait."
+    },
+    {
+      "class": [
+        "footer"
+      ],
+      "text": "Return to the mathematical reconstruction of Bose and Einstein's quantum statistics or the audit of Bose's wider scientific work . This portrait's historical review is recorded separately from the open scientific corpus audit."
+    }
+  ],
+  "embedded_images": 0
+}

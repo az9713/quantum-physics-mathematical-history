@@ -1,0 +1,86 @@
+{
+  "chapter": "life-wilczek",
+  "relationships": [
+    {
+      "person": "Franciszek Wilczek",
+      "type": "father/family relationship",
+      "evidence": "Wilczek retrospective and Lindau scholarly profile",
+      "source_ids": [
+        "autobio",
+        "lindau"
+      ],
+      "limit": "family archival sources not consulted"
+    },
+    {
+      "person": "Betsy Devine",
+      "type": "spouse and book coauthor",
+      "evidence": "CV, Wilczek retrospective, MIT profile",
+      "source_ids": [
+        "cv",
+        "autobio",
+        "mit"
+      ],
+      "limit": "no private correspondence; public book not read"
+    },
+    {
+      "person": "Peter Freund",
+      "type": "university teacher/intellectual influence as recalled",
+      "evidence": "Wilczek retrospective and Lindau scholarly profile",
+      "source_ids": [
+        "autobio",
+        "lindau"
+      ]
+    },
+    {
+      "person": "David J. Gross",
+      "type": "doctoral advisor and coauthor",
+      "evidence": "CV, scholarly profile, contemporaneous paper byline",
+      "source_ids": [
+        "cv",
+        "lindau",
+        "gw"
+      ],
+      "limit": "does not by itself establish private friendship"
+    },
+    {
+      "person": "H. David Politzer",
+      "type": "independent contributor to asymptotic-freedom discovery and co-laureate",
+      "evidence": "distinct paper byline and Nobel award record",
+      "source_ids": [
+        "politzer",
+        "nobel"
+      ],
+      "limit": "no shared collaboration inferred"
+    },
+    {
+      "person": "Steven Weinberg",
+      "type": "independent parallel axion-related work; later discussion per Wilczek",
+      "evidence": "separate paper record and Wilczek 1991 retrospective",
+      "source_ids": [
+        "weinberg",
+        "axionretro"
+      ],
+      "limit": "conversation not confirmed by contemporary correspondence"
+    },
+    {
+      "person": "Robert Shrock",
+      "type": "participant named in Wilczek's recollection of informing Weinberg",
+      "evidence": "Wilczek retrospective",
+      "source_ids": [
+        "axionretro"
+      ],
+      "limit": "no independent correspondence/source checked"
+    },
+    {
+      "person": "Roberto Peccei and Helen Quinn",
+      "type": "prior authors of CP-conservation symmetry mechanism that Wilczek says informed his axion work",
+      "evidence": "1977 paper record plus Wilczek retrospective",
+      "source_ids": [
+        "pq",
+        "axionretro"
+      ],
+      "limit": "original article read at abstract level only"
+    }
+  ],
+  "html_sha256": "1a7d9f5f3a468ed5fc547ad670d29695c94a6cfd11716e8c77e87f90c33eaab2"
+}

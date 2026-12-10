@@ -1,0 +1,32 @@
+{
+  "ch31-dimer.svg": {
+    "sha256": "a77774ba78a5d6db19e82293e2bbcbe093fb441e22166dc64600c8e15d0eae0d",
+    "units": "Dimensionless energy ratios in declared finite models",
+    "code": "code/ch31_compute.py",
+    "formulas": "Jexact=(sqrt(1+16x²)-1)/2; plot Jexact/(4x²),1-4x² and absoluteerror/16x4bound",
+    "parameters": "U=1; x=0.001 to0.35,350samples",
+    "scales": "leftlinear,rightlogerror",
+    "visual_inspection": "All three desktop renders, left/right mobile390 views and final SVG geometry inspected; legends above data, axes/units/captions checked",
+    "status": "Author scientific/visual checks only; independent review pending"
+  },
+  "ch31-ligand.svg": {
+    "sha256": "9ceb9ea6790d0d6361508042cfcefa4243187ee5491a6ef7f66e1d5151fbf73b",
+    "units": "Dimensionless energy ratios in declared finite models",
+    "code": "code/ch31_compute.py",
+    "formulas": "Exact low eigenvalues of31.14/15 and31.19 divided by fourthorder31.17/20",
+    "parameters": "t=0.01 to0.5,150samples;Delta3,Ud8,Up4;HundD0=8,K1",
+    "scales": "linear",
+    "visual_inspection": "All three desktop renders, left/right mobile390 views and final SVG geometry inspected; legends above data, axes/units/captions checked",
+    "status": "Author scientific/visual checks only; independent review pending"
+  },
+  "ch31-spinwave.svg": {
+    "sha256": "daa7560d49c9b376ddfd4fd02a84139318eb3f8525b4a13060245ddd2f56331d",
+    "units": "Dimensionless energy ratios in declared finite models",
+    "code": "code/ch31_compute.py",
+    "formulas": "omega/(4JS)=sqrt(1-((1+cosq)/2)^2);delta=.5mean(1/sqrt(1-gamma²)-1)",
+    "parameters": "q0..pi,400samples;d1L256..2048,d2L100..800,d3L40..160,midpoints",
+    "scales": "rightxlog,leftlinear",
+    "visual_inspection": "All three desktop renders, left/right mobile390 views and final SVG geometry inspected; legends above data, axes/units/captions checked",
+    "status": "Author scientific/visual checks only; independent review pending"
+  }
+}

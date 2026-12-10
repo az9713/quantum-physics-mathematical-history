@@ -1,0 +1,38 @@
+{
+  "ch38-time.svg": {
+    "sha256": "39746d9352ca495ba77869beac56ac3f1d5e5354870152161ac5a5b89146d231",
+    "code": "code/ch38_compute.py",
+    "formulas": "Exactsin²(0.2t) and0.04t²; Gaussian-testedKt exact integral/(2pi)",
+    "parameters": "t0..10,600samples; kernel t0.1..50,500log samples",
+    "scales": "leftlinear probability/weight; rightlogtime",
+    "actual_visual_inspection": "All4desktop figure renders, all4mobileleft/right panels, print source-integral figure and proof/solution pages inspected. Axes/scales/units/captions/glyphs checked; legends above data.",
+    "review_scope": "Author scientific/visual execution plus separately reported bounded independent review; no corpus acceptance"
+  },
+  "ch38-spectrum.svg": {
+    "sha256": "0ff8326e61c67af8b611a742a6f2017ee4c7fd23fb74a09a566eec7cbfb5dde7",
+    "code": "code/ch38_compute.py",
+    "formulas": "Selectedchiral allowed pEF0 epsilon sqrt(epsilon²-mu²), normalizedunitarea; explicitGammafactor24",
+    "parameters": "m1,E04,R.02; leftg0/.25,mu0/.3; rightg.1/.3/.6; declaredgrids",
+    "scales": "leftlinear; rightlogfactor",
+    "actual_visual_inspection": "All4desktop figure renders, all4mobileleft/right panels, print source-integral figure and proof/solution pages inspected. Axes/scales/units/captions/glyphs checked; legends above data.",
+    "review_scope": "Author scientific/visual execution plus separately reported bounded independent review; no corpus acceptance"
+  },
+  "ch38-endpoint.svg": {
+    "sha256": "adc7969fb7c3d223e271abf92db50420bc6b7eb3a31eb756700b3f615463978e",
+    "code": "code/ch38_compute.py",
+    "formulas": "K=sqrt(eps sqrt(eps²-mu²)) onphysicalsupport; branchsqrt(.7eps²+.3max(eps-.35,0)²)",
+    "parameters": "m1,E04,mu0/.2/.35; E3.2..4.05,700samples",
+    "scales": "linear",
+    "actual_visual_inspection": "All4desktop figure renders, all4mobileleft/right panels, print source-integral figure and proof/solution pages inspected. Axes/scales/units/captions/glyphs checked; legends above data.",
+    "review_scope": "Author scientific/visual execution plus separately reported bounded independent review; no corpus acceptance"
+  },
+  "ch38-original-shape.svg": {
+    "sha256": "9a6b026c3eedea5275bb0a81b40d1571eb7ca4ab2daf426d7c28221735cb0629",
+    "code": "code/ch38_compute.py",
+    "formulas": "x^1.6 exp(pi eta)|Gamma(.8+i eta)|² vs4.5x+1.6x²; percentageerror",
+    "parameters": "gC.6,gamma.8; x.03..10,650samples",
+    "scales": "linear",
+    "actual_visual_inspection": "All4desktop figure renders, all4mobileleft/right panels, print source-integral figure and proof/solution pages inspected. Axes/scales/units/captions/glyphs checked; legends above data.",
+    "review_scope": "Author scientific/visual execution plus separately reported bounded independent review; no corpus acceptance"
+  }
+}

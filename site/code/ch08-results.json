@@ -1,0 +1,130 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "implementation": "CPython",
+    "arithmetic": "IEEE-754 binary64",
+    "seed": 802
+  },
+  "conventions": {
+    "metric": "+---",
+    "coordinates": [
+      "ct",
+      "x",
+      "y",
+      "z"
+    ],
+    "passive_boost": "S prime moves +v in S",
+    "c_m_per_s": 299792458.0
+  },
+  "checks": {
+    "sample_count": 600,
+    "b_domain": [
+      -0.9,
+      0.9
+    ],
+    "absolute_tolerance_except_interval": 3e-12,
+    "residuals": {
+      "interval_relative": 2.880596035680867e-15,
+      "inverse": 5.329070518200751e-15,
+      "metric": 8.881784197001252e-16,
+      "composition": 6.750155989720952e-14,
+      "velocity_identity": 4.996003610813204e-16,
+      "field_formula": 1.5543122344752192e-15
+    },
+    "scope": "finite author checks, not a proof"
+  },
+  "examples": {
+    "radar_distance_m": 299.792458,
+    "b": 0.6,
+    "gamma": 1.25,
+    "A_prime_light_seconds": [
+      -0.75,
+      1.25,
+      0.0,
+      0.0
+    ],
+    "Q_prime_light_seconds": [
+      1.75,
+      -0.25,
+      0.0,
+      0.0
+    ],
+    "collinear_b12": 0.8823529411764707,
+    "rapidity_b06": 0.6931471805599453,
+    "triple_boost": {
+      "b": 0.9692307692307692,
+      "gamma": 4.0625
+    },
+    "transverse_velocity_prime_over_c": [
+      -0.6,
+      0.64,
+      0
+    ],
+    "transverse_speed_squared_over_c2": 0.7696000000000001,
+    "reunion": {
+      "S_duration_s": 10,
+      "travel_speed_over_c": 0.6,
+      "turn_x_light_seconds": 3,
+      "rest_proper_s": 10,
+      "traveler_proper_s": 8.0
+    },
+    "low_speed": {
+      "speed_over_c": 0.1,
+      "K_over_mc2": 0.005037815259212097,
+      "newton_value": 0.005,
+      "corrected_value": 0.0050375,
+      "newton_abs_relative_error_percent": 0.7506281446694296,
+      "corrected_abs_relative_error_percent": 0.0062578557544434865,
+      "bound_R3_q0_001": 3.236881798997049e-07
+    },
+    "doppler": {
+      "forward_ratio": 0.5,
+      "transverse_ratio": 1.25,
+      "transverse_angle_prime_degrees": 126.86989764584402
+    },
+    "collision": {
+      "composite_mass_over_m": 2.5,
+      "prime_E_over_mc2": 3.125,
+      "prime_px_over_mc": -1.875
+    }
+  },
+  "figures": {
+    "ch08-frames.svg": {
+      "units": "ct,x in light-seconds",
+      "b": 0.6,
+      "hyperbola": "ct=cosh(chi), x=sinh(chi), chi in [-1.4,1.4]",
+      "samples": 321,
+      "calibration": "unit prime basis vectors inverse boosted"
+    },
+    "ch08-clocks.svg": {
+      "units": "ct,x in light-seconds; proper time in seconds",
+      "paths_ct_x": {
+        "rest": [
+          [
+            0,
+            0
+          ],
+          [
+            10,
+            0
+          ]
+        ],
+        "traveler": [
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            10,
+            0
+          ]
+        ]
+      },
+      "model": "prescribed piecewise inertial kinematics, ideal clock"
+    }
+  }
+}

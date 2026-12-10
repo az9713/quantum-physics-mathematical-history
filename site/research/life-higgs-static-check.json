@@ -1,0 +1,50 @@
+{
+  "html_sha256": "00438cfad9874ac290c8d331d643768d113ba6fc184ae2157452c52945029c2e",
+  "html_claim_paragraphs": 18,
+  "ledger_claims": 18,
+  "claim_coverage": {
+    "unledgered_html_claims": [],
+    "missing_claim_paragraphs": []
+  },
+  "broken_source_citations": [],
+  "unknown_source_ids": {
+    "claims": [],
+    "events": [],
+    "relationships": []
+  },
+  "events": 17,
+  "relationship_edges": 9,
+  "local_targets": [
+    {
+      "href": "../book.css",
+      "exists": true
+    },
+    {
+      "href": "../index.html",
+      "exists": true
+    },
+    {
+      "href": "yang.html",
+      "exists": true
+    },
+    {
+      "href": "lee.html",
+      "exists": true
+    },
+    {
+      "href": "philip_anderson.html",
+      "exists": true
+    },
+    {
+      "src": "../research/life-higgs-nobel-portrait-original.jpg",
+      "exists": true
+    }
+  ],
+  "photo": {
+    "expected_sha256": "69497FC0114DF3D004DD306B9F68B0891DB4273AE8C58DB1DEFE2D41BE2D774F",
+    "actual_sha256": "69497fc0114df3d004dd306b9f68b0891db4273ae8c58db1defe2d41be2d774f",
+    "hash_matches": true,
+    "exists": true
+  },
+  "pass": true
+}

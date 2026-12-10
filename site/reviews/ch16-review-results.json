@@ -1,0 +1,241 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.2.6",
+  "scipy": "1.16.0",
+  "sympy": "1.14.0",
+  "mpmath_digits": 55,
+  "units": "a=b=hbar=mu=1 in separate dimensionless tests; hydrogen mu/mt=1,gamma^2=1",
+  "manuscript_sha256": "0cae2b60410942129495497996abc278fc76d75aa2c6b5418be68b0e37f83677",
+  "symbolic_form_factors_and_primitive": "zero exact residuals",
+  "target_norms": [
+    0.9999999999999999,
+    1.0,
+    1.0
+  ],
+  "original_threshold": {
+    "printed_plus_bracket": "3879/1024",
+    "required_minus_bracket": "729/1024",
+    "printed_plus_coefficient_from_exact_prefactor": 14.948398787447713,
+    "corrected_threshold_coefficient": "2048/729",
+    "literal_printed_equation43": 14.9
+  },
+  "second_order_optical": [
+    {
+      "ka": 0.03,
+      "lhs": 0.003332133580157565,
+      "rhs": 0.003332133580157376,
+      "residual": 1.8908485888147197e-16
+    },
+    {
+      "ka": 0.2,
+      "lhs": 0.021869898276167362,
+      "rhs": 0.021869898276167494,
+      "residual": -1.3183898417423734e-16
+    },
+    {
+      "ka": 1,
+      "lhs": 0.07546541561681513,
+      "rhs": 0.07546541561681515,
+      "residual": -1.3877787807814457e-17
+    },
+    {
+      "ka": 3,
+      "lhs": 0.04040324361726349,
+      "rhs": 0.040403243617263496,
+      "residual": -6.938893903907228e-18
+    },
+    {
+      "ka": 9,
+      "lhs": 0.013843585411955699,
+      "rhs": 0.013843585411955692,
+      "residual": 6.938893903907228e-18
+    }
+  ],
+  "radial": {
+    "unitarity_residual": 4.440892098500626e-16,
+    "max_error_bound_fraction": 0.7927908844442071,
+    "low_energy": [
+      {
+        "g": -1.8,
+        "as": -2.1954859622609226,
+        "minus_f0_at_1e-5": -2.195485960917336
+      },
+      {
+        "g": -0.6,
+        "as": -0.2634020764998195,
+        "minus_f0_at_1e-5": -0.2634020764892395
+      },
+      {
+        "g": 0.01,
+        "as": 0.003320053750441865,
+        "minus_f0_at_1e-5": 0.003320053750375766
+      },
+      {
+        "g": 0.6,
+        "as": 0.1613772503491866,
+        "minus_f0_at_1e-5": 0.1613772503468497
+      },
+      {
+        "g": 1.8,
+        "as": 0.3500005447314313,
+        "minus_f0_at_1e-5": 0.35000054472632436
+      }
+    ]
+  },
+  "hydrogen_crosssections": [
+    {
+      "energy_over_gap": 1.00001,
+      "sigma2_over_pi": 0.008883808060017323,
+      "direct_angle": 0.008883808060017323,
+      "difference": 0.0
+    },
+    {
+      "energy_over_gap": 1.2,
+      "sigma2_over_pi": 1.0886894541210654,
+      "direct_angle": 1.0886894541210659,
+      "difference": -4.440892098500626e-16
+    },
+    {
+      "energy_over_gap": 2,
+      "sigma2_over_pi": 1.53928392921181,
+      "direct_angle": 1.5392839292118128,
+      "difference": -2.886579864025407e-15
+    },
+    {
+      "energy_over_gap": 10,
+      "sigma2_over_pi": 0.7977633171392089,
+      "direct_angle": 0.7977633171392103,
+      "difference": -1.4432899320127035e-15
+    },
+    {
+      "energy_over_gap": 100,
+      "sigma2_over_pi": 0.14815588083087264,
+      "direct_angle": 0.14815588083108985,
+      "difference": -2.1721513476791188e-13
+    },
+    {
+      "energy_over_gap": 1000,
+      "sigma2_over_pi": 0.02163259645144193,
+      "direct_angle": 0.021632596450289705,
+      "difference": 1.152224149425507e-12
+    }
+  ],
+  "Coulomb_ODE": [
+    {
+      "rho": 50,
+      "rephased_real": 0.8312648994966649,
+      "rephased_imag": -0.5558764852598099,
+      "distance_to_Gamma_phase": 0.003764289732907218
+    },
+    {
+      "rho": 100,
+      "rephased_real": 0.8347010338549569,
+      "rephased_imag": -0.5507033539769537,
+      "distance_to_Gamma_phase": 0.002446056101192111
+    },
+    {
+      "rho": 200,
+      "rephased_real": 0.8366249411494375,
+      "rephased_imag": -0.547776147570064,
+      "distance_to_Gamma_phase": 0.0059488995162157035
+    },
+    {
+      "rho": 400,
+      "rephased_real": 0.8330615754917922,
+      "rephased_imag": -0.5531802702909182,
+      "distance_to_Gamma_phase": 0.0005242874782024481
+    },
+    {
+      "rho": 800,
+      "rephased_real": 0.8334327835877492,
+      "rephased_imag": -0.55262084220664,
+      "distance_to_Gamma_phase": 0.0001470956022172574
+    },
+    {
+      "rho": 1200,
+      "rephased_real": 0.8338311844920512,
+      "rephased_imag": -0.5520195248073956,
+      "distance_to_Gamma_phase": 0.0008684179147562973
+    }
+  ],
+  "SVG_inverse_coordinate_checks": [
+    {
+      "figure": "ball",
+      "axis": 1,
+      "curve": "line2d_33",
+      "vertices": 12,
+      "max_data_residual": 1.04387171129261e-09
+    },
+    {
+      "figure": "ball",
+      "axis": 1,
+      "curve": "line2d_34",
+      "vertices": 49,
+      "max_data_residual": 1.0791395138598503e-09
+    },
+    {
+      "figure": "ball",
+      "axis": 1,
+      "curve": "line2d_35",
+      "vertices": 65,
+      "max_data_residual": 1.2589033981935671e-09
+    },
+    {
+      "figure": "ball",
+      "axis": 1,
+      "curve": "line2d_36",
+      "vertices": 63,
+      "max_data_residual": 1.2841939872609842e-09
+    },
+    {
+      "figure": "low-energy",
+      "axis": 1,
+      "curve": "line2d_35",
+      "vertices": 28,
+      "max_data_residual": 1.882738472069878e-09
+    },
+    {
+      "figure": "low-energy",
+      "axis": 1,
+      "curve": "line2d_36",
+      "vertices": 3,
+      "max_data_residual": 2.9526786571310026e-09
+    },
+    {
+      "figure": "low-energy",
+      "axis": 2,
+      "curve": "line2d_78",
+      "vertices": 50,
+      "max_data_residual": 3.5342833867857415e-10
+    },
+    {
+      "figure": "low-energy",
+      "axis": 2,
+      "curve": "line2d_79",
+      "vertices": 2,
+      "max_data_residual": 9.500220055080888e-11
+    },
+    {
+      "figure": "hydrogen",
+      "axis": 1,
+      "curve": "line2d_58",
+      "vertices": 64,
+      "max_data_residual": 3.671485693246268e-08
+    },
+    {
+      "figure": "hydrogen",
+      "axis": 1,
+      "curve": "line2d_59",
+      "vertices": 59,
+      "max_data_residual": 8.834277998026607e-08
+    },
+    {
+      "figure": "hydrogen",
+      "axis": 1,
+      "curve": "line2d_60",
+      "vertices": 2,
+      "max_data_residual": 0.0
+    }
+  ],
+  "status": "passed within recorded numeric scope; no formal certification"
+}

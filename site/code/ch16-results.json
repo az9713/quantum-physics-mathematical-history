@@ -1,0 +1,138 @@
+{
+  "environment": {
+    "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.2.6",
+    "scipy": "1.16.0",
+    "mpmath_dps": 60,
+    "matplotlib": "3.9.3"
+  },
+  "units": {
+    "step": "length a=1",
+    "hydrogen": "length b=1; gamma squared=1; mu/mt=1"
+  },
+  "tolerances": {
+    "quadrature_epsabs": 2e-11,
+    "quadrature_epsrel": 2e-11
+  },
+  "checks": {
+    "ball_transform_max_absolute_error": 8.659739592076221e-15,
+    "second_order_optical_theorem": [
+      {
+        "ka": 0.2,
+        "Im_second_Born_forward_over_a": 0.00787316337942025,
+        "optical_rhs_over_a": 0.007873163379420256,
+        "difference": -6.938893903907228e-18
+      },
+      {
+        "ka": 1,
+        "Im_second_Born_forward_over_a": 0.027167549622053443,
+        "optical_rhs_over_a": 0.027167549622053457,
+        "difference": -1.3877787807814457e-17
+      },
+      {
+        "ka": 3,
+        "Im_second_Born_forward_over_a": 0.014545167702214853,
+        "optical_rhs_over_a": 0.014545167702214859,
+        "difference": -5.204170427930421e-18
+      }
+    ],
+    "s_wave_unitarity_max_error": 3.3306690738754696e-16,
+    "s_wave_born_angular_average_max_error": 7.188694084447889e-14,
+    "s_wave_error_to_proven_bound_max_ratio": 0.45058958420011064,
+    "scattering_length_g_point6": 0.1613772503491867,
+    "hydrogen_total_analytic_vs_angular": [
+      {
+        "energy_over_gap": 1.001,
+        "sigma2_over_pi_b2_analytic": 0.08877215778756796,
+        "direct_angle_integral": 0.08877215778756829,
+        "relative_difference": 3.751929835755227e-15
+      },
+      {
+        "energy_over_gap": 1.2,
+        "sigma2_over_pi_b2_analytic": 1.0886894541210654,
+        "direct_angle_integral": 1.0886894541210657,
+        "relative_difference": 2.039558701377292e-16
+      },
+      {
+        "energy_over_gap": 2,
+        "sigma2_over_pi_b2_analytic": 1.53928392921181,
+        "direct_angle_integral": 1.539283929211809,
+        "relative_difference": 5.770075311283974e-16
+      },
+      {
+        "energy_over_gap": 10,
+        "sigma2_over_pi_b2_analytic": 0.7977633171392089,
+        "direct_angle_integral": 0.7977633171392103,
+        "relative_difference": 1.8091705910825314e-15
+      },
+      {
+        "energy_over_gap": 100,
+        "sigma2_over_pi_b2_analytic": 0.1481558808308726,
+        "direct_angle_integral": 0.14815588083056858,
+        "relative_difference": 2.052126271252573e-12
+      }
+    ],
+    "hydrogen_threshold_limit": [
+      {
+        "energy_excess_fraction": 0.001,
+        "coefficient": 2.808625374495501
+      },
+      {
+        "energy_excess_fraction": 1e-05,
+        "coefficient": 2.8093208230250037
+      },
+      {
+        "energy_excess_fraction": 1e-07,
+        "coefficient": 2.80932777534618
+      }
+    ],
+    "hydrogen_high_energy_limit": [
+      {
+        "K": 100,
+        "sigma_exact_model": 0.0021974275539761337,
+        "sigma_asymptotic_model": 0.0021974289413375465,
+        "absolute_difference": 1.3873614128183387e-09
+      },
+      {
+        "K": 1000,
+        "sigma_exact_model": 3.219645843276325e-05,
+        "sigma_asymptotic_model": 3.219645857149552e-05,
+        "absolute_difference": 1.387322738242644e-13
+      }
+    ],
+    "original_formula_comparison": {
+      "source": "Born Gottingen original p158eq41 printedPLUS rational term; p159eq43 inherits threshold. p159eq44 full expression compared in log(3K/d) convention; constant sign/value differs materially.",
+      "eq41_divided_log_threshold": 2.25,
+      "eq41_positive_rational_threshold": 1.5380859375,
+      "eq41_printed_plus_bracket_threshold": 3.7880859375,
+      "eq41_required_minus_bracket_threshold": 0.7119140625,
+      "eq41_printed_rounded_prefactor_times_plus": 14.94930234375,
+      "threshold_coefficient_recomputed_exact": "2048/729",
+      "threshold_coefficient_recomputed": 2.809327846364883,
+      "threshold_coefficient_printed_eq43": 14.9,
+      "high_energy_log_argument_convention": "log(3K/d_star)",
+      "high_energy_log_coefficient_recomputed": 4.439431658453149,
+      "high_energy_log_coefficient_printed_eq44": 4.445217391304348,
+      "high_energy_constant_recomputed": -4.6244079775553635,
+      "high_energy_constant_printed_eq44": 4.26,
+      "high_energy_printed_expression": "4.26 * (1 - (24/23)*log(d_star/(3*K)))",
+      "high_energy_recomputed_expression": "(256/c**5) * (log(3*K/d_star) - 25/24) + O(K**-2)",
+      "status": "author numerical/source discrepancy; requires independent reconstruction"
+    }
+  },
+  "figures": [
+    {
+      "path": "figures\\ch16-ball.svg",
+      "sha256": "7c49700e97e1898033540fff1320cb63fed33061ec54b6fdfc1737735f713712"
+    },
+    {
+      "path": "figures\\ch16-low-energy.svg",
+      "sha256": "235f6ac476346c23aea3889a69a0e593e6310ad0aabc41916b2856b8f2e807d9"
+    },
+    {
+      "path": "figures\\ch16-hydrogen.svg",
+      "sha256": "fe6abd448cf331a7fe83a0096c51fdd7ddc5cff8d8905de917bc541d58d42b8a"
+    }
+  ]
+}

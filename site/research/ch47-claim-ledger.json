@@ -1,0 +1,92 @@
+{
+  "chapter": "C47",
+  "claims": [
+    {
+      "id": "C47-H01",
+      "claim": "Radial field B=g r/r^3 is smooth and divergence-free on R^3 minus the source, with flux 4pi g.",
+      "support": "ch47.html eqs 47.3-47.4; direct calculation",
+      "status": "derived"
+    },
+    {
+      "id": "C47-G01",
+      "claim": "No single smooth potential on the punctured space can generate nonzero monopole flux.",
+      "support": "ch47.html eq 47.5; Stokes contradiction",
+      "status": "proved"
+    },
+    {
+      "id": "C47-G02",
+      "claim": "A_N and A_S are regular on complementary patches and generate the same curvature.",
+      "support": "ch47.html eqs 47.6-47.7; local derivative and pole regularity proof",
+      "status": "proved"
+    },
+    {
+      "id": "C47-Q01",
+      "claim": "Gauge covariance fixes psi_N=t_NS psi_S with t_NS=exp(i 2qg phi/(hbar c)) under the declared sign convention.",
+      "support": "Lemma 47.1 and eqs 47.8-47.9",
+      "status": "proved"
+    },
+    {
+      "id": "C47-Q02",
+      "claim": "Single-valued transition phase is equivalent to 2qg/(hbar c) being integer.",
+      "support": "Theorem 47.2 plus winding proof eq 47.11",
+      "status": "proved"
+    },
+    {
+      "id": "C47-B01",
+      "claim": "Patch representatives glue to a complex line bundle and its charge-normalized curvature has integral 2pi n.",
+      "support": "Eqs 47.12-47.15 and Lemma 47.3",
+      "status": "proved in this two-chart construction; no general classification theorem claimed"
+    },
+    {
+      "id": "C47-HOL01",
+      "claim": "String relocation is a single-valued gauge choice only when the transition winding is integral.",
+      "support": "Eq 47.16 and §47.7",
+      "status": "derived conditionally"
+    },
+    {
+      "id": "C47-AM01",
+      "claim": "J=r cross pi-(qg/c) rhat is conserved and obeys the stated commutator algebra on smooth compactly supported glued sections; conditional finite multiplets must contain weight -s. No global lift, realized spectrum, or completeness is claimed.",
+      "support": "Theorem 47.4, equations 47.19-47.21, dense-domain statement and explicit lifting assumption.",
+      "status": "operator identities proved on stated domain; finite-multiplet rule necessary and conditional"
+    },
+    {
+      "id": "C47-HIS01",
+      "claim": "Dirac 1931 develops nonintegrable-phase/nodal-line quantization (McGill retypeset transcription; printed page mapping from Westlake indexed text only); Dirac 1948 develops a string-variable action formulation.",
+      "support": "D31 transcript and indexed printed pp.66-68 (not page-image verified); D48 original images pp.817-830.",
+      "status": "D31 source version/page limits explicit; D48 pages visually inspected"
+    },
+    {
+      "id": "C47-HIS02",
+      "claim": "Wu-Yang 1975 explicitly links global monopole phase factors and principal-bundle connections.",
+      "support": "APS publisher metadata and abstract only; no 1975 original page images.",
+      "status": "abstract/metadata checked; interior pages not visually inspected"
+    },
+    {
+      "id": "C47-HIS03",
+      "claim": "Dirac cites Weyl and Iwanenko-Fock in the nonintegrable phase discussion.",
+      "support": "D31 Westlake indexed printed p.66 notes 6-7; no original page image.",
+      "status": "indexed-text-only; no personal relationship inferred"
+    },
+    {
+      "id": "C47-HIS04",
+      "claim": "Wu and Yang published a distinct 1976 monopole-harmonics article, separate from the 1975 paper.",
+      "support": "Publisher bibliographic record and Westlake-hosted indexed text; no local page images.",
+      "status": "metadata/index checked; image verification open"
+    },
+    {
+      "id": "C47-HIS05",
+      "claim": "Wu and Yang published a separate 1976 classical Lagrangian article, separate from both 1975 and 1976 monopole-harmonics papers.",
+      "support": "APS publisher metadata and abstract; no interior pages.",
+      "status": "metadata/abstract checked; image verification open"
+    }
+  ],
+  "open_claims": [
+    "No claim that any monopole has been observed.",
+    "No historical friendship, mentorship, or correspondence claim without documentary evidence.",
+    "No detailed formula or page-specific equation claim is attributed to Wu-Yang 1975 because original interior page images were unavailable.",
+    "No non-Abelian bundle classification, dyon pairing, or monopole field-theory construction is proved here.",
+    "D31 technical page locators pp.66-68 rely on indexed text rather than original page images; receipt date has 28/29 May source-version conflict.",
+    "No complete SU(2)-lift construction, self-adjoint domain analysis or monopole-harmonic spectral completeness is claimed.",
+    "The Wu–Yang 1975 and two 1976 originals were not visually page-inspected."
+  ]
+}

@@ -1,0 +1,9 @@
+# Chapter 7 historical review — in progress
+
+8 December 2026. Scope: saved chapter §§7.1–7.5 and independent primary-source research for subsequent BKS/coincidence sections. Mathematical review is separate.
+
+The saved §§7.1–7.5 are cautious about prioritization and label modern reconstructions and hypotheses. Sommerfeld’s acknowledgement, Ishiwara access limit, and the Epstein/Schwarzschild comparisons have been cross-referenced to the independent mathematics reviewer’s reported original-page inspection; this reviewer did not repeat all those original images. No broad assertion that quantum correspondence itself determines finite-state transition rates appears in the inspected section.
+
+For new sections, the original BKS English journal pp.786, 792–793, 799 were independently displayed, and claims and publication-access boundaries are recorded in `research/ch07-historical-source-notes.md`. Slater’s 1924 *Nature* preview, Bothe–Geiger’s full-paper publisher abstract, Compton–Simon’s APS abstract, Slater’s 1925 *Nature* preview, and Compton’s subsequent Solvay report were read. The 1925 experimenters’ full papers remain uncollated because available copies are access restricted; the abstract is not a full-paper verification.
+
+The saved §§7.6–7.8 have now been read. The joint paper’s source-attribution and close-collision/distant-radiative scope, the explicitly modern independent-Poisson illustration, the detected-pulse denominator and timing resolution, and Compton–Simon’s 38 of 850 plates and 18 within 20 degrees all match the independently inspected original pages or publisher abstracts described in the source audit. The text expressly preserves restricted full-paper access and separates Compton’s later Solvay account from Bothe–Geiger raw records. Historical verdict: bounded acceptance of these checked passages; this is not a mathematics or full-original-paper acceptance.

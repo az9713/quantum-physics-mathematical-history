@@ -1,0 +1,49 @@
+{
+  "sha256": "c92eab4599e8577b71adab163f8c056b54612a772014380b9300886e9fa9bd52",
+  "duplicate_ids": 0,
+  "broken_local": [],
+  "viewports": [
+    {
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "formulas": 506,
+      "mathErrors": [],
+      "images": [
+        {
+          "src": "../figures/ch70-s01-quartet.svg",
+          "loaded": true
+        }
+      ],
+      "rawMath": []
+    },
+    {
+      "viewport": 390,
+      "documentWidth": 390,
+      "formulas": 506,
+      "mathErrors": [],
+      "images": [
+        {
+          "src": "../figures/ch70-s01-quartet.svg",
+          "loaded": true
+        }
+      ],
+      "rawMath": []
+    }
+  ],
+  "print": {
+    "mixed_details_beforeprint_all_open": true,
+    "mixed_details_restored": true,
+    "pdf_sha256": "ab96a590863183b7057b2763db7e2782445c2fd43866dddc46dd3d9c411b8d3f",
+    "pdf_bytes": 1627181,
+    "required_solution_text": {
+      "Starting with (S01.6)": true,
+      "Quotienting by this descendant": true,
+      "rescale away the common nonzero": true,
+      "With 24 species": true,
+      "purely timelike gives norm": true
+    },
+    "text_pages": 15
+  },
+  "pageErrors": [],
+  "status": "PASS"
+}

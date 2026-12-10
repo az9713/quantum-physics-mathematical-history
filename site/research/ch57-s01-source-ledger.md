@@ -1,0 +1,13 @@
+# C57-S01 source ledger
+
+Updated: 2026-12-09. This supplement's representation-theoretic completeness proof is a modern reconstruction. It does not claim that Gell-Mann or Okubo wrote the proof in this form.
+
+| ID | Source | Actually inspected | Supported statement and limit |
+|---|---|---|---|
+| S01-S01 | M. Gell-Mann, *The Eightfold Way: A Theory of Strong Interaction Symmetry*, Caltech Report CTSL-20, 15 March 1961, printed p.22, Eq. (4.8); source record and full file provenance in [`ch57-source-ledger.json`](ch57-source-ledger.json). | Original scan image for printed p.22 was inspected: [`ch57-view-gellmann-CTSL20-original-pdf27.png`](ch57-view-gellmann-CTSL20-original-pdf27.png). It states the assumption that baryon mass differences transform like the eighth unitary-spin component, names (F_8,D_8), gives the baryon sum rule, and says there is no particular reason to expect the analogous meson sum rule. | Supports exactly the report's stated ansatz and relation. The modern multiplicity proof below is independently derived and must not be presented as text Gell-Mann supplied there. Printed pagination is p.22; the local image is PDF page 27. |
+| S01-S02 | S. Okubo, “Note on Unitary Symmetry in Strong Interactions,” *Progress of Theoretical Physics* 27 (1962), 949–966, DOI [10.1143/PTP.27.949](https://doi.org/10.1143/PTP.27.949). | Official metadata and full searchable text layer are recorded by the C57 source ledger; original publisher page images were blocked and not inspected. | No page-verified quotation or derivation from Okubo is used here. The supplement's general operator-completeness argument is not attributed to Okubo. |
+| S01-S03 | C57 main chapter [`ch57.html`](../chapters/ch57.html) and [`ch57-proof-result-ledger.json`](ch57-proof-result-ledger.json). | Exact author-frozen chapter hash and its independent bounded review are recorded in its checkpoint and review report. The chapter proves (3\otimes\bar3=1\oplus8) and (3^{\otimes3}=10\oplus8\oplus8\oplus1). | These are prior in-book mathematical dependencies. The supplement restates the precise identities needed and links to their proofs; it does not imply physical quarks or alter the held chapter. |
+
+## Historical boundary
+
+CTSL-20 p.22 is the controlling original-page source for the historical mass-ansatz statement. This supplement distinguishes (i) that 1961 source claim, (ii) the modern proof of all SU(3)-equivariant first-order operators on the stated representations, and (iii) physical mass data, which are not used to prove the algebra. The C57 source ledger's access limits for the 1962 Okubo paper remain controlling.

@@ -1,0 +1,1 @@
+Completed bounded mathematics and technical-source review at 1264049b8b3afb2be64c4d9c3f6baf4a27cc5ffc61a2e4a5f4b4bee7dbe298e8. See ch37-mathematics.md, ch37-review-check.py and ch37-review-results.json.

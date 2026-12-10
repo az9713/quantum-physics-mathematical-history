@@ -1,0 +1,195 @@
+{
+  "chapter": "40",
+  "edition_boundary": "Primary originals, editor-corrected collected reprints, reproduction copies, and later histories are explicitly distinguished. No edition discrepancy is attributed to an unseen first printing or an assumed cause.",
+  "sources": [
+    {
+      "id": "F50",
+      "author": "Enrico Fermi",
+      "title": "High Energy Nuclear Events",
+      "publication": "Progress of Theoretical Physics 5(4), 570-583 (1950)",
+      "doi": "10.1143/ptp/5.4.570",
+      "accessed_copy": "2018 Fermi and Astrophysics sourcebook reproduction; local book/research/ch40-fermi1950.pdf, extracted from sourcebook PDF pages 155-168",
+      "inspection": "Journal-paginated reproduction inspected at the source handoff; this author reconfirmed edition boundary. Not independently collated against 1950 issue.",
+      "covered_claims": [
+        "microcanonical production prescription",
+        "massless state counting",
+        "reproduced equations 20 and 32 distinctions",
+        "reported table versus recomputation"
+      ]
+    },
+    {
+      "id": "F51A",
+      "author": "Enrico Fermi",
+      "title": "Angular Distribution of the Pions Produced in High Energy Nuclear Collisions",
+      "publication": "Physical Review 81, 683-687 (1951)",
+      "doi": "10.1103/PhysRev.81.683",
+      "accessed_copy": "1965 Collected Papers of Enrico Fermi, Vol. II, collected item 242, pp.804-814; local edited extraction",
+      "inspection": "Title page and relevant angular-statistics page images acquired; source is not attributed to Marion and Share. First journal issue not independently collated.",
+      "covered_claims": [
+        "historical publication trail only"
+      ]
+    },
+    {
+      "id": "F53NN",
+      "author": "Enrico Fermi",
+      "title": "Multiple Production of Pions in Nucleon-Nucleon Collisions at Cosmotron Energies",
+      "publication": "Physical Review 92, 452-453 (1953)",
+      "doi": "10.1103/PhysRev.92.452",
+      "accessed_copy": "APS publisher record and 1965 collected reprint no. 264",
+      "inspection": "APS bibliographic record and collected correction text inspected; not confused with the separate Academia Brasileira de Ciencias pion-nucleon paper.",
+      "correction": "Physical Review 93, 1434-1435 (1954), DOI 10.1103/PhysRev.93.1434.9; omission of 1/n! factors explicitly corrected.",
+      "covered_claims": [
+        "nucleon-nucleon statistical probabilities",
+        "published factorial correction"
+      ]
+    },
+    {
+      "id": "PION52NEG",
+      "authors": [
+        "H. L. Anderson",
+        "E. Fermi",
+        "E. A. Long",
+        "R. Martin",
+        "D. E. Nagle"
+      ],
+      "title": "Total Cross Section of Negative Pions in Hydrogen",
+      "publication": "Physical Review 85, 934 (1952), Letter; received 1952-01-21",
+      "doi": "10.1103/PhysRev.85.934.2",
+      "accessed_copy": "1965 Collected Papers of Enrico Fermi, Vol. II, item 248, pp.835-837; local edited pages p3 (intro), p4 (title/method), p5 (table)",
+      "inspection": "Pages 835-837 visually inspected. Table I explicitly labels total cross sections; values and corrections transcribed from page 837.",
+      "covered_claims": [
+        "negative pion total-transmission table",
+        "selection and uncertainty corrections"
+      ]
+    },
+    {
+      "id": "PION52EX",
+      "authors": [
+        "E. Fermi",
+        "H. L. Anderson",
+        "A. Lundby",
+        "D. E. Nagle",
+        "G. B. Yodh"
+      ],
+      "title": "Ordinary and Exchange Scattering of Negative Pions by Hydrogen",
+      "publication": "Physical Review 85, 935 (1952), Letter; received 1952-01-21",
+      "doi": "10.1103/PhysRev.85.935",
+      "accessed_copy": "1965 Collected Papers of Enrico Fermi, Vol. II, item 249, pp.838-840; local edited pages p6-p8",
+      "inspection": "Pages 838-840 visually inspected. Count separation and angular-distribution assumptions distinguished from total-cross-section measurements.",
+      "covered_claims": [
+        "accepted-angle pion/photon separation",
+        "model-dependent cross-section conversion"
+      ]
+    },
+    {
+      "id": "PION52POS",
+      "authors": [
+        "H. L. Anderson",
+        "E. Fermi",
+        "E. A. Long",
+        "D. E. Nagle"
+      ],
+      "title": "Total Cross Sections of Positive Pions in Hydrogen",
+      "publication": "Physical Review 85, 936 (1952), Letter; received 1952-01-21",
+      "doi": "10.1103/PhysRev.85.936",
+      "accessed_copy": "1965 Collected Papers of Enrico Fermi, Vol. II, item 250, pp.841-843; local edited pages p9-p11",
+      "inspection": "Pages 841-843 visually inspected. Table I and text explicitly concern total cross sections and state that resonance maximum cannot be decided from those data.",
+      "covered_claims": [
+        "positive pion total-cross-section table",
+        "limits on resonance interpretation"
+      ]
+    },
+    {
+      "id": "ROC52",
+      "title": "Report on Pion Scattering",
+      "publication": "Third Annual Rochester Conference, 1952-12-18 to 1952-12-20; collected reprint pp.855-858",
+      "accessed_copy": "1965 Collected Papers of Enrico Fermi, Vol. II, item 255; local edited extraction pp.855-858",
+      "inspection": "Pages 855-858 visually inspected. Page 855 opens by turning to a report on the Anderson-Nagle-Fermi work; the header names no personal author. Page 857 states differential data in CM mb/sr and includes a transcription/table-energy disagreement; page 858 reports a finite multistart search and unresolved phase signs.",
+      "covered_claims": [
+        "detector-response caveat",
+        "reported differential pion data",
+        "limits of finite phase search"
+      ],
+      "attribution_note": "The proceedings excerpt header gives no individual author. The collected-edition retrospective introduction discusses the Anderson–Nagle–Fermi Chicago work; this does not establish the report speaker or author."
+    },
+    {
+      "id": "FPU55",
+      "authors": [
+        "E. Fermi",
+        "J. Pasta",
+        "S. Ulam"
+      ],
+      "cover_credit": [
+        "E. Fermi",
+        "J. Pasta",
+        "S. Ulam",
+        "M. Tsingou"
+      ],
+      "title": "Studies of Nonlinear Problems I",
+      "report": "LA-1940",
+      "report_written": "May 1955",
+      "distribution_date": "blank in accessed OSTI copy; no distribution date asserted",
+      "url": "https://www.osti.gov/servlets/purl/4376203",
+      "inspection": "All 22 report page images visually inspected across prior author and this continuation. Covers, equations, figures, indexing and acknowledgment checked. Acknowledgment credits Tsingou with coding and running MANIAC.",
+      "covered_claims": [
+        "finite numerical experiments",
+        "historical credits",
+        "historical equation/index conventions"
+      ]
+    },
+    {
+      "id": "DAUXOIS08",
+      "author": "Thierry Dauxois",
+      "title": "Fermi, Pasta, Ulam and a mysterious lady",
+      "publication": "arXiv:0801.1590 (2008)",
+      "url": "https://arxiv.org/abs/0801.1590",
+      "inspection": "All three source pages were inspected in prior handoff. Used as retrospective history, not contemporary log.",
+      "covered_claims": [
+        "later historical reconstruction only"
+      ]
+    },
+    {
+      "id": "TUCK72",
+      "authors": [
+        "J. L. Tuck",
+        "M. T. Menzel"
+      ],
+      "title": "The Superperiod of the Nonlinear Weighted String (FPU) Problem",
+      "publication": "Advances in Mathematics 9 (1972), 399-407",
+      "doi": "10.1016/0001-8708(72)90024-2",
+      "inspection": "Bibliographic lead only; full primary text not inspected for this chapter. No theorem claim relies on it."
+    },
+    {
+      "id": "ZK65",
+      "authors": [
+        "N. J. Zabusky",
+        "M. D. Kruskal"
+      ],
+      "title": "Interaction of Solitons in a Collisionless Plasma and the Recurrence of Initial States",
+      "publication": "Physical Review Letters 15 (1965), 240-243",
+      "doi": "10.1103/PhysRevLett.15.240",
+      "inspection": "Bibliographic lead only; full primary text not inspected for this chapter. No theorem claim relies on it."
+    },
+    {
+      "id": "IC66",
+      "authors": [
+        "F. M. Izrailev",
+        "B. V. Chirikov"
+      ],
+      "title": "Statistical Properties of a Nonlinear String",
+      "publication": "Soviet Physics Doklady 11, no. 1 (July 1966), 30-32; translated from Doklady Akademii Nauk SSSR 166, no. 1 (1966), 57-59",
+      "inspection": "Bibliographic lead only; full primary text not inspected for this chapter. No theorem claim relies on it."
+    }
+  ],
+  "excluded_or_quarantined": [
+    "Marion and Share, Phys. Rev. 87, 633: incorrect attribution removed; Phys. Rev. 81, 683-687 is Fermi's 1951 angular-distribution paper.",
+    "Phys. Rev. 85, 934 without article DOI suffix is ambiguous in APS indexing and also identifies an unrelated Hahn article; use 10.1103/PhysRev.85.934.2 for the pion letter.",
+    "May 1955 is report-written field, not verified distribution/publication date."
+  ],
+  "unclosed_primary_sources": [
+    "First-issue collations for the collected pion and FPU papers were not independently compared page-for-page; all formula discrepancies are labelled as accessed-reproduction differences.",
+    "1952 conference report full proceedings record and original publication metadata require separate first-issue verification.",
+    "Later Fermi pion-production installments and their complete authorship/corrections remain outside this chapter's inspected corpus.",
+    "Full texts of Tuck-Menzel, Zabusky-Kruskal and Izrailev-Chirikov were not inspected here."
+  ]
+}

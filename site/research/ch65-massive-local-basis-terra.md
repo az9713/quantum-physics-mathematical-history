@@ -1,0 +1,5 @@
+# Local on-shell operator completeness for the massive C65 research candidate
+
+This is an author-side supplement to note SHA-256 5885559411a4d2419f542f6833047afdb801c2371728db26cabb7b1e7254f6c8, not an independent PASS. Let x=Mπ². A local p⁴ polynomial is homogeneous of degree two in the variables s,t,u,x, with s+t+u=4x, and the 1122 amplitude is invariant under t↔u. The elementary symmetric-polynomial theorem reduces it to the four independent structures s², (t−u)², xs, x². Independence follows for generic s,t and x on the constraint surface.
+
+The candidate physical-amplitude coefficients multiplying l1,l2,l3,l4 are respectively 2(s−2x)², (t−2x)²+(u−2x)², 2x², 2x(s−x). In the ordered four-structure basis their coefficient rows are (2,0,−8,8), (1/2,1/2,0,0), (0,0,0,2), (0,0,2,−2). The determinant is nonzero (−4), so these four terms span every crossing-compatible local on-shell p⁴ polynomial in this channel. This proves only on-shell local completeness for the specified isospin-symmetric equal-mass process; it is not a classification of off-shell operators or spacetime-dependent external-source terms.

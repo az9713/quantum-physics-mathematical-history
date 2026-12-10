@@ -1,0 +1,212 @@
+{
+  "scope": "Explicitly reconciled bounded companion reviews, not full corpus completion",
+  "companions": [
+    {
+      "id": "CH06-S01",
+      "title": "Bohr’s inter-ring stability and asymmetric molecular configurations",
+      "path": "chapters/ch06-s01.html",
+      "html_sha256": "ba592f32dd021b630288bd2d8a8d422f2189180af9d37dd1ee8cb2a8b4e0615c",
+      "review_reports": [
+        "reviews/ch06-s01-mathematics-luna.md"
+      ],
+      "status": "bounded independently reviewed mathematical/source/reader checkpoint; explicit model, source and approximation limits retained",
+      "complete_scientist_corpus": false
+    },
+    {
+      "id": "CH07-S01",
+      "title": "Bose’s dipole-core model and the Rydberg law",
+      "path": "chapters/ch07-s01.html",
+      "html_sha256": "6603928a74a655e3b533b7a927c001fcf3d9e92a6eed8637f79aff1a62edbdc7",
+      "review_reports": [
+        "reviews/ch07-s01-mathematics.md"
+      ],
+      "status": "bounded independent proof/source reviews; exact domains and remaining original-corpus limits in the manuscript and reports",
+      "complete_scientist_corpus": false
+    },
+    {
+      "id": "CH11-S01",
+      "title": "Dispersion and two-step scattering",
+      "path": "chapters/ch11-s01.html",
+      "html_sha256": "3f944a7defc026133e06f26bdac86923d8ea69d7d33d7037b3bd6ab35672a8ed",
+      "review_reports": [
+        "reviews/ch11-s01-mathematics.md",
+        "reviews/ch11-s01-history.md"
+      ],
+      "status": "bounded independent proof/source reviews; exact domains and remaining original-corpus limits in the manuscript and reports",
+      "complete_scientist_corpus": false
+    },
+    {
+      "id": "CH11-S02",
+      "title": "Original dispersion and sum-rule arguments",
+      "path": "chapters/ch11-s02.html",
+      "html_sha256": "1ccd63441a3e209a0788d38124fff9a0bcd6cc50e1eff143d4d0cef96ea928ae",
+      "review_reports": [
+        "reviews/ch11-s02-mathematics.md",
+        "reviews/ch11-s02-history.md"
+      ],
+      "status": "bounded independent proof/source reviews; exact domains and remaining original-corpus limits in the manuscript and reports",
+      "complete_scientist_corpus": false
+    },
+    {
+      "id": "CH15-S01",
+      "title": "Bose’s momentum-space hydrogen equation and its domain",
+      "path": "chapters/ch15-s01.html",
+      "html_sha256": "7247699af65b1d56e149e150641dacc509b02eaff204be330779fab03cb6b1b5",
+      "review_reports": [
+        "reviews/ch15-s01-mathematics-luna.md"
+      ],
+      "status": "bounded independently reviewed mathematical/source/reader checkpoint; explicit model, source and approximation limits retained",
+      "complete_scientist_corpus": false
+    },
+    {
+      "id": "CH45-S01",
+      "title": "Finite-dimensional formally real Jordan algebras",
+      "path": "chapters/ch45-s01.html",
+      "html_sha256": "2e50d14451b070c89af97f348c12fc114ee1896db8dfba0c071020573c15451f",
+      "review_reports": [
+        "reviews/ch45-s01-mathematics.md",
+        "reviews/ch45-s01-history.md"
+      ],
+      "status": "bounded independent proof/source reviews; exact domains and remaining original-corpus limits in the manuscript and reports",
+      "complete_scientist_corpus": false
+    },
+    {
+      "id": "CH47-S01",
+      "title": "The complete monopole-harmonic basis",
+      "path": "chapters/ch47-s01.html",
+      "html_sha256": "1653b7063286d68f70b22b97af8c380388472e24d5bec4a0dabb5fca11f11464",
+      "review_reports": [
+        "reviews/ch47-s01-mathematics.md",
+        "reviews/ch47-s01-history.md"
+      ],
+      "status": "bounded independent proof/source reviews; exact domains and remaining original-corpus limits in the manuscript and reports",
+      "complete_scientist_corpus": false
+    },
+    {
+      "id": "CH54-S01",
+      "title": "Disorder and time-reversed superconducting pairs",
+      "path": "chapters/ch54-s01.html",
+      "html_sha256": "9ddbb79e7d88b7328aa56ae3df05a42c3dbf088cc1801a1c9feaf4fc26a88f9e",
+      "review_reports": [
+        "reviews/ch54-s01-mathematics.md",
+        "reviews/ch54-s01-history.md"
+      ],
+      "status": "bounded independent proof/source reviews; exact domains and remaining original-corpus limits in the manuscript and reports",
+      "complete_scientist_corpus": false
+    },
+    {
+      "id": "CH54-S02",
+      "title": "Helium-3 pairing, collective modes and spectral weights",
+      "path": "chapters/ch54-s02.html",
+      "html_sha256": "9705610e74204d0a7c1ed5d435e223f92a908f1b529d569bed6176b4d710c8eb",
+      "review_reports": [
+        "reviews/ch54-s02-mathematics.md",
+        "reviews/ch54-s02-history.md"
+      ],
+      "status": "bounded independently reviewed mathematical/source/reader checkpoint; explicit model, source and approximation limits retained",
+      "complete_scientist_corpus": false
+    },
+    {
+      "id": "CH57-S01",
+      "title": "Complete first-order flavor mass operators on the singlet, octet and decuplet",
+      "path": "chapters/ch57-s01.html",
+      "html_sha256": "75aec720ff3faf119ce65cc99e26aa6ec7ad70d582aafab34446c6ddb35f8166",
+      "review_reports": [
+        "reviews/ch57-s01-mathematics.md"
+      ],
+      "status": "bounded independent mathematics and inspected-source PASS; target representations 1,8,10 and stated first-order assumptions only",
+      "complete_scientist_corpus": false
+    },
+    {
+      "id": "CH62-S01",
+      "title": "Scalar and quartic running",
+      "path": "chapters/ch62-s01.html",
+      "html_sha256": "1a89e501de3f9b931644eb034682b4c9e44763864cf8c481e1fbcbd35afae488",
+      "review_reports": [
+        "reviews/ch62-s01-mathematics.md"
+      ],
+      "status": "bounded independent proof/source reviews; exact domains and remaining original-corpus limits in the manuscript and reports",
+      "complete_scientist_corpus": false
+    },
+    {
+      "id": "CH62-S02",
+      "title": "Matter representations and the one-loop coefficient",
+      "path": "chapters/ch62-s02.html",
+      "html_sha256": "5cce3ea75a03e3c12e1e26cd498831e8acf0e59ce131fcbb048715f969d64c2c",
+      "review_reports": [
+        "reviews/ch62-s02-terra-mathematics.md",
+        "reviews/ch62-s02-luna-proof-sources.md"
+      ],
+      "status": "bounded independent proof/source reviews; exact domains and remaining original-corpus limits in the manuscript and reports",
+      "complete_scientist_corpus": false
+    },
+    {
+      "id": "CH65-S01",
+      "title": "The massless pion loop and renormalized low-energy amplitude",
+      "path": "chapters/ch65-s01.html",
+      "html_sha256": "8c15d16a292f2ea72224aa755e5c8b928ec0e352a29c267ec5caf1e3270f6fda",
+      "review_reports": [
+        "reviews/ch65-s01-mathematics.md"
+      ],
+      "status": "bounded independently reviewed mathematical/source/reader checkpoint; explicit model, source and approximation limits retained",
+      "complete_scientist_corpus": false
+    },
+    {
+      "id": "CH65-S02",
+      "title": "The massive pion loop and physical low-energy parameters",
+      "path": "chapters/ch65-s02.html",
+      "html_sha256": "b560ad9e8c7c7edfd64b2bf6662e25c591e2d2e56149c4f4a5042db93e9deb9f",
+      "review_reports": [
+        "reviews/ch65-s02-luna-integration.md"
+      ],
+      "status": "bounded independently reviewed mathematical/source/reader checkpoint; explicit model, source and approximation limits retained",
+      "complete_scientist_corpus": false
+    },
+    {
+      "id": "CH66-S01",
+      "title": "Configuration spaces and braid statistics",
+      "path": "chapters/ch66-s01.html",
+      "html_sha256": "ca5988b052d5015af1c46b1195168167c42b965954d2472729b9c4f9531ea97a",
+      "review_reports": [
+        "reviews/ch66-s01-mathematics.md",
+        "reviews/ch66-s01-history.md"
+      ],
+      "status": "bounded independent proof/source reviews; original-source and screening limits remain explicit",
+      "complete_scientist_corpus": false
+    },
+    {
+      "id": "CH67-S01",
+      "title": "Chern–Simons periods, SU(3) lifting and local heat coefficients",
+      "path": "chapters/ch67-s01.html",
+      "html_sha256": "8d71e264b4147cccc28279d771bebd0806e3dccff89dcbebff1bb79b68a441cf",
+      "review_reports": [
+        "reviews/ch67-s01-mathematics.md"
+      ],
+      "status": "bounded independent mathematics/source/reader PASS under explicitly named degree, Sard, relative smoothing, ODE and local heat-parametrix inputs",
+      "complete_scientist_corpus": false
+    },
+    {
+      "id": "CH68-S01",
+      "title": "The microscopic screened-gluon pairing kernel",
+      "path": "chapters/ch68-s01.html",
+      "html_sha256": "68a77456cffdaabf74826166c3a9fafb7688bea408f2d04f0893171d59cfbac3",
+      "review_reports": [
+        "reviews/ch68-s01-mathematics.md",
+        "reviews/ch68-s01-history.md"
+      ],
+      "status": "bounded independent proof/source reviews; exact domains and remaining original-corpus limits in the manuscript and reports",
+      "complete_scientist_corpus": false
+    },
+    {
+      "id": "CH70-S01",
+      "title": "Critical open-string BRST cohomology and the no-ghost theorem",
+      "path": "chapters/ch70-s01.html",
+      "html_sha256": "d457ad7bc753f717bfe34f5283bc858225e0ad002f32d4c46bb892cddc614a17",
+      "review_reports": [
+        "reviews/ch70-s01-mathematics-terra.md"
+      ],
+      "status": "bounded independently reviewed mathematical/source/reader checkpoint; explicit model, source and approximation limits retained",
+      "complete_scientist_corpus": false
+    }
+  ]
+}

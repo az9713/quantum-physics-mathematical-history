@@ -1,0 +1,7 @@
+# C61 external-source finite-cutoff locality: interface review
+
+Reviewed `book/research/ch61-source-insertion-locality.md` at SHA256 df558f5a07b2ab0038e189c812ed318b0855eb9dbeeda1e5375975c90b530176 against the fixed-cutoff B12 kernel convention. Author Luna; reviewer Terra. Bounded PASS for the stated finite-cutoff corollary.
+
+The displayed K_W and L vertices are local polynomials; K/L are uncontracted external source labels, not propagators. Their source momentum injections are included, together with all field half-edge momenta, in a complete independent coordinate system on the total-conservation subspace. For fixed positive masses and cutoff, B12's dominated Gaussian kernel is smooth there; its finite jet has momentum-independent coefficients and inverse Fourier transformation gives a local differentiated source/field vertex. The actual source functions are external factors, not integrated internal graph lines.
+
+The quotient construction applies the child jet in its formal complete-boundary variables before gluing, substitutes the linear momentum map, and requires every parent derivative to act on the full glued polynomial by the chain rule. Assigning each source vertex once prevents duplication. A spectator outside the subgraph remains part of the quotient; this check does not misidentify the entire quotient amplitude as a local polynomial. The proof's finite-cutoff status, fixed-1PI convergence caveat, and exclusions of full QAP, source-cohomology closure and Slavnov restoration are appropriate.

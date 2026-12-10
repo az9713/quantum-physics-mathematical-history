@@ -1,0 +1,20 @@
+{
+  "einstein": {
+    "source_count": 51,
+    "mismatches": []
+  },
+  "bohr": {
+    "source_count": 37,
+    "mismatches": []
+  },
+  "rutherford": {
+    "source_count": 34,
+    "mismatches": [
+      {
+        "id": "s-moonshine",
+        "text_matches": false,
+        "links_match": true
+      }
+    ]
+  }
+}

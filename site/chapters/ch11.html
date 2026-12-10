@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>11 · Heisenberg: a mechanics of transitions</title><link rel="stylesheet" href="../book.css"><script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'},options:{enableMenu:false}};</script><script defer src="../vendor/mathjax-3.2.2-tex-mml-svg.js"></script>
+<!-- CHAPTER-NAV:head:BEGIN -->
+<link rel="stylesheet" href="../chapter-navigation.css">
+<!-- CHAPTER-NAV:head:END -->
+</head><body data-chapter="11"><main>
+<!-- CHAPTER-NAV:top:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, beginning"><a rel="prev" href="ch10.html">Previous · Chapter 10: Bose and Einstein: counting indistinguishable excitations</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-next" rel="next" href="ch12.html">Next · Chapter 12: Born and Jordan: canonical mechanics becomes an algebra</a><div class="chapter-nav-supplements"><a href="ch11-s01.html">Supplement · 11-S01 · From dispersion to quantum scattering</a><a href="ch11-s02.html">Supplement · 11-S02 · Dispersion and the original quantum sums</a></div></nav>
+<!-- CHAPTER-NAV:top:END -->
+
+<div class="eyebrow">Part II · Chapter 11 · Author manuscript</div><h1>Heisenberg: a mechanics of transitions</h1>
+<p class="lead">The decisive replacement was more radical than a new orbit. A position was to be represented by a collection of transitions, and multiplying positions required summing over intermediate states. We will follow that replacement through the calculations that made it credible, including the questions it did not yet answer.</p>
+<nav><a href="../index.html">Book</a><a href="../plan.html#C11">Plan and dependencies</a><a href="ch07.html">Actions and correspondence</a><a href="ch09.html">Matter waves</a><a href="../bibliography.html">Sources</a></nav>
+<div class="notice">Complete first author manuscript. Separate bounded mathematical and historical reviews have passed for this manuscript. Formal perturbative coefficients are distinguished from convergent series and from numerical approximations to an infinite operator.</div>
+
+<h2 id="paper-and-criticism">11.1 A paper sent for criticism</h2>
+<p>Heisenberg’s original paper begins with a diagnosis: rules organized around unobserved electron orbits could reproduce some spectral energies while failing to provide a consistent mechanics for more complicated problems. He proposed retaining relationships among transition frequencies and amplitudes instead. Its opening pages explicitly credit Kramers’s dispersion theory and the work extending it, including Born’s 1924 paper and Born–Jordan work then in press. The paper was therefore a change within an existing research conversation, not a discovery made without intellectual predecessors. <a href="#ref-heisenberg">[1, pp. 879–881]</a> <a href="#ref-predecessors">[6]</a></p>
+<p>A surviving letter gives a contemporary record of that conversation. The Heisenberg Society identifies its 9 July 1925 letter to Pauli as the covering letter for the manuscript, held in the Geneva Pauli Archive, identifier <em>heisenberg_0017-019r</em>, Meyenn number 96. The record establishes that a manuscript circulated to a colleague before journal receipt; it does not by itself establish what Pauli wrote in reply. The archive’s description prints a mistaken article-page number, 897, which must not replace the original journal’s 879–893. Its facsimile is publicly viewable, but the provider expressly requires permission for reproduction, including excerpts. We therefore link the document rather than insert its image. <a href="#ref-letter">[2]</a></p>
+<p>The original first page records receipt on 29 July 1925. That is a receipt date, not a publication date. The modern publisher record labels the issue December 1925, while historical accounts often call this the July paper. No particular publication day is inferred from those conflicting descriptions. The equations and their original printed page numbers provide a firmer guide to what the paper actually contained. <a href="#ref-heisenberg">[1]</a></p>
+<p>The reconstruction below is not a transcription of a recovered calculation notebook. Heisenberg printed several results with little intermediate algebra. Later scholars have reconstructed possible routes through them and explicitly distinguished conjectures about his procedure from what the published article proves. Here we supply a reproducible derivation, while marking where its language and method are modern. <a href="#ref-reconstruction">[3]</a></p>
+
+<h2 id="transition-algebra">11.2 The algebra of transitions</h2>
+<p>Let stationary labels be \(n,m,k\in\mathbb N_0\), with real energies \(E_n\). Define the <em>signed angular transition frequency</em></p>
+\[\omega_{nm}=\frac{E_n-E_m}{\hbar},\qquad
+\omega_{nm}+\omega_{mk}=\omega_{nk},\qquad
+\omega_{mn}=-\omega_{nm}.\tag{11.1}\]
+<p>For downward emission from a higher energy to a lower one, the emitted angular frequency is positive. The signed convention also accommodates absorption and multiplication. Equation (11.1) is the energy-frequency postulate followed by an exact telescoping identity; it is not a derivation of the postulate from mechanics.</p>
+<p>Represent a quantity by an array \(A=(A_{nm})\), with its time-dependent entries defined as \(A_{nm}(t)=A_{nm}e^{i\omega_{nm}t}\). For a real coordinate we impose \(X_{mn}=\overline{X_{nm}}\). These complex amplitudes contain phase information as well as magnitudes. They are not all independently readable from a single emission-intensity measurement.</p>
+<p>Classically, if \(x(t)=\sum_r x_r e^{ir\omega t}\) and \(y(t)=\sum_s y_s e^{is\omega t}\) have absolutely summable coefficients, their product has coefficient \(\sum_r x_r y_{u-r}\) at harmonic \(u\). Indeed, the double series of absolute values is \((\sum_r|x_r|)(\sum_s|y_s|)&lt;\infty\), so it may be regrouped by \(u=r+s\). The earlier <a href="ch07.html#fourier-reconstruction">Fourier reconstruction</a> supplies a stronger smoothness setting when derivatives are required. The new quantum multiplication replaces the harmonic convolution by a sum over an intermediate stationary label:</p>
+\[(AB)_{nk}=\sum_m A_{nm}B_{mk}.
+\tag{11.2}\]
+<p>The combination identity (11.1) makes every summand oscillate at the same \(\omega_{nk}\). Heisenberg’s original formulas (7)–(10) implement this replacement; the following domain statements make its mathematical meaning explicit. <a href="#ref-heisenberg">[1, pp. 882–884]</a></p>
+<div class="def" id="array-domain"><strong>A common domain for the calculations.</strong> Let \(\mathcal D\) be the complex sequences with only finitely many nonzero entries, equipped with \(\langle u,v\rangle=\sum_n\overline{u_n}v_n\). A finite-band array has some fixed integer \(b\ge0\) such that \(A_{nm}=0\) for \(|n-m|&gt;b\), with finite entries. It maps \(\mathcal D\) into itself. Its entries may grow with \(n\); boundedness on the completed space \(\ell^2\) is not presumed. Every product and polynomial below is initially an identity on this invariant domain.</div>
+<div class="prop"><strong>Proposition 11.1 — a consistent transition algebra.</strong> Finite-band arrays form an associative algebra on \(\mathcal D\). The bandwidth of a product is at most the sum of bandwidths. The conjugate-transpose operation obeys \((AB)^\dagger=B^\dagger A^\dagger\), and the time dependence defined above obeys the product rule.</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>If a term \(A_{nm}B_{mk}\) is nonzero, then \(|n-k|\le|n-m|+|m-k|\le b_A+b_B\), proving the band claim. For fixed \(n,k\), all summations in a product of three arrays involve only finitely many index pairs. Both parenthesizations therefore equal \(\sum_{m,j}A_{nm}B_{mj}C_{jk}\); finite sums can be regrouped, proving associativity. Conjugating a finite product entry gives \(\overline{\sum_m A_{km}B_{mn}}=\sum_m\overline{B_{mn}}\,\overline{A_{km}}\), which is the indicated adjoint entry. Finally,</p>
+\[\frac{d}{dt}(AB)_{nk}(t)
+=\sum_m i(\omega_{nm}+\omega_{mk})A_{nm}B_{mk}e^{i\omega_{nk}t}
+=(\dot A B+A\dot B)_{nk}(t).
+\tag{11.3}\]
+<p>Only the finite sum and (11.1) were used. Equivalently, with \(H_0=\operatorname{diag}(E_n)\) as a map on \(\mathcal D\), \(\dot A=(i/\hbar)[H_0,A]\), and expansion of the commutator gives the same product rule. This identity expresses the specified time dependence; it does not yet establish that \(H_0\) equals a proposed mechanical energy polynomial. <span class="qed">∎</span></p></div>
+<h3 id="multiplication-postulate">Frequency matching does not uniquely determine a product</h3>
+<p>The frequency identity makes (11.2) natural, but does not prove that nature must use it. Even \((A\star B)_{nk}=c\sum_m A_{nm}B_{mk}\), for any fixed nonzero real \(c\), has the same frequencies, associativity and adjoint rule. It has unit \(c^{-1}I\); choosing the ordinary unit removes this particular ambiguity, not every possible algebraic construction. The physical normalization and empirical success matter. One must not turn a successful correspondence prescription into a uniqueness theorem that its hypotheses do not imply.</p>
+<p>The product is generally noncommutative. Let \(E_{ab}\) denote the array with a single unit entry in row \(a\), column \(b\). Direct multiplication gives \(E_{ab}E_{cd}=\delta_{bc}E_{ad}\). Thus \(E_{01}E_{12}=E_{02}\), whereas \(E_{12}E_{01}=0\). A route through an intermediate label exists in one order and not the other. This example concerns the algebra, not a classical sequence of two measured jumps.</p>
+<figure id="products-figure"><img src="../figures/ch11-products.svg" alt="Four exact three by three arrays show a nonzero product in one order and a zero product in the reverse order."><figcaption>Rows are output labels and columns input labels. Direct multiplication gives a path from label 2 through 1 to 0 for AB; BA has no matching intermediate index. These finite rank-one arrays illustrate noncommutativity; they are not an assertion of canonical commutation relations in three dimensions.</figcaption></figure>
+<h3 id="phase-conventions">Which phases are conventions?</h3>
+<p>Changing the phase of each basis vector by \(e^{i\phi_n}\) transforms an array to \(A'_{nm}=e^{-i\phi_n}A_{nm}e^{i\phi_m}\). Every term in a product then gains the same outer factor \(e^{-i\phi_n}e^{i\phi_k}\), because the intermediate phases cancel. Diagonal entries, absolute values, and closed-loop products such as \(A_{nm}B_{mk}C_{kn}\) are invariant. A shift of the time origin also changes the entry phases by the special factor \(e^{i(E_n-E_m)t_0/\hbar}\). Consequently the meaningful role of relative phase in products is compatible with phase conventions for individual states. These convention changes are not a claim that intensity data alone reconstruct all invariant phases.</p>
+
+<h2 id="quantum-condition">11.3 The quantum condition: a boundary matters</h2>
+<p>For a real classical periodic coordinate with fundamental angular frequency \(\omega&gt;0\), write \(x(t)=\sum_r x_r e^{ir\omega t}\), \(x_{-r}=\overline{x_r}\). Under the differentiability and absolute-convergence conditions of Chapter 7, integration of the velocity square over one period eliminates unequal harmonics:</p>
+\[J=m\int_0^{2\pi/\omega}\dot x(t)^2dt
+=2\pi m\omega\sum_{r\in\mathbb Z}r^2|x_r|^2
+=4\pi m\sum_{r\ge1}r^2\omega|x_r|^2.
+\tag{11.4}\]
+<p>The elimination follows directly from \(\int_0^{2\pi}e^{i(r+s)u}du=0\) for \(r+s\ne0\), and \(2\pi\) otherwise. The two factors \(ir\omega\) and \(-ir\omega\) at surviving opposite harmonics multiply to \(r^2\omega^2\). If a family is quantized as \(J(n)=nh+J_*\), then \(dJ/dn=h\). Heisenberg used this derivative condition as the bridge to a difference rule, rather than fixing the additive classical action constant. <a href="#ref-heisenberg">[1, pp. 885–886]</a></p>
+<div class="def"><strong>The transition sum rule.</strong> In our signed-frequency convention the quantum condition is
+\[\sum_k\omega_{kn}|X_{nk}|^2=\frac{\hbar}{2m}.
+\tag{11.5}\]
+Here \(k\) is a state index and \(m\) is mass. For increasing nondegenerate energies this is the upward contribution minus the downward contribution, with each magnitude multiplied by its positive frequency.</div>
+<p>Both sides of (11.5) have units square meters per second. The replacement of the differentiated Fourier sum by upward-minus-downward transitions is a quantum prescription informed by dispersion and correspondence, not an exact finite-difference identity for an arbitrary classical family. Nor does a classical orbit justify it at the ground state. The original paper credits earlier sum-rule work by Kuhn and Thomas. Their original publications belong to the source trail even though a complete reconstruction of their separate dispersion arguments is additional corpus work. <a href="#ref-heisenberg">[1, p. 886 and footnote]</a> <a href="#ref-sumrule">[5]</a></p>
+<div class="prop" id="diagonal-commutator"><strong>Proposition 11.2 — what the sum rule does imply.</strong> Define \(P=m\dot X\), so \(P_{nk}=im\omega_{nk}X_{nk}\). For a symmetric finite-band coordinate array,
+\[[X,P]_{nn}=2im\sum_k\omega_{kn}|X_{nk}|^2.
+\tag{11.6}\]
+Thus (11.5) is exactly the diagonal statement \([X,P]_{nn}=i\hbar\), on the specified domain. It is not yet the full array equation \([X,P]=i\hbar I\).</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>Use \(\omega_{kn}=-\omega_{nk}\) and \(X_{kn}=\overline{X_{nk}}\). Each summand of \((XP-PX)_{nn}\) is</p>
+\[X_{nk}(im\omega_{kn}X_{kn})-(im\omega_{nk}X_{nk})X_{kn}
+=2im\omega_{kn}|X_{nk}|^2.
+\tag{11.7}\]
+<p>Summing proves (11.6) and substituting (11.5) proves the diagonal consequence. Nothing in that calculation fixes an off-diagonal entry. <span class="qed">∎</span></p></div>
+<p>There is a simple algebraic warning against confusing the two conditions. Starting with a pair satisfying the full commutator, add to \(P\) any real diagonal array \(R\). The diagonal of \([X,R]\) vanishes, while its \(nk\) entry is \(X_{nk}(R_{kk}-R_{nn})\), which generally does not. Thus a diagonal commutator condition alone cannot fix all entries of a pair of arrays. This counterexample concerns that algebraic condition alone; an arbitrarily altered \(P\) need not still equal \(m\dot X\) or satisfy a mechanical equation.</p>
+
+<h2 id="harmonic-reconstruction">11.4 Reconstructing the harmonic oscillator</h2>
+<p>Take \(m&gt;0\), \(\omega_0&gt;0\), and the mechanical array equation \(\ddot X+\omega_0^2X=0\). For an entry \(X_{nk}\), it gives \((\omega_0^2-\omega_{nk}^2)X_{nk}=0\). We select one nondegenerate connected ladder bounded below, with \(n=0,1,\ldots\), adjacent energy differences \(\hbar\omega_0\), and no additional independent ladders. These spectral and connectivity assumptions specify the model; the equation alone would allow several disconnected copies.</p>
+<p>Only nearest-neighbor entries survive in this ladder. The diagonal entries vanish because \(\omega_0^2X_{nn}=0\). Choosing state phases successively makes the nonzero adjacent amplitudes real and positive. Put \(b_n=|X_{n,n-1}|^2\), and set \(b_0=0\), because no label \(-1\) exists. The sum rule becomes</p>
+\[\omega_0(b_{n+1}-b_n)=\frac{\hbar}{2m},\qquad
+b_n=\frac{n\hbar}{2m\omega_0},\qquad
+s=\sqrt{\frac{\hbar}{2m\omega_0}}.
+\tag{11.8}\]
+<p>The recurrence is solved by summing its constant difference from 0 to \(n-1\); the lower boundary fixes the integration constant. The result is \(X_{n,n-1}=s\sqrt n\), \(X_{n,n+1}=s\sqrt{n+1}\). With \(P=m\dot X\), the corresponding downward entry is \(im\omega_0s\sqrt n\), and the upward entry its complex conjugate. This is the amplitude boundary behind Heisenberg’s zero-point result. It does not append a classical half quantum by hand. <a href="#ref-heisenberg">[1, pp. 888–889]</a></p>
+<div class="prop" id="harmonic-energy"><strong>Proposition 11.3 — the full harmonic energy array.</strong> On \(\mathcal D\), these arrays satisfy
+\[[X,P]=i\hbar I,\qquad
+H_{\mathrm{osc}}=\frac{P^2}{2m}+\frac{m\omega_0^2X^2}{2},\qquad
+(H_{\mathrm{osc}})_{nk}=\hbar\omega_0\left(n+\frac12\right)\delta_{nk}.
+\tag{11.9}\]
+The energy differences used to construct the time dependence therefore agree with the mechanical energy polynomial.</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>Products of two nearest-neighbor arrays have only diagonal and second-neighbor entries. At \(n,n-2\), the factors in \(XP\) and \(PX\) are the same scalar product times \(im\omega_0\), so the commutator entry is zero; the upward second neighbor is its adjoint counterpart and is also zero. The diagonal is \(2im\omega_0(b_{n+1}-b_n)=i\hbar\). There are no other entries. For the energy, the second-neighbor contribution of \(P^2/(2m)\) is \(-m\omega_0^2s^2\sqrt{n(n-1)}/2\), while that of the potential is the same quantity with a plus sign. They cancel. On the diagonal, each of the two energy terms equals \(m\omega_0^2(b_n+b_{n+1})/2\); their sum is</p>
+\[m\omega_0^2s^2(2n+1)
+=\frac{\hbar\omega_0}{2}(2n+1).
+\tag{11.10}\]
+<p>This proves every entry in (11.9). Subtracting consecutive diagonal energies gives \(\hbar\omega_0\), proving the stated consistency. <span class="qed">∎</span></p></div>
+<p>The ground state has nonzero energy in this model and no lower state to which it can emit. Treating that energy as the energy of a continuously radiating classical orbit would discard the very state and transition structure used in the derivation. It would not expose a contradiction within the array model.</p>
+<h3 id="ladder-domain">A convenient algebra, introduced with its domain</h3>
+<p>On the basis vector \(e_n\in\mathcal D\), define \(ae_n=\sqrt n\,e_{n-1}\), with \(ae_0=0\), and \(a^\dagger e_n=\sqrt{n+1}\,e_{n+1}\). Direct application gives \(a^\dagger ae_n=ne_n\), \(aa^\dagger e_n=(n+1)e_n\), hence \([a,a^\dagger]=I\) on \(\mathcal D\). Then</p>
+\[X=s(a+a^\dagger),\qquad
+P=im\omega_0s(a^\dagger-a),\qquad
+H_{\mathrm{osc}}=\hbar\omega_0(a^\dagger a+\tfrac12 I).
+\tag{11.11}\]
+<p>For example, the \(n,n-1\) entry of \(a^\dagger\) is \(\sqrt n\), so the sign of \(P\) agrees with the signed time convention. We have not asserted a theorem about self-adjoint closures of all polynomials. Finite-dimensional truncations cannot satisfy the same exact commutator; the final problem section makes the boundary defect explicit.</p>
+
+<h2 id="first-nonlinear-test">11.5 The first nonlinear test</h2>
+<p>The original paper first tests \(\ddot X+\omega_0^2X+\lambda X^2=0\). Here \(\lambda\) has units \(\mathrm{m^{-1}s^{-2}}\); the associated classical potential is \(m\omega_0^2x^2/2+m\lambda x^3/3\). It is unbounded below for either nonzero sign of \(\lambda\). We therefore treat the following calculation as a <em>formal expansion near the harmonic well</em>, not as a proof of stable bound eigenstates of that global potential. The distinction is physically necessary even though it does not obstruct computing the formal coefficients.</p>
+<p>Write \(X=X^{(0)}+\lambda X^{(1)}+\cdots\), starting from the harmonic array above. In an entry, the mechanical equation reads</p>
+\[(\omega_0^2-\omega_{nk}^2)X_{nk}+\lambda\sum_jX_{nj}X_{jk}=0.
+\tag{11.12}\]
+<p>At zeroth order, \(((X^{(0)})^2)_{nn}=s^2(2n+1)\) and \(((X^{(0)})^2)_{n,n-2}=s^2\sqrt{n(n-1)}\). They follow by the two possible nearest-neighbor paths for the diagonal and the unique downward path for the second neighbor. Their first-order consequences are therefore</p>
+\[X_{nn}=-\lambda\frac{s^2(2n+1)}{\omega_0^2}+O(\lambda^2),\qquad
+X_{n,n-2}=\lambda\frac{s^2\sqrt{n(n-1)}}{3\omega_0^2}+O(\lambda^2).
+\tag{11.13}\]
+<p>For the second formula the coefficient multiplying \(X_{n,n-2}\) is \(\omega_0^2-(2\omega_0)^2=-3\omega_0^2\). For a nearest-neighbor entry the square of the unperturbed array is zero, so there is no first-order shift in the frequency of an existing nonzero adjacent entry. A global convergence claim is not hidden in the \(O\) notation here: it denotes the omitted orders of a formal expansion, not a proved analytic error estimate.</p>
+<div class="prop" id="factorial-amplitudes"><strong>Proposition 11.4 — leading downward harmonics of the quadratic-force model.</strong> In the formal branch continuous from the harmonic ladder, let the leading \(r\)-step entry, \(r\ge1\), have the form
+\[X_{n,n-r}=\lambda^{r-1}C_r\sqrt{\frac{n!}{(n-r)!}}+\text{higher formal orders},\quad n\ge r.
+\tag{11.14}\]
+Then \(C_1=s\), and the positive coefficients obey
+\[C_r=\frac{1}{(r^2-1)\omega_0^2}\sum_{a=1}^{r-1}C_aC_{r-a},\quad r\ge2.
+\tag{11.15}\]
+In particular \(C_2=s^2/(3\omega_0^2)\), \(C_3=s^3/(12\omega_0^4)\).</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>At the leading order \(\lambda^{r-1}\) of (11.12), a product in \(\lambda X^2\) can traverse a total downward distance \(r\) at that order only by two strictly downward steps of lengths \(a\) and \(r-a\), \(1\le a\le r-1\). A diagonal step already has order \(\lambda\); a reversal requires extra distance and a higher order. The two factorial factors telescope:</p>
+\[\sqrt{\frac{n!}{(n-a)!}}\sqrt{\frac{(n-a)!}{(n-r)!}}
+=\sqrt{\frac{n!}{(n-r)!}}.
+\tag{11.16}\]
+<p>The leading frequency is \(r\omega_0\). Substituting these products in (11.12), cancelling their common nonzero factorial for \(n\ge r\), and solving \((1-r^2)\omega_0^2C_r+\sum_aC_aC_{r-a}=0\) gives (11.15). It is also an induction proof of the asserted leading form: the lower harmonics determine the next one. For \(r=2\) there is one term \(s^2\); for \(r=3\) there are two terms \(sC_2\), giving the stated values. At labels too close to the lower edge, the nonexistent transition is absent rather than assigned a factorial of a negative integer. <span class="qed">∎</span></p></div>
+<p>Heisenberg’s original result has this falling-factorial structure, in contrast to the classical power of the action label. <a href="#ref-heisenberg">[1, p. 889, formula (21)]</a> Its large-label comparison can be made quantitative for any fixed \(r\). The ratio of the quantum factor to \(n^{r/2}\) is \(R_{n,r}=\prod_{j=0}^{r-1}(1-j/n)^{1/2}\). If \(n\ge2(r-1)\) and \(r\ge2\), then \(-\log(1-u)=\int_0^u(1-v)^{-1}dv\le2u\) for \(0\le u\le1/2\), whence</p>
+\[e^{-r(r-1)/(2n)}\le R_{n,r}\le1,\qquad
+0\le1-R_{n,r}\le\frac{r(r-1)}{2n}.
+\tag{11.17}\]
+<p>The last inequality uses \(1-e^{-x}=\int_0^x e^{-v}dv\le x\). This proves a fixed-harmonic correspondence estimate. It is not uniform in arbitrarily large \(r\), nor a claim that all high-energy behavior of an anharmonic oscillator follows from its first perturbative coefficient. The first-order diagonal mechanical energy agrees with the harmonic energy: every contribution of an odd total step length has zero diagonal, so the cubic potential and first-order cross terms have no diagonal at that order.</p>
+
+<h2 id="quartic-oscillator">11.6 The quartic oscillator through second order</h2>
+<p>For the next test use a new coupling, again denoted \(\lambda\) within this section, with units \(\mathrm{m^{-2}s^{-2}}\):</p>
+\[H(\lambda)=H_{\mathrm{osc}}+\lambda V,\qquad
+V=\frac m4X^4,\qquad
+\ddot X+\omega_0^2X+\lambda X^3=0.
+\tag{11.18}\]
+<p>It is distinct from the quadratic-force coupling in §11.5. For \(\lambda&gt;0\) the classical potential is confining; that observation does not prove convergence of a perturbation expansion. Heisenberg printed the second-order energies and adjacent frequencies, together with first- and third-harmonic amplitudes, on p. 890. We will derive them without concealing the finite path sums. <a href="#ref-heisenberg">[1, formulas (24)–(27)]</a></p>
+<h3 id="formal-perturbation">A formal calculation with finite coefficients</h3>
+<p>Introduce \(Q=a+a^\dagger\), so \(X=sQ\) and \(V=v_*Q^4\), where \(v_*=\hbar^2/(16m\omega_0^2)\). For each \(n\) seek formal power series</p>
+\[\psi_n=e_n+\lambda u_n+\lambda^2v_n+\cdots,\quad
+E_n=E_n^{(0)}+\lambda E_n^{(1)}+\lambda^2E_n^{(2)}+\cdots,\quad
+E_n^{(0)}=\hbar\omega_0(n+\tfrac12).
+\tag{11.19}\]
+<p>Impose intermediate normalization \(\langle e_n,\psi_n\rangle=1\). Every coefficient belongs to \(\mathcal D\): multiplication by \(V\) changes the label by at most four, so at any fixed perturbation order only finitely many labels can occur. The recursion divides only by the nonzero gaps \(E_n^{(0)}-E_k^{(0)}=\hbar\omega_0(n-k)\), \(k\ne n\). This defines coefficientwise identities; no summation of the infinite formal series is asserted.</p>
+<div class="prop" id="formal-energy-coefficients"><strong>Proposition 11.5 — the first two energy coefficients.</strong> Coefficient comparison in \(H(\lambda)\psi_n=E_n\psi_n\) yields
+\[E_n^{(1)}=V_{nn},\qquad
+(u_n)_k=\frac{V_{kn}}{E_n^{(0)}-E_k^{(0)}}\quad(k\ne n),\qquad
+E_n^{(2)}=\sum_{k\ne n}\frac{|V_{kn}|^2}{E_n^{(0)}-E_k^{(0)}}.
+\tag{11.20}\]
+The last sum is finite.</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>The coefficient of \(\lambda\) is \((H_{\mathrm{osc}}-E_n^{(0)})u_n=-Ve_n+E_n^{(1)}e_n\). Its \(n\) component gives the first formula because the left side has zero \(n\) component. For \(k\ne n\), dividing the \(k\) component by its nonzero diagonal gap gives the second formula; \((u_n)_n=0\) by normalization. At order two,</p>
+\[(H_{\mathrm{osc}}-E_n^{(0)})v_n=-Vu_n+E_n^{(1)}u_n+E_n^{(2)}e_n.
+\tag{11.21}\]
+<p>The \(n\) component gives \(E_n^{(2)}=(Vu_n)_n\), since \((u_n)_n=0\). Substitute the second formula in (11.20) and use symmetry of \(V\). Only \(k=n\pm2,n\pm4\), when those labels exist, contribute. <span class="qed">∎</span></p></div>
+<h3 id="four-step-table">Every four-step matrix element</h3>
+<p>Twice applying the defining actions of \(a,a^\dagger\) gives</p>
+\[Q^2e_n=\sqrt{n(n-1)}e_{n-2}+(2n+1)e_n
++\sqrt{(n+1)(n+2)}e_{n+2}.
+\tag{11.22}\]
+<p>Terms with negative labels are absent. Apply this same formula once more to each of its three terms. The diagonal coefficient is \(n(n-1)+(2n+1)^2+(n+1)(n+2)=6n^2+6n+3\). The upward two-step coefficient is the common square root \(\sqrt{(n+1)(n+2)}\) times \((2n+1)+(2n+5)=4n+6\). The downward counterpart uses \((2n-3)+(2n+1)=4n-2\). Each four-step extreme has a single path. Thus the full table needed is</p>
+<div class="table-scroll"><table><thead><tr><th>Final label \(k\)</th><th>\(\langle e_k,Q^4e_n\rangle\)</th></tr></thead><tbody>
+<tr><td>\(n-4\)</td><td>\(\sqrt{n(n-1)(n-2)(n-3)}\)</td></tr>
+<tr><td>\(n-2\)</td><td>\((4n-2)\sqrt{n(n-1)}\)</td></tr>
+<tr><td>\(n\)</td><td>\(6n^2+6n+3\)</td></tr>
+<tr><td>\(n+2\)</td><td>\((4n+6)\sqrt{(n+1)(n+2)}\)</td></tr>
+<tr><td>\(n+4\)</td><td>\(\sqrt{(n+1)(n+2)(n+3)(n+4)}\)</td></tr>
+</tbody></table></div>
+<p>In particular \(E_n^{(1)}=v_*(6n^2+6n+3)\). For the second coefficient, divide the lower-label squared entries by \(2\hbar\omega_0\) and \(4\hbar\omega_0\), and the upper-label entries by their negative counterparts. In units \(v_*^2/(\hbar\omega_0)\), the difference from the two-step paths is</p>
+\[\frac{(4n-2)^2n(n-1)-(4n+6)^2(n+1)(n+2)}2
+=-64n^3-96n^2-104n-36.
+\tag{11.23}\]
+<p>The four-step paths give</p>
+\[\frac{n(n-1)(n-2)(n-3)-(n+1)(n+2)(n+3)(n+4)}4
+=-4n^3-6n^2-14n-6.
+\tag{11.24}\]
+<p>These polynomial formulas also give the correct absent lower paths for \(n=0,1,2,3\), because the appropriate falling product is zero. Adding (11.23) and (11.24), then substituting \(v_*\), proves</p>
+\[\begin{aligned}
+E_n={}&\hbar\omega_0(n+\tfrac12)
++\lambda\frac{3\hbar^2}{8m\omega_0^2}(n^2+n+\tfrac12)\\
+&-\lambda^2\frac{\hbar^3}{128m^2\omega_0^5}
+(34n^3+51n^2+59n+21)+\text{higher formal orders}.
+\end{aligned}\tag{11.25}\]
+<p>Every term has units energy. Taking the difference at \(n\) and \(n-1\) uses \(n^2-(n-1)^2=2n-1\) and \(n^3-(n-1)^3=3n^2-3n+1\). The quadratic-plus-linear first correction has difference \(2n\), while the cubic polynomial has difference \(102n^2+42=6(17n^2+7)\). Therefore</p>
+\[\omega_{n,n-1}=\omega_0
++\lambda\frac{3n\hbar}{4m\omega_0^2}
+-\lambda^2\frac{3\hbar^2(17n^2+7)}{64m^2\omega_0^5}
++\text{higher formal orders}.
+\tag{11.26}\]
+<p>Replacing \(\hbar\) by \(h/(2\pi)\) reproduces the original frequency and energy expressions. This computation also proves their energy-frequency consistency through the retained order, rather than merely comparing numerical values.</p>
+<figure id="quartic-figure"><img src="../figures/ch11-quartic.svg" alt="A finite projected ground energy nearly follows the second-order polynomial, while errors for three levels grow with the coupling."><figcaption>Dimensionless quartic model H/(ℏω₀) = N + 1/2 + g Q⁴/16. The numerical matrix is the projection of the full four-step Q⁴ table, not the fourth power of a truncated Q. At g=0.08 the N=100 ground energy is 0.514086427318, compared with 0.51395 from second order. Across the stated grid, changing the maximum basis label from 60 to 100 changes the lowest three computed energies by at most 1.16×10⁻¹³. That numerical agreement is not a certified error bound for the infinite operator. Right: absolute differences from the formal polynomial, not experimental errors.</figcaption></figure>
+<h3 id="quartic-amplitudes">The amplitudes, including the next third harmonic</h3>
+<p>For amplitudes use formally normalized eigenvectors. Symmetry of \(H(\lambda)\) gives \((E_n-E_k)\langle\psi_k,\psi_n\rangle=0\); for \(n\ne k\) the energy-difference series has a nonzero constant coefficient, so coefficientwise division shows orthogonality. Each norm has constant coefficient one, and may be normalized by a formal scalar series: at each successive order the unknown square-root coefficient appears with coefficient two, so it is determined recursively. Through first order the intermediate-normalized vectors already have unit norm. This defines a formal orthonormal change of basis, not an analytically convergent unitary transformation.</p>
+<p>The first-order correction to \(X_{n,n-1}\) uses only the \(n-2\) component of \(u_n\) and the \(n+1\) component of \(u_{n-1}\). The other components are separated by more than one step from the partner. Their sum, divided by the common factor \(s v_*\sqrt n/(\hbar\omega_0)\), is</p>
+\[(2n-1)(n-1)-(2n+1)(n+1)=-6n.
+\tag{11.27}\]
+<p>Consequently</p>
+\[X_{n,n-1}=s\sqrt n\left[1-\lambda\frac{3n\hbar}{8m\omega_0^3}\right]
++\text{formal orders at least two}.
+\tag{11.28}\]
+<p>The transformed arrays retain their formal commutator. In the original harmonic representation, \([P^2,X]=-2i\hbar P\) and \([X^r,P]=ri\hbar X^{r-1}\), the latter obtained by expanding a commutator of a product repeatedly. These identities give \(\dot X=P/m\), \(\dot P=-m\omega_0^2X-m\lambda X^3\); hence the entry equation is \((\omega_0^2-\omega_{nk}^2)X_{nk}+\lambda(X^3)_{nk}=0\). This also supplies a direct array route to the third harmonic.</p>
+<p>Put \(F_n=\sqrt{n(n-1)(n-2)}\), \(n\ge3\). At zeroth order \(((X^{(0)})^3)_{n,n-3}=s^3F_n\). The frequency is initially \(3\omega_0\), so the first third-harmonic coefficient is \(c_n=s^3F_n/(8\omega_0^2)\). To compute its next coefficient, write \(X_{n,n-3}=\lambda c_n+\lambda^2d_n+\cdots\). Equation (11.28) gives \(X^{(1)}_{j,j-1}=-3j s^3\sqrt j/(4\omega_0^2)\); the just-derived third-harmonic coefficient gives \(X^{(1)}_{j,j-3}=s^3F_j/(8\omega_0^2)\). Odd parity excludes even displacements. At first order the eigenvector formula permits odd displacements at most five; the five-step correction cancels. Indeed, its two possible paths have the common factor \(s v_*\sqrt{n(n-1)(n-2)(n-3)(n-4)}/(4\hbar\omega_0)\), with opposite signs from their energy denominators. The two terms sum to zero. Thus the one- and three-step formulas are all the first-order entries.</p>
+<p>The three placements of \(X^{(1)}\) in the cubic product give the following complete path sums, in common units \(s^5F_n/\omega_0^2\):</p>
+\[\begin{array}{c|c}
+X^{(1)}(X^{(0)})^2 & (2n-5)/8-3n/4=-(4n+5)/8\\
+X^{(0)}X^{(1)}X^{(0)} & -3(n-1)/4+(n-3)/8+(n+1)/8=-(n-1)/2\\
+(X^{(0)})^2X^{(1)} & -3(n-2)/4+(2n+1)/8=(-4n+13)/8
+\end{array}\tag{11.29}\]
+<p>For example, in the middle line the first entry is a one-step nonlinear correction between two downward unit steps; the other two paths contain a three-step correction and one upward unit step. No other path has the required net displacement and perturbation order. Their total is \(B_n=-3(n-1)s^5F_n/(2\omega_0^2)\). Summing the three adjacent first-order frequency shifts in (11.26) gives \(u_n=9(n-1)s^2/(2\omega_0)\) in \(\omega_{n,n-3}=3\omega_0+\lambda u_n+\cdots\). At order two the entry equation is</p>
+\[-8\omega_0^2d_n-6\omega_0u_nc_n+B_n=0.
+\tag{11.30}\]
+<p>Since \(B_n/c_n=-12(n-1)s^2\) and \(6\omega_0u_n=27(n-1)s^2\), solving gives \(d_n/c_n=-39(n-1)s^2/(8\omega_0^2)\). Thus</p>
+\[X_{n,n-3}=\lambda\frac{s^3F_n}{8\omega_0^2}
+\left[1-\lambda\frac{39(n-1)\hbar}{16m\omega_0^3}\right]
++\text{formal orders at least three}.
+\tag{11.31}\]
+<p>Heisenberg’s cosine amplitudes in the original formulas (25)–(26) are twice our complex Fourier/array amplitudes. Multiplying (11.28) and (11.31) by two, and using \(h=2\pi\hbar\), resolves the apparent factor-of-two difference. The calculation is a nontrivial consistency test of the multiplication rule. It does not establish convergence of the whole perturbation scheme or solve arbitrary many-electron atoms.</p>
+
+<h2 id="rotator">11.7 The rotator: a result and a printed inconsistency</h2>
+<p>The closing example in the 1925 paper is a charge at fixed radius \(R&gt;0\), with moment of inertia \(\mathcal I=mR^2\). We use \(R\) to avoid confusing the radius with the ladder operator \(a\). In the original one-variable calculation the action derivative and its quantum difference replacement read</p>
+\[h=\frac{d}{dn}(2\pi\mathcal I\Omega),\qquad
+h=2\pi\mathcal I(\Omega_{n+1}-\Omega_n).
+\tag{11.32}\]
+<p>The second equation fixes \(\Omega_n=\hbar(n+c)/\mathcal I\). The original no-radiation boundary prescription sets \(\Omega_0=0\), hence \(c=0\). Applying the transition multiplication rule to the speed square yields the original proposed energy</p>
+\[W_n=\frac{\mathcal I}{4}(\Omega_n^2+\Omega_{n+1}^2)
+=\frac{\hbar^2}{2\mathcal I}(n^2+n+\tfrac12),\qquad
+W_n-W_{n-1}=\frac{\hbar^2 n}{\mathcal I}=\hbar\Omega_n.
+\tag{11.33}\]
+<p>Both algebraic equalities follow by expanding \(n^2+(n+1)^2=2n^2+2n+1\) and subtracting adjacent polynomials. This verifies the claimed frequency-energy consistency of that prescription. It does not prove that the prescription is a complete quantization of every constrained rotor. <a href="#ref-heisenberg">[1, p. 891, formulas (28)–(29)]</a></p>
+<p>For orientation, a later <em>planar wave model</em> with coordinate \(\phi\) and Hamiltonian \(-\hbar^2\partial_\phi^2/(2\mathcal I)\) has periodic eigenfunctions \(e^{ik\phi}\), \(k\in\mathbb Z\). Differentiation gives energy \(\hbar^2k^2/(2\mathcal I)\); periodicity follows because \(e^{2\pi ik}=1\). This is a separately specified wave model, not a derivation of that Hamiltonian from Heisenberg’s prescription. Its adjacent positive-label differences are proportional to \(k-1/2\), and therefore are not (11.33). Identifying old labels with new labels without specifying the model would hide the difference.</p>
+<h3 id="printed-intensity-test">Testing the actual spatial-intensity formulas</h3>
+<p>On p. 892 the paper adds a very slow precession and a second quantum label. Denote that label by \(u\), since the original calls it \(m\), which we reserve for mass. To keep the printed direction labels unambiguous, define three nonnegative amplitudes by the <em>literal printed square roots</em>:</p>
+\[\begin{aligned}
+A_{n,u}&=R\sqrt{\frac{(n+u+1)(n-u)}{n(n+1/2)}},\\
+B^+_{n,u}&=R\sqrt{\frac{(n+u+1)(n+u)}{4n(n+1/2)}},\\
+B^-_{n,u}&=R\sqrt{\frac{(n-u)(n-u+1)}{4n(n+1/2)}}.
+\end{aligned}\tag{11.34}\]
+<p>The original entries are respectively \(a(n,n-1;u,u)\), \(b(n,n-1;u,u-1)\), and \(b(n,n-1;u-1,u)\). Thus an entry with arguments \(u,u+1\) is \(B^-_{n,u+1}\), not \(B^-_{n,u}\). We will use interior labels with nonnegative radicands, so boundary conventions do not enter the following test.</p>
+<p>The original off-diagonal condition (31) reads</p>
+\[\frac12A_{n,u}A_{n-1,u}
+=B^-_{n,u+1}B^+_{n-1,u+1}+B^+_{n,u}B^-_{n-1,u}.
+\tag{11.35}\]
+<p>For \(n\ge2\), \(-n+1\le u\le n-1\), let \(G=(n-u)(n+u+1)(n-u-1)(n+u)\) and \(D=n(n-1)(n+1/2)(n-1/2)\). The left side is \(R^2\sqrt G/(2\sqrt D)\). Each right-side product is \(R^2\sqrt G/(4\sqrt D)\), because its four numerator factors are exactly those in \(G\). Their sum proves the identity in this interior domain, including zeros of the radicand.</p>
+<p>The difference in the original precession condition (32) is also consistent. Subtracting the two squared \(B\) amplitudes gives</p>
+\[(B^+_{n,u})^2-(B^-_{n,u})^2
+=\frac{R^2\{(n+u+1)(n+u)-(n-u)(n-u+1)\}}{4n(n+1/2)}
+=\frac{R^2u}{n}.
+\tag{11.36}\]
+<p>The numerator difference is \(2u(2n+1)\). Multiplying by \(2\pi m\Omega_n\), with \(\Omega_n=\hbar n/(mR^2)\), gives \(uh\), as required with zero additive constant.</p>
+<div class="prop" id="printed-normalization"><strong>Proposition 11.6 — a literal substitution does not satisfy the printed radius condition.</strong> The six-term left side of the original formula (30), using the amplitudes (11.34) and the indicated argument mappings, is
+\[\begin{aligned}
+\mathcal N_{n,u}=\frac12\big[&\tfrac12A_{n,u}^2+(B^+_{n,u})^2+(B^-_{n,u+1})^2\\
+&+\tfrac12A_{n+1,u}^2+(B^-_{n+1,u})^2+(B^+_{n+1,u+1})^2\big]
+=R^2\frac{2n+3}{2(n+1)}.
+\end{aligned}\tag{11.37}\]
+It is not \(R^2\) for finite positive \(n\).</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>For the first three terms inside the brackets, put them over denominator \(4n(n+1/2)\). Their numerator, divided by \(R^2\), is</p>
+\[2(n+u+1)(n-u)+(n+u+1)(n+u)+(n-u-1)(n-u)=2n(2n+1).
+\tag{11.38}\]
+<p>It follows that those three terms sum to \(R^2\). The upper three terms have denominator \(4(n+1)(n+3/2)\). Expanding their corresponding numerator gives \(2(n+2)(2n+3)\), so they sum to \(R^2(n+2)/(n+1)\). Averaging proves (11.37). As a concrete interior example, \(n=2,u=0\) gives \(\mathcal N/R^2=7/6\). Its amplitude squares, in units \(R^2\), are \(6/5,3/10,1/10,8/7,2/7,10/21\), with the two \(A\) squares carrying their extra halves in (11.37). Their sum verifies the same fraction. <span class="qed">∎</span></p></div>
+<p>The original image and the index mapping have been checked separately by a different-model reviewer. The conclusion is limited and precise: <em>these literal printed expressions do not satisfy this printed normalization equation</em>. It does not identify whether the cause was a printing error, a missing convention, or an error in the original proposed solution. Replacing \(n(n+1/2)\) by \(n(n+1)\) makes this normalization work, but also changes (11.36), so that replacement cannot be made silently while claiming to preserve the entire original argument. An independent source-critical resolution remains recorded in the chapter ledger. Heisenberg himself also did not supply a uniqueness proof for the intensity solution; the next page explicitly left that question open. <a href="#ref-heisenberg">[1, pp. 892–893]</a></p>
+
+<figure id="rotator-figure"><img src="../figures/ch11-rotator-residual.svg" alt="The literal printed rotator normalization approaches one as n grows but has a positive residual at every plotted finite label."><figcaption>Exact evaluation of the literal normalization test (11.37). Its relative residual is 1/[2(n+1)] for integer n=1,…,100, independent of the admissible precession label. The plots demonstrate the algebraic mismatch; they do not identify its historical cause or replace a source-critical correction.</figcaption></figure>
+<h2 id="conservation-and-dispersion">11.8 Conservation and dispersion: two consistency tests</h2>
+<p>On p. 890 Heisenberg explicitly qualified his energy calculation: he had checked the oscillating energy terms in the cases calculated, without a general proof that all such terms vanished. A later algebraic completion can supply a general <em>conditional</em> result. Its extra premise is the full central commutator, not merely the diagonal rule. The distinction connects this chapter to the Born–Jordan development without attributing the later theorem to an earlier calculation.</p>
+<div class="prop" id="polynomial-energy"><strong>Proposition 11.7 — polynomial energy conservation under a central commutator.</strong> Suppose \(X,P\) preserve a common algebraic domain, \([X,P]=i\hbar I\) there, and a time derivation obeys \(\dot X=P/m\), \(\dot P=-U'(X)\), where \(U\) is a real polynomial. Then
+\[\frac{d}{dt}\left(\frac{P^2}{2m}+U(X)\right)=0
+\tag{11.39}\]
+on that domain. This is an algebraic conservation theorem, not a general existence theorem for unbounded-operator dynamics.</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>The product rule gives \(d(P^2/2m)/dt=-(U'(X)P+PU'(X))/(2m)\). For a monomial \(X^r\), \(r\ge1\), it gives \(dX^r/dt=m^{-1}\sum_{j=0}^{r-1}X^jPX^{r-1-j}\). The central commutator implies by induction \(PX^a=X^aP-ai\hbar X^{a-1}\): it is the given relation at \(a=1\), and multiplication by one more \(X\) adds one more identical commutator term. Thus</p>
+\[\sum_{j=0}^{r-1}X^jPX^{r-1-j}
+=rX^{r-1}P-\frac{r(r-1)}2i\hbar X^{r-2}
+=\frac r2(PX^{r-1}+X^{r-1}P).
+\tag{11.40}\]
+<p>For \(r=1\) the term with factor \(r(r-1)\) is simply absent; no negative power is needed. Multiplying each monomial identity by its coefficient and summing gives \(\dot U=(PU'+U'P)/(2m)\), exactly cancelling the kinetic derivative. The constant term has zero derivative. This proves (11.39). <span class="qed">∎</span></p></div>
+<h3 id="dispersion-model">A fully specified modern check of the dispersion formula</h3>
+<p>Dispersion means the driven dipole response depends on the incident frequency. The original paper uses Kramers’s dispersion formula to connect the sum rule with the high-frequency free-electron response. <a href="#ref-heisenberg">[1, p. 887]</a> The following derivation is a modern finite-level reconstruction; it does not claim that Kramers used the later state-evolution equation.</p>
+<p>Let a finite-dimensional space have diagonal unperturbed energy \(H_0\), a symmetric coordinate \(X\), and a selected nondegenerate level \(n\). Let \(q\) be a real electric charge and \(F(t)\) the electric field component along \(X\). Specify the driven Hamiltonian \(H_F=H_0-qF(t)X\) and the evolution postulate \(i\hbar\dot\rho=[H_F,\rho]\), starting from \(\rho_0=e_ne_n^\dagger\). The expectation rule defining the measured dipole is \(d=q\operatorname{tr}(\rho X)\). These are declared physical postulates of this checking model, not consequences of (11.1).</p>
+<p>Keep only the first order in the field and write \(\rho=\rho_0+\delta\rho\). Then</p>
+\[i\hbar\,\delta\dot\rho=[H_0,\delta\rho]-qF(t)[X,\rho_0].
+\tag{11.41}\]
+<p>Use a complex probe \(F_0e^{-izt}\), \(z=\Omega+i\eta\), \(\eta&gt;0\), and take the real part for a physical field. On \(t\le0\) this switches on from zero as \(t\to-\infty\). For \(k\ne n\), the source entries \([X,\rho_0]_{kn}=X_{kn}\), \([X,\rho_0]_{nk}=-X_{nk}\). Substitution of a response with the same time factor gives</p>
+\[\delta\rho_{kn}=\frac{qF_0X_{kn}}{\hbar(\omega_{kn}-z)}e^{-izt},\qquad
+\delta\rho_{nk}=\frac{qF_0X_{nk}}{\hbar(\omega_{kn}+z)}e^{-izt}.
+\tag{11.42}\]
+<p>The diagonal response is zero at this order. These are the unique solutions with vanishing remote-past perturbation: solve each scalar inhomogeneous equation with integrating factor \(e^{i\omega_{kn}t}\); the source integral converges because \(\eta&gt;0\), and any nonzero homogeneous solution has constant modulus and cannot vanish at \(-\infty\). A complex probe need not itself give a Hermitian \(\delta\rho\); taking the real physical linear response restores the Hermitian perturbation. Positivity beyond first order is not being inferred from a truncated expansion.</p>
+<p>In the trace, the two entries (11.42) contribute \(qX_{nk}\delta\rho_{kn}+qX_{kn}\delta\rho_{nk}\). Their denominators combine as \((\omega-z)^{-1}+(\omega+z)^{-1}=2\omega/(\omega^2-z^2)\). Therefore the linear polarizability is</p>
+\[\alpha_n(z)=\frac{2q^2}{\hbar}\sum_{k\ne n}
+\frac{\omega_{kn}|X_{nk}|^2}{\omega_{kn}^2-z^2},\qquad
+\delta d(t)=\operatorname{Re}\!\left[\alpha_n(z)F_0e^{-izt}\right].
+\tag{11.43}\]
+<p>Upward and downward transitions contribute opposite signs in the numerator. A ground state and an excited state need not have the same dispersion. The switch-on parameter selects the causal response; it is not a derived collisional or radiative linewidth. Taking \(\eta\downarrow0\) at a resonance requires a distributional or finite-time treatment, not division by zero.</p>
+<div class="prop" id="high-frequency"><strong>Proposition 11.8 — a controlled high-frequency expansion.</strong> Let \(\omega_*\) be the largest \(|\omega_{kn}|\) among the finitely many nonzero terms, and suppose \(|z|&gt;\omega_*\). Then
+\[\alpha_n(z)=-\frac{2q^2}{\hbar z^2}\sum_k\omega_{kn}|X_{nk}|^2+\mathcal R(z),
+\quad
+|\mathcal R(z)|\le\frac{2q^2\sum_k|\omega_{kn}|^3|X_{nk}|^2}{\hbar|z|^4[1-\omega_*^2/|z|^2]}.
+\tag{11.44}\]
+If the single chosen level obeys (11.5), its leading term is \(-q^2/(mz^2)\).</div>
+<div class="proof"><p class="proof-title">Proof.</p><p>For each term use \((\omega^2-z^2)^{-1}=-z^{-2}[1+(\omega^2/z^2)/(1-\omega^2/z^2)]\). The first part gives the displayed leading term. For the second, the triangle inequality and \(|1-\omega^2/z^2|\ge1-|\omega|^2/|z|^2\ge1-\omega_*^2/|z|^2&gt;0\) give the indicated bound after summing absolute values. Substitution of \(\sum_k\omega_{kn}|X_{nk}|^2=\hbar/(2m)\) gives the stated coefficient. <span class="qed">∎</span></p></div>
+<p>The leading coefficient agrees with a free charge driven by a monochromatic field: \(m\ddot x=qF_0e^{-izt}\) gives \(q x=-q^2F_0e^{-izt}/(mz^2)\). The finite model may obey the sum rule at the selected level, but cannot obey it at every level with a universal nonzero constant: summing its diagonal commutators would contradict the finite trace identity proved below. This is why the finite response derivation and the infinite canonical algebra must not be conflated.</p>
+<p>The original-publication trail includes Kramers’s two 1924 notes and his 1925 joint scattering paper with Heisenberg. The full inelastic scattering derivation requires two interaction steps, the emitted field and its polarization geometry. Formula (11.43) treats the linear elastic dipole response; it does not replace that larger calculation. The remaining reconstruction is an explicit contribution obligation in this chapter’s source ledger. <a href="#ref-dispersion">[4]</a></p>
+
+<h2 id="problems">11.9 Problems with complete solutions</h2>
+<p>The following problems develop the calculations; the core proofs used by the chapter have already been supplied.</p>
+<div class="problem"><strong>Problem 1 — phase conventions and a surviving phase.</strong><p>Let \(X_{01},X_{12},X_{20}\) all be nonzero. Show that individual basis phases can make the first two positive real, but do not generally make all three positive real.</p><details><summary>Solution</summary><p>Choose \(\phi_0=0\), \(\phi_1=-\arg X_{01}\), and \(\phi_2=\phi_1-\arg X_{12}\). In \(X'_{nk}=e^{-i\phi_n}X_{nk}e^{i\phi_k}\), the first two transformed arguments vanish. The product \(X'_{01}X'_{12}X'_{20}=X_{01}X_{12}X_{20}\) is invariant because its three phase differences sum to zero. Since the first two factors are now positive, the third has the argument of the original loop product. All three can be positive only if that product is positive real. This is an algebraic invariant; it is not a claim that three emission intensities determine the loop phase.</p></details></div>
+<div class="problem"><strong>Problem 2 — what fails if the lower boundary is removed?</strong><p>Try to construct the harmonic amplitude recurrence on every integer \(n\in\mathbb Z\), with positive norm and \(b_{n+1}-b_n=s^2&gt;0\).</p><details><summary>Solution</summary><p>The recurrence gives \(b_n=b_0+ns^2\) for positive and negative integers by forward and backward summation. For \(n&lt;-b_0/s^2\), it is negative, contradicting \(b_n=|X_{n,n-1}|^2\ge0\). A two-sided ladder with this constant difference cannot realize the same positive-norm coordinate amplitudes. The lower boundary is therefore a structural input, not a dispensable convenience. This does not prove a general theorem excluding every other representation or spectrum.</p></details></div>
+<div class="problem"><strong>Problem 3 — the exact defect of a truncated oscillator.</strong><p>Restrict the ladder to labels \(0,\ldots,N\), using \(a_N^\dagger e_N=0\). Compute the commutator and explain why increasing \(N\) does not remove its operator-norm defect.</p><details><summary>Solution</summary><p>For \(n&lt;N\), the two products give \((n+1)e_n\) and \(ne_n\), so their difference is \(e_n\). At \(n=N\), the first product is zero and the second is \(Ne_N\), so</p>\[[a_N,a_N^\dagger]=I-(N+1)e_Ne_N^\dagger.\]<p>Its difference from \(I\) has norm \(N+1\), found by applying the rank-one operator to a unit vector and attaining that bound on \(e_N\). Every fixed finite-support vector eventually lies below the upper edge, so the defect vanishes on that vector for sufficiently large \(N\). This is a domainwise statement, not convergence in operator norm. More generally, for finite matrices \(\operatorname{tr}(AB)=\sum_{j,k}A_{jk}B_{kj}=\operatorname{tr}(BA)\) after swapping the finite indices. Therefore \(\operatorname{tr}[X,P]=0\), whereas \(\operatorname{tr}(i\hbar I)=i\hbar(N+1)\ne0\). No finite exact canonical pair exists.</p></details></div>
+<div class="problem"><strong>Problem 4 — the quartic ground-state coefficients.</strong><p>Evaluate the first two formal corrections without using the final general energy polynomial.</p><details><summary>Solution</summary><p>At \(n=0\), the diagonal of \(Q^4\) is 3, and the only off-diagonal entries are \(6\sqrt2\) at label 2 and \(\sqrt{24}\) at label 4. Hence \(E_0^{(1)}=3v_*\) and</p>\[E_0^{(2)}=\frac{v_*^2}{\hbar\omega_0}\left[-\frac{72}{2}-\frac{24}{4}\right]=-\frac{42v_*^2}{\hbar\omega_0}=-\frac{21\hbar^3}{128m^2\omega_0^5}.\]<p>Adding \(E_0^{(0)}=\hbar\omega_0/2\) gives the \(n=0\) instance of (11.25). The negative second coefficient does not imply that the exact positive-coupling energy decreases below its unperturbed value; a finite alternating formal approximation is not a global inequality.</p></details></div>
+<div class="problem"><strong>Problem 5 — a dimensionless coupling and its limitation.</strong><p>Set \(g=\lambda\hbar/(m\omega_0^3)\) for the quartic model. Give the ground-state energy and adjacent frequency through second order, and identify the stronger condition needed for a large label.</p><details><summary>Solution</summary><p>Substituting \(\lambda=gm\omega_0^3/\hbar\) into (11.25) and (11.26) yields</p>\[\frac{E_0}{\hbar\omega_0}=\frac12+\frac{3g}{16}-\frac{21g^2}{128}+\cdots,\qquad
+\frac{\omega_{n,n-1}}{\omega_0}=1+\frac{3ng}{4}-\frac{3(17n^2+7)g^2}{64}+\cdots.\]<p>Even when \(|g|\ll1\), the first relative correction grows as \(|g|n\). Keeping successive displayed terms small at large \(n\) requires at least \(|g|n\ll1\). It is a necessary perturbative scale separation, not a proof that the formal series converges or that its omitted terms are uniformly bounded.</p></details></div>
+<div class="problem"><strong>Problem 6 — a two-level dispersion test.</strong><p>Take \(E_0=0\), \(E_1=\hbar\omega_a&gt;0\), \(X_{01}=s_a\) real, and other coordinate entries zero. Evaluate the response from either state and choose \(s_a\) so the ground-state high-frequency coefficient is the free-charge value.</p><details><summary>Solution</summary><p>Equation (11.43) gives \(\alpha_0(z)=2q^2\omega_as_a^2/[\hbar(\omega_a^2-z^2)]\). From the excited state the signed numerator changes sign, so \(\alpha_1(z)=-\alpha_0(z)\). The ground-level sum rule requires \(\omega_as_a^2=\hbar/(2m)\), or \(s_a^2=\hbar/(2m\omega_a)\); then \(\alpha_0(z)=q^2/[m(\omega_a^2-z^2)]\) and its high-frequency leading term is \(-q^2/(mz^2)\). The excited-level coefficient has the opposite sign and cannot obey the same one-particle sum rule. This concrete finite model displays the trace obstruction rather than evading it.</p></details></div>
+<div class="problem"><strong>Problem 7 — a substitution is not a source correction.</strong><p>Replace every denominator \(n(n+1/2)\) in (11.34) by \(n(n+1)\). What happens to the precession difference and to its product with the original frequency?</p><details><summary>Solution</summary><p>The numerator difference remains \(2u(2n+1)\). Dividing by \(4n(n+1)\) gives \(R^2u(2n+1)/[2n(n+1)]\). Multiplying by \(2\pi m\Omega_n=2\pi\hbar n/R^2\) gives \(uh(2n+1)/[2(n+1)]\), rather than \(uh\). Thus that denominator alteration cannot preserve the original precession condition with the same frequency and label assignment. Repairing one equation is not a license to assert that the whole original system has been repaired.</p></details></div>
+
+<h2 id="sources">Original publications and documentary sources</h2>
+<ol class="references">
+<li id="ref-heisenberg">Werner Heisenberg, <em>Über quantentheoretische Umdeutung kinematischer und mechanischer Beziehungen</em>, <em>Zeitschrift für Physik</em> 33, 879–893 (1925), DOI <a href="https://doi.org/10.1007/BF01328377">10.1007/BF01328377</a>. <a href="../publication-notes.html?artifact=sources%2Fprimary%2Fheisenberg1925_umdeutung_de.pdf">Local original German journal scan</a>; <a href="https://faculty.cst.temple.edu/~tuf43817/PHYS3701/Heisenberg1925German.pdf">Temple University copy</a>. All fifteen pages were read through the scan’s text layer; the original images of pp. 885–886 and 890–892 were also inspected by the author. Page 892 received a separate image/index check for the literal-expression test in §11.7. This is not yet an independent mathematical review of the whole chapter. The first page prints receipt 29 July 1925; the <a href="https://link.springer.com/article/10.1007/BF01328377">modern publisher record</a> prints December as its issue date. Mathematical coefficients, directions and factors use the original images where the OCR is damaged. The original cosine-amplitude convention differs by a factor two from the complex-amplitude convention used here.</li>
+<li id="ref-letter">Heisenberg to Wolfgang Pauli, 9 July 1925, Pauli Archive, Geneva, <em>heisenberg_0017-019r</em>, Meyenn number 96. <a href="https://files.heisenberg-gesellschaft.de/archiv/heisenberg_0017-019r.pdf">Heisenberg Society catalogue cover and facsimile</a>; <a href="https://files.heisenberg-gesellschaft.de/archiv/">dated archive index</a>. Catalogue identity and the provider’s rights notice were inspected. The handwritten body has not been independently transcribed here, and no detailed quotation from it is used. The catalogue’s mistaken article page “897” is not adopted. The provider explicitly requires rights-holder permission for reproduction, including excerpts, so this chapter links rather than reproduces the facsimile. <a href="https://home.web.cern.ch/century-quantum-mechanics/">CERN’s documentary exhibition</a> provides additional context; its separate translation download encountered an access challenge and was not read here.</li>
+<li id="ref-reconstruction">Ian J. R. Aitchison, David A. MacManus and Thomas M. Snyder, <em>Understanding Heisenberg’s “magical” paper of July 1925: A new look at the calculational details</em>, <em>American Journal of Physics</em> 72, 1370–1379 (2004), DOI <a href="https://doi.org/10.1119/1.1775243">10.1119/1.1775243</a>; <a href="https://arxiv.org/abs/quant-ph/0404009">arXiv:quant-ph/0404009</a>. <a href="../publication-notes.html?artifact=sources%2Fprimary%2Fheisenberg1925_calculations_aitchison2004.pdf">Local preprint</a>. Its opening discussion explicitly identifies a reconstruction of possible calculations, rather than evidence settling Heisenberg’s private working procedure. Those introductory pages were read; the present chapter’s quartic coefficients are independently reconstructed from finite path sums, not copied as an unproved result.</li>
+<li id="ref-dispersion">Hendrik A. Kramers, <em>The Law of Dispersion and Bohr’s Theory of Spectra</em>, <em>Nature</em> 113, 673–674 (10 May 1924), DOI <a href="https://doi.org/10.1038/113673a0">10.1038/113673a0</a>; and <em>The Quantum Theory of Dispersion</em>, <em>Nature</em> 114, 310–311 (30 August 1924), DOI <a href="https://doi.org/10.1038/114310b0">10.1038/114310b0</a>. Kramers and Heisenberg, <em>Über die Streuung von Strahlung durch Atome</em>, <em>Zeitschrift für Physik</em> 31, 681–708 (1925), DOI <a href="https://doi.org/10.1007/BF02980624">10.1007/BF02980624</a>. Bibliographic identities and publisher previews were inspected and cross-checked with the <a href="https://www.lorentz.leidenuniv.nl/IL-publications/Kramers.html">Leiden publication list</a>. The full originals have not been collated here. The last page is given as 707 in some later citations, whereas the publisher and Leiden list give 708; no claim of an independently inspected terminal original page is made. The joint paper’s digital received-year field is not adopted without original collation. These source trails identify an outstanding full inelastic-scattering reconstruction, rather than treating §11.8’s finite-level elastic response as its completion.</li>
+<li id="ref-sumrule">Werner Kuhn, <em>Über die Gesamtstärke der von einem Zustande ausgehenden Absorptionslinien</em>, <em>Zeitschrift für Physik</em> 33, 408–412 (1925), DOI <a href="https://doi.org/10.1007/BF01328322">10.1007/BF01328322</a>. W. Thomas, <em>Über die Zahl der Dispersionselektronen, die einem stationären Zustande zugeordnet sind. (Vorläufige Mitteilung)</em>, <em>Naturwissenschaften</em> 13, 627 (1925), DOI <a href="https://doi.org/10.1007/BF01558908">10.1007/BF01558908</a>. Publisher metadata and Kuhn’s abstract were inspected; full original arguments remain to be collated. Heisenberg’s p. 886 footnote explicitly credits both antecedents. This Kuhn is Werner Kuhn, not the later historian Thomas S. Kuhn. The signed-frequency notation and algebraic domain in this chapter are modern additions.</li>
+<li id="ref-predecessors">Max Born, <em>Über Quantenmechanik</em>, <em>Zeitschrift für Physik</em> 26, 379–395 (1924), DOI <a href="https://doi.org/10.1007/BF01327341">10.1007/BF01327341</a>. Born and Pascual Jordan, <em>Zur Quantentheorie aperiodischer Vorgänge</em>, <em>Zeitschrift für Physik</em> 33, 479–505 (1925), DOI <a href="https://doi.org/10.1007/BF01328329">10.1007/BF01328329</a>. Their identities are verified against publisher records; the original full texts remain uncollated here. The in-press Born–Jordan citation on Heisenberg’s original p. 880 must be distinguished from their later <em>Zur Quantenmechanik</em>, 34, 858–888 (1925). The adjacent aperiodic sequel, pp. 506–508, is listed as Jordan’s <em>Zur Quantentheorie aperiodischer Vorgänge. II. Bemerkungen über die Integration der Störungsgleichungen</em> in the historical discussion of <a href="https://www.mpiwg-berlin.mpg.de/sites/default/files/Preprints/P329.pdf#page=47">MPIWG Preprint 329, printed p. 45</a>; that volume’s later bibliography assigns a different byline. Original byline and exact title must therefore be collated before the sequel’s authorship is treated as settled. It is not merged into the joint paper’s page range.</li>
+</ol>
+<h3 id="notation">Notation, computational evidence and remaining obligations</h3>
+<p>State indices are \(n,k,j\); \(m\) denotes mass except when explicitly describing the original paper’s precession label, here renamed \(u\). Frequencies \(\omega\) and \(\Omega\) are angular; \(\omega_{nk}\) is signed. \(s\) has units length, \(\mathcal I\) is moment of inertia, and \(R\) is a fixed radius. The coupling in the quadratic-force model and that in the quartic model have different dimensions and are local to their sections. A bracket \([A,B]\) means \(AB-BA\). All infinite-array identities initially hold on \(\mathcal D\); formal perturbative coefficients at each order have finite support. Their calculation supplies neither a convergence theorem nor an unbounded-operator closure theorem.</p>
+<p class="source-note">Figures and calculations: <a href="../figures/ch11_figures.py">executed generator</a> · <a href="../code/ch11-results.json">inputs, arrays and saved outputs</a> · <a href="../research/ch11-plan.json">source/result and contribution ledger</a>. The full Kramers–Heisenberg inelastic scattering calculation, complete Thomas/Kuhn original-argument collation, and a separately sourced Heisenberg life portrait remain explicit book obligations.</p>
+<p class="footer">The following Born–Jordan chapter develops the canonical algebra and its assumptions. Its <a href="../reviews/ch11-mathematics.md">mathematical review</a> checks all 44 numbered equations, seven solutions and three scientific figures; the <a href="../reviews/ch11-history.md">historical review</a> records the original-source scope. The <a href="ch11-s01.html">dispersion and scattering supplement</a> remains in progress, and the complete contribution corpus is not yet claimed.</p>
+<script>const solutionStates=new Map();window.addEventListener('beforeprint',()=>{document.querySelectorAll('.problem details').forEach(d=>{solutionStates.set(d,d.open);d.open=true;});});window.addEventListener('afterprint',()=>{for(const[d,open]of solutionStates)d.open=open;solutionStates.clear();});</script>
+
+<!-- CHAPTER-NAV:bottom:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, end"><a rel="prev" href="ch10.html">Previous · Chapter 10: Bose and Einstein: counting indistinguishable excitations</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-next" rel="next" href="ch12.html">Next · Chapter 12: Born and Jordan: canonical mechanics becomes an algebra</a><div class="chapter-nav-supplements"><a href="ch11-s01.html">Supplement · 11-S01 · From dispersion to quantum scattering</a><a href="ch11-s02.html">Supplement · 11-S02 · Dispersion and the original quantum sums</a></div></nav>
+<!-- CHAPTER-NAV:bottom:END -->
+</main></body></html>

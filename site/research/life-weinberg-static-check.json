@@ -1,0 +1,39 @@
+{
+  "html_sha256": "f79401a6c54351682925ff1f93f7b915122bd86d6a78d7357d6cae48f6a752ba",
+  "html_claim_count": 17,
+  "claims": 17,
+  "source_count": 16,
+  "events": 11,
+  "relationship_edges": 10,
+  "unknown_citations": [],
+  "broken_fragments": [],
+  "local_targets": [
+    {
+      "href": "../book.css",
+      "exists": true
+    },
+    {
+      "href": "../index.html",
+      "exists": true
+    },
+    {
+      "href": "yang.html",
+      "exists": true
+    },
+    {
+      "href": "lee.html",
+      "exists": true
+    },
+    {
+      "href": "salam.html",
+      "exists": true
+    },
+    {
+      "href": "../research/life-weinberg-portrait.jpg",
+      "exists": true
+    }
+  ],
+  "image_hash_expected": "32696d6dfc4d1d7c94bf525e0288c19a2e0b901044aaaddc71467dfc1d1eb9d8",
+  "image_hash_actual": "32696d6dfc4d1d7c94bf525e0288c19a2e0b901044aaaddc71467dfc1d1eb9d8",
+  "pass": true
+}

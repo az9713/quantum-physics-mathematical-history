@@ -1,0 +1,729 @@
+{
+  "created": 1796838392,
+  "d1": "ia903100.us.archive.org",
+  "d2": "ia803100.us.archive.org",
+  "dir": "/11/items/sim_nature-uk_1934-10-27_134_3391",
+  "files": [
+    {
+      "name": "__ia_thumb.jpg",
+      "source": "original",
+      "mtime": "1781029704",
+      "size": "22537",
+      "md5": "0db84db100c100e09b2cd71c913c4348",
+      "crc32": "c3a9759b",
+      "sha1": "ec44da1cfe4978f8a49f42df11eb8abc5d2f91da",
+      "format": "Item Tile",
+      "rotation": "0"
+    },
+    {
+      "name": "header/header_0000.jp2",
+      "source": "original",
+      "mtime": "1625365855",
+      "size": "1331938",
+      "md5": "ac203e68c7841fbc5700238b63bf587c",
+      "crc32": "2345488d",
+      "sha1": "6eb0bac11f499d3f1825089e3dde0945815ca7e5",
+      "format": "JPEG 2000"
+    },
+    {
+      "name": "sim_nature-uk_1934-10-27_134_3391.pdf",
+      "source": "derivative",
+      "pdf_module_version": "0.0.14",
+      "format": "Text PDF",
+      "original": "sim_nature-uk_1934-10-27_134_3391_page_numbers.json",
+      "mtime": "1625366732",
+      "size": "16959848",
+      "md5": "4802e1103df20409fa108b605b67280b",
+      "crc32": "a5f0ac85",
+      "sha1": "4b84bd7643ff215b33231781c461cf102f62b81f"
+    },
+    {
+      "name": "sim_nature-uk_1934-10-27_134_3391_archive.torrent",
+      "source": "metadata",
+      "btih": "f1be9f912d84c8a797e233d61baa3b20f5323a20",
+      "mtime": "1781029705",
+      "size": "8296",
+      "md5": "1c338b29441017366f1bc02bee89ed29",
+      "crc32": "7b08eec9",
+      "sha1": "49b05ded952cf95d0be959e10efd9139cd3c0a34",
+      "format": "Archive BitTorrent"
+    },
+    {
+      "name": "sim_nature-uk_1934-10-27_134_3391_chocr.html.gz",
+      "source": "derivative",
+      "ocr": "tesseract 5.0.0-alpha-20201231-10-g1236",
+      "ocr_parameters": "-l eng",
+      "ocr_module_version": "0.0.13",
+      "ocr_detected_script": "Latin",
+      "ocr_detected_script_conf": "0.9407",
+      "ocr_detected_lang": "en",
+      "ocr_detected_lang_conf": "1.0000",
+      "format": "chOCR",
+      "original": "sim_nature-uk_1934-10-27_134_3391_jp2.zip",
+      "mtime": "1625366452",
+      "size": "2981664",
+      "md5": "5c4ad3b5b3e3282c2f9853c3b39fb098",
+      "crc32": "ef35a2a9",
+      "sha1": "9723bc7bdacf9543ba3ed296cc3ec7346132dd20"
+    },
+    {
+      "name": "sim_nature-uk_1934-10-27_134_3391_djvu.txt",
+      "source": "derivative",
+      "format": "DjVuTXT",
+      "original": "sim_nature-uk_1934-10-27_134_3391_djvu.xml",
+      "mtime": "1625366505",
+      "size": "224470",
+      "md5": "6973a53dbea713b20aa2ea73998fac56",
+      "crc32": "baba4085",
+      "sha1": "9fd92d266215297aaca81c9779ce3e04890655b6"
+    },
+    {
+      "name": "sim_nature-uk_1934-10-27_134_3391_djvu.xml",
+      "source": "derivative",
+      "format": "Djvu XML",
+      "original": "sim_nature-uk_1934-10-27_134_3391_hocr.html",
+      "mtime": "1625366480",
+      "size": "2861809",
+      "md5": "a8c23ff59436ff6281a2c33f952ef9ee",
+      "crc32": "9247cb4d",
+      "sha1": "ed4140b36a5a11cfaccb9224a83dcf7f6b52c899"
+    },
+    {
+      "name": "sim_nature-uk_1934-10-27_134_3391_docling.json.gz",
+      "source": "original",
+      "mtime": "1781029658",
+      "size": "150966",
+      "md5": "755b3ff2c165a3a926f8c76023422ab5",
+      "crc32": "13c51980",
+      "sha1": "e210a1bb8a1eda8f7d7e01b4447adc1851b4f3cd",
+      "format": "Docling"
+    },
+    {
+      "name": "sim_nature-uk_1934-10-27_134_3391_files.xml",
+      "source": "original",
+      "format": "Metadata",
+      "md5": "3d1f058fb4cb19ace8118901a876829c",
+      "summation": "md5"
+    },
+    {
+      "name": "sim_nature-uk_1934-10-27_134_3391_frame-md.json",
+      "source": "original",
+      "mtime": "1625365852",
+      "size": "237",
+      "md5": "8aeaab95692aad4b140fbb73e3382221",
+      "crc32": "4e1a4548",
+      "sha1": "0e0264ff5989be1132291a95c7e486a9b8af61a6",
+      "format": "JSON"
+    },
+    {
+      "name": "sim_nature-uk_1934-10-27_134_3391_hocr.html",
+      "source": "derivative",
+      "hocr_char_to_word_module_version": "1.0.0",
+      "hocr_char_to_word_hocr_version": "1.1.2",
+      "ocr_parameters": "-l eng",
+      "ocr_module_version": "0.0.13",
+      "ocr_detected_script": "Latin",
+      "ocr_detected_script_conf": "0.9407",
+      "ocr_detected_lang": "en",
+      "ocr_detected_lang_conf": "1.0000",
+      "format": "hOCR",
+      "original": "sim_nature-uk_1934-10-27_134_3391_chocr.html.gz",
+      "mtime": "1625366470",
+      "size": "5408492",
+      "md5": "bc530c880fe7eab1b9ac7d36096b4f68",
+      "crc32": "e3a719e7",
+      "sha1": "b91ef9329c53f8f0143219a8a3e1ac09a19f0309"
+    },
+    {
+      "name": "sim_nature-uk_1934-10-27_134_3391_hocr_pageindex.json.gz",
+      "source": "derivative",
+      "hocr_pageindex_module_version": "1.0.0",
+      "hocr_pageindex_hocr_version": "1.1.0",
+      "format": "OCR Page Index",
+      "original": "sim_nature-uk_1934-10-27_134_3391_hocr.html",
+      "mtime": "1625366485",
+      "size": "471",
+      "md5": "00499f3e0f4bfaf783591ef357223bd6",
+      "crc32": "e544b493",
+      "sha1": "d8528484e3b2c753c5b692e09206978aa29ad901"
+    },
+    {
+      "name": "sim_nature-uk_1934-10-27_134_3391_hocr_searchtext.txt.gz",
+      "source": "derivative",
+      "hocr_fts_text_module_version": "1.1.0",
+      "hocr_fts_text_hocr_version": "1.1.0",
+      "word_conf_0_10": "184",
+      "word_conf_11_20": "80",
+      "word_conf_21_30": "125",
+      "word_conf_31_40": "143",
+      "word_conf_41_50": "117",
+      "word_conf_51_60": "167",
+      "word_conf_61_70": "201",
+      "word_conf_71_80": "321",
+      "word_conf_81_90": "1179",
+      "word_conf_91_100": "33499",
+      "format": "OCR Search Text",
+      "original": "sim_nature-uk_1934-10-27_134_3391_hocr.html",
+      "mtime": "1625366497",
+      "size": "85734",
+      "md5": "ba616c4bbfa5c66103b71a1387c3e612",
+      "crc32": "c71db794",
+      "sha1": "7a19e377fa5bd1c59cf9369f6d993ec4d67a5431"
+    },
+    {
+      "name": "sim_nature-uk_1934-10-27_134_3391_itemimage.png",
+      "source": "original",
+      "mtime": "1625365853",
+      "size": "1581940",
+      "md5": "3121081de9e0c0131913ec4fb4ae11ef",
+      "crc32": "c4655b77",
+      "sha1": "1f793f7bcb4bc6635979811b959261f7ecdd5bf6",
+      "format": "Item Image"
+    },
+    {
+      "name": "sim_nature-uk_1934-10-27_134_3391_jp2.zip",
+      "source": "original",
+      "mtime": "1625365837",
+      "size": "59098758",
+      "md5": "fed892941b3e40f1209addf71db97184",
+      "crc32": "9e106339",
+      "sha1": "af8c51ee5216a4e1270428da3f4b1b8efa5730ab",
+      "preview-image": "n0",
+      "format": "Single Page Processed JP2 ZIP",
+      "filecount": "37"
+    },
+    {
+      "name": "sim_nature-uk_1934-10-27_134_3391_meta.sqlite",
+      "source": "original",
+      "mtime": "1781029671",
+      "size": "40960",
+      "md5": "6169b23ce54f4e98a137725b78f4b68e",
+      "crc32": "8db2aa1a",
+      "sha1": "d54af30c9321ec55744fe4351949966b78b0fb35",
+      "format": "Metadata"
+    },
+    {
+      "name": "sim_nature-uk_1934-10-27_134_3391_meta.xml",
+      "source": "original",
+      "mtime": "1781029702",
+      "size": "3011",
+      "md5": "5340f7ea98d4064e2922069c4278c274",
+      "crc32": "f3ea2afe",
+      "sha1": "e134197171ff4128601a9ee950ac99971e151ee5",
+      "format": "Metadata"
+    },
+    {
+      "name": "sim_nature-uk_1934-10-27_134_3391_page_numbers.json",
+      "source": "derivative",
+      "format": "Page Numbers JSON",
+      "original": "sim_nature-uk_1934-10-27_134_3391_djvu.xml",
+      "mtime": "1625366523",
+      "size": "7710",
+      "md5": "2dfca794f63c29f98f29dfaf778326c7",
+      "crc32": "f3ed4498",
+      "sha1": "dde2f40baa5294459fbf06d9bc9b23948af8e3ed"
+    },
+    {
+      "name": "sim_nature-uk_1934-10-27_134_3391_rotations.json",
+      "source": "original",
+      "mtime": "1625365850",
+      "size": "2288",
+      "md5": "3c8f0b86458c376048074276de0acf5e",
+      "crc32": "313e6f40",
+      "sha1": "f1c8f6ae18adcca46d95b36623142dc462bc971d",
+      "format": "JSON"
+    },
+    {
+      "name": "sim_nature-uk_1934-10-27_134_3391_scandata.xml",
+      "source": "derivative",
+      "format": "Scandata",
+      "original": "sim_nature-uk_1934-10-27_134_3391_djvu.xml",
+      "mtime": "1625366523",
+      "size": "13265",
+      "md5": "dbdcd59eee18828c8786858e6d46f753",
+      "crc32": "4ca38ab5",
+      "sha1": "04e9cf6bfa01a7dfc8c5cfb0d238fe77cae840fd"
+    }
+  ],
+  "files_count": 20,
+  "frame-md": {
+    "header": {
+      "right_to_left": null,
+      "frame_start": 11146,
+      "frame_end": 11146
+    },
+    "issue": {
+      "right_to_left": null,
+      "frame_start": 12108,
+      "frame_cover": 12108,
+      "frame_end": 12128,
+      "cover_reverse_handedness": false,
+      "split_start_frame": true
+    }
+  },
+  "item_last_updated": 1781029705,
+  "item_size": 90784394,
+  "metadata": {
+    "identifier": "sim_nature-uk_1934-10-27_134_3391",
+    "adaptive_ocr": "true",
+    "auditor": "[email omitted]",
+    "betterpdf": "true",
+    "boxid": "IA1643617",
+    "canister": "IA1643617-01",
+    "contrast_max": "242",
+    "contrast_min": "58",
+    "contributor": "Internet Archive",
+    "copies": "4",
+    "date": "1934-10-27",
+    "derive_version": "0.0.19",
+    "description": "Nature 1934-10-27: <a href=\"https://archive.org/search.php?query=sim_pubid%3A1208%20AND%20volume%3A134\" rel=\"ugc nofollow\">Volume 134</a>, Issue 3391.<br />Digitized from <a href=\"https://archive.org/details/sim_raw_scan_IA1643617-01/page/n2065\" rel=\"ugc nofollow\">IA1643617-01</a>.<br />Previous issue: <a href=\"https://archive.org/details/sim_nature-uk_1934-10-20_134_3390\" rel=\"ugc nofollow\">sim_nature-uk_1934-10-20_134_3390</a>.<br />Next issue: <a href=\"https://archive.org/details/sim_nature-uk_1934-11-03_134_3392\" rel=\"ugc nofollow\">sim_nature-uk_1934-11-03_134_3392</a>.",
+    "issn": "0028-0836",
+    "issue": "3391",
+    "language": "English",
+    "mediatype": "texts",
+    "metadata_operator": "[email omitted]",
+    "next_item": "sim_nature-uk_1934-11-03_134_3392",
+    "ppi": "400",
+    "previous_item": "sim_nature-uk_1934-10-20_134_3390",
+    "pub_type": "Scholarly Journals",
+    "publisher": "Nature Publishing Group",
+    "scanner": "SCAN01.cebu.archive.org",
+    "scanningcenter": "cebu",
+    "sim_pubid": "1208",
+    "software_version": "nextStar 4.5.0.20626",
+    "source": [
+      "IA1643617-01",
+      "microfilm"
+    ],
+    "subject": [
+      "Environmental Studies",
+      "Sciences: Comprehensive Works",
+      "Scholarly Journals",
+      "microfilm"
+    ],
+    "title": "Nature  1934-10-27: Vol 134 Iss 3391",
+    "volume": "134",
+    "uploader": "[email omitted]",
+    "publicdate": "2021-07-04 02:30:48",
+    "addeddate": "2021-07-04 02:30:48",
+    "identifier-access": "http://archive.org/details/sim_nature-uk_1934-10-27_134_3391",
+    "identifier-ark": "ark:/13960/t3jz06c90",
+    "imagecount": "37",
+    "ocr": "tesseract 5.0.0-alpha-20201231-10-g1236",
+    "ocr_parameters": "-l eng",
+    "ocr_module_version": "0.0.13",
+    "ocr_detected_script": "Latin",
+    "ocr_detected_script_conf": "0.9407",
+    "ocr_detected_lang": "en",
+    "ocr_detected_lang_conf": "1.0000",
+    "page_number_confidence": "94.44",
+    "pdf_module_version": "0.0.14",
+    "collection": [
+      "pub_nature-uk",
+      "sim_microfilm",
+      "periodicals"
+    ]
+  },
+  "page_numbers": {
+    "pages": [
+      {
+        "leafNum": 1,
+        "confidence": 100,
+        "ocr_value": [
+          "642",
+          "1934"
+        ],
+        "pageNumber": "642"
+      },
+      {
+        "leafNum": 2,
+        "confidence": 100,
+        "ocr_value": [
+          "1934",
+          "643",
+          "1"
+        ],
+        "pageNumber": "643"
+      },
+      {
+        "leafNum": 3,
+        "confidence": 100,
+        "ocr_value": [
+          "644",
+          "1934",
+          "2"
+        ],
+        "pageNumber": "644"
+      },
+      {
+        "leafNum": 4,
+        "confidence": 100,
+        "ocr_value": [
+          "1934",
+          "645",
+          "1912"
+        ],
+        "pageNumber": "645"
+      },
+      {
+        "leafNum": 5,
+        "confidence": 100,
+        "ocr_value": [
+          "646",
+          "1934",
+          "5"
+        ],
+        "pageNumber": "646"
+      },
+      {
+        "leafNum": 6,
+        "confidence": 100,
+        "ocr_value": [
+          "1934",
+          "647"
+        ],
+        "pageNumber": "647"
+      },
+      {
+        "leafNum": 7,
+        "confidence": 100,
+        "ocr_value": [
+          "648",
+          "1934"
+        ],
+        "pageNumber": "648"
+      },
+      {
+        "leafNum": 8,
+        "confidence": 100,
+        "ocr_value": [
+          "1934",
+          "649",
+          "1921"
+        ],
+        "pageNumber": "649"
+      },
+      {
+        "leafNum": 9,
+        "confidence": 100,
+        "ocr_value": [
+          "650",
+          "1934",
+          "1866"
+        ],
+        "pageNumber": "650"
+      },
+      {
+        "leafNum": 10,
+        "confidence": 100,
+        "ocr_value": [
+          "1934",
+          "651",
+          "65"
+        ],
+        "pageNumber": "651"
+      },
+      {
+        "leafNum": 11,
+        "confidence": 100,
+        "ocr_value": [
+          "652",
+          "1934"
+        ],
+        "pageNumber": "652"
+      },
+      {
+        "leafNum": 12,
+        "confidence": 100,
+        "ocr_value": [
+          "1934",
+          "653",
+          "100"
+        ],
+        "pageNumber": "653"
+      },
+      {
+        "leafNum": 13,
+        "confidence": 100,
+        "ocr_value": [
+          "654",
+          "1934",
+          "17"
+        ],
+        "pageNumber": "654"
+      },
+      {
+        "leafNum": 14,
+        "confidence": 100,
+        "ocr_value": [
+          "1934",
+          "655"
+        ],
+        "pageNumber": "655"
+      },
+      {
+        "leafNum": 15,
+        "confidence": 100,
+        "ocr_value": [
+          "656",
+          "1934",
+          "4"
+        ],
+        "pageNumber": "656"
+      },
+      {
+        "leafNum": 16,
+        "confidence": 100,
+        "ocr_value": [
+          "1934",
+          "657"
+        ],
+        "pageNumber": "657"
+      },
+      {
+        "leafNum": 17,
+        "confidence": 100,
+        "ocr_value": [
+          "658",
+          "1934",
+          "1931",
+          "1927"
+        ],
+        "pageNumber": "658"
+      },
+      {
+        "leafNum": 18,
+        "confidence": 100,
+        "ocr_value": [
+          "1934",
+          "659"
+        ],
+        "pageNumber": "659"
+      },
+      {
+        "leafNum": 19,
+        "confidence": 100,
+        "ocr_value": [
+          "660",
+          "1934"
+        ],
+        "pageNumber": "660"
+      },
+      {
+        "leafNum": 20,
+        "confidence": 100,
+        "ocr_value": [
+          "1934",
+          "661",
+          "281"
+        ],
+        "pageNumber": "661"
+      },
+      {
+        "leafNum": 21,
+        "confidence": 100,
+        "ocr_value": [
+          "662",
+          "1934"
+        ],
+        "pageNumber": "662"
+      },
+      {
+        "leafNum": 22,
+        "confidence": 100,
+        "ocr_value": [
+          "1934",
+          "663",
+          "196"
+        ],
+        "pageNumber": "663"
+      },
+      {
+        "leafNum": 23,
+        "confidence": 100,
+        "ocr_value": [
+          "664",
+          "1934",
+          "I"
+        ],
+        "pageNumber": "664"
+      },
+      {
+        "leafNum": 24,
+        "confidence": 100,
+        "ocr_value": [
+          "665",
+          "44"
+        ],
+        "pageNumber": "665"
+      },
+      {
+        "leafNum": 25,
+        "confidence": 100,
+        "ocr_value": [
+          "1934"
+        ],
+        "pageNumber": "666"
+      },
+      {
+        "leafNum": 26,
+        "confidence": 100,
+        "ocr_value": [
+          "1934",
+          "667"
+        ],
+        "pageNumber": "667"
+      },
+      {
+        "leafNum": 27,
+        "confidence": 100,
+        "ocr_value": [
+          "668",
+          "1934",
+          "608"
+        ],
+        "pageNumber": "668"
+      },
+      {
+        "leafNum": 28,
+        "confidence": 100,
+        "ocr_value": [
+          "1934",
+          "76"
+        ],
+        "pageNumber": "669"
+      },
+      {
+        "leafNum": 29,
+        "confidence": 100,
+        "ocr_value": [
+          "670",
+          "1934"
+        ],
+        "pageNumber": "670"
+      },
+      {
+        "leafNum": 30,
+        "confidence": 100,
+        "ocr_value": [
+          "1934",
+          "671",
+          "10"
+        ],
+        "pageNumber": "671"
+      },
+      {
+        "leafNum": 31,
+        "confidence": 100,
+        "ocr_value": [
+          "672",
+          "1934",
+          "36",
+          "54"
+        ],
+        "pageNumber": "672"
+      },
+      {
+        "leafNum": 32,
+        "confidence": 100,
+        "ocr_value": [
+          "1934",
+          "673",
+          "1"
+        ],
+        "pageNumber": "673"
+      },
+      {
+        "leafNum": 33,
+        "confidence": 100,
+        "ocr_value": [
+          "674",
+          "1934"
+        ],
+        "pageNumber": "674"
+      },
+      {
+        "leafNum": 34,
+        "confidence": 100,
+        "ocr_value": [
+          "1934",
+          "675",
+          "12"
+        ],
+        "pageNumber": "675"
+      },
+      {
+        "leafNum": 35,
+        "confidence": 0,
+        "ocr_value": [
+          "1934",
+          "24"
+        ],
+        "pageNumber": "676"
+      },
+      {
+        "leafNum": 36,
+        "confidence": 0,
+        "ocr_value": [],
+        "pageNumber": "677"
+      }
+    ],
+    "confidence": 94.44444444444444,
+    "identifier": "/var/tmp/autoclean/derive/sim_nature-uk_1934-10-27_134_3391/sim_nature-uk_1934-10-27_134_3391"
+  },
+  "rotations": {
+    "issue": {
+      "mean": -0.2323792432432433,
+      "std": 0.7589446956687632,
+      "lh_mean": 0.14521838888888888,
+      "lh_std": 0.601849523678851,
+      "rh_mean": -0.5901033157894738,
+      "rh_std": 0.7179677600004094
+    },
+    "pages": {
+      "sim_nature-uk_1934-10-27_134_3391_0000.jp2": -1.31835,
+      "sim_nature-uk_1934-10-27_134_3391_0001.jp2": -0.65949,
+      "sim_nature-uk_1934-10-27_134_3391_0002.jp2": -1.508687,
+      "sim_nature-uk_1934-10-27_134_3391_0003.jp2": -0.664245,
+      "sim_nature-uk_1934-10-27_134_3391_0004.jp2": -1.235705,
+      "sim_nature-uk_1934-10-27_134_3391_0005.jp2": -0.905597,
+      "sim_nature-uk_1934-10-27_134_3391_0006.jp2": -1.434553,
+      "sim_nature-uk_1934-10-27_134_3391_0007.jp2": -0.344416,
+      "sim_nature-uk_1934-10-27_134_3391_0008.jp2": -1.17162,
+      "sim_nature-uk_1934-10-27_134_3391_0009.jp2": -0.749809,
+      "sim_nature-uk_1934-10-27_134_3391_0010.jp2": -1.270974,
+      "sim_nature-uk_1934-10-27_134_3391_0011.jp2": -0.444942,
+      "sim_nature-uk_1934-10-27_134_3391_0012.jp2": -1.218685,
+      "sim_nature-uk_1934-10-27_134_3391_0013.jp2": 0.574121,
+      "sim_nature-uk_1934-10-27_134_3391_0014.jp2": -0.49772,
+      "sim_nature-uk_1934-10-27_134_3391_0015.jp2": 0.059889,
+      "sim_nature-uk_1934-10-27_134_3391_0016.jp2": -0.638733,
+      "sim_nature-uk_1934-10-27_134_3391_0017.jp2": 0.321917,
+      "sim_nature-uk_1934-10-27_134_3391_0018.jp2": -0.554393,
+      "sim_nature-uk_1934-10-27_134_3391_0019.jp2": 0.990369,
+      "sim_nature-uk_1934-10-27_134_3391_0020.jp2": -0.463759,
+      "sim_nature-uk_1934-10-27_134_3391_0021.jp2": 0.890075,
+      "sim_nature-uk_1934-10-27_134_3391_0022.jp2": 0.160492,
+      "sim_nature-uk_1934-10-27_134_3391_0023.jp2": 0.40825,
+      "sim_nature-uk_1934-10-27_134_3391_0024.jp2": 0.258306,
+      "sim_nature-uk_1934-10-27_134_3391_0025.jp2": 0.392256,
+      "sim_nature-uk_1934-10-27_134_3391_0026.jp2": -0.351646,
+      "sim_nature-uk_1934-10-27_134_3391_0027.jp2": 0.576525,
+      "sim_nature-uk_1934-10-27_134_3391_0028.jp2": -0.134542,
+      "sim_nature-uk_1934-10-27_134_3391_0029.jp2": 0.084206,
+      "sim_nature-uk_1934-10-27_134_3391_0030.jp2": -0.57037,
+      "sim_nature-uk_1934-10-27_134_3391_0031.jp2": 0.633731,
+      "sim_nature-uk_1934-10-27_134_3391_0032.jp2": -0.432307,
+      "sim_nature-uk_1934-10-27_134_3391_0033.jp2": 0.73529,
+      "sim_nature-uk_1934-10-27_134_3391_0034.jp2": -0.343716,
+      "sim_nature-uk_1934-10-27_134_3391_0035.jp2": 0.715801,
+      "sim_nature-uk_1934-10-27_134_3391_0036.jp2": 1.514999
+    }
+  },
+  "server": "ia803100.us.archive.org",
+  "uniq": 986094399,
+  "workable_servers": [
+    "ia803100.us.archive.org",
+    "ia903100.us.archive.org"
+  ]
+}

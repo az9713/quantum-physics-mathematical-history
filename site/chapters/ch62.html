@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>62. Gross and Wilczek: asymptotic freedom</title>
+<link rel="stylesheet" href="../book.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],tags:'ams'},svg:{fontCache:'global'}};</script>
+<script defer src="../vendor/mathjax-3.2.2-tex-mml-svg.js"></script>
+<style>
+figure img{width:100%;max-width:100%;min-width:0;height:auto}
+.table-scroll{max-width:100%;overflow-x:auto;margin:1rem 0}
+.table-scroll:focus-visible{outline:2px solid #81d4fa;outline-offset:3px}
+table{min-width:620px}
+.math-block{max-width:100%;overflow-x:auto}
+@page{size:A4;margin:12mm 10mm}
+@media print{
+  :root{color-scheme:light!important;background:white!important}
+  html,body,main{background:white!important;color:#111!important;box-shadow:none!important}
+  details>*{display:block!important}
+  mjx-container[display="true"]>svg{max-width:100%;height:auto}
+}
+</style>
+<script>
+(()=>{let prior=null;const ds=()=>[...document.querySelectorAll('details')];
+window.addEventListener('beforeprint',()=>{const a=ds();if(prior===null)prior=a.map(d=>d.open);a.forEach(d=>d.open=true);window.__ch62PrintOpened=a.every(d=>d.open)});
+window.addEventListener('afterprint',()=>{if(prior===null)return;const a=ds();a.forEach((d,i)=>d.open=prior[i]??false);window.__ch62PrintRestored=a.every((d,i)=>d.open===prior[i]);prior=null})})();
+</script>
+
+<!-- CHAPTER-NAV:head:BEGIN -->
+<link rel="stylesheet" href="../chapter-navigation.css">
+<!-- CHAPTER-NAV:head:END -->
+</head>
+<body data-chapter="62"><main>
+<!-- CHAPTER-NAV:top:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, beginning"><a rel="prev" href="ch61.html">Previous · Chapter 61: Quantum consistency of broken gauge theories</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-next" rel="next" href="ch63.html">Next · Chapter 63: Politzer&#x27;s independent calculation and the QCD scale</a><div class="chapter-nav-supplements"><a href="ch62-s01.html">Supplement · C62-S01 · Gross–Wilczek scalar and quartic flow</a><a href="ch62-s02.html">Supplement · 62S2. Matter representations and the one-loop coefficient</a></div></nav>
+<!-- CHAPTER-NAV:top:END -->
+
+<div class="eyebrow">Part VII · Strong interactions and their constituents · Chapter 62</div>
+<h1>Gross and Wilczek: asymptotic freedom</h1>
+<p class="lead">Why can a gauge interaction become weaker at shorter distances even though it is built from self-interacting gauge fields? In 1973, David Gross and Frank Wilczek used the renormalization group to connect that question to the approximate scaling seen in deep-inelastic electron–proton scattering. This chapter derives their central one-loop sign in a modern background-field calculation, then distinguishes that reconstruction from their original cutoff calculation and from the experimental evidence that motivated it.</p>
+<nav><a href="../index.html">Book home</a><a href="../plan.html">Chapter plan</a><a href="#contents">Contents</a><a href="#sources">Sources</a></nav>
+<p class="small" id="scope-note">The result is perturbative and conditional on a specified four-dimensional gauge theory. It does not prove confinement, a mass gap, or the existence of QCD as a nonperturbatively constructed continuum theory.</p>
+<div class="toc" id="contents"><strong>Contents</strong><ol>
+<li><a href="#scaling">62.1 The short-distance question</a></li>
+<li><a href="#setup">62.2 Gauge group and one-loop setup</a></li>
+<li><a href="#divergences">62.3 Divergent determinants</a></li>
+<li><a href="#beta">62.4 From the pole to the beta function</a></li>
+<li><a href="#running">62.5 Running and the ultraviolet limit</a></li>
+<li><a href="#history">62.6 What the 1973 papers established</a></li>
+<li><a href="#problems">62.7 Problems with complete solutions</a></li>
+<li><a href="#notation">62.8 Notation and limits</a></li>
+<li><a href="#sources">Sources</a></li>
+</ol></div>
+
+<h2 id="scaling">62.1 The short-distance question</h2>
+<p>In deep-inelastic scattering an electron transfers four-momentum \(q^\mu=k^\mu-k'^\mu\) to a proton of mass \(M\). Write \(Q^2=-q_\mu q^\mu&gt;0\) for the spacelike momentum transfer and \(\nu\) for the proton-rest-frame energy transfer. The dimensionless variable \(\omega=2M\nu/Q^2=1/x_B\) compares the energy transfer with the resolution scale. The SLAC–MIT paper of 1969 reported that, if transverse virtual photons dominate, its structure function combination \(\nu W_2\) can be represented as a function of \(\omega\) within experimental errors for \(Q^2&gt;1\,(\mathrm{GeV}/c)^2\) and \(\omega&gt;4\). That is an approximate scaling observation over a stated kinematic range, not evidence by itself for a unique microscopic theory. <a href="#src-bf">[BF-69, publisher abstract]</a></p>
+<p>Gross and Wilczek placed this observation beside the short-distance expansion of current products and the renormalization group. Their 1973 paper proposed that an ultraviolet-stable zero of the gauge coupling could make short-distance amplitudes approach free-field behavior, with logarithmic corrections. The full paper also cautions that the scaling tests available at the time were not very precise and admitted alternatives. <a href="#src-gw-prd">[GW-PRD-I, pp. 3634–35, 3651]</a></p>
+<p>We will compute the leading change of a gauge coupling with a momentum scale \(\mu\). Define \(\beta(g)=\mu\,dg/d\mu\) while holding the bare coupling fixed. For a theory with one weak coupling, write</p>
+\[
+\beta(g)=-\frac{\beta_0}{16\pi^2}g^3+O(g^5).
+\tag{62.1}
+\]
+<p>If \(\beta_0&gt;0\), then \(g(\mu)\) decreases as \(\mu\) increases, once the coupling is small enough for perturbation theory to be useful. The question is why the gauge field's self-interaction gives a positive contribution large enough to outweigh the screening from matter.</p>
+<div class="result"><strong>Result 62.1 (one-loop gauge coupling).</strong> For \(SU(N_c)\) with \(n_f\) massless fundamental Dirac flavors and no scalar or other charged matter, the background-field calculation below gives
+\[
+\beta(g)=-\frac{g^3}{16\pi^2}\left(\frac{11}{3}N_c-\frac{2}{3}n_f\right)+O(g^5).
+\]
+The one-loop coefficient is positive when \(n_f&lt;11N_c/2\). This is a perturbative ultraviolet statement at fixed active-flavor count; threshold matching and the infrared theory are separate questions.</div>
+
+<h2 id="setup">62.2 Gauge group and one-loop setup</h2>
+<p>Take gauge group \(SU(N_c)\), with Hermitian fundamental generators \(T^a\), \(a=1,\ldots,N_c^2-1\), normalized by
+\[
+\operatorname{tr}_{F}(T^aT^b)=\frac12\delta^{ab},\qquad [T^a,T^b]=i f^{abc}T^c.
+\tag{62.2}
+\]
+The four-dimensional Minkowski presentation uses \(\eta_{\mu\nu}=\operatorname{diag}(+,-,-,-)\). For the ultraviolet determinant, Wick rotate to Euclidean signature. The gauge-covariant derivative and field strength are defined by
+\[
+D_\mu=\partial_\mu-igA_\mu^aT^a,\qquad [D_\mu,D_\nu]=-igF_{\mu\nu}^aT^a,
+\tag{62.3}
+\]
+so \(F_{\mu\nu}^a=\partial_\mu A_\nu^a-\partial_\nu A_\mu^a+g f^{abc}A_\mu^bA_\nu^c\). The massless theory considered here has
+\[
+\mathcal L=-\frac14F_{\mu\nu}^aF^{a\mu\nu}+
+\sum_{i=1}^{n_f}\bar\psi_i i\gamma^\mu D_\mu\psi_i.
+\tag{62.4}
+\]
+Quark masses may be neglected only at scales much larger than those masses. In this chapter \(n_f\) is held fixed; we do not perform threshold matching.</p>
+
+<div class="proof"><p><strong>Generator completeness and the group factors.</strong> The \(N_c^2\)-dimensional complex matrix space has inner product \(\langle X,Y\rangle=\operatorname{tr}(X^\dagger Y)\). The identity matrix gives its one-dimensional trace part; \(\sqrt2T^a\) form an orthonormal basis of the traceless part. The orthogonal projector onto that part maps \(X\) to \(X-\operatorname{tr}(X)I/N_c\). Writing the same projector in components gives
+\[
+\sum_a(T^a)_{ij}(T^a)_{kl}
+=\frac12\left(\delta_{il}\delta_{jk}-\frac1{N_c}\delta_{ij}\delta_{kl}\right).
+\tag{62.5}
+\]
+Contract \(j=k\) and sum over \(j\). The first term contributes \(N_c\delta_{il}\); the second contributes \(\delta_{il}/N_c\). Therefore
+\[
+\sum_a T^aT^a=C_F I,\qquad C_F=\frac{N_c^2-1}{2N_c}.
+\tag{62.6}
+\]
+For a traceless matrix \(X\), the same completeness identity gives \(\sum_a T^aXT^a=-X/(2N_c)\). Expanding the double commutator yields
+\[
+\sum_a[T^a,[T^a,X]]
+=2C_FX-2\sum_aT^aXT^a
+=N_cX.
+\tag{62.7}
+\]
+On the traceless matrices this is the quadratic Casimir of the adjoint representation, so \(C_A=N_c\). The trace index of the fundamental is \(T_F=1/2\) by (62.2). No flavor or color decomposition from another chapter is needed for these identities.</p></div>
+
+<p>The one-loop effective action is obtained by expanding about a background \(\bar A_\mu\), writing \(A_\mu=\bar A_\mu+a_\mu\). In matrix notation, where \(D_\mu X=\partial_\mu X-ig[\bar A_\mu,X]\), expansion of the field strength gives
+\[
+F_{\mu\nu}(\bar A+a)=\bar F_{\mu\nu}+\bar D_\mu a_\nu-\bar D_\nu a_\mu-ig[a_\mu,a_\nu].
+\tag{62.8}
+\]
+With \(\mathrm{tr}_F(T^aT^b)=\delta^{ab}/2\), the canonical component action \(\tfrac14\int F^aF^a\) equals \(\tfrac12\int\mathrm{tr}_F(F_{\mu\nu}F_{\mu\nu})\). In component form, the quadratic terms after integration by parts are
+\[
+S_{YM}^{(2)}=\frac12\int d^dx\,a_\mu^a\bigl[-(\bar D^2)^{ab}\delta_{\mu\nu}+(\bar D_\mu\bar D_\nu)^{ab}-2(\Omega_{\mu\nu})^{ab}\bigr]a_\nu^b.
+\tag{62.9}
+\]
+Here the derivative-square term supplies \(-\bar D^2\delta+\bar D_\mu\bar D_\nu\); commuting the two covariant derivatives in the integrated cross term contributes one \(-\Omega_{\mu\nu}\), and the explicit background-times-commutator term \(\tfrac12\int\bar F_{\mu\nu}^a(-ig[a_\mu,a_\nu])^a\) contributes the second. These signs use \(\Omega_{\mu\nu}=-ig\bar F_{\mu\nu}\) in the representation acting on the fluctuation. In component notation the background gauge-fixing term is \(S_{gf}=\tfrac12\int(\bar D_\mu a_\mu)^a(\bar D_\nu a_\nu)^a\); one integration by parts writes it as
+\[
+S_{gf}^{(2)}=-\frac12\int d^dx\,a_\mu^a(\bar D_\mu\bar D_\nu)^{ab}a_\nu^b.
+\tag{62.10}
+\]
+Thus the \(\xi=1\) Feynman gauge cancels the nonminimal derivative term, leaving \(\Delta_{1,\mu\nu}=-\bar D^2\delta_{\mu\nu}-2\Omega_{\mu\nu}\). For an infinitesimal quantum gauge parameter \(\omega\), \(\delta a_\mu=\bar D_\mu\omega+O(a\omega)\), so \(\delta G=\bar D_\mu\bar D_\mu\omega\) at \(a=0\). The Faddeev–Popov operator from this variation is \(\bar D^2\); multiplying it by \(-1\) to use the positive Euclidean operator \(\Delta_{\rm gh}=-\bar D^2\) changes only a field-independent determinant sign. The complex anticommuting ghost pair then contributes \(-\log\det\Delta_{\rm gh}\) to the effective action. With \(\Omega_{\mu\nu}=[\bar D_\mu,\bar D_\nu]\), the operators are
+\[
+\Delta_{1,\mu\nu}=-\bar D^2\delta_{\mu\nu}-2\Omega_{\mu\nu},
+\qquad
+\Delta_{\mathrm{gh}}=-\bar D^2.
+\tag{62.11}
+\]
+The displayed vector operator is the same result as the explicit Hessian above, now including the gauge-fixing cancellation.</p>
+
+<p>For a Dirac field, let \(\gamma_{\mu\nu}=\tfrac12[\gamma_\mu,\gamma_\nu]\), with Euclidean anticommutator \(\{\gamma_\mu,\gamma_\nu\}=2\delta_{\mu\nu}\). Splitting the product of two gamma matrices into symmetric and antisymmetric parts gives
+\[
+\not\!\bar D^{\,2}
+=\gamma_\mu\gamma_\nu\bar D_\mu\bar D_\nu
+=\bar D^2+\frac12\gamma_{\mu\nu}\Omega_{\mu\nu},
+\qquad
+\Delta_D=-\not\!\bar D^{\,2}.
+\tag{62.12}
+\]
+Thus the quadratic determinants in the one-loop effective action are \(\tfrac12\log\det\Delta_1-\log\det\Delta_{\rm gh}-\tfrac{n_f}{2}\log\det\Delta_D\). The coefficients follow directly from Gaussian integration: each real commuting field contributes \(\tfrac12\log\det\), a complex Grassmann ghost contributes \(-\log\det\), and squaring the Dirac operator contributes the additional factor \(1/2\).</p>
+
+<h2 id="divergences">62.3 Divergent determinants</h2>
+<p>We extract only the ultraviolet pole. For a positive Euclidean operator \(\Delta\), use the proper-time identity \(\log\det\Delta=-\int_0^\infty ds\,s^{-1}\operatorname{Tr}e^{-s\Delta}\), with an infrared regulator understood at large \(s\). For the covariantly constant commuting background used below, the integrated short-time kernel of \(\Delta=-(D^2+E)\), with boundary terms discarded, is</p>
+\[
+\operatorname{Tr}e^{-s\Delta}=\frac1{(4\pi s)^{d/2}}\int d^dx\,\operatorname{tr}\bigl[I+sE+s^2(\tfrac12E^2+\tfrac1{12}\Omega_{\mu\nu}\Omega_{\mu\nu})+O(s^3)\bigr].
+\tag{62.13}
+\]
+<p>Here \(E\) acts on finite-dimensional spin and gauge indices; \(\Omega_{\mu\nu}=[D_\mu,D_\nu]\) acts on the gauge representation. A varying background also has a total-derivative term proportional to \(D^2E\); it integrates to zero under the stated boundary condition and vanishes on this covariantly constant field. The oscillator derivation below obtains the needed coefficient directly, rather than taking an unqualified general heat-kernel formula as input.</p>
+
+<div class="proof"><p><strong>Scalar orbital factor from two Landau oscillators.</strong> Choose one Cartan generator \(H=H^aT^a\) and a Euclidean background with \(F_{12}=B_1H\), \(F_{34}=B_2H\), all other independent components zero. In a representation weight state \(w\), write \(q_w=g\,w(H)\). In one plane take Landau gauge \(A_2=Bx_1H\) and Fourier transform in \(x_2\). The covariant Laplacian reduces to
+\[
+H_w=-\frac{d^2}{dx_1^2}+(p_2-q_wBx_1)^2.
+\tag{62.14}
+\]
+Completing the square about \(x_0=p_2/(q_wB)\), put \(y=x_1-x_0\). Then \(H_w=-d^2/dy^2+(q_wB)^2y^2=|q_wB|(2a^\dagger a+1)\), where \(a=(\sqrt{|q_wB|}y+\partial_y/\sqrt{|q_wB|})/\sqrt2\) and \([a,a^\dagger]=1\). Thus the eigenvalues are \((2n+1)|q_wB|\). When \(q_wB=0\), this derivation with a center and ladder operators is not used; the smooth limit \(s|q_wB|/\sinh(s|q_wB|)\to1\) gives the free-particle heat kernel for that neutral weight. For nonzero \(q_wB\), put the system in a rectangle \(L_1\times L_2\): periodicity in \(x_2\) gives \(p_2=2\pi m/L_2\). The centers inside the \(x_1\) interval yield \(|q_wB|L_1L_2/(2\pi)\) states per level, up to boundary corrections; dividing by area and taking the large-rectangle limit gives degeneracy density \(|q_wB|/(2\pi)\). Therefore the heat trace per area is
+\[
+\frac{|q_wB|}{2\pi}\sum_{n=0}^\infty e^{-s(2n+1)|q_wB|}
+=\frac{|q_wB|}{4\pi\sinh(s|q_wB|)}
+=\frac1{4\pi s}\frac{s|q_wB|}{\sinh(s|q_wB|)}.
+\tag{62.15}
+\]
+For two planes multiply the factors. Since \(x/\sinh x=1-x^2/6+O(x^4)\), the scalar kernel becomes
+\[
+\frac{1}{(4\pi s)^2}\left[1-\frac{s^2q_w^2}{6}(B_1^2+B_2^2)+O(s^4)\right].
+\tag{62.16}
+\]
+Because \(F^a_{\mu\nu}F^a_{\mu\nu}=2(B_1^2+B_2^2)H^aH^a\) and \(\sum_w w(H)^2=\operatorname{tr}_R H^2=T_RH^aH^a\), summing weights gives the orbital coefficient \(-g^2T_R F^a_{\mu\nu}F^a_{\mu\nu}/12\). Equivalently this is \(\operatorname{tr}_R(\Omega_{\mu\nu}\Omega_{\mu\nu})/12\), since \(\Omega=-igF^aT_R^a\). Locality and gauge invariance make the dimension-four parity-even quadratic counterterm proportional to \(F^a_{\mu\nu}F^a_{\mu\nu}\); its coefficient is fixed by the Cartan background. The parity-odd \(F\widetilde F\) is a total derivative and is not generated by these parity-even determinants. We use the constant field only for this local ultraviolet coefficient. An IR regulator is retained because the full large-\(s\) integral in a constant non-Abelian magnetic background need not converge.</p></div>
+
+<div class="proof"><p><strong>Finite spin traces.</strong> The spin-dependent part of the kernel is \(\operatorname{tr}_{spin}e^{sE}\). Its linear term vanishes for the vector and Dirac operators here. Expanding this finite matrix exponential through \(s^2\) multiplies the orbital factor by \(\operatorname{tr}_{spin}I+s^2\operatorname{tr}_{spin}(E^2)/2\).</p>
+<p>For the vector operator, \(E_{\mu\nu}=2\Omega_{\mu\nu}\). Using antisymmetry, \(\operatorname{tr}_{vector}(E^2)/2=2\Omega_{\mu\nu}\Omega_{\nu\mu}=-2\Omega_{\mu\nu}\Omega_{\mu\nu}\); the orbital factor also occurs once for each of the four vector components. Thus its total coefficient is \((-2+4/12)\operatorname{tr}_R\Omega^2=-\tfrac53\operatorname{tr}_R\Omega^2=\tfrac53g^2T_R F^2\). This trace check can also be seen in a single 12-plane: for \(\Omega_{12}=-i\lambda\), the orbital factor is \(1-s^2\lambda^2/6+\cdots\), and the vector spin trace is \(2+2\cosh(2s\lambda)=4+4s^2\lambda^2+\cdots\), giving the coefficient \(10\lambda^2/3\) before the color-weight sum.</p>
+<p>For a complex scalar ghost, \(E=0\), so its coefficient is simply \(\operatorname{tr}_R\Omega^2/12=-g^2T_R F^2/12\). For a Dirac spinor, \(E=\tfrac12\gamma_{\mu\nu}\Omega_{\mu\nu}\). The Euclidean trace identity
+\[
+\operatorname{tr}_{spin}(\gamma_{\mu\nu}\gamma_{\rho\sigma})=4(\delta_{\mu\sigma}\delta_{\nu\rho}-\delta_{\mu\rho}\delta_{\nu\sigma})
+\tag{62.17}
+\]
+implies \(\operatorname{tr}_{spin}(E^2)/2=-\Omega^2\); the four spin components contribute an additional \(4\Omega^2/12=\Omega^2/3\). The total is \(-2\Omega^2/3=2g^2T_R F^2/3\). A direct one-plane check is \(\operatorname{tr}_{spin}e^{sE}=4\cosh(s\lambda)=4+2s^2\lambda^2+\cdots\), which with the orbital factor yields the same result. Here and below \(F^2\) abbreviates \(F^a_{\mu\nu}F^a_{\mu\nu}\), not a matrix square.</p></div>
+
+<p>Including the Gaussian weights \(1/2,-1,-n_f/2\), the combined coefficient multiplying \(s^2\) in the weighted traces is
+\[
+A_4=g^2F^2\left(\frac{11}{12}C_A-\frac13T_Fn_f\right)=\frac{g^2\beta_0}{4}F^2,
+\qquad \beta_0=\frac{11}{3}C_A-\frac43T_Fn_f.
+\tag{62.18}
+\]
+The vector and ghost weights give \(\tfrac12(5/3)-(-1/12)=11/12\); the Dirac weight gives \(-\tfrac12(2/3)=-1/3\) per flavor. This tracks the signs that distinguish antiscreening by gauge fields from screening by matter.</p>
+
+<h2 id="beta">62.4 From the pole to the beta function</h2>
+<p>The \(s^2\) term in the kernel (62.13), with weighted coefficient \(A_4\) in (62.18), gives the ultraviolet pole when inserted into \(-\log\det\) and its weighted variants. For any fixed small proper-time scale \(s_*\), \(\int_0^{s_*}ds\,s^{-1+\epsilon}=s_*^\epsilon/\epsilon=1/\epsilon+O(1)\); the large-\(s\) end is regulated separately and changes finite terms, not this local residue. Each loop also supplies \(\mu^{2\epsilon}\), which is \(1+O(\epsilon)\) for the displayed pole coefficient. Thus</p>
+\[
+\Gamma_{div}^{(1)}=-\frac{1}{16\pi^2\epsilon}\int d^4x\,A_4
+=-\frac{\beta_0g^2}{64\pi^2\epsilon}\int d^4x\,F^2.
+\tag{62.19}
+\]
+<p>We have displayed the four-dimensional pole; replacing \(d=4-2\epsilon\) by four in the local residue changes only finite terms. The Euclidean classical gauge action is \(S_E=\tfrac14\int F^2\). Writing the bare background-field normalization as \(S_E=\tfrac14 Z_{\bar A}\int F(\bar A)^2\), cancellation of (62.18) requires
+\[
+Z_{\bar A}=1+\frac{\beta_0g^2}{16\pi^2\epsilon}+O(g^4).
+\tag{62.20}
+\]
+The relation to coupling renormalization follows from background gauge covariance, not from an unproved ordinary quantum-field Ward identity. Let \(\bar A_0=Z_{\bar A}^{1/2}\bar A\) and \(g_0=\mu^\epsilon Z_g g\). Use the same dimensionless background gauge parameter \(\omega\) in bare and renormalized variables. The inhomogeneous terms in the transformations are \(\delta\bar A_0=\partial\omega/g_0+[\bar A_0,\omega]\) and \(\delta\bar A=\partial\omega/(\mu^\epsilon g)+[\bar A,\omega]\). Equating the derivative terms after field rescaling yields
+\[
+g_0Z_{\bar A}^{1/2}=\mu^\epsilon g,\qquad Z_gZ_{\bar A}^{1/2}=1.
+\tag{62.21}
+\]
+This step assumes a background-gauge-invariant regulator and counterterms, as in dimensional regularization with minimal subtraction. Consequently \(Z_g=1-\beta_0g^2/(32\pi^2\epsilon)+O(g^4)\).</p>
+
+<div class="proof"><p><strong>Differentiate at fixed bare coupling.</strong> In \(d=4-2\epsilon\), define \(g_0=\mu^\epsilon gZ_g(g,\epsilon)\). Logarithmic differentiation at fixed \(g_0\) gives
+\[
+0=\epsilon+\frac{\beta(g)}{g}+\beta(g)\,\partial_g\ln Z_g.
+\tag{62.22}
+\]
+To the order needed, \(\partial_g\ln Z_g=-\beta_0g/(16\pi^2\epsilon)+O(g^3)\). Since the pole term multiplies the leading \(\beta(g)=-\epsilon g+O(g^3)\), substitution in (62.21) gives \(\beta(g)=-\epsilon g-\beta_0g^3/(16\pi^2)+O(g^5)\). The physical four-dimensional limit is therefore
+\[
+\boxed{\beta(g)=\left.\mu\frac{dg}{d\mu}\right|_{g_0}=-\frac{g^3}{16\pi^2}\left(\frac{11}{3}C_A-\frac43T_Fn_f\right)+O(g^5).}
+\tag{62.23}
+\]
+For the fundamental representation of \(SU(N_c)\), equations (62.2), (62.7) give \(C_A=N_c\), \(T_F=1/2\), hence \(\beta_0=11N_c/3-2n_f/3\). It is positive precisely for integer \(n_f<11N_c/2\), so the coupling is asymptotically free at this order. At equality, this one-loop term vanishes and higher orders are needed.</p></div>
+<h2 id="running">62.5 Running and the ultraviolet limit</h2>
+<p>At one loop, retain only \(\beta(g)=-\beta_0g^3/(16\pi^2)\). For the asymptotically-free case take \(\beta_0&gt;0\), \(\mu_0&gt;0\), and a nonzero reference coupling \(g(\mu_0)>0\); the exactly free point \(g=0\) is fixed by the flow. If \(\beta_0=0\), the one-loop truncation instead gives a constant coupling and says nothing about higher-loop running. Separating variables between positive scales \(\mu_0\) and \(Q\) gives
+\[
+\frac{d g}{g^3}=-\frac{\beta_0}{16\pi^2}\,d\ln\mu,
+\quad
+\frac1{g^2(Q)}=\frac1{g^2(\mu_0)}+\frac{\beta_0}{8\pi^2}\ln\frac{Q}{\mu_0}.
+\tag{62.24}
+\]
+Writing \(\alpha_s=g^2/(4\pi)\), this is
+\[
+\alpha_s(Q)=\frac{\alpha_s(\mu_0)}{1+\frac{\beta_0\alpha_s(\mu_0)}{2\pi}\ln(Q/\mu_0)}.
+\tag{62.25}
+\]
+For \(\beta_0&gt;0\) the denominator grows at high \(Q\), so the coupling tends to zero logarithmically. Only in this case, with \(\alpha_s(\mu_0)&gt;0\), define the one-loop integration constant
+\[
+\Lambda_{n_f}=\mu_0\exp\!\left[-\frac{2\pi}{\beta_0\alpha_s(\mu_0)}\right],
+\qquad
+\alpha_s(Q)=\frac{2\pi}{\beta_0\ln(Q/\Lambda_{n_f})}.
+\tag{62.26}
+\]
+This \(\Lambda_{n_f}\) is the scale where the one-loop formula's denominator vanishes, not a trustworthy prediction of a physical singularity. Perturbation theory requires \(Q\) well above that scale, and the formula assumes a fixed active-flavor number and a specified renormalization scheme. Threshold matching changes the piecewise running when a quark mass becomes relevant; C62 does not do that matching.</p>
+
+<div class="proof"><p><strong>What the beta function does and does not say about scaling.</strong> A renormalized dimensionless observable \(G(Q,g,\mu)\) obeys the renormalization-group equation \((\mu\partial_\mu+\beta(g)\partial_g+\gamma(g))G=0\), if it multiplicatively renormalizes with anomalous dimension \(\gamma\). Along the characteristic \(dg/dt=\beta(g)\), \(t=\ln(Q/\mu_0)\), its change is a factor \(\exp[-\int_0^t\gamma(g(s))ds]\). If \(\gamma(g)=\gamma_0g^2/(16\pi^2)+O(g^4)\), the one-loop trajectory gives
+\[
+\int_0^t\gamma(g(s))ds
+=\frac{\gamma_0}{2\beta_0}\ln\!\left(1+\frac{\beta_0g^2(\mu_0)}{8\pi^2}t\right).
+\tag{62.27}
+\]
+This equality is exact within the displayed one-loop beta and anomalous-dimension truncation, for \(\beta_0&gt;0\), \(g(\mu_0)>0\), and \(t\ge0\); it is not an all-orders estimate. For several operators, \(\gamma\) is a matrix and operator mixing must be solved; deriving the detailed deep-inelastic structure functions also needs the short-distance operator-product expansion, coefficient functions, and matrix elements. The one-loop gauge beta coefficient alone does not derive the full SLAC structure functions or their fitted scaling curves.</p></div>
+
+<figure>
+<picture><source media="screen and (max-width: 600px)" srcset="../research/ch62-asymptotic-freedom-mobile.svg"><img src="../research/ch62-asymptotic-freedom.svg" alt="SU(3) beta coefficient decomposition and illustrative fixed-five-flavor running coupling. At narrow widths the two plots are stacked for readable labels." loading="lazy"></picture>
+<figcaption>Mechanism and a fixed-flavor illustration. Left: \(\beta_0=11-2n_f/3\), with the one-loop sign change at \(n_f=16.5\). Right: an illustrative solution of (62.25), using \(\alpha_s(10\,\mathrm{GeV})=0.18\) and fixed \(n_f=5\); no measurement or threshold matching is represented. At phone widths the panels stack vertically. Desktop and mobile construction, exact rational inputs, and hashes are recorded in the C62 figure manifest.</figcaption>
+</figure>
+
+<h2 id="history">62.6 What the 1973 papers established</h2>
+<p>The original Gross–Wilczek letter uses Landau gauge and a momentum-cutoff normalization, not the background-field proper-time method above. It states the renormalization conditions for the gauge propagator and three-gauge vertex, then combines their divergent factors. The longer paper writes, in its notation, the gauge-field and three-vertex factors with coefficients \((13/3-\alpha)C_A\) and \((17/6-3\alpha/2)C_A\). The gauge contribution is the combination \(\tfrac32 Z_3-Z_1\); the gauge-parameter terms cancel because
+\[
+\frac32\left(\frac{13}{3}-\alpha\right)-\left(\frac{17}{6}-\frac{3\alpha}{2}\right)=\frac{11}{3}.
+\tag{62.28}
+\]
+The PRL gives the pure-gauge coefficient \(-11C_Ag^3/(48\pi^2)\) and the fermion term \(+4T(R)n_f g^3/(48\pi^2)\), equivalent to the convention in (62.23). Their graph-integral coefficients are reported from the original pages here; the derivation in this chapter instead derives the combined coefficient via background-field determinants. The two calculations agree at one loop, but their intermediate methods and renormalization conditions should not be conflated. <a href="#src-gw-prl">[GW-PRL, pp. 1344–45]</a> <a href="#src-gw-prd">[GW-PRD-I, pp. 3637–40]</a></p>
+<p>The short-distance motivation came from the new deep-inelastic data and Bjorken scaling. The 1969 SLAC–MIT journal abstract reports approximate dependence of \(\nu W_2\) on \(\omega=2M\nu/Q^2\), under transverse virtual-photon dominance, over its stated range and within its errors. The original SLAC preprint abstract instead prints \(W_2\); in the body it defines \(W_2=F(\omega)/\nu\) and plots/discusses \(\nu W_2\). These are version-specific locators, not interchangeable quotations. The long 1973 paper connects scaling to RG and short-distance currents, but explicitly warns that then-available tests were not very precise and that alternatives existed. We therefore read asymptotic freedom as a proposed field-theoretic explanation for logarithmic departures from scaling, not as something established by the scaling plot alone. <a href="#src-bf">[BF-69 journal abstract; SLAC-PUB-650 pp. 1, 3–5]</a> <a href="#src-gw-prd">[GW-PRD-I, pp. 3634–35, 3651]</a></p>
+<p>The chronology is unusually compact in the original issue. The Gross–Wilczek letter says it was received 27 April 1973. Its note 12 says that Gross and Wilczek learned of Politzer's independent calculation after completing their own; Politzer's following letter is marked received 3 May. This is the narrow claim documented by the note; it does not establish when Politzer learned of their result or whether the authors had previously met, corresponded, or known one another's broader work. The expanded paper later reports that Symanzik told the authors privately that ’t Hooft had known the pure Yang–Mills asymptotic-freedom result but had not published it. This is Gross and Wilczek's contemporaneous report of a private communication, not direct examination here of ’t Hooft's dated calculation. <a href="#src-gw-prl">[GW-PRL, p. 1345 n. 12]</a> <a href="#src-gw-prd">[GW-PRD-I, p. 3651 n. 3]</a></p>
+
+<h2 id="problems">62.7 Problems with complete solutions</h2>
+<details><summary>Problem 1 — Derive the SU(N) completeness identity</summary><div class="solution"><p>Let \(E_{ij}\) be the matrix units. The identity matrix divided by \(\sqrt{N}\), together with \(\sqrt2T^a\), is an orthonormal basis of all complex \(N\times N\) matrices under \(\mathrm{tr}(X^\dagger Y)\). The completeness kernel for the full basis is \(\sum_A(B_A)_{ij}(B_A)^*_{kl}=\delta_{ik}\delta_{jl}\). Subtract the normalized identity contribution \(\delta_{ij}\delta_{kl}/N\). Since Hermitian generators make the conjugate matrix element equal to the transposed one, the traceless projector becomes \(2\sum_a(T^a)_{ij}(T^a)_{kl}=\delta_{il}\delta_{jk}-\delta_{ij}\delta_{kl}/N\), yielding (62.5). Setting \(X=T^b\) in \(\sum_aT^aXT^a=-X/(2N)\) then gives \(\sum_a[T^a,[T^a,T^b]]=NT^b\); by definition the adjoint Casimir is \(C_A=N\).</p></div></details>
+<details><summary>Problem 2 — Count the one-loop sign window for SU(3)</summary><div class="solution"><p>For \(N_c=3\), (62.23) gives \(\beta_0=11-2n_f/3\). The gauge term is 11; each fundamental Dirac flavor contributes \(-2/3\). The coefficient is positive if \(11-2n_f/3&gt;0\), equivalent to \(n_f&lt;33/2=16.5\). Since \(n_f\) is a nonnegative integer, the one-loop asymptotically-free cases are \(n_f=0,1,\ldots,16\). At \(n_f=17\), \(\beta_0=-1/3\) and the one-loop sign reverses. The statement is only about the first perturbative coefficient; it does not assert a physically realized SU(3) theory with 17 massless flavors is otherwise consistent or that the exact flow is known.</p></div></details>
+<details><summary>Problem 3 — Integrate the flow in g rather than α</summary><div class="solution"><p>Start from \(dg/d\ln Q=-\beta_0g^3/(16\pi^2)\). Then \(d(g^{-2})/d\ln Q=-2g^{-3}dg/d\ln Q=\beta_0/(8\pi^2)\). Integrating from \(\mu_0\) to \(Q\) yields \(g^{-2}(Q)=g^{-2}(\mu_0)+\beta_0\ln(Q/\mu_0)/(8\pi^2)\), which is (62.24). Multiplying numerator and denominator by \(g^2(\mu_0)/(4\pi)\) gives (62.25). This verifies the factor of two in the logarithm when converting from \(g^2\) to \(\alpha_s=g^2/(4\pi)\).</p></div></details>
+<details><summary>Problem 4 — Find the scale at which the one-loop expression fails</summary><div class="solution"><p>Assume \(\beta_0&gt;0\), \(\alpha_s(\mu_0)&gt;0\), and positive scales. Set the denominator in (62.25) to zero: \(1+\beta_0\alpha_s(\mu_0)\ln(Q/\mu_0)/(2\pi)=0\). Solving gives \(Q=\mu_0\exp[-2\pi/(\beta_0\alpha_s(\mu_0))]\), the definition (62.26). This scale is below \(\mu_0\). As \(Q\) approaches it from above, the one-loop coupling grows and violates the weak-coupling assumption used to derive the perturbative truncation. Therefore the divergence diagnoses failure of that approximation; it is not a proof of a physical pole or confinement.</p></div></details>
+<details><summary>Problem 5 — Solve a one-loop anomalous-dimension characteristic</summary><div class="solution"><p>Within the one-loop truncation, assume \(\beta_0&gt;0\), \(g_0=g(\mu_0)&gt;0\), \(t=\ln(Q/\mu_0)\ge0\), and the multiplicative equation \(d\ln G/dt=-\gamma(g(t))\), with \(\gamma=\gamma_0g^2/(16\pi^2)\). From (62.24), \(g^2(t)=g_0^2/[1+ag_0^2t]\), where \(a=\beta_0/(8\pi^2)\). Direct integration gives \(\int_0^t\gamma ds=\gamma_0g_0^2/(16\pi^2)\int_0^t ds/(1+ag_0^2s)=\gamma_0/(2\beta_0)\ln(1+ag_0^2t)\). Therefore \(G(t)/G(0)=[1+\beta_0g_0^2t/(8\pi^2)]^{-\gamma_0/(2\beta_0)}\). This is a logarithmic power of Q in the stated one-loop model; operator mixing, coefficient functions, and matrix elements are additional inputs for a deep-inelastic prediction.</p></div></details>
+<details><summary>Problem 6 — Check the original gauge-parameter cancellation</summary><div class="solution"><p>In GW-PRD-I, the common one-loop prefactor multiplies \(Z_3-1\) with coefficient \((13/3-\alpha)C_A\), and \(Z_1-1\) with coefficient \((17/6-3\alpha/2)C_A\). The coupling renormalization contains \(Z_g=Z_1Z_3^{-3/2}\), so its pole coefficient is the vertex coefficient minus three halves the field coefficient:
+\[
+\left(\frac{17}{6}-\frac{3\alpha}{2}\right)-\frac32\left(\frac{13}{3}-\alpha\right)
+=\frac{17}{6}-\frac{39}{6}-\frac{3\alpha}{2}+\frac{3\alpha}{2}
+=-\frac{11}{3}.
+\]
+The gauge parameter cancels. Since this is the pole coefficient in \(Z_g\), the resulting beta coefficient is \(\beta_0=+11C_A/3\). Equivalently, reversing the combination gives \(\tfrac32(13/3-\alpha)-(17/6-3\alpha/2)=11/3\). The signs differ because one is the pole in \(Z_g\), the other its negative; state the combination before interpreting its sign.</p></div></details>
+
+<h2 id="notation">62.8 Notation and limits</h2>
+<ul>
+<li>\(N_c\): number of colors; \(n_f\): fixed number of active, massless Dirac fermions in the fundamental representation; no scalar matter is included.</li>
+<li>\(T_F=1/2\): fundamental trace normalization; \(C_A=N_c\): adjoint quadratic Casimir; both are derived in (62.5)–(62.7).</li>
+<li>\(\beta(g)=\mu dg/d\mu\) at fixed bare coupling; \(d=4-2\epsilon\); minimal subtraction is used for the pole.</li>
+<li>\(Q\) is a spacelike momentum scale; \(\alpha_s=g^2/(4\pi)\). One-loop running is illustrative only in a weak-coupling regime with fixed \(n_f\).</li>
+<li>The derivation is perturbative. It establishes neither confinement nor a mass gap, nor detailed deep-inelastic structure functions, nor threshold matching.</li>
+</ul>
+
+<h2 id="sources">Sources and source limits</h2>
+<ol>
+<li id="src-gw-prl">D. J. Gross and F. Wilczek, “Ultraviolet Behavior of Non-Abelian Gauge Theories,” <em>Phys. Rev. Lett.</em> 30, 1343–1346 (1973), <a href="https://doi.org/10.1103/PhysRevLett.30.1343">doi:10.1103/PhysRevLett.30.1343</a>. The four-page scan was visually inspected; printed pp. 1343–1346 contain the Gross–Wilczek letter, with their notes 14–18 at the top of p. 1346 before the divider and the start of Politzer’s separate paper below it. The paper uses Landau-gauge cutoff normalization. See the C62 source ledger for page-level claims, scan provenance and SHA-256.</li>
+<li id="src-gw-prd">D. J. Gross and F. Wilczek, “Asymptotically Free Gauge Theories. I,” <em>Phys. Rev. D</em> 8, 3633–3652 (1973), <a href="https://doi.org/10.1103/PhysRevD.8.3633">doi:10.1103/PhysRevD.8.3633</a>. Selected pages of the full twenty-page scan were visually inspected (3633–35, 3637–41, 3651); not every page was collated. Original cutoff graph coefficients are reported as source claims and are kept distinct from the modern determinant derivation.</li>
+<li id="src-bf">M. Breidenbach et al., “Observed Behavior of Highly Inelastic Electron-Proton Scattering,” <em>Phys. Rev. Lett.</em> 23, 935 ff. (1969), <a href="https://doi.org/10.1103/PhysRevLett.23.935">doi:10.1103/PhysRevLett.23.935</a>. The APS journal abstract was inspected and supports the bounded \(\nu W_2\) statement in §62.1. The full journal article was not reconstructed here.</li>
+<li>SLAC–MIT, SLAC-PUB-650 (August 1969), “Observed Behavior of Highly Inelastic Electron-Proton Scattering,” 13-page preprint scan (front matter, printed text pp. 2–8, references and figure pages). All 13 scan pages were visually inspected from the local review copy. Its abstract prints \(W_2\); the body defines \(W_2=F(\omega)/\nu\), then discusses \(\nu W_2\) and emphasizes model dependence. See <a href="../research/ch62-source-ledger.md">C62 source ledger</a> for copy hash and page-level locators.</li>
+</ol>
+<p class="small">The source ledger records inspected originals, exact page locators, access limits and uncompleted source obligations. In particular, detailed scalar/quartic coupling flow from the 1973 PRL and the complete OPE/current-operator program of the longer paper are not derived here; they remain distinct from the gauge beta-function result proved in this chapter.</p>
+
+<p class="small"><a href="#contents">Return to contents</a></p>
+
+<!-- CHAPTER-NAV:bottom:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, end"><a rel="prev" href="ch61.html">Previous · Chapter 61: Quantum consistency of broken gauge theories</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-next" rel="next" href="ch63.html">Next · Chapter 63: Politzer&#x27;s independent calculation and the QCD scale</a><div class="chapter-nav-supplements"><a href="ch62-s01.html">Supplement · C62-S01 · Gross–Wilczek scalar and quartic flow</a><a href="ch62-s02.html">Supplement · 62S2. Matter representations and the one-loop coefficient</a></div></nav>
+<!-- CHAPTER-NAV:bottom:END -->
+</main></body>
+</html>

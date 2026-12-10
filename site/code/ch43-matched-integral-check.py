@@ -1,0 +1,15 @@
+import sympy as s
+u=s.symbols('u', positive=True)
+f=(1+u**2)/(1+u)**4
+# beta-function logarithmic moments, evaluated by substitution z=1/(1+u)
+z=s.symbols('z', positive=True)
+trans=s.simplify(f.subs(u,1/z-1)/z**2)
+print('radial weight:',trans)
+print('integral:',s.integrate(trans,(z,0,1)))
+print('log moment:',s.integrate(-trans*s.log(z),(z,0,1)))
+t=s.symbols('t',positive=True)
+print('feynman moments:',s.integrate(t*(1-t),(t,0,1)),s.integrate(t*(1-t)*s.log(t*(1-t)),(t,0,1)))
+assert s.integrate(trans,(z,0,1))==s.Rational(2,3)
+assert s.integrate(-trans*s.log(z),(z,0,1))==s.Rational(13,18)
+assert s.integrate(t*(1-t)*s.log(t*(1-t)),(t,0,1))==-s.Rational(5,18)
+print('PASS: low/high finite terms combine to -1 in squared-log convention')

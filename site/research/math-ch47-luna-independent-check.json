@@ -1,0 +1,377 @@
+{
+  "chapter_sha256": "4e1f9227d2bf72e800e9295bce488a18654fd9b432f946d3c10379c27ac4170d",
+  "symbolic_sign_sectors": [
+    {
+      "signs": [
+        -1,
+        -1
+      ],
+      "constant_remainder": "0",
+      "Pprime_remainder": "0"
+    },
+    {
+      "signs": [
+        -1,
+        1
+      ],
+      "constant_remainder": "0",
+      "Pprime_remainder": "0"
+    },
+    {
+      "signs": [
+        1,
+        -1
+      ],
+      "constant_remainder": "0",
+      "Pprime_remainder": "0"
+    },
+    {
+      "signs": [
+        1,
+        1
+      ],
+      "constant_remainder": "0",
+      "Pprime_remainder": "0"
+    }
+  ],
+  "local_operator_commutators": {
+    "[Jz,J+] - J+": "0",
+    "[Jz,J-] + J-": "0",
+    "[J+,J-] - 2Jz": "0"
+  },
+  "exact_norm_cases": [
+    {
+      "alpha": 0,
+      "beta": 0,
+      "n": 0,
+      "integral": "2",
+      "formula": "2"
+    },
+    {
+      "alpha": 1,
+      "beta": 0,
+      "n": 0,
+      "integral": "2",
+      "formula": "2"
+    },
+    {
+      "alpha": 0,
+      "beta": 3,
+      "n": 0,
+      "integral": "4",
+      "formula": "4"
+    },
+    {
+      "alpha": 1,
+      "beta": 2,
+      "n": 1,
+      "integral": "4/3",
+      "formula": "4/3"
+    },
+    {
+      "alpha": 2,
+      "beta": 4,
+      "n": 2,
+      "integral": "192/77",
+      "formula": "192/77"
+    },
+    {
+      "alpha": 3,
+      "beta": 1,
+      "n": 3,
+      "integral": "128/77",
+      "formula": "128/77"
+    }
+  ],
+  "direct_Jplus_cases": [
+    {
+      "s": 0.5,
+      "j": 0.5,
+      "m": -0.5,
+      "max_abs_magnitude_error": 5.551115123125783e-17
+    },
+    {
+      "s": 0.5,
+      "j": 1.5,
+      "m": -1.5,
+      "max_abs_magnitude_error": 1.1102230246251565e-16
+    },
+    {
+      "s": 0.5,
+      "j": 1.5,
+      "m": -0.5,
+      "max_abs_magnitude_error": 1.1102230246251565e-16
+    },
+    {
+      "s": 0.5,
+      "j": 1.5,
+      "m": 0.5,
+      "max_abs_magnitude_error": 2.220446049250313e-16
+    },
+    {
+      "s": 1,
+      "j": 2,
+      "m": -2.0,
+      "max_abs_magnitude_error": 1.1102230246251565e-16
+    },
+    {
+      "s": 1,
+      "j": 2,
+      "m": -1.0,
+      "max_abs_magnitude_error": 4.440892098500626e-16
+    },
+    {
+      "s": 1,
+      "j": 2,
+      "m": 0.0,
+      "max_abs_magnitude_error": 1.1102230246251565e-16
+    },
+    {
+      "s": 1,
+      "j": 2,
+      "m": 1.0,
+      "max_abs_magnitude_error": 2.220446049250313e-16
+    },
+    {
+      "s": -1.5,
+      "j": 2.5,
+      "m": -2.5,
+      "max_abs_magnitude_error": 7.771561172376096e-16
+    },
+    {
+      "s": -1.5,
+      "j": 2.5,
+      "m": -1.5,
+      "max_abs_magnitude_error": 4.440892098500626e-16
+    },
+    {
+      "s": -1.5,
+      "j": 2.5,
+      "m": -0.5,
+      "max_abs_magnitude_error": 2.220446049250313e-16
+    },
+    {
+      "s": -1.5,
+      "j": 2.5,
+      "m": 0.5,
+      "max_abs_magnitude_error": 3.3306690738754696e-16
+    },
+    {
+      "s": -1.5,
+      "j": 2.5,
+      "m": 1.5,
+      "max_abs_magnitude_error": 6.661338147750939e-16
+    },
+    {
+      "s": 0,
+      "j": 2,
+      "m": -2.0,
+      "max_abs_magnitude_error": 2.220446049250313e-16
+    },
+    {
+      "s": 0,
+      "j": 2,
+      "m": -1.0,
+      "max_abs_magnitude_error": 1.1102230246251565e-16
+    },
+    {
+      "s": 0,
+      "j": 2,
+      "m": 0.0,
+      "max_abs_magnitude_error": 3.3306690738754696e-16
+    },
+    {
+      "s": 0,
+      "j": 2,
+      "m": 1.0,
+      "max_abs_magnitude_error": 1.1102230246251565e-16
+    },
+    {
+      "s": -1,
+      "j": 2,
+      "m": -2.0,
+      "max_abs_magnitude_error": 1.6653345369377348e-16
+    },
+    {
+      "s": -1,
+      "j": 2,
+      "m": -1.0,
+      "max_abs_magnitude_error": 3.3306690738754696e-16
+    },
+    {
+      "s": -1,
+      "j": 2,
+      "m": 0.0,
+      "max_abs_magnitude_error": 1.1102230246251565e-16
+    },
+    {
+      "s": -1,
+      "j": 2,
+      "m": 1.0,
+      "max_abs_magnitude_error": 2.220446049250313e-16
+    }
+  ],
+  "lowest_multiplet_sum_cases": [
+    {
+      "N": 0,
+      "x": -0.8,
+      "sum_error": 0.0
+    },
+    {
+      "N": 0,
+      "x": -0.1,
+      "sum_error": 0.0
+    },
+    {
+      "N": 0,
+      "x": 0.33,
+      "sum_error": 0.0
+    },
+    {
+      "N": 0,
+      "x": 0.9,
+      "sum_error": 0.0
+    },
+    {
+      "N": 1,
+      "x": -0.8,
+      "sum_error": 0.0
+    },
+    {
+      "N": 1,
+      "x": -0.1,
+      "sum_error": 0.0
+    },
+    {
+      "N": 1,
+      "x": 0.33,
+      "sum_error": 0.0
+    },
+    {
+      "N": 1,
+      "x": 0.9,
+      "sum_error": 0.0
+    },
+    {
+      "N": 2,
+      "x": -0.8,
+      "sum_error": 0.0
+    },
+    {
+      "N": 2,
+      "x": -0.1,
+      "sum_error": 2.7755575615628914e-17
+    },
+    {
+      "N": 2,
+      "x": 0.33,
+      "sum_error": 0.0
+    },
+    {
+      "N": 2,
+      "x": 0.9,
+      "sum_error": 0.0
+    },
+    {
+      "N": 3,
+      "x": -0.8,
+      "sum_error": 0.0
+    },
+    {
+      "N": 3,
+      "x": -0.1,
+      "sum_error": 5.551115123125783e-17
+    },
+    {
+      "N": 3,
+      "x": 0.33,
+      "sum_error": 5.551115123125783e-17
+    },
+    {
+      "N": 3,
+      "x": 0.9,
+      "sum_error": 0.0
+    },
+    {
+      "N": 4,
+      "x": -0.8,
+      "sum_error": 5.551115123125783e-17
+    },
+    {
+      "N": 4,
+      "x": -0.1,
+      "sum_error": 5.551115123125783e-17
+    },
+    {
+      "N": 4,
+      "x": 0.33,
+      "sum_error": 0.0
+    },
+    {
+      "N": 4,
+      "x": 0.9,
+      "sum_error": 5.551115123125783e-17
+    },
+    {
+      "N": 5,
+      "x": -0.8,
+      "sum_error": 5.551115123125783e-17
+    },
+    {
+      "N": 5,
+      "x": -0.1,
+      "sum_error": 1.1102230246251565e-16
+    },
+    {
+      "N": 5,
+      "x": 0.33,
+      "sum_error": 5.551115123125783e-17
+    },
+    {
+      "N": 5,
+      "x": 0.9,
+      "sum_error": 1.6653345369377348e-16
+    },
+    {
+      "N": 6,
+      "x": -0.8,
+      "sum_error": 0.0
+    },
+    {
+      "N": 6,
+      "x": -0.1,
+      "sum_error": 2.220446049250313e-16
+    },
+    {
+      "N": 6,
+      "x": 0.33,
+      "sum_error": 0.0
+    },
+    {
+      "N": 6,
+      "x": 0.9,
+      "sum_error": 2.220446049250313e-16
+    },
+    {
+      "N": 7,
+      "x": -0.8,
+      "sum_error": 0.0
+    },
+    {
+      "N": 7,
+      "x": -0.1,
+      "sum_error": 2.220446049250313e-16
+    },
+    {
+      "N": 7,
+      "x": 0.33,
+      "sum_error": 0.0
+    },
+    {
+      "N": 7,
+      "x": 0.9,
+      "sum_error": 2.220446049250313e-16
+    }
+  ],
+  "scope": "Independent algebra/numerical checks; they supplement the written proofs and do not verify inaccessible original page images."
+}

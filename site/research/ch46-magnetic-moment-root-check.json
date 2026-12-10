@@ -1,0 +1,12 @@
+{
+  "on_shell_numerator_bilinears": 48,
+  "Gordon_bilinears": 16,
+  "exact_matrix_result": "PASS",
+  "regulated_integral_values": {
+    "0": "1.0",
+    "0.001": "0.996885044242362658070004667842048201953",
+    "1": "0.2091995761561452337293855050947704881894",
+    "1000": "0.0000006666432021658305876179904664147128984106"
+  },
+  "scope": "matrix and numerical regression; regulator limits proved by domination in the note"
+}

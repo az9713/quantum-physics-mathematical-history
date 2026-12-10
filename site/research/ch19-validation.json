@@ -1,0 +1,111 @@
+{
+  "author_only": true,
+  "independent_review": "pending",
+  "sha256": "01f295eecd1a1020b786df7a1a715463866972a5390cb8f930537dbf149f263b",
+  "math_segments": 383,
+  "ids": 52,
+  "equations": 27,
+  "local_links": 70,
+  "viewports": [
+    {
+      "width": 1440,
+      "math": 383,
+      "mathErrors": 0,
+      "pageOverflow": false,
+      "imagesLoaded": true,
+      "scrollableMath": 1
+    },
+    {
+      "width": 390,
+      "math": 383,
+      "mathErrors": 0,
+      "pageOverflow": false,
+      "imagesLoaded": true,
+      "scrollableMath": 28
+    }
+  ],
+  "svg_geometry": [
+    {
+      "viewBox": [
+        0,
+        0,
+        760,
+        380
+      ],
+      "content": [
+        40.65711975097656,
+        13.277777671813965,
+        693.6903686523438,
+        357.888916015625
+      ],
+      "clipped": false,
+      "file": "ch19-rotation.svg"
+    },
+    {
+      "viewBox": [
+        0,
+        0,
+        760,
+        620
+      ],
+      "content": [
+        47.1428108215332,
+        13.359999656677246,
+        667.032470703125,
+        591.7400512695312
+      ],
+      "clipped": false,
+      "file": "ch19-zeeman.svg"
+    }
+  ],
+  "svg_data_checks": [
+    {
+      "curve_frequency": 0.5,
+      "vertices": 801,
+      "max_inverse_mapped_error": 3.971806661340338e-09
+    },
+    {
+      "curve_frequency": 1,
+      "vertices": 801,
+      "max_inverse_mapped_error": 3.956722283149361e-09
+    },
+    {
+      "zeeman_sticks": 10,
+      "maximum_svg_coordinate_residual_px": 0
+    }
+  ],
+  "browser_version": "159.0.8154.58",
+  "print": {
+    "solutions": 7,
+    "all_open_at_print": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "initial_states": [
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "restored_states": [
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "pdf": "research/ch19-print-check.pdf"
+  },
+  "page_errors": [],
+  "failed_requests": []
+}

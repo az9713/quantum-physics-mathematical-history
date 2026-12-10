@@ -1,0 +1,23 @@
+{
+  "description": "tree-level electron-rest-frame unpolarized scattering; x dimensionless; angular units alpha^2/mu^2",
+  "quadrature": "scipy.integrate.quad epsabs=epsrel=1e-12",
+  "python": "3.13.5",
+  "numpy": "2.2.6",
+  "scipy": "1.16.0",
+  "matplotlib": "3.9.3",
+  "ratios": {
+    "0": 1.0000000000000002,
+    "0.001": 0.9980051867326082,
+    "0.1": 0.8413381496314298,
+    "1": 0.43072784191504326,
+    "10": 0.12275976429660741,
+    "100": 0.02151062164869373
+  },
+  "forward_angles": {
+    "0": 1.0,
+    "0.1": 1.0,
+    "1": 1.0,
+    "10": 1.0
+  },
+  "svg_sha256": "87d7a4da94f62f5063ec9776129d3d94978c53e9c514bf85dd36bb9fc347952e"
+}

@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1-S02. Planck, 1923–1927: fluctuations, statistics and light quanta</title>
+<link rel="stylesheet" href="../book.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],tags:'ams'},svg:{fontCache:'global'}};</script>
+<script defer src="../vendor/mathjax-3.2.2-tex-mml-svg.js"></script>
+<style>body[data-chapter="1"]{--chapter-number:"S02"}code{overflow-wrap:anywhere;word-break:break-word}
+@media print{:root{color-scheme:light}html,body{background:white!important;color:#111!important}.footer{display:none}.toc{margin:12px 0;padding:10px 14px}.toc li{margin:1px 0}.references{font-size:9pt;line-height:1.35}.references li{margin-bottom:5px}}</style>
+<!-- CHAPTER-NAV:head:BEGIN -->
+<link rel="stylesheet" href="../chapter-navigation.css">
+<!-- CHAPTER-NAV:head:END -->
+</head>
+<body data-chapter="1"><main>
+<!-- CHAPTER-NAV:top:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, beginning"><a rel="prev" href="ch01-s01.html">Previous · 1-S01. Planck after 1900: emission, phase space and statistical dynamics</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-index" href="ch01.html">Parent: chapter 1</a><a class="chapter-nav-next" rel="next" href="ch02.html">Next · Chapter 2: Einstein: what radiation’s entropy reveals</a></nav>
+<!-- CHAPTER-NAV:top:END -->
+
+<div class="eyebrow">Part I · Radiation, atoms and the first quanta · Chapter 1 supplement</div>
+<h1>Planck, 1923–1927: fluctuations, statistics and light quanta</h1>
+<p class="lead">Between the first quantum hypothesis and mature quantum theory, Planck returned to energy fluctuations, state counting, and the physical meaning of light quanta. This supplement joins distinct results while keeping their assumptions visible: classical interference is not photon counting; a chosen gas spectrum is not fixed by phase-volume counting; a modern Markov theorem is not a reconstruction of Planck’s unread 1926 essay; and the 1927 communication does not print the quantitative fluctuation derivation often associated with it.</p>
+<nav><a href="../index.html">Book home</a><a href="ch01.html">Chapter 1 · 1900–1901</a><a href="ch01-s01.html">S01 · 1911–1919</a><a href="#contents">Contents</a><a href="#sources">Sources and versions</a></nav>
+<p class="small" id="review-status">Author draft for independent review. Bounded independent mathematical checks exist for the 1923 fluctuation algebra, 1925 gas asymptotics and entropy counting, the conditional finite-state Markov theorem, and the core 1927 canonical fluctuation identity. This is not whole-corpus source acceptance. Original-page inspection was selective for the 1923 pair and 1925 gas paper; the 1925 Academy entropy article and German 1927 communication were read at the scopes specified below. The separate 1926 second-law paper is unread. Limits are stated explicitly.</p>
+<div class="toc" id="contents"><strong>Contents</strong><ol>
+<li><a href="#method">Claim types and conventions</a></li><li><a href="#waves">1923 I: classical superposition</a></li><li><a href="#oscillators">1923 II: quantum-statistical fluctuations</a></li><li><a href="#gas">1925: monatomic-gas quantization</a></li><li><a href="#entropy">1925: stationary-state entropy</a></li><li><a href="#markov">1926: conditional Markov comparison</a></li><li><a href="#lightquanta">1927: light quanta and fluctuations</a></li><li><a href="#problems">Problems with complete solutions</a></li><li><a href="#limits">Open boundaries</a></li><li><a href="#sources">Sources and versions</a></li></ol></div>
+
+<h2 id="method">S02.1 · Claim types and conventions</h2>
+<p>Here \(\nu\) is ordinary frequency, \(h\nu\) is energy, \(k\) is Boltzmann’s constant, and \(T\) is absolute temperature. \(E\) denotes subsystem energy and \(\bar E\) its mean. A formula below is either an exact identity within an explicit model or a stated limit or approximation; these categories are not interchangeable.</p>
+<div class="notice"><strong>Historical boundary.</strong> The 1923 Academy volume contains two adjacent but distinct Planck papers: one treats classical superposed waves; the other treats oscillator occupations using quantum statistics. The 1925 Academy gas and entropy papers are separate publications. Planck’s 1926 journal entropy paper and the 1926 second-law article are also distinct. The Markov theorem below is a modern comparator only. In 1927 Planck invokes entropy and probability but does not print the quantitative equations derived here.</div>
+
+<h2 id="waves">S02.2 · 1923 I: classical superposition of periodic waves</h2>
+<p>In <em>Die Energieschwankungen bei der Superposition periodischer Schwingungen</em> (printed pp.350–354), Planck studies \(p\) equal-energy, nearly equal-period sinusoidal waves. To define a modern ensemble precisely, assume independent uniform phases \(\phi_j\). This is a sufficient averaging model; small frequency differences alone do not imply independent uniform phases. A long-time phase average instead needs an appropriate rational-independence condition on frequency offsets.</p>
+<p>Let the complex resultant amplitude be \(A=\sqrt{\varepsilon}\sum_{j=1}^{p}e^{i\phi_j}\) and its instantaneous energy \(E=|A|^2\). For two waves only the relative phase matters:</p>
+\[
+E=2\varepsilon+2\varepsilon\cos\phi=4\varepsilon\cos^2(\phi/2),\quad 0\leq\phi\leq\pi.
+\tag{S02.1}
+\]
+<p>The map is monotone and \(|dE/d\phi|=\sqrt{E(4\varepsilon-E)}\). The change-of-variables formula gives</p>
+\[
+W_2(E)=\frac{1}{\pi\sqrt{E(4\varepsilon-E)}},\quad 0\lt E\lt 4\varepsilon,\qquad W_2(E)=0\text{ otherwise}.
+\tag{S02.2}
+\]
+<p>Normalization follows by \(E=4\varepsilon\sin^2\theta\), which gives \(\int_0^{4\varepsilon}dE/\sqrt{E(4\varepsilon-E)}=\pi\). The endpoint divergences are integrable and favor energies near constructive or destructive interference. For one wave the law is the point mass \(\delta(E-\varepsilon)\).</p>
+<p>Adding a further equal-energy wave to a resultant of energy \(E'>0\) gives \(E=E'+\varepsilon+2\sqrt{\varepsilon E'}\cos\phi\). Define \(E_\pm=(\sqrt{E'}\pm\sqrt{\varepsilon})^2\). Since \(|dE/d\phi|=\sqrt{(E_+-E)(E-E_-)}\), the conditional density is</p>
+\[
+K(E\mid E')=\frac{1}{\pi\sqrt{(E_+-E)(E-E_-)}},\quad E_-\lt E\lt E_+.
+\tag{S02.3}
+\]
+<p>It integrates to one by \(E=E_-+(E_+-E_-)\sin^2\theta\). Thus the finite-\(p\) law satisfies \(W_{p+1}(E)=\int W_p(E')K(E\mid E')\,dE'\), over \(0\leq E'\leq p^2\varepsilon\) and the support condition \(E_-\lt E\lt E_+\). At \(E'=0\), the correct conditional law is \(\delta(E-\varepsilon)\), not an ordinary density. Planck’s p.354 reduction leads to elliptic integrals already for three waves.</p>
+<p>Under independent uniform phases,
+\[
+E=p\varepsilon+2\varepsilon\sum_{j\lt k}\cos(\phi_j-\phi_k).
+\]
+Each cosine has mean zero and square mean \(1/2\). Distinct pair terms have zero covariance: for pairs sharing one phase, integrate over either unshared phase; for disjoint pairs, independence and zero means suffice. Therefore</p>
+\[
+\mathbb E[E]=p\varepsilon,\qquad
+\operatorname{Var}(E)=4\varepsilon^2\binom{p}{2}\frac12=p(p-1)\varepsilon^2.
+\tag{S02.4}
+\]
+<p>The real and imaginary components of \(A\) are sums of independent centered bounded variables, each with variance \(p\varepsilon/2\). The two-dimensional central limit theorem gives an isotropic Gaussian limit for \(A/\sqrt{p\varepsilon/2}\). The squared radius of two independent standard normals is \(\chi^2_2\), whose density is exponential with mean \(2\). By continuous mapping,</p>
+\[
+\frac{E}{p\varepsilon}\Rightarrow \operatorname{Exp}(1),\qquad p\to\infty.
+\tag{S02.5}
+\]
+<p>This is weak convergence of scaled energies. It does not prove pointwise convergence of finite-\(p\) densities; that stronger statement needs a local limit theorem. This classical interference calculation is not photon counting.</p>
+
+<h2 id="oscillators">S02.3 · 1923 II: quantum-statistical fluctuations</h2>
+<p>The adjacent paper <em>Bemerkung zur Quantenstatistik der Energieschwankungen</em> (pp.355–358) instead uses oscillator energies \(r\varepsilon\), \(r=0,1,\ldots\), with \(\varepsilon=h\nu\). For the canonical geometric law let \(x=\bar E_1/\varepsilon>0\), \(q=x/(1+x)=e^{-\beta\varepsilon}\), \(\beta=1/(kT)\). Then</p>
+\[
+\Pr(r)=(1-q)q^r=\frac{1}{1+x}\left(\frac{x}{1+x}\right)^r.
+\tag{S02.6}
+\]
+<p>The geometric series normalizes the law. Its generating function \((1-q)/(1-qz)\) gives mean \(x\) and variance \(x(1+x)\). For \(N\) independent oscillators, the total occupation \(P=\sum_i r_i\) has generating function \([(1-q)/(1-qz)]^N\). Expanding by the binomial series yields</p>
+\[
+\Pr(P)=\binom{P+N-1}{N-1}(1-q)^Nq^P.
+\tag{S02.7}
+\]
+<p>The coefficient counts weak compositions of \(P\) among the oscillator sites. Differentiating \(N[\log(1-q)-\log(1-qe^t)]\) at \(t=0\) gives \(\mathbb E[P]=Nx\), \(\operatorname{Var}(P)=Nx(1+x)\). Since \(E=\varepsilon P\),</p>
+\[
+\bar E=N\varepsilon x,\qquad \operatorname{Var}(E)=\varepsilon^2Nx(1+x)=\varepsilon\bar E+\frac{\bar E^2}{N}.
+\tag{S02.8}
+\]
+<p>This is the finite-\(N\) fluctuation result visible on original p.357. At \(N=1\) the law is geometric; as \(N\to\infty\) at fixed \(x\), the iid central limit theorem gives a Gaussian for centered, standardized total energy. At finite \(N\), energy remains on the lattice \(\varepsilon\mathbb N_0\); the Gaussian is a coarse-grained limit. Planck attributes the one-degree result to von Laue and the macroscopic limit to Einstein. Primary-source comparison is needed before making a priority or exact-equivalence claim.</p>
+<div class="notice"><strong>Different models.</strong> The classical-wave paper gives leading variance \(p(p-1)\varepsilon^2\) for \(p\) fixed-amplitude waves. The oscillator-count paper gives \(\varepsilon\bar E+\bar E^2/N\). Similarity in a limit does not identify their random variables or physical hypotheses.</div>
+
+<h2 id="gas">S02.4 · 1925: quantization of a monatomic gas</h2>
+<p>In <em>Zur Frage der Quantelung einatomiger Gase</em>, Planck first counts phase volume and then adds a discrete-energy prescription. For one molecule of mass \(m\) in volume \(V\), the classical phase volume below kinetic energy \(u\) is</p>
+\[
+\Gamma_1(u)=V\int_{|p|^2/(2m)\leq u}d^3p=\frac{4\pi V}{3}(2mu)^{3/2}.
+\]
+<p>For \(N\) molecules the labeled phase volume is \(\Gamma_1(u)^N\). Planck divides by \(N!\) and a cell \(h^{3N}\), giving \(z_N=\Gamma_1(u)^N/(h^{3N}N!)\), a semiclassical phase-volume count approximation rather than an exact integer number of states. His prescription identifies \(z_N=n^N\) for an effective count \(n\); the thermodynamic Stirling approximation \((N!)^{1/N}\simeq N/e\) then gives</p>
+\[
+n\simeq\frac{eV}{Nh^3}\frac{4\pi}{3}(2mu)^{3/2},\qquad
+u_n^{\rm boundary}=\frac{h^2}{2m}\left(\frac{3N}{4\pi eV}\right)^{2/3}n^{2/3}.
+\tag{S02.9}
+\]
+<p>The \(N!\) and Stirling step determine the coefficient. This is Planck’s model prescription, not an identity with \(N\) independent labeled one-particle states.</p>
+<p>Phase-volume boundaries do not decide where a level lies inside each interval. Planck further assumes</p>
+\[
+u_n=C(n-\alpha)^{2/3},\quad n=1,2,\ldots,\quad
+C=\frac{h^2}{2m}\left(\frac{3N}{4\pi eV}\right)^{2/3},\quad 0\leq\alpha\leq1.
+\tag{S02.10}
+\]
+<p>Neither the offset \(\alpha\) nor unit statistical weights follows from phase-volume counting. The \(\alpha=1\) model has zero ground energy; for \(\alpha\lt1\) the ground energy is positive. With independent molecules and unit weights, \(Z_N=Z_1^N\), \(Z_1=\sum_{n\geq1}e^{-\sigma(n-\alpha)^{2/3}}\), \(\sigma=\beta C\). Since each level scales as \(V^{-2/3}\), \(\partial_Vu_n=-2u_n/(3V)\). Differentiating \(F=-NkT\log Z_1\) gives the exact model identity \(pV=2U/3\).</p>
+<h3>High-temperature correction under unit weights</h3>
+<p>For fixed \(0\leq\alpha\lt1\), Mellin inversion represents \(Z_1\) by \((2\pi i)^{-1}\int\Gamma(s)\sigma^{-s}\zeta(2s/3,1-\alpha)\,ds\), initially on \(\operatorname{Re}s>3/2\), where the Hurwitz series converges absolutely. Shifting the contour past \(s=3/2,0,-1,-2\) gives, with \(A=3\sqrt\pi/4\),</p>
+\[
+Z_1=A\sigma^{-3/2}+\alpha-\frac12-\sigma\zeta(-2/3,1-\alpha)
++\frac{\sigma^2}{2}\zeta(-4/3,1-\alpha)+R(\sigma).
+\]
+<p>For any fixed \(0\lt\delta\lt1\), shift to \(\operatorname{Re}s=-2-\delta\); standard vertical growth of the Hurwitz zeta and exponential decay of \(\Gamma\) bound the remaining contour by \(R=O(\sigma^{2+\delta})\). Differentiating the integral once gives \(R'=O(\sigma^{1+\delta})\). This derivative control is necessary before differentiating \(\log Z_1\). At \(\alpha=1\), first split off the zero-energy state and apply the same argument to \(\sum_{m\geq1}e^{-\sigma m^{2/3}}\). The resulting energy is</p>
+\[
+\frac UN=\frac32 kT\left[1-\frac{\alpha-1/2}{A}\sigma^{3/2}+O(\sigma^{5/2})\right].
+\tag{S02.11}
+\]
+<p>The classical monatomic result is recovered as \(\sigma\to0\). The first finite-cell correction depends on \(\alpha\) and vanishes at \(\alpha=1/2\); phase-volume counting alone does not select that value.</p>
+<h3>Low-temperature gap law and weight sensitivity</h3>
+<p>Let \(x_n=(n-\alpha)^{2/3}\) and \(\delta_n=x_n-x_1\). The gaps satisfy \(0=\delta_1\lt\delta_2\lt\cdots\), and \(\delta_n\sim n^{2/3}\). For \(\sigma\geq1\), the tail above level 2 factors as</p>
+\[
+\sum_{n\geq3}e^{-\sigma\delta_n}
+=e^{-(\sigma-1)\delta_3}\sum_{n\geq3}e^{-\delta_n}e^{-(\sigma-1)(\delta_n-\delta_3)}
+\leq e^{-(\sigma-1)\delta_3}\sum_{n\geq3}e^{-\delta_n}.
+\]
+<p>The final series converges, so the tail is \(O(e^{-\sigma\delta_3})\). Expanding the energy-weighted sum divided by \(Z_1\) gives</p>
+\[
+\frac UN=Cx_1+C\delta_2e^{-\sigma\delta_2}
++O\!\left(Ce^{-\sigma\min(2\delta_2,\delta_3)}\right),
+\quad
+\frac{C_V}{Nk}=\sigma^2\delta_2^2e^{-\sigma\delta_2}
++O\!\left(\sigma^2e^{-\sigma\min(2\delta_2,\delta_3)}\right).
+\]
+<p>Thus heat capacity vanishes exponentially and mean energy tends to the assumed ground level. If nonnegative weights \(g_n\) are used, the first occupied excited state sets the leading activation gap. For \(g_n\sim c n^\gamma\), \(c>0,\gamma>-1\), a scaled Riemann sum gives \(Z_g\sim c\frac32\Gamma(3(\gamma+1)/2)\sigma^{-3(\gamma+1)/2}\). The coefficient follows by setting \(x=\sigma^{3/2}n\) and integrating \(x^\gamma e^{-x^{2/3}}\). This generic model shows that weights can change even the leading thermodynamic power; it does not reconstruct Planck’s specific §6 proposal.</p>
+
+<h2 id="entropy">S02.5 · 1925: entropy from stationary-state counts</h2>
+<p>In the separate Academy paper <em>Über die statistische Entropiedefinition</em> (pp.442–451), Planck proposes a logarithm of a state count. The lower text of p.442 is partly obscured, and p.451 says that a later paper will clarify \(P\) in the defining formulas. We therefore use \(g(E)\) for an exact fixed-energy shell multiplicity and call \(S_{\rm shell}=k\log g(E)\) shell-count entropy; identifying it with Planck’s \(P\) remains source-qualified.</p>
+<p>For \(N\) equally spaced oscillator sites with energies \(n_i h\nu\), total energy \(Rh\nu\) requires \(\sum_i n_i=R\). Stars and bars gives the exact shell count</p>
+\[
+P_N(R)=\binom{N+R-1}{R}=\frac{(N+R-1)!}{R!(N-1)!}.
+\tag{S02.12}
+\]
+<p>At fixed \(r=R/N\), Stirling’s formula as \(N,R\to\infty\) gives</p>
+\[
+\frac{S_{\rm shell}}{Nk}=(1+r)\log(1+r)-r\log r
++O\!\left(\frac{\log N}{N}\right).
+\tag{S02.13}
+\]
+<p>Differentiating this leading thermodynamic entropy, not the finite integer count, yields</p>
+\[
+\frac1T=\frac{k}{h\nu}\log\frac{1+r}{r},\qquad
+r=\frac{1}{e^{h\nu/(kT)}-1}.
+\tag{S02.14}
+\]
+<p>More generally, let \(g_j\) be the degeneracy of one-element energy \(\epsilon_j\), and \(N_j\) its population. The grouped multiplicity is \(\Omega=N!\prod_jg_j^{N_j}/\prod_jN_j!\), with \(\sum_jN_j=N\) and \(\sum_jN_j\epsilon_j=E\). For finitely many classes, set \(w_j=N_j/N\). Stirling gives entropy density \(-k\sum_jw_j\log(w_j/g_j)\), whose constrained maximum is</p>
+\[
+w_j=\frac{g_je^{-\beta\epsilon_j}}{Z_1},\qquad
+Z_1=\sum_jg_je^{-\beta\epsilon_j}\lt\infty,\quad \beta=(kT)^{-1}.
+\tag{S02.15}
+\]
+<p>For a countable spectrum, termwise Stirling needs control of occupied-class and entropy tails. Under finite \(Z_1\), feasible mean energy, and finite relative entropy, define \(D(w\Vert\pi_\beta)=\sum_jw_j\log(w_j/\pi_{\beta,j})\). Substituting \(\log\pi_{\beta,j}=\log g_j-\beta\epsilon_j-\log Z_1\) gives the modern exact identity</p>
+\[
+-\sum_jw_j\log\frac{w_j}{g_j}
+=\log Z_1+\beta\sum_jw_j\epsilon_j-D(w\Vert\pi_\beta),
+\qquad \pi_{\beta,j}=\frac{g_je^{-\beta\epsilon_j}}{Z_1}.
+\]
+<p>Nonnegativity of relative entropy proves canonical maximality when \(\beta\) meets the feasible energy constraint. Equating this canonical result with an exact microcanonical count is a separate concentration or ensemble-equivalence step.</p>
+<p>For a composite element with \(f\) independent equal-frequency oscillator degrees, the number of nonnegative \(f\)-tuples summing to \(n\) is \(\binom{f+n-1}{n}\). Multiplying \(f\) geometric series gives \(Z_f=(1-e^{-x})^{-f}\), \(x=h\nu/(kT)\). Its exact canonical distribution is negative-binomial, and</p>
+\[
+\bar E=\frac{fh\nu}{e^x-1},\qquad
+\operatorname{Var}(E)=\frac{f(h\nu)^2e^x}{(e^x-1)^2},\qquad
+\frac{\operatorname{Var}(E)}{\bar E^2}=\frac{e^x}{f}.
+\tag{S02.16}
+\]
+<p>For \(f>1\), the adjacent probability ratio is \(e^{-x}(f+n)/(n+1)\). Its exact integer mode is \(\lfloor a\rfloor\), where \(a=(f-1)/(e^x-1)\), with a tie at \(a-1,a\) when \(a\) is a positive integer. Planck instead solves the ratio equality for a real root and recommends a nearest integer. The rules can differ: with \(f=2\) and \(e^{-x}=6/11\), the root is \(0.2\), whose nearest integer is 0, but the adjacent ratios are \(12/11\) and \(9/11\); the exact unique mode is 1.</p>
+
+<h2 id="markov">S02.6 · 1926: conditional Markov comparison, not Planck’s paper</h2>
+<div class="notice"><strong>Source boundary.</strong> Planck’s separate <em>Über die Begründung des zweiten Hauptsatzes der Thermodynamik</em> (1926, pp.453–463) remains unread. The public Google Books volume endpoint returned an automated-traffic CAPTCHA; the access failure is recorded and that route was not retried. Nothing below is attributed to the article.</div>
+<p>Here is a modern finite-state theorem specifying what an assumed stochastic coarse-graining proves. Let \(K\) be a row-stochastic matrix on a finite state space and let \(\pi_i>0\) satisfy \(\pi K=\pi\). For a probability vector \(p\), define \(D(p\Vert\pi)=\sum_{i:p_i>0}p_i\log(p_i/\pi_i)\). Then</p>
+\[
+D(pK\Vert\pi)\leq D(p\Vert\pi).
+\tag{S02.17}
+\]
+<div class="proof"><strong>Proof.</strong> For each output \(j\), apply log-sum to \(a_i=p_iK_{ij}\) and \(b_i=\pi_iK_{ij}\), omitting zero terms:
+\[
+\sum_i p_iK_{ij}\log\frac{p_iK_{ij}}{\pi_iK_{ij}}
+\geq(pK)_j\log\frac{(pK)_j}{(\pi K)_j}.
+\]
+Summing the right side gives \(D(pK\Vert\pi)\). On the left, cancel \(K_{ij}\) inside each logarithm and sum over \(j\); row stochasticity gives \(D(p\Vert\pi)\). Stationarity identifies \((\pi K)_j=\pi_j\). Equality is exactly the log-sum condition: for every output \(j\) with \((pK)_j>0\), the ratio \(p_i/\pi_i\) must be constant over all \(i\) with \(K_{ij}>0\), including predecessors with \(p_i=0\). Thus the inequality holds. <span class="qed">∎</span></div>
+<p>If \(\pi_i=e^{-\beta E_i}/Z\), substitution gives \(kTD(p\Vert\pi)=F[p]-F_{\rm eq}\), with \(F[p]=\langle E\rangle_p-TS[p]\), \(S[p]=-k\sum_ip_i\log p_i\), and \(F_{\rm eq}=-kT\log Z\). The Markov step therefore decreases free energy. It implies entropy increase only when it also conserves the relevant mean energy; stationarity alone does not imply that conservation. For a finite irreducible, aperiodic chain \(pK^m\to\pi\), so relative entropy and excess free energy tend to zero, while absolute free energy tends to \(F_{\rm eq}\). Without mixing assumptions, convergence need not hold. This comparator does not show that reversible mechanics generates the assumed Markov map.</p>
+
+<h2 id="lightquanta">S02.7 · 1927: light quanta and the fluctuation formula</h2>
+<p>Planck’s <em>Die physikalische Realität der Lichtquanten</em> (pp.529–531) invokes radiation entropy and Boltzmann’s relation to argue that a fluctuation contribution beyond the classical wave term supports the physical reality of light quanta in vacuum. The three-page note gives no explicit fluctuation formula or calculation. It says an independent gas of light quanta would omit the classical high-temperature term and leaves their required statistical dependence unexplained. The reconstruction below states the extra assumptions.</p>
+<p>For a canonical subsystem with \(Z(\beta)=\sum_a e^{-\beta E_a}\), \(\beta=(kT)^{-1}\), set \(p_a=e^{-\beta E_a}/Z\). Then \(\partial_\beta\log Z=-\sum_a p_aE_a=-\bar E\), while \(\partial_\beta p_a=p_a(\bar E-E_a)\). Consequently \(\partial_\beta\bar E=\sum_a E_a\partial_\beta p_a=\bar E^2-\langle E^2\rangle=-\operatorname{Var}(E)\). Since \(d\beta/dT=-1/(kT^2)\), the exact identity is</p>
+\[
+\bar E=-\partial_\beta\log Z,\qquad
+\operatorname{Var}(E)=\partial_\beta^2\log Z
+=-\partial_\beta\bar E
+=kT^2\left(\frac{\partial\bar E}{\partial T}\right)_{V,\nu}.
+\tag{S02.18}
+\]
+<p>In the continuum-mode model, a finite band \(B\) has \(\bar E=V\int_B\rho_{\nu'}(T)\,d\nu'\). Differentiating under the integral gives \(\operatorname{Var}(E)=VkT^2\int_B\partial_T\rho_{\nu'}\,d\nu'\). Smoothness of the spectral density and its temperature derivative yields \(VkT^2\partial_T\rho_\nu\,d\nu+o(d\nu)\). The thermodynamic/continuum mode limit comes before this narrow-band approximation; a finite cavity has discrete modes.</p>
+<p>Insert Planck’s spectrum \(\rho_\nu=8\pi h\nu^3/[c^3(e^x-1)]\), where \(x=h\nu/(kT)\). Since \(\partial_T(e^x-1)^{-1}=xe^x/[T(e^x-1)^2]\),</p>
+\[
+\operatorname{Var}(E)=Vd\nu\,\frac{8\pi h^2\nu^4}{c^3}
+\frac{e^x}{(e^x-1)^2}+o(d\nu).
+\tag{S02.19}
+\]
+<p>With \(A=8\pi h\nu^3/c^3\) and \(\rho_\nu=A/(e^x-1)\),</p>
+\[
+h\nu\rho_\nu+\frac{c^3}{8\pi\nu^2}\rho_\nu^2
+=h\nu A\left(\frac1{e^x-1}+\frac1{(e^x-1)^2}\right)
+=h\nu A\frac{e^x}{(e^x-1)^2}.
+\]
+<p>Combining the identity and this algebra gives</p>
+\[
+\operatorname{Var}(E)=Vd\nu\left[h\nu\rho_\nu+
+\frac{c^3}{8\pi\nu^2}\rho_\nu^2\right]+o(d\nu).
+\tag{S02.20}
+\]
+<p>The first term is linear and the second quadratic in spectral density. Their ratio is \(1/(e^x-1)\): the linear term dominates for \(x\gg1\), the quadratic for \(x\ll1\). Separating terms does not prove two independent physical mechanisms.</p>
+<p>An independent modern check takes \(M\) exactly equal-frequency independent oscillator modes, \(q=e^{-x}\). The total occupation is negative-binomial with generating function \([(1-q)/(1-qz)]^M\). Differentiating gives mean occupation \(Mq/(1-q)\) and variance \(Mq/(1-q)^2=\bar N+\bar N^2/M\), hence</p>
+\[
+\operatorname{Var}(E)=h\nu\bar E+\frac{\bar E^2}{M}.
+\tag{S02.21}
+\]
+<p>This is an exact degenerate-mode surrogate. For a physical narrow band, substituting \(M\simeq V(8\pi\nu^2/c^3)d\nu\) and \(\bar E\simeq V\rho_\nu d\nu\) is a leading continuum approximation; an unequal-frequency band is an exact sum over its individual mode energies. A Poisson model gives only the linear term. Neither model is Planck’s printed derivation.</p>
+<p>A separate entropy-curvature argument is only local. If a reservoir weight is proportional to \(\exp[(S(E)-E/T)/k]\), a stable maximum \(E_0\) satisfies \(S'(E_0)=1/T\). Taylor expansion gives
+\[
+\log P(E_0+\Delta E)=\mathrm{constant}
++\frac{S''(E_0)}{2k}(\Delta E)^2+O((\Delta E)^3),
+\]
+so the saddle estimate is \(\operatorname{Var}(E)\simeq-k/S''(E_0)=kT^2C_V\). It needs stability and control of higher derivatives. An exact variance does not determine the local distribution shape.</p>
+
+<h2 id="problems">S02.8 · Problems with complete solutions</h2>
+<div class="problem"><details class="solution"><summary>Problem 1 — two-wave distribution and moments</summary><p>Starting from a uniform relative phase, derive the density, mean, and variance for two equal-energy waves.</p><p><strong>Solution.</strong> The phase-energy relation (S02.1) is monotone on \([0,\pi]\), and its Jacobian is \(\sqrt{E(4\varepsilon-E)}\). Change of variables gives (S02.2). The substitution \(E=4\varepsilon\sin^2\theta\) gives normalization one. Direct phase averages yield \(\mathbb E[E]=2\varepsilon\) and \(\operatorname{Var}(E)=4\varepsilon^2\mathbb E[\cos^2\phi]=2\varepsilon^2\), agreeing with (S02.4).</p></details></div>
+<div class="problem"><details class="solution"><summary>Problem 2 — oscillator mean and variance</summary><p>For \(f\) independent equal-frequency oscillator degrees, derive the partition function, mean, and variance.</p><p><strong>Solution.</strong> A single oscillator has \(Z_1=\sum_{n\geq0}e^{-nx}=(1-e^{-x})^{-1}\). Independence gives \(Z_f=(1-e^{-x})^{-f}\). Then \(\bar E=-\partial_\beta\log Z_f=fh\nu/(e^x-1)\). A further derivative gives \(\operatorname{Var}(E)=\partial_\beta^2\log Z_f=f(h\nu)^2e^x/(e^x-1)^2\). Dividing by \(\bar E^2\) gives \(e^x/f\).</p></details></div>
+<div class="problem"><details class="solution"><summary>Problem 3 — where stationarity enters the Markov proof</summary><p>Identify the two stochastic assumptions used in (S02.17).</p><p><strong>Solution.</strong> For each output \(j\), log-sum gives the bound in the proof above. Row stochasticity makes the sum of its left sides \(D(p\Vert\pi)\); stationarity replaces \((\pi K)_j\) on the right by \(\pi_j\), producing \(D(pK\Vert\pi)\). Thus \(D(pK\Vert\pi)\leq D(p\Vert\pi)\). The first assumption preserves row totals; the second makes \(\pi\) the reference law after the map.</p></details></div>
+
+<h2 id="limits">S02.9 · Open boundaries</h2>
+<ul><li>The 1923 originals were not completely page-by-page visually collated in this author pass. Accessible OCR pp.350–358 and original images pp.350, 354, and 357 were consulted; embedded equations require systematic comparison. Einstein’s and von Laue’s cited derivations require separate primary-source checks.</li>
+<li>The 1925 gas article was selectively inspected at pp.50, 51, 54, and 57. The full equation sequence and the exact §6 alternative weights are not collated. Its asymptotics here are modern consequences of an explicit spectrum and weights.</li>
+<li>The 1925 Academy entropy article pp.442–451 was opened image-by-image; the lower p.442 formula is partly obscured, and no diplomatic equation transcription is claimed. The distinct 1926 journal version, <em>Zeitschrift für Physik</em> 35 (1926), pp.155–169, DOI 10.1007/BF01379996, remains unread and uncollated.</li>
+<li>Planck’s separate 1926 second-law paper pp.453–463 remains unread after a public Google Books endpoint returned an automated-traffic CAPTCHA. It was not retried. The finite-state Markov theorem is a modern conditional comparison only.</li>
+<li>The German 1927 note pp.529–531 was read in full and page-image checked, but contains no quantitative derivation. Its English <em>Journal of the Franklin Institute</em> version 204(1), pp.13–18, has not been collated. Einstein’s 1909 fluctuation formula was not checked against original page images in this chapter.</li>
+<li>This supplement does not claim to close Planck’s quantum-relevant corpus; additional publications, translations, proceedings versions, and corrections remain under audit.</li></ul>
+
+<h2 id="sources">S02.10 · Original sources and versions</h2>
+<ol class="references">
+<li>Max Planck, “Die Energieschwankungen bei der Superposition periodischer Schwingungen,” <em>Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften</em> (1923), printed pp.350–354. Distinct from the following paper. OCR pp.350–358 opened; images pp.350, 354, 357 checked. BHL item 340914 access was blocked; no retry.</li>
+<li>Max Planck, “Bemerkung zur Quantenstatistik der Energieschwankungen,” same Academy volume (1923), pp.355–358. Original equation-page image coverage remains selective.</li>
+<li>Max Planck, “Zur Frage der Quantelung einatomiger Gase,” <em>Sitzungsberichte der Preußischen Akademie der Wissenschaften</em>, Physikalisch-Mathematische Klasse (1925), pp.49–57; meeting record 5 February 1925. Original pages selectively inspected at pp.50, 51, 54, 57.</li>
+<li>Max Planck, “Über die statistische Entropiedefinition,” <em>Sitzungsberichte der Preußischen Akademie der Wissenschaften</em>, Physikalisch-Mathematische Klasse (1925), pp.442–451; session 23 July 1925. All ten page images opened; p.442 partly obscured; p.451 announces later clarification of \(P\).</li>
+<li>Max Planck, “Eine neue statistische Definition der Entropie,” <em>Zeitschrift für Physik</em> 35 (1926), pp.155–169, DOI <a href="https://doi.org/10.1007/BF01379996">10.1007/BF01379996</a>. Publisher abstract inspected; article pages unread in the inspected view.</li>
+<li>Max Planck, “Über die Begründung des zweiten Hauptsatzes der Thermodynamik,” Academy proceedings (1926), pp.453–463. Original article unread; Google Books access endpoint returned automated-traffic CAPTCHA. The modern theorem in §S02.6 is not attributed to it.</li>
+<li>Max Planck, “Die physikalische Realität der Lichtquanten,” <em>Die Naturwissenschaften</em> 15, no.26 (1927), pp.529–531; presented to the Franklin Institute on 18 May 1927, issue dated 30 June 1927. German three-page item read; first-page heading and pp.530–531 image checked. No quantitative derivation is printed.</li>
+<li>Separate translation: Max Planck, “The Physical Reality of Light Quanta,” trans. T. D. Cope, <em>Journal of the Franklin Institute</em> 204, no.1 (1927), pp.13–18. Metadata-level record; translation not acquired or collated here.</li>
+</ol>
+<footer class="footer"><p>Planck supplement S02 · Bounded mathematical reconstructions with explicit source-access limits.</p></footer>
+
+<!-- CHAPTER-NAV:bottom:BEGIN -->
+<nav class="chapter-nav" aria-label="Chapter navigation, end"><a rel="prev" href="ch01-s01.html">Previous · 1-S01. Planck after 1900: emission, phase space and statistical dynamics</a><a class="chapter-nav-index" href="../index.html">Index</a><a class="chapter-nav-index" href="../history.html">History &amp; lives</a><a class="chapter-nav-index" href="ch01.html">Parent: chapter 1</a><a class="chapter-nav-next" rel="next" href="ch02.html">Next · Chapter 2: Einstein: what radiation’s entropy reveals</a></nav>
+<!-- CHAPTER-NAV:bottom:END -->
+</main><script>
+const sols=[...document.querySelectorAll('details.solution')];let prior=null;
+window.addEventListener('beforeprint',()=>{if(prior===null)prior=sols.map(x=>x.open);sols.forEach(x=>x.open=true)});
+window.addEventListener('afterprint',()=>{if(prior!==null){sols.forEach((x,i)=>x.open=!!prior[i]);prior=null}});
+</script></body></html>
+
+

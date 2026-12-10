@@ -1,0 +1,158 @@
+{
+  "chapter": "C24",
+  "category": "author numerical support, not analytic proof",
+  "environment": {
+    "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "numpy": "2.2.6",
+    "scipy": "1.16.0",
+    "matplotlib": "3.9.3"
+  },
+  "seed": 2401,
+  "tolerance": 2e-12,
+  "checks": {
+    "overlaps": [
+      {
+        "a": 1,
+        "b": -1,
+        "g_over_sigma": 0.3,
+        "quadrature": 0.9559974818330997,
+        "analytic": 0.9559974818331,
+        "error": 2.220446049250313e-16
+      },
+      {
+        "a": 1,
+        "b": -1,
+        "g_over_sigma": 3,
+        "quadrature": 0.011108996538242306,
+        "analytic": 0.011108996538242306,
+        "error": 0.0
+      },
+      {
+        "a": 0.2,
+        "b": 1.4,
+        "g_over_sigma": 2,
+        "quadrature": 0.4867522559599644,
+        "analytic": 0.4867522559599717,
+        "error": 7.271960811294775e-15
+      }
+    ],
+    "quantile_max_cdf_error": 1.9984014443252818e-15,
+    "pointer_density_normalization": 1.0,
+    "finite_readout_g3": {
+      "error": 0.0013498980316300959,
+      "positive_probability": 0.350404969409489,
+      "coherence_factor": 0.011108996538242306
+    },
+    "environment_compact_errors": [
+      {
+        "N": 4,
+        "interval": [
+          0,
+          2
+        ],
+        "max_error": 0.05021969540623181
+      },
+      {
+        "N": 16,
+        "interval": [
+          0,
+          2
+        ],
+        "max_error": 0.011568360341565775
+      },
+      {
+        "N": 64,
+        "interval": [
+          0,
+          2
+        ],
+        "max_error": 0.0028372238547924866
+      },
+      {
+        "N": 256,
+        "interval": [
+          0,
+          2
+        ],
+        "max_error": 0.0007059744510657939
+      },
+      {
+        "N": 1024,
+        "interval": [
+          0,
+          2
+        ],
+        "max_error": 0.0001762866802643981
+      }
+    ],
+    "gaussian_momentum_fourth": 3.0000000000000053,
+    "free_entangled_jacobian_errors": [
+      0.0,
+      6.938893903907228e-18,
+      0.0,
+      0.0,
+      1.3877787807814457e-17,
+      6.938893903907228e-18
+    ],
+    "finite_kraus_completeness_error": 1.1102230246251565e-16
+  },
+  "figures": [
+    {
+      "file": "figures/ch24-pointer.svg",
+      "sha256": "2125b85b08aec3fe668f238c4145126d94203d286c20c01d3a66f30008a47d33",
+      "units": "dimensionless; σ=1, energy g and ℏ set the environment time scale",
+      "status": "author computation; actual visual and independent scientific review pending"
+    },
+    {
+      "file": "figures/ch24-environment.svg",
+      "sha256": "02cbfffe75aaaab471d58998bfe8c1fea7a6d7e256236e83242259ccab79e036",
+      "units": "dimensionless; σ=1, energy g and ℏ set the environment time scale",
+      "status": "author computation; actual visual and independent scientific review pending"
+    }
+  ],
+  "figure_inputs": {
+    "pointer": {
+      "p": 0.35,
+      "sigma": 1,
+      "g_grid": [
+        0,
+        4,
+        241
+      ],
+      "quantiles": [
+        0.03,
+        0.1,
+        0.2,
+        0.35,
+        0.5,
+        0.6,
+        0.64,
+        0.66,
+        0.7,
+        0.8,
+        0.9,
+        0.97
+      ],
+      "density_g": 3,
+      "y_grid": [
+        -8,
+        8,
+        1601
+      ]
+    },
+    "environment": {
+      "N": [
+        4,
+        16,
+        64
+      ],
+      "time_grid": [
+        0,
+        12,
+        2401
+      ],
+      "coupling": "g_k=g/sqrt(N)",
+      "limit": "exp(-2(g t/hbar)^2)"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "url": "[local-preview]/book/lives/lee.html",
+  "http_status": 200,
+  "desktop_1440": {
+    "title": "Tsung-Dao Lee — a documented life",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "document": [
+      1440,
+      15619
+    ],
+    "bodyWidth": 1440,
+    "mainWidth": 920,
+    "claims": 40,
+    "images": 0,
+    "brokenFragments": [],
+    "anchors": 176
+  },
+  "mobile_390": {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 390,
+    "documentHeight": 29818,
+    "bodyWidth": 390,
+    "mainWidth": 390,
+    "table": {
+      "tableWidth": 720,
+      "wrapperWidth": 354,
+      "scrollWidth": 720,
+      "tabIndex": 0
+    }
+  },
+  "keyboard_table": {
+    "scroll_left_after_arrow_right": 366,
+    "scroll_range": 366
+  },
+  "relationship_anchor_navigation_works": true,
+  "relationship_table_scroll_views": [
+    "life-lee-mobile-relationships-left.png",
+    "life-lee-mobile-relationships-right.png"
+  ],
+  "print_mode": {
+    "active": true,
+    "htmlBackground": "rgb(255, 255, 255)",
+    "bodyBackground": "rgb(255, 255, 255)",
+    "colorScheme": "light",
+    "documentWidth": 390,
+    "claims": 40
+  },
+  "pdf_bytes": 230854,
+  "source_navigation_works": true,
+  "console_errors": [],
+  "failed_requests": [],
+  "bad_responses": [],
+  "screenshots": [
+    "life-lee-desktop-1440.png",
+    "life-lee-mobile-390.png"
+  ],
+  "pdf": "life-lee-print-letter.pdf"
+}

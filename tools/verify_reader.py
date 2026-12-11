@@ -18,7 +18,8 @@ else:
  Thread(target=server.serve_forever,daemon=True).start()
  base=f'http://127.0.0.1:{server.server_port}/'
 pages=['index.html','contents.html','chapters/ch01.html','chapters/ch61.html','history.html',
- 'historical-narrative.html','scientist-relationships.html','archive-gallery.html','incomplete-work.html']
+ 'historical-narrative.html','illustrated-history.html','lives/bohr.html','lives/nambu.html',
+ 'scientist-relationships.html','archive-gallery.html','incomplete-work.html']
 blocked={'chapters/ch43.html','chapters/ch44.html','chapters/ch46.html','chapters/ch55.html','chapters/ch60.html'}
 assert not set(pages)&blocked
 report={'base':'live GitHub Pages' if args.base else 'local public export','pages':[],
@@ -33,7 +34,7 @@ try:
     errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
     response=page.goto(urljoin(base,name),wait_until='load')
     assert response.status==200,(name,response.status)
-    page.evaluate("async()=>{if(window.MathJax?.startup?.promise)await MathJax.startup.promise;await document.fonts.ready;for(const img of document.images){if(!img.complete)await new Promise(r=>{img.onload=r;img.onerror=r;setTimeout(r,8000)})}}")
+    page.evaluate("async()=>{for(const img of document.images)img.loading='eager';if(window.MathJax?.startup?.promise)await MathJax.startup.promise;await document.fonts.ready;await Promise.all([...document.images].map(img=>img.complete?Promise.resolve():new Promise(r=>{img.onload=r;img.onerror=r;setTimeout(r,15000)}))) }")
     row=page.evaluate("""()=>({width:innerWidth,documentWidth:document.documentElement.scrollWidth,
      math:document.querySelectorAll("mjx-container").length,
      mathErrors:[...document.querySelectorAll("mjx-merror,[data-mml-node=merror]")].map(e=>e.textContent),
@@ -45,6 +46,13 @@ try:
      count=page.locator('.entry:not([hidden])').count()
      assert 0<count<72,count
      page.locator('#find').fill('')
+    if name=='illustrated-history.html':
+     page.locator('#image-category').select_option('Families')
+     assert page.locator('.image-card:not([hidden])').count()==5
+     page.locator('#image-category').select_option('All')
+     page.locator('#image-search').fill('Bohr')
+     assert page.locator('.image-card:not([hidden])').count()>=3
+     page.locator('#image-search').fill('')
     if name=='incomplete-work.html':
      page.locator('#area-filter').select_option('C61')
      assert page.locator('.work-item:not([hidden])').count()==4

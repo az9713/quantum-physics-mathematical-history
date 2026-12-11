@@ -1,0 +1,57 @@
+{
+  "result": "PASS",
+  "new_historical_images": 49,
+  "biography_texts_preserved": [
+    "bohr.html",
+    "born.html",
+    "bose.html",
+    "brout.html",
+    "carl_anderson.html",
+    "de_broglie.html",
+    "dirac.html",
+    "einstein.html",
+    "englert.html",
+    "fermi.html",
+    "gell_mann.html",
+    "gross.html",
+    "grossmann.html",
+    "heisenberg.html",
+    "higgs.html",
+    "jordan.html",
+    "lee.html",
+    "mills.html",
+    "minkowski.html",
+    "nambu.html",
+    "pauli.html",
+    "philip_anderson.html",
+    "planck.html",
+    "politzer.html",
+    "rutherford.html",
+    "salam.html",
+    "schrodinger.html",
+    "schwarzschild.html",
+    "weinberg.html",
+    "wilczek.html",
+    "wu.html",
+    "yang.html",
+    "zweig.html"
+  ],
+  "categories": {
+    "Documents": 1,
+    "Families": 5,
+    "Meetings": 3,
+    "Portraits": 39,
+    "Prizes": 1
+  },
+  "checks": [
+    "Each downloaded image hash and pixel dimensions match the public ledger.",
+    "All 49 renditions visually inspected in five local contact sheets; identities follow catalogue records.",
+    "Existing biography text unchanged after removing explicitly marked illustration additions."
+  ],
+  "limitations": [
+    "Goldstone portrait linked to MIT rather than redistributed.",
+    "Disputed 1927 Couprie Solvay photograph not redistributed.",
+    "No authenticated Hooke portrait asserted; instrument drawing used.",
+    "No new independent scientific or historical chapter acceptance claimed."
+  ]
+}

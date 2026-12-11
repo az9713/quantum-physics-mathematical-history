@@ -40,7 +40,7 @@ media_rights={}
 def image_records(node):
  if isinstance(node,dict):
   rights='; '.join(str(v) for k,v in node.items() if re.search(r'rights|reuse|license',k,re.I) and isinstance(v,str))
-  if re.search(r'public\s*domain|CC0|CC BY|CC-BY|NoCopyright|PD-ineligible',rights,re.I):
+  if re.search(r'public\s*domain|CC0|CC BY|CC-BY|NoCopyright|PD-ineligible|No restrictions|AIP attribution permission',rights,re.I):
    for key in ('file','local_path','path','image_file'):
     v=node.get(key)
     if isinstance(v,str):
@@ -52,7 +52,7 @@ def image_records(node):
    if isinstance(v,(dict,list)):image_records(v)
  elif isinstance(node,list):
   for v in node:image_records(v)
-for p in [B/'research/document-images.json',*(B/'research').glob('life-*-image-ledger.json')]:
+for p in [B/'research/document-images.json',B/'research/historical-image-ledger.json',*(B/'research').glob('life-*-image-ledger.json')]:
  try:image_records(json.loads(p.read_text(encoding='utf-8')))
  except (ValueError,UnicodeError):pass
 # Authored printable proof volume, not downloaded publication PDFs.
@@ -117,7 +117,7 @@ for rel in sorted(selected):
     attr,q,ref=m.group(1),m.group(2),html.unescape(m.group(3))
     t=target(rel,ref)
     local_endpoint=bool(re.match(r'https?://(?:localhost|127\.0\.0\.1)',ref,re.I))
-    if not local_endpoint and (t is None or t in selected):return m.group(0)
+    if not local_endpoint and (t is None or t in selected or t in {'contents.html','publication-notes.html','attributions.html'}):return m.group(0)
     why='Local research download or internal artifact; not part of the public reader'
     if t and not (B/t).exists():why='Referenced local artifact was absent at export'
     key=t or ref;excluded[key]={'target':key,'reason':why}
@@ -131,7 +131,7 @@ for rel in sorted(selected):
    text=re.sub(r'\b(href|src|poster)\s*=\s*(["\'])(.*?)\2',replacement,text,flags=re.I|re.S)
    rewrites=int(text!=before)
    if rel=='index.html':
-    nav='<nav class="public-explore" aria-label="Explore the published book"><a href="contents.html">All chapters &amp; supplements</a><a href="chapters/ch01.html">Start reading</a><a href="history.html">History &amp; lives</a><a href="scientist-relationships.html">Scientist relationships</a><a href="archive-gallery.html">Archive gallery</a><a href="incomplete-work.html">Unfinished work</a><a href="publication-notes.html">Edition notes</a></nav>'
+    nav='<nav class="public-explore" aria-label="Explore the published book"><a href="contents.html">All chapters &amp; supplements</a><a href="chapters/ch01.html">Start reading</a><a href="history.html">History &amp; lives</a><a href="illustrated-history.html">Photographs &amp; families</a><a href="scientist-relationships.html">Scientist relationships</a><a href="archive-gallery.html">Archive gallery</a><a href="incomplete-work.html">Unfinished work</a><a href="publication-notes.html">Edition notes</a></nav>'
     text=text.replace('<div class="kicker">',nav+'<div class="kicker">',1)
     text=text.replace('Further proofs and portraits are being written.','Further proof, source and integration work remains documented in the unfinished-work report.')
   if p.suffix=='.json':
@@ -185,9 +185,9 @@ credits=['# Asset attribution and rights notes','',
  'Documentary images retain the item-specific qualifications below. Public viewability is not a general reproduction license. U.S.-only public-domain statements are not worldwide expiry claims. Source captions and ledgers carry additional provenance and limits.','']
 credit_html=[]
 for path,r in sorted(media_rights.items()):
- title=r.get('document',r.get('work',r.get('publication',path)))
+ title=r.get('document',r.get('work',r.get('publication',r.get('catalogue_title',path))))
  rights='; '.join(str(v) for k,v in r.items() if re.search(r'rights|reuse|license',k,re.I) and isinstance(v,str))
- creator=r.get('credit',r.get('creator',r.get('author','See source ledger')))
+ creator='; '.join(dict.fromkeys(str(v) for v in (r.get('creator'),r.get('credit'),r.get('author')) if v)) or 'See source ledger'
  source_url=r.get('source_page',r.get('source_url',r.get('license_url','')))
  credits.extend(['## '+str(title),'','- File: '+path,'- Credit: '+str(creator),'- Rights: '+rights]+(['- Source: '+source_url] if source_url else [])+[''])
  credit_html.append('<article class="entry"><h2>'+esc(title)+'</h2><p>'+esc(creator)+'</p><p>'+esc(rights)+'</p><p>'+('<a href="'+esc(source_url)+'">Source / rights record</a>' if source_url else 'See the item-specific image ledger and reader caption.')+'</p></article>')

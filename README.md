@@ -16,6 +16,7 @@ An advanced mathematical and documentary textbook following quantum physics from
 | Begin at the beginning | [Chapter 1: Planck](https://az9713.github.io/quantum-physics-mathematical-history/chapters/ch01.html) |
 | Read it as history | [Chronological documentary narrative](https://az9713.github.io/quantum-physics-mathematical-history/historical-narrative.html) |
 | Meet the scientists | [Life stories, friendships, war and exile](https://az9713.github.io/quantum-physics-mathematical-history/history.html) |
+| See the historical record | [Portraits, families, conferences and Nobel occasions](https://az9713.github.io/quantum-physics-mathematical-history/illustrated-history.html) |
 | Follow the relationships | [Source-annotated scientist relationship atlas](https://az9713.github.io/quantum-physics-mathematical-history/scientist-relationships.html) |
 | Look at the documents | [Archival letters, notebooks and original records](https://az9713.github.io/quantum-physics-mathematical-history/archive-gallery.html) |
 | Trace the mathematics | [Chapter plan and mathematical dependency explorer](https://az9713.github.io/quantum-physics-mathematical-history/plan.html) |
@@ -24,6 +25,8 @@ An advanced mathematical and documentary textbook following quantum physics from
 | Understand the edition | [Publication scope, provenance and source-material policy](https://az9713.github.io/quantum-physics-mathematical-history/publication-notes.html) |
 
 The links above open **rendered GitHub Pages readers**, not raw HTML source. Click the preview image to open the live book.
+
+[![Explore portraits, families and historical occasions](assets/historical-gallery-preview.png)](https://az9713.github.io/quantum-physics-mathematical-history/illustrated-history.html)
 
 ## What is inside
 

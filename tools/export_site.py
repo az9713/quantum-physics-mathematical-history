@@ -131,7 +131,7 @@ for rel in sorted(selected):
    text=re.sub(r'\b(href|src|poster)\s*=\s*(["\'])(.*?)\2',replacement,text,flags=re.I|re.S)
    rewrites=int(text!=before)
    if rel=='index.html':
-    nav='<nav class="public-explore" aria-label="Explore the published book"><a href="contents.html">All chapters &amp; supplements</a><a href="chapters/ch01.html">Start reading</a><a href="history.html">History &amp; lives</a><a href="illustrated-history.html">Photographs &amp; families</a><a href="scientist-relationships.html">Scientist relationships</a><a href="archive-gallery.html">Archive gallery</a><a href="incomplete-work.html">Unfinished work</a><a href="publication-notes.html">Edition notes</a></nav>'
+    nav='<nav class="public-explore" aria-label="Explore the published book"><a href="contents.html">All chapters &amp; supplements</a><a href="chapters/ch01.html">Start reading</a><a href="history.html">History &amp; lives</a><a href="scientist-relationships.html">Scientist relationships</a><a href="archive-gallery.html">Archive gallery</a><a href="incomplete-work.html">Unfinished work</a><a href="publication-notes.html">Edition notes</a></nav>'
     text=text.replace('<div class="kicker">',nav+'<div class="kicker">',1)
     text=text.replace('Further proofs and portraits are being written.','Further proof, source and integration work remains documented in the unfinished-work report.')
   if p.suffix=='.json':

@@ -16,7 +16,6 @@ links=[
  ('Begin at the beginning','Chapter 1: Planck','chapters/ch01.html'),
  ('Read it as history','Chronological documentary narrative','historical-narrative.html'),
  ('Meet the scientists','Life stories, friendships, war and exile','history.html'),
- ('See the historical record','Portraits, families, conferences and Nobel occasions','illustrated-history.html'),
  ('Follow the relationships','Source-annotated scientist relationship atlas','scientist-relationships.html'),
  ('Look at the documents','Archival letters, notebooks and original records','archive-gallery.html'),
  ('Trace the mathematics','Chapter plan and mathematical dependency explorer','plan.html'),
@@ -26,7 +25,6 @@ links=[
 rows.extend('| '+a+' | ['+b+']('+base+c+') |' for a,b,c in links)
 rows.extend(['',
  'The links above open **rendered GitHub Pages readers**, not raw HTML source. Click the preview image to open the live book.','',
- '[![Explore portraits, families and historical occasions](assets/historical-gallery-preview.png)]('+base+'illustrated-history.html)','',
  '## What is inside','',
  '- Research-level mathematical arguments, explicit assumptions and worked solutions.',
  '- Quantum foundations, atoms, quantum statistics, many-body physics, relativistic fields and particle physics.',

@@ -18,11 +18,14 @@
   "illustrations": {
     "new_images": 49,
     "biographies_illustrated": 33,
-    "gallery": "illustrated-history.html",
     "families_and_domestic_scenes": 5,
     "conference_photographs": 3,
     "Nobel_ceremony_photographs": 1,
     "portrait_and_document_images": 40,
-    "rights_and_caption_ledger": "site/research/historical-image-ledger.json"
+    "rights_and_caption_ledger": "site/research/historical-image-ledger.json",
+    "placement_mode": "Images embedded within the existing book text",
+    "placement_index": "site/research/historical-image-placements.json",
+    "inline_placements": 88,
+    "main_chapters_illustrated": 27
   }
 }

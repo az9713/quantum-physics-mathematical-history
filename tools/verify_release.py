@@ -28,7 +28,7 @@ else:
  base=args.live.rstrip('/')+'/'
  manifest=json.loads((S/'publication-manifest.json').read_text(encoding='utf-8'))
  selected=[r for r in manifest['files'] if r['path'].endswith('.html') or r['path'].startswith('sources/images/history/') or r['path'] in (
-  'historical-images.css','research/historical-image-ledger.json',
+  'historical-images.css','research/historical-image-ledger.json','research/historical-image-placements.json',
   'book.css','reader.js','plan-reader.js','research/contribution-inventory.js',
   'vendor/mathjax-3.2.2-tex-mml-svg.js','vendor/input/tex/extensions/boldsymbol.js',
   'vendor/MathJax-LICENSE.txt','research/book-incomplete-work.json',

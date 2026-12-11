@@ -3,7 +3,7 @@
 Research metadata is a local cache. The public ledger records each selected
 object, its reproduction terms, date uncertainty and downloaded-byte digest.
 Run with --download to acquire the explicitly selected objects, then run
-without arguments to regenerate the gallery and insert additive reader blocks.
+without arguments to place the images inside the existing book text.
 """
 from pathlib import Path
 from urllib.request import Request,urlopen
@@ -108,75 +108,13 @@ def acquire():
  ledger={'scope':'Illustration provenance only; no change to mathematical or chapter acceptance status.',
  'images':images,'link_only':[
  {'subject':'goldstone','source_page':'https://physics.mit.edu/faculty/jeffrey-goldstone/','reason':'Institutional portrait available to view; a sufficiently clear item-specific redistribution licence has not been established here.'},
- {'subject':'1927 Solvay group','source_page':'https://commons.wikimedia.org/wiki/File:Solvay_conference_1927.jpg','reason':'Active rights dispute for the Benjamin Couprie photograph; not redistributed. The gallery uses an independently sourced Ehrenfest photograph from 1930.'},
+ {'subject':'1927 Solvay group','source_page':'https://commons.wikimedia.org/wiki/File:Solvay_conference_1927.jpg','reason':'Active rights dispute for the Benjamin Couprie photograph; not redistributed. The book uses an independently sourced Ehrenfest photograph from 1930.'},
  {'subject':'Hooke portrait','reason':'The sitter in the often-used Portrait of a Mathematician is disputed; the authenticated 1665 instrument drawing is used instead.'}]}
  (B/'research/historical-image-ledger.json').write_text(json.dumps(ledger,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 
-def figure(x,prefix='',compact=False):
- cls='historical-illustration'+(' portrait' if compact else '')
- return '<figure class="'+cls+'" id="image-'+x['id']+'"><a href="'+prefix+x['file']+'"><img loading="lazy" src="'+prefix+x['file']+'" alt="'+H(x['caption'],quote=True)+'"></a><figcaption>'+H(x['caption'])+'<br><span class="image-credit">'+H(x['creator'])+' · <a href="'+H(x['source_page'],quote=True)+'">Archive / catalogue</a> · '+('<a href="'+H(x['license_url'],quote=True)+'">'+H(x['license'])+'</a>' if x['license_url'] else H(x['license']))+'. <a href="'+prefix+'illustrated-history.html#'+x['id']+'">Provenance and related images</a>.</span></figcaption></figure>'
-
 def build():
- ledger=json.loads((B/'research/historical-image-ledger.json').read_text(encoding='utf-8'));images=ledger['images'];byid={x['id']:x for x in images}
- css='''.historical-illustration{margin:2rem auto;padding:1rem;border:1px solid #455363;border-radius:8px;max-width:850px;background:#111a24}.historical-illustration img{display:block;width:auto;max-width:100%;max-height:620px;margin:auto;object-fit:contain}.historical-illustration.portrait{max-width:390px}.historical-illustration figcaption{font-size:.94rem;line-height:1.6;margin-top:.8rem}.historical-illustration figcaption:before{content:none}.image-credit{font-size:.83rem;color:#b2c1cd}.image-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1rem}.image-card{padding:1rem;border:1px solid #455363;border-radius:8px;background:#111a24}.image-card img{height:270px;width:100%;object-fit:contain;background:#0a1018}.image-card h2{font-size:1.15rem}.image-card p{font-size:.93rem}.image-card .image-credit{overflow-wrap:anywhere}.image-controls{display:flex;gap:.7rem;flex-wrap:wrap;margin:1rem 0}.image-controls input,.image-controls select{background:#142231;color:#eef4fc;border:1px solid #687a8c;padding:.7rem;max-width:100%;font:inherit}.image-card[hidden]{display:none}'''
- (B/'historical-images.css').write_text(css+'\n',encoding='utf-8')
- cards=[]
- classical={p['id'] for p in roster if p['role']=='classical_prologue_brief'}
- # Keep the book's quantum focus: the brief classical predecessors come last.
- for x in sorted(images,key=lambda row:bool(set(row['subjects'])&classical)):
-  links=[]
-  for sid in x['subjects']:
-   p=next(p for p in roster if p['id']==sid); target=p.get('manuscript') or ('lives/'+sid+'.html' if (B/'lives'/(sid+'.html')).exists() else '')
-   if target:links.append('<a href="'+target+'">'+H(names[sid])+' biography</a>')
-  card='<article class="image-card" id="'+x['id']+'" data-category="'+x['category']+'"><a href="'+x['file']+'"><img loading="lazy" src="'+x['file']+'" alt="'+H(x['caption'],quote=True)+'"></a><h2>'+H(' / '.join(names[s] for s in x['subjects']))+'</h2><p>'+H(x['caption'])+'</p><p class="image-credit">'+H(x['creator'])+'<br>'+H(x['license'])+' · <a href="'+H(x['source_page'],quote=True)+'">Catalogue and full credit</a>'
-  if x['license_url']:card+=' · <a href="'+H(x['license_url'],quote=True)+'">Licence</a>'
-  if x.get('event_source'):card+=' · <a href="'+x['event_source']+'">Event record</a>'
-  if x.get('permission_source'):card+=' · <a href="'+x['permission_source']+'">Reproduction permission</a>'
-  card+='</p><p>'+' · '.join(links)+'</p></article>';cards.append(card)
- gallery='''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>People and occasions: an illustrated history of quantum physics</title><link rel="stylesheet" href="book.css"><link rel="stylesheet" href="historical-images.css"></head><body><main><div class="eyebrow">The human record</div><h1>People and occasions</h1><p class="lead">Portraits, shared households, conference encounters and public recognition: authentic historical images beside the mathematical history.</p><nav><a href="index.html">Book home</a><a href="contents.html">All chapters</a><a href="history.html">Life stories</a><a href="historical-narrative.html">Historical narrative</a><a href="research/historical-image-ledger.json">Item-by-item provenance</a></nav><p>Dates below describe the original photograph or artwork where established. An upload date is not a photographic date. Painted portraits, restored reproductions, repository crops and uncertainty are identified explicitly. Click an image for the larger catalogue rendition; its source link supplies the original catalogue record. Creative Commons attribution and share-alike requirements continue to apply to the individual images.</p><div class="image-controls"><label>Find a person or occasion <input id="image-search" type="search" placeholder="Bohr, family, 1937…"></label><label>Show <select id="image-category"><option>All</option><option>Portraits</option><option>Families</option><option>Meetings</option><option>Prizes</option><option>Documents</option></select></label></div><p id="image-count" aria-live="polite"></p><div class="image-grid">'''+''.join(cards)+'''</div><section id="limits"><h2>Where the record requires restraint</h2><p><a href="https://physics.mit.edu/faculty/jeffrey-goldstone/">Jeffrey Goldstone’s institutional portrait</a> is linked rather than copied while item-specific redistribution permission remains unresolved. The 1927 Solvay group photograph is also linked in the provenance ledger rather than reproduced because its copyright status is disputed. The conference photograph here is Ehrenfest’s separate 1930 image.</p><p>No securely authenticated portrait of Robert Hooke is supplied here: his instrument drawing stands for his work without pretending to show his face. Family pictures are included where the catalogue identifies the relatives and permits reproduction; gaps are not filled with speculative identities or artificial reconstructions.</p><p>The photographs supplement the historical argument; they do not by themselves prove a friendship, rivalry, division of intellectual labour or causal influence. Those claims still depend on the letters, publications and historical scholarship cited in the biographies. Illustration work does not change the book’s outstanding mathematical or historical review tasks.</p></section></main><script>const cards=[...document.querySelectorAll('.image-card')],query=document.querySelector('#image-search'),category=document.querySelector('#image-category');function filter(){let n=0;for(const card of cards){card.hidden=!(card.textContent.toLowerCase().includes(query.value.toLowerCase())&&(category.value==='All'||card.dataset.category===category.value));if(!card.hidden)n++}document.querySelector('#image-count').textContent=n+' of '+cards.length+' images shown'}query.addEventListener('input',filter);category.addEventListener('change',filter);filter();</script></body></html>'''
- (B/'illustrated-history.html').write_text(gallery,encoding='utf-8')
- changes=[]
- for p in roster:
-  sid=p['id'];path=B/'lives'/(sid+'.html')
-  # Use the authoritative roster manuscript path, not a guessed slug.
-  target=p.get('manuscript','').split('#')[0]
-  if target.startswith('lives/'):path=B/target
-  if not path.exists() or sid not in byid:continue
-  text=path.read_text(encoding='utf-8');base=re.sub(r'<!-- historical-images:start -->.*?<!-- historical-images:end -->','',text,flags=re.S)
-  block='<!-- historical-images:start -->'+figure(byid[sid],'../',True)
-  for x in images:
-   if sid in x['subjects'] and x['category']=='Families':block+=figure(x,'../')
-  block+='<!-- historical-images:end -->'
-  # Add after the opening lead without parsing or rewriting any TeX.
-  m=re.search(r'<p\b[^>]*class=["\'][^"\']*lead[^"\']*["\'][^>]*>.*?</p>',base,re.S)
-  if not m:raise ValueError('Missing lead: '+str(path))
-  result=base[:m.end()]+block+base[m.end():]
-  result=re.sub(r'<!-- historical-events:start -->.*?<!-- historical-events:end -->','',result,flags=re.S)
-  occasions=[x for x in images if sid in x['subjects'] and x['category'] in ('Meetings','Prizes')]
-  if occasions:
-   extra='<!-- historical-events:start --><section><h2>Historical occasions in photographs</h2>'+''.join(figure(x,'../') for x in occasions)+'</section><!-- historical-events:end -->'
-   result=result.replace('</main>',extra+'</main>',1)
-  if 'historical-images.css' not in result:result=result.replace('</head>','<link rel="stylesheet" href="../historical-images.css"></head>',1)
-  path.write_text(result,encoding='utf-8');changes.append(path.relative_to(B).as_posix())
- for rel in ('index.html','history.html','historical-narrative.html'):
-  path=B/rel;text=path.read_text(encoding='utf-8')
-  if 'href="illustrated-history.html"' not in text:text=text.replace('<nav>','<nav><a href="illustrated-history.html">Illustrated history: people and occasions</a>',1)
-  if rel=='historical-narrative.html':
-   text=re.sub(r'<!-- historical-images:start -->.*?<!-- historical-images:end -->','',text,flags=re.S)
-   block='<!-- historical-images:start --><section id="historical-photo-interlude"><h2>Meetings and recognition in photographs</h2><p>These separate occasions span the social history of quantum theory. Their captions distinguish a scientific conference, a press appearance and a prize presentation.</p>'
-   for key in ('bohr-einstein-1930','copenhagen-1937','hawaii-1979','nambu-nobel-2008','higgs','englert'):block+=figure(byid[key])
-   block+='</section><!-- historical-images:end -->'
-   text=text.replace('</main>',block+'</main>',1)
-   if 'historical-images.css' not in text:text=text.replace('</head>','<link rel="stylesheet" href="historical-images.css"></head>',1)
-  path.write_text(text,encoding='utf-8');changes.append(rel)
- # Inspection sheets are local working aids, never historical illustrations.
- for offset in range(0,len(images),12):
-  subset=images[offset:offset+12];sheet=Image.new('RGB',(1200,360*((len(subset)+3)//4)),'white');draw=ImageDraw.Draw(sheet)
-  for i,x in enumerate(subset):
-   with Image.open(B/x['file']) as im:thumb=ImageOps.contain(im.convert('RGB'),(280,300))
-   xx=(i%4)*300;yy=(i//4)*360;sheet.paste(thumb,(xx+(300-thumb.width)//2,yy));draw.text((xx+7,yy+305),x['id'],fill='black')
-  sheet.save(C/f'contact-{offset//12+1}.jpg')
- print(json.dumps({'images':len(images),'biographies':len(changes)-3,'updated_pages':changes},ensure_ascii=True))
+ from embed_history import build as embed
+ embed()
 
 if __name__=='__main__':
  if '--download' in sys.argv:acquire()

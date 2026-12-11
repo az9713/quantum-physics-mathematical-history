@@ -1,0 +1,533 @@
+{
+  "scope": "Images embedded beside existing prose, not a separate edition.",
+  "placements": [
+    {
+      "image": "galileo",
+      "reader": "prologue.html",
+      "after_first_paragraph_in": "galileo",
+      "fragment": "image-galileo"
+    },
+    {
+      "image": "kepler",
+      "reader": "prologue.html",
+      "after_first_paragraph_in": "kepler",
+      "fragment": "image-kepler"
+    },
+    {
+      "image": "huygens",
+      "reader": "prologue.html",
+      "after_first_paragraph_in": "huygens",
+      "fragment": "image-huygens"
+    },
+    {
+      "image": "hooke",
+      "reader": "prologue.html",
+      "after_first_paragraph_in": "hooke",
+      "fragment": "image-hooke"
+    },
+    {
+      "image": "wren",
+      "reader": "prologue.html",
+      "after_first_paragraph_in": "wren",
+      "fragment": "image-wren"
+    },
+    {
+      "image": "newton",
+      "reader": "prologue.html",
+      "after_first_paragraph_in": "newton",
+      "fragment": "image-newton"
+    },
+    {
+      "image": "halley",
+      "reader": "prologue.html",
+      "after_first_paragraph_in": "halley",
+      "fragment": "image-halley"
+    },
+    {
+      "image": "planck",
+      "reader": "chapters/ch01.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-planck"
+    },
+    {
+      "image": "planck",
+      "reader": "lives/planck.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-planck"
+    },
+    {
+      "image": "minkowski",
+      "reader": "chapters/ch08.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-minkowski"
+    },
+    {
+      "image": "minkowski",
+      "reader": "lives/minkowski.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-minkowski"
+    },
+    {
+      "image": "grossmann",
+      "reader": "chapters/ch69.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-grossmann"
+    },
+    {
+      "image": "grossmann",
+      "reader": "lives/grossmann.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-grossmann"
+    },
+    {
+      "image": "schwarzschild",
+      "reader": "chapters/ch69.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-schwarzschild"
+    },
+    {
+      "image": "schwarzschild",
+      "reader": "lives/schwarzschild.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-schwarzschild"
+    },
+    {
+      "image": "einstein",
+      "reader": "chapters/ch02.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-einstein"
+    },
+    {
+      "image": "einstein",
+      "reader": "lives/einstein.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-einstein"
+    },
+    {
+      "image": "rutherford",
+      "reader": "chapters/ch05.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-rutherford"
+    },
+    {
+      "image": "rutherford",
+      "reader": "lives/rutherford.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-rutherford"
+    },
+    {
+      "image": "bohr",
+      "reader": "chapters/ch06.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-bohr"
+    },
+    {
+      "image": "bohr",
+      "reader": "lives/bohr.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-bohr"
+    },
+    {
+      "image": "de_broglie",
+      "reader": "chapters/ch09.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-de_broglie"
+    },
+    {
+      "image": "de_broglie",
+      "reader": "lives/de_broglie.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-de_broglie"
+    },
+    {
+      "image": "bose",
+      "reader": "chapters/ch10.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-bose"
+    },
+    {
+      "image": "bose",
+      "reader": "lives/bose.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-bose"
+    },
+    {
+      "image": "pauli",
+      "reader": "chapters/ch15.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-pauli"
+    },
+    {
+      "image": "pauli",
+      "reader": "lives/pauli.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-pauli"
+    },
+    {
+      "image": "heisenberg",
+      "reader": "chapters/ch11.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-heisenberg"
+    },
+    {
+      "image": "heisenberg",
+      "reader": "lives/heisenberg.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-heisenberg"
+    },
+    {
+      "image": "born",
+      "reader": "chapters/ch12.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-born"
+    },
+    {
+      "image": "born",
+      "reader": "lives/born.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-born"
+    },
+    {
+      "image": "jordan",
+      "reader": "chapters/ch12.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-jordan"
+    },
+    {
+      "image": "jordan",
+      "reader": "lives/jordan.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-jordan"
+    },
+    {
+      "image": "schrodinger",
+      "reader": "chapters/ch13.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-schrodinger"
+    },
+    {
+      "image": "schrodinger",
+      "reader": "lives/schrodinger.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-schrodinger"
+    },
+    {
+      "image": "fermi",
+      "reader": "chapters/ch22.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-fermi"
+    },
+    {
+      "image": "fermi",
+      "reader": "lives/fermi.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-fermi"
+    },
+    {
+      "image": "dirac",
+      "reader": "chapters/ch14.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-dirac"
+    },
+    {
+      "image": "dirac",
+      "reader": "lives/dirac.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-dirac"
+    },
+    {
+      "image": "carl_anderson",
+      "reader": "chapters/ch21.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-carl_anderson"
+    },
+    {
+      "image": "carl_anderson",
+      "reader": "lives/carl_anderson.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-carl_anderson"
+    },
+    {
+      "image": "yang",
+      "reader": "chapters/ch48.html",
+      "after_first_paragraph_in": "history",
+      "fragment": "image-yang"
+    },
+    {
+      "image": "yang",
+      "reader": "lives/yang.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-yang"
+    },
+    {
+      "image": "mills",
+      "reader": "chapters/ch48.html",
+      "after_first_paragraph_in": "history",
+      "fragment": "image-mills"
+    },
+    {
+      "image": "mills",
+      "reader": "lives/mills.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-mills"
+    },
+    {
+      "image": "lee",
+      "reader": "chapters/ch49.html",
+      "after_first_paragraph_in": "history",
+      "fragment": "image-lee"
+    },
+    {
+      "image": "lee",
+      "reader": "lives/lee.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-lee"
+    },
+    {
+      "image": "wu",
+      "reader": "chapters/ch50.html",
+      "after_first_paragraph_in": "history",
+      "fragment": "image-wu"
+    },
+    {
+      "image": "wu",
+      "reader": "lives/wu.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-wu"
+    },
+    {
+      "image": "nambu",
+      "reader": "chapters/ch37.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-nambu"
+    },
+    {
+      "image": "nambu",
+      "reader": "lives/nambu.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-nambu"
+    },
+    {
+      "image": "philip_anderson",
+      "reader": "chapters/ch33.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-philip_anderson"
+    },
+    {
+      "image": "philip_anderson",
+      "reader": "lives/philip_anderson.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-philip_anderson"
+    },
+    {
+      "image": "englert",
+      "reader": "chapters/ch55.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-englert"
+    },
+    {
+      "image": "englert",
+      "reader": "lives/englert.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-englert"
+    },
+    {
+      "image": "brout",
+      "reader": "chapters/ch55.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-brout"
+    },
+    {
+      "image": "brout",
+      "reader": "lives/brout.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-brout"
+    },
+    {
+      "image": "higgs",
+      "reader": "chapters/ch56.html",
+      "after_first_paragraph_in": "history",
+      "fragment": "image-higgs"
+    },
+    {
+      "image": "higgs",
+      "reader": "lives/higgs.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-higgs"
+    },
+    {
+      "image": "gell_mann",
+      "reader": "chapters/ch57.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-gell_mann"
+    },
+    {
+      "image": "gell_mann",
+      "reader": "lives/gell_mann.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-gell_mann"
+    },
+    {
+      "image": "zweig",
+      "reader": "chapters/ch58.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-zweig"
+    },
+    {
+      "image": "zweig",
+      "reader": "lives/zweig.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-zweig"
+    },
+    {
+      "image": "weinberg",
+      "reader": "chapters/ch60.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-weinberg"
+    },
+    {
+      "image": "weinberg",
+      "reader": "lives/weinberg.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-weinberg"
+    },
+    {
+      "image": "salam",
+      "reader": "chapters/ch60.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-salam"
+    },
+    {
+      "image": "salam",
+      "reader": "lives/salam.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-salam"
+    },
+    {
+      "image": "gross",
+      "reader": "chapters/ch62.html",
+      "after_first_paragraph_in": "history",
+      "fragment": "image-gross"
+    },
+    {
+      "image": "gross",
+      "reader": "lives/gross.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-gross"
+    },
+    {
+      "image": "wilczek",
+      "reader": "chapters/ch62.html",
+      "after_first_paragraph_in": "history",
+      "fragment": "image-wilczek"
+    },
+    {
+      "image": "wilczek",
+      "reader": "lives/wilczek.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-wilczek"
+    },
+    {
+      "image": "politzer",
+      "reader": "chapters/ch63.html",
+      "after_first_paragraph_in": "history",
+      "fragment": "image-politzer"
+    },
+    {
+      "image": "politzer",
+      "reader": "lives/politzer.html",
+      "after_first_paragraph_in": "opening",
+      "fragment": "image-politzer"
+    },
+    {
+      "image": "einstein-elsa",
+      "reader": "lives/einstein.html",
+      "after_first_paragraph_in": "separation",
+      "fragment": "image-einstein-elsa"
+    },
+    {
+      "image": "ehrenfest-music",
+      "reader": "lives/einstein.html",
+      "after_first_paragraph_in": "pleasures",
+      "fragment": "image-ehrenfest-music"
+    },
+    {
+      "image": "bohr-margrethe",
+      "reader": "lives/bohr.html",
+      "after_first_paragraph_in": "margrethe",
+      "fragment": "image-bohr-margrethe"
+    },
+    {
+      "image": "fermi-laura",
+      "reader": "lives/fermi.html",
+      "after_first_paragraph_in": "household",
+      "fragment": "image-fermi-laura"
+    },
+    {
+      "image": "gross-savani",
+      "reader": "lives/gross.html",
+      "after_first_paragraph_in": "people",
+      "fragment": "image-gross-savani"
+    },
+    {
+      "image": "bohr-einstein-1930",
+      "reader": "lives/einstein.html",
+      "after_first_paragraph_in": "career",
+      "fragment": "image-bohr-einstein-1930"
+    },
+    {
+      "image": "bohr-einstein-1930",
+      "reader": "lives/bohr.html",
+      "after_first_paragraph_in": "conversation",
+      "fragment": "image-bohr-einstein-1930"
+    },
+    {
+      "image": "copenhagen-1937",
+      "reader": "lives/heisenberg.html",
+      "after_first_paragraph_in": "family",
+      "fragment": "image-copenhagen-1937"
+    },
+    {
+      "image": "copenhagen-1937",
+      "reader": "lives/bohr.html",
+      "after_first_paragraph_in": "institute",
+      "fragment": "image-copenhagen-1937"
+    },
+    {
+      "image": "nambu-nobel-2008",
+      "reader": "lives/nambu.html",
+      "after_first_paragraph_in": "recognition",
+      "fragment": "image-nambu-nobel-2008"
+    },
+    {
+      "image": "hawaii-1979",
+      "reader": "lives/politzer.html",
+      "after_first_paragraph_in": "caltech",
+      "fragment": "image-hawaii-1979"
+    },
+    {
+      "image": "bohr-einstein-1930",
+      "reader": "historical-narrative.html",
+      "after_first_paragraph_in": "1925",
+      "fragment": "image-bohr-einstein-1930"
+    },
+    {
+      "image": "copenhagen-1937",
+      "reader": "historical-narrative.html",
+      "after_first_paragraph_in": "war",
+      "fragment": "image-copenhagen-1937"
+    },
+    {
+      "image": "nambu-nobel-2008",
+      "reader": "historical-narrative.html",
+      "after_first_paragraph_in": "manybody",
+      "fragment": "image-nambu-nobel-2008"
+    },
+    {
+      "image": "hawaii-1979",
+      "reader": "historical-narrative.html",
+      "after_first_paragraph_in": "particles",
+      "fragment": "image-hawaii-1979"
+    }
+  ]
+}
